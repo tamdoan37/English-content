@@ -1,0 +1,11 @@
+# Cloudflare Pages cache rules. Catalog files change often; media changes only with a new version hash.
+/manifest.json
+  Cache-Control: public, max-age=300
+/pbs-daily.json
+  Cache-Control: public, max-age=300
+/*.json
+  Cache-Control: public, max-age=3600
+/*.mp3
+  Cache-Control: public, max-age=86400
+/*.webp
+  Cache-Control: public, max-age=86400

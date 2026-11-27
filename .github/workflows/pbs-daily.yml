@@ -1,0 +1,37 @@
+name: PBS daily feed
+
+on:
+  schedule:
+    - cron: '17 11 * * *' # every morning, ~6:17 AM US Eastern
+  workflow_dispatch: {}
+  push:
+    paths: ['pbs/**', 'scripts/pbs-daily.mjs']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pbs-daily
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test scripts/pbs-daily.test.mjs
+      - run: node scripts/pbs-daily.mjs
+      - name: Commit changes
+        run: |
+          if git diff --quiet -- pbs-daily.json pbs/candidates.json; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pbs-daily.json pbs/candidates.json
+          git commit -m "Update PBS daily feed"
+          git push
