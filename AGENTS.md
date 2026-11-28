@@ -50,6 +50,6 @@ layout itself. Don't move folders by hand: apps read each lesson's `path` from t
 8. **Exception:** the scheduled `pbs-daily` Action commits `pbs-daily.json` and
    `pbs/candidates.json` to `main` itself. It only republishes clips already approved through a PR
    to `pbs/curated.json`.
-9. **Current state (keep updated):** 104 generated lessons (24 beginner, 40 intermediate, 40 advanced)
+9. **Current state (keep updated):** 120 generated lessons (40 per level)
    as two-file packs (`lesson.json` with word timings + `audio.mp3`) and `manifest.json`; `pbs/config.json`
    `channelId` is empty; `pbs/curated.json` is empty; Cloudflare Pages project not created.

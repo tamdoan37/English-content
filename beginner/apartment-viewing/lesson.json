@@ -1,0 +1,764 @@
+{
+  "id": "apartment-viewing",
+  "title": "Looking at an Apartment",
+  "level": "beginner",
+  "topicId": "home-housing",
+  "summary": "Touring an apartment: rent, utilities, pets and move-in date.",
+  "sceneKey": "apartment_window",
+  "scene": {
+    "description": "An empty one-bedroom apartment with big windows."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "agent",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Building Manager"
+    },
+    {
+      "id": "renter",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Renter"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Come on in. This is the one-bedroom. It gets a lot of sunlight in the afternoon.",
+      "startMs": 50,
+      "endMs": 5950,
+      "words": [
+        {
+          "text": "Come",
+          "startMs": 50,
+          "endMs": 263
+        },
+        {
+          "text": "on",
+          "startMs": 275,
+          "endMs": 425
+        },
+        {
+          "text": "in.",
+          "startMs": 438,
+          "endMs": 738
+        },
+        {
+          "text": "This",
+          "startMs": 1600,
+          "endMs": 1850
+        },
+        {
+          "text": "is",
+          "startMs": 1863,
+          "endMs": 1975
+        },
+        {
+          "text": "the",
+          "startMs": 1988,
+          "endMs": 2088
+        },
+        {
+          "text": "one-bedroom.",
+          "startMs": 2100,
+          "endMs": 2863
+        },
+        {
+          "text": "It",
+          "startMs": 3725,
+          "endMs": 3888
+        },
+        {
+          "text": "gets",
+          "startMs": 3900,
+          "endMs": 4088
+        },
+        {
+          "text": "a",
+          "startMs": 4100,
+          "endMs": 4163
+        },
+        {
+          "text": "lot",
+          "startMs": 4175,
+          "endMs": 4425
+        },
+        {
+          "text": "of",
+          "startMs": 4438,
+          "endMs": 4513
+        },
+        {
+          "text": "sunlight",
+          "startMs": 4525,
+          "endMs": 5050
+        },
+        {
+          "text": "in",
+          "startMs": 5063,
+          "endMs": 5150
+        },
+        {
+          "text": "the",
+          "startMs": 5163,
+          "endMs": 5238
+        },
+        {
+          "text": "afternoon.",
+          "startMs": 5250,
+          "endMs": 5950
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "renter",
+      "text": "It's really nice. How much is the rent?",
+      "key": true,
+      "startMs": 7463,
+      "endMs": 10488,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 7463,
+          "endMs": 7713
+        },
+        {
+          "text": "really",
+          "startMs": 7725,
+          "endMs": 8063
+        },
+        {
+          "text": "nice.",
+          "startMs": 8088,
+          "endMs": 8575
+        },
+        {
+          "text": "How",
+          "startMs": 9438,
+          "endMs": 9575
+        },
+        {
+          "text": "much",
+          "startMs": 9588,
+          "endMs": 9788
+        },
+        {
+          "text": "is",
+          "startMs": 9813,
+          "endMs": 9925
+        },
+        {
+          "text": "the",
+          "startMs": 9950,
+          "endMs": 10063
+        },
+        {
+          "text": "rent?",
+          "startMs": 10075,
+          "endMs": 10488
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "It's thirteen hundred a month.",
+      "startMs": 12000,
+      "endMs": 13538,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 12000,
+          "endMs": 12225
+        },
+        {
+          "text": "thirteen",
+          "startMs": 12238,
+          "endMs": 12700
+        },
+        {
+          "text": "hundred",
+          "startMs": 12713,
+          "endMs": 13013
+        },
+        {
+          "text": "a",
+          "startMs": 13025,
+          "endMs": 13075
+        },
+        {
+          "text": "month.",
+          "startMs": 13088,
+          "endMs": 13538
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "renter",
+      "text": "Are utilities included?",
+      "key": true,
+      "startMs": 15050,
+      "endMs": 16475,
+      "words": [
+        {
+          "text": "Are",
+          "startMs": 15050,
+          "endMs": 15238
+        },
+        {
+          "text": "utilities",
+          "startMs": 15263,
+          "endMs": 15863
+        },
+        {
+          "text": "included?",
+          "startMs": 15888,
+          "endMs": 16475
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Water and trash are included. You pay for electricity and internet.",
+      "startMs": 18013,
+      "endMs": 22500,
+      "words": [
+        {
+          "text": "Water",
+          "startMs": 18013,
+          "endMs": 18375
+        },
+        {
+          "text": "and",
+          "startMs": 18388,
+          "endMs": 18488
+        },
+        {
+          "text": "trash",
+          "startMs": 18500,
+          "endMs": 18863
+        },
+        {
+          "text": "are",
+          "startMs": 18875,
+          "endMs": 18975
+        },
+        {
+          "text": "included.",
+          "startMs": 18988,
+          "endMs": 19575
+        },
+        {
+          "text": "You",
+          "startMs": 20438,
+          "endMs": 20613
+        },
+        {
+          "text": "pay",
+          "startMs": 20625,
+          "endMs": 20813
+        },
+        {
+          "text": "for",
+          "startMs": 20825,
+          "endMs": 20963
+        },
+        {
+          "text": "electricity",
+          "startMs": 20975,
+          "endMs": 21700
+        },
+        {
+          "text": "and",
+          "startMs": 21713,
+          "endMs": 21850
+        },
+        {
+          "text": "internet.",
+          "startMs": 21863,
+          "endMs": 22500
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "renter",
+      "text": "Okay. Are pets allowed? I have a small cat.",
+      "key": true,
+      "startMs": 24013,
+      "endMs": 28675,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 24013,
+          "endMs": 24700
+        },
+        {
+          "text": "Are",
+          "startMs": 25563,
+          "endMs": 25788
+        },
+        {
+          "text": "pets",
+          "startMs": 25813,
+          "endMs": 26063
+        },
+        {
+          "text": "allowed?",
+          "startMs": 26075,
+          "endMs": 26550
+        },
+        {
+          "text": "I",
+          "startMs": 27438,
+          "endMs": 27613
+        },
+        {
+          "text": "have",
+          "startMs": 27625,
+          "endMs": 27775
+        },
+        {
+          "text": "a",
+          "startMs": 27788,
+          "endMs": 27850
+        },
+        {
+          "text": "small",
+          "startMs": 27863,
+          "endMs": 28213
+        },
+        {
+          "text": "cat.",
+          "startMs": 28238,
+          "endMs": 28675
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "Cats are fine. There's a one-time pet fee of two hundred dollars.",
+      "startMs": 30188,
+      "endMs": 34463,
+      "words": [
+        {
+          "text": "Cats",
+          "startMs": 30188,
+          "endMs": 30500
+        },
+        {
+          "text": "are",
+          "startMs": 30513,
+          "endMs": 30600
+        },
+        {
+          "text": "fine.",
+          "startMs": 30613,
+          "endMs": 31125
+        },
+        {
+          "text": "There's",
+          "startMs": 31988,
+          "endMs": 32200
+        },
+        {
+          "text": "a",
+          "startMs": 32213,
+          "endMs": 32275
+        },
+        {
+          "text": "one-time",
+          "startMs": 32288,
+          "endMs": 32775
+        },
+        {
+          "text": "pet",
+          "startMs": 32788,
+          "endMs": 33038
+        },
+        {
+          "text": "fee",
+          "startMs": 33050,
+          "endMs": 33225
+        },
+        {
+          "text": "of",
+          "startMs": 33238,
+          "endMs": 33325
+        },
+        {
+          "text": "two",
+          "startMs": 33338,
+          "endMs": 33538
+        },
+        {
+          "text": "hundred",
+          "startMs": 33550,
+          "endMs": 33825
+        },
+        {
+          "text": "dollars.",
+          "startMs": 33838,
+          "endMs": 34463
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "renter",
+      "text": "Is there laundry in the building?",
+      "startMs": 35975,
+      "endMs": 37488,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 35975,
+          "endMs": 36188
+        },
+        {
+          "text": "there",
+          "startMs": 36213,
+          "endMs": 36388
+        },
+        {
+          "text": "laundry",
+          "startMs": 36413,
+          "endMs": 36825
+        },
+        {
+          "text": "in",
+          "startMs": 36838,
+          "endMs": 36925
+        },
+        {
+          "text": "the",
+          "startMs": 36950,
+          "endMs": 37050
+        },
+        {
+          "text": "building?",
+          "startMs": 37063,
+          "endMs": 37488
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Yes, in the basement. When are you hoping to move in?",
+      "startMs": 39013,
+      "endMs": 42713,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 39013,
+          "endMs": 39488
+        },
+        {
+          "text": "in",
+          "startMs": 39575,
+          "endMs": 39700
+        },
+        {
+          "text": "the",
+          "startMs": 39713,
+          "endMs": 39800
+        },
+        {
+          "text": "basement.",
+          "startMs": 39813,
+          "endMs": 40463
+        },
+        {
+          "text": "When",
+          "startMs": 41325,
+          "endMs": 41525
+        },
+        {
+          "text": "are",
+          "startMs": 41538,
+          "endMs": 41638
+        },
+        {
+          "text": "you",
+          "startMs": 41650,
+          "endMs": 41763
+        },
+        {
+          "text": "hoping",
+          "startMs": 41775,
+          "endMs": 42075
+        },
+        {
+          "text": "to",
+          "startMs": 42088,
+          "endMs": 42188
+        },
+        {
+          "text": "move",
+          "startMs": 42200,
+          "endMs": 42413
+        },
+        {
+          "text": "in?",
+          "startMs": 42425,
+          "endMs": 42713
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "renter",
+      "text": "The first of next month, if possible.",
+      "key": true,
+      "startMs": 44225,
+      "endMs": 46300,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 44225,
+          "endMs": 44363
+        },
+        {
+          "text": "first",
+          "startMs": 44388,
+          "endMs": 44700
+        },
+        {
+          "text": "of",
+          "startMs": 44725,
+          "endMs": 44800
+        },
+        {
+          "text": "next",
+          "startMs": 44825,
+          "endMs": 45100
+        },
+        {
+          "text": "month,",
+          "startMs": 45113,
+          "endMs": 45388
+        },
+        {
+          "text": "if",
+          "startMs": 45550,
+          "endMs": 45688
+        },
+        {
+          "text": "possible.",
+          "startMs": 45700,
+          "endMs": 46300
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "That works. Here's an application. Take your time and think it over.",
+      "startMs": 47825,
+      "endMs": 53150,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 47825,
+          "endMs": 48075
+        },
+        {
+          "text": "works.",
+          "startMs": 48088,
+          "endMs": 48613
+        },
+        {
+          "text": "Here's",
+          "startMs": 49475,
+          "endMs": 49775
+        },
+        {
+          "text": "an",
+          "startMs": 49788,
+          "endMs": 49875
+        },
+        {
+          "text": "application.",
+          "startMs": 49888,
+          "endMs": 50725
+        },
+        {
+          "text": "Take",
+          "startMs": 51588,
+          "endMs": 51813
+        },
+        {
+          "text": "your",
+          "startMs": 51825,
+          "endMs": 51950
+        },
+        {
+          "text": "time",
+          "startMs": 51963,
+          "endMs": 52313
+        },
+        {
+          "text": "and",
+          "startMs": 52325,
+          "endMs": 52425
+        },
+        {
+          "text": "think",
+          "startMs": 52438,
+          "endMs": 52638
+        },
+        {
+          "text": "it",
+          "startMs": 52650,
+          "endMs": 52738
+        },
+        {
+          "text": "over.",
+          "startMs": 52750,
+          "endMs": 53150
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask about rent and utilities",
+    "Ask about pets and laundry",
+    "Say when you want to move in"
+  ],
+  "preListening": [
+    "What's important to you in an apartment?",
+    "What questions do you ask when you look at a new home?"
+  ],
+  "opinions": [
+    "Sunlight is the most important thing in an apartment.",
+    "Pet fees are fair.",
+    "Laundry in the building is a must."
+  ],
+  "vocabulary": [
+    {
+      "term": "one-bedroom",
+      "meaning": "An apartment with one bedroom.",
+      "example": "This is the one-bedroom."
+    },
+    {
+      "term": "rent",
+      "meaning": "Money you pay each month to live somewhere.",
+      "example": "How much is the rent?"
+    },
+    {
+      "term": "utilities",
+      "meaning": "Water, electricity and gas services.",
+      "example": "Are utilities included?"
+    },
+    {
+      "term": "pet fee",
+      "meaning": "Extra money for having an animal.",
+      "example": "a one-time pet fee"
+    },
+    {
+      "term": "basement",
+      "meaning": "The floor under the ground.",
+      "example": "in the basement"
+    },
+    {
+      "term": "move in",
+      "meaning": "Start living in a new home.",
+      "example": "When are you hoping to move in?",
+      "kind": "idiom"
+    },
+    {
+      "term": "think it over",
+      "meaning": "Think carefully before deciding.",
+      "example": "Take your time and think it over.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much is the rent?",
+      "choices": [
+        "One thousand",
+        "Thirteen hundred",
+        "Fifteen hundred",
+        "Nine hundred"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What does Guy pay for?",
+      "choices": [
+        "Water and trash",
+        "Electricity and internet",
+        "Everything",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What pet does Guy have?",
+      "choices": [
+        "A dog",
+        "A small cat",
+        "A bird",
+        "A fish"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q4",
+      "question": "You want to know if you can bring your dog. What do you ask?",
+      "choices": [
+        "Are pets allowed?",
+        "How much is the rent?",
+        "Is there laundry?"
+      ],
+      "answer": 0,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Included\"",
+      "body": "\"Are utilities included?\" means \"Is the price of water, electricity and gas part of the rent?\" It changes how much you really pay each month.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Ask three questions about a home: rent, utilities and pets.",
+    "Say when you want to start something: \"The first of next month, if possible.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the apartment you saw.",
+    "keyPoints": [
+      "thirteen hundred a month",
+      "water and trash included",
+      "cats are fine with a fee",
+      "laundry in the basement"
+    ]
+  },
+  "investigation": [
+    "Look at an apartment listing online and find the rent and what's included.",
+    "Make a list of five questions to ask before renting."
+  ],
+  "related": [
+    "roommate-chores",
+    "moving-day"
+  ],
+  "nextChallenge": "signing-a-lease",
+  "durationMs": 53963
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T18:35:20.735Z",
+  "updatedAt": "2026-11-28T21:14:53.212Z",
   "topics": [
     {
       "id": "grocery-retail",
@@ -111,6 +111,23 @@
       "durationMs": 83575,
       "version": "0dda7505e777",
       "path": "intermediate/apartment-maintenance",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "apartment_window"
+    },
+    {
+      "id": "apartment-viewing",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "home-housing",
+      "level": "beginner",
+      "title": "Looking at an Apartment",
+      "summary": "Touring an apartment: rent, utilities, pets and move-in date.",
+      "lineCount": 11,
+      "durationMs": 53963,
+      "version": "1d276b6198bf",
+      "path": "beginner/apartment-viewing",
       "tags": [],
       "featured": false,
       "sceneKey": "apartment_window"
@@ -269,6 +286,23 @@
       "sceneKey": "ticket_booth"
     },
     {
+      "id": "borrowing-a-ladder",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "home-housing",
+      "level": "beginner",
+      "title": "Borrowing from a Neighbor",
+      "summary": "Asking a neighbor for a favor and returning it.",
+      "lineCount": 11,
+      "durationMs": 60800,
+      "version": "74cd49acc998",
+      "path": "beginner/borrowing-a-ladder",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "front_door"
+    },
+    {
       "id": "buying-a-used-car",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -422,6 +456,23 @@
       "sceneKey": "coffee_counter"
     },
     {
+      "id": "cold-medicine",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "healthcare",
+      "level": "beginner",
+      "title": "Buying Cold Medicine",
+      "summary": "Asking a pharmacist which medicine to take for a cold.",
+      "lineCount": 11,
+      "durationMs": 52075,
+      "version": "f88aa45dd2f1",
+      "path": "beginner/cold-medicine",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "pharmacy_counter"
+    },
+    {
       "id": "community-theater",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -541,6 +592,23 @@
       "sceneKey": "classroom"
     },
     {
+      "id": "dentist-checkup",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "healthcare",
+      "level": "beginner",
+      "title": "At the Dentist",
+      "summary": "A cleaning, simple instructions and booking the next visit.",
+      "lineCount": 11,
+      "durationMs": 58900,
+      "version": "705699c9d7b3",
+      "path": "beginner/dentist-checkup",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "clinic_desk"
+    },
+    {
       "id": "dinner-party",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -607,6 +675,23 @@
       "tags": [],
       "featured": false,
       "sceneKey": "park_bench"
+    },
+    {
+      "id": "drive-thru",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "food-dining",
+      "level": "beginner",
+      "title": "At the Drive-Thru",
+      "summary": "Ordering a combo, sizes and sauces, and checking the bag.",
+      "lineCount": 12,
+      "durationMs": 59875,
+      "version": "4912687de22c",
+      "path": "beginner/drive-thru",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "diner_booth"
     },
     {
       "id": "farmers-market",
@@ -949,6 +1034,23 @@
       "sceneKey": "service_desk"
     },
     {
+      "id": "laundromat",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "daily-life",
+      "level": "beginner",
+      "title": "At the Laundromat",
+      "summary": "Asking how the machines work and how to pay.",
+      "lineCount": 12,
+      "durationMs": 60875,
+      "version": "349145f59ba2",
+      "path": "beginner/laundromat",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "service_desk"
+    },
+    {
       "id": "lent-money",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -1034,6 +1136,23 @@
       "sceneKey": "airport_gate"
     },
     {
+      "id": "lunch-with-coworkers",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "workplace",
+      "level": "beginner",
+      "title": "Lunch with Coworkers",
+      "summary": "Ordering, small talk and getting to know the team.",
+      "lineCount": 11,
+      "durationMs": 58850,
+      "version": "f910939af8d0",
+      "path": "beginner/lunch-with-coworkers",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "diner_booth"
+    },
+    {
       "id": "meeting-the-parents",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -1068,6 +1187,23 @@
       "sceneKey": "airport_gate"
     },
     {
+      "id": "morning-routine",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "daily-life",
+      "level": "beginner",
+      "title": "Roommates' Morning Routine",
+      "summary": "Sharing the bathroom, breakfast, and who leaves when.",
+      "lineCount": 11,
+      "durationMs": 56550,
+      "version": "44ade5607b62",
+      "path": "beginner/morning-routine",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "living_room"
+    },
+    {
       "id": "movie-tickets",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -1083,6 +1219,23 @@
       "tags": [],
       "featured": false,
       "sceneKey": "movie_theater"
+    },
+    {
+      "id": "moving-day",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "home-housing",
+      "level": "beginner",
+      "title": "Moving Day",
+      "summary": "Friends help carry boxes: where things go, breaks and thanks.",
+      "lineCount": 11,
+      "durationMs": 58800,
+      "version": "52280669cfd6",
+      "path": "beginner/moving-day",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "front_door"
     },
     {
       "id": "moving-in-together",
@@ -1323,6 +1476,23 @@
       "sceneKey": "soundwave"
     },
     {
+      "id": "post-office",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "daily-life",
+      "level": "beginner",
+      "title": "At the Post Office",
+      "summary": "Mailing a package, choosing a speed and buying stamps.",
+      "lineCount": 12,
+      "durationMs": 59188,
+      "version": "5cbd7b689143",
+      "path": "beginner/post-office",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "service_desk"
+    },
+    {
       "id": "pottery-class",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -1374,6 +1544,23 @@
       "sceneKey": "service_desk"
     },
     {
+      "id": "printer-help",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "workplace",
+      "level": "beginner",
+      "title": "Asking IT for Help",
+      "summary": "Explaining a computer or printer problem simply.",
+      "lineCount": 11,
+      "durationMs": 56150,
+      "version": "a0bdbf77a371",
+      "path": "beginner/printer-help",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "office_desk"
+    },
+    {
       "id": "project-standup",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -1423,6 +1610,23 @@
       "tags": [],
       "featured": false,
       "sceneKey": "park_bench"
+    },
+    {
+      "id": "roommate-chores",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "home-housing",
+      "level": "beginner",
+      "title": "Sharing Chores",
+      "summary": "Roommates split cleaning, trash and groceries.",
+      "lineCount": 11,
+      "durationMs": 56588,
+      "version": "38ecb3c241ff",
+      "path": "beginner/roommate-chores",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "living_room"
     },
     {
       "id": "roommate-conflict",
@@ -1578,6 +1782,23 @@
       "sceneKey": "service_desk"
     },
     {
+      "id": "shoe-store",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "grocery-retail",
+      "level": "beginner",
+      "title": "Trying On Shoes",
+      "summary": "Asking for a size, trying shoes on, and deciding.",
+      "lineCount": 12,
+      "durationMs": 66163,
+      "version": "2c7ace1b2b86",
+      "path": "beginner/shoe-store",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "grocery_aisle"
+    },
+    {
       "id": "signing-a-lease",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -1663,6 +1884,40 @@
       "sceneKey": "library_stacks"
     },
     {
+      "id": "table-for-two",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "food-dining",
+      "level": "beginner",
+      "title": "Getting a Table",
+      "summary": "Waiting for a table, ordering drinks and food, and asking for the check.",
+      "lineCount": 11,
+      "durationMs": 58025,
+      "version": "88fea3d82ae6",
+      "path": "beginner/table-for-two",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "diner_booth"
+    },
+    {
+      "id": "taking-a-taxi",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "travel",
+      "level": "beginner",
+      "title": "Taking a Taxi",
+      "summary": "Giving an address, talking about the route, and paying.",
+      "lineCount": 11,
+      "durationMs": 60600,
+      "version": "21e8ab0acc76",
+      "path": "beginner/taking-a-taxi",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "train_platform"
+    },
+    {
       "id": "talking-about-family",
       "minAppVersion": "1.0.0",
       "baseUrl": null,
@@ -1712,6 +1967,23 @@
       "tags": [],
       "featured": false,
       "sceneKey": "library_stacks"
+    },
+    {
+      "id": "tourist-info",
+      "minAppVersion": "1.0.0",
+      "baseUrl": null,
+      "files": {},
+      "topicId": "travel",
+      "level": "beginner",
+      "title": "At the Tourist Information Desk",
+      "summary": "Getting a map, opening hours and what to see today.",
+      "lineCount": 11,
+      "durationMs": 58538,
+      "version": "552161184d41",
+      "path": "beginner/tourist-info",
+      "tags": [],
+      "featured": false,
+      "sceneKey": "ticket_booth"
     },
     {
       "id": "train-ticket",

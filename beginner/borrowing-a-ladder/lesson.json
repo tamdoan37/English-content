@@ -1,0 +1,860 @@
+{
+  "id": "borrowing-a-ladder",
+  "title": "Borrowing from a Neighbor",
+  "level": "beginner",
+  "topicId": "home-housing",
+  "summary": "Asking a neighbor for a favor and returning it.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "A neighbor's front door on a Saturday afternoon."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Neighbor"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Neighbor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "aria",
+      "text": "Oh, hi, Davis! How are you?",
+      "startMs": 50,
+      "endMs": 3300,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 50,
+          "endMs": 350
+        },
+        {
+          "text": "hi,",
+          "startMs": 575,
+          "endMs": 825
+        },
+        {
+          "text": "Davis!",
+          "startMs": 1088,
+          "endMs": 1700
+        },
+        {
+          "text": "How",
+          "startMs": 2563,
+          "endMs": 2788
+        },
+        {
+          "text": "are",
+          "startMs": 2800,
+          "endMs": 2950
+        },
+        {
+          "text": "you?",
+          "startMs": 2963,
+          "endMs": 3300
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "davis",
+      "text": "Hi, Aria. I'm good, thanks. Sorry to bother you, but can I ask a favor?",
+      "key": true,
+      "startMs": 4825,
+      "endMs": 11525,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 4825,
+          "endMs": 5225
+        },
+        {
+          "text": "Aria.",
+          "startMs": 5525,
+          "endMs": 6013
+        },
+        {
+          "text": "I'm",
+          "startMs": 6875,
+          "endMs": 7125
+        },
+        {
+          "text": "good,",
+          "startMs": 7138,
+          "endMs": 7450
+        },
+        {
+          "text": "thanks.",
+          "startMs": 7675,
+          "endMs": 8163
+        },
+        {
+          "text": "Sorry",
+          "startMs": 9025,
+          "endMs": 9400
+        },
+        {
+          "text": "to",
+          "startMs": 9413,
+          "endMs": 9488
+        },
+        {
+          "text": "bother",
+          "startMs": 9500,
+          "endMs": 9825
+        },
+        {
+          "text": "you,",
+          "startMs": 9838,
+          "endMs": 10025
+        },
+        {
+          "text": "but",
+          "startMs": 10313,
+          "endMs": 10438
+        },
+        {
+          "text": "can",
+          "startMs": 10450,
+          "endMs": 10600
+        },
+        {
+          "text": "I",
+          "startMs": 10613,
+          "endMs": 10725
+        },
+        {
+          "text": "ask",
+          "startMs": 10738,
+          "endMs": 10963
+        },
+        {
+          "text": "a",
+          "startMs": 10975,
+          "endMs": 11038
+        },
+        {
+          "text": "favor?",
+          "startMs": 11050,
+          "endMs": 11525
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "aria",
+      "text": "Of course. What do you need?",
+      "startMs": 13038,
+      "endMs": 15538,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 13038,
+          "endMs": 13225
+        },
+        {
+          "text": "course.",
+          "startMs": 13238,
+          "endMs": 13813
+        },
+        {
+          "text": "What",
+          "startMs": 14675,
+          "endMs": 14913
+        },
+        {
+          "text": "do",
+          "startMs": 14925,
+          "endMs": 15000
+        },
+        {
+          "text": "you",
+          "startMs": 15013,
+          "endMs": 15125
+        },
+        {
+          "text": "need?",
+          "startMs": 15138,
+          "endMs": 15538
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "davis",
+      "text": "Do you have a ladder I could borrow? I need to change a light in my kitchen.",
+      "key": true,
+      "startMs": 17050,
+      "endMs": 21425,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 17050,
+          "endMs": 17175
+        },
+        {
+          "text": "you",
+          "startMs": 17188,
+          "endMs": 17313
+        },
+        {
+          "text": "have",
+          "startMs": 17325,
+          "endMs": 17488
+        },
+        {
+          "text": "a",
+          "startMs": 17500,
+          "endMs": 17575
+        },
+        {
+          "text": "ladder",
+          "startMs": 17588,
+          "endMs": 17900
+        },
+        {
+          "text": "I",
+          "startMs": 17913,
+          "endMs": 18013
+        },
+        {
+          "text": "could",
+          "startMs": 18025,
+          "endMs": 18188
+        },
+        {
+          "text": "borrow?",
+          "startMs": 18200,
+          "endMs": 18700
+        },
+        {
+          "text": "I",
+          "startMs": 19575,
+          "endMs": 19688
+        },
+        {
+          "text": "need",
+          "startMs": 19700,
+          "endMs": 19900
+        },
+        {
+          "text": "to",
+          "startMs": 19913,
+          "endMs": 20000
+        },
+        {
+          "text": "change",
+          "startMs": 20013,
+          "endMs": 20363
+        },
+        {
+          "text": "a",
+          "startMs": 20375,
+          "endMs": 20425
+        },
+        {
+          "text": "light",
+          "startMs": 20438,
+          "endMs": 20688
+        },
+        {
+          "text": "in",
+          "startMs": 20700,
+          "endMs": 20750
+        },
+        {
+          "text": "my",
+          "startMs": 20763,
+          "endMs": 20913
+        },
+        {
+          "text": "kitchen.",
+          "startMs": 20925,
+          "endMs": 21425
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "aria",
+      "text": "Sure. It's in the garage. Give me a second.",
+      "startMs": 22950,
+      "endMs": 27463,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 22950,
+          "endMs": 23563
+        },
+        {
+          "text": "It's",
+          "startMs": 24425,
+          "endMs": 24638
+        },
+        {
+          "text": "in",
+          "startMs": 24650,
+          "endMs": 24775
+        },
+        {
+          "text": "the",
+          "startMs": 24788,
+          "endMs": 24863
+        },
+        {
+          "text": "garage.",
+          "startMs": 24875,
+          "endMs": 25550
+        },
+        {
+          "text": "Give",
+          "startMs": 26413,
+          "endMs": 26650
+        },
+        {
+          "text": "me",
+          "startMs": 26663,
+          "endMs": 26800
+        },
+        {
+          "text": "a",
+          "startMs": 26813,
+          "endMs": 26875
+        },
+        {
+          "text": "second.",
+          "startMs": 26888,
+          "endMs": 27463
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "aria",
+      "text": "Here it is. Be careful, the top step is a little loose.",
+      "startMs": 28975,
+      "endMs": 33125,
+      "words": [
+        {
+          "text": "Here",
+          "startMs": 28975,
+          "endMs": 29213
+        },
+        {
+          "text": "it",
+          "startMs": 29225,
+          "endMs": 29313
+        },
+        {
+          "text": "is.",
+          "startMs": 29325,
+          "endMs": 29738
+        },
+        {
+          "text": "Be",
+          "startMs": 30600,
+          "endMs": 30788
+        },
+        {
+          "text": "careful,",
+          "startMs": 30800,
+          "endMs": 31338
+        },
+        {
+          "text": "the",
+          "startMs": 31463,
+          "endMs": 31550
+        },
+        {
+          "text": "top",
+          "startMs": 31563,
+          "endMs": 31850
+        },
+        {
+          "text": "step",
+          "startMs": 31863,
+          "endMs": 32200
+        },
+        {
+          "text": "is",
+          "startMs": 32213,
+          "endMs": 32300
+        },
+        {
+          "text": "a",
+          "startMs": 32313,
+          "endMs": 32388
+        },
+        {
+          "text": "little",
+          "startMs": 32400,
+          "endMs": 32638
+        },
+        {
+          "text": "loose.",
+          "startMs": 32650,
+          "endMs": 33125
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "davis",
+      "text": "Thanks for the warning. I'll bring it back in an hour.",
+      "key": true,
+      "startMs": 34638,
+      "endMs": 37975,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 34638,
+          "endMs": 34925
+        },
+        {
+          "text": "for",
+          "startMs": 34938,
+          "endMs": 35050
+        },
+        {
+          "text": "the",
+          "startMs": 35063,
+          "endMs": 35150
+        },
+        {
+          "text": "warning.",
+          "startMs": 35163,
+          "endMs": 35675
+        },
+        {
+          "text": "I'll",
+          "startMs": 36538,
+          "endMs": 36750
+        },
+        {
+          "text": "bring",
+          "startMs": 36763,
+          "endMs": 36975
+        },
+        {
+          "text": "it",
+          "startMs": 36988,
+          "endMs": 37088
+        },
+        {
+          "text": "back",
+          "startMs": 37100,
+          "endMs": 37325
+        },
+        {
+          "text": "in",
+          "startMs": 37338,
+          "endMs": 37425
+        },
+        {
+          "text": "an",
+          "startMs": 37438,
+          "endMs": 37538
+        },
+        {
+          "text": "hour.",
+          "startMs": 37550,
+          "endMs": 37975
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "aria",
+      "text": "No rush. I don't need it this weekend.",
+      "startMs": 39488,
+      "endMs": 42650,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 39488,
+          "endMs": 39800
+        },
+        {
+          "text": "rush.",
+          "startMs": 39813,
+          "endMs": 40325
+        },
+        {
+          "text": "I",
+          "startMs": 41188,
+          "endMs": 41313
+        },
+        {
+          "text": "don't",
+          "startMs": 41325,
+          "endMs": 41563
+        },
+        {
+          "text": "need",
+          "startMs": 41575,
+          "endMs": 41775
+        },
+        {
+          "text": "it",
+          "startMs": 41788,
+          "endMs": 41875
+        },
+        {
+          "text": "this",
+          "startMs": 41888,
+          "endMs": 42050
+        },
+        {
+          "text": "weekend.",
+          "startMs": 42063,
+          "endMs": 42650
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "davis",
+      "text": "Here's your ladder. Thanks again. I brought you some cookies, too.",
+      "key": true,
+      "startMs": 44163,
+      "endMs": 49375,
+      "words": [
+        {
+          "text": "Here's",
+          "startMs": 44163,
+          "endMs": 44488
+        },
+        {
+          "text": "your",
+          "startMs": 44500,
+          "endMs": 44638
+        },
+        {
+          "text": "ladder.",
+          "startMs": 44650,
+          "endMs": 45100
+        },
+        {
+          "text": "Thanks",
+          "startMs": 45963,
+          "endMs": 46275
+        },
+        {
+          "text": "again.",
+          "startMs": 46288,
+          "endMs": 46775
+        },
+        {
+          "text": "I",
+          "startMs": 47638,
+          "endMs": 47800
+        },
+        {
+          "text": "brought",
+          "startMs": 47813,
+          "endMs": 48038
+        },
+        {
+          "text": "you",
+          "startMs": 48050,
+          "endMs": 48150
+        },
+        {
+          "text": "some",
+          "startMs": 48163,
+          "endMs": 48313
+        },
+        {
+          "text": "cookies,",
+          "startMs": 48325,
+          "endMs": 48825
+        },
+        {
+          "text": "too.",
+          "startMs": 49000,
+          "endMs": 49375
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "aria",
+      "text": "Oh, that's so sweet! You didn't have to do that.",
+      "startMs": 50888,
+      "endMs": 54550,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 50888,
+          "endMs": 51213
+        },
+        {
+          "text": "that's",
+          "startMs": 51350,
+          "endMs": 51575
+        },
+        {
+          "text": "so",
+          "startMs": 51588,
+          "endMs": 51763
+        },
+        {
+          "text": "sweet!",
+          "startMs": 51775,
+          "endMs": 52288
+        },
+        {
+          "text": "You",
+          "startMs": 53150,
+          "endMs": 53325
+        },
+        {
+          "text": "didn't",
+          "startMs": 53338,
+          "endMs": 53600
+        },
+        {
+          "text": "have",
+          "startMs": 53613,
+          "endMs": 53825
+        },
+        {
+          "text": "to",
+          "startMs": 53838,
+          "endMs": 53925
+        },
+        {
+          "text": "do",
+          "startMs": 53938,
+          "endMs": 54113
+        },
+        {
+          "text": "that.",
+          "startMs": 54125,
+          "endMs": 54550
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "davis",
+      "text": "It's the least I can do. Let me know if you ever need anything.",
+      "key": true,
+      "startMs": 56063,
+      "endMs": 59988,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 56063,
+          "endMs": 56288
+        },
+        {
+          "text": "the",
+          "startMs": 56300,
+          "endMs": 56400
+        },
+        {
+          "text": "least",
+          "startMs": 56413,
+          "endMs": 56688
+        },
+        {
+          "text": "I",
+          "startMs": 56700,
+          "endMs": 56775
+        },
+        {
+          "text": "can",
+          "startMs": 56788,
+          "endMs": 56950
+        },
+        {
+          "text": "do.",
+          "startMs": 56963,
+          "endMs": 57363
+        },
+        {
+          "text": "Let",
+          "startMs": 58225,
+          "endMs": 58400
+        },
+        {
+          "text": "me",
+          "startMs": 58413,
+          "endMs": 58513
+        },
+        {
+          "text": "know",
+          "startMs": 58525,
+          "endMs": 58750
+        },
+        {
+          "text": "if",
+          "startMs": 58763,
+          "endMs": 58875
+        },
+        {
+          "text": "you",
+          "startMs": 58888,
+          "endMs": 59025
+        },
+        {
+          "text": "ever",
+          "startMs": 59038,
+          "endMs": 59200
+        },
+        {
+          "text": "need",
+          "startMs": 59213,
+          "endMs": 59450
+        },
+        {
+          "text": "anything.",
+          "startMs": 59463,
+          "endMs": 59988
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask a neighbor for a favor",
+    "Say when you'll return something",
+    "Thank someone"
+  ],
+  "preListening": [
+    "Have you ever borrowed something from a neighbor?",
+    "What's a nice way to thank someone for a favor?"
+  ],
+  "opinions": [
+    "It's good to know your neighbors.",
+    "You should always return borrowed things quickly.",
+    "Small gifts are a nice way to say thank you."
+  ],
+  "vocabulary": [
+    {
+      "term": "favor",
+      "meaning": "Something kind you do to help someone.",
+      "example": "can I ask a favor?"
+    },
+    {
+      "term": "borrow",
+      "meaning": "Take something and give it back later.",
+      "example": "a ladder I could borrow"
+    },
+    {
+      "term": "ladder",
+      "meaning": "Steps you climb to reach high places.",
+      "example": "Do you have a ladder?"
+    },
+    {
+      "term": "garage",
+      "meaning": "A building for a car and tools.",
+      "example": "It's in the garage."
+    },
+    {
+      "term": "loose",
+      "meaning": "Not tight; moves too much.",
+      "example": "the top step is a little loose"
+    },
+    {
+      "term": "the least I can do",
+      "meaning": "A small thing to thank you for a big help.",
+      "example": "It's the least I can do.",
+      "kind": "idiom"
+    },
+    {
+      "term": "No rush",
+      "meaning": "There's no need to hurry.",
+      "example": "No rush. I don't need it this weekend.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Davis want to borrow?",
+      "choices": [
+        "A drill",
+        "A ladder",
+        "A hammer",
+        "A car"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Why does he need it?",
+      "choices": [
+        "To paint",
+        "To change a kitchen light",
+        "To clean windows",
+        "To fix the roof"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What does Davis bring back with the ladder?",
+      "choices": [
+        "Flowers",
+        "Cookies",
+        "Money",
+        "Coffee"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You want to ask a neighbor for help. How do you start?",
+      "choices": [
+        "Sorry to bother you, but can I ask a favor?",
+        "Give me your ladder.",
+        "I need help now."
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Return with a thank-you",
+      "body": "In the US, it's common to return a borrowed item quickly, and sometimes with a small thank-you like cookies or a card.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Ask to borrow something with \"Do you have a… I could borrow?\"",
+    "Say when you'll return it: \"I'll bring it back in…\""
+  ],
+  "retell": {
+    "prompt": "Tell your partner how you got the ladder.",
+    "keyPoints": [
+      "asked Aria for a favor",
+      "borrowed her ladder",
+      "the top step is loose",
+      "returned it with cookies"
+    ]
+  },
+  "investigation": [
+    "Learn five tool words: hammer, drill, screwdriver, ladder, tape measure.",
+    "Think of one thing you could lend to a neighbor."
+  ],
+  "related": [
+    "moving-day",
+    "asking-a-favor"
+  ],
+  "nextChallenge": "noisy-neighbor",
+  "durationMs": 60800
+}

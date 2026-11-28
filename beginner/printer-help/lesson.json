@@ -1,0 +1,814 @@
+{
+  "id": "printer-help",
+  "title": "Asking IT for Help",
+  "level": "beginner",
+  "topicId": "workplace",
+  "summary": "Explaining a computer or printer problem simply.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "An office desk with a printer that isn't working."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "worker",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Employee"
+    },
+    {
+      "id": "it",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "IT Support"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "it",
+      "text": "Hi, this is Davis from IT. You sent a ticket about the printer?",
+      "startMs": 50,
+      "endMs": 4575,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 400
+        },
+        {
+          "text": "this",
+          "startMs": 638,
+          "endMs": 838
+        },
+        {
+          "text": "is",
+          "startMs": 850,
+          "endMs": 975
+        },
+        {
+          "text": "Davis",
+          "startMs": 988,
+          "endMs": 1338
+        },
+        {
+          "text": "from",
+          "startMs": 1350,
+          "endMs": 1500
+        },
+        {
+          "text": "IT.",
+          "startMs": 1513,
+          "endMs": 2038
+        },
+        {
+          "text": "You",
+          "startMs": 2900,
+          "endMs": 3113
+        },
+        {
+          "text": "sent",
+          "startMs": 3125,
+          "endMs": 3338
+        },
+        {
+          "text": "a",
+          "startMs": 3350,
+          "endMs": 3413
+        },
+        {
+          "text": "ticket",
+          "startMs": 3425,
+          "endMs": 3725
+        },
+        {
+          "text": "about",
+          "startMs": 3738,
+          "endMs": 3963
+        },
+        {
+          "text": "the",
+          "startMs": 3975,
+          "endMs": 4050
+        },
+        {
+          "text": "printer?",
+          "startMs": 4063,
+          "endMs": 4575
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "worker",
+      "text": "Yes, thanks for coming. The printer won't print anything.",
+      "key": true,
+      "startMs": 6088,
+      "endMs": 10075,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 6088,
+          "endMs": 6600
+        },
+        {
+          "text": "thanks",
+          "startMs": 6700,
+          "endMs": 6975
+        },
+        {
+          "text": "for",
+          "startMs": 6988,
+          "endMs": 7125
+        },
+        {
+          "text": "coming.",
+          "startMs": 7138,
+          "endMs": 7625
+        },
+        {
+          "text": "The",
+          "startMs": 8488,
+          "endMs": 8625
+        },
+        {
+          "text": "printer",
+          "startMs": 8638,
+          "endMs": 9000
+        },
+        {
+          "text": "won't",
+          "startMs": 9013,
+          "endMs": 9225
+        },
+        {
+          "text": "print",
+          "startMs": 9238,
+          "endMs": 9463
+        },
+        {
+          "text": "anything.",
+          "startMs": 9475,
+          "endMs": 10075
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "it",
+      "text": "Okay. Is there an error message on the screen?",
+      "startMs": 11588,
+      "endMs": 14825,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 11588,
+          "endMs": 12125
+        },
+        {
+          "text": "Is",
+          "startMs": 12975,
+          "endMs": 13163
+        },
+        {
+          "text": "there",
+          "startMs": 13175,
+          "endMs": 13363
+        },
+        {
+          "text": "an",
+          "startMs": 13375,
+          "endMs": 13488
+        },
+        {
+          "text": "error",
+          "startMs": 13500,
+          "endMs": 13738
+        },
+        {
+          "text": "message",
+          "startMs": 13750,
+          "endMs": 14100
+        },
+        {
+          "text": "on",
+          "startMs": 14113,
+          "endMs": 14200
+        },
+        {
+          "text": "the",
+          "startMs": 14213,
+          "endMs": 14288
+        },
+        {
+          "text": "screen?",
+          "startMs": 14300,
+          "endMs": 14825
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "worker",
+      "text": "Yes, it says \"paper jam,\" but I already checked, and there's no paper stuck.",
+      "key": true,
+      "startMs": 16350,
+      "endMs": 20913,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 16350,
+          "endMs": 16838
+        },
+        {
+          "text": "it",
+          "startMs": 16950,
+          "endMs": 17063
+        },
+        {
+          "text": "says",
+          "startMs": 17075,
+          "endMs": 17288
+        },
+        {
+          "text": "\"paper",
+          "startMs": 17300,
+          "endMs": 17650
+        },
+        {
+          "text": "jam,\"",
+          "startMs": 17663,
+          "endMs": 18100
+        },
+        {
+          "text": "but",
+          "startMs": 18225,
+          "endMs": 18363
+        },
+        {
+          "text": "I",
+          "startMs": 18375,
+          "endMs": 18475
+        },
+        {
+          "text": "already",
+          "startMs": 18488,
+          "endMs": 18863
+        },
+        {
+          "text": "checked,",
+          "startMs": 18875,
+          "endMs": 19363
+        },
+        {
+          "text": "and",
+          "startMs": 19563,
+          "endMs": 19650
+        },
+        {
+          "text": "there's",
+          "startMs": 19663,
+          "endMs": 19863
+        },
+        {
+          "text": "no",
+          "startMs": 19875,
+          "endMs": 20013
+        },
+        {
+          "text": "paper",
+          "startMs": 20025,
+          "endMs": 20400
+        },
+        {
+          "text": "stuck.",
+          "startMs": 20413,
+          "endMs": 20913
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "it",
+      "text": "Let me take a look. Ah, there's a small piece of paper in the back. It's hard to see.",
+      "startMs": 22425,
+      "endMs": 28538,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 22425,
+          "endMs": 22600
+        },
+        {
+          "text": "me",
+          "startMs": 22613,
+          "endMs": 22725
+        },
+        {
+          "text": "take",
+          "startMs": 22738,
+          "endMs": 22925
+        },
+        {
+          "text": "a",
+          "startMs": 22938,
+          "endMs": 23013
+        },
+        {
+          "text": "look.",
+          "startMs": 23025,
+          "endMs": 23388
+        },
+        {
+          "text": "Ah,",
+          "startMs": 24250,
+          "endMs": 24513
+        },
+        {
+          "text": "there's",
+          "startMs": 24725,
+          "endMs": 24950
+        },
+        {
+          "text": "a",
+          "startMs": 24963,
+          "endMs": 25025
+        },
+        {
+          "text": "small",
+          "startMs": 25038,
+          "endMs": 25375
+        },
+        {
+          "text": "piece",
+          "startMs": 25388,
+          "endMs": 25650
+        },
+        {
+          "text": "of",
+          "startMs": 25663,
+          "endMs": 25750
+        },
+        {
+          "text": "paper",
+          "startMs": 25763,
+          "endMs": 26075
+        },
+        {
+          "text": "in",
+          "startMs": 26088,
+          "endMs": 26150
+        },
+        {
+          "text": "the",
+          "startMs": 26163,
+          "endMs": 26238
+        },
+        {
+          "text": "back.",
+          "startMs": 26250,
+          "endMs": 26663
+        },
+        {
+          "text": "It's",
+          "startMs": 27538,
+          "endMs": 27763
+        },
+        {
+          "text": "hard",
+          "startMs": 27775,
+          "endMs": 28038
+        },
+        {
+          "text": "to",
+          "startMs": 28050,
+          "endMs": 28113
+        },
+        {
+          "text": "see.",
+          "startMs": 28125,
+          "endMs": 28538
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "worker",
+      "text": "Oh, I didn't know to look there.",
+      "startMs": 30050,
+      "endMs": 31788,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 30050,
+          "endMs": 30413
+        },
+        {
+          "text": "I",
+          "startMs": 30538,
+          "endMs": 30625
+        },
+        {
+          "text": "didn't",
+          "startMs": 30638,
+          "endMs": 30863
+        },
+        {
+          "text": "know",
+          "startMs": 30875,
+          "endMs": 31013
+        },
+        {
+          "text": "to",
+          "startMs": 31025,
+          "endMs": 31138
+        },
+        {
+          "text": "look",
+          "startMs": 31150,
+          "endMs": 31375
+        },
+        {
+          "text": "there.",
+          "startMs": 31388,
+          "endMs": 31788
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "it",
+      "text": "Try printing again now.",
+      "startMs": 33300,
+      "endMs": 34638,
+      "words": [
+        {
+          "text": "Try",
+          "startMs": 33300,
+          "endMs": 33538
+        },
+        {
+          "text": "printing",
+          "startMs": 33550,
+          "endMs": 33925
+        },
+        {
+          "text": "again",
+          "startMs": 33938,
+          "endMs": 34238
+        },
+        {
+          "text": "now.",
+          "startMs": 34250,
+          "endMs": 34638
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "worker",
+      "text": "It's working! That was quick. Thank you so much.",
+      "key": true,
+      "startMs": 36150,
+      "endMs": 40750,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 36150,
+          "endMs": 36363
+        },
+        {
+          "text": "working!",
+          "startMs": 36375,
+          "endMs": 36963
+        },
+        {
+          "text": "That",
+          "startMs": 37825,
+          "endMs": 38063
+        },
+        {
+          "text": "was",
+          "startMs": 38075,
+          "endMs": 38238
+        },
+        {
+          "text": "quick.",
+          "startMs": 38250,
+          "endMs": 38738
+        },
+        {
+          "text": "Thank",
+          "startMs": 39600,
+          "endMs": 39838
+        },
+        {
+          "text": "you",
+          "startMs": 39850,
+          "endMs": 39950
+        },
+        {
+          "text": "so",
+          "startMs": 39963,
+          "endMs": 40188
+        },
+        {
+          "text": "much.",
+          "startMs": 40200,
+          "endMs": 40750
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "it",
+      "text": "No problem. If it happens again, open this back door first.",
+      "startMs": 42263,
+      "endMs": 46725,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 42263,
+          "endMs": 42525
+        },
+        {
+          "text": "problem.",
+          "startMs": 42538,
+          "endMs": 43138
+        },
+        {
+          "text": "If",
+          "startMs": 44000,
+          "endMs": 44163
+        },
+        {
+          "text": "it",
+          "startMs": 44175,
+          "endMs": 44238
+        },
+        {
+          "text": "happens",
+          "startMs": 44250,
+          "endMs": 44625
+        },
+        {
+          "text": "again,",
+          "startMs": 44638,
+          "endMs": 45075
+        },
+        {
+          "text": "open",
+          "startMs": 45275,
+          "endMs": 45513
+        },
+        {
+          "text": "this",
+          "startMs": 45525,
+          "endMs": 45675
+        },
+        {
+          "text": "back",
+          "startMs": 45688,
+          "endMs": 45950
+        },
+        {
+          "text": "door",
+          "startMs": 45963,
+          "endMs": 46200
+        },
+        {
+          "text": "first.",
+          "startMs": 46213,
+          "endMs": 46725
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "worker",
+      "text": "Got it. I'll remember that next time.",
+      "key": true,
+      "startMs": 48250,
+      "endMs": 51163,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 48250,
+          "endMs": 48513
+        },
+        {
+          "text": "it.",
+          "startMs": 48525,
+          "endMs": 48813
+        },
+        {
+          "text": "I'll",
+          "startMs": 49675,
+          "endMs": 49838
+        },
+        {
+          "text": "remember",
+          "startMs": 49850,
+          "endMs": 50225
+        },
+        {
+          "text": "that",
+          "startMs": 50238,
+          "endMs": 50425
+        },
+        {
+          "text": "next",
+          "startMs": 50438,
+          "endMs": 50725
+        },
+        {
+          "text": "time.",
+          "startMs": 50738,
+          "endMs": 51163
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "it",
+      "text": "Great. Have a good rest of your day!",
+      "startMs": 52675,
+      "endMs": 55325,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 52675,
+          "endMs": 53088
+        },
+        {
+          "text": "Have",
+          "startMs": 53938,
+          "endMs": 54138
+        },
+        {
+          "text": "a",
+          "startMs": 54150,
+          "endMs": 54225
+        },
+        {
+          "text": "good",
+          "startMs": 54238,
+          "endMs": 54413
+        },
+        {
+          "text": "rest",
+          "startMs": 54425,
+          "endMs": 54675
+        },
+        {
+          "text": "of",
+          "startMs": 54688,
+          "endMs": 54725
+        },
+        {
+          "text": "your",
+          "startMs": 54738,
+          "endMs": 54913
+        },
+        {
+          "text": "day!",
+          "startMs": 54925,
+          "endMs": 55325
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a simple tech problem",
+    "Describe what you already tried",
+    "Thank someone for help"
+  ],
+  "preListening": [
+    "What tech problems do you have at work or school?",
+    "How do you explain a problem to someone who can fix it?"
+  ],
+  "opinions": [
+    "Printers cause more problems than any other machine.",
+    "It's better to ask for help than to waste time.",
+    "Everyone should learn basic computer fixes."
+  ],
+  "vocabulary": [
+    {
+      "term": "IT",
+      "meaning": "The team that fixes computers at a company.",
+      "example": "Davis from IT"
+    },
+    {
+      "term": "ticket",
+      "meaning": "A request for help, often online.",
+      "example": "You sent a ticket?"
+    },
+    {
+      "term": "error message",
+      "meaning": "A message that says something is wrong.",
+      "example": "Is there an error message?"
+    },
+    {
+      "term": "paper jam",
+      "meaning": "When paper gets stuck in a printer.",
+      "example": "it says paper jam"
+    },
+    {
+      "term": "stuck",
+      "meaning": "Not able to move.",
+      "example": "there's no paper stuck"
+    },
+    {
+      "term": "take a look",
+      "meaning": "Look at something carefully.",
+      "example": "Let me take a look.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Got it",
+      "meaning": "I understand.",
+      "example": "Got it. I'll remember that.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What's the problem?",
+      "choices": [
+        "The computer won't turn on",
+        "The printer won't print",
+        "No internet",
+        "The phone is broken"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What does the error message say?",
+      "choices": [
+        "Out of ink",
+        "Paper jam",
+        "No connection",
+        "Low battery"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "Where was the paper stuck?",
+      "choices": [
+        "In the front",
+        "In the back",
+        "In the tray",
+        "There was none"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q4",
+      "question": "You want to explain what you already tried. What can you say?",
+      "choices": [
+        "I already checked, and there's no paper stuck.",
+        "It's broken.",
+        "Fix it."
+      ],
+      "answer": 0,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Say what you tried",
+      "body": "Telling IT what you already did (\"I already checked…\") saves time and helps them find the real problem faster.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Explain a tech problem in two sentences: what's wrong and what you tried.",
+    "Practice \"It won't…\" for three machines: the printer won't print, the phone won't charge…"
+  ],
+  "retell": {
+    "prompt": "Tell a coworker how IT fixed the printer.",
+    "keyPoints": [
+      "the printer wouldn't print",
+      "it said paper jam",
+      "a small piece of paper in the back",
+      "open the back door next time"
+    ]
+  },
+  "investigation": [
+    "Learn five computer words: screen, keyboard, mouse, charger, Wi-Fi.",
+    "Write how to describe one tech problem you've had."
+  ],
+  "related": [
+    "lunch-with-coworkers",
+    "calling-in-sick"
+  ],
+  "nextChallenge": "scheduling-a-meeting",
+  "durationMs": 56150
+}

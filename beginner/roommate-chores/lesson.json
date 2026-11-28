@@ -1,0 +1,806 @@
+{
+  "id": "roommate-chores",
+  "title": "Sharing Chores",
+  "level": "beginner",
+  "topicId": "home-housing",
+  "summary": "Roommates split cleaning, trash and groceries.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "Two roommates at the kitchen table with a notepad."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Roommate"
+    },
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Roommate"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "aria",
+      "text": "Hey, do you have a minute? I think we should make a chore list.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 4163,
+      "words": [
+        {
+          "text": "Hey,",
+          "startMs": 50,
+          "endMs": 438
+        },
+        {
+          "text": "do",
+          "startMs": 638,
+          "endMs": 725
+        },
+        {
+          "text": "you",
+          "startMs": 738,
+          "endMs": 825
+        },
+        {
+          "text": "have",
+          "startMs": 838,
+          "endMs": 1013
+        },
+        {
+          "text": "a",
+          "startMs": 1025,
+          "endMs": 1075
+        },
+        {
+          "text": "minute?",
+          "startMs": 1088,
+          "endMs": 1550
+        },
+        {
+          "text": "I",
+          "startMs": 2413,
+          "endMs": 2563
+        },
+        {
+          "text": "think",
+          "startMs": 2575,
+          "endMs": 2850
+        },
+        {
+          "text": "we",
+          "startMs": 2863,
+          "endMs": 2963
+        },
+        {
+          "text": "should",
+          "startMs": 2975,
+          "endMs": 3150
+        },
+        {
+          "text": "make",
+          "startMs": 3163,
+          "endMs": 3338
+        },
+        {
+          "text": "a",
+          "startMs": 3350,
+          "endMs": 3413
+        },
+        {
+          "text": "chore",
+          "startMs": 3425,
+          "endMs": 3675
+        },
+        {
+          "text": "list.",
+          "startMs": 3688,
+          "endMs": 4163
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "jenny",
+      "text": "Good idea. Things have been a little messy lately.",
+      "startMs": 5675,
+      "endMs": 9063,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 5675,
+          "endMs": 5850
+        },
+        {
+          "text": "idea.",
+          "startMs": 5863,
+          "endMs": 6413
+        },
+        {
+          "text": "Things",
+          "startMs": 7275,
+          "endMs": 7563
+        },
+        {
+          "text": "have",
+          "startMs": 7575,
+          "endMs": 7675
+        },
+        {
+          "text": "been",
+          "startMs": 7688,
+          "endMs": 7825
+        },
+        {
+          "text": "a",
+          "startMs": 7838,
+          "endMs": 7888
+        },
+        {
+          "text": "little",
+          "startMs": 7900,
+          "endMs": 8125
+        },
+        {
+          "text": "messy",
+          "startMs": 8138,
+          "endMs": 8488
+        },
+        {
+          "text": "lately.",
+          "startMs": 8500,
+          "endMs": 9063
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "aria",
+      "text": "How about I clean the bathroom, and you clean the kitchen?",
+      "key": true,
+      "startMs": 10575,
+      "endMs": 13313,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 10575,
+          "endMs": 10838
+        },
+        {
+          "text": "about",
+          "startMs": 10850,
+          "endMs": 11100
+        },
+        {
+          "text": "I",
+          "startMs": 11113,
+          "endMs": 11188
+        },
+        {
+          "text": "clean",
+          "startMs": 11200,
+          "endMs": 11475
+        },
+        {
+          "text": "the",
+          "startMs": 11488,
+          "endMs": 11563
+        },
+        {
+          "text": "bathroom,",
+          "startMs": 11575,
+          "endMs": 12050
+        },
+        {
+          "text": "and",
+          "startMs": 12213,
+          "endMs": 12313
+        },
+        {
+          "text": "you",
+          "startMs": 12325,
+          "endMs": 12450
+        },
+        {
+          "text": "clean",
+          "startMs": 12463,
+          "endMs": 12725
+        },
+        {
+          "text": "the",
+          "startMs": 12738,
+          "endMs": 12813
+        },
+        {
+          "text": "kitchen?",
+          "startMs": 12825,
+          "endMs": 13313
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "jenny",
+      "text": "Sounds fair. What about the trash?",
+      "startMs": 14825,
+      "endMs": 17650,
+      "words": [
+        {
+          "text": "Sounds",
+          "startMs": 14825,
+          "endMs": 15225
+        },
+        {
+          "text": "fair.",
+          "startMs": 15238,
+          "endMs": 15700
+        },
+        {
+          "text": "What",
+          "startMs": 16563,
+          "endMs": 16738
+        },
+        {
+          "text": "about",
+          "startMs": 16750,
+          "endMs": 16988
+        },
+        {
+          "text": "the",
+          "startMs": 17000,
+          "endMs": 17075
+        },
+        {
+          "text": "trash?",
+          "startMs": 17088,
+          "endMs": 17650
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "aria",
+      "text": "Let's take turns. I'll do it this week, and you do it next week.",
+      "key": true,
+      "startMs": 19163,
+      "endMs": 23675,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 19163,
+          "endMs": 19525
+        },
+        {
+          "text": "take",
+          "startMs": 19538,
+          "endMs": 19788
+        },
+        {
+          "text": "turns.",
+          "startMs": 19800,
+          "endMs": 20388
+        },
+        {
+          "text": "I'll",
+          "startMs": 21250,
+          "endMs": 21450
+        },
+        {
+          "text": "do",
+          "startMs": 21463,
+          "endMs": 21625
+        },
+        {
+          "text": "it",
+          "startMs": 21638,
+          "endMs": 21750
+        },
+        {
+          "text": "this",
+          "startMs": 21763,
+          "endMs": 21925
+        },
+        {
+          "text": "week,",
+          "startMs": 21938,
+          "endMs": 22263
+        },
+        {
+          "text": "and",
+          "startMs": 22425,
+          "endMs": 22525
+        },
+        {
+          "text": "you",
+          "startMs": 22538,
+          "endMs": 22650
+        },
+        {
+          "text": "do",
+          "startMs": 22663,
+          "endMs": 22825
+        },
+        {
+          "text": "it",
+          "startMs": 22838,
+          "endMs": 22950
+        },
+        {
+          "text": "next",
+          "startMs": 22963,
+          "endMs": 23275
+        },
+        {
+          "text": "week.",
+          "startMs": 23288,
+          "endMs": 23675
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "jenny",
+      "text": "Okay. And groceries? Should we share them?",
+      "startMs": 25200,
+      "endMs": 29375,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 25200,
+          "endMs": 25750
+        },
+        {
+          "text": "And",
+          "startMs": 26613,
+          "endMs": 26788
+        },
+        {
+          "text": "groceries?",
+          "startMs": 26800,
+          "endMs": 27575
+        },
+        {
+          "text": "Should",
+          "startMs": 28438,
+          "endMs": 28663
+        },
+        {
+          "text": "we",
+          "startMs": 28675,
+          "endMs": 28788
+        },
+        {
+          "text": "share",
+          "startMs": 28800,
+          "endMs": 29063
+        },
+        {
+          "text": "them?",
+          "startMs": 29075,
+          "endMs": 29375
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "aria",
+      "text": "Let's share basics like milk, eggs and bread. We can split the cost.",
+      "startMs": 30888,
+      "endMs": 35800,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 30888,
+          "endMs": 31213
+        },
+        {
+          "text": "share",
+          "startMs": 31225,
+          "endMs": 31513
+        },
+        {
+          "text": "basics",
+          "startMs": 31525,
+          "endMs": 31975
+        },
+        {
+          "text": "like",
+          "startMs": 31988,
+          "endMs": 32213
+        },
+        {
+          "text": "milk,",
+          "startMs": 32225,
+          "endMs": 32563
+        },
+        {
+          "text": "eggs",
+          "startMs": 32738,
+          "endMs": 33025
+        },
+        {
+          "text": "and",
+          "startMs": 33038,
+          "endMs": 33150
+        },
+        {
+          "text": "bread.",
+          "startMs": 33163,
+          "endMs": 33600
+        },
+        {
+          "text": "We",
+          "startMs": 34475,
+          "endMs": 34650
+        },
+        {
+          "text": "can",
+          "startMs": 34663,
+          "endMs": 34838
+        },
+        {
+          "text": "split",
+          "startMs": 34850,
+          "endMs": 35138
+        },
+        {
+          "text": "the",
+          "startMs": 35150,
+          "endMs": 35238
+        },
+        {
+          "text": "cost.",
+          "startMs": 35250,
+          "endMs": 35800
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "jenny",
+      "text": "Perfect. I'll go shopping on Saturday.",
+      "key": true,
+      "startMs": 37313,
+      "endMs": 40388,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 37313,
+          "endMs": 37975
+        },
+        {
+          "text": "I'll",
+          "startMs": 38838,
+          "endMs": 39013
+        },
+        {
+          "text": "go",
+          "startMs": 39025,
+          "endMs": 39163
+        },
+        {
+          "text": "shopping",
+          "startMs": 39175,
+          "endMs": 39600
+        },
+        {
+          "text": "on",
+          "startMs": 39613,
+          "endMs": 39750
+        },
+        {
+          "text": "Saturday.",
+          "startMs": 39763,
+          "endMs": 40388
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "aria",
+      "text": "Great. I'll put the list on the fridge so we don't forget.",
+      "startMs": 41900,
+      "endMs": 45838,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 41900,
+          "endMs": 42488
+        },
+        {
+          "text": "I'll",
+          "startMs": 43338,
+          "endMs": 43525
+        },
+        {
+          "text": "put",
+          "startMs": 43538,
+          "endMs": 43738
+        },
+        {
+          "text": "the",
+          "startMs": 43750,
+          "endMs": 43850
+        },
+        {
+          "text": "list",
+          "startMs": 43863,
+          "endMs": 44150
+        },
+        {
+          "text": "on",
+          "startMs": 44163,
+          "endMs": 44263
+        },
+        {
+          "text": "the",
+          "startMs": 44275,
+          "endMs": 44350
+        },
+        {
+          "text": "fridge",
+          "startMs": 44363,
+          "endMs": 44763
+        },
+        {
+          "text": "so",
+          "startMs": 44775,
+          "endMs": 44938
+        },
+        {
+          "text": "we",
+          "startMs": 44950,
+          "endMs": 45038
+        },
+        {
+          "text": "don't",
+          "startMs": 45050,
+          "endMs": 45275
+        },
+        {
+          "text": "forget.",
+          "startMs": 45288,
+          "endMs": 45838
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "jenny",
+      "text": "Thanks. This is going to make things so much easier.",
+      "key": true,
+      "startMs": 47350,
+      "endMs": 50950,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 47350,
+          "endMs": 47950
+        },
+        {
+          "text": "This",
+          "startMs": 48813,
+          "endMs": 49050
+        },
+        {
+          "text": "is",
+          "startMs": 49063,
+          "endMs": 49175
+        },
+        {
+          "text": "going",
+          "startMs": 49188,
+          "endMs": 49388
+        },
+        {
+          "text": "to",
+          "startMs": 49400,
+          "endMs": 49488
+        },
+        {
+          "text": "make",
+          "startMs": 49500,
+          "endMs": 49700
+        },
+        {
+          "text": "things",
+          "startMs": 49713,
+          "endMs": 49975
+        },
+        {
+          "text": "so",
+          "startMs": 49988,
+          "endMs": 50138
+        },
+        {
+          "text": "much",
+          "startMs": 50150,
+          "endMs": 50375
+        },
+        {
+          "text": "easier.",
+          "startMs": 50388,
+          "endMs": 50950
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "aria",
+      "text": "Agreed. Teamwork makes the dream work!",
+      "direction": "laughing",
+      "startMs": 52463,
+      "endMs": 55775,
+      "words": [
+        {
+          "text": "Agreed.",
+          "startMs": 52463,
+          "endMs": 53213
+        },
+        {
+          "text": "Teamwork",
+          "startMs": 54063,
+          "endMs": 54613
+        },
+        {
+          "text": "makes",
+          "startMs": 54625,
+          "endMs": 54925
+        },
+        {
+          "text": "the",
+          "startMs": 54938,
+          "endMs": 55050
+        },
+        {
+          "text": "dream",
+          "startMs": 55063,
+          "endMs": 55350
+        },
+        {
+          "text": "work!",
+          "startMs": 55363,
+          "endMs": 55775
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Suggest a plan",
+    "Divide tasks fairly",
+    "Agree and say thanks"
+  ],
+  "preListening": [
+    "What chores do you do at home?",
+    "Which chore do you like least?"
+  ],
+  "opinions": [
+    "A chore list stops arguments.",
+    "Roommates should share groceries.",
+    "Taking turns is the fairest way to split chores."
+  ],
+  "vocabulary": [
+    {
+      "term": "chores",
+      "meaning": "Small jobs around the house.",
+      "example": "a chore list"
+    },
+    {
+      "term": "messy",
+      "meaning": "Dirty and not organized.",
+      "example": "a little messy lately"
+    },
+    {
+      "term": "trash",
+      "meaning": "Things you throw away.",
+      "example": "What about the trash?"
+    },
+    {
+      "term": "basics",
+      "meaning": "Simple things everyone needs.",
+      "example": "basics like milk, eggs and bread"
+    },
+    {
+      "term": "split the cost",
+      "meaning": "Each person pays part.",
+      "example": "We can split the cost."
+    },
+    {
+      "term": "take turns",
+      "meaning": "Do something one after another.",
+      "example": "Let's take turns.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Teamwork makes the dream work",
+      "meaning": "Working together makes things succeed.",
+      "example": "Teamwork makes the dream work!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What will Aria clean?",
+      "choices": [
+        "The kitchen",
+        "The bathroom",
+        "The living room",
+        "Her car"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "How will they handle the trash?",
+      "choices": [
+        "Aria always",
+        "Take turns each week",
+        "Jenny always",
+        "A cleaner"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "When will Jenny go shopping?",
+      "choices": [
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Today"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "You want to suggest who does what. How can you start?",
+      "choices": [
+        "How about I…, and you…?",
+        "You do everything.",
+        "I'm busy."
+      ],
+      "answer": 0,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"How about…?\"",
+      "body": "\"How about I clean the bathroom?\" is a friendly way to suggest a plan. It sounds open, not bossy.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Make a chore list for your home in English.",
+    "Suggest a plan with \"How about I…, and you…?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you and your roommate split the chores.",
+    "keyPoints": [
+      "Aria cleans the bathroom",
+      "Jenny cleans the kitchen",
+      "take turns with the trash",
+      "share basic groceries"
+    ]
+  },
+  "investigation": [
+    "Learn five cleaning words: sweep, mop, vacuum, wipe, dust.",
+    "Find a free chore chart template online."
+  ],
+  "related": [
+    "morning-routine",
+    "apartment-viewing"
+  ],
+  "nextChallenge": "noisy-neighbor",
+  "durationMs": 56588
+}

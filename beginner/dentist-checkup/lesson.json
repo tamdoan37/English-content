@@ -1,0 +1,799 @@
+{
+  "id": "dentist-checkup",
+  "title": "At the Dentist",
+  "level": "beginner",
+  "topicId": "healthcare",
+  "summary": "A cleaning, simple instructions and booking the next visit.",
+  "sceneKey": "clinic_desk",
+  "scene": {
+    "description": "A bright dentist's office."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "dentist",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Dentist"
+    },
+    {
+      "id": "patient",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Patient"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "dentist",
+      "text": "Hi, Jenny. Today is just a cleaning and a checkup. How are your teeth feeling?",
+      "startMs": 50,
+      "endMs": 6125,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 438
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 763,
+          "endMs": 1188
+        },
+        {
+          "text": "Today",
+          "startMs": 2050,
+          "endMs": 2375
+        },
+        {
+          "text": "is",
+          "startMs": 2388,
+          "endMs": 2525
+        },
+        {
+          "text": "just",
+          "startMs": 2538,
+          "endMs": 2750
+        },
+        {
+          "text": "a",
+          "startMs": 2763,
+          "endMs": 2825
+        },
+        {
+          "text": "cleaning",
+          "startMs": 2838,
+          "endMs": 3263
+        },
+        {
+          "text": "and",
+          "startMs": 3275,
+          "endMs": 3438
+        },
+        {
+          "text": "a",
+          "startMs": 3450,
+          "endMs": 3513
+        },
+        {
+          "text": "checkup.",
+          "startMs": 3525,
+          "endMs": 4000
+        },
+        {
+          "text": "How",
+          "startMs": 4863,
+          "endMs": 5088
+        },
+        {
+          "text": "are",
+          "startMs": 5100,
+          "endMs": 5200
+        },
+        {
+          "text": "your",
+          "startMs": 5213,
+          "endMs": 5375
+        },
+        {
+          "text": "teeth",
+          "startMs": 5388,
+          "endMs": 5663
+        },
+        {
+          "text": "feeling?",
+          "startMs": 5675,
+          "endMs": 6125
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "patient",
+      "text": "Pretty good. But one tooth hurts a little when I drink something cold.",
+      "key": true,
+      "startMs": 7650,
+      "endMs": 11900,
+      "words": [
+        {
+          "text": "Pretty",
+          "startMs": 7650,
+          "endMs": 7938
+        },
+        {
+          "text": "good.",
+          "startMs": 7950,
+          "endMs": 8375
+        },
+        {
+          "text": "But",
+          "startMs": 9238,
+          "endMs": 9400
+        },
+        {
+          "text": "one",
+          "startMs": 9413,
+          "endMs": 9638
+        },
+        {
+          "text": "tooth",
+          "startMs": 9650,
+          "endMs": 9888
+        },
+        {
+          "text": "hurts",
+          "startMs": 9900,
+          "endMs": 10150
+        },
+        {
+          "text": "a",
+          "startMs": 10163,
+          "endMs": 10225
+        },
+        {
+          "text": "little",
+          "startMs": 10238,
+          "endMs": 10538
+        },
+        {
+          "text": "when",
+          "startMs": 10550,
+          "endMs": 10675
+        },
+        {
+          "text": "I",
+          "startMs": 10688,
+          "endMs": 10763
+        },
+        {
+          "text": "drink",
+          "startMs": 10775,
+          "endMs": 11050
+        },
+        {
+          "text": "something",
+          "startMs": 11063,
+          "endMs": 11413
+        },
+        {
+          "text": "cold.",
+          "startMs": 11425,
+          "endMs": 11900
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "dentist",
+      "text": "Okay, I'll take a look. Please open wide.",
+      "startMs": 13413,
+      "endMs": 16963,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 13413,
+          "endMs": 13888
+        },
+        {
+          "text": "I'll",
+          "startMs": 14113,
+          "endMs": 14338
+        },
+        {
+          "text": "take",
+          "startMs": 14350,
+          "endMs": 14525
+        },
+        {
+          "text": "a",
+          "startMs": 14538,
+          "endMs": 14613
+        },
+        {
+          "text": "look.",
+          "startMs": 14625,
+          "endMs": 14988
+        },
+        {
+          "text": "Please",
+          "startMs": 15863,
+          "endMs": 16200
+        },
+        {
+          "text": "open",
+          "startMs": 16213,
+          "endMs": 16500
+        },
+        {
+          "text": "wide.",
+          "startMs": 16513,
+          "endMs": 16963
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "dentist",
+      "text": "Hmm. It's not a cavity. Your teeth are just a little sensitive.",
+      "startMs": 18475,
+      "endMs": 23475,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 18475,
+          "endMs": 18888
+        },
+        {
+          "text": "It's",
+          "startMs": 19738,
+          "endMs": 19963
+        },
+        {
+          "text": "not",
+          "startMs": 19975,
+          "endMs": 20175
+        },
+        {
+          "text": "a",
+          "startMs": 20188,
+          "endMs": 20238
+        },
+        {
+          "text": "cavity.",
+          "startMs": 20250,
+          "endMs": 20813
+        },
+        {
+          "text": "Your",
+          "startMs": 21675,
+          "endMs": 21913
+        },
+        {
+          "text": "teeth",
+          "startMs": 21925,
+          "endMs": 22238
+        },
+        {
+          "text": "are",
+          "startMs": 22250,
+          "endMs": 22338
+        },
+        {
+          "text": "just",
+          "startMs": 22350,
+          "endMs": 22563
+        },
+        {
+          "text": "a",
+          "startMs": 22575,
+          "endMs": 22625
+        },
+        {
+          "text": "little",
+          "startMs": 22638,
+          "endMs": 22863
+        },
+        {
+          "text": "sensitive.",
+          "startMs": 22875,
+          "endMs": 23475
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "patient",
+      "text": "That's a relief. What should I do?",
+      "key": true,
+      "startMs": 25000,
+      "endMs": 27750,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 25000,
+          "endMs": 25288
+        },
+        {
+          "text": "a",
+          "startMs": 25300,
+          "endMs": 25350
+        },
+        {
+          "text": "relief.",
+          "startMs": 25363,
+          "endMs": 25975
+        },
+        {
+          "text": "What",
+          "startMs": 26838,
+          "endMs": 27038
+        },
+        {
+          "text": "should",
+          "startMs": 27050,
+          "endMs": 27200
+        },
+        {
+          "text": "I",
+          "startMs": 27213,
+          "endMs": 27300
+        },
+        {
+          "text": "do?",
+          "startMs": 27313,
+          "endMs": 27750
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "dentist",
+      "text": "Try a toothpaste for sensitive teeth. And don't brush too hard.",
+      "startMs": 29263,
+      "endMs": 33350,
+      "words": [
+        {
+          "text": "Try",
+          "startMs": 29263,
+          "endMs": 29525
+        },
+        {
+          "text": "a",
+          "startMs": 29538,
+          "endMs": 29600
+        },
+        {
+          "text": "toothpaste",
+          "startMs": 29613,
+          "endMs": 30125
+        },
+        {
+          "text": "for",
+          "startMs": 30138,
+          "endMs": 30250
+        },
+        {
+          "text": "sensitive",
+          "startMs": 30263,
+          "endMs": 30725
+        },
+        {
+          "text": "teeth.",
+          "startMs": 30738,
+          "endMs": 31125
+        },
+        {
+          "text": "And",
+          "startMs": 31988,
+          "endMs": 32150
+        },
+        {
+          "text": "don't",
+          "startMs": 32163,
+          "endMs": 32400
+        },
+        {
+          "text": "brush",
+          "startMs": 32413,
+          "endMs": 32663
+        },
+        {
+          "text": "too",
+          "startMs": 32675,
+          "endMs": 32850
+        },
+        {
+          "text": "hard.",
+          "startMs": 32863,
+          "endMs": 33350
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "patient",
+      "text": "Okay. Should I floss every day?",
+      "key": true,
+      "startMs": 34863,
+      "endMs": 37513,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 34863,
+          "endMs": 35413
+        },
+        {
+          "text": "Should",
+          "startMs": 36275,
+          "endMs": 36488
+        },
+        {
+          "text": "I",
+          "startMs": 36500,
+          "endMs": 36575
+        },
+        {
+          "text": "floss",
+          "startMs": 36588,
+          "endMs": 36900
+        },
+        {
+          "text": "every",
+          "startMs": 36913,
+          "endMs": 37125
+        },
+        {
+          "text": "day?",
+          "startMs": 37138,
+          "endMs": 37513
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "dentist",
+      "text": "Yes, once a day is great. Your teeth look healthy overall. Keep it up!",
+      "startMs": 39025,
+      "endMs": 44825,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 39025,
+          "endMs": 39500
+        },
+        {
+          "text": "once",
+          "startMs": 39675,
+          "endMs": 39925
+        },
+        {
+          "text": "a",
+          "startMs": 39938,
+          "endMs": 40013
+        },
+        {
+          "text": "day",
+          "startMs": 40025,
+          "endMs": 40188
+        },
+        {
+          "text": "is",
+          "startMs": 40200,
+          "endMs": 40338
+        },
+        {
+          "text": "great.",
+          "startMs": 40350,
+          "endMs": 40700
+        },
+        {
+          "text": "Your",
+          "startMs": 41563,
+          "endMs": 41800
+        },
+        {
+          "text": "teeth",
+          "startMs": 41813,
+          "endMs": 42113
+        },
+        {
+          "text": "look",
+          "startMs": 42125,
+          "endMs": 42325
+        },
+        {
+          "text": "healthy",
+          "startMs": 42338,
+          "endMs": 42675
+        },
+        {
+          "text": "overall.",
+          "startMs": 42688,
+          "endMs": 43375
+        },
+        {
+          "text": "Keep",
+          "startMs": 44238,
+          "endMs": 44450
+        },
+        {
+          "text": "it",
+          "startMs": 44463,
+          "endMs": 44563
+        },
+        {
+          "text": "up!",
+          "startMs": 44575,
+          "endMs": 44825
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "patient",
+      "text": "Thank you. When should I come back?",
+      "startMs": 46338,
+      "endMs": 48975,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 46338,
+          "endMs": 46625
+        },
+        {
+          "text": "you.",
+          "startMs": 46638,
+          "endMs": 46975
+        },
+        {
+          "text": "When",
+          "startMs": 47838,
+          "endMs": 48025
+        },
+        {
+          "text": "should",
+          "startMs": 48038,
+          "endMs": 48188
+        },
+        {
+          "text": "I",
+          "startMs": 48200,
+          "endMs": 48275
+        },
+        {
+          "text": "come",
+          "startMs": 48288,
+          "endMs": 48500
+        },
+        {
+          "text": "back?",
+          "startMs": 48513,
+          "endMs": 48975
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "dentist",
+      "text": "In six months. You can book it at the front desk.",
+      "key": true,
+      "startMs": 50488,
+      "endMs": 53988,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 50488,
+          "endMs": 50700
+        },
+        {
+          "text": "six",
+          "startMs": 50713,
+          "endMs": 50988
+        },
+        {
+          "text": "months.",
+          "startMs": 51000,
+          "endMs": 51525
+        },
+        {
+          "text": "You",
+          "startMs": 52400,
+          "endMs": 52588
+        },
+        {
+          "text": "can",
+          "startMs": 52600,
+          "endMs": 52725
+        },
+        {
+          "text": "book",
+          "startMs": 52738,
+          "endMs": 52925
+        },
+        {
+          "text": "it",
+          "startMs": 52938,
+          "endMs": 53025
+        },
+        {
+          "text": "at",
+          "startMs": 53038,
+          "endMs": 53113
+        },
+        {
+          "text": "the",
+          "startMs": 53125,
+          "endMs": 53200
+        },
+        {
+          "text": "front",
+          "startMs": 53213,
+          "endMs": 53488
+        },
+        {
+          "text": "desk.",
+          "startMs": 53500,
+          "endMs": 53988
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "patient",
+      "text": "Great. Thanks, Doctor!",
+      "startMs": 55513,
+      "endMs": 58088,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 55513,
+          "endMs": 56075
+        },
+        {
+          "text": "Thanks,",
+          "startMs": 56938,
+          "endMs": 57413
+        },
+        {
+          "text": "Doctor!",
+          "startMs": 57550,
+          "endMs": 58088
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe a small problem with your teeth",
+    "Follow simple instructions",
+    "Book the next visit"
+  ],
+  "preListening": [
+    "How often do you go to the dentist?",
+    "What do dentists usually tell you?"
+  ],
+  "opinions": [
+    "Going to the dentist every six months is important.",
+    "Flossing every day is hard to remember.",
+    "Most people are a little nervous at the dentist."
+  ],
+  "vocabulary": [
+    {
+      "term": "cleaning",
+      "meaning": "When a dentist cleans your teeth.",
+      "example": "just a cleaning and a checkup"
+    },
+    {
+      "term": "checkup",
+      "meaning": "A regular health check.",
+      "example": "a checkup"
+    },
+    {
+      "term": "cavity",
+      "meaning": "A small hole in a tooth.",
+      "example": "It's not a cavity."
+    },
+    {
+      "term": "sensitive",
+      "meaning": "Easily hurt by cold or pressure.",
+      "example": "a little sensitive"
+    },
+    {
+      "term": "floss",
+      "meaning": "Clean between your teeth with thin string.",
+      "example": "Should I floss every day?"
+    },
+    {
+      "term": "Keep it up",
+      "meaning": "Continue doing well.",
+      "example": "Your teeth look healthy. Keep it up!",
+      "kind": "idiom"
+    },
+    {
+      "term": "That's a relief",
+      "meaning": "I feel better now.",
+      "example": "That's a relief.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is Jenny at the dentist?",
+      "choices": [
+        "A toothache",
+        "A cleaning and a checkup",
+        "A broken tooth",
+        "Braces"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "When does her tooth hurt?",
+      "choices": [
+        "When she eats sugar",
+        "When she drinks something cold",
+        "All the time",
+        "At night"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q3",
+      "question": "When should she come back?",
+      "choices": [
+        "In one month",
+        "In six months",
+        "In one year",
+        "Next week"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A doctor tells you it's nothing serious. What can you say?",
+      "choices": [
+        "That's a relief.",
+        "Keep it up.",
+        "Open wide."
+      ],
+      "answer": 0,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Open wide\"",
+      "body": "Dentists say \"Open wide\" (open your mouth a lot) and \"Bite down\" (close your teeth). Short commands like these are very common.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Describe a small health problem: what hurts and when.",
+    "Ask \"When should I come back?\" at your next appointment."
+  ],
+  "retell": {
+    "prompt": "Tell your family about your dentist visit.",
+    "keyPoints": [
+      "a cleaning and checkup",
+      "a tooth hurts with cold drinks",
+      "not a cavity, just sensitive",
+      "come back in six months"
+    ]
+  },
+  "investigation": [
+    "Learn five dentist words: toothbrush, toothpaste, gums, X-ray, braces.",
+    "Find out how much a dental cleaning costs where you live."
+  ],
+  "related": [
+    "cold-medicine",
+    "clinic-check-in"
+  ],
+  "nextChallenge": "urgent-care",
+  "durationMs": 58900
+}

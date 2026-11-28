@@ -1,0 +1,754 @@
+{
+  "id": "morning-routine",
+  "title": "Roommates' Morning Routine",
+  "level": "beginner",
+  "topicId": "daily-life",
+  "summary": "Sharing the bathroom, breakfast, and who leaves when.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A small apartment kitchen at seven in the morning."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Roommate"
+    },
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Roommate"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "aria",
+      "text": "Good morning! Did you sleep well?",
+      "startMs": 50,
+      "endMs": 2663,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 50,
+          "endMs": 250
+        },
+        {
+          "text": "morning!",
+          "startMs": 263,
+          "endMs": 750
+        },
+        {
+          "text": "Did",
+          "startMs": 1613,
+          "endMs": 1825
+        },
+        {
+          "text": "you",
+          "startMs": 1838,
+          "endMs": 1963
+        },
+        {
+          "text": "sleep",
+          "startMs": 1975,
+          "endMs": 2300
+        },
+        {
+          "text": "well?",
+          "startMs": 2313,
+          "endMs": 2663
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "davis",
+      "text": "Not really. I stayed up too late. Is the bathroom free?",
+      "key": true,
+      "startMs": 4175,
+      "endMs": 9000,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 4175,
+          "endMs": 4500
+        },
+        {
+          "text": "really.",
+          "startMs": 4513,
+          "endMs": 4938
+        },
+        {
+          "text": "I",
+          "startMs": 5813,
+          "endMs": 5950
+        },
+        {
+          "text": "stayed",
+          "startMs": 5963,
+          "endMs": 6225
+        },
+        {
+          "text": "up",
+          "startMs": 6238,
+          "endMs": 6363
+        },
+        {
+          "text": "too",
+          "startMs": 6375,
+          "endMs": 6550
+        },
+        {
+          "text": "late.",
+          "startMs": 6563,
+          "endMs": 6888
+        },
+        {
+          "text": "Is",
+          "startMs": 7750,
+          "endMs": 7950
+        },
+        {
+          "text": "the",
+          "startMs": 7963,
+          "endMs": 8050
+        },
+        {
+          "text": "bathroom",
+          "startMs": 8063,
+          "endMs": 8513
+        },
+        {
+          "text": "free?",
+          "startMs": 8525,
+          "endMs": 9000
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "aria",
+      "text": "Yes, I just finished. What time do you leave today?",
+      "startMs": 10525,
+      "endMs": 14400,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 10525,
+          "endMs": 11000
+        },
+        {
+          "text": "I",
+          "startMs": 11150,
+          "endMs": 11250
+        },
+        {
+          "text": "just",
+          "startMs": 11263,
+          "endMs": 11563
+        },
+        {
+          "text": "finished.",
+          "startMs": 11575,
+          "endMs": 12125
+        },
+        {
+          "text": "What",
+          "startMs": 12988,
+          "endMs": 13238
+        },
+        {
+          "text": "time",
+          "startMs": 13250,
+          "endMs": 13513
+        },
+        {
+          "text": "do",
+          "startMs": 13525,
+          "endMs": 13588
+        },
+        {
+          "text": "you",
+          "startMs": 13600,
+          "endMs": 13688
+        },
+        {
+          "text": "leave",
+          "startMs": 13700,
+          "endMs": 13913
+        },
+        {
+          "text": "today?",
+          "startMs": 13925,
+          "endMs": 14400
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "davis",
+      "text": "At eight. I have an early meeting. What about you?",
+      "key": true,
+      "startMs": 15925,
+      "endMs": 20088,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 15925,
+          "endMs": 16113
+        },
+        {
+          "text": "eight.",
+          "startMs": 16125,
+          "endMs": 16388
+        },
+        {
+          "text": "I",
+          "startMs": 17250,
+          "endMs": 17413
+        },
+        {
+          "text": "have",
+          "startMs": 17425,
+          "endMs": 17575
+        },
+        {
+          "text": "an",
+          "startMs": 17588,
+          "endMs": 17688
+        },
+        {
+          "text": "early",
+          "startMs": 17700,
+          "endMs": 17938
+        },
+        {
+          "text": "meeting.",
+          "startMs": 17950,
+          "endMs": 18400
+        },
+        {
+          "text": "What",
+          "startMs": 19263,
+          "endMs": 19438
+        },
+        {
+          "text": "about",
+          "startMs": 19450,
+          "endMs": 19750
+        },
+        {
+          "text": "you?",
+          "startMs": 19763,
+          "endMs": 20088
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "aria",
+      "text": "I leave at eight thirty. Do you want some coffee? I just made a pot.",
+      "startMs": 21613,
+      "endMs": 27050,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 21613,
+          "endMs": 21763
+        },
+        {
+          "text": "leave",
+          "startMs": 21775,
+          "endMs": 22025
+        },
+        {
+          "text": "at",
+          "startMs": 22038,
+          "endMs": 22163
+        },
+        {
+          "text": "eight",
+          "startMs": 22175,
+          "endMs": 22363
+        },
+        {
+          "text": "thirty.",
+          "startMs": 22375,
+          "endMs": 22825
+        },
+        {
+          "text": "Do",
+          "startMs": 23700,
+          "endMs": 23850
+        },
+        {
+          "text": "you",
+          "startMs": 23863,
+          "endMs": 23963
+        },
+        {
+          "text": "want",
+          "startMs": 23975,
+          "endMs": 24200
+        },
+        {
+          "text": "some",
+          "startMs": 24213,
+          "endMs": 24400
+        },
+        {
+          "text": "coffee?",
+          "startMs": 24413,
+          "endMs": 24900
+        },
+        {
+          "text": "I",
+          "startMs": 25763,
+          "endMs": 25925
+        },
+        {
+          "text": "just",
+          "startMs": 25938,
+          "endMs": 26263
+        },
+        {
+          "text": "made",
+          "startMs": 26275,
+          "endMs": 26475
+        },
+        {
+          "text": "a",
+          "startMs": 26488,
+          "endMs": 26550
+        },
+        {
+          "text": "pot.",
+          "startMs": 26563,
+          "endMs": 27050
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "davis",
+      "text": "Yes, please! You're a lifesaver.",
+      "key": true,
+      "startMs": 28563,
+      "endMs": 31750,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 28563,
+          "endMs": 29063
+        },
+        {
+          "text": "please!",
+          "startMs": 29275,
+          "endMs": 29850
+        },
+        {
+          "text": "You're",
+          "startMs": 30725,
+          "endMs": 30988
+        },
+        {
+          "text": "a",
+          "startMs": 31000,
+          "endMs": 31063
+        },
+        {
+          "text": "lifesaver.",
+          "startMs": 31075,
+          "endMs": 31750
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "aria",
+      "text": "There's also toast and eggs if you're hungry.",
+      "startMs": 33263,
+      "endMs": 35550,
+      "words": [
+        {
+          "text": "There's",
+          "startMs": 33263,
+          "endMs": 33538
+        },
+        {
+          "text": "also",
+          "startMs": 33550,
+          "endMs": 33888
+        },
+        {
+          "text": "toast",
+          "startMs": 33900,
+          "endMs": 34313
+        },
+        {
+          "text": "and",
+          "startMs": 34325,
+          "endMs": 34450
+        },
+        {
+          "text": "eggs",
+          "startMs": 34463,
+          "endMs": 34763
+        },
+        {
+          "text": "if",
+          "startMs": 34775,
+          "endMs": 34875
+        },
+        {
+          "text": "you're",
+          "startMs": 34888,
+          "endMs": 35000
+        },
+        {
+          "text": "hungry.",
+          "startMs": 35013,
+          "endMs": 35550
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "davis",
+      "text": "Just toast for me. I'm running late.",
+      "startMs": 37075,
+      "endMs": 39913,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 37075,
+          "endMs": 37375
+        },
+        {
+          "text": "toast",
+          "startMs": 37388,
+          "endMs": 37650
+        },
+        {
+          "text": "for",
+          "startMs": 37663,
+          "endMs": 37800
+        },
+        {
+          "text": "me.",
+          "startMs": 37813,
+          "endMs": 38200
+        },
+        {
+          "text": "I'm",
+          "startMs": 39063,
+          "endMs": 39288
+        },
+        {
+          "text": "running",
+          "startMs": 39300,
+          "endMs": 39575
+        },
+        {
+          "text": "late.",
+          "startMs": 39588,
+          "endMs": 39913
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "aria",
+      "text": "Don't forget your keys. You left them on the table yesterday.",
+      "startMs": 41425,
+      "endMs": 45525,
+      "words": [
+        {
+          "text": "Don't",
+          "startMs": 41425,
+          "endMs": 41688
+        },
+        {
+          "text": "forget",
+          "startMs": 41700,
+          "endMs": 42025
+        },
+        {
+          "text": "your",
+          "startMs": 42038,
+          "endMs": 42175
+        },
+        {
+          "text": "keys.",
+          "startMs": 42188,
+          "endMs": 42763
+        },
+        {
+          "text": "You",
+          "startMs": 43625,
+          "endMs": 43825
+        },
+        {
+          "text": "left",
+          "startMs": 43838,
+          "endMs": 44125
+        },
+        {
+          "text": "them",
+          "startMs": 44138,
+          "endMs": 44275
+        },
+        {
+          "text": "on",
+          "startMs": 44288,
+          "endMs": 44400
+        },
+        {
+          "text": "the",
+          "startMs": 44413,
+          "endMs": 44488
+        },
+        {
+          "text": "table",
+          "startMs": 44500,
+          "endMs": 44838
+        },
+        {
+          "text": "yesterday.",
+          "startMs": 44850,
+          "endMs": 45525
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "davis",
+      "text": "Oh, right. Thanks for the reminder. Have a good day!",
+      "key": true,
+      "startMs": 47050,
+      "endMs": 51763,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 47050,
+          "endMs": 47338
+        },
+        {
+          "text": "right.",
+          "startMs": 47613,
+          "endMs": 47975
+        },
+        {
+          "text": "Thanks",
+          "startMs": 48838,
+          "endMs": 49113
+        },
+        {
+          "text": "for",
+          "startMs": 49125,
+          "endMs": 49238
+        },
+        {
+          "text": "the",
+          "startMs": 49250,
+          "endMs": 49338
+        },
+        {
+          "text": "reminder.",
+          "startMs": 49350,
+          "endMs": 49975
+        },
+        {
+          "text": "Have",
+          "startMs": 50838,
+          "endMs": 51050
+        },
+        {
+          "text": "a",
+          "startMs": 51063,
+          "endMs": 51138
+        },
+        {
+          "text": "good",
+          "startMs": 51150,
+          "endMs": 51350
+        },
+        {
+          "text": "day!",
+          "startMs": 51363,
+          "endMs": 51763
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "aria",
+      "text": "You too. See you tonight!",
+      "startMs": 53275,
+      "endMs": 55738,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 53275,
+          "endMs": 53488
+        },
+        {
+          "text": "too.",
+          "startMs": 53500,
+          "endMs": 53950
+        },
+        {
+          "text": "See",
+          "startMs": 54813,
+          "endMs": 55038
+        },
+        {
+          "text": "you",
+          "startMs": 55050,
+          "endMs": 55163
+        },
+        {
+          "text": "tonight!",
+          "startMs": 55175,
+          "endMs": 55738
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Talk about your morning",
+    "Ask about someone's schedule",
+    "Offer and accept food"
+  ],
+  "preListening": [
+    "What's your morning routine?",
+    "Do you like to talk in the morning or stay quiet?"
+  ],
+  "opinions": [
+    "Mornings are easier with a roommate.",
+    "Breakfast is the most important meal.",
+    "It's better to wake up early than to rush."
+  ],
+  "vocabulary": [
+    {
+      "term": "stay up",
+      "meaning": "Not go to bed.",
+      "example": "I stayed up too late."
+    },
+    {
+      "term": "free",
+      "meaning": "Not being used.",
+      "example": "Is the bathroom free?"
+    },
+    {
+      "term": "a pot (of coffee)",
+      "meaning": "A full container of coffee.",
+      "example": "I just made a pot."
+    },
+    {
+      "term": "reminder",
+      "meaning": "Something that helps you remember.",
+      "example": "Thanks for the reminder."
+    },
+    {
+      "term": "keys",
+      "meaning": "Small metal objects that open doors.",
+      "example": "Don't forget your keys."
+    },
+    {
+      "term": "You're a lifesaver",
+      "meaning": "You helped me a lot.",
+      "example": "Yes, please! You're a lifesaver.",
+      "kind": "idiom"
+    },
+    {
+      "term": "running late",
+      "meaning": "Behind schedule.",
+      "example": "I'm running late.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why didn't Davis sleep well?",
+      "choices": [
+        "Noise",
+        "He stayed up too late",
+        "He was sick",
+        "A bad dream"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "When does Davis leave?",
+      "choices": [
+        "Seven",
+        "Eight",
+        "Eight thirty",
+        "Nine"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What does Davis eat?",
+      "choices": [
+        "Eggs",
+        "Just toast",
+        "Nothing",
+        "Cereal"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "Someone offers you coffee when you really need it. What can you say?",
+      "choices": [
+        "Yes, please! You're a lifesaver.",
+        "No, I'm fine.",
+        "Is the bathroom free?"
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Is the bathroom free?\"",
+      "body": "\"Free\" here means \"not being used,\" not \"no cost.\" You can also ask \"Is anyone in the bathroom?\"",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Describe your morning in four sentences with times.",
+    "Ask a family member or roommate \"What time do you leave today?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your roommate this morning.",
+    "keyPoints": [
+      "stayed up late",
+      "leaves at eight for a meeting",
+      "coffee and toast",
+      "forgot his keys yesterday"
+    ]
+  },
+  "investigation": [
+    "Write your morning routine with times in English.",
+    "Learn five kitchen words: pot, toaster, pan, mug, plate."
+  ],
+  "related": [
+    "roommate-chores",
+    "laundromat"
+  ],
+  "nextChallenge": "neighbor-small-talk",
+  "durationMs": 56550
+}

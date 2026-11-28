@@ -1,0 +1,888 @@
+{
+  "id": "laundromat",
+  "title": "At the Laundromat",
+  "level": "beginner",
+  "topicId": "daily-life",
+  "summary": "Asking how the machines work and how to pay.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A clean, busy laundromat on a Sunday morning."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "newbie",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "regular",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Another Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "newbie",
+      "text": "Excuse me, sorry to bother you. Is this your first time here too?",
+      "startMs": 50,
+      "endMs": 4538,
+      "words": [
+        {
+          "text": "Excuse",
+          "startMs": 50,
+          "endMs": 588
+        },
+        {
+          "text": "me,",
+          "startMs": 600,
+          "endMs": 788
+        },
+        {
+          "text": "sorry",
+          "startMs": 1013,
+          "endMs": 1288
+        },
+        {
+          "text": "to",
+          "startMs": 1300,
+          "endMs": 1388
+        },
+        {
+          "text": "bother",
+          "startMs": 1400,
+          "endMs": 1738
+        },
+        {
+          "text": "you.",
+          "startMs": 1763,
+          "endMs": 1963
+        },
+        {
+          "text": "Is",
+          "startMs": 2838,
+          "endMs": 3063
+        },
+        {
+          "text": "this",
+          "startMs": 3088,
+          "endMs": 3275
+        },
+        {
+          "text": "your",
+          "startMs": 3300,
+          "endMs": 3438
+        },
+        {
+          "text": "first",
+          "startMs": 3450,
+          "endMs": 3738
+        },
+        {
+          "text": "time",
+          "startMs": 3763,
+          "endMs": 3975
+        },
+        {
+          "text": "here",
+          "startMs": 3988,
+          "endMs": 4175
+        },
+        {
+          "text": "too?",
+          "startMs": 4200,
+          "endMs": 4538
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "regular",
+      "text": "No, I come every week. Do you need help?",
+      "startMs": 6075,
+      "endMs": 9363,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 6075,
+          "endMs": 6513
+        },
+        {
+          "text": "I",
+          "startMs": 6613,
+          "endMs": 6713
+        },
+        {
+          "text": "come",
+          "startMs": 6725,
+          "endMs": 6925
+        },
+        {
+          "text": "every",
+          "startMs": 6938,
+          "endMs": 7163
+        },
+        {
+          "text": "week.",
+          "startMs": 7175,
+          "endMs": 7663
+        },
+        {
+          "text": "Do",
+          "startMs": 8525,
+          "endMs": 8638
+        },
+        {
+          "text": "you",
+          "startMs": 8650,
+          "endMs": 8738
+        },
+        {
+          "text": "need",
+          "startMs": 8750,
+          "endMs": 8925
+        },
+        {
+          "text": "help?",
+          "startMs": 8938,
+          "endMs": 9363
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "newbie",
+      "text": "Yes, please. How do I pay for the washers?",
+      "key": true,
+      "startMs": 10875,
+      "endMs": 14425,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 10875,
+          "endMs": 11325
+        },
+        {
+          "text": "please.",
+          "startMs": 11475,
+          "endMs": 11963
+        },
+        {
+          "text": "How",
+          "startMs": 12838,
+          "endMs": 13025
+        },
+        {
+          "text": "do",
+          "startMs": 13038,
+          "endMs": 13200
+        },
+        {
+          "text": "I",
+          "startMs": 13225,
+          "endMs": 13300
+        },
+        {
+          "text": "pay",
+          "startMs": 13325,
+          "endMs": 13563
+        },
+        {
+          "text": "for",
+          "startMs": 13588,
+          "endMs": 13713
+        },
+        {
+          "text": "the",
+          "startMs": 13725,
+          "endMs": 13825
+        },
+        {
+          "text": "washers?",
+          "startMs": 13850,
+          "endMs": 14425
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "regular",
+      "text": "You need a card. You can buy one at that machine by the door and add money to it.",
+      "startMs": 15950,
+      "endMs": 20863,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 15950,
+          "endMs": 16125
+        },
+        {
+          "text": "need",
+          "startMs": 16138,
+          "endMs": 16288
+        },
+        {
+          "text": "a",
+          "startMs": 16300,
+          "endMs": 16363
+        },
+        {
+          "text": "card.",
+          "startMs": 16375,
+          "endMs": 16863
+        },
+        {
+          "text": "You",
+          "startMs": 17725,
+          "endMs": 17888
+        },
+        {
+          "text": "can",
+          "startMs": 17900,
+          "endMs": 18038
+        },
+        {
+          "text": "buy",
+          "startMs": 18050,
+          "endMs": 18200
+        },
+        {
+          "text": "one",
+          "startMs": 18213,
+          "endMs": 18463
+        },
+        {
+          "text": "at",
+          "startMs": 18475,
+          "endMs": 18563
+        },
+        {
+          "text": "that",
+          "startMs": 18575,
+          "endMs": 18775
+        },
+        {
+          "text": "machine",
+          "startMs": 18788,
+          "endMs": 19125
+        },
+        {
+          "text": "by",
+          "startMs": 19138,
+          "endMs": 19263
+        },
+        {
+          "text": "the",
+          "startMs": 19275,
+          "endMs": 19388
+        },
+        {
+          "text": "door",
+          "startMs": 19400,
+          "endMs": 19788
+        },
+        {
+          "text": "and",
+          "startMs": 19800,
+          "endMs": 19913
+        },
+        {
+          "text": "add",
+          "startMs": 19925,
+          "endMs": 20100
+        },
+        {
+          "text": "money",
+          "startMs": 20113,
+          "endMs": 20363
+        },
+        {
+          "text": "to",
+          "startMs": 20375,
+          "endMs": 20563
+        },
+        {
+          "text": "it.",
+          "startMs": 20575,
+          "endMs": 20863
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "newbie",
+      "text": "Okay. And how much is one load?",
+      "key": true,
+      "startMs": 22375,
+      "endMs": 25238,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 22375,
+          "endMs": 23063
+        },
+        {
+          "text": "And",
+          "startMs": 23925,
+          "endMs": 24075
+        },
+        {
+          "text": "how",
+          "startMs": 24100,
+          "endMs": 24238
+        },
+        {
+          "text": "much",
+          "startMs": 24250,
+          "endMs": 24450
+        },
+        {
+          "text": "is",
+          "startMs": 24475,
+          "endMs": 24600
+        },
+        {
+          "text": "one",
+          "startMs": 24625,
+          "endMs": 24825
+        },
+        {
+          "text": "load?",
+          "startMs": 24850,
+          "endMs": 25238
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "regular",
+      "text": "The small washers are three fifty. The big ones are five dollars.",
+      "startMs": 26763,
+      "endMs": 31188,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 26763,
+          "endMs": 26900
+        },
+        {
+          "text": "small",
+          "startMs": 26913,
+          "endMs": 27188
+        },
+        {
+          "text": "washers",
+          "startMs": 27200,
+          "endMs": 27625
+        },
+        {
+          "text": "are",
+          "startMs": 27638,
+          "endMs": 27763
+        },
+        {
+          "text": "three",
+          "startMs": 27775,
+          "endMs": 28000
+        },
+        {
+          "text": "fifty.",
+          "startMs": 28013,
+          "endMs": 28600
+        },
+        {
+          "text": "The",
+          "startMs": 29463,
+          "endMs": 29600
+        },
+        {
+          "text": "big",
+          "startMs": 29613,
+          "endMs": 29838
+        },
+        {
+          "text": "ones",
+          "startMs": 29850,
+          "endMs": 30138
+        },
+        {
+          "text": "are",
+          "startMs": 30150,
+          "endMs": 30275
+        },
+        {
+          "text": "five",
+          "startMs": 30288,
+          "endMs": 30563
+        },
+        {
+          "text": "dollars.",
+          "startMs": 30575,
+          "endMs": 31188
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "newbie",
+      "text": "Got it. Where do I put the soap?",
+      "startMs": 32700,
+      "endMs": 35438,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 32700,
+          "endMs": 33025
+        },
+        {
+          "text": "it.",
+          "startMs": 33038,
+          "endMs": 33313
+        },
+        {
+          "text": "Where",
+          "startMs": 34175,
+          "endMs": 34400
+        },
+        {
+          "text": "do",
+          "startMs": 34413,
+          "endMs": 34550
+        },
+        {
+          "text": "I",
+          "startMs": 34563,
+          "endMs": 34625
+        },
+        {
+          "text": "put",
+          "startMs": 34650,
+          "endMs": 34838
+        },
+        {
+          "text": "the",
+          "startMs": 34863,
+          "endMs": 34988
+        },
+        {
+          "text": "soap?",
+          "startMs": 35013,
+          "endMs": 35438
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "regular",
+      "text": "Right here, in this little drawer. Use warm water for most clothes.",
+      "key": true,
+      "startMs": 36950,
+      "endMs": 41638,
+      "words": [
+        {
+          "text": "Right",
+          "startMs": 36950,
+          "endMs": 37250
+        },
+        {
+          "text": "here,",
+          "startMs": 37263,
+          "endMs": 37650
+        },
+        {
+          "text": "in",
+          "startMs": 37813,
+          "endMs": 37938
+        },
+        {
+          "text": "this",
+          "startMs": 37950,
+          "endMs": 38150
+        },
+        {
+          "text": "little",
+          "startMs": 38163,
+          "endMs": 38388
+        },
+        {
+          "text": "drawer.",
+          "startMs": 38400,
+          "endMs": 38875
+        },
+        {
+          "text": "Use",
+          "startMs": 39738,
+          "endMs": 40038
+        },
+        {
+          "text": "warm",
+          "startMs": 40050,
+          "endMs": 40288
+        },
+        {
+          "text": "water",
+          "startMs": 40300,
+          "endMs": 40600
+        },
+        {
+          "text": "for",
+          "startMs": 40613,
+          "endMs": 40738
+        },
+        {
+          "text": "most",
+          "startMs": 40750,
+          "endMs": 41038
+        },
+        {
+          "text": "clothes.",
+          "startMs": 41050,
+          "endMs": 41638
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "newbie",
+      "text": "Thanks. How long does it take?",
+      "startMs": 43150,
+      "endMs": 45800,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 43150,
+          "endMs": 43763
+        },
+        {
+          "text": "How",
+          "startMs": 44613,
+          "endMs": 44775
+        },
+        {
+          "text": "long",
+          "startMs": 44788,
+          "endMs": 45075
+        },
+        {
+          "text": "does",
+          "startMs": 45100,
+          "endMs": 45275
+        },
+        {
+          "text": "it",
+          "startMs": 45300,
+          "endMs": 45388
+        },
+        {
+          "text": "take?",
+          "startMs": 45413,
+          "endMs": 45800
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "regular",
+      "text": "About thirty minutes to wash, and forty minutes in the dryer.",
+      "startMs": 47325,
+      "endMs": 50625,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 47325,
+          "endMs": 47675
+        },
+        {
+          "text": "thirty",
+          "startMs": 47688,
+          "endMs": 47950
+        },
+        {
+          "text": "minutes",
+          "startMs": 47963,
+          "endMs": 48325
+        },
+        {
+          "text": "to",
+          "startMs": 48338,
+          "endMs": 48438
+        },
+        {
+          "text": "wash,",
+          "startMs": 48450,
+          "endMs": 48938
+        },
+        {
+          "text": "and",
+          "startMs": 49125,
+          "endMs": 49213
+        },
+        {
+          "text": "forty",
+          "startMs": 49225,
+          "endMs": 49538
+        },
+        {
+          "text": "minutes",
+          "startMs": 49550,
+          "endMs": 49900
+        },
+        {
+          "text": "in",
+          "startMs": 49913,
+          "endMs": 50000
+        },
+        {
+          "text": "the",
+          "startMs": 50013,
+          "endMs": 50100
+        },
+        {
+          "text": "dryer.",
+          "startMs": 50113,
+          "endMs": 50625
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "newbie",
+      "text": "Thank you so much. You saved me a lot of time.",
+      "key": true,
+      "startMs": 52138,
+      "endMs": 55850,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 52138,
+          "endMs": 52463
+        },
+        {
+          "text": "you",
+          "startMs": 52488,
+          "endMs": 52613
+        },
+        {
+          "text": "so",
+          "startMs": 52638,
+          "endMs": 52875
+        },
+        {
+          "text": "much.",
+          "startMs": 52888,
+          "endMs": 53313
+        },
+        {
+          "text": "You",
+          "startMs": 54188,
+          "endMs": 54400
+        },
+        {
+          "text": "saved",
+          "startMs": 54425,
+          "endMs": 54800
+        },
+        {
+          "text": "me",
+          "startMs": 54825,
+          "endMs": 54950
+        },
+        {
+          "text": "a",
+          "startMs": 54975,
+          "endMs": 55038
+        },
+        {
+          "text": "lot",
+          "startMs": 55063,
+          "endMs": 55275
+        },
+        {
+          "text": "of",
+          "startMs": 55300,
+          "endMs": 55388
+        },
+        {
+          "text": "time.",
+          "startMs": 55413,
+          "endMs": 55850
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "regular",
+      "text": "No problem. We've all been there.",
+      "startMs": 57363,
+      "endMs": 60063,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 57363,
+          "endMs": 57563
+        },
+        {
+          "text": "problem.",
+          "startMs": 57575,
+          "endMs": 58175
+        },
+        {
+          "text": "We've",
+          "startMs": 59038,
+          "endMs": 59250
+        },
+        {
+          "text": "all",
+          "startMs": 59263,
+          "endMs": 59438
+        },
+        {
+          "text": "been",
+          "startMs": 59450,
+          "endMs": 59663
+        },
+        {
+          "text": "there.",
+          "startMs": 59675,
+          "endMs": 60063
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask a stranger for help",
+    "Ask how something works",
+    "Ask about price and time"
+  ],
+  "preListening": [
+    "Have you ever used a laundromat?",
+    "How do you ask someone for help with a machine?"
+  ],
+  "opinions": [
+    "It's easy to ask strangers for help.",
+    "Laundromats are a good place to meet neighbors.",
+    "Everyone should have a washing machine at home."
+  ],
+  "vocabulary": [
+    {
+      "term": "laundromat",
+      "meaning": "A place with machines to wash clothes.",
+      "example": "At the Laundromat"
+    },
+    {
+      "term": "washer",
+      "meaning": "A machine that washes clothes.",
+      "example": "How do I pay for the washers?"
+    },
+    {
+      "term": "load",
+      "meaning": "The amount of clothes in one wash.",
+      "example": "how much is one load?"
+    },
+    {
+      "term": "drawer",
+      "meaning": "A small box that slides in and out.",
+      "example": "in this little drawer"
+    },
+    {
+      "term": "dryer",
+      "meaning": "A machine that dries clothes.",
+      "example": "forty minutes in the dryer"
+    },
+    {
+      "term": "sorry to bother you",
+      "meaning": "A polite way to start asking for help.",
+      "example": "Excuse me, sorry to bother you.",
+      "kind": "idiom"
+    },
+    {
+      "term": "We've all been there",
+      "meaning": "Everyone has had this experience.",
+      "example": "No problem. We've all been there.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How do you pay for the washers?",
+      "choices": [
+        "Coins",
+        "A card",
+        "Cash to a worker",
+        "By app"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "How much is a big washer?",
+      "choices": [
+        "Three fifty",
+        "Five dollars",
+        "Two dollars",
+        "Ten dollars"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "How long is the dryer?",
+      "choices": [
+        "Twenty minutes",
+        "Thirty minutes",
+        "Forty minutes",
+        "An hour"
+      ],
+      "answer": 2,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "You don't know how a machine works. How do you ask a stranger?",
+      "choices": [
+        "Excuse me, sorry to bother you. How do I…?",
+        "Hey, you!",
+        "This machine is broken."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Asking strangers",
+      "body": "\"Excuse me, sorry to bother you\" is a friendly way to start talking to someone you don't know. Most people are happy to help.",
+      "lineId": "l1"
+    }
+  ],
+  "postListening": [
+    "Ask how something works with \"How do I…?\"",
+    "Thank someone with \"You saved me a lot of time.\""
+  ],
+  "retell": {
+    "prompt": "Tell your roommate how the laundromat works.",
+    "keyPoints": [
+      "buy a card by the door",
+      "three fifty or five dollars",
+      "soap in the little drawer",
+      "thirty minutes to wash, forty to dry"
+    ]
+  },
+  "investigation": [
+    "Learn the words on a washing machine: cold, warm, hot, delicate.",
+    "Find the nearest laundromat to you and its hours."
+  ],
+  "related": [
+    "post-office",
+    "morning-routine"
+  ],
+  "nextChallenge": "lost-and-found",
+  "durationMs": 60875
+}

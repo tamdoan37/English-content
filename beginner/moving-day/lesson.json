@@ -1,0 +1,801 @@
+{
+  "id": "moving-day",
+  "title": "Moving Day",
+  "level": "beginner",
+  "topicId": "home-housing",
+  "summary": "Friends help carry boxes: where things go, breaks and thanks.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "A new apartment full of boxes on moving day."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Friend Moving"
+    },
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Helper"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "jenny",
+      "text": "Okay, I'm here! Where do you want me to start?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 3488,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 50,
+          "endMs": 538
+        },
+        {
+          "text": "I'm",
+          "startMs": 713,
+          "endMs": 863
+        },
+        {
+          "text": "here!",
+          "startMs": 875,
+          "endMs": 1288
+        },
+        {
+          "text": "Where",
+          "startMs": 2150,
+          "endMs": 2350
+        },
+        {
+          "text": "do",
+          "startMs": 2363,
+          "endMs": 2425
+        },
+        {
+          "text": "you",
+          "startMs": 2438,
+          "endMs": 2550
+        },
+        {
+          "text": "want",
+          "startMs": 2563,
+          "endMs": 2725
+        },
+        {
+          "text": "me",
+          "startMs": 2738,
+          "endMs": 2838
+        },
+        {
+          "text": "to",
+          "startMs": 2850,
+          "endMs": 2938
+        },
+        {
+          "text": "start?",
+          "startMs": 2950,
+          "endMs": 3488
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guy",
+      "text": "Thanks for coming! Can you help me carry the boxes from the truck?",
+      "startMs": 5000,
+      "endMs": 9263,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 5000,
+          "endMs": 5350
+        },
+        {
+          "text": "for",
+          "startMs": 5375,
+          "endMs": 5525
+        },
+        {
+          "text": "coming!",
+          "startMs": 5550,
+          "endMs": 5963
+        },
+        {
+          "text": "Can",
+          "startMs": 6838,
+          "endMs": 7038
+        },
+        {
+          "text": "you",
+          "startMs": 7050,
+          "endMs": 7163
+        },
+        {
+          "text": "help",
+          "startMs": 7188,
+          "endMs": 7413
+        },
+        {
+          "text": "me",
+          "startMs": 7425,
+          "endMs": 7550
+        },
+        {
+          "text": "carry",
+          "startMs": 7575,
+          "endMs": 7875
+        },
+        {
+          "text": "the",
+          "startMs": 7900,
+          "endMs": 8025
+        },
+        {
+          "text": "boxes",
+          "startMs": 8038,
+          "endMs": 8488
+        },
+        {
+          "text": "from",
+          "startMs": 8513,
+          "endMs": 8675
+        },
+        {
+          "text": "the",
+          "startMs": 8700,
+          "endMs": 8788
+        },
+        {
+          "text": "truck?",
+          "startMs": 8813,
+          "endMs": 9263
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "jenny",
+      "text": "Sure. Where does this one go? It says \"kitchen.\"",
+      "startMs": 10788,
+      "endMs": 15238,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 10788,
+          "endMs": 11350
+        },
+        {
+          "text": "Where",
+          "startMs": 12213,
+          "endMs": 12413
+        },
+        {
+          "text": "does",
+          "startMs": 12425,
+          "endMs": 12563
+        },
+        {
+          "text": "this",
+          "startMs": 12575,
+          "endMs": 12788
+        },
+        {
+          "text": "one",
+          "startMs": 12800,
+          "endMs": 12975
+        },
+        {
+          "text": "go?",
+          "startMs": 12988,
+          "endMs": 13363
+        },
+        {
+          "text": "It",
+          "startMs": 14225,
+          "endMs": 14400
+        },
+        {
+          "text": "says",
+          "startMs": 14413,
+          "endMs": 14663
+        },
+        {
+          "text": "\"kitchen.\"",
+          "startMs": 14675,
+          "endMs": 15238
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guy",
+      "text": "Just put it on the counter, please. Be careful, it's heavy.",
+      "key": true,
+      "startMs": 16750,
+      "endMs": 20938,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 16750,
+          "endMs": 17038
+        },
+        {
+          "text": "put",
+          "startMs": 17063,
+          "endMs": 17213
+        },
+        {
+          "text": "it",
+          "startMs": 17238,
+          "endMs": 17325
+        },
+        {
+          "text": "on",
+          "startMs": 17350,
+          "endMs": 17450
+        },
+        {
+          "text": "the",
+          "startMs": 17463,
+          "endMs": 17563
+        },
+        {
+          "text": "counter,",
+          "startMs": 17575,
+          "endMs": 17975
+        },
+        {
+          "text": "please.",
+          "startMs": 18125,
+          "endMs": 18575
+        },
+        {
+          "text": "Be",
+          "startMs": 19450,
+          "endMs": 19613
+        },
+        {
+          "text": "careful,",
+          "startMs": 19625,
+          "endMs": 20125
+        },
+        {
+          "text": "it's",
+          "startMs": 20350,
+          "endMs": 20488
+        },
+        {
+          "text": "heavy.",
+          "startMs": 20513,
+          "endMs": 20938
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "jenny",
+      "text": "Got it. What about this big one?",
+      "startMs": 22475,
+      "endMs": 25163,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 22475,
+          "endMs": 22738
+        },
+        {
+          "text": "it.",
+          "startMs": 22750,
+          "endMs": 23038
+        },
+        {
+          "text": "What",
+          "startMs": 23900,
+          "endMs": 24075
+        },
+        {
+          "text": "about",
+          "startMs": 24088,
+          "endMs": 24338
+        },
+        {
+          "text": "this",
+          "startMs": 24350,
+          "endMs": 24538
+        },
+        {
+          "text": "big",
+          "startMs": 24550,
+          "endMs": 24763
+        },
+        {
+          "text": "one?",
+          "startMs": 24775,
+          "endMs": 25163
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guy",
+      "text": "That goes in the bedroom, by the window.",
+      "startMs": 26675,
+      "endMs": 28775,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 26675,
+          "endMs": 26925
+        },
+        {
+          "text": "goes",
+          "startMs": 26950,
+          "endMs": 27200
+        },
+        {
+          "text": "in",
+          "startMs": 27225,
+          "endMs": 27288
+        },
+        {
+          "text": "the",
+          "startMs": 27313,
+          "endMs": 27413
+        },
+        {
+          "text": "bedroom,",
+          "startMs": 27438,
+          "endMs": 27875
+        },
+        {
+          "text": "by",
+          "startMs": 28063,
+          "endMs": 28200
+        },
+        {
+          "text": "the",
+          "startMs": 28213,
+          "endMs": 28325
+        },
+        {
+          "text": "window.",
+          "startMs": 28350,
+          "endMs": 28775
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "jenny",
+      "text": "Phew, I need a break. Can we stop for a few minutes?",
+      "key": true,
+      "direction": "laughing",
+      "startMs": 30288,
+      "endMs": 34375,
+      "words": [
+        {
+          "text": "Phew,",
+          "startMs": 30288,
+          "endMs": 30688
+        },
+        {
+          "text": "I",
+          "startMs": 30838,
+          "endMs": 30975
+        },
+        {
+          "text": "need",
+          "startMs": 30988,
+          "endMs": 31263
+        },
+        {
+          "text": "a",
+          "startMs": 31275,
+          "endMs": 31338
+        },
+        {
+          "text": "break.",
+          "startMs": 31350,
+          "endMs": 31850
+        },
+        {
+          "text": "Can",
+          "startMs": 32700,
+          "endMs": 32913
+        },
+        {
+          "text": "we",
+          "startMs": 32925,
+          "endMs": 33050
+        },
+        {
+          "text": "stop",
+          "startMs": 33063,
+          "endMs": 33400
+        },
+        {
+          "text": "for",
+          "startMs": 33413,
+          "endMs": 33575
+        },
+        {
+          "text": "a",
+          "startMs": 33588,
+          "endMs": 33650
+        },
+        {
+          "text": "few",
+          "startMs": 33663,
+          "endMs": 33850
+        },
+        {
+          "text": "minutes?",
+          "startMs": 33863,
+          "endMs": 34375
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guy",
+      "text": "Of course. There's water in the fridge. I ordered pizza for lunch.",
+      "startMs": 35875,
+      "endMs": 41425,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 35875,
+          "endMs": 36075
+        },
+        {
+          "text": "course.",
+          "startMs": 36100,
+          "endMs": 36613
+        },
+        {
+          "text": "There's",
+          "startMs": 37488,
+          "endMs": 37775
+        },
+        {
+          "text": "water",
+          "startMs": 37800,
+          "endMs": 38200
+        },
+        {
+          "text": "in",
+          "startMs": 38225,
+          "endMs": 38300
+        },
+        {
+          "text": "the",
+          "startMs": 38325,
+          "endMs": 38425
+        },
+        {
+          "text": "fridge.",
+          "startMs": 38438,
+          "endMs": 38950
+        },
+        {
+          "text": "I",
+          "startMs": 39825,
+          "endMs": 40025
+        },
+        {
+          "text": "ordered",
+          "startMs": 40038,
+          "endMs": 40400
+        },
+        {
+          "text": "pizza",
+          "startMs": 40413,
+          "endMs": 40788
+        },
+        {
+          "text": "for",
+          "startMs": 40813,
+          "endMs": 40975
+        },
+        {
+          "text": "lunch.",
+          "startMs": 41000,
+          "endMs": 41425
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "jenny",
+      "text": "Perfect. You think of everything!",
+      "startMs": 42938,
+      "endMs": 45613,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 42938,
+          "endMs": 43600
+        },
+        {
+          "text": "You",
+          "startMs": 44463,
+          "endMs": 44650
+        },
+        {
+          "text": "think",
+          "startMs": 44663,
+          "endMs": 44875
+        },
+        {
+          "text": "of",
+          "startMs": 44888,
+          "endMs": 44975
+        },
+        {
+          "text": "everything!",
+          "startMs": 44988,
+          "endMs": 45613
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guy",
+      "text": "Seriously, thank you so much. I couldn't do this without you.",
+      "key": true,
+      "startMs": 47125,
+      "endMs": 51575,
+      "words": [
+        {
+          "text": "Seriously,",
+          "startMs": 47125,
+          "endMs": 47863
+        },
+        {
+          "text": "thank",
+          "startMs": 48025,
+          "endMs": 48250
+        },
+        {
+          "text": "you",
+          "startMs": 48275,
+          "endMs": 48388
+        },
+        {
+          "text": "so",
+          "startMs": 48413,
+          "endMs": 48613
+        },
+        {
+          "text": "much.",
+          "startMs": 48625,
+          "endMs": 49038
+        },
+        {
+          "text": "I",
+          "startMs": 49913,
+          "endMs": 50075
+        },
+        {
+          "text": "couldn't",
+          "startMs": 50100,
+          "endMs": 50450
+        },
+        {
+          "text": "do",
+          "startMs": 50475,
+          "endMs": 50650
+        },
+        {
+          "text": "this",
+          "startMs": 50663,
+          "endMs": 50875
+        },
+        {
+          "text": "without",
+          "startMs": 50888,
+          "endMs": 51263
+        },
+        {
+          "text": "you.",
+          "startMs": 51288,
+          "endMs": 51575
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "jenny",
+      "text": "Anytime. That's what friends are for. Let's finish up!",
+      "key": true,
+      "startMs": 53100,
+      "endMs": 57988,
+      "words": [
+        {
+          "text": "Anytime.",
+          "startMs": 53100,
+          "endMs": 53850
+        },
+        {
+          "text": "That's",
+          "startMs": 54713,
+          "endMs": 55013
+        },
+        {
+          "text": "what",
+          "startMs": 55025,
+          "endMs": 55175
+        },
+        {
+          "text": "friends",
+          "startMs": 55188,
+          "endMs": 55525
+        },
+        {
+          "text": "are",
+          "startMs": 55538,
+          "endMs": 55625
+        },
+        {
+          "text": "for.",
+          "startMs": 55638,
+          "endMs": 56163
+        },
+        {
+          "text": "Let's",
+          "startMs": 57025,
+          "endMs": 57325
+        },
+        {
+          "text": "finish",
+          "startMs": 57338,
+          "endMs": 57663
+        },
+        {
+          "text": "up!",
+          "startMs": 57675,
+          "endMs": 57988
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask where things go",
+    "Ask for a break",
+    "Thank a friend for helping"
+  ],
+  "preListening": [
+    "Have you ever helped a friend move?",
+    "What's the hardest part of moving?"
+  ],
+  "opinions": [
+    "Friends should help each other move.",
+    "Moving is one of the most stressful things in life.",
+    "Pizza is the best moving-day food."
+  ],
+  "vocabulary": [
+    {
+      "term": "carry",
+      "meaning": "Hold and move something.",
+      "example": "help me carry the boxes"
+    },
+    {
+      "term": "truck",
+      "meaning": "A big vehicle for moving things.",
+      "example": "from the truck"
+    },
+    {
+      "term": "counter",
+      "meaning": "A flat surface in a kitchen.",
+      "example": "put it on the counter"
+    },
+    {
+      "term": "heavy",
+      "meaning": "Weighing a lot.",
+      "example": "Be careful, it's heavy."
+    },
+    {
+      "term": "break",
+      "meaning": "A short rest.",
+      "example": "I need a break."
+    },
+    {
+      "term": "That's what friends are for",
+      "meaning": "Friends help each other.",
+      "example": "Anytime. That's what friends are for.",
+      "kind": "idiom"
+    },
+    {
+      "term": "finish up",
+      "meaning": "Complete the last part.",
+      "example": "Let's finish up!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where does the kitchen box go?",
+      "choices": [
+        "The floor",
+        "The counter",
+        "The bedroom",
+        "The car"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Where does the big box go?",
+      "choices": [
+        "The kitchen",
+        "The bedroom, by the window",
+        "The bathroom",
+        "The garage"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What's for lunch?",
+      "choices": [
+        "Sandwiches",
+        "Pizza",
+        "Tacos",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "You're tired and want to rest. What can you say?",
+      "choices": [
+        "I need a break. Can we stop for a few minutes?",
+        "I'm leaving.",
+        "This is too much."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Thanking friends",
+      "body": "\"I couldn't do this without you\" is a warm way to show real thanks. A common reply is \"Anytime\" or \"That's what friends are for.\"",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Ask \"Where does this go?\" about five things in your home.",
+    "Thank someone with \"I couldn't do this without you.\""
+  ],
+  "retell": {
+    "prompt": "Tell another friend about moving day.",
+    "keyPoints": [
+      "carried boxes from the truck",
+      "kitchen box on the counter",
+      "took a break",
+      "pizza for lunch"
+    ]
+  },
+  "investigation": [
+    "Learn the names of rooms in a home in English.",
+    "Make a moving checklist with five items."
+  ],
+  "related": [
+    "apartment-viewing",
+    "borrowing-a-ladder"
+  ],
+  "nextChallenge": "hiring-movers",
+  "durationMs": 58800
+}

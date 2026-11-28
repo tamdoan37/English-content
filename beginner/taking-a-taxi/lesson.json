@@ -1,0 +1,759 @@
+{
+  "id": "taking-a-taxi",
+  "title": "Taking a Taxi",
+  "level": "beginner",
+  "topicId": "travel",
+  "summary": "Giving an address, talking about the route, and paying.",
+  "sceneKey": "train_platform",
+  "scene": {
+    "description": "A taxi outside a busy train station."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "driver",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Taxi Driver"
+    },
+    {
+      "id": "rider",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Passenger"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "driver",
+      "text": "Hi! Where to?",
+      "startMs": 50,
+      "endMs": 2163,
+      "words": [
+        {
+          "text": "Hi!",
+          "startMs": 50,
+          "endMs": 563
+        },
+        {
+          "text": "Where",
+          "startMs": 1425,
+          "endMs": 1763
+        },
+        {
+          "text": "to?",
+          "startMs": 1775,
+          "endMs": 2163
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "rider",
+      "text": "Hi. Can you take me to the Green Hotel on Main Street, please?",
+      "key": true,
+      "startMs": 3700,
+      "endMs": 8588,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 3700,
+          "endMs": 4275
+        },
+        {
+          "text": "Can",
+          "startMs": 5138,
+          "endMs": 5363
+        },
+        {
+          "text": "you",
+          "startMs": 5375,
+          "endMs": 5488
+        },
+        {
+          "text": "take",
+          "startMs": 5500,
+          "endMs": 5738
+        },
+        {
+          "text": "me",
+          "startMs": 5750,
+          "endMs": 5850
+        },
+        {
+          "text": "to",
+          "startMs": 5863,
+          "endMs": 5938
+        },
+        {
+          "text": "the",
+          "startMs": 5950,
+          "endMs": 6063
+        },
+        {
+          "text": "Green",
+          "startMs": 6075,
+          "endMs": 6350
+        },
+        {
+          "text": "Hotel",
+          "startMs": 6363,
+          "endMs": 6813
+        },
+        {
+          "text": "on",
+          "startMs": 6825,
+          "endMs": 6975
+        },
+        {
+          "text": "Main",
+          "startMs": 6988,
+          "endMs": 7588
+        },
+        {
+          "text": "Street,",
+          "startMs": 7788,
+          "endMs": 8288
+        },
+        {
+          "text": "please?",
+          "startMs": 8288,
+          "endMs": 8588
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "driver",
+      "text": "Sure. Do you have the address?",
+      "startMs": 9800,
+      "endMs": 12538,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 9800,
+          "endMs": 10388
+        },
+        {
+          "text": "Do",
+          "startMs": 11238,
+          "endMs": 11375
+        },
+        {
+          "text": "you",
+          "startMs": 11388,
+          "endMs": 11525
+        },
+        {
+          "text": "have",
+          "startMs": 11538,
+          "endMs": 11788
+        },
+        {
+          "text": "the",
+          "startMs": 11813,
+          "endMs": 11913
+        },
+        {
+          "text": "address?",
+          "startMs": 11925,
+          "endMs": 12538
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "rider",
+      "text": "Yes, it's four twenty Main Street.",
+      "key": true,
+      "startMs": 14075,
+      "endMs": 16475,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 14075,
+          "endMs": 14550
+        },
+        {
+          "text": "it's",
+          "startMs": 14650,
+          "endMs": 14838
+        },
+        {
+          "text": "four",
+          "startMs": 14850,
+          "endMs": 15075
+        },
+        {
+          "text": "twenty",
+          "startMs": 15088,
+          "endMs": 15413
+        },
+        {
+          "text": "Main",
+          "startMs": 15425,
+          "endMs": 16175
+        },
+        {
+          "text": "Street.",
+          "startMs": 16175,
+          "endMs": 16475
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "driver",
+      "text": "Got it. Traffic is busy downtown right now. It might take about twenty minutes.",
+      "startMs": 17688,
+      "endMs": 23850,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 17688,
+          "endMs": 18013
+        },
+        {
+          "text": "it.",
+          "startMs": 18025,
+          "endMs": 18300
+        },
+        {
+          "text": "Traffic",
+          "startMs": 19163,
+          "endMs": 19588
+        },
+        {
+          "text": "is",
+          "startMs": 19600,
+          "endMs": 19725
+        },
+        {
+          "text": "busy",
+          "startMs": 19750,
+          "endMs": 20025
+        },
+        {
+          "text": "downtown",
+          "startMs": 20050,
+          "endMs": 20550
+        },
+        {
+          "text": "right",
+          "startMs": 20563,
+          "endMs": 20750
+        },
+        {
+          "text": "now.",
+          "startMs": 20763,
+          "endMs": 21113
+        },
+        {
+          "text": "It",
+          "startMs": 21988,
+          "endMs": 22200
+        },
+        {
+          "text": "might",
+          "startMs": 22225,
+          "endMs": 22450
+        },
+        {
+          "text": "take",
+          "startMs": 22475,
+          "endMs": 22700
+        },
+        {
+          "text": "about",
+          "startMs": 22725,
+          "endMs": 23000
+        },
+        {
+          "text": "twenty",
+          "startMs": 23025,
+          "endMs": 23338
+        },
+        {
+          "text": "minutes.",
+          "startMs": 23363,
+          "endMs": 23850
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "rider",
+      "text": "That's okay. How much will it be, about?",
+      "key": true,
+      "startMs": 25363,
+      "endMs": 28813,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 25363,
+          "endMs": 25650
+        },
+        {
+          "text": "okay.",
+          "startMs": 25663,
+          "endMs": 26188
+        },
+        {
+          "text": "How",
+          "startMs": 27063,
+          "endMs": 27288
+        },
+        {
+          "text": "much",
+          "startMs": 27300,
+          "endMs": 27525
+        },
+        {
+          "text": "will",
+          "startMs": 27538,
+          "endMs": 27688
+        },
+        {
+          "text": "it",
+          "startMs": 27700,
+          "endMs": 27813
+        },
+        {
+          "text": "be,",
+          "startMs": 27825,
+          "endMs": 28125
+        },
+        {
+          "text": "about?",
+          "startMs": 28300,
+          "endMs": 28813
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "driver",
+      "text": "Around twenty-five dollars. Is this your first time in the city?",
+      "startMs": 30338,
+      "endMs": 34625,
+      "words": [
+        {
+          "text": "Around",
+          "startMs": 30338,
+          "endMs": 30750
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 30763,
+          "endMs": 31363
+        },
+        {
+          "text": "dollars.",
+          "startMs": 31388,
+          "endMs": 31900
+        },
+        {
+          "text": "Is",
+          "startMs": 32775,
+          "endMs": 32988
+        },
+        {
+          "text": "this",
+          "startMs": 33013,
+          "endMs": 33213
+        },
+        {
+          "text": "your",
+          "startMs": 33238,
+          "endMs": 33388
+        },
+        {
+          "text": "first",
+          "startMs": 33400,
+          "endMs": 33713
+        },
+        {
+          "text": "time",
+          "startMs": 33738,
+          "endMs": 33988
+        },
+        {
+          "text": "in",
+          "startMs": 34013,
+          "endMs": 34075
+        },
+        {
+          "text": "the",
+          "startMs": 34100,
+          "endMs": 34200
+        },
+        {
+          "text": "city?",
+          "startMs": 34213,
+          "endMs": 34625
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "rider",
+      "text": "Yes, I'm here for a conference. Any tips?",
+      "startMs": 36163,
+      "endMs": 39850,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 36163,
+          "endMs": 36613
+        },
+        {
+          "text": "I'm",
+          "startMs": 36763,
+          "endMs": 36913
+        },
+        {
+          "text": "here",
+          "startMs": 36925,
+          "endMs": 37163
+        },
+        {
+          "text": "for",
+          "startMs": 37175,
+          "endMs": 37363
+        },
+        {
+          "text": "a",
+          "startMs": 37375,
+          "endMs": 37425
+        },
+        {
+          "text": "conference.",
+          "startMs": 37438,
+          "endMs": 38138
+        },
+        {
+          "text": "Any",
+          "startMs": 39013,
+          "endMs": 39300
+        },
+        {
+          "text": "tips?",
+          "startMs": 39313,
+          "endMs": 39850
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "driver",
+      "text": "Try the food market near your hotel. It's great. Okay, here we are. That's twenty-four fifty.",
+      "startMs": 41363,
+      "endMs": 49563,
+      "words": [
+        {
+          "text": "Try",
+          "startMs": 41363,
+          "endMs": 41575
+        },
+        {
+          "text": "the",
+          "startMs": 41588,
+          "endMs": 41713
+        },
+        {
+          "text": "food",
+          "startMs": 41725,
+          "endMs": 42000
+        },
+        {
+          "text": "market",
+          "startMs": 42025,
+          "endMs": 42400
+        },
+        {
+          "text": "near",
+          "startMs": 42425,
+          "endMs": 42638
+        },
+        {
+          "text": "your",
+          "startMs": 42663,
+          "endMs": 42825
+        },
+        {
+          "text": "hotel.",
+          "startMs": 42850,
+          "endMs": 43400
+        },
+        {
+          "text": "It's",
+          "startMs": 44288,
+          "endMs": 44513
+        },
+        {
+          "text": "great.",
+          "startMs": 44525,
+          "endMs": 45013
+        },
+        {
+          "text": "Okay,",
+          "startMs": 45875,
+          "endMs": 46313
+        },
+        {
+          "text": "here",
+          "startMs": 46513,
+          "endMs": 46688
+        },
+        {
+          "text": "we",
+          "startMs": 46713,
+          "endMs": 46863
+        },
+        {
+          "text": "are.",
+          "startMs": 46875,
+          "endMs": 47225
+        },
+        {
+          "text": "That's",
+          "startMs": 48113,
+          "endMs": 48413
+        },
+        {
+          "text": "twenty-four",
+          "startMs": 48425,
+          "endMs": 49025
+        },
+        {
+          "text": "fifty.",
+          "startMs": 49038,
+          "endMs": 49563
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "rider",
+      "text": "Here's thirty. Keep the change. Thanks for the tip!",
+      "key": true,
+      "startMs": 51075,
+      "endMs": 55700,
+      "words": [
+        {
+          "text": "Here's",
+          "startMs": 51075,
+          "endMs": 51438
+        },
+        {
+          "text": "thirty.",
+          "startMs": 51450,
+          "endMs": 51900
+        },
+        {
+          "text": "Keep",
+          "startMs": 52775,
+          "endMs": 53038
+        },
+        {
+          "text": "the",
+          "startMs": 53050,
+          "endMs": 53163
+        },
+        {
+          "text": "change.",
+          "startMs": 53175,
+          "endMs": 53763
+        },
+        {
+          "text": "Thanks",
+          "startMs": 54625,
+          "endMs": 54975
+        },
+        {
+          "text": "for",
+          "startMs": 54988,
+          "endMs": 55100
+        },
+        {
+          "text": "the",
+          "startMs": 55113,
+          "endMs": 55225
+        },
+        {
+          "text": "tip!",
+          "startMs": 55238,
+          "endMs": 55700
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "driver",
+      "text": "Thank you! Enjoy your stay.",
+      "startMs": 57200,
+      "endMs": 59775,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 57200,
+          "endMs": 57538
+        },
+        {
+          "text": "you!",
+          "startMs": 57563,
+          "endMs": 57863
+        },
+        {
+          "text": "Enjoy",
+          "startMs": 58738,
+          "endMs": 59150
+        },
+        {
+          "text": "your",
+          "startMs": 59175,
+          "endMs": 59325
+        },
+        {
+          "text": "stay.",
+          "startMs": 59350,
+          "endMs": 59775
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Give an address clearly",
+    "Ask about time and price",
+    "Pay and tip"
+  ],
+  "preListening": [
+    "How do you usually get around in a new city?",
+    "What do you tell a taxi driver?"
+  ],
+  "opinions": [
+    "Taxis are better than ride apps.",
+    "Taxi drivers give the best local tips.",
+    "You should always ask the price first."
+  ],
+  "vocabulary": [
+    {
+      "term": "address",
+      "meaning": "The number and street of a place.",
+      "example": "Do you have the address?"
+    },
+    {
+      "term": "traffic",
+      "meaning": "Cars on the road.",
+      "example": "Traffic is busy downtown."
+    },
+    {
+      "term": "downtown",
+      "meaning": "The center of a city.",
+      "example": "busy downtown"
+    },
+    {
+      "term": "conference",
+      "meaning": "A big meeting for work.",
+      "example": "I'm here for a conference."
+    },
+    {
+      "term": "tip",
+      "meaning": "Advice (or extra money for good service).",
+      "example": "Any tips?"
+    },
+    {
+      "term": "Where to?",
+      "meaning": "Where do you want to go?",
+      "example": "Hi! Where to?",
+      "kind": "idiom"
+    },
+    {
+      "term": "here we are",
+      "meaning": "We've arrived.",
+      "example": "Okay, here we are.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where is Aria going?",
+      "choices": [
+        "The train station",
+        "The Green Hotel on Main Street",
+        "The airport",
+        "A restaurant"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How long might it take?",
+      "choices": [
+        "Five minutes",
+        "About twenty minutes",
+        "An hour",
+        "Two hours"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What does the driver suggest?",
+      "choices": [
+        "A museum",
+        "The food market near her hotel",
+        "A park",
+        "A movie"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You want to know the price before the ride. What do you ask?",
+      "choices": [
+        "How much will it be, about?",
+        "Where to?",
+        "Here we are."
+      ],
+      "answer": 0,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Two meanings of \"tip\"",
+      "body": "A \"tip\" is extra money for good service, and also a helpful piece of advice. Aria makes a little joke with both meanings.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Give your own address clearly in English.",
+    "Ask a driver or local \"Any tips?\" for a place you visit."
+  ],
+  "retell": {
+    "prompt": "Tell a coworker about your taxi ride.",
+    "keyPoints": [
+      "the Green Hotel on Main Street",
+      "twenty minutes in traffic",
+      "try the food market",
+      "paid thirty and kept the change"
+    ]
+  },
+  "investigation": [
+    "Find out how people usually tip taxi drivers in the US.",
+    "Practice saying three addresses out loud."
+  ],
+  "related": [
+    "asking-for-directions",
+    "tourist-info"
+  ],
+  "nextChallenge": "car-rental",
+  "durationMs": 60600
+}

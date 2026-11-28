@@ -1,0 +1,876 @@
+{
+  "id": "lunch-with-coworkers",
+  "title": "Lunch with Coworkers",
+  "level": "beginner",
+  "topicId": "workplace",
+  "summary": "Ordering, small talk and getting to know the team.",
+  "sceneKey": "diner_booth",
+  "scene": {
+    "description": "A sandwich shop near the office at noon."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "New Employee"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Coworker"
+    },
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Coworker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "guy",
+      "text": "Aria, we're going to get lunch. Do you want to come with us?",
+      "startMs": 50,
+      "endMs": 3925,
+      "words": [
+        {
+          "text": "Aria,",
+          "startMs": 50,
+          "endMs": 475
+        },
+        {
+          "text": "we're",
+          "startMs": 650,
+          "endMs": 775
+        },
+        {
+          "text": "going",
+          "startMs": 800,
+          "endMs": 1013
+        },
+        {
+          "text": "to",
+          "startMs": 1025,
+          "endMs": 1113
+        },
+        {
+          "text": "get",
+          "startMs": 1138,
+          "endMs": 1325
+        },
+        {
+          "text": "lunch.",
+          "startMs": 1338,
+          "endMs": 1738
+        },
+        {
+          "text": "Do",
+          "startMs": 2600,
+          "endMs": 2700
+        },
+        {
+          "text": "you",
+          "startMs": 2713,
+          "endMs": 2825
+        },
+        {
+          "text": "want",
+          "startMs": 2850,
+          "endMs": 3050
+        },
+        {
+          "text": "to",
+          "startMs": 3063,
+          "endMs": 3138
+        },
+        {
+          "text": "come",
+          "startMs": 3163,
+          "endMs": 3388
+        },
+        {
+          "text": "with",
+          "startMs": 3413,
+          "endMs": 3575
+        },
+        {
+          "text": "us?",
+          "startMs": 3600,
+          "endMs": 3925
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "aria",
+      "text": "I'd love to. Thanks for inviting me!",
+      "key": true,
+      "startMs": 5463,
+      "endMs": 8488,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 5463,
+          "endMs": 5713
+        },
+        {
+          "text": "love",
+          "startMs": 5725,
+          "endMs": 5950
+        },
+        {
+          "text": "to.",
+          "startMs": 5963,
+          "endMs": 6375
+        },
+        {
+          "text": "Thanks",
+          "startMs": 7250,
+          "endMs": 7575
+        },
+        {
+          "text": "for",
+          "startMs": 7588,
+          "endMs": 7713
+        },
+        {
+          "text": "inviting",
+          "startMs": 7725,
+          "endMs": 8188
+        },
+        {
+          "text": "me!",
+          "startMs": 8200,
+          "endMs": 8488
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "davis",
+      "text": "This place has great sandwiches. What are you going to get?",
+      "startMs": 10000,
+      "endMs": 14050,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 10000,
+          "endMs": 10563
+        },
+        {
+          "text": "place",
+          "startMs": 10575,
+          "endMs": 10713
+        },
+        {
+          "text": "has",
+          "startMs": 10725,
+          "endMs": 10975
+        },
+        {
+          "text": "great",
+          "startMs": 10988,
+          "endMs": 11750
+        },
+        {
+          "text": "sandwiches.",
+          "startMs": 12625,
+          "endMs": 12788
+        },
+        {
+          "text": "What",
+          "startMs": 12800,
+          "endMs": 12863
+        },
+        {
+          "text": "are",
+          "startMs": 12875,
+          "endMs": 13000
+        },
+        {
+          "text": "you",
+          "startMs": 13013,
+          "endMs": 13288
+        },
+        {
+          "text": "going",
+          "startMs": 13300,
+          "endMs": 13400
+        },
+        {
+          "text": "to",
+          "startMs": 13413,
+          "endMs": 13750
+        },
+        {
+          "text": "get?",
+          "startMs": 13750,
+          "endMs": 14050
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "aria",
+      "text": "I think I'll try the turkey sandwich. What do you recommend?",
+      "key": true,
+      "startMs": 15275,
+      "endMs": 19238,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 15275,
+          "endMs": 15425
+        },
+        {
+          "text": "think",
+          "startMs": 15438,
+          "endMs": 15688
+        },
+        {
+          "text": "I'll",
+          "startMs": 15700,
+          "endMs": 15800
+        },
+        {
+          "text": "try",
+          "startMs": 15813,
+          "endMs": 16063
+        },
+        {
+          "text": "the",
+          "startMs": 16075,
+          "endMs": 16188
+        },
+        {
+          "text": "turkey",
+          "startMs": 16200,
+          "endMs": 16538
+        },
+        {
+          "text": "sandwich.",
+          "startMs": 16550,
+          "endMs": 17225
+        },
+        {
+          "text": "What",
+          "startMs": 18088,
+          "endMs": 18338
+        },
+        {
+          "text": "do",
+          "startMs": 18350,
+          "endMs": 18413
+        },
+        {
+          "text": "you",
+          "startMs": 18425,
+          "endMs": 18550
+        },
+        {
+          "text": "recommend?",
+          "startMs": 18563,
+          "endMs": 19238
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guy",
+      "text": "The soup is really good too. It changes every day.",
+      "startMs": 20750,
+      "endMs": 24588,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 20750,
+          "endMs": 20900
+        },
+        {
+          "text": "soup",
+          "startMs": 20925,
+          "endMs": 21213
+        },
+        {
+          "text": "is",
+          "startMs": 21225,
+          "endMs": 21375
+        },
+        {
+          "text": "really",
+          "startMs": 21388,
+          "endMs": 21713
+        },
+        {
+          "text": "good",
+          "startMs": 21725,
+          "endMs": 21938
+        },
+        {
+          "text": "too.",
+          "startMs": 21963,
+          "endMs": 22338
+        },
+        {
+          "text": "It",
+          "startMs": 23213,
+          "endMs": 23400
+        },
+        {
+          "text": "changes",
+          "startMs": 23413,
+          "endMs": 23938
+        },
+        {
+          "text": "every",
+          "startMs": 23950,
+          "endMs": 24188
+        },
+        {
+          "text": "day.",
+          "startMs": 24200,
+          "endMs": 24588
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "davis",
+      "text": "So, Aria, how's your first week going?",
+      "startMs": 26100,
+      "endMs": 28763,
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 26100,
+          "endMs": 26525
+        },
+        {
+          "text": "Aria,",
+          "startMs": 26725,
+          "endMs": 27150
+        },
+        {
+          "text": "how's",
+          "startMs": 27350,
+          "endMs": 27588
+        },
+        {
+          "text": "your",
+          "startMs": 27600,
+          "endMs": 27725
+        },
+        {
+          "text": "first",
+          "startMs": 27738,
+          "endMs": 28075
+        },
+        {
+          "text": "week",
+          "startMs": 28088,
+          "endMs": 28288
+        },
+        {
+          "text": "going?",
+          "startMs": 28300,
+          "endMs": 28763
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "aria",
+      "text": "Pretty good! Everyone's been really nice. There's a lot to learn, though.",
+      "key": true,
+      "startMs": 30288,
+      "endMs": 35963,
+      "words": [
+        {
+          "text": "Pretty",
+          "startMs": 30288,
+          "endMs": 30588
+        },
+        {
+          "text": "good!",
+          "startMs": 30600,
+          "endMs": 31038
+        },
+        {
+          "text": "Everyone's",
+          "startMs": 31900,
+          "endMs": 32500
+        },
+        {
+          "text": "been",
+          "startMs": 32513,
+          "endMs": 32700
+        },
+        {
+          "text": "really",
+          "startMs": 32713,
+          "endMs": 32963
+        },
+        {
+          "text": "nice.",
+          "startMs": 32975,
+          "endMs": 33500
+        },
+        {
+          "text": "There's",
+          "startMs": 34363,
+          "endMs": 34638
+        },
+        {
+          "text": "a",
+          "startMs": 34650,
+          "endMs": 34713
+        },
+        {
+          "text": "lot",
+          "startMs": 34725,
+          "endMs": 34988
+        },
+        {
+          "text": "to",
+          "startMs": 35000,
+          "endMs": 35100
+        },
+        {
+          "text": "learn,",
+          "startMs": 35113,
+          "endMs": 35400
+        },
+        {
+          "text": "though.",
+          "startMs": 35588,
+          "endMs": 35963
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guy",
+      "text": "Don't worry, you'll get the hang of it. What did you do before this job?",
+      "startMs": 37488,
+      "endMs": 41950,
+      "words": [
+        {
+          "text": "Don't",
+          "startMs": 37488,
+          "endMs": 37725
+        },
+        {
+          "text": "worry,",
+          "startMs": 37750,
+          "endMs": 38038
+        },
+        {
+          "text": "you'll",
+          "startMs": 38275,
+          "endMs": 38450
+        },
+        {
+          "text": "get",
+          "startMs": 38475,
+          "endMs": 38638
+        },
+        {
+          "text": "the",
+          "startMs": 38663,
+          "endMs": 38763
+        },
+        {
+          "text": "hang",
+          "startMs": 38788,
+          "endMs": 39038
+        },
+        {
+          "text": "of",
+          "startMs": 39063,
+          "endMs": 39163
+        },
+        {
+          "text": "it.",
+          "startMs": 39175,
+          "endMs": 39363
+        },
+        {
+          "text": "What",
+          "startMs": 40250,
+          "endMs": 40438
+        },
+        {
+          "text": "did",
+          "startMs": 40450,
+          "endMs": 40613
+        },
+        {
+          "text": "you",
+          "startMs": 40638,
+          "endMs": 40750
+        },
+        {
+          "text": "do",
+          "startMs": 40775,
+          "endMs": 40963
+        },
+        {
+          "text": "before",
+          "startMs": 40975,
+          "endMs": 41325
+        },
+        {
+          "text": "this",
+          "startMs": 41338,
+          "endMs": 41513
+        },
+        {
+          "text": "job?",
+          "startMs": 41538,
+          "endMs": 41950
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "aria",
+      "text": "I worked at a bank for two years. How long have you both been here?",
+      "key": true,
+      "startMs": 43475,
+      "endMs": 47700,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 43475,
+          "endMs": 43613
+        },
+        {
+          "text": "worked",
+          "startMs": 43625,
+          "endMs": 43925
+        },
+        {
+          "text": "at",
+          "startMs": 43938,
+          "endMs": 44013
+        },
+        {
+          "text": "a",
+          "startMs": 44025,
+          "endMs": 44075
+        },
+        {
+          "text": "bank",
+          "startMs": 44088,
+          "endMs": 44388
+        },
+        {
+          "text": "for",
+          "startMs": 44400,
+          "endMs": 44550
+        },
+        {
+          "text": "two",
+          "startMs": 44563,
+          "endMs": 44750
+        },
+        {
+          "text": "years.",
+          "startMs": 44763,
+          "endMs": 45313
+        },
+        {
+          "text": "How",
+          "startMs": 46188,
+          "endMs": 46400
+        },
+        {
+          "text": "long",
+          "startMs": 46413,
+          "endMs": 46650
+        },
+        {
+          "text": "have",
+          "startMs": 46663,
+          "endMs": 46750
+        },
+        {
+          "text": "you",
+          "startMs": 46763,
+          "endMs": 46888
+        },
+        {
+          "text": "both",
+          "startMs": 46900,
+          "endMs": 47150
+        },
+        {
+          "text": "been",
+          "startMs": 47163,
+          "endMs": 47350
+        },
+        {
+          "text": "here?",
+          "startMs": 47363,
+          "endMs": 47700
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "davis",
+      "text": "About three years for me, and Guy's been here forever.",
+      "direction": "laughing",
+      "startMs": 49213,
+      "endMs": 52263,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 49213,
+          "endMs": 49550
+        },
+        {
+          "text": "three",
+          "startMs": 49563,
+          "endMs": 49838
+        },
+        {
+          "text": "years",
+          "startMs": 49850,
+          "endMs": 50138
+        },
+        {
+          "text": "for",
+          "startMs": 50150,
+          "endMs": 50288
+        },
+        {
+          "text": "me,",
+          "startMs": 50300,
+          "endMs": 50563
+        },
+        {
+          "text": "and",
+          "startMs": 50813,
+          "endMs": 50975
+        },
+        {
+          "text": "Guy's",
+          "startMs": 50988,
+          "endMs": 51363
+        },
+        {
+          "text": "been",
+          "startMs": 51375,
+          "endMs": 51513
+        },
+        {
+          "text": "here",
+          "startMs": 51525,
+          "endMs": 51688
+        },
+        {
+          "text": "forever.",
+          "startMs": 51700,
+          "endMs": 52263
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "guy",
+      "text": "Five years! Okay, let's order before the line gets long.",
+      "startMs": 53775,
+      "endMs": 58013,
+      "words": [
+        {
+          "text": "Five",
+          "startMs": 53775,
+          "endMs": 54188
+        },
+        {
+          "text": "years!",
+          "startMs": 54213,
+          "endMs": 54725
+        },
+        {
+          "text": "Okay,",
+          "startMs": 55613,
+          "endMs": 55988
+        },
+        {
+          "text": "let's",
+          "startMs": 56250,
+          "endMs": 56450
+        },
+        {
+          "text": "order",
+          "startMs": 56463,
+          "endMs": 56713
+        },
+        {
+          "text": "before",
+          "startMs": 56725,
+          "endMs": 57025
+        },
+        {
+          "text": "the",
+          "startMs": 57038,
+          "endMs": 57125
+        },
+        {
+          "text": "line",
+          "startMs": 57150,
+          "endMs": 57388
+        },
+        {
+          "text": "gets",
+          "startMs": 57413,
+          "endMs": 57613
+        },
+        {
+          "text": "long.",
+          "startMs": 57625,
+          "endMs": 58013
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Accept an invitation",
+    "Ask for a recommendation",
+    "Make small talk with coworkers"
+  ],
+  "preListening": [
+    "Do you eat lunch with coworkers or classmates?",
+    "What do you talk about with people you just met?"
+  ],
+  "opinions": [
+    "Eating lunch together helps teams work better.",
+    "It's good to ask coworkers about their lives.",
+    "The first week at a new job is the hardest."
+  ],
+  "vocabulary": [
+    {
+      "term": "invite",
+      "meaning": "Ask someone to join you.",
+      "example": "Thanks for inviting me!"
+    },
+    {
+      "term": "recommend",
+      "meaning": "Suggest something good.",
+      "example": "What do you recommend?"
+    },
+    {
+      "term": "turkey",
+      "meaning": "A large bird, often used in sandwiches.",
+      "example": "the turkey sandwich"
+    },
+    {
+      "term": "soup",
+      "meaning": "A hot liquid food.",
+      "example": "The soup is really good."
+    },
+    {
+      "term": "first week",
+      "meaning": "The first seven days.",
+      "example": "how's your first week going?"
+    },
+    {
+      "term": "get the hang of (something)",
+      "meaning": "Learn how to do it well.",
+      "example": "you'll get the hang of it",
+      "kind": "idiom"
+    },
+    {
+      "term": "forever",
+      "meaning": "A very long time (often a joke).",
+      "example": "Guy's been here forever.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Aria want to try?",
+      "choices": [
+        "Soup",
+        "The turkey sandwich",
+        "A salad",
+        "Pizza"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What did Aria do before this job?",
+      "choices": [
+        "Teacher",
+        "Worked at a bank",
+        "Student",
+        "Nurse"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "How long has Guy worked there?",
+      "choices": [
+        "One year",
+        "Three years",
+        "Five years",
+        "Ten years"
+      ],
+      "answer": 2,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "A coworker invites you to lunch. What's a friendly reply?",
+      "choices": [
+        "I'd love to. Thanks for inviting me!",
+        "Maybe.",
+        "Why?"
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Asking back",
+      "body": "After answering a question, ask one back: \"How long have you both been here?\" It keeps small talk going and shows interest.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Answer \"How's your week going?\" and ask a question back.",
+    "Ask for a recommendation at a restaurant or store."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about lunch with your new coworkers.",
+    "keyPoints": [
+      "coworkers invited Aria",
+      "she tried the turkey sandwich",
+      "everyone's been nice",
+      "Guy has been there five years"
+    ]
+  },
+  "investigation": [
+    "Write three small-talk questions you could ask a new coworker.",
+    "Look at a sandwich shop menu and choose your lunch."
+  ],
+  "related": [
+    "first-day-at-work",
+    "printer-help"
+  ],
+  "nextChallenge": "project-standup",
+  "durationMs": 58850
+}

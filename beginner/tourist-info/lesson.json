@@ -1,0 +1,809 @@
+{
+  "id": "tourist-info",
+  "title": "At the Tourist Information Desk",
+  "level": "beginner",
+  "topicId": "travel",
+  "summary": "Getting a map, opening hours and what to see today.",
+  "sceneKey": "ticket_booth",
+  "scene": {
+    "description": "A tourist information desk in a city center."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "staff",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Information Desk"
+    },
+    {
+      "id": "visitor",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Visitor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "staff",
+      "text": "Good morning! Welcome to the city. How can I help?",
+      "startMs": 50,
+      "endMs": 4425,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 50,
+          "endMs": 250
+        },
+        {
+          "text": "morning!",
+          "startMs": 263,
+          "endMs": 763
+        },
+        {
+          "text": "Welcome",
+          "startMs": 1625,
+          "endMs": 2000
+        },
+        {
+          "text": "to",
+          "startMs": 2013,
+          "endMs": 2100
+        },
+        {
+          "text": "the",
+          "startMs": 2113,
+          "endMs": 2225
+        },
+        {
+          "text": "city.",
+          "startMs": 2238,
+          "endMs": 2713
+        },
+        {
+          "text": "How",
+          "startMs": 3575,
+          "endMs": 3775
+        },
+        {
+          "text": "can",
+          "startMs": 3788,
+          "endMs": 3938
+        },
+        {
+          "text": "I",
+          "startMs": 3950,
+          "endMs": 4013
+        },
+        {
+          "text": "help?",
+          "startMs": 4025,
+          "endMs": 4425
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "visitor",
+      "text": "Hi. I only have one day here. What should I see?",
+      "key": true,
+      "startMs": 5938,
+      "endMs": 10513,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 5938,
+          "endMs": 6388
+        },
+        {
+          "text": "I",
+          "startMs": 7238,
+          "endMs": 7400
+        },
+        {
+          "text": "only",
+          "startMs": 7413,
+          "endMs": 7663
+        },
+        {
+          "text": "have",
+          "startMs": 7675,
+          "endMs": 7888
+        },
+        {
+          "text": "one",
+          "startMs": 7900,
+          "endMs": 8125
+        },
+        {
+          "text": "day",
+          "startMs": 8138,
+          "endMs": 8300
+        },
+        {
+          "text": "here.",
+          "startMs": 8313,
+          "endMs": 8713
+        },
+        {
+          "text": "What",
+          "startMs": 9575,
+          "endMs": 9788
+        },
+        {
+          "text": "should",
+          "startMs": 9800,
+          "endMs": 9950
+        },
+        {
+          "text": "I",
+          "startMs": 9963,
+          "endMs": 10063
+        },
+        {
+          "text": "see?",
+          "startMs": 10075,
+          "endMs": 10513
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "staff",
+      "text": "The old town is beautiful, and the art museum is very popular.",
+      "startMs": 12038,
+      "endMs": 15613,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 12038,
+          "endMs": 12188
+        },
+        {
+          "text": "old",
+          "startMs": 12200,
+          "endMs": 12413
+        },
+        {
+          "text": "town",
+          "startMs": 12425,
+          "endMs": 12675
+        },
+        {
+          "text": "is",
+          "startMs": 12688,
+          "endMs": 12813
+        },
+        {
+          "text": "beautiful,",
+          "startMs": 12825,
+          "endMs": 13413
+        },
+        {
+          "text": "and",
+          "startMs": 13638,
+          "endMs": 13700
+        },
+        {
+          "text": "the",
+          "startMs": 13713,
+          "endMs": 13813
+        },
+        {
+          "text": "art",
+          "startMs": 13825,
+          "endMs": 14038
+        },
+        {
+          "text": "museum",
+          "startMs": 14050,
+          "endMs": 14513
+        },
+        {
+          "text": "is",
+          "startMs": 14525,
+          "endMs": 14688
+        },
+        {
+          "text": "very",
+          "startMs": 14700,
+          "endMs": 14938
+        },
+        {
+          "text": "popular.",
+          "startMs": 14950,
+          "endMs": 15613
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "visitor",
+      "text": "What time does the museum open?",
+      "key": true,
+      "startMs": 17125,
+      "endMs": 18888,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 17125,
+          "endMs": 17375
+        },
+        {
+          "text": "time",
+          "startMs": 17388,
+          "endMs": 17688
+        },
+        {
+          "text": "does",
+          "startMs": 17700,
+          "endMs": 17863
+        },
+        {
+          "text": "the",
+          "startMs": 17875,
+          "endMs": 17950
+        },
+        {
+          "text": "museum",
+          "startMs": 17963,
+          "endMs": 18438
+        },
+        {
+          "text": "open?",
+          "startMs": 18450,
+          "endMs": 18888
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "staff",
+      "text": "It opens at ten and closes at five. It's free on Tuesdays.",
+      "startMs": 20413,
+      "endMs": 24788,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 20413,
+          "endMs": 20563
+        },
+        {
+          "text": "opens",
+          "startMs": 20575,
+          "endMs": 20875
+        },
+        {
+          "text": "at",
+          "startMs": 20888,
+          "endMs": 21000
+        },
+        {
+          "text": "ten",
+          "startMs": 21013,
+          "endMs": 21338
+        },
+        {
+          "text": "and",
+          "startMs": 21350,
+          "endMs": 21475
+        },
+        {
+          "text": "closes",
+          "startMs": 21488,
+          "endMs": 21900
+        },
+        {
+          "text": "at",
+          "startMs": 21913,
+          "endMs": 22000
+        },
+        {
+          "text": "five.",
+          "startMs": 22013,
+          "endMs": 22588
+        },
+        {
+          "text": "It's",
+          "startMs": 23450,
+          "endMs": 23663
+        },
+        {
+          "text": "free",
+          "startMs": 23675,
+          "endMs": 23875
+        },
+        {
+          "text": "on",
+          "startMs": 23888,
+          "endMs": 24025
+        },
+        {
+          "text": "Tuesdays.",
+          "startMs": 24038,
+          "endMs": 24788
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "visitor",
+      "text": "Today's Tuesday! Lucky me. Can I have a map, please?",
+      "key": true,
+      "startMs": 26300,
+      "endMs": 31375,
+      "words": [
+        {
+          "text": "Today's",
+          "startMs": 26300,
+          "endMs": 26663
+        },
+        {
+          "text": "Tuesday!",
+          "startMs": 26675,
+          "endMs": 27250
+        },
+        {
+          "text": "Lucky",
+          "startMs": 28113,
+          "endMs": 28513
+        },
+        {
+          "text": "me.",
+          "startMs": 28525,
+          "endMs": 28888
+        },
+        {
+          "text": "Can",
+          "startMs": 29750,
+          "endMs": 29938
+        },
+        {
+          "text": "I",
+          "startMs": 29950,
+          "endMs": 30063
+        },
+        {
+          "text": "have",
+          "startMs": 30075,
+          "endMs": 30250
+        },
+        {
+          "text": "a",
+          "startMs": 30263,
+          "endMs": 30338
+        },
+        {
+          "text": "map,",
+          "startMs": 30350,
+          "endMs": 30663
+        },
+        {
+          "text": "please?",
+          "startMs": 30863,
+          "endMs": 31375
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "staff",
+      "text": "Of course. Here you go. We're here, and the museum is a fifteen-minute walk.",
+      "startMs": 32900,
+      "endMs": 39175,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 32900,
+          "endMs": 33063
+        },
+        {
+          "text": "course.",
+          "startMs": 33075,
+          "endMs": 33663
+        },
+        {
+          "text": "Here",
+          "startMs": 34525,
+          "endMs": 34788
+        },
+        {
+          "text": "you",
+          "startMs": 34800,
+          "endMs": 34938
+        },
+        {
+          "text": "go.",
+          "startMs": 34950,
+          "endMs": 35388
+        },
+        {
+          "text": "We're",
+          "startMs": 36250,
+          "endMs": 36500
+        },
+        {
+          "text": "here,",
+          "startMs": 36513,
+          "endMs": 36913
+        },
+        {
+          "text": "and",
+          "startMs": 37138,
+          "endMs": 37225
+        },
+        {
+          "text": "the",
+          "startMs": 37238,
+          "endMs": 37313
+        },
+        {
+          "text": "museum",
+          "startMs": 37325,
+          "endMs": 37788
+        },
+        {
+          "text": "is",
+          "startMs": 37800,
+          "endMs": 37938
+        },
+        {
+          "text": "a",
+          "startMs": 37950,
+          "endMs": 38013
+        },
+        {
+          "text": "fifteen-minute",
+          "startMs": 38025,
+          "endMs": 38700
+        },
+        {
+          "text": "walk.",
+          "startMs": 38713,
+          "endMs": 39175
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "visitor",
+      "text": "Is there a good place to eat near the museum?",
+      "startMs": 40688,
+      "endMs": 42863,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 40688,
+          "endMs": 40875
+        },
+        {
+          "text": "there",
+          "startMs": 40888,
+          "endMs": 41075
+        },
+        {
+          "text": "a",
+          "startMs": 41088,
+          "endMs": 41138
+        },
+        {
+          "text": "good",
+          "startMs": 41150,
+          "endMs": 41350
+        },
+        {
+          "text": "place",
+          "startMs": 41363,
+          "endMs": 41613
+        },
+        {
+          "text": "to",
+          "startMs": 41625,
+          "endMs": 41725
+        },
+        {
+          "text": "eat",
+          "startMs": 41738,
+          "endMs": 41950
+        },
+        {
+          "text": "near",
+          "startMs": 41963,
+          "endMs": 42138
+        },
+        {
+          "text": "the",
+          "startMs": 42150,
+          "endMs": 42225
+        },
+        {
+          "text": "museum?",
+          "startMs": 42238,
+          "endMs": 42863
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "staff",
+      "text": "Yes, there's a nice café across the street. Try the soup.",
+      "startMs": 44375,
+      "endMs": 48688,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 44375,
+          "endMs": 44875
+        },
+        {
+          "text": "there's",
+          "startMs": 45013,
+          "endMs": 45213
+        },
+        {
+          "text": "a",
+          "startMs": 45225,
+          "endMs": 45275
+        },
+        {
+          "text": "nice",
+          "startMs": 45288,
+          "endMs": 45600
+        },
+        {
+          "text": "café",
+          "startMs": 45613,
+          "endMs": 45975
+        },
+        {
+          "text": "across",
+          "startMs": 45988,
+          "endMs": 46350
+        },
+        {
+          "text": "the",
+          "startMs": 46363,
+          "endMs": 46463
+        },
+        {
+          "text": "street.",
+          "startMs": 46475,
+          "endMs": 46975
+        },
+        {
+          "text": "Try",
+          "startMs": 47838,
+          "endMs": 48075
+        },
+        {
+          "text": "the",
+          "startMs": 48088,
+          "endMs": 48200
+        },
+        {
+          "text": "soup.",
+          "startMs": 48213,
+          "endMs": 48688
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "visitor",
+      "text": "Thank you so much. You've been very helpful.",
+      "key": true,
+      "startMs": 50200,
+      "endMs": 53563,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 50200,
+          "endMs": 50450
+        },
+        {
+          "text": "you",
+          "startMs": 50463,
+          "endMs": 50600
+        },
+        {
+          "text": "so",
+          "startMs": 50613,
+          "endMs": 50863
+        },
+        {
+          "text": "much.",
+          "startMs": 50875,
+          "endMs": 51350
+        },
+        {
+          "text": "You've",
+          "startMs": 52213,
+          "endMs": 52475
+        },
+        {
+          "text": "been",
+          "startMs": 52488,
+          "endMs": 52675
+        },
+        {
+          "text": "very",
+          "startMs": 52688,
+          "endMs": 53013
+        },
+        {
+          "text": "helpful.",
+          "startMs": 53025,
+          "endMs": 53563
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "staff",
+      "text": "My pleasure. Enjoy your day!",
+      "startMs": 55075,
+      "endMs": 57725,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 55075,
+          "endMs": 55263
+        },
+        {
+          "text": "pleasure.",
+          "startMs": 55275,
+          "endMs": 55900
+        },
+        {
+          "text": "Enjoy",
+          "startMs": 56763,
+          "endMs": 57125
+        },
+        {
+          "text": "your",
+          "startMs": 57138,
+          "endMs": 57288
+        },
+        {
+          "text": "day!",
+          "startMs": 57300,
+          "endMs": 57725
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask what to see",
+    "Ask about opening hours",
+    "Get a map and directions"
+  ],
+  "preListening": [
+    "What do you do on your first day in a new city?",
+    "Do you use paper maps or phone maps?"
+  ],
+  "opinions": [
+    "Tourist desks give better advice than the internet.",
+    "Museums are the best place to start in a new city.",
+    "Walking is the best way to see a city."
+  ],
+  "vocabulary": [
+    {
+      "term": "tourist",
+      "meaning": "A person visiting a place for fun.",
+      "example": "At the Tourist Information Desk"
+    },
+    {
+      "term": "old town",
+      "meaning": "The oldest part of a city.",
+      "example": "The old town is beautiful."
+    },
+    {
+      "term": "popular",
+      "meaning": "Liked by many people.",
+      "example": "very popular"
+    },
+    {
+      "term": "open / close",
+      "meaning": "Start / stop being available.",
+      "example": "It opens at ten and closes at five."
+    },
+    {
+      "term": "across the street",
+      "meaning": "On the other side of the road.",
+      "example": "a nice café across the street"
+    },
+    {
+      "term": "Lucky me",
+      "meaning": "I'm lucky.",
+      "example": "Today's Tuesday! Lucky me.",
+      "kind": "idiom"
+    },
+    {
+      "term": "My pleasure",
+      "meaning": "I was happy to help.",
+      "example": "My pleasure. Enjoy your day!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How long is Davis in the city?",
+      "choices": [
+        "One day",
+        "One week",
+        "A month",
+        "Two days"
+      ],
+      "answer": 0,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "When is the museum free?",
+      "choices": [
+        "Mondays",
+        "Tuesdays",
+        "Weekends",
+        "Never"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "How far is the museum?",
+      "choices": [
+        "Five minutes",
+        "A fifteen-minute walk",
+        "An hour",
+        "By bus only"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "You're new in a city with little time. What do you ask?",
+      "choices": [
+        "I only have one day here. What should I see?",
+        "Where's my hotel?",
+        "Is it free?"
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Free days",
+      "body": "Many US museums have a free day or free hours each week. It's always worth asking.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Ask about opening hours for a place you want to visit.",
+    "Ask for a recommendation with \"What should I see?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your day in the city.",
+    "keyPoints": [
+      "only one day",
+      "the art museum is free on Tuesdays",
+      "a fifteen-minute walk",
+      "a café across the street"
+    ]
+  },
+  "investigation": [
+    "Find the opening hours of a museum in your city.",
+    "Find a free map of a city you'd like to visit."
+  ],
+  "related": [
+    "taking-a-taxi",
+    "train-ticket"
+  ],
+  "nextChallenge": "booking-a-tour",
+  "durationMs": 58538
+}
