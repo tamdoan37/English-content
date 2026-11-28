@@ -1,0 +1,1918 @@
+{
+  "id": "parking-ticket-appeal",
+  "title": "Appealing a Parking Ticket",
+  "level": "advanced",
+  "topicId": "daily-life",
+  "summary": "Explaining an unclear sign to a hearing officer with photos and a calm argument.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A small hearing room at the city's parking office."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "driver",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Driver"
+    },
+    {
+      "id": "officer",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Hearing Officer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "officer",
+      "text": "Good morning. You're here to contest a parking citation from March third on Elm Street. Go ahead and tell me what happened.",
+      "startMs": 50,
+      "endMs": 8138,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 50,
+          "endMs": 288
+        },
+        {
+          "text": "morning.",
+          "startMs": 300,
+          "endMs": 813
+        },
+        {
+          "text": "You're",
+          "startMs": 1675,
+          "endMs": 1900
+        },
+        {
+          "text": "here",
+          "startMs": 1913,
+          "endMs": 2163
+        },
+        {
+          "text": "to",
+          "startMs": 2175,
+          "endMs": 2263
+        },
+        {
+          "text": "contest",
+          "startMs": 2275,
+          "endMs": 2650
+        },
+        {
+          "text": "a",
+          "startMs": 2663,
+          "endMs": 2725
+        },
+        {
+          "text": "parking",
+          "startMs": 2738,
+          "endMs": 3100
+        },
+        {
+          "text": "citation",
+          "startMs": 3113,
+          "endMs": 3700
+        },
+        {
+          "text": "from",
+          "startMs": 3713,
+          "endMs": 3875
+        },
+        {
+          "text": "March",
+          "startMs": 3888,
+          "endMs": 4213
+        },
+        {
+          "text": "third",
+          "startMs": 4225,
+          "endMs": 4550
+        },
+        {
+          "text": "on",
+          "startMs": 4563,
+          "endMs": 4713
+        },
+        {
+          "text": "Elm",
+          "startMs": 4725,
+          "endMs": 5300
+        },
+        {
+          "text": "Street.",
+          "startMs": 6175,
+          "endMs": 6450
+        },
+        {
+          "text": "Go",
+          "startMs": 6463,
+          "endMs": 6750
+        },
+        {
+          "text": "ahead",
+          "startMs": 6763,
+          "endMs": 6850
+        },
+        {
+          "text": "and",
+          "startMs": 6863,
+          "endMs": 7075
+        },
+        {
+          "text": "tell",
+          "startMs": 7088,
+          "endMs": 7213
+        },
+        {
+          "text": "me",
+          "startMs": 7225,
+          "endMs": 7338
+        },
+        {
+          "text": "what",
+          "startMs": 7350,
+          "endMs": 7838
+        },
+        {
+          "text": "happened.",
+          "startMs": 7838,
+          "endMs": 8138
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "driver",
+      "text": "Thank you. I parked on Elm at about five fifteen in the evening. I read the sign carefully before I got out, and it said two-hour parking until six.",
+      "key": true,
+      "startMs": 9350,
+      "endMs": 19150,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 9350,
+          "endMs": 9638
+        },
+        {
+          "text": "you.",
+          "startMs": 9650,
+          "endMs": 9988
+        },
+        {
+          "text": "I",
+          "startMs": 10850,
+          "endMs": 10988
+        },
+        {
+          "text": "parked",
+          "startMs": 11000,
+          "endMs": 11300
+        },
+        {
+          "text": "on",
+          "startMs": 11313,
+          "endMs": 11450
+        },
+        {
+          "text": "Elm",
+          "startMs": 11463,
+          "endMs": 11713
+        },
+        {
+          "text": "at",
+          "startMs": 11725,
+          "endMs": 11838
+        },
+        {
+          "text": "about",
+          "startMs": 11850,
+          "endMs": 12113
+        },
+        {
+          "text": "five",
+          "startMs": 12125,
+          "endMs": 12413
+        },
+        {
+          "text": "fifteen",
+          "startMs": 12425,
+          "endMs": 12888
+        },
+        {
+          "text": "in",
+          "startMs": 12900,
+          "endMs": 12975
+        },
+        {
+          "text": "the",
+          "startMs": 12988,
+          "endMs": 13050
+        },
+        {
+          "text": "evening.",
+          "startMs": 13063,
+          "endMs": 13588
+        },
+        {
+          "text": "I",
+          "startMs": 14450,
+          "endMs": 14600
+        },
+        {
+          "text": "read",
+          "startMs": 14613,
+          "endMs": 14825
+        },
+        {
+          "text": "the",
+          "startMs": 14838,
+          "endMs": 14925
+        },
+        {
+          "text": "sign",
+          "startMs": 14938,
+          "endMs": 15300
+        },
+        {
+          "text": "carefully",
+          "startMs": 15313,
+          "endMs": 15800
+        },
+        {
+          "text": "before",
+          "startMs": 15813,
+          "endMs": 16163
+        },
+        {
+          "text": "I",
+          "startMs": 16175,
+          "endMs": 16250
+        },
+        {
+          "text": "got",
+          "startMs": 16263,
+          "endMs": 16463
+        },
+        {
+          "text": "out,",
+          "startMs": 16475,
+          "endMs": 16800
+        },
+        {
+          "text": "and",
+          "startMs": 17025,
+          "endMs": 17113
+        },
+        {
+          "text": "it",
+          "startMs": 17125,
+          "endMs": 17225
+        },
+        {
+          "text": "said",
+          "startMs": 17238,
+          "endMs": 17425
+        },
+        {
+          "text": "two-hour",
+          "startMs": 17438,
+          "endMs": 17825
+        },
+        {
+          "text": "parking",
+          "startMs": 17838,
+          "endMs": 18263
+        },
+        {
+          "text": "until",
+          "startMs": 18275,
+          "endMs": 18550
+        },
+        {
+          "text": "six.",
+          "startMs": 18563,
+          "endMs": 19150
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "officer",
+      "text": "The officer's notes say you were in a tow-away zone during rush hour. That's a hundred-dollar fine.",
+      "startMs": 20663,
+      "endMs": 26463,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 20663,
+          "endMs": 20813
+        },
+        {
+          "text": "officer's",
+          "startMs": 20825,
+          "endMs": 21288
+        },
+        {
+          "text": "notes",
+          "startMs": 21300,
+          "endMs": 21563
+        },
+        {
+          "text": "say",
+          "startMs": 21575,
+          "endMs": 21763
+        },
+        {
+          "text": "you",
+          "startMs": 21775,
+          "endMs": 21913
+        },
+        {
+          "text": "were",
+          "startMs": 21925,
+          "endMs": 22050
+        },
+        {
+          "text": "in",
+          "startMs": 22063,
+          "endMs": 22138
+        },
+        {
+          "text": "a",
+          "startMs": 22150,
+          "endMs": 22213
+        },
+        {
+          "text": "tow-away",
+          "startMs": 22225,
+          "endMs": 22725
+        },
+        {
+          "text": "zone",
+          "startMs": 22738,
+          "endMs": 23100
+        },
+        {
+          "text": "during",
+          "startMs": 23113,
+          "endMs": 23400
+        },
+        {
+          "text": "rush",
+          "startMs": 23413,
+          "endMs": 23650
+        },
+        {
+          "text": "hour.",
+          "startMs": 23663,
+          "endMs": 24063
+        },
+        {
+          "text": "That's",
+          "startMs": 24925,
+          "endMs": 25225
+        },
+        {
+          "text": "a",
+          "startMs": 25238,
+          "endMs": 25300
+        },
+        {
+          "text": "hundred-dollar",
+          "startMs": 25313,
+          "endMs": 25975
+        },
+        {
+          "text": "fine.",
+          "startMs": 25988,
+          "endMs": 26463
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "driver",
+      "text": "I understand. The problem is that the tow-away sign was hidden behind a tree branch. I took photos the next day. Here's the first one, from where I parked.",
+      "key": true,
+      "startMs": 27988,
+      "endMs": 38788,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 27988,
+          "endMs": 28163
+        },
+        {
+          "text": "understand.",
+          "startMs": 28175,
+          "endMs": 28913
+        },
+        {
+          "text": "The",
+          "startMs": 29775,
+          "endMs": 29900
+        },
+        {
+          "text": "problem",
+          "startMs": 29913,
+          "endMs": 30338
+        },
+        {
+          "text": "is",
+          "startMs": 30350,
+          "endMs": 30488
+        },
+        {
+          "text": "that",
+          "startMs": 30500,
+          "endMs": 30625
+        },
+        {
+          "text": "the",
+          "startMs": 30638,
+          "endMs": 30713
+        },
+        {
+          "text": "tow-away",
+          "startMs": 30725,
+          "endMs": 31163
+        },
+        {
+          "text": "sign",
+          "startMs": 31175,
+          "endMs": 31550
+        },
+        {
+          "text": "was",
+          "startMs": 31563,
+          "endMs": 31713
+        },
+        {
+          "text": "hidden",
+          "startMs": 31725,
+          "endMs": 31938
+        },
+        {
+          "text": "behind",
+          "startMs": 31950,
+          "endMs": 32288
+        },
+        {
+          "text": "a",
+          "startMs": 32300,
+          "endMs": 32350
+        },
+        {
+          "text": "tree",
+          "startMs": 32363,
+          "endMs": 32575
+        },
+        {
+          "text": "branch.",
+          "startMs": 32588,
+          "endMs": 33163
+        },
+        {
+          "text": "I",
+          "startMs": 34025,
+          "endMs": 34150
+        },
+        {
+          "text": "took",
+          "startMs": 34163,
+          "endMs": 34388
+        },
+        {
+          "text": "photos",
+          "startMs": 34400,
+          "endMs": 34763
+        },
+        {
+          "text": "the",
+          "startMs": 34775,
+          "endMs": 34850
+        },
+        {
+          "text": "next",
+          "startMs": 34863,
+          "endMs": 35188
+        },
+        {
+          "text": "day.",
+          "startMs": 35200,
+          "endMs": 35550
+        },
+        {
+          "text": "Here's",
+          "startMs": 36413,
+          "endMs": 36725
+        },
+        {
+          "text": "the",
+          "startMs": 36738,
+          "endMs": 36838
+        },
+        {
+          "text": "first",
+          "startMs": 36850,
+          "endMs": 37213
+        },
+        {
+          "text": "one,",
+          "startMs": 37225,
+          "endMs": 37538
+        },
+        {
+          "text": "from",
+          "startMs": 37725,
+          "endMs": 37925
+        },
+        {
+          "text": "where",
+          "startMs": 37938,
+          "endMs": 38113
+        },
+        {
+          "text": "I",
+          "startMs": 38125,
+          "endMs": 38213
+        },
+        {
+          "text": "parked.",
+          "startMs": 38225,
+          "endMs": 38788
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "officer",
+      "text": "I'll take a look. Hmm, I can see part of the sign, but I'll admit the branch covers most of it.",
+      "startMs": 40300,
+      "endMs": 45838,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 40300,
+          "endMs": 40538
+        },
+        {
+          "text": "take",
+          "startMs": 40550,
+          "endMs": 40725
+        },
+        {
+          "text": "a",
+          "startMs": 40738,
+          "endMs": 40813
+        },
+        {
+          "text": "look.",
+          "startMs": 40825,
+          "endMs": 41188
+        },
+        {
+          "text": "Hmm,",
+          "startMs": 42050,
+          "endMs": 42350
+        },
+        {
+          "text": "I",
+          "startMs": 42575,
+          "endMs": 42650
+        },
+        {
+          "text": "can",
+          "startMs": 42663,
+          "endMs": 42788
+        },
+        {
+          "text": "see",
+          "startMs": 42800,
+          "endMs": 42963
+        },
+        {
+          "text": "part",
+          "startMs": 42975,
+          "endMs": 43213
+        },
+        {
+          "text": "of",
+          "startMs": 43225,
+          "endMs": 43300
+        },
+        {
+          "text": "the",
+          "startMs": 43313,
+          "endMs": 43388
+        },
+        {
+          "text": "sign,",
+          "startMs": 43400,
+          "endMs": 43788
+        },
+        {
+          "text": "but",
+          "startMs": 43988,
+          "endMs": 44113
+        },
+        {
+          "text": "I'll",
+          "startMs": 44125,
+          "endMs": 44275
+        },
+        {
+          "text": "admit",
+          "startMs": 44288,
+          "endMs": 44575
+        },
+        {
+          "text": "the",
+          "startMs": 44588,
+          "endMs": 44663
+        },
+        {
+          "text": "branch",
+          "startMs": 44675,
+          "endMs": 44963
+        },
+        {
+          "text": "covers",
+          "startMs": 44975,
+          "endMs": 45300
+        },
+        {
+          "text": "most",
+          "startMs": 45313,
+          "endMs": 45575
+        },
+        {
+          "text": "of",
+          "startMs": 45588,
+          "endMs": 45688
+        },
+        {
+          "text": "it.",
+          "startMs": 45700,
+          "endMs": 45838
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "driver",
+      "text": "And in the second photo, you can see the only sign that's clearly visible from the curb is the two-hour one. A reasonable driver would think it was fine to park there.",
+      "startMs": 47363,
+      "endMs": 56288,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 47363,
+          "endMs": 47538
+        },
+        {
+          "text": "in",
+          "startMs": 47550,
+          "endMs": 47638
+        },
+        {
+          "text": "the",
+          "startMs": 47650,
+          "endMs": 47738
+        },
+        {
+          "text": "second",
+          "startMs": 47750,
+          "endMs": 48113
+        },
+        {
+          "text": "photo,",
+          "startMs": 48125,
+          "endMs": 48600
+        },
+        {
+          "text": "you",
+          "startMs": 48788,
+          "endMs": 48875
+        },
+        {
+          "text": "can",
+          "startMs": 48888,
+          "endMs": 49050
+        },
+        {
+          "text": "see",
+          "startMs": 49063,
+          "endMs": 49213
+        },
+        {
+          "text": "the",
+          "startMs": 49225,
+          "endMs": 49350
+        },
+        {
+          "text": "only",
+          "startMs": 49363,
+          "endMs": 49650
+        },
+        {
+          "text": "sign",
+          "startMs": 49663,
+          "endMs": 50013
+        },
+        {
+          "text": "that's",
+          "startMs": 50025,
+          "endMs": 50250
+        },
+        {
+          "text": "clearly",
+          "startMs": 50263,
+          "endMs": 50675
+        },
+        {
+          "text": "visible",
+          "startMs": 50688,
+          "endMs": 51075
+        },
+        {
+          "text": "from",
+          "startMs": 51088,
+          "endMs": 51225
+        },
+        {
+          "text": "the",
+          "startMs": 51238,
+          "endMs": 51338
+        },
+        {
+          "text": "curb",
+          "startMs": 51350,
+          "endMs": 51650
+        },
+        {
+          "text": "is",
+          "startMs": 51663,
+          "endMs": 51763
+        },
+        {
+          "text": "the",
+          "startMs": 51775,
+          "endMs": 51863
+        },
+        {
+          "text": "two-hour",
+          "startMs": 51875,
+          "endMs": 52300
+        },
+        {
+          "text": "one.",
+          "startMs": 52313,
+          "endMs": 52675
+        },
+        {
+          "text": "A",
+          "startMs": 53538,
+          "endMs": 53663
+        },
+        {
+          "text": "reasonable",
+          "startMs": 53675,
+          "endMs": 54188
+        },
+        {
+          "text": "driver",
+          "startMs": 54200,
+          "endMs": 54588
+        },
+        {
+          "text": "would",
+          "startMs": 54600,
+          "endMs": 54738
+        },
+        {
+          "text": "think",
+          "startMs": 54750,
+          "endMs": 54950
+        },
+        {
+          "text": "it",
+          "startMs": 54963,
+          "endMs": 55038
+        },
+        {
+          "text": "was",
+          "startMs": 55050,
+          "endMs": 55200
+        },
+        {
+          "text": "fine",
+          "startMs": 55213,
+          "endMs": 55500
+        },
+        {
+          "text": "to",
+          "startMs": 55513,
+          "endMs": 55588
+        },
+        {
+          "text": "park",
+          "startMs": 55600,
+          "endMs": 55900
+        },
+        {
+          "text": "there.",
+          "startMs": 55913,
+          "endMs": 56288
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "officer",
+      "text": "I hear you. But drivers are still responsible for checking all the signs on the block, not just the closest one.",
+      "startMs": 57800,
+      "endMs": 64400,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 57800,
+          "endMs": 57963
+        },
+        {
+          "text": "hear",
+          "startMs": 57975,
+          "endMs": 58225
+        },
+        {
+          "text": "you.",
+          "startMs": 58238,
+          "endMs": 58525
+        },
+        {
+          "text": "But",
+          "startMs": 59388,
+          "endMs": 59588
+        },
+        {
+          "text": "drivers",
+          "startMs": 59600,
+          "endMs": 60063
+        },
+        {
+          "text": "are",
+          "startMs": 60075,
+          "endMs": 60163
+        },
+        {
+          "text": "still",
+          "startMs": 60175,
+          "endMs": 60463
+        },
+        {
+          "text": "responsible",
+          "startMs": 60475,
+          "endMs": 61075
+        },
+        {
+          "text": "for",
+          "startMs": 61088,
+          "endMs": 61213
+        },
+        {
+          "text": "checking",
+          "startMs": 61225,
+          "endMs": 61575
+        },
+        {
+          "text": "all",
+          "startMs": 61588,
+          "endMs": 61763
+        },
+        {
+          "text": "the",
+          "startMs": 61775,
+          "endMs": 61888
+        },
+        {
+          "text": "signs",
+          "startMs": 61900,
+          "endMs": 62288
+        },
+        {
+          "text": "on",
+          "startMs": 62300,
+          "endMs": 62388
+        },
+        {
+          "text": "the",
+          "startMs": 62400,
+          "endMs": 62475
+        },
+        {
+          "text": "block,",
+          "startMs": 62488,
+          "endMs": 62863
+        },
+        {
+          "text": "not",
+          "startMs": 63050,
+          "endMs": 63300
+        },
+        {
+          "text": "just",
+          "startMs": 63313,
+          "endMs": 63500
+        },
+        {
+          "text": "the",
+          "startMs": 63513,
+          "endMs": 63588
+        },
+        {
+          "text": "closest",
+          "startMs": 63600,
+          "endMs": 64025
+        },
+        {
+          "text": "one.",
+          "startMs": 64038,
+          "endMs": 64400
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "driver",
+      "text": "That's fair, and I did look up and down the street. I'm not trying to avoid responsibility. I just don't think it's reasonable to expect drivers to see a sign that's mostly blocked.",
+      "key": true,
+      "startMs": 65913,
+      "endMs": 76938,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 65913,
+          "endMs": 66238
+        },
+        {
+          "text": "fair,",
+          "startMs": 66250,
+          "endMs": 66675
+        },
+        {
+          "text": "and",
+          "startMs": 66888,
+          "endMs": 66988
+        },
+        {
+          "text": "I",
+          "startMs": 67000,
+          "endMs": 67063
+        },
+        {
+          "text": "did",
+          "startMs": 67075,
+          "endMs": 67275
+        },
+        {
+          "text": "look",
+          "startMs": 67288,
+          "endMs": 67450
+        },
+        {
+          "text": "up",
+          "startMs": 67463,
+          "endMs": 67613
+        },
+        {
+          "text": "and",
+          "startMs": 67625,
+          "endMs": 67725
+        },
+        {
+          "text": "down",
+          "startMs": 67738,
+          "endMs": 67950
+        },
+        {
+          "text": "the",
+          "startMs": 67963,
+          "endMs": 68038
+        },
+        {
+          "text": "street.",
+          "startMs": 68050,
+          "endMs": 68550
+        },
+        {
+          "text": "I'm",
+          "startMs": 69413,
+          "endMs": 69588
+        },
+        {
+          "text": "not",
+          "startMs": 69600,
+          "endMs": 69800
+        },
+        {
+          "text": "trying",
+          "startMs": 69813,
+          "endMs": 70113
+        },
+        {
+          "text": "to",
+          "startMs": 70125,
+          "endMs": 70225
+        },
+        {
+          "text": "avoid",
+          "startMs": 70238,
+          "endMs": 70563
+        },
+        {
+          "text": "responsibility.",
+          "startMs": 70575,
+          "endMs": 71575
+        },
+        {
+          "text": "I",
+          "startMs": 72438,
+          "endMs": 72600
+        },
+        {
+          "text": "just",
+          "startMs": 72613,
+          "endMs": 72813
+        },
+        {
+          "text": "don't",
+          "startMs": 72825,
+          "endMs": 73025
+        },
+        {
+          "text": "think",
+          "startMs": 73038,
+          "endMs": 73238
+        },
+        {
+          "text": "it's",
+          "startMs": 73250,
+          "endMs": 73413
+        },
+        {
+          "text": "reasonable",
+          "startMs": 73425,
+          "endMs": 73913
+        },
+        {
+          "text": "to",
+          "startMs": 73925,
+          "endMs": 74038
+        },
+        {
+          "text": "expect",
+          "startMs": 74050,
+          "endMs": 74488
+        },
+        {
+          "text": "drivers",
+          "startMs": 74500,
+          "endMs": 74963
+        },
+        {
+          "text": "to",
+          "startMs": 74975,
+          "endMs": 75075
+        },
+        {
+          "text": "see",
+          "startMs": 75088,
+          "endMs": 75288
+        },
+        {
+          "text": "a",
+          "startMs": 75300,
+          "endMs": 75363
+        },
+        {
+          "text": "sign",
+          "startMs": 75375,
+          "endMs": 75750
+        },
+        {
+          "text": "that's",
+          "startMs": 75763,
+          "endMs": 75988
+        },
+        {
+          "text": "mostly",
+          "startMs": 76000,
+          "endMs": 76375
+        },
+        {
+          "text": "blocked.",
+          "startMs": 76388,
+          "endMs": 76938
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "officer",
+      "text": "Did you report the branch to the city?",
+      "startMs": 78450,
+      "endMs": 80188,
+      "words": [
+        {
+          "text": "Did",
+          "startMs": 78450,
+          "endMs": 78650
+        },
+        {
+          "text": "you",
+          "startMs": 78663,
+          "endMs": 78788
+        },
+        {
+          "text": "report",
+          "startMs": 78800,
+          "endMs": 79163
+        },
+        {
+          "text": "the",
+          "startMs": 79175,
+          "endMs": 79263
+        },
+        {
+          "text": "branch",
+          "startMs": 79275,
+          "endMs": 79563
+        },
+        {
+          "text": "to",
+          "startMs": 79575,
+          "endMs": 79675
+        },
+        {
+          "text": "the",
+          "startMs": 79688,
+          "endMs": 79788
+        },
+        {
+          "text": "city?",
+          "startMs": 79800,
+          "endMs": 80188
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "driver",
+      "text": "I did, the same day. Here's the confirmation from the city's service app. They trimmed it last week, which I think shows it was a real problem.",
+      "key": true,
+      "startMs": 81700,
+      "endMs": 90738,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 81700,
+          "endMs": 81850
+        },
+        {
+          "text": "did,",
+          "startMs": 81863,
+          "endMs": 82200
+        },
+        {
+          "text": "the",
+          "startMs": 82338,
+          "endMs": 82438
+        },
+        {
+          "text": "same",
+          "startMs": 82450,
+          "endMs": 82750
+        },
+        {
+          "text": "day.",
+          "startMs": 82763,
+          "endMs": 83163
+        },
+        {
+          "text": "Here's",
+          "startMs": 84025,
+          "endMs": 84313
+        },
+        {
+          "text": "the",
+          "startMs": 84325,
+          "endMs": 84425
+        },
+        {
+          "text": "confirmation",
+          "startMs": 84438,
+          "endMs": 85138
+        },
+        {
+          "text": "from",
+          "startMs": 85150,
+          "endMs": 85300
+        },
+        {
+          "text": "the",
+          "startMs": 85313,
+          "endMs": 85413
+        },
+        {
+          "text": "city's",
+          "startMs": 85425,
+          "endMs": 85738
+        },
+        {
+          "text": "service",
+          "startMs": 85750,
+          "endMs": 86100
+        },
+        {
+          "text": "app.",
+          "startMs": 86113,
+          "endMs": 86463
+        },
+        {
+          "text": "They",
+          "startMs": 87325,
+          "endMs": 87463
+        },
+        {
+          "text": "trimmed",
+          "startMs": 87475,
+          "endMs": 87775
+        },
+        {
+          "text": "it",
+          "startMs": 87788,
+          "endMs": 87900
+        },
+        {
+          "text": "last",
+          "startMs": 87913,
+          "endMs": 88225
+        },
+        {
+          "text": "week,",
+          "startMs": 88238,
+          "endMs": 88575
+        },
+        {
+          "text": "which",
+          "startMs": 88763,
+          "endMs": 88925
+        },
+        {
+          "text": "I",
+          "startMs": 88938,
+          "endMs": 89013
+        },
+        {
+          "text": "think",
+          "startMs": 89025,
+          "endMs": 89275
+        },
+        {
+          "text": "shows",
+          "startMs": 89288,
+          "endMs": 89575
+        },
+        {
+          "text": "it",
+          "startMs": 89588,
+          "endMs": 89675
+        },
+        {
+          "text": "was",
+          "startMs": 89688,
+          "endMs": 89825
+        },
+        {
+          "text": "a",
+          "startMs": 89838,
+          "endMs": 89900
+        },
+        {
+          "text": "real",
+          "startMs": 89913,
+          "endMs": 90163
+        },
+        {
+          "text": "problem.",
+          "startMs": 90175,
+          "endMs": 90738
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "officer",
+      "text": "That's helpful. It shows you acted in good faith, and the city agreed there was an issue.",
+      "startMs": 92250,
+      "endMs": 97688,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 92250,
+          "endMs": 92588
+        },
+        {
+          "text": "helpful.",
+          "startMs": 92600,
+          "endMs": 93163
+        },
+        {
+          "text": "It",
+          "startMs": 94025,
+          "endMs": 94200
+        },
+        {
+          "text": "shows",
+          "startMs": 94213,
+          "endMs": 94538
+        },
+        {
+          "text": "you",
+          "startMs": 94550,
+          "endMs": 94675
+        },
+        {
+          "text": "acted",
+          "startMs": 94688,
+          "endMs": 95000
+        },
+        {
+          "text": "in",
+          "startMs": 95013,
+          "endMs": 95113
+        },
+        {
+          "text": "good",
+          "startMs": 95125,
+          "endMs": 95338
+        },
+        {
+          "text": "faith,",
+          "startMs": 95350,
+          "endMs": 95688
+        },
+        {
+          "text": "and",
+          "startMs": 95875,
+          "endMs": 96000
+        },
+        {
+          "text": "the",
+          "startMs": 96013,
+          "endMs": 96113
+        },
+        {
+          "text": "city",
+          "startMs": 96125,
+          "endMs": 96413
+        },
+        {
+          "text": "agreed",
+          "startMs": 96425,
+          "endMs": 96813
+        },
+        {
+          "text": "there",
+          "startMs": 96825,
+          "endMs": 96963
+        },
+        {
+          "text": "was",
+          "startMs": 96975,
+          "endMs": 97113
+        },
+        {
+          "text": "an",
+          "startMs": 97125,
+          "endMs": 97238
+        },
+        {
+          "text": "issue.",
+          "startMs": 97250,
+          "endMs": 97688
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "driver",
+      "text": "Exactly. I'm asking for the ticket to be dismissed. If that's not possible, I'd ask that the fine at least be reduced.",
+      "startMs": 99200,
+      "endMs": 107313,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 99200,
+          "endMs": 100000
+        },
+        {
+          "text": "I'm",
+          "startMs": 100863,
+          "endMs": 101050
+        },
+        {
+          "text": "asking",
+          "startMs": 101063,
+          "endMs": 101425
+        },
+        {
+          "text": "for",
+          "startMs": 101438,
+          "endMs": 101550
+        },
+        {
+          "text": "the",
+          "startMs": 101563,
+          "endMs": 101650
+        },
+        {
+          "text": "ticket",
+          "startMs": 101663,
+          "endMs": 102000
+        },
+        {
+          "text": "to",
+          "startMs": 102013,
+          "endMs": 102100
+        },
+        {
+          "text": "be",
+          "startMs": 102113,
+          "endMs": 102238
+        },
+        {
+          "text": "dismissed.",
+          "startMs": 102250,
+          "endMs": 102963
+        },
+        {
+          "text": "If",
+          "startMs": 103825,
+          "endMs": 103975
+        },
+        {
+          "text": "that's",
+          "startMs": 103988,
+          "endMs": 104250
+        },
+        {
+          "text": "not",
+          "startMs": 104263,
+          "endMs": 104463
+        },
+        {
+          "text": "possible,",
+          "startMs": 104475,
+          "endMs": 105088
+        },
+        {
+          "text": "I'd",
+          "startMs": 105250,
+          "endMs": 105350
+        },
+        {
+          "text": "ask",
+          "startMs": 105363,
+          "endMs": 105613
+        },
+        {
+          "text": "that",
+          "startMs": 105625,
+          "endMs": 105738
+        },
+        {
+          "text": "the",
+          "startMs": 105750,
+          "endMs": 105825
+        },
+        {
+          "text": "fine",
+          "startMs": 105838,
+          "endMs": 106163
+        },
+        {
+          "text": "at",
+          "startMs": 106175,
+          "endMs": 106288
+        },
+        {
+          "text": "least",
+          "startMs": 106300,
+          "endMs": 106550
+        },
+        {
+          "text": "be",
+          "startMs": 106563,
+          "endMs": 106688
+        },
+        {
+          "text": "reduced.",
+          "startMs": 106700,
+          "endMs": 107313
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "officer",
+      "text": "Given the photos and the trimming record, I'm going to dismiss the citation. You'll get a written decision by mail within ten business days.",
+      "startMs": 108825,
+      "endMs": 116750,
+      "words": [
+        {
+          "text": "Given",
+          "startMs": 108825,
+          "endMs": 109175
+        },
+        {
+          "text": "the",
+          "startMs": 109188,
+          "endMs": 109275
+        },
+        {
+          "text": "photos",
+          "startMs": 109288,
+          "endMs": 109800
+        },
+        {
+          "text": "and",
+          "startMs": 109813,
+          "endMs": 109913
+        },
+        {
+          "text": "the",
+          "startMs": 109925,
+          "endMs": 110025
+        },
+        {
+          "text": "trimming",
+          "startMs": 110038,
+          "endMs": 110400
+        },
+        {
+          "text": "record,",
+          "startMs": 110413,
+          "endMs": 110713
+        },
+        {
+          "text": "I'm",
+          "startMs": 110925,
+          "endMs": 111038
+        },
+        {
+          "text": "going",
+          "startMs": 111050,
+          "endMs": 111300
+        },
+        {
+          "text": "to",
+          "startMs": 111313,
+          "endMs": 111388
+        },
+        {
+          "text": "dismiss",
+          "startMs": 111400,
+          "endMs": 111813
+        },
+        {
+          "text": "the",
+          "startMs": 111825,
+          "endMs": 111938
+        },
+        {
+          "text": "citation.",
+          "startMs": 111950,
+          "endMs": 112700
+        },
+        {
+          "text": "You'll",
+          "startMs": 113563,
+          "endMs": 113813
+        },
+        {
+          "text": "get",
+          "startMs": 113825,
+          "endMs": 113938
+        },
+        {
+          "text": "a",
+          "startMs": 113950,
+          "endMs": 113988
+        },
+        {
+          "text": "written",
+          "startMs": 114000,
+          "endMs": 114263
+        },
+        {
+          "text": "decision",
+          "startMs": 114275,
+          "endMs": 114750
+        },
+        {
+          "text": "by",
+          "startMs": 114763,
+          "endMs": 114900
+        },
+        {
+          "text": "mail",
+          "startMs": 114913,
+          "endMs": 115288
+        },
+        {
+          "text": "within",
+          "startMs": 115300,
+          "endMs": 115600
+        },
+        {
+          "text": "ten",
+          "startMs": 115613,
+          "endMs": 115863
+        },
+        {
+          "text": "business",
+          "startMs": 115875,
+          "endMs": 116238
+        },
+        {
+          "text": "days.",
+          "startMs": 116250,
+          "endMs": 116750
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "driver",
+      "text": "Thank you so much. I really appreciate you hearing me out and looking at the evidence.",
+      "key": true,
+      "startMs": 118263,
+      "endMs": 123425,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 118263,
+          "endMs": 118500
+        },
+        {
+          "text": "you",
+          "startMs": 118513,
+          "endMs": 118613
+        },
+        {
+          "text": "so",
+          "startMs": 118625,
+          "endMs": 118850
+        },
+        {
+          "text": "much.",
+          "startMs": 118863,
+          "endMs": 119413
+        },
+        {
+          "text": "I",
+          "startMs": 120275,
+          "endMs": 120425
+        },
+        {
+          "text": "really",
+          "startMs": 120438,
+          "endMs": 120750
+        },
+        {
+          "text": "appreciate",
+          "startMs": 120763,
+          "endMs": 121338
+        },
+        {
+          "text": "you",
+          "startMs": 121350,
+          "endMs": 121463
+        },
+        {
+          "text": "hearing",
+          "startMs": 121475,
+          "endMs": 121763
+        },
+        {
+          "text": "me",
+          "startMs": 121775,
+          "endMs": 121913
+        },
+        {
+          "text": "out",
+          "startMs": 121925,
+          "endMs": 122175
+        },
+        {
+          "text": "and",
+          "startMs": 122188,
+          "endMs": 122300
+        },
+        {
+          "text": "looking",
+          "startMs": 122313,
+          "endMs": 122613
+        },
+        {
+          "text": "at",
+          "startMs": 122625,
+          "endMs": 122700
+        },
+        {
+          "text": "the",
+          "startMs": 122713,
+          "endMs": 122788
+        },
+        {
+          "text": "evidence.",
+          "startMs": 122800,
+          "endMs": 123425
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Present your side in order with evidence",
+    "Admit what's fair while holding your position",
+    "Ask for a clear outcome with a fallback"
+  ],
+  "preListening": [
+    "Have you ever gotten a ticket you thought was unfair?",
+    "What kind of evidence helps when you disagree with an official decision?"
+  ],
+  "opinions": [
+    "Most parking signs are too confusing.",
+    "It's worth appealing even a small fine.",
+    "Admitting part of the other side's point makes your argument stronger."
+  ],
+  "vocabulary": [
+    {
+      "term": "contest",
+      "meaning": "Formally argue that a decision is wrong.",
+      "example": "You're here to contest a parking citation."
+    },
+    {
+      "term": "citation",
+      "meaning": "An official ticket for breaking a rule.",
+      "example": "a parking citation"
+    },
+    {
+      "term": "tow-away zone",
+      "meaning": "A place where your car can be taken away.",
+      "example": "a tow-away zone during rush hour"
+    },
+    {
+      "term": "curb",
+      "meaning": "The edge of the sidewalk next to the street.",
+      "example": "visible from the curb"
+    },
+    {
+      "term": "reasonable",
+      "meaning": "Fair and sensible.",
+      "example": "A reasonable driver would think it was fine."
+    },
+    {
+      "term": "responsibility",
+      "meaning": "Something that is your duty.",
+      "example": "I'm not trying to avoid responsibility."
+    },
+    {
+      "term": "trim",
+      "meaning": "Cut a little off to make neater.",
+      "example": "They trimmed it last week."
+    },
+    {
+      "term": "dismiss",
+      "meaning": "Officially cancel a ticket or case.",
+      "example": "I'm going to dismiss the citation."
+    },
+    {
+      "term": "evidence",
+      "meaning": "Facts or things that prove something.",
+      "example": "looking at the evidence"
+    },
+    {
+      "term": "in good faith",
+      "meaning": "Honestly, with good intentions.",
+      "example": "You acted in good faith.",
+      "kind": "idiom"
+    },
+    {
+      "term": "I hear you",
+      "meaning": "I understand your point (but…).",
+      "example": "I hear you. But drivers are still responsible…",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What did the visible sign say?",
+      "choices": [
+        "No parking",
+        "Two-hour parking until six",
+        "Tow-away zone",
+        "Permit only"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why couldn't Jenny see the tow-away sign?",
+      "choices": [
+        "It was dark",
+        "A tree branch was covering it",
+        "It was on another street",
+        "It fell down"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What extra proof did she bring?",
+      "choices": [
+        "A witness",
+        "A confirmation that she reported the branch",
+        "A letter from her boss",
+        "A receipt"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What did the officer decide?",
+      "choices": [
+        "She pays half",
+        "She pays the full fine",
+        "The citation is dismissed",
+        "A new hearing"
+      ],
+      "answer": 2,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "You want to accept part of someone's point but keep your position. What can you say?",
+      "choices": [
+        "That's fair, and I did… I just don't think…",
+        "You're wrong.",
+        "Okay, I'll pay."
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Ask with a fallback",
+      "body": "\"I'm asking for X. If that's not possible, I'd ask for Y.\" gives the decision-maker an easy second option. It's common in US appeals and negotiations.",
+      "lineId": "l12"
+    },
+    {
+      "title": "Concede, then hold",
+      "body": "\"That's fair, and…\" admits a good point without giving up your own. It makes you sound reasonable, which is persuasive.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Explain something unfair that happened to you in four steps: what happened, the evidence, what's fair, what you're asking for.",
+    "Practice \"I'm asking for… If that's not possible, I'd ask…\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how your parking ticket hearing went.",
+    "keyPoints": [
+      "a branch hid the tow-away sign",
+      "photos from the curb",
+      "she reported the branch and the city trimmed it",
+      "the ticket was dismissed"
+    ]
+  },
+  "investigation": [
+    "Find how to appeal a parking ticket in your city. How many days do you have?",
+    "Take a photo of a confusing sign near you and describe the problem in English."
+  ],
+  "related": [
+    "billing-dispute",
+    "salary-negotiation"
+  ],
+  "durationMs": 124238
+}

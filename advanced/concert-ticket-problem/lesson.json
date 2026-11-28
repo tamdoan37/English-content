@@ -1,0 +1,1966 @@
+{
+  "id": "concert-ticket-problem",
+  "title": "A Concert Ticket Problem",
+  "level": "advanced",
+  "topicId": "leisure",
+  "summary": "Duplicate tickets at the door; sorting it out fast before the show starts.",
+  "sceneKey": "ticket_booth",
+  "scene": {
+    "description": "The box office of a concert hall, ten minutes before the show."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "fan",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Concertgoer"
+    },
+    {
+      "id": "staff",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Box Office Staff"
+    },
+    {
+      "id": "friend",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "fan",
+      "text": "Hi, sorry to rush you. The scanner at the door said our tickets were already used, but we just got here. The show starts in ten minutes.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 8950,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 363
+        },
+        {
+          "text": "sorry",
+          "startMs": 613,
+          "endMs": 875
+        },
+        {
+          "text": "to",
+          "startMs": 900,
+          "endMs": 988
+        },
+        {
+          "text": "rush",
+          "startMs": 1000,
+          "endMs": 1238
+        },
+        {
+          "text": "you.",
+          "startMs": 1263,
+          "endMs": 1463
+        },
+        {
+          "text": "The",
+          "startMs": 2350,
+          "endMs": 2488
+        },
+        {
+          "text": "scanner",
+          "startMs": 2513,
+          "endMs": 2888
+        },
+        {
+          "text": "at",
+          "startMs": 2900,
+          "endMs": 2975
+        },
+        {
+          "text": "the",
+          "startMs": 3000,
+          "endMs": 3113
+        },
+        {
+          "text": "door",
+          "startMs": 3138,
+          "endMs": 3375
+        },
+        {
+          "text": "said",
+          "startMs": 3400,
+          "endMs": 3600
+        },
+        {
+          "text": "our",
+          "startMs": 3625,
+          "endMs": 3725
+        },
+        {
+          "text": "tickets",
+          "startMs": 3738,
+          "endMs": 4113
+        },
+        {
+          "text": "were",
+          "startMs": 4125,
+          "endMs": 4275
+        },
+        {
+          "text": "already",
+          "startMs": 4300,
+          "endMs": 4675
+        },
+        {
+          "text": "used,",
+          "startMs": 4700,
+          "endMs": 5100
+        },
+        {
+          "text": "but",
+          "startMs": 5325,
+          "endMs": 5463
+        },
+        {
+          "text": "we",
+          "startMs": 5488,
+          "endMs": 5588
+        },
+        {
+          "text": "just",
+          "startMs": 5600,
+          "endMs": 5813
+        },
+        {
+          "text": "got",
+          "startMs": 5838,
+          "endMs": 6038
+        },
+        {
+          "text": "here.",
+          "startMs": 6050,
+          "endMs": 6400
+        },
+        {
+          "text": "The",
+          "startMs": 7275,
+          "endMs": 7413
+        },
+        {
+          "text": "show",
+          "startMs": 7425,
+          "endMs": 7675
+        },
+        {
+          "text": "starts",
+          "startMs": 7700,
+          "endMs": 8088
+        },
+        {
+          "text": "in",
+          "startMs": 8100,
+          "endMs": 8225
+        },
+        {
+          "text": "ten",
+          "startMs": 8250,
+          "endMs": 8463
+        },
+        {
+          "text": "minutes.",
+          "startMs": 8488,
+          "endMs": 8950
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "staff",
+      "text": "Okay, let's figure this out quickly. Can I see the tickets and the card you bought them with?",
+      "startMs": 10463,
+      "endMs": 15813,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 10463,
+          "endMs": 10963
+        },
+        {
+          "text": "let's",
+          "startMs": 11125,
+          "endMs": 11350
+        },
+        {
+          "text": "figure",
+          "startMs": 11363,
+          "endMs": 11638
+        },
+        {
+          "text": "this",
+          "startMs": 11650,
+          "endMs": 11838
+        },
+        {
+          "text": "out",
+          "startMs": 11850,
+          "endMs": 12013
+        },
+        {
+          "text": "quickly.",
+          "startMs": 12025,
+          "endMs": 12588
+        },
+        {
+          "text": "Can",
+          "startMs": 13450,
+          "endMs": 13613
+        },
+        {
+          "text": "I",
+          "startMs": 13625,
+          "endMs": 13700
+        },
+        {
+          "text": "see",
+          "startMs": 13713,
+          "endMs": 13875
+        },
+        {
+          "text": "the",
+          "startMs": 13888,
+          "endMs": 13988
+        },
+        {
+          "text": "tickets",
+          "startMs": 14000,
+          "endMs": 14400
+        },
+        {
+          "text": "and",
+          "startMs": 14413,
+          "endMs": 14525
+        },
+        {
+          "text": "the",
+          "startMs": 14538,
+          "endMs": 14625
+        },
+        {
+          "text": "card",
+          "startMs": 14638,
+          "endMs": 14925
+        },
+        {
+          "text": "you",
+          "startMs": 14938,
+          "endMs": 15025
+        },
+        {
+          "text": "bought",
+          "startMs": 15038,
+          "endMs": 15263
+        },
+        {
+          "text": "them",
+          "startMs": 15275,
+          "endMs": 15425
+        },
+        {
+          "text": "with?",
+          "startMs": 15438,
+          "endMs": 15813
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "fan",
+      "text": "Here's my phone with the tickets, and here's my card. I bought them from your website in June.",
+      "startMs": 17325,
+      "endMs": 22838,
+      "words": [
+        {
+          "text": "Here's",
+          "startMs": 17325,
+          "endMs": 17600
+        },
+        {
+          "text": "my",
+          "startMs": 17625,
+          "endMs": 17750
+        },
+        {
+          "text": "phone",
+          "startMs": 17775,
+          "endMs": 18038
+        },
+        {
+          "text": "with",
+          "startMs": 18050,
+          "endMs": 18188
+        },
+        {
+          "text": "the",
+          "startMs": 18213,
+          "endMs": 18313
+        },
+        {
+          "text": "tickets,",
+          "startMs": 18338,
+          "endMs": 18713
+        },
+        {
+          "text": "and",
+          "startMs": 18863,
+          "endMs": 19000
+        },
+        {
+          "text": "here's",
+          "startMs": 19025,
+          "endMs": 19263
+        },
+        {
+          "text": "my",
+          "startMs": 19288,
+          "endMs": 19425
+        },
+        {
+          "text": "card.",
+          "startMs": 19450,
+          "endMs": 19900
+        },
+        {
+          "text": "I",
+          "startMs": 20775,
+          "endMs": 20938
+        },
+        {
+          "text": "bought",
+          "startMs": 20963,
+          "endMs": 21225
+        },
+        {
+          "text": "them",
+          "startMs": 21250,
+          "endMs": 21400
+        },
+        {
+          "text": "from",
+          "startMs": 21425,
+          "endMs": 21600
+        },
+        {
+          "text": "your",
+          "startMs": 21625,
+          "endMs": 21800
+        },
+        {
+          "text": "website",
+          "startMs": 21825,
+          "endMs": 22288
+        },
+        {
+          "text": "in",
+          "startMs": 22300,
+          "endMs": 22413
+        },
+        {
+          "text": "June.",
+          "startMs": 22438,
+          "endMs": 22838
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "staff",
+      "text": "Thanks. I see your order. It looks like someone scanned two tickets with the same barcodes about twenty minutes ago.",
+      "startMs": 24375,
+      "endMs": 31925,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 24375,
+          "endMs": 24975
+        },
+        {
+          "text": "I",
+          "startMs": 25838,
+          "endMs": 25975
+        },
+        {
+          "text": "see",
+          "startMs": 25988,
+          "endMs": 26175
+        },
+        {
+          "text": "your",
+          "startMs": 26188,
+          "endMs": 26363
+        },
+        {
+          "text": "order.",
+          "startMs": 26375,
+          "endMs": 26825
+        },
+        {
+          "text": "It",
+          "startMs": 27688,
+          "endMs": 27863
+        },
+        {
+          "text": "looks",
+          "startMs": 27875,
+          "endMs": 28088
+        },
+        {
+          "text": "like",
+          "startMs": 28100,
+          "endMs": 28275
+        },
+        {
+          "text": "someone",
+          "startMs": 28288,
+          "endMs": 28613
+        },
+        {
+          "text": "scanned",
+          "startMs": 28625,
+          "endMs": 28950
+        },
+        {
+          "text": "two",
+          "startMs": 28963,
+          "endMs": 29125
+        },
+        {
+          "text": "tickets",
+          "startMs": 29138,
+          "endMs": 29588
+        },
+        {
+          "text": "with",
+          "startMs": 29600,
+          "endMs": 29713
+        },
+        {
+          "text": "the",
+          "startMs": 29725,
+          "endMs": 29813
+        },
+        {
+          "text": "same",
+          "startMs": 29825,
+          "endMs": 30100
+        },
+        {
+          "text": "barcodes",
+          "startMs": 30113,
+          "endMs": 30625
+        },
+        {
+          "text": "about",
+          "startMs": 30638,
+          "endMs": 30900
+        },
+        {
+          "text": "twenty",
+          "startMs": 30913,
+          "endMs": 31200
+        },
+        {
+          "text": "minutes",
+          "startMs": 31213,
+          "endMs": 31525
+        },
+        {
+          "text": "ago.",
+          "startMs": 31538,
+          "endMs": 31925
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "friend",
+      "text": "Wait, how is that possible? We never sent them to anyone.",
+      "direction": "frustrated",
+      "startMs": 33438,
+      "endMs": 37625,
+      "words": [
+        {
+          "text": "Wait,",
+          "startMs": 33438,
+          "endMs": 33888
+        },
+        {
+          "text": "how",
+          "startMs": 34188,
+          "endMs": 34338
+        },
+        {
+          "text": "is",
+          "startMs": 34350,
+          "endMs": 34438
+        },
+        {
+          "text": "that",
+          "startMs": 34450,
+          "endMs": 34625
+        },
+        {
+          "text": "possible?",
+          "startMs": 34638,
+          "endMs": 35288
+        },
+        {
+          "text": "We",
+          "startMs": 36163,
+          "endMs": 36300
+        },
+        {
+          "text": "never",
+          "startMs": 36313,
+          "endMs": 36575
+        },
+        {
+          "text": "sent",
+          "startMs": 36588,
+          "endMs": 36813
+        },
+        {
+          "text": "them",
+          "startMs": 36825,
+          "endMs": 36950
+        },
+        {
+          "text": "to",
+          "startMs": 36963,
+          "endMs": 37063
+        },
+        {
+          "text": "anyone.",
+          "startMs": 37075,
+          "endMs": 37625
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "staff",
+      "text": "It usually happens when someone takes a screenshot of a ticket from a shared photo or an email. Have you posted a picture of them anywhere?",
+      "startMs": 39138,
+      "endMs": 46763,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 39138,
+          "endMs": 39300
+        },
+        {
+          "text": "usually",
+          "startMs": 39313,
+          "endMs": 39713
+        },
+        {
+          "text": "happens",
+          "startMs": 39725,
+          "endMs": 40200
+        },
+        {
+          "text": "when",
+          "startMs": 40213,
+          "endMs": 40375
+        },
+        {
+          "text": "someone",
+          "startMs": 40388,
+          "endMs": 40688
+        },
+        {
+          "text": "takes",
+          "startMs": 40700,
+          "endMs": 40938
+        },
+        {
+          "text": "a",
+          "startMs": 40950,
+          "endMs": 41013
+        },
+        {
+          "text": "screenshot",
+          "startMs": 41025,
+          "endMs": 41588
+        },
+        {
+          "text": "of",
+          "startMs": 41600,
+          "endMs": 41663
+        },
+        {
+          "text": "a",
+          "startMs": 41675,
+          "endMs": 41738
+        },
+        {
+          "text": "ticket",
+          "startMs": 41750,
+          "endMs": 42125
+        },
+        {
+          "text": "from",
+          "startMs": 42138,
+          "endMs": 42288
+        },
+        {
+          "text": "a",
+          "startMs": 42300,
+          "endMs": 42350
+        },
+        {
+          "text": "shared",
+          "startMs": 42363,
+          "endMs": 42675
+        },
+        {
+          "text": "photo",
+          "startMs": 42688,
+          "endMs": 43188
+        },
+        {
+          "text": "or",
+          "startMs": 43200,
+          "endMs": 43363
+        },
+        {
+          "text": "an",
+          "startMs": 43375,
+          "endMs": 43475
+        },
+        {
+          "text": "email.",
+          "startMs": 43488,
+          "endMs": 44000
+        },
+        {
+          "text": "Have",
+          "startMs": 44863,
+          "endMs": 45038
+        },
+        {
+          "text": "you",
+          "startMs": 45050,
+          "endMs": 45163
+        },
+        {
+          "text": "posted",
+          "startMs": 45175,
+          "endMs": 45550
+        },
+        {
+          "text": "a",
+          "startMs": 45563,
+          "endMs": 45613
+        },
+        {
+          "text": "picture",
+          "startMs": 45625,
+          "endMs": 45988
+        },
+        {
+          "text": "of",
+          "startMs": 46000,
+          "endMs": 46063
+        },
+        {
+          "text": "them",
+          "startMs": 46075,
+          "endMs": 46225
+        },
+        {
+          "text": "anywhere?",
+          "startMs": 46238,
+          "endMs": 46763
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "fan",
+      "text": "Oh no. I posted a photo when I bought them. I was excited. I didn't think anyone could use it.",
+      "key": true,
+      "direction": "sighing",
+      "startMs": 48275,
+      "endMs": 56738,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 48275,
+          "endMs": 48475
+        },
+        {
+          "text": "no.",
+          "startMs": 48488,
+          "endMs": 49063
+        },
+        {
+          "text": "I",
+          "startMs": 49938,
+          "endMs": 50100
+        },
+        {
+          "text": "posted",
+          "startMs": 50113,
+          "endMs": 50600
+        },
+        {
+          "text": "a",
+          "startMs": 50613,
+          "endMs": 50675
+        },
+        {
+          "text": "photo",
+          "startMs": 50688,
+          "endMs": 51088
+        },
+        {
+          "text": "when",
+          "startMs": 51100,
+          "endMs": 51225
+        },
+        {
+          "text": "I",
+          "startMs": 51238,
+          "endMs": 51300
+        },
+        {
+          "text": "bought",
+          "startMs": 51313,
+          "endMs": 51650
+        },
+        {
+          "text": "them.",
+          "startMs": 51663,
+          "endMs": 51975
+        },
+        {
+          "text": "I",
+          "startMs": 52838,
+          "endMs": 53025
+        },
+        {
+          "text": "was",
+          "startMs": 53038,
+          "endMs": 53238
+        },
+        {
+          "text": "excited.",
+          "startMs": 53250,
+          "endMs": 53938
+        },
+        {
+          "text": "I",
+          "startMs": 54813,
+          "endMs": 54938
+        },
+        {
+          "text": "didn't",
+          "startMs": 54950,
+          "endMs": 55200
+        },
+        {
+          "text": "think",
+          "startMs": 55213,
+          "endMs": 55525
+        },
+        {
+          "text": "anyone",
+          "startMs": 55538,
+          "endMs": 55963
+        },
+        {
+          "text": "could",
+          "startMs": 55975,
+          "endMs": 56175
+        },
+        {
+          "text": "use",
+          "startMs": 56188,
+          "endMs": 56475
+        },
+        {
+          "text": "it.",
+          "startMs": 56488,
+          "endMs": 56738
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "staff",
+      "text": "That's probably it, unfortunately. The good news is your order is in your name, and you have the card you paid with. That's what matters.",
+      "startMs": 58263,
+      "endMs": 66688,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 58263,
+          "endMs": 58538
+        },
+        {
+          "text": "probably",
+          "startMs": 58550,
+          "endMs": 59038
+        },
+        {
+          "text": "it,",
+          "startMs": 59050,
+          "endMs": 59238
+        },
+        {
+          "text": "unfortunately.",
+          "startMs": 59375,
+          "endMs": 60300
+        },
+        {
+          "text": "The",
+          "startMs": 61163,
+          "endMs": 61288
+        },
+        {
+          "text": "good",
+          "startMs": 61300,
+          "endMs": 61488
+        },
+        {
+          "text": "news",
+          "startMs": 61500,
+          "endMs": 61788
+        },
+        {
+          "text": "is",
+          "startMs": 61800,
+          "endMs": 61913
+        },
+        {
+          "text": "your",
+          "startMs": 61925,
+          "endMs": 62063
+        },
+        {
+          "text": "order",
+          "startMs": 62075,
+          "endMs": 62338
+        },
+        {
+          "text": "is",
+          "startMs": 62350,
+          "endMs": 62463
+        },
+        {
+          "text": "in",
+          "startMs": 62475,
+          "endMs": 62563
+        },
+        {
+          "text": "your",
+          "startMs": 62575,
+          "endMs": 62688
+        },
+        {
+          "text": "name,",
+          "startMs": 62700,
+          "endMs": 63050
+        },
+        {
+          "text": "and",
+          "startMs": 63275,
+          "endMs": 63363
+        },
+        {
+          "text": "you",
+          "startMs": 63375,
+          "endMs": 63450
+        },
+        {
+          "text": "have",
+          "startMs": 63463,
+          "endMs": 63575
+        },
+        {
+          "text": "the",
+          "startMs": 63588,
+          "endMs": 63675
+        },
+        {
+          "text": "card",
+          "startMs": 63688,
+          "endMs": 63988
+        },
+        {
+          "text": "you",
+          "startMs": 64000,
+          "endMs": 64088
+        },
+        {
+          "text": "paid",
+          "startMs": 64100,
+          "endMs": 64350
+        },
+        {
+          "text": "with.",
+          "startMs": 64363,
+          "endMs": 64725
+        },
+        {
+          "text": "That's",
+          "startMs": 65588,
+          "endMs": 65875
+        },
+        {
+          "text": "what",
+          "startMs": 65888,
+          "endMs": 66038
+        },
+        {
+          "text": "matters.",
+          "startMs": 66050,
+          "endMs": 66688
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "fan",
+      "text": "So what can we do? We really don't want to miss the show. We've been looking forward to this for months.",
+      "key": true,
+      "startMs": 68200,
+      "endMs": 75088,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 68200,
+          "endMs": 68413
+        },
+        {
+          "text": "what",
+          "startMs": 68438,
+          "endMs": 68600
+        },
+        {
+          "text": "can",
+          "startMs": 68625,
+          "endMs": 68775
+        },
+        {
+          "text": "we",
+          "startMs": 68800,
+          "endMs": 68925
+        },
+        {
+          "text": "do?",
+          "startMs": 68938,
+          "endMs": 69263
+        },
+        {
+          "text": "We",
+          "startMs": 70138,
+          "endMs": 70338
+        },
+        {
+          "text": "really",
+          "startMs": 70363,
+          "endMs": 70650
+        },
+        {
+          "text": "don't",
+          "startMs": 70675,
+          "endMs": 70925
+        },
+        {
+          "text": "want",
+          "startMs": 70950,
+          "endMs": 71150
+        },
+        {
+          "text": "to",
+          "startMs": 71163,
+          "endMs": 71238
+        },
+        {
+          "text": "miss",
+          "startMs": 71263,
+          "endMs": 71488
+        },
+        {
+          "text": "the",
+          "startMs": 71513,
+          "endMs": 71613
+        },
+        {
+          "text": "show.",
+          "startMs": 71625,
+          "endMs": 72075
+        },
+        {
+          "text": "We've",
+          "startMs": 72963,
+          "endMs": 73188
+        },
+        {
+          "text": "been",
+          "startMs": 73213,
+          "endMs": 73363
+        },
+        {
+          "text": "looking",
+          "startMs": 73375,
+          "endMs": 73675
+        },
+        {
+          "text": "forward",
+          "startMs": 73688,
+          "endMs": 74113
+        },
+        {
+          "text": "to",
+          "startMs": 74138,
+          "endMs": 74238
+        },
+        {
+          "text": "this",
+          "startMs": 74263,
+          "endMs": 74450
+        },
+        {
+          "text": "for",
+          "startMs": 74475,
+          "endMs": 74613
+        },
+        {
+          "text": "months.",
+          "startMs": 74638,
+          "endMs": 75088
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "staff",
+      "text": "Here's what I can do. I'll cancel the old barcodes and print you two new paper tickets. The seats might not be the same, because the people who used them are probably sitting there.",
+      "startMs": 76613,
+      "endMs": 87175,
+      "words": [
+        {
+          "text": "Here's",
+          "startMs": 76613,
+          "endMs": 76913
+        },
+        {
+          "text": "what",
+          "startMs": 76925,
+          "endMs": 77050
+        },
+        {
+          "text": "I",
+          "startMs": 77063,
+          "endMs": 77150
+        },
+        {
+          "text": "can",
+          "startMs": 77163,
+          "endMs": 77350
+        },
+        {
+          "text": "do.",
+          "startMs": 77363,
+          "endMs": 77738
+        },
+        {
+          "text": "I'll",
+          "startMs": 78600,
+          "endMs": 78763
+        },
+        {
+          "text": "cancel",
+          "startMs": 78775,
+          "endMs": 79113
+        },
+        {
+          "text": "the",
+          "startMs": 79125,
+          "endMs": 79238
+        },
+        {
+          "text": "old",
+          "startMs": 79250,
+          "endMs": 79463
+        },
+        {
+          "text": "barcodes",
+          "startMs": 79475,
+          "endMs": 80013
+        },
+        {
+          "text": "and",
+          "startMs": 80025,
+          "endMs": 80163
+        },
+        {
+          "text": "print",
+          "startMs": 80175,
+          "endMs": 80425
+        },
+        {
+          "text": "you",
+          "startMs": 80438,
+          "endMs": 80563
+        },
+        {
+          "text": "two",
+          "startMs": 80575,
+          "endMs": 80775
+        },
+        {
+          "text": "new",
+          "startMs": 80788,
+          "endMs": 80913
+        },
+        {
+          "text": "paper",
+          "startMs": 80925,
+          "endMs": 81275
+        },
+        {
+          "text": "tickets.",
+          "startMs": 81288,
+          "endMs": 81913
+        },
+        {
+          "text": "The",
+          "startMs": 82775,
+          "endMs": 82913
+        },
+        {
+          "text": "seats",
+          "startMs": 82925,
+          "endMs": 83238
+        },
+        {
+          "text": "might",
+          "startMs": 83250,
+          "endMs": 83463
+        },
+        {
+          "text": "not",
+          "startMs": 83475,
+          "endMs": 83650
+        },
+        {
+          "text": "be",
+          "startMs": 83663,
+          "endMs": 83763
+        },
+        {
+          "text": "the",
+          "startMs": 83775,
+          "endMs": 83875
+        },
+        {
+          "text": "same,",
+          "startMs": 83888,
+          "endMs": 84338
+        },
+        {
+          "text": "because",
+          "startMs": 84475,
+          "endMs": 84775
+        },
+        {
+          "text": "the",
+          "startMs": 84788,
+          "endMs": 84875
+        },
+        {
+          "text": "people",
+          "startMs": 84888,
+          "endMs": 85213
+        },
+        {
+          "text": "who",
+          "startMs": 85225,
+          "endMs": 85338
+        },
+        {
+          "text": "used",
+          "startMs": 85350,
+          "endMs": 85663
+        },
+        {
+          "text": "them",
+          "startMs": 85675,
+          "endMs": 85838
+        },
+        {
+          "text": "are",
+          "startMs": 85850,
+          "endMs": 85963
+        },
+        {
+          "text": "probably",
+          "startMs": 85975,
+          "endMs": 86450
+        },
+        {
+          "text": "sitting",
+          "startMs": 86463,
+          "endMs": 86800
+        },
+        {
+          "text": "there.",
+          "startMs": 86813,
+          "endMs": 87175
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "friend",
+      "text": "Could security ask them to move? Those were really good seats.",
+      "key": true,
+      "startMs": 88688,
+      "endMs": 92900,
+      "words": [
+        {
+          "text": "Could",
+          "startMs": 88688,
+          "endMs": 88913
+        },
+        {
+          "text": "security",
+          "startMs": 88925,
+          "endMs": 89450
+        },
+        {
+          "text": "ask",
+          "startMs": 89463,
+          "endMs": 89713
+        },
+        {
+          "text": "them",
+          "startMs": 89725,
+          "endMs": 89875
+        },
+        {
+          "text": "to",
+          "startMs": 89888,
+          "endMs": 89975
+        },
+        {
+          "text": "move?",
+          "startMs": 89988,
+          "endMs": 90438
+        },
+        {
+          "text": "Those",
+          "startMs": 91313,
+          "endMs": 91650
+        },
+        {
+          "text": "were",
+          "startMs": 91663,
+          "endMs": 91813
+        },
+        {
+          "text": "really",
+          "startMs": 91825,
+          "endMs": 92100
+        },
+        {
+          "text": "good",
+          "startMs": 92113,
+          "endMs": 92363
+        },
+        {
+          "text": "seats.",
+          "startMs": 92375,
+          "endMs": 92900
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "staff",
+      "text": "I can report it, and they'll check, but I can't promise anything before the show starts. If you'd like to get in quickly, I can put you in two open seats in the same section right now.",
+      "startMs": 94425,
+      "endMs": 104763,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 94425,
+          "endMs": 94563
+        },
+        {
+          "text": "can",
+          "startMs": 94575,
+          "endMs": 94725
+        },
+        {
+          "text": "report",
+          "startMs": 94738,
+          "endMs": 95075
+        },
+        {
+          "text": "it,",
+          "startMs": 95088,
+          "endMs": 95275
+        },
+        {
+          "text": "and",
+          "startMs": 95463,
+          "endMs": 95563
+        },
+        {
+          "text": "they'll",
+          "startMs": 95575,
+          "endMs": 95738
+        },
+        {
+          "text": "check,",
+          "startMs": 95750,
+          "endMs": 96200
+        },
+        {
+          "text": "but",
+          "startMs": 96350,
+          "endMs": 96488
+        },
+        {
+          "text": "I",
+          "startMs": 96500,
+          "endMs": 96575
+        },
+        {
+          "text": "can't",
+          "startMs": 96588,
+          "endMs": 96838
+        },
+        {
+          "text": "promise",
+          "startMs": 96850,
+          "endMs": 97225
+        },
+        {
+          "text": "anything",
+          "startMs": 97238,
+          "endMs": 97675
+        },
+        {
+          "text": "before",
+          "startMs": 97688,
+          "endMs": 97975
+        },
+        {
+          "text": "the",
+          "startMs": 97988,
+          "endMs": 98075
+        },
+        {
+          "text": "show",
+          "startMs": 98088,
+          "endMs": 98325
+        },
+        {
+          "text": "starts.",
+          "startMs": 98338,
+          "endMs": 98963
+        },
+        {
+          "text": "If",
+          "startMs": 99825,
+          "endMs": 99988
+        },
+        {
+          "text": "you'd",
+          "startMs": 100000,
+          "endMs": 100163
+        },
+        {
+          "text": "like",
+          "startMs": 100175,
+          "endMs": 100363
+        },
+        {
+          "text": "to",
+          "startMs": 100375,
+          "endMs": 100463
+        },
+        {
+          "text": "get",
+          "startMs": 100475,
+          "endMs": 100638
+        },
+        {
+          "text": "in",
+          "startMs": 100650,
+          "endMs": 100763
+        },
+        {
+          "text": "quickly,",
+          "startMs": 100775,
+          "endMs": 101313
+        },
+        {
+          "text": "I",
+          "startMs": 101550,
+          "endMs": 101650
+        },
+        {
+          "text": "can",
+          "startMs": 101663,
+          "endMs": 101825
+        },
+        {
+          "text": "put",
+          "startMs": 101838,
+          "endMs": 102025
+        },
+        {
+          "text": "you",
+          "startMs": 102038,
+          "endMs": 102150
+        },
+        {
+          "text": "in",
+          "startMs": 102163,
+          "endMs": 102288
+        },
+        {
+          "text": "two",
+          "startMs": 102300,
+          "endMs": 102550
+        },
+        {
+          "text": "open",
+          "startMs": 102563,
+          "endMs": 102863
+        },
+        {
+          "text": "seats",
+          "startMs": 102875,
+          "endMs": 103250
+        },
+        {
+          "text": "in",
+          "startMs": 103263,
+          "endMs": 103363
+        },
+        {
+          "text": "the",
+          "startMs": 103375,
+          "endMs": 103463
+        },
+        {
+          "text": "same",
+          "startMs": 103475,
+          "endMs": 103763
+        },
+        {
+          "text": "section",
+          "startMs": 103775,
+          "endMs": 104213
+        },
+        {
+          "text": "right",
+          "startMs": 104225,
+          "endMs": 104413
+        },
+        {
+          "text": "now.",
+          "startMs": 104425,
+          "endMs": 104763
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "fan",
+      "text": "Let's take the open seats. I'd rather see the start than argue about it. Can you still report the other people?",
+      "startMs": 106275,
+      "endMs": 113700,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 106275,
+          "endMs": 106600
+        },
+        {
+          "text": "take",
+          "startMs": 106613,
+          "endMs": 106825
+        },
+        {
+          "text": "the",
+          "startMs": 106850,
+          "endMs": 106975
+        },
+        {
+          "text": "open",
+          "startMs": 106988,
+          "endMs": 107313
+        },
+        {
+          "text": "seats.",
+          "startMs": 107338,
+          "endMs": 107825
+        },
+        {
+          "text": "I'd",
+          "startMs": 108688,
+          "endMs": 108938
+        },
+        {
+          "text": "rather",
+          "startMs": 108950,
+          "endMs": 109238
+        },
+        {
+          "text": "see",
+          "startMs": 109250,
+          "endMs": 109450
+        },
+        {
+          "text": "the",
+          "startMs": 109475,
+          "endMs": 109600
+        },
+        {
+          "text": "start",
+          "startMs": 109625,
+          "endMs": 109925
+        },
+        {
+          "text": "than",
+          "startMs": 109950,
+          "endMs": 110113
+        },
+        {
+          "text": "argue",
+          "startMs": 110138,
+          "endMs": 110450
+        },
+        {
+          "text": "about",
+          "startMs": 110475,
+          "endMs": 110775
+        },
+        {
+          "text": "it.",
+          "startMs": 110788,
+          "endMs": 110963
+        },
+        {
+          "text": "Can",
+          "startMs": 111838,
+          "endMs": 112025
+        },
+        {
+          "text": "you",
+          "startMs": 112050,
+          "endMs": 112150
+        },
+        {
+          "text": "still",
+          "startMs": 112175,
+          "endMs": 112463
+        },
+        {
+          "text": "report",
+          "startMs": 112475,
+          "endMs": 112863
+        },
+        {
+          "text": "the",
+          "startMs": 112888,
+          "endMs": 113000
+        },
+        {
+          "text": "other",
+          "startMs": 113025,
+          "endMs": 113250
+        },
+        {
+          "text": "people?",
+          "startMs": 113275,
+          "endMs": 113700
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "staff",
+      "text": "Absolutely. I'll file a report with security. Here are your new tickets. Enjoy the show, and next time, maybe post a picture of the stage instead.",
+      "direction": "laughing",
+      "startMs": 115225,
+      "endMs": 126363,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 115225,
+          "endMs": 116213
+        },
+        {
+          "text": "I'll",
+          "startMs": 117050,
+          "endMs": 117313
+        },
+        {
+          "text": "file",
+          "startMs": 117325,
+          "endMs": 117688
+        },
+        {
+          "text": "a",
+          "startMs": 117700,
+          "endMs": 117763
+        },
+        {
+          "text": "report",
+          "startMs": 117775,
+          "endMs": 118188
+        },
+        {
+          "text": "with",
+          "startMs": 118200,
+          "endMs": 118350
+        },
+        {
+          "text": "security.",
+          "startMs": 118363,
+          "endMs": 119050
+        },
+        {
+          "text": "Here",
+          "startMs": 119900,
+          "endMs": 120225
+        },
+        {
+          "text": "are",
+          "startMs": 120238,
+          "endMs": 120388
+        },
+        {
+          "text": "your",
+          "startMs": 120400,
+          "endMs": 120575
+        },
+        {
+          "text": "new",
+          "startMs": 120588,
+          "endMs": 120788
+        },
+        {
+          "text": "tickets.",
+          "startMs": 120800,
+          "endMs": 121413
+        },
+        {
+          "text": "Enjoy",
+          "startMs": 122263,
+          "endMs": 122663
+        },
+        {
+          "text": "the",
+          "startMs": 122675,
+          "endMs": 122788
+        },
+        {
+          "text": "show,",
+          "startMs": 122800,
+          "endMs": 123200
+        },
+        {
+          "text": "and",
+          "startMs": 123350,
+          "endMs": 123488
+        },
+        {
+          "text": "next",
+          "startMs": 123500,
+          "endMs": 123775
+        },
+        {
+          "text": "time,",
+          "startMs": 123788,
+          "endMs": 124100
+        },
+        {
+          "text": "maybe",
+          "startMs": 124250,
+          "endMs": 124500
+        },
+        {
+          "text": "post",
+          "startMs": 124513,
+          "endMs": 124788
+        },
+        {
+          "text": "a",
+          "startMs": 124800,
+          "endMs": 124863
+        },
+        {
+          "text": "picture",
+          "startMs": 124875,
+          "endMs": 125238
+        },
+        {
+          "text": "of",
+          "startMs": 125250,
+          "endMs": 125325
+        },
+        {
+          "text": "the",
+          "startMs": 125338,
+          "endMs": 125425
+        },
+        {
+          "text": "stage",
+          "startMs": 125438,
+          "endMs": 125800
+        },
+        {
+          "text": "instead.",
+          "startMs": 125813,
+          "endMs": 126363
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "fan",
+      "text": "Lesson learned. Thank you for handling this so fast.",
+      "key": true,
+      "startMs": 127875,
+      "endMs": 131763,
+      "words": [
+        {
+          "text": "Lesson",
+          "startMs": 127875,
+          "endMs": 128338
+        },
+        {
+          "text": "learned.",
+          "startMs": 128363,
+          "endMs": 128863
+        },
+        {
+          "text": "Thank",
+          "startMs": 129725,
+          "endMs": 130000
+        },
+        {
+          "text": "you",
+          "startMs": 130025,
+          "endMs": 130138
+        },
+        {
+          "text": "for",
+          "startMs": 130163,
+          "endMs": 130325
+        },
+        {
+          "text": "handling",
+          "startMs": 130350,
+          "endMs": 130775
+        },
+        {
+          "text": "this",
+          "startMs": 130800,
+          "endMs": 130963
+        },
+        {
+          "text": "so",
+          "startMs": 130988,
+          "endMs": 131213
+        },
+        {
+          "text": "fast.",
+          "startMs": 131238,
+          "endMs": 131763
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain an urgent problem quickly",
+    "Take responsibility for your part",
+    "Choose between two imperfect options"
+  ],
+  "preListening": [
+    "Have you ever had a problem with tickets at an event?",
+    "What information should you keep private online?"
+  ],
+  "opinions": [
+    "Posting photos of tickets online is a common mistake.",
+    "It's better to accept a fast solution than to wait for a perfect one.",
+    "Event venues should check IDs for tickets."
+  ],
+  "vocabulary": [
+    {
+      "term": "scanner",
+      "meaning": "A machine that reads barcodes.",
+      "example": "The scanner at the door said our tickets were already used."
+    },
+    {
+      "term": "barcode",
+      "meaning": "A pattern of lines that a machine can read.",
+      "example": "the same barcodes"
+    },
+    {
+      "term": "screenshot",
+      "meaning": "A picture of what's on a screen.",
+      "example": "someone takes a screenshot of a ticket"
+    },
+    {
+      "term": "order",
+      "meaning": "A purchase you made.",
+      "example": "I see your order."
+    },
+    {
+      "term": "box office",
+      "meaning": "The place where tickets are sold at a venue.",
+      "example": "the box office"
+    },
+    {
+      "term": "section",
+      "meaning": "A part of the seating area.",
+      "example": "two open seats in the same section"
+    },
+    {
+      "term": "security",
+      "meaning": "The people who keep a place safe.",
+      "example": "Could security ask them to move?"
+    },
+    {
+      "term": "file a report",
+      "meaning": "Make an official record of a problem.",
+      "example": "I'll file a report with security."
+    },
+    {
+      "term": "look forward to",
+      "meaning": "Be excited about something in the future.",
+      "example": "We've been looking forward to this for months."
+    },
+    {
+      "term": "lesson learned",
+      "meaning": "I learned something from this mistake.",
+      "example": "Lesson learned.",
+      "kind": "idiom"
+    },
+    {
+      "term": "I'd rather… than…",
+      "meaning": "I prefer one thing to another.",
+      "example": "I'd rather see the start than argue about it.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What did the scanner say?",
+      "choices": [
+        "The tickets were fake",
+        "The tickets were already used",
+        "Wrong date",
+        "Wrong venue"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "How did someone probably copy the tickets?",
+      "choices": [
+        "They hacked the website",
+        "From a photo Guy posted online",
+        "They stole his phone",
+        "The box office made a mistake"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What proves the tickets belong to Guy?",
+      "choices": [
+        "His ID",
+        "The order in his name and the card he paid with",
+        "A receipt",
+        "A friend's word"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "What do they finally choose?",
+      "choices": [
+        "Wait for security",
+        "Two open seats in the same section",
+        "Go home",
+        "A refund"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "You need help fast and want to be polite about it. How can you start?",
+      "choices": [
+        "Hi, sorry to rush you. …The show starts in ten minutes.",
+        "Fix this now!",
+        "Excuse me, whenever you have time…"
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Urgent but polite",
+      "body": "\"Sorry to rush you\" + the problem + the time limit tells someone quickly why it's urgent, without being rude.",
+      "lineId": "l1"
+    },
+    {
+      "title": "Choosing quickly",
+      "body": "\"I'd rather… than…\" is a clear way to make a fast decision between two imperfect options.",
+      "lineId": "l13"
+    }
+  ],
+  "postListening": [
+    "Explain an urgent problem in under fifteen seconds: what happened and the time limit.",
+    "Make a choice with \"I'd rather… than…\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend what happened at the concert.",
+    "keyPoints": [
+      "the tickets were already scanned",
+      "someone used a photo Guy posted",
+      "new tickets in open seats",
+      "a report to security"
+    ]
+  },
+  "investigation": [
+    "Look up a venue's ticket policy. What do they say about screenshots or transfers?",
+    "List three things you should never post a picture of online."
+  ],
+  "related": [
+    "reservation-mixup",
+    "hotel-checkin"
+  ],
+  "durationMs": 132588
+}

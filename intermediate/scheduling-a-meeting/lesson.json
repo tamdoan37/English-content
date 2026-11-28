@@ -4,12 +4,11 @@
   "level": "intermediate",
   "topicId": "workplace",
   "summary": "Two coworkers in different time zones set up a meeting.",
+  "sceneKey": "office_desk",
   "scene": {
-    "image": null,
     "description": "A quick video call between offices in New York and California."
   },
   "audio": "audio.mp3",
-  "timestamps": "timestamps.json",
   "speakers": [
     {
       "id": "lead",
@@ -29,77 +28,953 @@
       "id": "l1",
       "speakerId": "lead",
       "text": "Hey Davis, do you have a minute? I'd like to set up a meeting to go over the budget.",
-      "key": true
+      "key": true,
+      "startMs": 50,
+      "endMs": 5238,
+      "words": [
+        {
+          "text": "Hey",
+          "startMs": 50,
+          "endMs": 263
+        },
+        {
+          "text": "Davis,",
+          "startMs": 275,
+          "endMs": 800
+        },
+        {
+          "text": "do",
+          "startMs": 1000,
+          "endMs": 1075
+        },
+        {
+          "text": "you",
+          "startMs": 1088,
+          "endMs": 1175
+        },
+        {
+          "text": "have",
+          "startMs": 1188,
+          "endMs": 1350
+        },
+        {
+          "text": "a",
+          "startMs": 1363,
+          "endMs": 1413
+        },
+        {
+          "text": "minute?",
+          "startMs": 1425,
+          "endMs": 1875
+        },
+        {
+          "text": "I'd",
+          "startMs": 2738,
+          "endMs": 2950
+        },
+        {
+          "text": "like",
+          "startMs": 2963,
+          "endMs": 3175
+        },
+        {
+          "text": "to",
+          "startMs": 3188,
+          "endMs": 3275
+        },
+        {
+          "text": "set",
+          "startMs": 3288,
+          "endMs": 3513
+        },
+        {
+          "text": "up",
+          "startMs": 3525,
+          "endMs": 3663
+        },
+        {
+          "text": "a",
+          "startMs": 3675,
+          "endMs": 3738
+        },
+        {
+          "text": "meeting",
+          "startMs": 3750,
+          "endMs": 4075
+        },
+        {
+          "text": "to",
+          "startMs": 4088,
+          "endMs": 4188
+        },
+        {
+          "text": "go",
+          "startMs": 4200,
+          "endMs": 4388
+        },
+        {
+          "text": "over",
+          "startMs": 4400,
+          "endMs": 4588
+        },
+        {
+          "text": "the",
+          "startMs": 4600,
+          "endMs": 4700
+        },
+        {
+          "text": "budget.",
+          "startMs": 4713,
+          "endMs": 5238
+        }
+      ]
     },
     {
       "id": "l2",
       "speakerId": "analyst",
-      "text": "Sure. When were you thinking?"
+      "text": "Sure. When were you thinking?",
+      "startMs": 6763,
+      "endMs": 9150,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 6763,
+          "endMs": 7238
+        },
+        {
+          "text": "When",
+          "startMs": 8088,
+          "endMs": 8350
+        },
+        {
+          "text": "were",
+          "startMs": 8363,
+          "endMs": 8463
+        },
+        {
+          "text": "you",
+          "startMs": 8475,
+          "endMs": 8613
+        },
+        {
+          "text": "thinking?",
+          "startMs": 8625,
+          "endMs": 9150
+        }
+      ]
     },
     {
       "id": "l3",
       "speakerId": "lead",
-      "text": "How about Wednesday at ten?"
+      "text": "How about Wednesday at ten?",
+      "startMs": 10675,
+      "endMs": 12163,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 10675,
+          "endMs": 10925
+        },
+        {
+          "text": "about",
+          "startMs": 10938,
+          "endMs": 11188
+        },
+        {
+          "text": "Wednesday",
+          "startMs": 11200,
+          "endMs": 11638
+        },
+        {
+          "text": "at",
+          "startMs": 11650,
+          "endMs": 11750
+        },
+        {
+          "text": "ten?",
+          "startMs": 11763,
+          "endMs": 12163
+        }
+      ]
     },
     {
       "id": "l4",
       "speakerId": "analyst",
       "text": "Is that ten your time or mine? Don't forget I'm three hours behind you.",
-      "key": true
+      "key": true,
+      "startMs": 13675,
+      "endMs": 18363,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 13675,
+          "endMs": 13875
+        },
+        {
+          "text": "that",
+          "startMs": 13888,
+          "endMs": 14125
+        },
+        {
+          "text": "ten",
+          "startMs": 14138,
+          "endMs": 14350
+        },
+        {
+          "text": "your",
+          "startMs": 14363,
+          "endMs": 14488
+        },
+        {
+          "text": "time",
+          "startMs": 14500,
+          "endMs": 14838
+        },
+        {
+          "text": "or",
+          "startMs": 14850,
+          "endMs": 14975
+        },
+        {
+          "text": "mine?",
+          "startMs": 14988,
+          "endMs": 15438
+        },
+        {
+          "text": "Don't",
+          "startMs": 16313,
+          "endMs": 16575
+        },
+        {
+          "text": "forget",
+          "startMs": 16588,
+          "endMs": 16900
+        },
+        {
+          "text": "I'm",
+          "startMs": 16913,
+          "endMs": 17063
+        },
+        {
+          "text": "three",
+          "startMs": 17075,
+          "endMs": 17363
+        },
+        {
+          "text": "hours",
+          "startMs": 17375,
+          "endMs": 17688
+        },
+        {
+          "text": "behind",
+          "startMs": 17700,
+          "endMs": 18075
+        },
+        {
+          "text": "you.",
+          "startMs": 18088,
+          "endMs": 18363
+        }
+      ]
     },
     {
       "id": "l5",
       "speakerId": "lead",
       "text": "Oh, right. Ten for me would be seven for you. That's way too early.",
-      "direction": "laughing"
+      "direction": "laughing",
+      "startMs": 19875,
+      "endMs": 25788,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 19875,
+          "endMs": 20175
+        },
+        {
+          "text": "right.",
+          "startMs": 20375,
+          "endMs": 20825
+        },
+        {
+          "text": "Ten",
+          "startMs": 21700,
+          "endMs": 22025
+        },
+        {
+          "text": "for",
+          "startMs": 22038,
+          "endMs": 22188
+        },
+        {
+          "text": "me",
+          "startMs": 22200,
+          "endMs": 22388
+        },
+        {
+          "text": "would",
+          "startMs": 22400,
+          "endMs": 22525
+        },
+        {
+          "text": "be",
+          "startMs": 22538,
+          "endMs": 22663
+        },
+        {
+          "text": "seven",
+          "startMs": 22675,
+          "endMs": 23063
+        },
+        {
+          "text": "for",
+          "startMs": 23075,
+          "endMs": 23238
+        },
+        {
+          "text": "you.",
+          "startMs": 23250,
+          "endMs": 23550
+        },
+        {
+          "text": "That's",
+          "startMs": 24413,
+          "endMs": 24738
+        },
+        {
+          "text": "way",
+          "startMs": 24750,
+          "endMs": 25013
+        },
+        {
+          "text": "too",
+          "startMs": 25025,
+          "endMs": 25313
+        },
+        {
+          "text": "early.",
+          "startMs": 25325,
+          "endMs": 25788
+        }
+      ]
     },
     {
       "id": "l6",
       "speakerId": "analyst",
-      "text": "Yeah, I'm not much use before my coffee. Could we do one your time instead?"
+      "text": "Yeah, I'm not much use before my coffee. Could we do one your time instead?",
+      "startMs": 27313,
+      "endMs": 32225,
+      "words": [
+        {
+          "text": "Yeah,",
+          "startMs": 27313,
+          "endMs": 27688
+        },
+        {
+          "text": "I'm",
+          "startMs": 27863,
+          "endMs": 28025
+        },
+        {
+          "text": "not",
+          "startMs": 28038,
+          "endMs": 28188
+        },
+        {
+          "text": "much",
+          "startMs": 28200,
+          "endMs": 28388
+        },
+        {
+          "text": "use",
+          "startMs": 28400,
+          "endMs": 28613
+        },
+        {
+          "text": "before",
+          "startMs": 28625,
+          "endMs": 28963
+        },
+        {
+          "text": "my",
+          "startMs": 28975,
+          "endMs": 29138
+        },
+        {
+          "text": "coffee.",
+          "startMs": 29150,
+          "endMs": 29638
+        },
+        {
+          "text": "Could",
+          "startMs": 30500,
+          "endMs": 30688
+        },
+        {
+          "text": "we",
+          "startMs": 30700,
+          "endMs": 30825
+        },
+        {
+          "text": "do",
+          "startMs": 30838,
+          "endMs": 31000
+        },
+        {
+          "text": "one",
+          "startMs": 31013,
+          "endMs": 31225
+        },
+        {
+          "text": "your",
+          "startMs": 31238,
+          "endMs": 31350
+        },
+        {
+          "text": "time",
+          "startMs": 31363,
+          "endMs": 31638
+        },
+        {
+          "text": "instead?",
+          "startMs": 31650,
+          "endMs": 32225
+        }
+      ]
     },
     {
       "id": "l7",
       "speakerId": "lead",
       "text": "One works. That's ten for you. Should we invite Jenny from finance too?",
-      "key": true
+      "key": true,
+      "startMs": 33750,
+      "endMs": 39663,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 33750,
+          "endMs": 34063
+        },
+        {
+          "text": "works.",
+          "startMs": 34075,
+          "endMs": 34625
+        },
+        {
+          "text": "That's",
+          "startMs": 35488,
+          "endMs": 35838
+        },
+        {
+          "text": "ten",
+          "startMs": 35850,
+          "endMs": 36125
+        },
+        {
+          "text": "for",
+          "startMs": 36138,
+          "endMs": 36300
+        },
+        {
+          "text": "you.",
+          "startMs": 36313,
+          "endMs": 36613
+        },
+        {
+          "text": "Should",
+          "startMs": 37488,
+          "endMs": 37750
+        },
+        {
+          "text": "we",
+          "startMs": 37763,
+          "endMs": 37875
+        },
+        {
+          "text": "invite",
+          "startMs": 37888,
+          "endMs": 38275
+        },
+        {
+          "text": "Jenny",
+          "startMs": 38288,
+          "endMs": 38600
+        },
+        {
+          "text": "from",
+          "startMs": 38613,
+          "endMs": 38788
+        },
+        {
+          "text": "finance",
+          "startMs": 38800,
+          "endMs": 39288
+        },
+        {
+          "text": "too?",
+          "startMs": 39300,
+          "endMs": 39663
+        }
+      ]
     },
     {
       "id": "l8",
       "speakerId": "analyst",
-      "text": "Good idea. She has all the numbers from last quarter."
+      "text": "Good idea. She has all the numbers from last quarter.",
+      "startMs": 41175,
+      "endMs": 44825,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 41175,
+          "endMs": 41388
+        },
+        {
+          "text": "idea.",
+          "startMs": 41400,
+          "endMs": 41950
+        },
+        {
+          "text": "She",
+          "startMs": 42813,
+          "endMs": 43038
+        },
+        {
+          "text": "has",
+          "startMs": 43050,
+          "endMs": 43225
+        },
+        {
+          "text": "all",
+          "startMs": 43238,
+          "endMs": 43425
+        },
+        {
+          "text": "the",
+          "startMs": 43438,
+          "endMs": 43550
+        },
+        {
+          "text": "numbers",
+          "startMs": 43563,
+          "endMs": 43863
+        },
+        {
+          "text": "from",
+          "startMs": 43875,
+          "endMs": 44050
+        },
+        {
+          "text": "last",
+          "startMs": 44063,
+          "endMs": 44350
+        },
+        {
+          "text": "quarter.",
+          "startMs": 44363,
+          "endMs": 44825
+        }
+      ]
     },
     {
       "id": "l9",
       "speakerId": "lead",
-      "text": "Let me check her calendar. Hmm, she's booked until one thirty."
+      "text": "Let me check her calendar. Hmm, she's booked until one thirty.",
+      "startMs": 46338,
+      "endMs": 50663,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 46338,
+          "endMs": 46575
+        },
+        {
+          "text": "me",
+          "startMs": 46588,
+          "endMs": 46700
+        },
+        {
+          "text": "check",
+          "startMs": 46713,
+          "endMs": 46963
+        },
+        {
+          "text": "her",
+          "startMs": 46975,
+          "endMs": 47088
+        },
+        {
+          "text": "calendar.",
+          "startMs": 47100,
+          "endMs": 47725
+        },
+        {
+          "text": "Hmm,",
+          "startMs": 48588,
+          "endMs": 49013
+        },
+        {
+          "text": "she's",
+          "startMs": 49163,
+          "endMs": 49400
+        },
+        {
+          "text": "booked",
+          "startMs": 49413,
+          "endMs": 49675
+        },
+        {
+          "text": "until",
+          "startMs": 49688,
+          "endMs": 49950
+        },
+        {
+          "text": "one",
+          "startMs": 49963,
+          "endMs": 50175
+        },
+        {
+          "text": "thirty.",
+          "startMs": 50188,
+          "endMs": 50663
+        }
+      ]
     },
     {
       "id": "l10",
       "speakerId": "analyst",
       "text": "Then let's push it to two your time. Does that still work for you?",
-      "key": true
+      "key": true,
+      "startMs": 52175,
+      "endMs": 56225,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 52175,
+          "endMs": 52450
+        },
+        {
+          "text": "let's",
+          "startMs": 52463,
+          "endMs": 52650
+        },
+        {
+          "text": "push",
+          "startMs": 52663,
+          "endMs": 52913
+        },
+        {
+          "text": "it",
+          "startMs": 52925,
+          "endMs": 53000
+        },
+        {
+          "text": "to",
+          "startMs": 53013,
+          "endMs": 53088
+        },
+        {
+          "text": "two",
+          "startMs": 53100,
+          "endMs": 53288
+        },
+        {
+          "text": "your",
+          "startMs": 53300,
+          "endMs": 53438
+        },
+        {
+          "text": "time.",
+          "startMs": 53450,
+          "endMs": 53938
+        },
+        {
+          "text": "Does",
+          "startMs": 54800,
+          "endMs": 55013
+        },
+        {
+          "text": "that",
+          "startMs": 55025,
+          "endMs": 55225
+        },
+        {
+          "text": "still",
+          "startMs": 55238,
+          "endMs": 55550
+        },
+        {
+          "text": "work",
+          "startMs": 55563,
+          "endMs": 55788
+        },
+        {
+          "text": "for",
+          "startMs": 55800,
+          "endMs": 55925
+        },
+        {
+          "text": "you?",
+          "startMs": 55938,
+          "endMs": 56225
+        }
+      ]
     },
     {
       "id": "l11",
       "speakerId": "lead",
-      "text": "Two is fine. I'll send out an invite for thirty minutes, with a video link."
+      "text": "Two is fine. I'll send out an invite for thirty minutes, with a video link.",
+      "startMs": 57750,
+      "endMs": 62888,
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 57750,
+          "endMs": 58038
+        },
+        {
+          "text": "is",
+          "startMs": 58050,
+          "endMs": 58213
+        },
+        {
+          "text": "fine.",
+          "startMs": 58225,
+          "endMs": 58700
+        },
+        {
+          "text": "I'll",
+          "startMs": 59575,
+          "endMs": 59775
+        },
+        {
+          "text": "send",
+          "startMs": 59788,
+          "endMs": 60075
+        },
+        {
+          "text": "out",
+          "startMs": 60088,
+          "endMs": 60263
+        },
+        {
+          "text": "an",
+          "startMs": 60275,
+          "endMs": 60375
+        },
+        {
+          "text": "invite",
+          "startMs": 60388,
+          "endMs": 60838
+        },
+        {
+          "text": "for",
+          "startMs": 60850,
+          "endMs": 60988
+        },
+        {
+          "text": "thirty",
+          "startMs": 61000,
+          "endMs": 61275
+        },
+        {
+          "text": "minutes,",
+          "startMs": 61288,
+          "endMs": 61738
+        },
+        {
+          "text": "with",
+          "startMs": 61888,
+          "endMs": 62038
+        },
+        {
+          "text": "a",
+          "startMs": 62050,
+          "endMs": 62113
+        },
+        {
+          "text": "video",
+          "startMs": 62125,
+          "endMs": 62463
+        },
+        {
+          "text": "link.",
+          "startMs": 62475,
+          "endMs": 62888
+        }
+      ]
     },
     {
       "id": "l12",
       "speakerId": "analyst",
       "text": "Sounds good. Can you attach the draft so we can look it over beforehand?",
-      "key": true
+      "key": true,
+      "startMs": 64400,
+      "endMs": 69050,
+      "words": [
+        {
+          "text": "Sounds",
+          "startMs": 64400,
+          "endMs": 64875
+        },
+        {
+          "text": "good.",
+          "startMs": 64888,
+          "endMs": 65288
+        },
+        {
+          "text": "Can",
+          "startMs": 66150,
+          "endMs": 66338
+        },
+        {
+          "text": "you",
+          "startMs": 66350,
+          "endMs": 66475
+        },
+        {
+          "text": "attach",
+          "startMs": 66488,
+          "endMs": 66863
+        },
+        {
+          "text": "the",
+          "startMs": 66875,
+          "endMs": 66988
+        },
+        {
+          "text": "draft",
+          "startMs": 67000,
+          "endMs": 67363
+        },
+        {
+          "text": "so",
+          "startMs": 67375,
+          "endMs": 67513
+        },
+        {
+          "text": "we",
+          "startMs": 67525,
+          "endMs": 67650
+        },
+        {
+          "text": "can",
+          "startMs": 67663,
+          "endMs": 67813
+        },
+        {
+          "text": "look",
+          "startMs": 67825,
+          "endMs": 67975
+        },
+        {
+          "text": "it",
+          "startMs": 67988,
+          "endMs": 68075
+        },
+        {
+          "text": "over",
+          "startMs": 68088,
+          "endMs": 68288
+        },
+        {
+          "text": "beforehand?",
+          "startMs": 68300,
+          "endMs": 69050
+        }
+      ]
     },
     {
       "id": "l13",
       "speakerId": "lead",
-      "text": "Will do. I'll send it by end of day today."
+      "text": "Will do. I'll send it by end of day today.",
+      "startMs": 70575,
+      "endMs": 74013,
+      "words": [
+        {
+          "text": "Will",
+          "startMs": 70575,
+          "endMs": 70888
+        },
+        {
+          "text": "do.",
+          "startMs": 70900,
+          "endMs": 71338
+        },
+        {
+          "text": "I'll",
+          "startMs": 72200,
+          "endMs": 72400
+        },
+        {
+          "text": "send",
+          "startMs": 72413,
+          "endMs": 72675
+        },
+        {
+          "text": "it",
+          "startMs": 72688,
+          "endMs": 72800
+        },
+        {
+          "text": "by",
+          "startMs": 72813,
+          "endMs": 73000
+        },
+        {
+          "text": "end",
+          "startMs": 73013,
+          "endMs": 73225
+        },
+        {
+          "text": "of",
+          "startMs": 73238,
+          "endMs": 73313
+        },
+        {
+          "text": "day",
+          "startMs": 73325,
+          "endMs": 73500
+        },
+        {
+          "text": "today.",
+          "startMs": 73513,
+          "endMs": 74013
+        }
+      ]
     },
     {
       "id": "l14",
       "speakerId": "analyst",
-      "text": "Great. Talk to you Wednesday."
+      "text": "Great. Talk to you Wednesday.",
+      "startMs": 75538,
+      "endMs": 77900,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 75538,
+          "endMs": 75950
+        },
+        {
+          "text": "Talk",
+          "startMs": 76800,
+          "endMs": 77025
+        },
+        {
+          "text": "to",
+          "startMs": 77038,
+          "endMs": 77125
+        },
+        {
+          "text": "you",
+          "startMs": 77138,
+          "endMs": 77275
+        },
+        {
+          "text": "Wednesday.",
+          "startMs": 77288,
+          "endMs": 77900
+        }
+      ]
     }
   ],
   "goals": [

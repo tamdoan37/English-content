@@ -1,0 +1,1898 @@
+{
+  "id": "catering-an-event",
+  "title": "Catering a Work Event",
+  "level": "advanced",
+  "topicId": "food-dining",
+  "summary": "Planning a menu and budget with a caterer for sixty people.",
+  "sceneKey": "meeting_room",
+  "scene": {
+    "description": "A video call between an office manager and a catering company."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "planner",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Office Manager"
+    },
+    {
+      "id": "caterer",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Caterer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "caterer",
+      "text": "Thanks for reaching out. Tell me about the event.",
+      "startMs": 50,
+      "endMs": 3175,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 50,
+          "endMs": 325
+        },
+        {
+          "text": "for",
+          "startMs": 338,
+          "endMs": 500
+        },
+        {
+          "text": "reaching",
+          "startMs": 513,
+          "endMs": 838
+        },
+        {
+          "text": "out.",
+          "startMs": 850,
+          "endMs": 1163
+        },
+        {
+          "text": "Tell",
+          "startMs": 2025,
+          "endMs": 2250
+        },
+        {
+          "text": "me",
+          "startMs": 2263,
+          "endMs": 2400
+        },
+        {
+          "text": "about",
+          "startMs": 2413,
+          "endMs": 2650
+        },
+        {
+          "text": "the",
+          "startMs": 2663,
+          "endMs": 2738
+        },
+        {
+          "text": "event.",
+          "startMs": 2750,
+          "endMs": 3175
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "planner",
+      "text": "It's our company's end-of-year celebration on December twelfth. About sixty people, from six to nine in the evening, at our office.",
+      "key": true,
+      "startMs": 4700,
+      "endMs": 12950,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 4700,
+          "endMs": 4913
+        },
+        {
+          "text": "our",
+          "startMs": 4925,
+          "endMs": 5088
+        },
+        {
+          "text": "company's",
+          "startMs": 5100,
+          "endMs": 5663
+        },
+        {
+          "text": "end-of-year",
+          "startMs": 5675,
+          "endMs": 6150
+        },
+        {
+          "text": "celebration",
+          "startMs": 6163,
+          "endMs": 6938
+        },
+        {
+          "text": "on",
+          "startMs": 6950,
+          "endMs": 7088
+        },
+        {
+          "text": "December",
+          "startMs": 7100,
+          "endMs": 7538
+        },
+        {
+          "text": "twelfth.",
+          "startMs": 7550,
+          "endMs": 8063
+        },
+        {
+          "text": "About",
+          "startMs": 8938,
+          "endMs": 9300
+        },
+        {
+          "text": "sixty",
+          "startMs": 9313,
+          "endMs": 9725
+        },
+        {
+          "text": "people,",
+          "startMs": 9738,
+          "endMs": 10175
+        },
+        {
+          "text": "from",
+          "startMs": 10338,
+          "endMs": 10513
+        },
+        {
+          "text": "six",
+          "startMs": 10525,
+          "endMs": 10850
+        },
+        {
+          "text": "to",
+          "startMs": 10863,
+          "endMs": 10950
+        },
+        {
+          "text": "nine",
+          "startMs": 10963,
+          "endMs": 11263
+        },
+        {
+          "text": "in",
+          "startMs": 11275,
+          "endMs": 11338
+        },
+        {
+          "text": "the",
+          "startMs": 11350,
+          "endMs": 11413
+        },
+        {
+          "text": "evening,",
+          "startMs": 11425,
+          "endMs": 11900
+        },
+        {
+          "text": "at",
+          "startMs": 12063,
+          "endMs": 12175
+        },
+        {
+          "text": "our",
+          "startMs": 12188,
+          "endMs": 12375
+        },
+        {
+          "text": "office.",
+          "startMs": 12388,
+          "endMs": 12950
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "caterer",
+      "text": "Sounds fun. Are you thinking of a sit-down dinner or more of a buffet?",
+      "startMs": 14463,
+      "endMs": 19088,
+      "words": [
+        {
+          "text": "Sounds",
+          "startMs": 14463,
+          "endMs": 14925
+        },
+        {
+          "text": "fun.",
+          "startMs": 14938,
+          "endMs": 15375
+        },
+        {
+          "text": "Are",
+          "startMs": 16238,
+          "endMs": 16350
+        },
+        {
+          "text": "you",
+          "startMs": 16363,
+          "endMs": 16463
+        },
+        {
+          "text": "thinking",
+          "startMs": 16475,
+          "endMs": 16850
+        },
+        {
+          "text": "of",
+          "startMs": 16863,
+          "endMs": 16925
+        },
+        {
+          "text": "a",
+          "startMs": 16938,
+          "endMs": 17038
+        },
+        {
+          "text": "sit-down",
+          "startMs": 17050,
+          "endMs": 17575
+        },
+        {
+          "text": "dinner",
+          "startMs": 17588,
+          "endMs": 17963
+        },
+        {
+          "text": "or",
+          "startMs": 17975,
+          "endMs": 18113
+        },
+        {
+          "text": "more",
+          "startMs": 18125,
+          "endMs": 18375
+        },
+        {
+          "text": "of",
+          "startMs": 18388,
+          "endMs": 18450
+        },
+        {
+          "text": "a",
+          "startMs": 18463,
+          "endMs": 18550
+        },
+        {
+          "text": "buffet?",
+          "startMs": 18563,
+          "endMs": 19088
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "planner",
+      "text": "A buffet, I think. People like to walk around and talk. Our budget is about three thousand dollars, including drinks.",
+      "key": true,
+      "startMs": 20613,
+      "endMs": 29025,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 20613,
+          "endMs": 20738
+        },
+        {
+          "text": "buffet,",
+          "startMs": 20750,
+          "endMs": 21163
+        },
+        {
+          "text": "I",
+          "startMs": 21338,
+          "endMs": 21463
+        },
+        {
+          "text": "think.",
+          "startMs": 21475,
+          "endMs": 21913
+        },
+        {
+          "text": "People",
+          "startMs": 22775,
+          "endMs": 23125
+        },
+        {
+          "text": "like",
+          "startMs": 23138,
+          "endMs": 23350
+        },
+        {
+          "text": "to",
+          "startMs": 23363,
+          "endMs": 23450
+        },
+        {
+          "text": "walk",
+          "startMs": 23463,
+          "endMs": 23738
+        },
+        {
+          "text": "around",
+          "startMs": 23750,
+          "endMs": 24113
+        },
+        {
+          "text": "and",
+          "startMs": 24125,
+          "endMs": 24213
+        },
+        {
+          "text": "talk.",
+          "startMs": 24225,
+          "endMs": 24700
+        },
+        {
+          "text": "Our",
+          "startMs": 25563,
+          "endMs": 25775
+        },
+        {
+          "text": "budget",
+          "startMs": 25788,
+          "endMs": 26163
+        },
+        {
+          "text": "is",
+          "startMs": 26175,
+          "endMs": 26263
+        },
+        {
+          "text": "about",
+          "startMs": 26275,
+          "endMs": 26588
+        },
+        {
+          "text": "three",
+          "startMs": 26600,
+          "endMs": 26813
+        },
+        {
+          "text": "thousand",
+          "startMs": 26825,
+          "endMs": 27263
+        },
+        {
+          "text": "dollars,",
+          "startMs": 27275,
+          "endMs": 27725
+        },
+        {
+          "text": "including",
+          "startMs": 27938,
+          "endMs": 28450
+        },
+        {
+          "text": "drinks.",
+          "startMs": 28463,
+          "endMs": 29025
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "caterer",
+      "text": "That works out to about fifty per person, which is doable. For a buffet, I'd suggest two main dishes, three sides, a salad and a dessert table.",
+      "startMs": 30538,
+      "endMs": 40063,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 30538,
+          "endMs": 30763
+        },
+        {
+          "text": "works",
+          "startMs": 30775,
+          "endMs": 31038
+        },
+        {
+          "text": "out",
+          "startMs": 31050,
+          "endMs": 31213
+        },
+        {
+          "text": "to",
+          "startMs": 31225,
+          "endMs": 31325
+        },
+        {
+          "text": "about",
+          "startMs": 31338,
+          "endMs": 31625
+        },
+        {
+          "text": "fifty",
+          "startMs": 31638,
+          "endMs": 31950
+        },
+        {
+          "text": "per",
+          "startMs": 31963,
+          "endMs": 32125
+        },
+        {
+          "text": "person,",
+          "startMs": 32138,
+          "endMs": 32563
+        },
+        {
+          "text": "which",
+          "startMs": 32763,
+          "endMs": 32950
+        },
+        {
+          "text": "is",
+          "startMs": 32963,
+          "endMs": 33075
+        },
+        {
+          "text": "doable.",
+          "startMs": 33088,
+          "endMs": 33575
+        },
+        {
+          "text": "For",
+          "startMs": 34438,
+          "endMs": 34713
+        },
+        {
+          "text": "a",
+          "startMs": 34725,
+          "endMs": 34775
+        },
+        {
+          "text": "buffet,",
+          "startMs": 34788,
+          "endMs": 35338
+        },
+        {
+          "text": "I'd",
+          "startMs": 35588,
+          "endMs": 35800
+        },
+        {
+          "text": "suggest",
+          "startMs": 35813,
+          "endMs": 36213
+        },
+        {
+          "text": "two",
+          "startMs": 36225,
+          "endMs": 36375
+        },
+        {
+          "text": "main",
+          "startMs": 36388,
+          "endMs": 36675
+        },
+        {
+          "text": "dishes,",
+          "startMs": 36688,
+          "endMs": 37238
+        },
+        {
+          "text": "three",
+          "startMs": 37400,
+          "endMs": 37663
+        },
+        {
+          "text": "sides,",
+          "startMs": 37675,
+          "endMs": 38200
+        },
+        {
+          "text": "a",
+          "startMs": 38363,
+          "endMs": 38425
+        },
+        {
+          "text": "salad",
+          "startMs": 38438,
+          "endMs": 38900
+        },
+        {
+          "text": "and",
+          "startMs": 39000,
+          "endMs": 39125
+        },
+        {
+          "text": "a",
+          "startMs": 39138,
+          "endMs": 39200
+        },
+        {
+          "text": "dessert",
+          "startMs": 39213,
+          "endMs": 39600
+        },
+        {
+          "text": "table.",
+          "startMs": 39613,
+          "endMs": 40063
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "planner",
+      "text": "That sounds great. We have quite a few dietary needs. At least ten vegetarians, a few vegans, two people with gluten allergies and one with a severe nut allergy.",
+      "key": true,
+      "startMs": 41575,
+      "endMs": 52913,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 41575,
+          "endMs": 41875
+        },
+        {
+          "text": "sounds",
+          "startMs": 41888,
+          "endMs": 42188
+        },
+        {
+          "text": "great.",
+          "startMs": 42200,
+          "endMs": 42713
+        },
+        {
+          "text": "We",
+          "startMs": 43575,
+          "endMs": 43725
+        },
+        {
+          "text": "have",
+          "startMs": 43738,
+          "endMs": 43888
+        },
+        {
+          "text": "quite",
+          "startMs": 43900,
+          "endMs": 44213
+        },
+        {
+          "text": "a",
+          "startMs": 44225,
+          "endMs": 44288
+        },
+        {
+          "text": "few",
+          "startMs": 44300,
+          "endMs": 44488
+        },
+        {
+          "text": "dietary",
+          "startMs": 44500,
+          "endMs": 45063
+        },
+        {
+          "text": "needs.",
+          "startMs": 45075,
+          "endMs": 45575
+        },
+        {
+          "text": "At",
+          "startMs": 46438,
+          "endMs": 46638
+        },
+        {
+          "text": "least",
+          "startMs": 46650,
+          "endMs": 46938
+        },
+        {
+          "text": "ten",
+          "startMs": 46950,
+          "endMs": 47200
+        },
+        {
+          "text": "vegetarians,",
+          "startMs": 47213,
+          "endMs": 48063
+        },
+        {
+          "text": "a",
+          "startMs": 48275,
+          "endMs": 48350
+        },
+        {
+          "text": "few",
+          "startMs": 48363,
+          "endMs": 48600
+        },
+        {
+          "text": "vegans,",
+          "startMs": 48613,
+          "endMs": 49100
+        },
+        {
+          "text": "two",
+          "startMs": 49313,
+          "endMs": 49500
+        },
+        {
+          "text": "people",
+          "startMs": 49513,
+          "endMs": 49875
+        },
+        {
+          "text": "with",
+          "startMs": 49888,
+          "endMs": 50025
+        },
+        {
+          "text": "gluten",
+          "startMs": 50038,
+          "endMs": 50400
+        },
+        {
+          "text": "allergies",
+          "startMs": 50413,
+          "endMs": 50938
+        },
+        {
+          "text": "and",
+          "startMs": 50950,
+          "endMs": 51150
+        },
+        {
+          "text": "one",
+          "startMs": 51163,
+          "endMs": 51475
+        },
+        {
+          "text": "with",
+          "startMs": 51488,
+          "endMs": 51625
+        },
+        {
+          "text": "a",
+          "startMs": 51638,
+          "endMs": 51700
+        },
+        {
+          "text": "severe",
+          "startMs": 51713,
+          "endMs": 52100
+        },
+        {
+          "text": "nut",
+          "startMs": 52113,
+          "endMs": 52325
+        },
+        {
+          "text": "allergy.",
+          "startMs": 52338,
+          "endMs": 52913
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "caterer",
+      "text": "No problem. We can make one of the mains vegetarian and vegan, and label everything clearly. For the nut allergy, we'd keep nuts out of the whole menu, just to be safe.",
+      "startMs": 54438,
+      "endMs": 65288,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 54438,
+          "endMs": 54700
+        },
+        {
+          "text": "problem.",
+          "startMs": 54713,
+          "endMs": 55313
+        },
+        {
+          "text": "We",
+          "startMs": 56175,
+          "endMs": 56350
+        },
+        {
+          "text": "can",
+          "startMs": 56363,
+          "endMs": 56488
+        },
+        {
+          "text": "make",
+          "startMs": 56500,
+          "endMs": 56700
+        },
+        {
+          "text": "one",
+          "startMs": 56713,
+          "endMs": 56850
+        },
+        {
+          "text": "of",
+          "startMs": 56863,
+          "endMs": 56938
+        },
+        {
+          "text": "the",
+          "startMs": 56950,
+          "endMs": 57013
+        },
+        {
+          "text": "mains",
+          "startMs": 57025,
+          "endMs": 57338
+        },
+        {
+          "text": "vegetarian",
+          "startMs": 57350,
+          "endMs": 58075
+        },
+        {
+          "text": "and",
+          "startMs": 58088,
+          "endMs": 58200
+        },
+        {
+          "text": "vegan,",
+          "startMs": 58213,
+          "endMs": 58650
+        },
+        {
+          "text": "and",
+          "startMs": 58888,
+          "endMs": 59025
+        },
+        {
+          "text": "label",
+          "startMs": 59038,
+          "endMs": 59475
+        },
+        {
+          "text": "everything",
+          "startMs": 59488,
+          "endMs": 59900
+        },
+        {
+          "text": "clearly.",
+          "startMs": 59913,
+          "endMs": 60425
+        },
+        {
+          "text": "For",
+          "startMs": 61288,
+          "endMs": 61500
+        },
+        {
+          "text": "the",
+          "startMs": 61513,
+          "endMs": 61600
+        },
+        {
+          "text": "nut",
+          "startMs": 61613,
+          "endMs": 61800
+        },
+        {
+          "text": "allergy,",
+          "startMs": 61813,
+          "endMs": 62275
+        },
+        {
+          "text": "we'd",
+          "startMs": 62513,
+          "endMs": 62688
+        },
+        {
+          "text": "keep",
+          "startMs": 62700,
+          "endMs": 62913
+        },
+        {
+          "text": "nuts",
+          "startMs": 62925,
+          "endMs": 63188
+        },
+        {
+          "text": "out",
+          "startMs": 63200,
+          "endMs": 63300
+        },
+        {
+          "text": "of",
+          "startMs": 63313,
+          "endMs": 63388
+        },
+        {
+          "text": "the",
+          "startMs": 63400,
+          "endMs": 63475
+        },
+        {
+          "text": "whole",
+          "startMs": 63488,
+          "endMs": 63750
+        },
+        {
+          "text": "menu,",
+          "startMs": 63763,
+          "endMs": 64150
+        },
+        {
+          "text": "just",
+          "startMs": 64350,
+          "endMs": 64588
+        },
+        {
+          "text": "to",
+          "startMs": 64600,
+          "endMs": 64663
+        },
+        {
+          "text": "be",
+          "startMs": 64675,
+          "endMs": 64813
+        },
+        {
+          "text": "safe.",
+          "startMs": 64825,
+          "endMs": 65288
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "planner",
+      "text": "I'd really appreciate that. What about drinks? We'd like beer and wine, but also some good non-alcoholic options.",
+      "startMs": 66800,
+      "endMs": 75138,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 66800,
+          "endMs": 67025
+        },
+        {
+          "text": "really",
+          "startMs": 67038,
+          "endMs": 67338
+        },
+        {
+          "text": "appreciate",
+          "startMs": 67350,
+          "endMs": 67963
+        },
+        {
+          "text": "that.",
+          "startMs": 67975,
+          "endMs": 68388
+        },
+        {
+          "text": "What",
+          "startMs": 69263,
+          "endMs": 69500
+        },
+        {
+          "text": "about",
+          "startMs": 69513,
+          "endMs": 69788
+        },
+        {
+          "text": "drinks?",
+          "startMs": 69800,
+          "endMs": 70363
+        },
+        {
+          "text": "We'd",
+          "startMs": 71225,
+          "endMs": 71500
+        },
+        {
+          "text": "like",
+          "startMs": 71513,
+          "endMs": 71763
+        },
+        {
+          "text": "beer",
+          "startMs": 71775,
+          "endMs": 71975
+        },
+        {
+          "text": "and",
+          "startMs": 71988,
+          "endMs": 72113
+        },
+        {
+          "text": "wine,",
+          "startMs": 72125,
+          "endMs": 72475
+        },
+        {
+          "text": "but",
+          "startMs": 72713,
+          "endMs": 72875
+        },
+        {
+          "text": "also",
+          "startMs": 72888,
+          "endMs": 73213
+        },
+        {
+          "text": "some",
+          "startMs": 73225,
+          "endMs": 73413
+        },
+        {
+          "text": "good",
+          "startMs": 73425,
+          "endMs": 73663
+        },
+        {
+          "text": "non-alcoholic",
+          "startMs": 73675,
+          "endMs": 74488
+        },
+        {
+          "text": "options.",
+          "startMs": 74500,
+          "endMs": 75138
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "caterer",
+      "text": "We can do a beer and wine bar with a bartender, plus sparkling water and two mocktails. The bartender alone is three hundred, though.",
+      "startMs": 76650,
+      "endMs": 85075,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 76650,
+          "endMs": 76825
+        },
+        {
+          "text": "can",
+          "startMs": 76838,
+          "endMs": 76950
+        },
+        {
+          "text": "do",
+          "startMs": 76963,
+          "endMs": 77125
+        },
+        {
+          "text": "a",
+          "startMs": 77138,
+          "endMs": 77200
+        },
+        {
+          "text": "beer",
+          "startMs": 77213,
+          "endMs": 77563
+        },
+        {
+          "text": "and",
+          "startMs": 77575,
+          "endMs": 77700
+        },
+        {
+          "text": "wine",
+          "startMs": 77713,
+          "endMs": 78013
+        },
+        {
+          "text": "bar",
+          "startMs": 78025,
+          "endMs": 78338
+        },
+        {
+          "text": "with",
+          "startMs": 78350,
+          "endMs": 78488
+        },
+        {
+          "text": "a",
+          "startMs": 78500,
+          "endMs": 78550
+        },
+        {
+          "text": "bartender,",
+          "startMs": 78563,
+          "endMs": 79163
+        },
+        {
+          "text": "plus",
+          "startMs": 79425,
+          "endMs": 79688
+        },
+        {
+          "text": "sparkling",
+          "startMs": 79700,
+          "endMs": 80200
+        },
+        {
+          "text": "water",
+          "startMs": 80213,
+          "endMs": 80625
+        },
+        {
+          "text": "and",
+          "startMs": 80638,
+          "endMs": 80750
+        },
+        {
+          "text": "two",
+          "startMs": 80763,
+          "endMs": 80925
+        },
+        {
+          "text": "mocktails.",
+          "startMs": 80938,
+          "endMs": 81813
+        },
+        {
+          "text": "The",
+          "startMs": 82688,
+          "endMs": 82825
+        },
+        {
+          "text": "bartender",
+          "startMs": 82838,
+          "endMs": 83350
+        },
+        {
+          "text": "alone",
+          "startMs": 83363,
+          "endMs": 83763
+        },
+        {
+          "text": "is",
+          "startMs": 83775,
+          "endMs": 83888
+        },
+        {
+          "text": "three",
+          "startMs": 83900,
+          "endMs": 84125
+        },
+        {
+          "text": "hundred,",
+          "startMs": 84138,
+          "endMs": 84513
+        },
+        {
+          "text": "though.",
+          "startMs": 84738,
+          "endMs": 85075
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "planner",
+      "text": "Hmm. That might push us over budget. Is there a way to bring the cost down a little without cutting the bartender?",
+      "key": true,
+      "startMs": 86600,
+      "endMs": 94038,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 86600,
+          "endMs": 87063
+        },
+        {
+          "text": "That",
+          "startMs": 87913,
+          "endMs": 88175
+        },
+        {
+          "text": "might",
+          "startMs": 88188,
+          "endMs": 88450
+        },
+        {
+          "text": "push",
+          "startMs": 88463,
+          "endMs": 88725
+        },
+        {
+          "text": "us",
+          "startMs": 88738,
+          "endMs": 88900
+        },
+        {
+          "text": "over",
+          "startMs": 88913,
+          "endMs": 89150
+        },
+        {
+          "text": "budget.",
+          "startMs": 89163,
+          "endMs": 89713
+        },
+        {
+          "text": "Is",
+          "startMs": 90575,
+          "endMs": 90775
+        },
+        {
+          "text": "there",
+          "startMs": 90788,
+          "endMs": 90950
+        },
+        {
+          "text": "a",
+          "startMs": 90963,
+          "endMs": 91025
+        },
+        {
+          "text": "way",
+          "startMs": 91038,
+          "endMs": 91213
+        },
+        {
+          "text": "to",
+          "startMs": 91225,
+          "endMs": 91338
+        },
+        {
+          "text": "bring",
+          "startMs": 91350,
+          "endMs": 91563
+        },
+        {
+          "text": "the",
+          "startMs": 91575,
+          "endMs": 91663
+        },
+        {
+          "text": "cost",
+          "startMs": 91675,
+          "endMs": 92025
+        },
+        {
+          "text": "down",
+          "startMs": 92038,
+          "endMs": 92250
+        },
+        {
+          "text": "a",
+          "startMs": 92263,
+          "endMs": 92313
+        },
+        {
+          "text": "little",
+          "startMs": 92325,
+          "endMs": 92588
+        },
+        {
+          "text": "without",
+          "startMs": 92600,
+          "endMs": 92950
+        },
+        {
+          "text": "cutting",
+          "startMs": 92963,
+          "endMs": 93263
+        },
+        {
+          "text": "the",
+          "startMs": 93275,
+          "endMs": 93363
+        },
+        {
+          "text": "bartender?",
+          "startMs": 93375,
+          "endMs": 94038
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "caterer",
+      "text": "A couple of options. We could switch the second main from steak to chicken, which saves about four hundred. Or you could use your own plates and glasses instead of renting ours.",
+      "startMs": 95563,
+      "endMs": 106000,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 95563,
+          "endMs": 95688
+        },
+        {
+          "text": "couple",
+          "startMs": 95700,
+          "endMs": 95988
+        },
+        {
+          "text": "of",
+          "startMs": 96000,
+          "endMs": 96100
+        },
+        {
+          "text": "options.",
+          "startMs": 96113,
+          "endMs": 96700
+        },
+        {
+          "text": "We",
+          "startMs": 97575,
+          "endMs": 97750
+        },
+        {
+          "text": "could",
+          "startMs": 97763,
+          "endMs": 97900
+        },
+        {
+          "text": "switch",
+          "startMs": 97913,
+          "endMs": 98163
+        },
+        {
+          "text": "the",
+          "startMs": 98175,
+          "endMs": 98288
+        },
+        {
+          "text": "second",
+          "startMs": 98300,
+          "endMs": 98675
+        },
+        {
+          "text": "main",
+          "startMs": 98688,
+          "endMs": 98950
+        },
+        {
+          "text": "from",
+          "startMs": 98963,
+          "endMs": 99138
+        },
+        {
+          "text": "steak",
+          "startMs": 99150,
+          "endMs": 99400
+        },
+        {
+          "text": "to",
+          "startMs": 99413,
+          "endMs": 99513
+        },
+        {
+          "text": "chicken,",
+          "startMs": 99525,
+          "endMs": 99900
+        },
+        {
+          "text": "which",
+          "startMs": 100125,
+          "endMs": 100313
+        },
+        {
+          "text": "saves",
+          "startMs": 100325,
+          "endMs": 100725
+        },
+        {
+          "text": "about",
+          "startMs": 100738,
+          "endMs": 101013
+        },
+        {
+          "text": "four",
+          "startMs": 101025,
+          "endMs": 101275
+        },
+        {
+          "text": "hundred.",
+          "startMs": 101288,
+          "endMs": 101725
+        },
+        {
+          "text": "Or",
+          "startMs": 102600,
+          "endMs": 102800
+        },
+        {
+          "text": "you",
+          "startMs": 102813,
+          "endMs": 102913
+        },
+        {
+          "text": "could",
+          "startMs": 102925,
+          "endMs": 103063
+        },
+        {
+          "text": "use",
+          "startMs": 103075,
+          "endMs": 103300
+        },
+        {
+          "text": "your",
+          "startMs": 103313,
+          "endMs": 103463
+        },
+        {
+          "text": "own",
+          "startMs": 103475,
+          "endMs": 103688
+        },
+        {
+          "text": "plates",
+          "startMs": 103700,
+          "endMs": 104038
+        },
+        {
+          "text": "and",
+          "startMs": 104050,
+          "endMs": 104150
+        },
+        {
+          "text": "glasses",
+          "startMs": 104163,
+          "endMs": 104675
+        },
+        {
+          "text": "instead",
+          "startMs": 104688,
+          "endMs": 105013
+        },
+        {
+          "text": "of",
+          "startMs": 105025,
+          "endMs": 105125
+        },
+        {
+          "text": "renting",
+          "startMs": 105138,
+          "endMs": 105463
+        },
+        {
+          "text": "ours.",
+          "startMs": 105475,
+          "endMs": 106000
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "planner",
+      "text": "Let's switch to chicken. Our office doesn't have enough plates for sixty people.",
+      "direction": "laughing",
+      "startMs": 107513,
+      "endMs": 112725,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 107513,
+          "endMs": 107913
+        },
+        {
+          "text": "switch",
+          "startMs": 107925,
+          "endMs": 108275
+        },
+        {
+          "text": "to",
+          "startMs": 108288,
+          "endMs": 108375
+        },
+        {
+          "text": "chicken.",
+          "startMs": 108388,
+          "endMs": 108925
+        },
+        {
+          "text": "Our",
+          "startMs": 109788,
+          "endMs": 110088
+        },
+        {
+          "text": "office",
+          "startMs": 110100,
+          "endMs": 110500
+        },
+        {
+          "text": "doesn't",
+          "startMs": 110513,
+          "endMs": 110838
+        },
+        {
+          "text": "have",
+          "startMs": 110850,
+          "endMs": 111025
+        },
+        {
+          "text": "enough",
+          "startMs": 111038,
+          "endMs": 111300
+        },
+        {
+          "text": "plates",
+          "startMs": 111313,
+          "endMs": 111700
+        },
+        {
+          "text": "for",
+          "startMs": 111713,
+          "endMs": 111850
+        },
+        {
+          "text": "sixty",
+          "startMs": 111863,
+          "endMs": 112238
+        },
+        {
+          "text": "people.",
+          "startMs": 112250,
+          "endMs": 112725
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "caterer",
+      "text": "Got it. I'll send you a full quote by tomorrow. We'll need a fifty percent deposit to hold the date, and the final headcount one week before.",
+      "startMs": 114250,
+      "endMs": 123400,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 114250,
+          "endMs": 114525
+        },
+        {
+          "text": "it.",
+          "startMs": 114538,
+          "endMs": 114725
+        },
+        {
+          "text": "I'll",
+          "startMs": 115588,
+          "endMs": 115813
+        },
+        {
+          "text": "send",
+          "startMs": 115825,
+          "endMs": 116075
+        },
+        {
+          "text": "you",
+          "startMs": 116088,
+          "endMs": 116213
+        },
+        {
+          "text": "a",
+          "startMs": 116225,
+          "endMs": 116288
+        },
+        {
+          "text": "full",
+          "startMs": 116300,
+          "endMs": 116613
+        },
+        {
+          "text": "quote",
+          "startMs": 116625,
+          "endMs": 116900
+        },
+        {
+          "text": "by",
+          "startMs": 116913,
+          "endMs": 117038
+        },
+        {
+          "text": "tomorrow.",
+          "startMs": 117050,
+          "endMs": 117688
+        },
+        {
+          "text": "We'll",
+          "startMs": 118550,
+          "endMs": 118763
+        },
+        {
+          "text": "need",
+          "startMs": 118775,
+          "endMs": 118975
+        },
+        {
+          "text": "a",
+          "startMs": 118988,
+          "endMs": 119038
+        },
+        {
+          "text": "fifty",
+          "startMs": 119050,
+          "endMs": 119350
+        },
+        {
+          "text": "percent",
+          "startMs": 119363,
+          "endMs": 119725
+        },
+        {
+          "text": "deposit",
+          "startMs": 119738,
+          "endMs": 120213
+        },
+        {
+          "text": "to",
+          "startMs": 120225,
+          "endMs": 120313
+        },
+        {
+          "text": "hold",
+          "startMs": 120325,
+          "endMs": 120600
+        },
+        {
+          "text": "the",
+          "startMs": 120613,
+          "endMs": 120700
+        },
+        {
+          "text": "date,",
+          "startMs": 120713,
+          "endMs": 120988
+        },
+        {
+          "text": "and",
+          "startMs": 121213,
+          "endMs": 121313
+        },
+        {
+          "text": "the",
+          "startMs": 121325,
+          "endMs": 121413
+        },
+        {
+          "text": "final",
+          "startMs": 121425,
+          "endMs": 121775
+        },
+        {
+          "text": "headcount",
+          "startMs": 121788,
+          "endMs": 122263
+        },
+        {
+          "text": "one",
+          "startMs": 122275,
+          "endMs": 122525
+        },
+        {
+          "text": "week",
+          "startMs": 122538,
+          "endMs": 122788
+        },
+        {
+          "text": "before.",
+          "startMs": 122800,
+          "endMs": 123400
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "planner",
+      "text": "Perfect. And what's your cancellation policy, just in case?",
+      "key": true,
+      "startMs": 124913,
+      "endMs": 129363,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 124913,
+          "endMs": 125613
+        },
+        {
+          "text": "And",
+          "startMs": 126463,
+          "endMs": 126675
+        },
+        {
+          "text": "what's",
+          "startMs": 126688,
+          "endMs": 126925
+        },
+        {
+          "text": "your",
+          "startMs": 126938,
+          "endMs": 127050
+        },
+        {
+          "text": "cancellation",
+          "startMs": 127063,
+          "endMs": 127750
+        },
+        {
+          "text": "policy,",
+          "startMs": 127763,
+          "endMs": 128288
+        },
+        {
+          "text": "just",
+          "startMs": 128450,
+          "endMs": 128725
+        },
+        {
+          "text": "in",
+          "startMs": 128738,
+          "endMs": 128838
+        },
+        {
+          "text": "case?",
+          "startMs": 128850,
+          "endMs": 129363
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "caterer",
+      "text": "Full refund up to two weeks before the event. After that, the deposit isn't refundable.",
+      "startMs": 130875,
+      "endMs": 136563,
+      "words": [
+        {
+          "text": "Full",
+          "startMs": 130875,
+          "endMs": 131225
+        },
+        {
+          "text": "refund",
+          "startMs": 131238,
+          "endMs": 131638
+        },
+        {
+          "text": "up",
+          "startMs": 131650,
+          "endMs": 131763
+        },
+        {
+          "text": "to",
+          "startMs": 131775,
+          "endMs": 131850
+        },
+        {
+          "text": "two",
+          "startMs": 131863,
+          "endMs": 132063
+        },
+        {
+          "text": "weeks",
+          "startMs": 132075,
+          "endMs": 132413
+        },
+        {
+          "text": "before",
+          "startMs": 132425,
+          "endMs": 132788
+        },
+        {
+          "text": "the",
+          "startMs": 132800,
+          "endMs": 132875
+        },
+        {
+          "text": "event.",
+          "startMs": 132888,
+          "endMs": 133313
+        },
+        {
+          "text": "After",
+          "startMs": 134188,
+          "endMs": 134513
+        },
+        {
+          "text": "that,",
+          "startMs": 134525,
+          "endMs": 134838
+        },
+        {
+          "text": "the",
+          "startMs": 135000,
+          "endMs": 135100
+        },
+        {
+          "text": "deposit",
+          "startMs": 135113,
+          "endMs": 135625
+        },
+        {
+          "text": "isn't",
+          "startMs": 135638,
+          "endMs": 135863
+        },
+        {
+          "text": "refundable.",
+          "startMs": 135875,
+          "endMs": 136563
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe an event clearly: date, size, budget",
+    "Explain dietary needs",
+    "Ask for ways to lower costs"
+  ],
+  "preListening": [
+    "Have you ever helped plan a party or event? What was hard?",
+    "What questions would you ask a caterer?"
+  ],
+  "opinions": [
+    "A buffet is better than a sit-down dinner for work parties.",
+    "Every event should have good non-alcoholic drinks.",
+    "It's better to cut the menu than to cut the service."
+  ],
+  "vocabulary": [
+    {
+      "term": "reach out",
+      "meaning": "Contact someone.",
+      "example": "Thanks for reaching out."
+    },
+    {
+      "term": "buffet",
+      "meaning": "A meal where people serve themselves from many dishes.",
+      "example": "more of a buffet"
+    },
+    {
+      "term": "doable",
+      "meaning": "Possible to do.",
+      "example": "which is doable"
+    },
+    {
+      "term": "dietary needs",
+      "meaning": "Food a person can or can't eat.",
+      "example": "quite a few dietary needs"
+    },
+    {
+      "term": "severe",
+      "meaning": "Very serious.",
+      "example": "a severe nut allergy"
+    },
+    {
+      "term": "mocktail",
+      "meaning": "A cocktail with no alcohol.",
+      "example": "two mocktails"
+    },
+    {
+      "term": "over budget",
+      "meaning": "Costing more than planned.",
+      "example": "push us over budget"
+    },
+    {
+      "term": "headcount",
+      "meaning": "The number of people coming.",
+      "example": "the final headcount"
+    },
+    {
+      "term": "cancellation policy",
+      "meaning": "Rules about canceling and refunds.",
+      "example": "what's your cancellation policy?"
+    },
+    {
+      "term": "work out to",
+      "meaning": "Equal after calculating.",
+      "example": "That works out to about fifty per person.",
+      "kind": "idiom"
+    },
+    {
+      "term": "hold the date",
+      "meaning": "Reserve a date for you.",
+      "example": "a fifty percent deposit to hold the date",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How many people are coming?",
+      "choices": [
+        "About thirty",
+        "About sixty",
+        "About a hundred",
+        "Twelve"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What's the budget?",
+      "choices": [
+        "One thousand dollars",
+        "Three thousand dollars, including drinks",
+        "Fifty dollars",
+        "Five thousand dollars"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "How will the caterer handle the nut allergy?",
+      "choices": [
+        "Separate plate",
+        "Keep nuts out of the whole menu",
+        "Ask the guest to bring food",
+        "Labels only"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "How do they bring the cost down?",
+      "choices": [
+        "No bartender",
+        "Switch the steak to chicken",
+        "Fewer guests",
+        "No dessert"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "You want a lower price but don't want to lose something important. What can you ask?",
+      "choices": [
+        "Is there a way to bring the cost down a little without cutting…?",
+        "Make it cheaper.",
+        "We'll find someone else."
+      ],
+      "answer": 0,
+      "lineId": "l10",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Per person",
+      "body": "Caterers in the US often think in \"per person\" prices. Dividing your budget by the headcount helps you understand what's possible.",
+      "lineId": "l5"
+    },
+    {
+      "title": "Protecting what matters",
+      "body": "\"Without cutting the bartender\" tells the caterer what you want to keep, so they suggest savings somewhere else.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Describe an event in one sentence: what, when, how many people, and budget.",
+    "Ask for savings with \"Is there a way to… without…?\""
+  ],
+  "retell": {
+    "prompt": "Tell your boss about the catering plan.",
+    "keyPoints": [
+      "sixty people, buffet, three thousand dollars",
+      "vegetarian and vegan options, no nuts",
+      "beer, wine and mocktails with a bartender",
+      "chicken instead of steak to stay on budget"
+    ]
+  },
+  "investigation": [
+    "Find a caterer near you and see their price per person.",
+    "Write a list of five dietary needs and how you'd ask about each one."
+  ],
+  "related": [
+    "dinner-party",
+    "flexible-schedule"
+  ],
+  "durationMs": 137375
+}

@@ -2,14 +2,13 @@
   "id": "pizza-by-phone",
   "title": "Ordering Pizza by Phone",
   "level": "beginner",
-  "topicId": "daily-life",
+  "topicId": "food-dining",
   "summary": "Ordering a pizza for delivery and giving your address and phone number.",
+  "sceneKey": "diner_booth",
   "scene": {
-    "image": null,
     "description": "A busy pizza place answering phone orders on a Friday night."
   },
   "audio": "audio.mp3",
-  "timestamps": "timestamps.json",
   "speakers": [
     {
       "id": "employee",
@@ -28,67 +27,610 @@
     {
       "id": "l1",
       "speakerId": "employee",
-      "text": "Thanks for calling Tony's Pizza. Is this for pickup or delivery?"
+      "text": "Thanks for calling Tony's Pizza. Is this for pickup or delivery?",
+      "startMs": 50,
+      "endMs": 4475,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 50,
+          "endMs": 375
+        },
+        {
+          "text": "for",
+          "startMs": 388,
+          "endMs": 538
+        },
+        {
+          "text": "calling",
+          "startMs": 550,
+          "endMs": 888
+        },
+        {
+          "text": "Tony's",
+          "startMs": 913,
+          "endMs": 1288
+        },
+        {
+          "text": "Pizza.",
+          "startMs": 1313,
+          "endMs": 1825
+        },
+        {
+          "text": "Is",
+          "startMs": 2688,
+          "endMs": 2913
+        },
+        {
+          "text": "this",
+          "startMs": 2938,
+          "endMs": 3125
+        },
+        {
+          "text": "for",
+          "startMs": 3150,
+          "endMs": 3325
+        },
+        {
+          "text": "pickup",
+          "startMs": 3350,
+          "endMs": 3713
+        },
+        {
+          "text": "or",
+          "startMs": 3725,
+          "endMs": 3838
+        },
+        {
+          "text": "delivery?",
+          "startMs": 3850,
+          "endMs": 4475
+        }
+      ]
     },
     {
       "id": "l2",
       "speakerId": "caller",
       "text": "Delivery, please.",
-      "key": true
+      "key": true,
+      "startMs": 6013,
+      "endMs": 7300,
+      "words": [
+        {
+          "text": "Delivery,",
+          "startMs": 6013,
+          "endMs": 6613
+        },
+        {
+          "text": "please.",
+          "startMs": 6750,
+          "endMs": 7300
+        }
+      ]
     },
     {
       "id": "l3",
       "speakerId": "employee",
-      "text": "Sure. What's the address?"
+      "text": "Sure. What's the address?",
+      "startMs": 8813,
+      "endMs": 11313,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 8813,
+          "endMs": 9400
+        },
+        {
+          "text": "What's",
+          "startMs": 10250,
+          "endMs": 10538
+        },
+        {
+          "text": "the",
+          "startMs": 10550,
+          "endMs": 10663
+        },
+        {
+          "text": "address?",
+          "startMs": 10675,
+          "endMs": 11313
+        }
+      ]
     },
     {
       "id": "l4",
       "speakerId": "caller",
       "text": "It's 418 Maple Street, apartment 2B.",
-      "key": true
+      "key": true,
+      "startMs": 12825,
+      "endMs": 17063,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 12825,
+          "endMs": 13075
+        },
+        {
+          "text": "418",
+          "startMs": 13088,
+          "endMs": 15863
+        },
+        {
+          "text": "Maple",
+          "startMs": 15863,
+          "endMs": 16163
+        },
+        {
+          "text": "Street,",
+          "startMs": 16163,
+          "endMs": 16463
+        },
+        {
+          "text": "apartment",
+          "startMs": 16463,
+          "endMs": 16763
+        },
+        {
+          "text": "2B.",
+          "startMs": 16763,
+          "endMs": 17063
+        }
+      ]
     },
     {
       "id": "l5",
       "speakerId": "employee",
-      "text": "Got it. And what would you like?"
+      "text": "Got it. And what would you like?",
+      "startMs": 17388,
+      "endMs": 20000,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 17388,
+          "endMs": 17713
+        },
+        {
+          "text": "it.",
+          "startMs": 17725,
+          "endMs": 18000
+        },
+        {
+          "text": "And",
+          "startMs": 18863,
+          "endMs": 19063
+        },
+        {
+          "text": "what",
+          "startMs": 19088,
+          "endMs": 19263
+        },
+        {
+          "text": "would",
+          "startMs": 19288,
+          "endMs": 19450
+        },
+        {
+          "text": "you",
+          "startMs": 19475,
+          "endMs": 19588
+        },
+        {
+          "text": "like?",
+          "startMs": 19600,
+          "endMs": 20000
+        }
+      ]
     },
     {
       "id": "l6",
       "speakerId": "caller",
       "text": "Can I get a large pepperoni pizza and a side of garlic knots?",
-      "key": true
+      "key": true,
+      "startMs": 21513,
+      "endMs": 25050,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 21513,
+          "endMs": 21700
+        },
+        {
+          "text": "I",
+          "startMs": 21713,
+          "endMs": 21825
+        },
+        {
+          "text": "get",
+          "startMs": 21838,
+          "endMs": 21988
+        },
+        {
+          "text": "a",
+          "startMs": 22000,
+          "endMs": 22050
+        },
+        {
+          "text": "large",
+          "startMs": 22063,
+          "endMs": 22425
+        },
+        {
+          "text": "pepperoni",
+          "startMs": 22438,
+          "endMs": 23000
+        },
+        {
+          "text": "pizza",
+          "startMs": 23013,
+          "endMs": 23513
+        },
+        {
+          "text": "and",
+          "startMs": 23525,
+          "endMs": 23650
+        },
+        {
+          "text": "a",
+          "startMs": 23663,
+          "endMs": 23713
+        },
+        {
+          "text": "side",
+          "startMs": 23725,
+          "endMs": 24000
+        },
+        {
+          "text": "of",
+          "startMs": 24013,
+          "endMs": 24088
+        },
+        {
+          "text": "garlic",
+          "startMs": 24100,
+          "endMs": 24513
+        },
+        {
+          "text": "knots?",
+          "startMs": 24525,
+          "endMs": 25050
+        }
+      ]
     },
     {
       "id": "l7",
       "speakerId": "employee",
-      "text": "Sure thing. Anything to drink?"
+      "text": "Sure thing. Anything to drink?",
+      "startMs": 26563,
+      "endMs": 29275,
+      "words": [
+        {
+          "text": "Sure",
+          "startMs": 26563,
+          "endMs": 26900
+        },
+        {
+          "text": "thing.",
+          "startMs": 26913,
+          "endMs": 27288
+        },
+        {
+          "text": "Anything",
+          "startMs": 28150,
+          "endMs": 28663
+        },
+        {
+          "text": "to",
+          "startMs": 28688,
+          "endMs": 28813
+        },
+        {
+          "text": "drink?",
+          "startMs": 28825,
+          "endMs": 29275
+        }
+      ]
     },
     {
       "id": "l8",
       "speakerId": "caller",
       "text": "No, thanks. How long will it take?",
-      "key": true
+      "key": true,
+      "startMs": 30800,
+      "endMs": 33963,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 30800,
+          "endMs": 31213
+        },
+        {
+          "text": "thanks.",
+          "startMs": 31350,
+          "endMs": 31900
+        },
+        {
+          "text": "How",
+          "startMs": 32763,
+          "endMs": 32950
+        },
+        {
+          "text": "long",
+          "startMs": 32963,
+          "endMs": 33225
+        },
+        {
+          "text": "will",
+          "startMs": 33238,
+          "endMs": 33363
+        },
+        {
+          "text": "it",
+          "startMs": 33375,
+          "endMs": 33488
+        },
+        {
+          "text": "take?",
+          "startMs": 33500,
+          "endMs": 33963
+        }
+      ]
     },
     {
       "id": "l9",
       "speakerId": "employee",
-      "text": "It's a busy night, so about forty-five minutes. Your total is twenty-six eighty."
+      "text": "It's a busy night, so about forty-five minutes. Your total is twenty-six eighty.",
+      "startMs": 35475,
+      "endMs": 40775,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 35475,
+          "endMs": 35663
+        },
+        {
+          "text": "a",
+          "startMs": 35688,
+          "endMs": 35750
+        },
+        {
+          "text": "busy",
+          "startMs": 35775,
+          "endMs": 36038
+        },
+        {
+          "text": "night,",
+          "startMs": 36063,
+          "endMs": 36350
+        },
+        {
+          "text": "so",
+          "startMs": 36563,
+          "endMs": 36700
+        },
+        {
+          "text": "about",
+          "startMs": 36725,
+          "endMs": 36988
+        },
+        {
+          "text": "forty-five",
+          "startMs": 37000,
+          "endMs": 37600
+        },
+        {
+          "text": "minutes.",
+          "startMs": 37613,
+          "endMs": 38088
+        },
+        {
+          "text": "Your",
+          "startMs": 38950,
+          "endMs": 39163
+        },
+        {
+          "text": "total",
+          "startMs": 39188,
+          "endMs": 39588
+        },
+        {
+          "text": "is",
+          "startMs": 39600,
+          "endMs": 39725
+        },
+        {
+          "text": "twenty-six",
+          "startMs": 39738,
+          "endMs": 40338
+        },
+        {
+          "text": "eighty.",
+          "startMs": 40363,
+          "endMs": 40775
+        }
+      ]
     },
     {
       "id": "l10",
       "speakerId": "caller",
-      "text": "That's fine. Can I pay when it gets here?"
+      "text": "That's fine. Can I pay when it gets here?",
+      "startMs": 42313,
+      "endMs": 45425,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 42313,
+          "endMs": 42650
+        },
+        {
+          "text": "fine.",
+          "startMs": 42663,
+          "endMs": 43175
+        },
+        {
+          "text": "Can",
+          "startMs": 44038,
+          "endMs": 44213
+        },
+        {
+          "text": "I",
+          "startMs": 44225,
+          "endMs": 44313
+        },
+        {
+          "text": "pay",
+          "startMs": 44325,
+          "endMs": 44575
+        },
+        {
+          "text": "when",
+          "startMs": 44588,
+          "endMs": 44713
+        },
+        {
+          "text": "it",
+          "startMs": 44725,
+          "endMs": 44813
+        },
+        {
+          "text": "gets",
+          "startMs": 44825,
+          "endMs": 45088
+        },
+        {
+          "text": "here?",
+          "startMs": 45100,
+          "endMs": 45425
+        }
+      ]
     },
     {
       "id": "l11",
       "speakerId": "employee",
-      "text": "Yep, cash or card at the door. Can I get a phone number, just in case?"
+      "text": "Yep, cash or card at the door. Can I get a phone number, just in case?",
+      "startMs": 46938,
+      "endMs": 51863,
+      "words": [
+        {
+          "text": "Yep,",
+          "startMs": 46938,
+          "endMs": 47225
+        },
+        {
+          "text": "cash",
+          "startMs": 47450,
+          "endMs": 47788
+        },
+        {
+          "text": "or",
+          "startMs": 47800,
+          "endMs": 47925
+        },
+        {
+          "text": "card",
+          "startMs": 47950,
+          "endMs": 48250
+        },
+        {
+          "text": "at",
+          "startMs": 48275,
+          "endMs": 48350
+        },
+        {
+          "text": "the",
+          "startMs": 48375,
+          "endMs": 48475
+        },
+        {
+          "text": "door.",
+          "startMs": 48500,
+          "endMs": 48900
+        },
+        {
+          "text": "Can",
+          "startMs": 49775,
+          "endMs": 49963
+        },
+        {
+          "text": "I",
+          "startMs": 49988,
+          "endMs": 50050
+        },
+        {
+          "text": "get",
+          "startMs": 50063,
+          "endMs": 50200
+        },
+        {
+          "text": "a",
+          "startMs": 50213,
+          "endMs": 50275
+        },
+        {
+          "text": "phone",
+          "startMs": 50288,
+          "endMs": 50525
+        },
+        {
+          "text": "number,",
+          "startMs": 50550,
+          "endMs": 50850
+        },
+        {
+          "text": "just",
+          "startMs": 51000,
+          "endMs": 51238
+        },
+        {
+          "text": "in",
+          "startMs": 51263,
+          "endMs": 51363
+        },
+        {
+          "text": "case?",
+          "startMs": 51388,
+          "endMs": 51863
+        }
+      ]
     },
     {
       "id": "l12",
       "speakerId": "caller",
       "text": "Sure, it's 555-0147. Thanks so much!",
-      "key": true
+      "key": true,
+      "startMs": 53388,
+      "endMs": 58813,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 53388,
+          "endMs": 53888
+        },
+        {
+          "text": "it's",
+          "startMs": 54100,
+          "endMs": 54275
+        },
+        {
+          "text": "555-0147.",
+          "startMs": 54288,
+          "endMs": 56900
+        },
+        {
+          "text": "Thanks",
+          "startMs": 57775,
+          "endMs": 58113
+        },
+        {
+          "text": "so",
+          "startMs": 58125,
+          "endMs": 58313
+        },
+        {
+          "text": "much!",
+          "startMs": 58325,
+          "endMs": 58813
+        }
+      ]
     }
   ],
   "goals": [

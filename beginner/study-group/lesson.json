@@ -1,0 +1,732 @@
+{
+  "id": "study-group",
+  "title": "Planning a Study Group",
+  "level": "beginner",
+  "topicId": "school-study",
+  "summary": "Three classmates pick a time and place to study before a test.",
+  "sceneKey": "library_stacks",
+  "scene": {
+    "description": "Students in a hallway after class."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Student"
+    },
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Student"
+    },
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Student"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "aria",
+      "text": "The test is next Friday. Do you guys want to study together?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 4175,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 50,
+          "endMs": 213
+        },
+        {
+          "text": "test",
+          "startMs": 225,
+          "endMs": 613
+        },
+        {
+          "text": "is",
+          "startMs": 625,
+          "endMs": 725
+        },
+        {
+          "text": "next",
+          "startMs": 738,
+          "endMs": 1088
+        },
+        {
+          "text": "Friday.",
+          "startMs": 1100,
+          "endMs": 1600
+        },
+        {
+          "text": "Do",
+          "startMs": 2463,
+          "endMs": 2613
+        },
+        {
+          "text": "you",
+          "startMs": 2625,
+          "endMs": 2725
+        },
+        {
+          "text": "guys",
+          "startMs": 2738,
+          "endMs": 3025
+        },
+        {
+          "text": "want",
+          "startMs": 3038,
+          "endMs": 3225
+        },
+        {
+          "text": "to",
+          "startMs": 3238,
+          "endMs": 3300
+        },
+        {
+          "text": "study",
+          "startMs": 3313,
+          "endMs": 3638
+        },
+        {
+          "text": "together?",
+          "startMs": 3650,
+          "endMs": 4175
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "davis",
+      "text": "Yes, please. I'm worried about the listening part.",
+      "startMs": 5688,
+      "endMs": 9400,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 5688,
+          "endMs": 6188
+        },
+        {
+          "text": "please.",
+          "startMs": 6400,
+          "endMs": 6975
+        },
+        {
+          "text": "I'm",
+          "startMs": 7825,
+          "endMs": 8038
+        },
+        {
+          "text": "worried",
+          "startMs": 8050,
+          "endMs": 8313
+        },
+        {
+          "text": "about",
+          "startMs": 8325,
+          "endMs": 8550
+        },
+        {
+          "text": "the",
+          "startMs": 8563,
+          "endMs": 8638
+        },
+        {
+          "text": "listening",
+          "startMs": 8650,
+          "endMs": 9025
+        },
+        {
+          "text": "part.",
+          "startMs": 9038,
+          "endMs": 9400
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "jenny",
+      "text": "Me too. When are you free?",
+      "key": true,
+      "startMs": 10913,
+      "endMs": 13400,
+      "words": [
+        {
+          "text": "Me",
+          "startMs": 10913,
+          "endMs": 11113
+        },
+        {
+          "text": "too.",
+          "startMs": 11125,
+          "endMs": 11600
+        },
+        {
+          "text": "When",
+          "startMs": 12463,
+          "endMs": 12675
+        },
+        {
+          "text": "are",
+          "startMs": 12688,
+          "endMs": 12800
+        },
+        {
+          "text": "you",
+          "startMs": 12813,
+          "endMs": 12938
+        },
+        {
+          "text": "free?",
+          "startMs": 12950,
+          "endMs": 13400
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "aria",
+      "text": "I'm free on Tuesday after four. What about you?",
+      "startMs": 14913,
+      "endMs": 18550,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 14913,
+          "endMs": 15125
+        },
+        {
+          "text": "free",
+          "startMs": 15138,
+          "endMs": 15425
+        },
+        {
+          "text": "on",
+          "startMs": 15438,
+          "endMs": 15600
+        },
+        {
+          "text": "Tuesday",
+          "startMs": 15613,
+          "endMs": 16025
+        },
+        {
+          "text": "after",
+          "startMs": 16038,
+          "endMs": 16375
+        },
+        {
+          "text": "four.",
+          "startMs": 16388,
+          "endMs": 16788
+        },
+        {
+          "text": "What",
+          "startMs": 17663,
+          "endMs": 17900
+        },
+        {
+          "text": "about",
+          "startMs": 17913,
+          "endMs": 18175
+        },
+        {
+          "text": "you?",
+          "startMs": 18188,
+          "endMs": 18550
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "davis",
+      "text": "Tuesday doesn't work for me. I have work. How about Wednesday?",
+      "key": true,
+      "startMs": 20063,
+      "endMs": 25250,
+      "words": [
+        {
+          "text": "Tuesday",
+          "startMs": 20063,
+          "endMs": 20475
+        },
+        {
+          "text": "doesn't",
+          "startMs": 20488,
+          "endMs": 20800
+        },
+        {
+          "text": "work",
+          "startMs": 20813,
+          "endMs": 21025
+        },
+        {
+          "text": "for",
+          "startMs": 21038,
+          "endMs": 21175
+        },
+        {
+          "text": "me.",
+          "startMs": 21188,
+          "endMs": 21538
+        },
+        {
+          "text": "I",
+          "startMs": 22413,
+          "endMs": 22575
+        },
+        {
+          "text": "have",
+          "startMs": 22588,
+          "endMs": 22800
+        },
+        {
+          "text": "work.",
+          "startMs": 22813,
+          "endMs": 23250
+        },
+        {
+          "text": "How",
+          "startMs": 24125,
+          "endMs": 24375
+        },
+        {
+          "text": "about",
+          "startMs": 24388,
+          "endMs": 24625
+        },
+        {
+          "text": "Wednesday?",
+          "startMs": 24638,
+          "endMs": 25250
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "jenny",
+      "text": "Wednesday at four is good for me.",
+      "startMs": 26763,
+      "endMs": 28450,
+      "words": [
+        {
+          "text": "Wednesday",
+          "startMs": 26763,
+          "endMs": 27250
+        },
+        {
+          "text": "at",
+          "startMs": 27263,
+          "endMs": 27375
+        },
+        {
+          "text": "four",
+          "startMs": 27388,
+          "endMs": 27638
+        },
+        {
+          "text": "is",
+          "startMs": 27650,
+          "endMs": 27775
+        },
+        {
+          "text": "good",
+          "startMs": 27788,
+          "endMs": 27963
+        },
+        {
+          "text": "for",
+          "startMs": 27975,
+          "endMs": 28125
+        },
+        {
+          "text": "me.",
+          "startMs": 28138,
+          "endMs": 28450
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "aria",
+      "text": "Okay, Wednesday at four. Where should we meet?",
+      "key": true,
+      "startMs": 29963,
+      "endMs": 33475,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 29963,
+          "endMs": 30413
+        },
+        {
+          "text": "Wednesday",
+          "startMs": 30613,
+          "endMs": 31075
+        },
+        {
+          "text": "at",
+          "startMs": 31088,
+          "endMs": 31188
+        },
+        {
+          "text": "four.",
+          "startMs": 31200,
+          "endMs": 31638
+        },
+        {
+          "text": "Where",
+          "startMs": 32513,
+          "endMs": 32775
+        },
+        {
+          "text": "should",
+          "startMs": 32788,
+          "endMs": 32938
+        },
+        {
+          "text": "we",
+          "startMs": 32950,
+          "endMs": 33050
+        },
+        {
+          "text": "meet?",
+          "startMs": 33063,
+          "endMs": 33475
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "davis",
+      "text": "The library has study rooms. We can book one online.",
+      "startMs": 35000,
+      "endMs": 38938,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 35000,
+          "endMs": 35163
+        },
+        {
+          "text": "library",
+          "startMs": 35175,
+          "endMs": 35675
+        },
+        {
+          "text": "has",
+          "startMs": 35688,
+          "endMs": 35863
+        },
+        {
+          "text": "study",
+          "startMs": 35875,
+          "endMs": 36188
+        },
+        {
+          "text": "rooms.",
+          "startMs": 36200,
+          "endMs": 36700
+        },
+        {
+          "text": "We",
+          "startMs": 37575,
+          "endMs": 37750
+        },
+        {
+          "text": "can",
+          "startMs": 37763,
+          "endMs": 37913
+        },
+        {
+          "text": "book",
+          "startMs": 37925,
+          "endMs": 38113
+        },
+        {
+          "text": "one",
+          "startMs": 38125,
+          "endMs": 38325
+        },
+        {
+          "text": "online.",
+          "startMs": 38338,
+          "endMs": 38938
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "jenny",
+      "text": "Great idea. I'll book it tonight.",
+      "startMs": 40450,
+      "endMs": 43163,
+      "words": [
+        {
+          "text": "Great",
+          "startMs": 40450,
+          "endMs": 40713
+        },
+        {
+          "text": "idea.",
+          "startMs": 40725,
+          "endMs": 41263
+        },
+        {
+          "text": "I'll",
+          "startMs": 42125,
+          "endMs": 42288
+        },
+        {
+          "text": "book",
+          "startMs": 42300,
+          "endMs": 42488
+        },
+        {
+          "text": "it",
+          "startMs": 42500,
+          "endMs": 42600
+        },
+        {
+          "text": "tonight.",
+          "startMs": 42613,
+          "endMs": 43163
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "aria",
+      "text": "I'll bring snacks. Davis, can you bring your notes?",
+      "key": true,
+      "direction": "laughing",
+      "startMs": 44675,
+      "endMs": 48750,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 44675,
+          "endMs": 44913
+        },
+        {
+          "text": "bring",
+          "startMs": 44925,
+          "endMs": 45175
+        },
+        {
+          "text": "snacks.",
+          "startMs": 45188,
+          "endMs": 45875
+        },
+        {
+          "text": "Davis,",
+          "startMs": 46738,
+          "endMs": 47363
+        },
+        {
+          "text": "can",
+          "startMs": 47513,
+          "endMs": 47713
+        },
+        {
+          "text": "you",
+          "startMs": 47725,
+          "endMs": 47838
+        },
+        {
+          "text": "bring",
+          "startMs": 47850,
+          "endMs": 48075
+        },
+        {
+          "text": "your",
+          "startMs": 48088,
+          "endMs": 48200
+        },
+        {
+          "text": "notes?",
+          "startMs": 48213,
+          "endMs": 48750
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "davis",
+      "text": "Sure thing. See you on Wednesday!",
+      "startMs": 50263,
+      "endMs": 53075,
+      "words": [
+        {
+          "text": "Sure",
+          "startMs": 50263,
+          "endMs": 50550
+        },
+        {
+          "text": "thing.",
+          "startMs": 50563,
+          "endMs": 50988
+        },
+        {
+          "text": "See",
+          "startMs": 51850,
+          "endMs": 52100
+        },
+        {
+          "text": "you",
+          "startMs": 52113,
+          "endMs": 52300
+        },
+        {
+          "text": "on",
+          "startMs": 52313,
+          "endMs": 52463
+        },
+        {
+          "text": "Wednesday!",
+          "startMs": 52475,
+          "endMs": 53075
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Suggest studying together",
+    "Find a time that works for everyone",
+    "Share jobs in a group"
+  ],
+  "preListening": [
+    "Do you like to study alone or with other people?",
+    "How do you choose a time when everyone is busy?"
+  ],
+  "opinions": [
+    "Studying in a group is better than studying alone.",
+    "Snacks make studying more fun.",
+    "The listening part of a test is the hardest."
+  ],
+  "vocabulary": [
+    {
+      "term": "test",
+      "meaning": "An exam to check what you learned.",
+      "example": "The test is next Friday."
+    },
+    {
+      "term": "free",
+      "meaning": "Not busy.",
+      "example": "When are you free?"
+    },
+    {
+      "term": "study room",
+      "meaning": "A small room in a library for group study.",
+      "example": "The library has study rooms."
+    },
+    {
+      "term": "book",
+      "meaning": "Reserve something for a certain time.",
+      "example": "We can book one online."
+    },
+    {
+      "term": "notes",
+      "meaning": "What you write down in class.",
+      "example": "Can you bring your notes?"
+    },
+    {
+      "term": "doesn't work for me",
+      "meaning": "That time isn't possible for me.",
+      "example": "Tuesday doesn't work for me.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Sure thing",
+      "meaning": "A friendly \"yes\".",
+      "example": "Sure thing. See you on Wednesday!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When is the test?",
+      "choices": [
+        "Next Monday",
+        "Next Wednesday",
+        "Next Friday",
+        "Tomorrow"
+      ],
+      "answer": 2,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "Why can't Davis meet on Tuesday?",
+      "choices": [
+        "He has class",
+        "He has work",
+        "He's sick",
+        "He's traveling"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Who will book the study room?",
+      "choices": [
+        "Aria",
+        "Davis",
+        "Jenny",
+        "The teacher"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "A time doesn't work for you. How can you say it and suggest another?",
+      "choices": [
+        "Tuesday doesn't work for me. How about Wednesday?",
+        "Sure thing.",
+        "Me too."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"You guys\"",
+      "body": "Americans often say \"you guys\" to talk to a group of people, men or women. It's casual and friendly.",
+      "lineId": "l1"
+    }
+  ],
+  "postListening": [
+    "Plan something with two people using \"When are you free?\" and \"How about…?\"",
+    "Say who will do what: \"I'll bring…\", \"Can you…?\""
+  ],
+  "retell": {
+    "prompt": "Tell a classmate about the study group plan.",
+    "keyPoints": [
+      "the test is next Friday",
+      "Wednesday at four",
+      "a study room at the library",
+      "Aria will bring snacks"
+    ]
+  },
+  "investigation": [
+    "Find out if a library near you has study rooms you can book.",
+    "Make a plan in English for something you need to do this week."
+  ],
+  "related": [
+    "asking-the-teacher",
+    "first-day-of-class"
+  ],
+  "nextChallenge": "weekend-plans",
+  "durationMs": 53888
+}

@@ -1,0 +1,769 @@
+{
+  "id": "movie-tickets",
+  "title": "Buying Movie Tickets",
+  "level": "beginner",
+  "topicId": "leisure",
+  "summary": "Choosing a showtime, seats and snacks at the movie theater.",
+  "sceneKey": "movie_theater",
+  "scene": {
+    "description": "The ticket counter of a movie theater on a Friday night."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Moviegoer"
+    },
+    {
+      "id": "cashier",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Ticket Seller"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "cashier",
+      "text": "Hi there! What movie would you like to see?",
+      "startMs": 50,
+      "endMs": 3288,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 50,
+          "endMs": 300
+        },
+        {
+          "text": "there!",
+          "startMs": 313,
+          "endMs": 725
+        },
+        {
+          "text": "What",
+          "startMs": 1600,
+          "endMs": 1863
+        },
+        {
+          "text": "movie",
+          "startMs": 1888,
+          "endMs": 2163
+        },
+        {
+          "text": "would",
+          "startMs": 2188,
+          "endMs": 2363
+        },
+        {
+          "text": "you",
+          "startMs": 2375,
+          "endMs": 2488
+        },
+        {
+          "text": "like",
+          "startMs": 2500,
+          "endMs": 2700
+        },
+        {
+          "text": "to",
+          "startMs": 2725,
+          "endMs": 2825
+        },
+        {
+          "text": "see?",
+          "startMs": 2850,
+          "endMs": 3288
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Two tickets for The Last Train, please.",
+      "key": true,
+      "startMs": 4825,
+      "endMs": 7075,
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 4825,
+          "endMs": 5038
+        },
+        {
+          "text": "tickets",
+          "startMs": 5050,
+          "endMs": 5438
+        },
+        {
+          "text": "for",
+          "startMs": 5450,
+          "endMs": 5550
+        },
+        {
+          "text": "The",
+          "startMs": 5563,
+          "endMs": 5650
+        },
+        {
+          "text": "Last",
+          "startMs": 5663,
+          "endMs": 5975
+        },
+        {
+          "text": "Train,",
+          "startMs": 5988,
+          "endMs": 6363
+        },
+        {
+          "text": "please.",
+          "startMs": 6500,
+          "endMs": 7075
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "cashier",
+      "text": "Sure. We have showtimes at seven fifteen and nine forty-five.",
+      "startMs": 8588,
+      "endMs": 12888,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 8588,
+          "endMs": 9175
+        },
+        {
+          "text": "We",
+          "startMs": 10025,
+          "endMs": 10188
+        },
+        {
+          "text": "have",
+          "startMs": 10213,
+          "endMs": 10338
+        },
+        {
+          "text": "showtimes",
+          "startMs": 10350,
+          "endMs": 10925
+        },
+        {
+          "text": "at",
+          "startMs": 10950,
+          "endMs": 11025
+        },
+        {
+          "text": "seven",
+          "startMs": 11050,
+          "endMs": 11363
+        },
+        {
+          "text": "fifteen",
+          "startMs": 11388,
+          "endMs": 11825
+        },
+        {
+          "text": "and",
+          "startMs": 11850,
+          "endMs": 11938
+        },
+        {
+          "text": "nine",
+          "startMs": 11963,
+          "endMs": 12163
+        },
+        {
+          "text": "forty-five.",
+          "startMs": 12188,
+          "endMs": 12888
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Seven fifteen, please. Are there any seats left in the middle?",
+      "key": true,
+      "startMs": 14425,
+      "endMs": 18688,
+      "words": [
+        {
+          "text": "Seven",
+          "startMs": 14425,
+          "endMs": 14838
+        },
+        {
+          "text": "fifteen,",
+          "startMs": 14850,
+          "endMs": 15438
+        },
+        {
+          "text": "please.",
+          "startMs": 15600,
+          "endMs": 16163
+        },
+        {
+          "text": "Are",
+          "startMs": 17025,
+          "endMs": 17150
+        },
+        {
+          "text": "there",
+          "startMs": 17163,
+          "endMs": 17350
+        },
+        {
+          "text": "any",
+          "startMs": 17363,
+          "endMs": 17550
+        },
+        {
+          "text": "seats",
+          "startMs": 17563,
+          "endMs": 17875
+        },
+        {
+          "text": "left",
+          "startMs": 17888,
+          "endMs": 18125
+        },
+        {
+          "text": "in",
+          "startMs": 18138,
+          "endMs": 18213
+        },
+        {
+          "text": "the",
+          "startMs": 18225,
+          "endMs": 18288
+        },
+        {
+          "text": "middle?",
+          "startMs": 18300,
+          "endMs": 18688
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "cashier",
+      "text": "Let me check. Yes, row G, seats ten and eleven. Is that okay?",
+      "startMs": 20200,
+      "endMs": 26350,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 20200,
+          "endMs": 20450
+        },
+        {
+          "text": "me",
+          "startMs": 20475,
+          "endMs": 20600
+        },
+        {
+          "text": "check.",
+          "startMs": 20625,
+          "endMs": 21113
+        },
+        {
+          "text": "Yes,",
+          "startMs": 21975,
+          "endMs": 22375
+        },
+        {
+          "text": "row",
+          "startMs": 22525,
+          "endMs": 22725
+        },
+        {
+          "text": "G,",
+          "startMs": 22738,
+          "endMs": 23075
+        },
+        {
+          "text": "seats",
+          "startMs": 23250,
+          "endMs": 23525
+        },
+        {
+          "text": "ten",
+          "startMs": 23550,
+          "endMs": 23863
+        },
+        {
+          "text": "and",
+          "startMs": 23888,
+          "endMs": 24000
+        },
+        {
+          "text": "eleven.",
+          "startMs": 24025,
+          "endMs": 24500
+        },
+        {
+          "text": "Is",
+          "startMs": 25388,
+          "endMs": 25600
+        },
+        {
+          "text": "that",
+          "startMs": 25625,
+          "endMs": 25813
+        },
+        {
+          "text": "okay?",
+          "startMs": 25838,
+          "endMs": 26350
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "Perfect. How much is that?",
+      "key": true,
+      "startMs": 27875,
+      "endMs": 30413,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 27875,
+          "endMs": 28538
+        },
+        {
+          "text": "How",
+          "startMs": 29400,
+          "endMs": 29588
+        },
+        {
+          "text": "much",
+          "startMs": 29600,
+          "endMs": 29825
+        },
+        {
+          "text": "is",
+          "startMs": 29838,
+          "endMs": 29963
+        },
+        {
+          "text": "that?",
+          "startMs": 29975,
+          "endMs": 30413
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "cashier",
+      "text": "It's twenty-eight dollars for both.",
+      "startMs": 31925,
+      "endMs": 33788,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 31925,
+          "endMs": 32163
+        },
+        {
+          "text": "twenty-eight",
+          "startMs": 32175,
+          "endMs": 32688
+        },
+        {
+          "text": "dollars",
+          "startMs": 32713,
+          "endMs": 33125
+        },
+        {
+          "text": "for",
+          "startMs": 33150,
+          "endMs": 33313
+        },
+        {
+          "text": "both.",
+          "startMs": 33325,
+          "endMs": 33788
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Okay. And can I get a large popcorn and two waters?",
+      "key": true,
+      "startMs": 35325,
+      "endMs": 39075,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 35325,
+          "endMs": 35875
+        },
+        {
+          "text": "And",
+          "startMs": 36738,
+          "endMs": 36913
+        },
+        {
+          "text": "can",
+          "startMs": 36925,
+          "endMs": 37063
+        },
+        {
+          "text": "I",
+          "startMs": 37075,
+          "endMs": 37138
+        },
+        {
+          "text": "get",
+          "startMs": 37150,
+          "endMs": 37288
+        },
+        {
+          "text": "a",
+          "startMs": 37300,
+          "endMs": 37350
+        },
+        {
+          "text": "large",
+          "startMs": 37363,
+          "endMs": 37700
+        },
+        {
+          "text": "popcorn",
+          "startMs": 37713,
+          "endMs": 38188
+        },
+        {
+          "text": "and",
+          "startMs": 38200,
+          "endMs": 38300
+        },
+        {
+          "text": "two",
+          "startMs": 38313,
+          "endMs": 38475
+        },
+        {
+          "text": "waters?",
+          "startMs": 38488,
+          "endMs": 39075
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "cashier",
+      "text": "Sure thing. Do you want butter on the popcorn?",
+      "startMs": 40588,
+      "endMs": 43950,
+      "words": [
+        {
+          "text": "Sure",
+          "startMs": 40588,
+          "endMs": 40925
+        },
+        {
+          "text": "thing.",
+          "startMs": 40938,
+          "endMs": 41313
+        },
+        {
+          "text": "Do",
+          "startMs": 42175,
+          "endMs": 42288
+        },
+        {
+          "text": "you",
+          "startMs": 42313,
+          "endMs": 42425
+        },
+        {
+          "text": "want",
+          "startMs": 42450,
+          "endMs": 42713
+        },
+        {
+          "text": "butter",
+          "startMs": 42738,
+          "endMs": 43075
+        },
+        {
+          "text": "on",
+          "startMs": 43088,
+          "endMs": 43188
+        },
+        {
+          "text": "the",
+          "startMs": 43213,
+          "endMs": 43325
+        },
+        {
+          "text": "popcorn?",
+          "startMs": 43338,
+          "endMs": 43950
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Yes, please, but just a little.",
+      "startMs": 45488,
+      "endMs": 47738,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 45488,
+          "endMs": 45988
+        },
+        {
+          "text": "please,",
+          "startMs": 46138,
+          "endMs": 46625
+        },
+        {
+          "text": "but",
+          "startMs": 46775,
+          "endMs": 46963
+        },
+        {
+          "text": "just",
+          "startMs": 46975,
+          "endMs": 47238
+        },
+        {
+          "text": "a",
+          "startMs": 47250,
+          "endMs": 47300
+        },
+        {
+          "text": "little.",
+          "startMs": 47313,
+          "endMs": 47738
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "cashier",
+      "text": "Here you go. Theater five is on your left. Enjoy the movie!",
+      "startMs": 49250,
+      "endMs": 54500,
+      "words": [
+        {
+          "text": "Here",
+          "startMs": 49250,
+          "endMs": 49525
+        },
+        {
+          "text": "you",
+          "startMs": 49550,
+          "endMs": 49663
+        },
+        {
+          "text": "go.",
+          "startMs": 49688,
+          "endMs": 50050
+        },
+        {
+          "text": "Theater",
+          "startMs": 50925,
+          "endMs": 51338
+        },
+        {
+          "text": "five",
+          "startMs": 51363,
+          "endMs": 51738
+        },
+        {
+          "text": "is",
+          "startMs": 51750,
+          "endMs": 51875
+        },
+        {
+          "text": "on",
+          "startMs": 51900,
+          "endMs": 52013
+        },
+        {
+          "text": "your",
+          "startMs": 52038,
+          "endMs": 52175
+        },
+        {
+          "text": "left.",
+          "startMs": 52188,
+          "endMs": 52638
+        },
+        {
+          "text": "Enjoy",
+          "startMs": 53500,
+          "endMs": 53913
+        },
+        {
+          "text": "the",
+          "startMs": 53938,
+          "endMs": 54050
+        },
+        {
+          "text": "movie!",
+          "startMs": 54063,
+          "endMs": 54500
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Thanks!",
+      "key": true,
+      "startMs": 56025,
+      "endMs": 56600,
+      "words": [
+        {
+          "text": "Thanks!",
+          "startMs": 56025,
+          "endMs": 56600
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Buy tickets for a show",
+    "Choose a time and seats",
+    "Order snacks"
+  ],
+  "preListening": [
+    "How often do you go to the movies?",
+    "Where do you like to sit in a movie theater?"
+  ],
+  "opinions": [
+    "Watching a movie in a theater is better than at home.",
+    "Popcorn is the best movie snack.",
+    "The middle seats are the best seats."
+  ],
+  "vocabulary": [
+    {
+      "term": "showtime",
+      "meaning": "The time a movie starts.",
+      "example": "We have showtimes at seven fifteen."
+    },
+    {
+      "term": "seats left",
+      "meaning": "Seats that nobody has bought yet.",
+      "example": "Are there any seats left?"
+    },
+    {
+      "term": "row",
+      "meaning": "A line of seats.",
+      "example": "row G, seats ten and eleven"
+    },
+    {
+      "term": "popcorn",
+      "meaning": "A popular movie snack.",
+      "example": "a large popcorn"
+    },
+    {
+      "term": "theater",
+      "meaning": "A room where a movie plays.",
+      "example": "Theater five is on your left."
+    },
+    {
+      "term": "Sure thing",
+      "meaning": "A friendly \"of course\".",
+      "example": "Sure thing. Do you want butter?",
+      "kind": "idiom"
+    },
+    {
+      "term": "Here you go",
+      "meaning": "What you say when you give something to someone.",
+      "example": "Here you go. Enjoy the movie!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Which showtime does Jenny choose?",
+      "choices": [
+        "Seven fifteen",
+        "Nine forty-five",
+        "Five thirty",
+        "Ten o'clock"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Where are their seats?",
+      "choices": [
+        "Row A",
+        "Row G, seats ten and eleven",
+        "In the back",
+        "Near the door"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "How much are the tickets?",
+      "choices": [
+        "Fourteen dollars",
+        "Twenty dollars",
+        "Twenty-eight dollars",
+        "Thirty dollars"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "You want good seats. What can you ask?",
+      "choices": [
+        "Are there any seats left in the middle?",
+        "Here you go.",
+        "Enjoy the movie!"
+      ],
+      "answer": 0,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Rows and seats",
+      "body": "US theaters often name rows with letters and seats with numbers, like \"row G, seat ten.\" Many sell reserved seats.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Look up showtimes for a movie and say them out loud the American way.",
+    "Practice ordering a snack with \"Can I get…?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your movie plans.",
+    "keyPoints": [
+      "two tickets",
+      "seven fifteen",
+      "row G in the middle",
+      "popcorn with a little butter"
+    ]
+  },
+  "investigation": [
+    "Find a movie theater website near you. What are tonight's showtimes?",
+    "Notice how ticket prices are different for matinees (afternoon shows)."
+  ],
+  "related": [
+    "joining-a-gym",
+    "favorite-music"
+  ],
+  "nextChallenge": "weekend-plans",
+  "durationMs": 57413
+}

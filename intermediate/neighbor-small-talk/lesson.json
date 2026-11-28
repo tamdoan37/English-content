@@ -4,12 +4,11 @@
   "level": "intermediate",
   "topicId": "daily-life",
   "summary": "Chatting about the weekend, the weather, and a package mix-up.",
+  "sceneKey": "front_door",
   "scene": {
-    "image": null,
     "description": "Two neighbors meet by the mailboxes of an apartment building."
   },
   "audio": "audio.mp3",
-  "timestamps": "timestamps.json",
   "speakers": [
     {
       "id": "jen",
@@ -28,62 +27,781 @@
     {
       "id": "l1",
       "speakerId": "jen",
-      "text": "Hey, you must be the new guy in 4B. I'm Jenny, right across the hall."
+      "text": "Hey, you must be the new guy in 4B. I'm Jenny, right across the hall.",
+      "startMs": 50,
+      "endMs": 5038,
+      "words": [
+        {
+          "text": "Hey,",
+          "startMs": 50,
+          "endMs": 450
+        },
+        {
+          "text": "you",
+          "startMs": 650,
+          "endMs": 725
+        },
+        {
+          "text": "must",
+          "startMs": 738,
+          "endMs": 950
+        },
+        {
+          "text": "be",
+          "startMs": 963,
+          "endMs": 1063
+        },
+        {
+          "text": "the",
+          "startMs": 1075,
+          "endMs": 1163
+        },
+        {
+          "text": "new",
+          "startMs": 1175,
+          "endMs": 1350
+        },
+        {
+          "text": "guy",
+          "startMs": 1363,
+          "endMs": 1563
+        },
+        {
+          "text": "in",
+          "startMs": 1575,
+          "endMs": 1688
+        },
+        {
+          "text": "4B.",
+          "startMs": 1700,
+          "endMs": 2325
+        },
+        {
+          "text": "I'm",
+          "startMs": 3188,
+          "endMs": 3375
+        },
+        {
+          "text": "Jenny,",
+          "startMs": 3388,
+          "endMs": 3763
+        },
+        {
+          "text": "right",
+          "startMs": 3975,
+          "endMs": 4150
+        },
+        {
+          "text": "across",
+          "startMs": 4163,
+          "endMs": 4513
+        },
+        {
+          "text": "the",
+          "startMs": 4525,
+          "endMs": 4600
+        },
+        {
+          "text": "hall.",
+          "startMs": 4613,
+          "endMs": 5038
+        }
+      ]
     },
     {
       "id": "l2",
       "speakerId": "guy",
       "text": "Nice to meet you! Yeah, I just moved in last Tuesday.",
-      "key": true
+      "key": true,
+      "startMs": 6550,
+      "endMs": 10413,
+      "words": [
+        {
+          "text": "Nice",
+          "startMs": 6550,
+          "endMs": 6925
+        },
+        {
+          "text": "to",
+          "startMs": 6938,
+          "endMs": 7038
+        },
+        {
+          "text": "meet",
+          "startMs": 7050,
+          "endMs": 7288
+        },
+        {
+          "text": "you!",
+          "startMs": 7300,
+          "endMs": 7550
+        },
+        {
+          "text": "Yeah,",
+          "startMs": 8425,
+          "endMs": 8713
+        },
+        {
+          "text": "I",
+          "startMs": 8900,
+          "endMs": 9025
+        },
+        {
+          "text": "just",
+          "startMs": 9038,
+          "endMs": 9263
+        },
+        {
+          "text": "moved",
+          "startMs": 9288,
+          "endMs": 9550
+        },
+        {
+          "text": "in",
+          "startMs": 9575,
+          "endMs": 9663
+        },
+        {
+          "text": "last",
+          "startMs": 9688,
+          "endMs": 9925
+        },
+        {
+          "text": "Tuesday.",
+          "startMs": 9938,
+          "endMs": 10413
+        }
+      ]
     },
     {
       "id": "l3",
       "speakerId": "jen",
-      "text": "How are you settling in? Moving is such a pain."
+      "text": "How are you settling in? Moving is such a pain.",
+      "startMs": 11950,
+      "endMs": 15288,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 11950,
+          "endMs": 12150
+        },
+        {
+          "text": "are",
+          "startMs": 12163,
+          "endMs": 12263
+        },
+        {
+          "text": "you",
+          "startMs": 12275,
+          "endMs": 12375
+        },
+        {
+          "text": "settling",
+          "startMs": 12388,
+          "endMs": 12850
+        },
+        {
+          "text": "in?",
+          "startMs": 12863,
+          "endMs": 13138
+        },
+        {
+          "text": "Moving",
+          "startMs": 14000,
+          "endMs": 14400
+        },
+        {
+          "text": "is",
+          "startMs": 14413,
+          "endMs": 14513
+        },
+        {
+          "text": "such",
+          "startMs": 14525,
+          "endMs": 14725
+        },
+        {
+          "text": "a",
+          "startMs": 14738,
+          "endMs": 14800
+        },
+        {
+          "text": "pain.",
+          "startMs": 14813,
+          "endMs": 15288
+        }
+      ]
     },
     {
       "id": "l4",
       "speakerId": "guy",
       "text": "Honestly, I'm still living out of boxes, but I'm getting there.",
-      "key": true
+      "key": true,
+      "startMs": 16800,
+      "endMs": 20150,
+      "words": [
+        {
+          "text": "Honestly,",
+          "startMs": 16800,
+          "endMs": 17363
+        },
+        {
+          "text": "I'm",
+          "startMs": 17550,
+          "endMs": 17688
+        },
+        {
+          "text": "still",
+          "startMs": 17713,
+          "endMs": 17975
+        },
+        {
+          "text": "living",
+          "startMs": 18000,
+          "endMs": 18300
+        },
+        {
+          "text": "out",
+          "startMs": 18325,
+          "endMs": 18438
+        },
+        {
+          "text": "of",
+          "startMs": 18463,
+          "endMs": 18550
+        },
+        {
+          "text": "boxes,",
+          "startMs": 18575,
+          "endMs": 19063
+        },
+        {
+          "text": "but",
+          "startMs": 19250,
+          "endMs": 19388
+        },
+        {
+          "text": "I'm",
+          "startMs": 19413,
+          "endMs": 19525
+        },
+        {
+          "text": "getting",
+          "startMs": 19550,
+          "endMs": 19838
+        },
+        {
+          "text": "there.",
+          "startMs": 19850,
+          "endMs": 20150
+        }
+      ]
     },
     {
       "id": "l5",
       "speakerId": "jen",
       "text": "Ha, I know the feeling. Oh, by the way, I think I got one of your packages.",
-      "direction": "laughing"
+      "direction": "laughing",
+      "startMs": 21688,
+      "endMs": 27213,
+      "words": [
+        {
+          "text": "Ha,",
+          "startMs": 21688,
+          "endMs": 22075
+        },
+        {
+          "text": "I",
+          "startMs": 22225,
+          "endMs": 22363
+        },
+        {
+          "text": "know",
+          "startMs": 22375,
+          "endMs": 22638
+        },
+        {
+          "text": "the",
+          "startMs": 22650,
+          "endMs": 22775
+        },
+        {
+          "text": "feeling.",
+          "startMs": 22788,
+          "endMs": 23300
+        },
+        {
+          "text": "Oh,",
+          "startMs": 24150,
+          "endMs": 24513
+        },
+        {
+          "text": "by",
+          "startMs": 24663,
+          "endMs": 24850
+        },
+        {
+          "text": "the",
+          "startMs": 24863,
+          "endMs": 24988
+        },
+        {
+          "text": "way,",
+          "startMs": 25000,
+          "endMs": 25325
+        },
+        {
+          "text": "I",
+          "startMs": 25475,
+          "endMs": 25600
+        },
+        {
+          "text": "think",
+          "startMs": 25613,
+          "endMs": 25825
+        },
+        {
+          "text": "I",
+          "startMs": 25838,
+          "endMs": 25913
+        },
+        {
+          "text": "got",
+          "startMs": 25925,
+          "endMs": 26125
+        },
+        {
+          "text": "one",
+          "startMs": 26138,
+          "endMs": 26275
+        },
+        {
+          "text": "of",
+          "startMs": 26288,
+          "endMs": 26350
+        },
+        {
+          "text": "your",
+          "startMs": 26363,
+          "endMs": 26488
+        },
+        {
+          "text": "packages.",
+          "startMs": 26500,
+          "endMs": 27213
+        }
+      ]
     },
     {
       "id": "l6",
       "speakerId": "guy",
       "text": "Seriously? I was wondering where that went. Thanks for holding on to it.",
-      "key": true
+      "key": true,
+      "startMs": 28725,
+      "endMs": 34525,
+      "words": [
+        {
+          "text": "Seriously?",
+          "startMs": 28725,
+          "endMs": 29600
+        },
+        {
+          "text": "I",
+          "startMs": 30450,
+          "endMs": 30600
+        },
+        {
+          "text": "was",
+          "startMs": 30625,
+          "endMs": 30813
+        },
+        {
+          "text": "wondering",
+          "startMs": 30838,
+          "endMs": 31350
+        },
+        {
+          "text": "where",
+          "startMs": 31375,
+          "endMs": 31563
+        },
+        {
+          "text": "that",
+          "startMs": 31575,
+          "endMs": 31775
+        },
+        {
+          "text": "went.",
+          "startMs": 31800,
+          "endMs": 32188
+        },
+        {
+          "text": "Thanks",
+          "startMs": 33063,
+          "endMs": 33425
+        },
+        {
+          "text": "for",
+          "startMs": 33450,
+          "endMs": 33600
+        },
+        {
+          "text": "holding",
+          "startMs": 33625,
+          "endMs": 33988
+        },
+        {
+          "text": "on",
+          "startMs": 34000,
+          "endMs": 34150
+        },
+        {
+          "text": "to",
+          "startMs": 34175,
+          "endMs": 34300
+        },
+        {
+          "text": "it.",
+          "startMs": 34313,
+          "endMs": 34525
+        }
+      ]
     },
     {
       "id": "l7",
       "speakerId": "jen",
-      "text": "No problem. The delivery guys mix up our doors all the time."
+      "text": "No problem. The delivery guys mix up our doors all the time.",
+      "startMs": 36050,
+      "endMs": 40350,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 36050,
+          "endMs": 36250
+        },
+        {
+          "text": "problem.",
+          "startMs": 36263,
+          "endMs": 36863
+        },
+        {
+          "text": "The",
+          "startMs": 37725,
+          "endMs": 37863
+        },
+        {
+          "text": "delivery",
+          "startMs": 37875,
+          "endMs": 38288
+        },
+        {
+          "text": "guys",
+          "startMs": 38300,
+          "endMs": 38588
+        },
+        {
+          "text": "mix",
+          "startMs": 38600,
+          "endMs": 38863
+        },
+        {
+          "text": "up",
+          "startMs": 38875,
+          "endMs": 39013
+        },
+        {
+          "text": "our",
+          "startMs": 39025,
+          "endMs": 39163
+        },
+        {
+          "text": "doors",
+          "startMs": 39175,
+          "endMs": 39588
+        },
+        {
+          "text": "all",
+          "startMs": 39600,
+          "endMs": 39738
+        },
+        {
+          "text": "the",
+          "startMs": 39750,
+          "endMs": 39838
+        },
+        {
+          "text": "time.",
+          "startMs": 39850,
+          "endMs": 40350
+        }
+      ]
     },
     {
       "id": "l8",
       "speakerId": "guy",
-      "text": "Good to know. Is it always this hot in June around here?"
+      "text": "Good to know. Is it always this hot in June around here?",
+      "startMs": 41863,
+      "endMs": 45750,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 41863,
+          "endMs": 42125
+        },
+        {
+          "text": "to",
+          "startMs": 42150,
+          "endMs": 42250
+        },
+        {
+          "text": "know.",
+          "startMs": 42275,
+          "endMs": 42688
+        },
+        {
+          "text": "Is",
+          "startMs": 43563,
+          "endMs": 43763
+        },
+        {
+          "text": "it",
+          "startMs": 43788,
+          "endMs": 43888
+        },
+        {
+          "text": "always",
+          "startMs": 43913,
+          "endMs": 44250
+        },
+        {
+          "text": "this",
+          "startMs": 44275,
+          "endMs": 44450
+        },
+        {
+          "text": "hot",
+          "startMs": 44475,
+          "endMs": 44713
+        },
+        {
+          "text": "in",
+          "startMs": 44725,
+          "endMs": 44838
+        },
+        {
+          "text": "June",
+          "startMs": 44863,
+          "endMs": 45100
+        },
+        {
+          "text": "around",
+          "startMs": 45113,
+          "endMs": 45413
+        },
+        {
+          "text": "here?",
+          "startMs": 45438,
+          "endMs": 45750
+        }
+      ]
     },
     {
       "id": "l9",
       "speakerId": "jen",
-      "text": "Pretty much. It cools off in the evening, though. The rooftop's nice around sunset."
+      "text": "Pretty much. It cools off in the evening, though. The rooftop's nice around sunset.",
+      "startMs": 47275,
+      "endMs": 53575,
+      "words": [
+        {
+          "text": "Pretty",
+          "startMs": 47275,
+          "endMs": 47538
+        },
+        {
+          "text": "much.",
+          "startMs": 47550,
+          "endMs": 48075
+        },
+        {
+          "text": "It",
+          "startMs": 48938,
+          "endMs": 49100
+        },
+        {
+          "text": "cools",
+          "startMs": 49113,
+          "endMs": 49400
+        },
+        {
+          "text": "off",
+          "startMs": 49413,
+          "endMs": 49563
+        },
+        {
+          "text": "in",
+          "startMs": 49575,
+          "endMs": 49663
+        },
+        {
+          "text": "the",
+          "startMs": 49675,
+          "endMs": 49763
+        },
+        {
+          "text": "evening,",
+          "startMs": 49775,
+          "endMs": 50238
+        },
+        {
+          "text": "though.",
+          "startMs": 50413,
+          "endMs": 50763
+        },
+        {
+          "text": "The",
+          "startMs": 51625,
+          "endMs": 51763
+        },
+        {
+          "text": "rooftop's",
+          "startMs": 51775,
+          "endMs": 52288
+        },
+        {
+          "text": "nice",
+          "startMs": 52300,
+          "endMs": 52563
+        },
+        {
+          "text": "around",
+          "startMs": 52575,
+          "endMs": 52888
+        },
+        {
+          "text": "sunset.",
+          "startMs": 52900,
+          "endMs": 53575
+        }
+      ]
     },
     {
       "id": "l10",
       "speakerId": "guy",
       "text": "I'll have to check it out. Let me know if you ever need anything.",
-      "key": true
+      "key": true,
+      "startMs": 55088,
+      "endMs": 59163,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 55088,
+          "endMs": 55338
+        },
+        {
+          "text": "have",
+          "startMs": 55363,
+          "endMs": 55525
+        },
+        {
+          "text": "to",
+          "startMs": 55550,
+          "endMs": 55638
+        },
+        {
+          "text": "check",
+          "startMs": 55650,
+          "endMs": 55913
+        },
+        {
+          "text": "it",
+          "startMs": 55938,
+          "endMs": 56038
+        },
+        {
+          "text": "out.",
+          "startMs": 56063,
+          "endMs": 56388
+        },
+        {
+          "text": "Let",
+          "startMs": 57263,
+          "endMs": 57500
+        },
+        {
+          "text": "me",
+          "startMs": 57525,
+          "endMs": 57638
+        },
+        {
+          "text": "know",
+          "startMs": 57663,
+          "endMs": 57888
+        },
+        {
+          "text": "if",
+          "startMs": 57900,
+          "endMs": 58025
+        },
+        {
+          "text": "you",
+          "startMs": 58050,
+          "endMs": 58188
+        },
+        {
+          "text": "ever",
+          "startMs": 58200,
+          "endMs": 58425
+        },
+        {
+          "text": "need",
+          "startMs": 58450,
+          "endMs": 58663
+        },
+        {
+          "text": "anything.",
+          "startMs": 58688,
+          "endMs": 59163
+        }
+      ]
     },
     {
       "id": "l11",
       "speakerId": "jen",
-      "text": "Same here. Welcome to the building!"
+      "text": "Same here. Welcome to the building!",
+      "startMs": 60700,
+      "endMs": 63438,
+      "words": [
+        {
+          "text": "Same",
+          "startMs": 60700,
+          "endMs": 61038
+        },
+        {
+          "text": "here.",
+          "startMs": 61050,
+          "endMs": 61463
+        },
+        {
+          "text": "Welcome",
+          "startMs": 62325,
+          "endMs": 62700
+        },
+        {
+          "text": "to",
+          "startMs": 62713,
+          "endMs": 62800
+        },
+        {
+          "text": "the",
+          "startMs": 62813,
+          "endMs": 62913
+        },
+        {
+          "text": "building!",
+          "startMs": 62925,
+          "endMs": 63438
+        }
+      ]
     }
   ],
   "preListening": [

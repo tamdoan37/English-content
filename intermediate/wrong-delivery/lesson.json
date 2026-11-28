@@ -1,0 +1,1098 @@
+{
+  "id": "wrong-delivery",
+  "title": "Calling About a Wrong Delivery",
+  "level": "intermediate",
+  "topicId": "grocery-retail",
+  "summary": "A customer service call: the wrong item arrived, arranging a replacement.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A customer service phone call on a weekday morning."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "agent",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Customer Service Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Thanks for calling HomeGoods Online. My name is Guy. How can I help?",
+      "startMs": 50,
+      "endMs": 5463,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 50,
+          "endMs": 388
+        },
+        {
+          "text": "for",
+          "startMs": 413,
+          "endMs": 563
+        },
+        {
+          "text": "calling",
+          "startMs": 588,
+          "endMs": 913
+        },
+        {
+          "text": "HomeGoods",
+          "startMs": 938,
+          "endMs": 1413
+        },
+        {
+          "text": "Online.",
+          "startMs": 1438,
+          "endMs": 1963
+        },
+        {
+          "text": "My",
+          "startMs": 2838,
+          "endMs": 2988
+        },
+        {
+          "text": "name",
+          "startMs": 3013,
+          "endMs": 3213
+        },
+        {
+          "text": "is",
+          "startMs": 3225,
+          "endMs": 3350
+        },
+        {
+          "text": "Guy.",
+          "startMs": 3363,
+          "endMs": 3738
+        },
+        {
+          "text": "How",
+          "startMs": 4600,
+          "endMs": 4750
+        },
+        {
+          "text": "can",
+          "startMs": 4775,
+          "endMs": 4925
+        },
+        {
+          "text": "I",
+          "startMs": 4938,
+          "endMs": 5013
+        },
+        {
+          "text": "help?",
+          "startMs": 5038,
+          "endMs": 5463
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Hi, Guy. I ordered a blue desk lamp, but I received a white bookshelf instead.",
+      "key": true,
+      "startMs": 6975,
+      "endMs": 12538,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 6975,
+          "endMs": 7363
+        },
+        {
+          "text": "Guy.",
+          "startMs": 7588,
+          "endMs": 7988
+        },
+        {
+          "text": "I",
+          "startMs": 8850,
+          "endMs": 9013
+        },
+        {
+          "text": "ordered",
+          "startMs": 9025,
+          "endMs": 9288
+        },
+        {
+          "text": "a",
+          "startMs": 9300,
+          "endMs": 9363
+        },
+        {
+          "text": "blue",
+          "startMs": 9375,
+          "endMs": 9625
+        },
+        {
+          "text": "desk",
+          "startMs": 9638,
+          "endMs": 9975
+        },
+        {
+          "text": "lamp,",
+          "startMs": 9988,
+          "endMs": 10363
+        },
+        {
+          "text": "but",
+          "startMs": 10513,
+          "endMs": 10650
+        },
+        {
+          "text": "I",
+          "startMs": 10663,
+          "endMs": 10738
+        },
+        {
+          "text": "received",
+          "startMs": 10750,
+          "endMs": 11125
+        },
+        {
+          "text": "a",
+          "startMs": 11138,
+          "endMs": 11188
+        },
+        {
+          "text": "white",
+          "startMs": 11200,
+          "endMs": 11488
+        },
+        {
+          "text": "bookshelf",
+          "startMs": 11500,
+          "endMs": 11938
+        },
+        {
+          "text": "instead.",
+          "startMs": 11950,
+          "endMs": 12538
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Oh no, I'm sorry about that. Can I have your order number?",
+      "startMs": 14050,
+      "endMs": 18163,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 14050,
+          "endMs": 14200
+        },
+        {
+          "text": "no,",
+          "startMs": 14225,
+          "endMs": 14475
+        },
+        {
+          "text": "I'm",
+          "startMs": 14688,
+          "endMs": 14825
+        },
+        {
+          "text": "sorry",
+          "startMs": 14850,
+          "endMs": 15138
+        },
+        {
+          "text": "about",
+          "startMs": 15150,
+          "endMs": 15400
+        },
+        {
+          "text": "that.",
+          "startMs": 15425,
+          "endMs": 15750
+        },
+        {
+          "text": "Can",
+          "startMs": 16613,
+          "endMs": 16800
+        },
+        {
+          "text": "I",
+          "startMs": 16825,
+          "endMs": 16925
+        },
+        {
+          "text": "have",
+          "startMs": 16950,
+          "endMs": 17188
+        },
+        {
+          "text": "your",
+          "startMs": 17213,
+          "endMs": 17400
+        },
+        {
+          "text": "order",
+          "startMs": 17425,
+          "endMs": 17700
+        },
+        {
+          "text": "number?",
+          "startMs": 17725,
+          "endMs": 18163
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Sure. It's H-G-7-4-2-1-9.",
+      "key": true,
+      "startMs": 19688,
+      "endMs": 24575,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 19688,
+          "endMs": 20250
+        },
+        {
+          "text": "It's",
+          "startMs": 21113,
+          "endMs": 21313
+        },
+        {
+          "text": "H-G-7-4-2-1-9.",
+          "startMs": 21325,
+          "endMs": 24575
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Thank you. I see the lamp in your order, so it looks like there was a mix-up at our warehouse.",
+      "startMs": 26088,
+      "endMs": 31713,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 26088,
+          "endMs": 26425
+        },
+        {
+          "text": "you.",
+          "startMs": 26438,
+          "endMs": 26713
+        },
+        {
+          "text": "I",
+          "startMs": 27588,
+          "endMs": 27750
+        },
+        {
+          "text": "see",
+          "startMs": 27775,
+          "endMs": 27988
+        },
+        {
+          "text": "the",
+          "startMs": 28013,
+          "endMs": 28138
+        },
+        {
+          "text": "lamp",
+          "startMs": 28163,
+          "endMs": 28425
+        },
+        {
+          "text": "in",
+          "startMs": 28438,
+          "endMs": 28525
+        },
+        {
+          "text": "your",
+          "startMs": 28550,
+          "endMs": 28700
+        },
+        {
+          "text": "order,",
+          "startMs": 28725,
+          "endMs": 29025
+        },
+        {
+          "text": "so",
+          "startMs": 29250,
+          "endMs": 29375
+        },
+        {
+          "text": "it",
+          "startMs": 29400,
+          "endMs": 29475
+        },
+        {
+          "text": "looks",
+          "startMs": 29500,
+          "endMs": 29700
+        },
+        {
+          "text": "like",
+          "startMs": 29713,
+          "endMs": 29888
+        },
+        {
+          "text": "there",
+          "startMs": 29913,
+          "endMs": 30050
+        },
+        {
+          "text": "was",
+          "startMs": 30075,
+          "endMs": 30225
+        },
+        {
+          "text": "a",
+          "startMs": 30250,
+          "endMs": 30313
+        },
+        {
+          "text": "mix-up",
+          "startMs": 30338,
+          "endMs": 30800
+        },
+        {
+          "text": "at",
+          "startMs": 30825,
+          "endMs": 30938
+        },
+        {
+          "text": "our",
+          "startMs": 30963,
+          "endMs": 31088
+        },
+        {
+          "text": "warehouse.",
+          "startMs": 31113,
+          "endMs": 31713
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "That's what I figured. What should I do with the bookshelf?",
+      "key": true,
+      "startMs": 33238,
+      "endMs": 36700,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 33238,
+          "endMs": 33525
+        },
+        {
+          "text": "what",
+          "startMs": 33538,
+          "endMs": 33663
+        },
+        {
+          "text": "I",
+          "startMs": 33675,
+          "endMs": 33750
+        },
+        {
+          "text": "figured.",
+          "startMs": 33763,
+          "endMs": 34313
+        },
+        {
+          "text": "What",
+          "startMs": 35175,
+          "endMs": 35375
+        },
+        {
+          "text": "should",
+          "startMs": 35388,
+          "endMs": 35538
+        },
+        {
+          "text": "I",
+          "startMs": 35550,
+          "endMs": 35613
+        },
+        {
+          "text": "do",
+          "startMs": 35625,
+          "endMs": 35775
+        },
+        {
+          "text": "with",
+          "startMs": 35788,
+          "endMs": 35900
+        },
+        {
+          "text": "the",
+          "startMs": 35913,
+          "endMs": 36000
+        },
+        {
+          "text": "bookshelf?",
+          "startMs": 36013,
+          "endMs": 36700
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "I'll email you a free return label. You can drop it off at any shipping store, or we can arrange a pickup.",
+      "startMs": 38213,
+      "endMs": 44738,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 38213,
+          "endMs": 38475
+        },
+        {
+          "text": "email",
+          "startMs": 38500,
+          "endMs": 38838
+        },
+        {
+          "text": "you",
+          "startMs": 38863,
+          "endMs": 39025
+        },
+        {
+          "text": "a",
+          "startMs": 39038,
+          "endMs": 39100
+        },
+        {
+          "text": "free",
+          "startMs": 39125,
+          "endMs": 39375
+        },
+        {
+          "text": "return",
+          "startMs": 39400,
+          "endMs": 39750
+        },
+        {
+          "text": "label.",
+          "startMs": 39763,
+          "endMs": 40213
+        },
+        {
+          "text": "You",
+          "startMs": 41075,
+          "endMs": 41263
+        },
+        {
+          "text": "can",
+          "startMs": 41288,
+          "endMs": 41425
+        },
+        {
+          "text": "drop",
+          "startMs": 41450,
+          "endMs": 41738
+        },
+        {
+          "text": "it",
+          "startMs": 41750,
+          "endMs": 41838
+        },
+        {
+          "text": "off",
+          "startMs": 41863,
+          "endMs": 42038
+        },
+        {
+          "text": "at",
+          "startMs": 42063,
+          "endMs": 42150
+        },
+        {
+          "text": "any",
+          "startMs": 42175,
+          "endMs": 42350
+        },
+        {
+          "text": "shipping",
+          "startMs": 42375,
+          "endMs": 42763
+        },
+        {
+          "text": "store,",
+          "startMs": 42788,
+          "endMs": 43138
+        },
+        {
+          "text": "or",
+          "startMs": 43363,
+          "endMs": 43525
+        },
+        {
+          "text": "we",
+          "startMs": 43550,
+          "endMs": 43675
+        },
+        {
+          "text": "can",
+          "startMs": 43700,
+          "endMs": 43838
+        },
+        {
+          "text": "arrange",
+          "startMs": 43863,
+          "endMs": 44188
+        },
+        {
+          "text": "a",
+          "startMs": 44213,
+          "endMs": 44275
+        },
+        {
+          "text": "pickup.",
+          "startMs": 44300,
+          "endMs": 44738
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "A pickup would be easier. The box is pretty heavy.",
+      "startMs": 46275,
+      "endMs": 49900,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 46275,
+          "endMs": 46400
+        },
+        {
+          "text": "pickup",
+          "startMs": 46413,
+          "endMs": 46800
+        },
+        {
+          "text": "would",
+          "startMs": 46813,
+          "endMs": 46913
+        },
+        {
+          "text": "be",
+          "startMs": 46925,
+          "endMs": 47088
+        },
+        {
+          "text": "easier.",
+          "startMs": 47100,
+          "endMs": 47663
+        },
+        {
+          "text": "The",
+          "startMs": 48525,
+          "endMs": 48663
+        },
+        {
+          "text": "box",
+          "startMs": 48675,
+          "endMs": 49013
+        },
+        {
+          "text": "is",
+          "startMs": 49025,
+          "endMs": 49138
+        },
+        {
+          "text": "pretty",
+          "startMs": 49150,
+          "endMs": 49425
+        },
+        {
+          "text": "heavy.",
+          "startMs": 49438,
+          "endMs": 49900
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "No problem. How does Thursday between nine and one sound?",
+      "startMs": 51413,
+      "endMs": 55475,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 51413,
+          "endMs": 51725
+        },
+        {
+          "text": "problem.",
+          "startMs": 51738,
+          "endMs": 52325
+        },
+        {
+          "text": "How",
+          "startMs": 53188,
+          "endMs": 53375
+        },
+        {
+          "text": "does",
+          "startMs": 53400,
+          "endMs": 53575
+        },
+        {
+          "text": "Thursday",
+          "startMs": 53600,
+          "endMs": 53988
+        },
+        {
+          "text": "between",
+          "startMs": 54000,
+          "endMs": 54363
+        },
+        {
+          "text": "nine",
+          "startMs": 54388,
+          "endMs": 54650
+        },
+        {
+          "text": "and",
+          "startMs": 54675,
+          "endMs": 54775
+        },
+        {
+          "text": "one",
+          "startMs": 54788,
+          "endMs": 54975
+        },
+        {
+          "text": "sound?",
+          "startMs": 55000,
+          "endMs": 55475
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "That works. And when will I get the lamp?",
+      "key": true,
+      "startMs": 57000,
+      "endMs": 59925,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 57000,
+          "endMs": 57250
+        },
+        {
+          "text": "works.",
+          "startMs": 57263,
+          "endMs": 57788
+        },
+        {
+          "text": "And",
+          "startMs": 58650,
+          "endMs": 58825
+        },
+        {
+          "text": "when",
+          "startMs": 58838,
+          "endMs": 59000
+        },
+        {
+          "text": "will",
+          "startMs": 59013,
+          "endMs": 59125
+        },
+        {
+          "text": "I",
+          "startMs": 59138,
+          "endMs": 59213
+        },
+        {
+          "text": "get",
+          "startMs": 59225,
+          "endMs": 59388
+        },
+        {
+          "text": "the",
+          "startMs": 59400,
+          "endMs": 59488
+        },
+        {
+          "text": "lamp?",
+          "startMs": 59500,
+          "endMs": 59925
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "I'll send it today with express shipping at no charge. It should arrive by Wednesday.",
+      "startMs": 61438,
+      "endMs": 66575,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 61438,
+          "endMs": 61650
+        },
+        {
+          "text": "send",
+          "startMs": 61675,
+          "endMs": 61888
+        },
+        {
+          "text": "it",
+          "startMs": 61900,
+          "endMs": 61975
+        },
+        {
+          "text": "today",
+          "startMs": 62000,
+          "endMs": 62325
+        },
+        {
+          "text": "with",
+          "startMs": 62338,
+          "endMs": 62488
+        },
+        {
+          "text": "express",
+          "startMs": 62513,
+          "endMs": 62875
+        },
+        {
+          "text": "shipping",
+          "startMs": 62900,
+          "endMs": 63275
+        },
+        {
+          "text": "at",
+          "startMs": 63300,
+          "endMs": 63400
+        },
+        {
+          "text": "no",
+          "startMs": 63425,
+          "endMs": 63575
+        },
+        {
+          "text": "charge.",
+          "startMs": 63600,
+          "endMs": 64113
+        },
+        {
+          "text": "It",
+          "startMs": 65000,
+          "endMs": 65163
+        },
+        {
+          "text": "should",
+          "startMs": 65188,
+          "endMs": 65400
+        },
+        {
+          "text": "arrive",
+          "startMs": 65425,
+          "endMs": 65800
+        },
+        {
+          "text": "by",
+          "startMs": 65825,
+          "endMs": 65975
+        },
+        {
+          "text": "Wednesday.",
+          "startMs": 66000,
+          "endMs": 66575
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Great. Thanks for sorting this out so quickly.",
+      "key": true,
+      "startMs": 68100,
+      "endMs": 71550,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 68100,
+          "endMs": 68663
+        },
+        {
+          "text": "Thanks",
+          "startMs": 69525,
+          "endMs": 69850
+        },
+        {
+          "text": "for",
+          "startMs": 69863,
+          "endMs": 70013
+        },
+        {
+          "text": "sorting",
+          "startMs": 70025,
+          "endMs": 70338
+        },
+        {
+          "text": "this",
+          "startMs": 70350,
+          "endMs": 70538
+        },
+        {
+          "text": "out",
+          "startMs": 70550,
+          "endMs": 70725
+        },
+        {
+          "text": "so",
+          "startMs": 70738,
+          "endMs": 70938
+        },
+        {
+          "text": "quickly.",
+          "startMs": 70950,
+          "endMs": 71550
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "My pleasure. I've also added a ten-dollar credit to your account for the trouble.",
+      "startMs": 73063,
+      "endMs": 77938,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 73063,
+          "endMs": 73288
+        },
+        {
+          "text": "pleasure.",
+          "startMs": 73300,
+          "endMs": 73863
+        },
+        {
+          "text": "I've",
+          "startMs": 74725,
+          "endMs": 74938
+        },
+        {
+          "text": "also",
+          "startMs": 74963,
+          "endMs": 75238
+        },
+        {
+          "text": "added",
+          "startMs": 75250,
+          "endMs": 75538
+        },
+        {
+          "text": "a",
+          "startMs": 75563,
+          "endMs": 75625
+        },
+        {
+          "text": "ten-dollar",
+          "startMs": 75650,
+          "endMs": 76213
+        },
+        {
+          "text": "credit",
+          "startMs": 76238,
+          "endMs": 76588
+        },
+        {
+          "text": "to",
+          "startMs": 76613,
+          "endMs": 76700
+        },
+        {
+          "text": "your",
+          "startMs": 76725,
+          "endMs": 76900
+        },
+        {
+          "text": "account",
+          "startMs": 76913,
+          "endMs": 77225
+        },
+        {
+          "text": "for",
+          "startMs": 77250,
+          "endMs": 77363
+        },
+        {
+          "text": "the",
+          "startMs": 77375,
+          "endMs": 77463
+        },
+        {
+          "text": "trouble.",
+          "startMs": 77488,
+          "endMs": 77938
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a problem with an order",
+    "Give an order number clearly",
+    "Agree on a return and replacement"
+  ],
+  "preListening": [
+    "Have you ever received the wrong item? What did you do?",
+    "What information do customer service agents usually ask for?"
+  ],
+  "opinions": [
+    "Phone calls are better than chat for solving problems.",
+    "Companies should always give a credit for their mistakes.",
+    "Online shopping causes too many returns."
+  ],
+  "vocabulary": [
+    {
+      "term": "order number",
+      "meaning": "The code that identifies your purchase.",
+      "example": "Can I have your order number?"
+    },
+    {
+      "term": "warehouse",
+      "meaning": "A large building where products are stored.",
+      "example": "a mix-up at our warehouse"
+    },
+    {
+      "term": "return label",
+      "meaning": "A shipping label for sending something back.",
+      "example": "a free return label"
+    },
+    {
+      "term": "pickup",
+      "meaning": "When someone comes to collect something.",
+      "example": "we can arrange a pickup"
+    },
+    {
+      "term": "express shipping",
+      "meaning": "Fast delivery.",
+      "example": "with express shipping at no charge"
+    },
+    {
+      "term": "credit",
+      "meaning": "Money added to your account to use later.",
+      "example": "a ten-dollar credit"
+    },
+    {
+      "term": "mix-up",
+      "meaning": "A mistake where things get confused.",
+      "example": "there was a mix-up",
+      "kind": "idiom"
+    },
+    {
+      "term": "sort (something) out",
+      "meaning": "Fix a problem.",
+      "example": "Thanks for sorting this out so quickly.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What did Jenny order?",
+      "choices": [
+        "A white bookshelf",
+        "A blue desk lamp",
+        "A chair",
+        "A rug"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How will the bookshelf go back?",
+      "choices": [
+        "She'll drive it to the store",
+        "A pickup on Thursday",
+        "She keeps it",
+        "By mail tomorrow"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "What extra does she get?",
+      "choices": [
+        "Free shipping forever",
+        "A ten-dollar credit",
+        "A second lamp",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q4",
+      "question": "An agent fixes your problem quickly. What's a natural thank-you?",
+      "choices": [
+        "Thanks for sorting this out so quickly.",
+        "That's what I figured.",
+        "My pleasure."
+      ],
+      "answer": 0,
+      "lineId": "l12",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Spelling codes",
+      "body": "When reading order numbers on the phone, Americans say each letter and digit separately: \"H-G-7-4-2-1-9.\" Zero is often said \"oh.\"",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Practice reading a mix of letters and numbers out loud, like an order number.",
+    "Explain a problem with an order in two sentences."
+  ],
+  "retell": {
+    "prompt": "Tell a friend what happened with your online order.",
+    "keyPoints": [
+      "received a bookshelf instead of a lamp",
+      "a pickup on Thursday",
+      "express shipping by Wednesday",
+      "a ten-dollar credit"
+    ]
+  },
+  "investigation": [
+    "Find a company's return policy online. How many days do you have?",
+    "Write a short, polite message to customer service about a made-up problem."
+  ],
+  "related": [
+    "price-match",
+    "phone-plan-upgrade"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 78763
+}

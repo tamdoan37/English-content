@@ -1,0 +1,1868 @@
+{
+  "id": "client-pitch",
+  "title": "Pitching to a Client",
+  "level": "advanced",
+  "topicId": "workplace",
+  "summary": "Presenting a proposal and handling tough questions about price and timing.",
+  "sceneKey": "meeting_room",
+  "scene": {
+    "description": "A conference room at a client's office."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "presenter",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Agency Lead"
+    },
+    {
+      "id": "client",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Client Director"
+    },
+    {
+      "id": "cfo",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Client Finance Lead"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "presenter",
+      "text": "Thank you both for having us. In the next fifteen minutes, I'll show you how we'd rebuild your mobile app to cut customer complaints in half.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 8350,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 50,
+          "endMs": 325
+        },
+        {
+          "text": "you",
+          "startMs": 338,
+          "endMs": 463
+        },
+        {
+          "text": "both",
+          "startMs": 475,
+          "endMs": 750
+        },
+        {
+          "text": "for",
+          "startMs": 763,
+          "endMs": 900
+        },
+        {
+          "text": "having",
+          "startMs": 913,
+          "endMs": 1250
+        },
+        {
+          "text": "us.",
+          "startMs": 1263,
+          "endMs": 1638
+        },
+        {
+          "text": "In",
+          "startMs": 2500,
+          "endMs": 2663
+        },
+        {
+          "text": "the",
+          "startMs": 2675,
+          "endMs": 2738
+        },
+        {
+          "text": "next",
+          "startMs": 2750,
+          "endMs": 3063
+        },
+        {
+          "text": "fifteen",
+          "startMs": 3075,
+          "endMs": 3475
+        },
+        {
+          "text": "minutes,",
+          "startMs": 3488,
+          "endMs": 3900
+        },
+        {
+          "text": "I'll",
+          "startMs": 4238,
+          "endMs": 4338
+        },
+        {
+          "text": "show",
+          "startMs": 4350,
+          "endMs": 4563
+        },
+        {
+          "text": "you",
+          "startMs": 4575,
+          "endMs": 4738
+        },
+        {
+          "text": "how",
+          "startMs": 4750,
+          "endMs": 4963
+        },
+        {
+          "text": "we'd",
+          "startMs": 4975,
+          "endMs": 5163
+        },
+        {
+          "text": "rebuild",
+          "startMs": 5175,
+          "endMs": 5650
+        },
+        {
+          "text": "your",
+          "startMs": 5663,
+          "endMs": 5763
+        },
+        {
+          "text": "mobile",
+          "startMs": 5775,
+          "endMs": 6150
+        },
+        {
+          "text": "app",
+          "startMs": 6163,
+          "endMs": 6425
+        },
+        {
+          "text": "to",
+          "startMs": 6438,
+          "endMs": 6538
+        },
+        {
+          "text": "cut",
+          "startMs": 6550,
+          "endMs": 6800
+        },
+        {
+          "text": "customer",
+          "startMs": 6813,
+          "endMs": 7288
+        },
+        {
+          "text": "complaints",
+          "startMs": 7300,
+          "endMs": 7763
+        },
+        {
+          "text": "in",
+          "startMs": 7775,
+          "endMs": 7875
+        },
+        {
+          "text": "half.",
+          "startMs": 7888,
+          "endMs": 8350
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "client",
+      "text": "That's a bold promise. Go ahead.",
+      "startMs": 9863,
+      "endMs": 12788,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 9863,
+          "endMs": 10163
+        },
+        {
+          "text": "a",
+          "startMs": 10175,
+          "endMs": 10250
+        },
+        {
+          "text": "bold",
+          "startMs": 10263,
+          "endMs": 10575
+        },
+        {
+          "text": "promise.",
+          "startMs": 10600,
+          "endMs": 11163
+        },
+        {
+          "text": "Go",
+          "startMs": 12025,
+          "endMs": 12300
+        },
+        {
+          "text": "ahead.",
+          "startMs": 12313,
+          "endMs": 12788
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "presenter",
+      "text": "Right now, forty percent of your support calls are about one thing: people can't find their order history in the app. Our plan fixes that first, in the first six weeks.",
+      "key": true,
+      "startMs": 14313,
+      "endMs": 24688,
+      "words": [
+        {
+          "text": "Right",
+          "startMs": 14313,
+          "endMs": 14625
+        },
+        {
+          "text": "now,",
+          "startMs": 14638,
+          "endMs": 15000
+        },
+        {
+          "text": "forty",
+          "startMs": 15275,
+          "endMs": 15563
+        },
+        {
+          "text": "percent",
+          "startMs": 15575,
+          "endMs": 16025
+        },
+        {
+          "text": "of",
+          "startMs": 16038,
+          "endMs": 16100
+        },
+        {
+          "text": "your",
+          "startMs": 16113,
+          "endMs": 16238
+        },
+        {
+          "text": "support",
+          "startMs": 16250,
+          "endMs": 16638
+        },
+        {
+          "text": "calls",
+          "startMs": 16650,
+          "endMs": 16988
+        },
+        {
+          "text": "are",
+          "startMs": 17000,
+          "endMs": 17100
+        },
+        {
+          "text": "about",
+          "startMs": 17113,
+          "endMs": 17363
+        },
+        {
+          "text": "one",
+          "startMs": 17375,
+          "endMs": 17613
+        },
+        {
+          "text": "thing:",
+          "startMs": 17625,
+          "endMs": 17938
+        },
+        {
+          "text": "people",
+          "startMs": 18275,
+          "endMs": 18625
+        },
+        {
+          "text": "can't",
+          "startMs": 18638,
+          "endMs": 18913
+        },
+        {
+          "text": "find",
+          "startMs": 18925,
+          "endMs": 19225
+        },
+        {
+          "text": "their",
+          "startMs": 19238,
+          "endMs": 19400
+        },
+        {
+          "text": "order",
+          "startMs": 19413,
+          "endMs": 19675
+        },
+        {
+          "text": "history",
+          "startMs": 19688,
+          "endMs": 20088
+        },
+        {
+          "text": "in",
+          "startMs": 20100,
+          "endMs": 20175
+        },
+        {
+          "text": "the",
+          "startMs": 20188,
+          "endMs": 20275
+        },
+        {
+          "text": "app.",
+          "startMs": 20288,
+          "endMs": 20688
+        },
+        {
+          "text": "Our",
+          "startMs": 21550,
+          "endMs": 21763
+        },
+        {
+          "text": "plan",
+          "startMs": 21775,
+          "endMs": 22100
+        },
+        {
+          "text": "fixes",
+          "startMs": 22113,
+          "endMs": 22488
+        },
+        {
+          "text": "that",
+          "startMs": 22500,
+          "endMs": 22675
+        },
+        {
+          "text": "first,",
+          "startMs": 22688,
+          "endMs": 23113
+        },
+        {
+          "text": "in",
+          "startMs": 23300,
+          "endMs": 23413
+        },
+        {
+          "text": "the",
+          "startMs": 23425,
+          "endMs": 23500
+        },
+        {
+          "text": "first",
+          "startMs": 23513,
+          "endMs": 23825
+        },
+        {
+          "text": "six",
+          "startMs": 23838,
+          "endMs": 24150
+        },
+        {
+          "text": "weeks.",
+          "startMs": 24163,
+          "endMs": 24688
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "client",
+      "text": "Interesting. We knew it was a problem, but not that it was that big.",
+      "startMs": 26200,
+      "endMs": 30750,
+      "words": [
+        {
+          "text": "Interesting.",
+          "startMs": 26200,
+          "endMs": 26988
+        },
+        {
+          "text": "We",
+          "startMs": 27850,
+          "endMs": 28063
+        },
+        {
+          "text": "knew",
+          "startMs": 28088,
+          "endMs": 28250
+        },
+        {
+          "text": "it",
+          "startMs": 28263,
+          "endMs": 28375
+        },
+        {
+          "text": "was",
+          "startMs": 28400,
+          "endMs": 28550
+        },
+        {
+          "text": "a",
+          "startMs": 28575,
+          "endMs": 28638
+        },
+        {
+          "text": "problem,",
+          "startMs": 28663,
+          "endMs": 29075
+        },
+        {
+          "text": "but",
+          "startMs": 29325,
+          "endMs": 29488
+        },
+        {
+          "text": "not",
+          "startMs": 29513,
+          "endMs": 29713
+        },
+        {
+          "text": "that",
+          "startMs": 29738,
+          "endMs": 29875
+        },
+        {
+          "text": "it",
+          "startMs": 29900,
+          "endMs": 29975
+        },
+        {
+          "text": "was",
+          "startMs": 29988,
+          "endMs": 30150
+        },
+        {
+          "text": "that",
+          "startMs": 30175,
+          "endMs": 30375
+        },
+        {
+          "text": "big.",
+          "startMs": 30400,
+          "endMs": 30750
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "presenter",
+      "text": "After that, we'd redesign checkout and add order tracking. The full project takes five months, and we'd show you working versions every two weeks.",
+      "startMs": 32288,
+      "endMs": 41463,
+      "words": [
+        {
+          "text": "After",
+          "startMs": 32288,
+          "endMs": 32650
+        },
+        {
+          "text": "that,",
+          "startMs": 32663,
+          "endMs": 32988
+        },
+        {
+          "text": "we'd",
+          "startMs": 33238,
+          "endMs": 33450
+        },
+        {
+          "text": "redesign",
+          "startMs": 33463,
+          "endMs": 34025
+        },
+        {
+          "text": "checkout",
+          "startMs": 34038,
+          "endMs": 34525
+        },
+        {
+          "text": "and",
+          "startMs": 34538,
+          "endMs": 34688
+        },
+        {
+          "text": "add",
+          "startMs": 34700,
+          "endMs": 34963
+        },
+        {
+          "text": "order",
+          "startMs": 34975,
+          "endMs": 35225
+        },
+        {
+          "text": "tracking.",
+          "startMs": 35238,
+          "endMs": 35800
+        },
+        {
+          "text": "The",
+          "startMs": 36675,
+          "endMs": 36850
+        },
+        {
+          "text": "full",
+          "startMs": 36863,
+          "endMs": 37075
+        },
+        {
+          "text": "project",
+          "startMs": 37088,
+          "endMs": 37588
+        },
+        {
+          "text": "takes",
+          "startMs": 37600,
+          "endMs": 37888
+        },
+        {
+          "text": "five",
+          "startMs": 37900,
+          "endMs": 38175
+        },
+        {
+          "text": "months,",
+          "startMs": 38188,
+          "endMs": 38625
+        },
+        {
+          "text": "and",
+          "startMs": 38888,
+          "endMs": 39025
+        },
+        {
+          "text": "we'd",
+          "startMs": 39038,
+          "endMs": 39213
+        },
+        {
+          "text": "show",
+          "startMs": 39225,
+          "endMs": 39400
+        },
+        {
+          "text": "you",
+          "startMs": 39413,
+          "endMs": 39563
+        },
+        {
+          "text": "working",
+          "startMs": 39575,
+          "endMs": 39888
+        },
+        {
+          "text": "versions",
+          "startMs": 39900,
+          "endMs": 40438
+        },
+        {
+          "text": "every",
+          "startMs": 40450,
+          "endMs": 40688
+        },
+        {
+          "text": "two",
+          "startMs": 40700,
+          "endMs": 40913
+        },
+        {
+          "text": "weeks.",
+          "startMs": 40925,
+          "endMs": 41463
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "cfo",
+      "text": "Let's talk about cost. Your proposal says two hundred and forty thousand. The other agency we spoke to quoted one eighty.",
+      "startMs": 42975,
+      "endMs": 51050,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 42975,
+          "endMs": 43263
+        },
+        {
+          "text": "talk",
+          "startMs": 43275,
+          "endMs": 43500
+        },
+        {
+          "text": "about",
+          "startMs": 43513,
+          "endMs": 43775
+        },
+        {
+          "text": "cost.",
+          "startMs": 43788,
+          "endMs": 44363
+        },
+        {
+          "text": "Your",
+          "startMs": 45225,
+          "endMs": 45425
+        },
+        {
+          "text": "proposal",
+          "startMs": 45438,
+          "endMs": 45975
+        },
+        {
+          "text": "says",
+          "startMs": 45988,
+          "endMs": 46213
+        },
+        {
+          "text": "two",
+          "startMs": 46225,
+          "endMs": 46413
+        },
+        {
+          "text": "hundred",
+          "startMs": 46425,
+          "endMs": 46713
+        },
+        {
+          "text": "and",
+          "startMs": 46725,
+          "endMs": 46788
+        },
+        {
+          "text": "forty",
+          "startMs": 46800,
+          "endMs": 47088
+        },
+        {
+          "text": "thousand.",
+          "startMs": 47100,
+          "endMs": 47725
+        },
+        {
+          "text": "The",
+          "startMs": 48588,
+          "endMs": 48738
+        },
+        {
+          "text": "other",
+          "startMs": 48750,
+          "endMs": 49000
+        },
+        {
+          "text": "agency",
+          "startMs": 49013,
+          "endMs": 49463
+        },
+        {
+          "text": "we",
+          "startMs": 49475,
+          "endMs": 49600
+        },
+        {
+          "text": "spoke",
+          "startMs": 49613,
+          "endMs": 49925
+        },
+        {
+          "text": "to",
+          "startMs": 49938,
+          "endMs": 50025
+        },
+        {
+          "text": "quoted",
+          "startMs": 50038,
+          "endMs": 50400
+        },
+        {
+          "text": "one",
+          "startMs": 50413,
+          "endMs": 50625
+        },
+        {
+          "text": "eighty.",
+          "startMs": 50638,
+          "endMs": 51050
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "presenter",
+      "text": "That's a fair question. I can't speak to their proposal, but I can explain what's in ours. Our price includes a year of support after launch, and user testing with real customers every month.",
+      "key": true,
+      "startMs": 52563,
+      "endMs": 64763,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 52563,
+          "endMs": 52875
+        },
+        {
+          "text": "a",
+          "startMs": 52888,
+          "endMs": 52963
+        },
+        {
+          "text": "fair",
+          "startMs": 52975,
+          "endMs": 53250
+        },
+        {
+          "text": "question.",
+          "startMs": 53263,
+          "endMs": 53863
+        },
+        {
+          "text": "I",
+          "startMs": 54725,
+          "endMs": 54875
+        },
+        {
+          "text": "can't",
+          "startMs": 54888,
+          "endMs": 55188
+        },
+        {
+          "text": "speak",
+          "startMs": 55200,
+          "endMs": 55463
+        },
+        {
+          "text": "to",
+          "startMs": 55475,
+          "endMs": 55550
+        },
+        {
+          "text": "their",
+          "startMs": 55563,
+          "endMs": 55738
+        },
+        {
+          "text": "proposal,",
+          "startMs": 55750,
+          "endMs": 56375
+        },
+        {
+          "text": "but",
+          "startMs": 56525,
+          "endMs": 56650
+        },
+        {
+          "text": "I",
+          "startMs": 56663,
+          "endMs": 56750
+        },
+        {
+          "text": "can",
+          "startMs": 56763,
+          "endMs": 56900
+        },
+        {
+          "text": "explain",
+          "startMs": 56913,
+          "endMs": 57400
+        },
+        {
+          "text": "what's",
+          "startMs": 57413,
+          "endMs": 57588
+        },
+        {
+          "text": "in",
+          "startMs": 57600,
+          "endMs": 57700
+        },
+        {
+          "text": "ours.",
+          "startMs": 57713,
+          "endMs": 58200
+        },
+        {
+          "text": "Our",
+          "startMs": 59063,
+          "endMs": 59288
+        },
+        {
+          "text": "price",
+          "startMs": 59300,
+          "endMs": 59663
+        },
+        {
+          "text": "includes",
+          "startMs": 59675,
+          "endMs": 60125
+        },
+        {
+          "text": "a",
+          "startMs": 60138,
+          "endMs": 60175
+        },
+        {
+          "text": "year",
+          "startMs": 60188,
+          "endMs": 60475
+        },
+        {
+          "text": "of",
+          "startMs": 60488,
+          "endMs": 60563
+        },
+        {
+          "text": "support",
+          "startMs": 60575,
+          "endMs": 61013
+        },
+        {
+          "text": "after",
+          "startMs": 61025,
+          "endMs": 61313
+        },
+        {
+          "text": "launch,",
+          "startMs": 61325,
+          "endMs": 61775
+        },
+        {
+          "text": "and",
+          "startMs": 62150,
+          "endMs": 62275
+        },
+        {
+          "text": "user",
+          "startMs": 62288,
+          "endMs": 62613
+        },
+        {
+          "text": "testing",
+          "startMs": 62625,
+          "endMs": 63025
+        },
+        {
+          "text": "with",
+          "startMs": 63038,
+          "endMs": 63200
+        },
+        {
+          "text": "real",
+          "startMs": 63213,
+          "endMs": 63463
+        },
+        {
+          "text": "customers",
+          "startMs": 63475,
+          "endMs": 64088
+        },
+        {
+          "text": "every",
+          "startMs": 64100,
+          "endMs": 64313
+        },
+        {
+          "text": "month.",
+          "startMs": 64325,
+          "endMs": 64763
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "cfo",
+      "text": "Would you be willing to drop the user testing to bring the price down?",
+      "startMs": 66275,
+      "endMs": 69300,
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 66275,
+          "endMs": 66450
+        },
+        {
+          "text": "you",
+          "startMs": 66463,
+          "endMs": 66550
+        },
+        {
+          "text": "be",
+          "startMs": 66563,
+          "endMs": 66675
+        },
+        {
+          "text": "willing",
+          "startMs": 66688,
+          "endMs": 67000
+        },
+        {
+          "text": "to",
+          "startMs": 67013,
+          "endMs": 67100
+        },
+        {
+          "text": "drop",
+          "startMs": 67113,
+          "endMs": 67388
+        },
+        {
+          "text": "the",
+          "startMs": 67400,
+          "endMs": 67463
+        },
+        {
+          "text": "user",
+          "startMs": 67475,
+          "endMs": 67800
+        },
+        {
+          "text": "testing",
+          "startMs": 67813,
+          "endMs": 68225
+        },
+        {
+          "text": "to",
+          "startMs": 68238,
+          "endMs": 68338
+        },
+        {
+          "text": "bring",
+          "startMs": 68350,
+          "endMs": 68525
+        },
+        {
+          "text": "the",
+          "startMs": 68538,
+          "endMs": 68613
+        },
+        {
+          "text": "price",
+          "startMs": 68625,
+          "endMs": 68913
+        },
+        {
+          "text": "down?",
+          "startMs": 68925,
+          "endMs": 69300
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "presenter",
+      "text": "We could, but I wouldn't recommend it. The testing is how we make sure we're actually reducing complaints. Instead, we could start with just phase one for sixty thousand, and you decide on the rest after you see results.",
+      "key": true,
+      "startMs": 70813,
+      "endMs": 84300,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 70813,
+          "endMs": 71000
+        },
+        {
+          "text": "could,",
+          "startMs": 71013,
+          "endMs": 71375
+        },
+        {
+          "text": "but",
+          "startMs": 71500,
+          "endMs": 71638
+        },
+        {
+          "text": "I",
+          "startMs": 71650,
+          "endMs": 71713
+        },
+        {
+          "text": "wouldn't",
+          "startMs": 71725,
+          "endMs": 72013
+        },
+        {
+          "text": "recommend",
+          "startMs": 72025,
+          "endMs": 72513
+        },
+        {
+          "text": "it.",
+          "startMs": 72525,
+          "endMs": 72813
+        },
+        {
+          "text": "The",
+          "startMs": 73688,
+          "endMs": 73850
+        },
+        {
+          "text": "testing",
+          "startMs": 73863,
+          "endMs": 74350
+        },
+        {
+          "text": "is",
+          "startMs": 74363,
+          "endMs": 74463
+        },
+        {
+          "text": "how",
+          "startMs": 74475,
+          "endMs": 74625
+        },
+        {
+          "text": "we",
+          "startMs": 74638,
+          "endMs": 74738
+        },
+        {
+          "text": "make",
+          "startMs": 74750,
+          "endMs": 74975
+        },
+        {
+          "text": "sure",
+          "startMs": 74988,
+          "endMs": 75275
+        },
+        {
+          "text": "we're",
+          "startMs": 75288,
+          "endMs": 75475
+        },
+        {
+          "text": "actually",
+          "startMs": 75488,
+          "endMs": 75913
+        },
+        {
+          "text": "reducing",
+          "startMs": 75925,
+          "endMs": 76388
+        },
+        {
+          "text": "complaints.",
+          "startMs": 76400,
+          "endMs": 77125
+        },
+        {
+          "text": "Instead,",
+          "startMs": 78000,
+          "endMs": 78625
+        },
+        {
+          "text": "we",
+          "startMs": 78838,
+          "endMs": 78963
+        },
+        {
+          "text": "could",
+          "startMs": 78975,
+          "endMs": 79138
+        },
+        {
+          "text": "start",
+          "startMs": 79150,
+          "endMs": 79438
+        },
+        {
+          "text": "with",
+          "startMs": 79450,
+          "endMs": 79613
+        },
+        {
+          "text": "just",
+          "startMs": 79625,
+          "endMs": 79925
+        },
+        {
+          "text": "phase",
+          "startMs": 79938,
+          "endMs": 80213
+        },
+        {
+          "text": "one",
+          "startMs": 80225,
+          "endMs": 80500
+        },
+        {
+          "text": "for",
+          "startMs": 80513,
+          "endMs": 80650
+        },
+        {
+          "text": "sixty",
+          "startMs": 80663,
+          "endMs": 81000
+        },
+        {
+          "text": "thousand,",
+          "startMs": 81013,
+          "endMs": 81525
+        },
+        {
+          "text": "and",
+          "startMs": 81775,
+          "endMs": 81925
+        },
+        {
+          "text": "you",
+          "startMs": 81938,
+          "endMs": 82025
+        },
+        {
+          "text": "decide",
+          "startMs": 82038,
+          "endMs": 82450
+        },
+        {
+          "text": "on",
+          "startMs": 82463,
+          "endMs": 82550
+        },
+        {
+          "text": "the",
+          "startMs": 82563,
+          "endMs": 82650
+        },
+        {
+          "text": "rest",
+          "startMs": 82663,
+          "endMs": 83038
+        },
+        {
+          "text": "after",
+          "startMs": 83050,
+          "endMs": 83325
+        },
+        {
+          "text": "you",
+          "startMs": 83338,
+          "endMs": 83450
+        },
+        {
+          "text": "see",
+          "startMs": 83463,
+          "endMs": 83675
+        },
+        {
+          "text": "results.",
+          "startMs": 83688,
+          "endMs": 84300
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "client",
+      "text": "I like that. It lowers our risk. What happens if phase one doesn't hit the target?",
+      "startMs": 85825,
+      "endMs": 92275,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 85825,
+          "endMs": 85988
+        },
+        {
+          "text": "like",
+          "startMs": 86013,
+          "endMs": 86300
+        },
+        {
+          "text": "that.",
+          "startMs": 86325,
+          "endMs": 86725
+        },
+        {
+          "text": "It",
+          "startMs": 87588,
+          "endMs": 87788
+        },
+        {
+          "text": "lowers",
+          "startMs": 87813,
+          "endMs": 88213
+        },
+        {
+          "text": "our",
+          "startMs": 88238,
+          "endMs": 88388
+        },
+        {
+          "text": "risk.",
+          "startMs": 88413,
+          "endMs": 88850
+        },
+        {
+          "text": "What",
+          "startMs": 89713,
+          "endMs": 89938
+        },
+        {
+          "text": "happens",
+          "startMs": 89963,
+          "endMs": 90375
+        },
+        {
+          "text": "if",
+          "startMs": 90400,
+          "endMs": 90500
+        },
+        {
+          "text": "phase",
+          "startMs": 90525,
+          "endMs": 90825
+        },
+        {
+          "text": "one",
+          "startMs": 90850,
+          "endMs": 91100
+        },
+        {
+          "text": "doesn't",
+          "startMs": 91125,
+          "endMs": 91438
+        },
+        {
+          "text": "hit",
+          "startMs": 91463,
+          "endMs": 91638
+        },
+        {
+          "text": "the",
+          "startMs": 91663,
+          "endMs": 91775
+        },
+        {
+          "text": "target?",
+          "startMs": 91800,
+          "endMs": 92275
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "presenter",
+      "text": "If support calls about order history don't drop by at least twenty-five percent within two months of launch, we'll keep working on it at no extra cost.",
+      "key": true,
+      "startMs": 93800,
+      "endMs": 101688,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 93800,
+          "endMs": 93975
+        },
+        {
+          "text": "support",
+          "startMs": 93988,
+          "endMs": 94413
+        },
+        {
+          "text": "calls",
+          "startMs": 94425,
+          "endMs": 94725
+        },
+        {
+          "text": "about",
+          "startMs": 94738,
+          "endMs": 95013
+        },
+        {
+          "text": "order",
+          "startMs": 95025,
+          "endMs": 95275
+        },
+        {
+          "text": "history",
+          "startMs": 95288,
+          "endMs": 95725
+        },
+        {
+          "text": "don't",
+          "startMs": 95738,
+          "endMs": 95975
+        },
+        {
+          "text": "drop",
+          "startMs": 95988,
+          "endMs": 96250
+        },
+        {
+          "text": "by",
+          "startMs": 96263,
+          "endMs": 96438
+        },
+        {
+          "text": "at",
+          "startMs": 96450,
+          "endMs": 96538
+        },
+        {
+          "text": "least",
+          "startMs": 96550,
+          "endMs": 96800
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 96813,
+          "endMs": 97400
+        },
+        {
+          "text": "percent",
+          "startMs": 97413,
+          "endMs": 97838
+        },
+        {
+          "text": "within",
+          "startMs": 97850,
+          "endMs": 98150
+        },
+        {
+          "text": "two",
+          "startMs": 98163,
+          "endMs": 98325
+        },
+        {
+          "text": "months",
+          "startMs": 98338,
+          "endMs": 98575
+        },
+        {
+          "text": "of",
+          "startMs": 98588,
+          "endMs": 98663
+        },
+        {
+          "text": "launch,",
+          "startMs": 98675,
+          "endMs": 99125
+        },
+        {
+          "text": "we'll",
+          "startMs": 99400,
+          "endMs": 99550
+        },
+        {
+          "text": "keep",
+          "startMs": 99563,
+          "endMs": 99788
+        },
+        {
+          "text": "working",
+          "startMs": 99800,
+          "endMs": 100150
+        },
+        {
+          "text": "on",
+          "startMs": 100163,
+          "endMs": 100313
+        },
+        {
+          "text": "it",
+          "startMs": 100325,
+          "endMs": 100438
+        },
+        {
+          "text": "at",
+          "startMs": 100450,
+          "endMs": 100550
+        },
+        {
+          "text": "no",
+          "startMs": 100563,
+          "endMs": 100788
+        },
+        {
+          "text": "extra",
+          "startMs": 100800,
+          "endMs": 101138
+        },
+        {
+          "text": "cost.",
+          "startMs": 101150,
+          "endMs": 101688
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "client",
+      "text": "That's confident. You're willing to put that in the contract?",
+      "startMs": 103200,
+      "endMs": 107175,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 103200,
+          "endMs": 103563
+        },
+        {
+          "text": "confident.",
+          "startMs": 103575,
+          "endMs": 104313
+        },
+        {
+          "text": "You're",
+          "startMs": 105175,
+          "endMs": 105413
+        },
+        {
+          "text": "willing",
+          "startMs": 105438,
+          "endMs": 105738
+        },
+        {
+          "text": "to",
+          "startMs": 105763,
+          "endMs": 105850
+        },
+        {
+          "text": "put",
+          "startMs": 105875,
+          "endMs": 106063
+        },
+        {
+          "text": "that",
+          "startMs": 106088,
+          "endMs": 106288
+        },
+        {
+          "text": "in",
+          "startMs": 106313,
+          "endMs": 106375
+        },
+        {
+          "text": "the",
+          "startMs": 106400,
+          "endMs": 106500
+        },
+        {
+          "text": "contract?",
+          "startMs": 106513,
+          "endMs": 107175
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "presenter",
+      "text": "Absolutely. We wouldn't promise it if we didn't believe in it.",
+      "startMs": 108713,
+      "endMs": 112813,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 108713,
+          "endMs": 109625
+        },
+        {
+          "text": "We",
+          "startMs": 110488,
+          "endMs": 110675
+        },
+        {
+          "text": "wouldn't",
+          "startMs": 110688,
+          "endMs": 110988
+        },
+        {
+          "text": "promise",
+          "startMs": 111000,
+          "endMs": 111450
+        },
+        {
+          "text": "it",
+          "startMs": 111463,
+          "endMs": 111575
+        },
+        {
+          "text": "if",
+          "startMs": 111588,
+          "endMs": 111688
+        },
+        {
+          "text": "we",
+          "startMs": 111700,
+          "endMs": 111800
+        },
+        {
+          "text": "didn't",
+          "startMs": 111813,
+          "endMs": 112088
+        },
+        {
+          "text": "believe",
+          "startMs": 112100,
+          "endMs": 112425
+        },
+        {
+          "text": "in",
+          "startMs": 112438,
+          "endMs": 112525
+        },
+        {
+          "text": "it.",
+          "startMs": 112538,
+          "endMs": 112813
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "cfo",
+      "text": "Okay. Send us a revised proposal for phase one with that guarantee, and we'll review it next week.",
+      "startMs": 114338,
+      "endMs": 120788,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 114338,
+          "endMs": 114888
+        },
+        {
+          "text": "Send",
+          "startMs": 115750,
+          "endMs": 116063
+        },
+        {
+          "text": "us",
+          "startMs": 116075,
+          "endMs": 116200
+        },
+        {
+          "text": "a",
+          "startMs": 116213,
+          "endMs": 116263
+        },
+        {
+          "text": "revised",
+          "startMs": 116275,
+          "endMs": 116725
+        },
+        {
+          "text": "proposal",
+          "startMs": 116738,
+          "endMs": 117275
+        },
+        {
+          "text": "for",
+          "startMs": 117288,
+          "endMs": 117450
+        },
+        {
+          "text": "phase",
+          "startMs": 117463,
+          "endMs": 117788
+        },
+        {
+          "text": "one",
+          "startMs": 117800,
+          "endMs": 117988
+        },
+        {
+          "text": "with",
+          "startMs": 118000,
+          "endMs": 118113
+        },
+        {
+          "text": "that",
+          "startMs": 118125,
+          "endMs": 118313
+        },
+        {
+          "text": "guarantee,",
+          "startMs": 118325,
+          "endMs": 118975
+        },
+        {
+          "text": "and",
+          "startMs": 119213,
+          "endMs": 119350
+        },
+        {
+          "text": "we'll",
+          "startMs": 119363,
+          "endMs": 119575
+        },
+        {
+          "text": "review",
+          "startMs": 119588,
+          "endMs": 119925
+        },
+        {
+          "text": "it",
+          "startMs": 119938,
+          "endMs": 120038
+        },
+        {
+          "text": "next",
+          "startMs": 120050,
+          "endMs": 120375
+        },
+        {
+          "text": "week.",
+          "startMs": 120388,
+          "endMs": 120788
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "presenter",
+      "text": "I'll have it to you by Wednesday. Thank you both for the great questions.",
+      "startMs": 122300,
+      "endMs": 126788,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 122300,
+          "endMs": 122500
+        },
+        {
+          "text": "have",
+          "startMs": 122513,
+          "endMs": 122725
+        },
+        {
+          "text": "it",
+          "startMs": 122738,
+          "endMs": 122838
+        },
+        {
+          "text": "to",
+          "startMs": 122850,
+          "endMs": 122950
+        },
+        {
+          "text": "you",
+          "startMs": 122963,
+          "endMs": 123100
+        },
+        {
+          "text": "by",
+          "startMs": 123113,
+          "endMs": 123263
+        },
+        {
+          "text": "Wednesday.",
+          "startMs": 123275,
+          "endMs": 123938
+        },
+        {
+          "text": "Thank",
+          "startMs": 124800,
+          "endMs": 125075
+        },
+        {
+          "text": "you",
+          "startMs": 125088,
+          "endMs": 125213
+        },
+        {
+          "text": "both",
+          "startMs": 125225,
+          "endMs": 125525
+        },
+        {
+          "text": "for",
+          "startMs": 125538,
+          "endMs": 125625
+        },
+        {
+          "text": "the",
+          "startMs": 125638,
+          "endMs": 125725
+        },
+        {
+          "text": "great",
+          "startMs": 125738,
+          "endMs": 126013
+        },
+        {
+          "text": "questions.",
+          "startMs": 126025,
+          "endMs": 126788
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Open a pitch with a clear result",
+    "Answer a price challenge without criticizing a competitor",
+    "Offer a lower-risk option instead of a discount"
+  ],
+  "preListening": [
+    "Have you ever had to convince someone to choose your idea?",
+    "How would you answer \"Someone else is cheaper\"?"
+  ],
+  "opinions": [
+    "You should never criticize a competitor in a pitch.",
+    "Starting small is better than one big contract.",
+    "A guarantee shows confidence."
+  ],
+  "vocabulary": [
+    {
+      "term": "pitch",
+      "meaning": "A short presentation to persuade someone.",
+      "example": "Pitching to a Client"
+    },
+    {
+      "term": "proposal",
+      "meaning": "A written plan with price and details.",
+      "example": "Your proposal says two hundred and forty thousand."
+    },
+    {
+      "term": "bold",
+      "meaning": "Confident and brave, maybe risky.",
+      "example": "That's a bold promise."
+    },
+    {
+      "term": "redesign",
+      "meaning": "Design again in a new way.",
+      "example": "we'd redesign checkout"
+    },
+    {
+      "term": "quote",
+      "meaning": "Give a price.",
+      "example": "The other agency quoted one eighty."
+    },
+    {
+      "term": "user testing",
+      "meaning": "Watching real users try a product.",
+      "example": "user testing with real customers"
+    },
+    {
+      "term": "phase",
+      "meaning": "A stage of a project.",
+      "example": "start with just phase one"
+    },
+    {
+      "term": "hit the target",
+      "meaning": "Reach the goal.",
+      "example": "if phase one doesn't hit the target"
+    },
+    {
+      "term": "guarantee",
+      "meaning": "A promise that something will happen.",
+      "example": "with that guarantee"
+    },
+    {
+      "term": "I can't speak to…",
+      "meaning": "I don't have information to comment on…",
+      "example": "I can't speak to their proposal.",
+      "kind": "idiom"
+    },
+    {
+      "term": "put (something) in the contract",
+      "meaning": "Make it a legal promise.",
+      "example": "You're willing to put that in the contract?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Aria promise at the start?",
+      "choices": [
+        "A cheaper app",
+        "To cut customer complaints in half",
+        "A new logo",
+        "Faster servers"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "What are forty percent of support calls about?",
+      "choices": [
+        "Prices",
+        "Not finding order history",
+        "Login problems",
+        "Shipping"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q3",
+      "question": "How does Aria answer the price challenge?",
+      "choices": [
+        "She criticizes the other agency",
+        "She explains what's included",
+        "She lowers the price right away",
+        "She ends the meeting"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "What does she offer instead of dropping user testing?",
+      "choices": [
+        "A discount",
+        "Starting with phase one only",
+        "Free extra features",
+        "A shorter project"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q5",
+      "question": "A client says a competitor is cheaper. What's a professional first reply?",
+      "choices": [
+        "That's a fair question. I can't speak to their proposal, but I can explain what's in ours.",
+        "They're terrible.",
+        "Then go with them."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Start with the result",
+      "body": "Opening with what the client gets (\"cut complaints in half\") grabs attention more than starting with your company's history.",
+      "lineId": "l1"
+    },
+    {
+      "title": "Change the shape, not the value",
+      "body": "Instead of cutting what makes the work good, Aria offers a smaller first step. It lowers the client's risk without lowering quality.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Open a short pitch for any idea with the result first.",
+    "Answer \"Someone else is cheaper\" without criticizing anyone."
+  ],
+  "retell": {
+    "prompt": "Tell your team how the pitch went.",
+    "keyPoints": [
+      "forty percent of calls are about order history",
+      "they questioned the price",
+      "offered phase one for sixty thousand",
+      "a guarantee of a twenty-five percent drop"
+    ]
+  },
+  "investigation": [
+    "Watch a short product pitch online and write down its first sentence.",
+    "Write a three-sentence pitch for an idea you have."
+  ],
+  "related": [
+    "performance-review",
+    "flexible-schedule"
+  ],
+  "durationMs": 127613
+}

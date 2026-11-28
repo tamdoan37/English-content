@@ -1,0 +1,721 @@
+{
+  "id": "dog-park",
+  "title": "At the Dog Park",
+  "level": "beginner",
+  "topicId": "leisure",
+  "summary": "Friendly small talk with another dog owner.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "A sunny dog park with a few benches."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Dog Owner"
+    },
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Dog Owner"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "jenny",
+      "text": "Oh, your dog is so cute! What's her name?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 3588,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 50,
+          "endMs": 438
+        },
+        {
+          "text": "your",
+          "startMs": 600,
+          "endMs": 750
+        },
+        {
+          "text": "dog",
+          "startMs": 763,
+          "endMs": 1025
+        },
+        {
+          "text": "is",
+          "startMs": 1038,
+          "endMs": 1138
+        },
+        {
+          "text": "so",
+          "startMs": 1150,
+          "endMs": 1363
+        },
+        {
+          "text": "cute!",
+          "startMs": 1375,
+          "endMs": 1900
+        },
+        {
+          "text": "What's",
+          "startMs": 2763,
+          "endMs": 3025
+        },
+        {
+          "text": "her",
+          "startMs": 3038,
+          "endMs": 3138
+        },
+        {
+          "text": "name?",
+          "startMs": 3150,
+          "endMs": 3588
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "davis",
+      "text": "Thanks! Her name is Daisy. And who's this?",
+      "startMs": 5100,
+      "endMs": 9475,
+      "words": [
+        {
+          "text": "Thanks!",
+          "startMs": 5100,
+          "endMs": 5638
+        },
+        {
+          "text": "Her",
+          "startMs": 6488,
+          "endMs": 6663
+        },
+        {
+          "text": "name",
+          "startMs": 6675,
+          "endMs": 6950
+        },
+        {
+          "text": "is",
+          "startMs": 6963,
+          "endMs": 7088
+        },
+        {
+          "text": "Daisy.",
+          "startMs": 7100,
+          "endMs": 7638
+        },
+        {
+          "text": "And",
+          "startMs": 8500,
+          "endMs": 8675
+        },
+        {
+          "text": "who's",
+          "startMs": 8688,
+          "endMs": 8988
+        },
+        {
+          "text": "this?",
+          "startMs": 9000,
+          "endMs": 9475
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "jenny",
+      "text": "This is Max. He's very friendly. Is it okay if he says hi?",
+      "key": true,
+      "startMs": 11000,
+      "endMs": 16338,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 11000,
+          "endMs": 11238
+        },
+        {
+          "text": "is",
+          "startMs": 11250,
+          "endMs": 11375
+        },
+        {
+          "text": "Max.",
+          "startMs": 11388,
+          "endMs": 11975
+        },
+        {
+          "text": "He's",
+          "startMs": 12838,
+          "endMs": 13113
+        },
+        {
+          "text": "very",
+          "startMs": 13125,
+          "endMs": 13400
+        },
+        {
+          "text": "friendly.",
+          "startMs": 13413,
+          "endMs": 14025
+        },
+        {
+          "text": "Is",
+          "startMs": 14888,
+          "endMs": 15050
+        },
+        {
+          "text": "it",
+          "startMs": 15063,
+          "endMs": 15150
+        },
+        {
+          "text": "okay",
+          "startMs": 15163,
+          "endMs": 15475
+        },
+        {
+          "text": "if",
+          "startMs": 15488,
+          "endMs": 15575
+        },
+        {
+          "text": "he",
+          "startMs": 15588,
+          "endMs": 15688
+        },
+        {
+          "text": "says",
+          "startMs": 15700,
+          "endMs": 15938
+        },
+        {
+          "text": "hi?",
+          "startMs": 15950,
+          "endMs": 16338
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "davis",
+      "text": "Sure! Daisy loves other dogs.",
+      "startMs": 17850,
+      "endMs": 20775,
+      "words": [
+        {
+          "text": "Sure!",
+          "startMs": 17850,
+          "endMs": 18313
+        },
+        {
+          "text": "Daisy",
+          "startMs": 19163,
+          "endMs": 19600
+        },
+        {
+          "text": "loves",
+          "startMs": 19613,
+          "endMs": 19975
+        },
+        {
+          "text": "other",
+          "startMs": 19988,
+          "endMs": 20175
+        },
+        {
+          "text": "dogs.",
+          "startMs": 20188,
+          "endMs": 20775
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "jenny",
+      "text": "How old is she?",
+      "key": true,
+      "startMs": 22288,
+      "endMs": 23238,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 22288,
+          "endMs": 22513
+        },
+        {
+          "text": "old",
+          "startMs": 22525,
+          "endMs": 22725
+        },
+        {
+          "text": "is",
+          "startMs": 22738,
+          "endMs": 22850
+        },
+        {
+          "text": "she?",
+          "startMs": 22863,
+          "endMs": 23238
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "davis",
+      "text": "She's two. We got her from a shelter last year.",
+      "startMs": 24750,
+      "endMs": 28100,
+      "words": [
+        {
+          "text": "She's",
+          "startMs": 24750,
+          "endMs": 25063
+        },
+        {
+          "text": "two.",
+          "startMs": 25075,
+          "endMs": 25463
+        },
+        {
+          "text": "We",
+          "startMs": 26325,
+          "endMs": 26500
+        },
+        {
+          "text": "got",
+          "startMs": 26513,
+          "endMs": 26675
+        },
+        {
+          "text": "her",
+          "startMs": 26688,
+          "endMs": 26800
+        },
+        {
+          "text": "from",
+          "startMs": 26813,
+          "endMs": 26975
+        },
+        {
+          "text": "a",
+          "startMs": 26988,
+          "endMs": 27038
+        },
+        {
+          "text": "shelter",
+          "startMs": 27050,
+          "endMs": 27463
+        },
+        {
+          "text": "last",
+          "startMs": 27475,
+          "endMs": 27775
+        },
+        {
+          "text": "year.",
+          "startMs": 27788,
+          "endMs": 28100
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "jenny",
+      "text": "That's great. Max is four. He has so much energy!",
+      "direction": "laughing",
+      "startMs": 29613,
+      "endMs": 34925,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 29613,
+          "endMs": 29963
+        },
+        {
+          "text": "great.",
+          "startMs": 29975,
+          "endMs": 30488
+        },
+        {
+          "text": "Max",
+          "startMs": 31338,
+          "endMs": 31800
+        },
+        {
+          "text": "is",
+          "startMs": 31813,
+          "endMs": 31975
+        },
+        {
+          "text": "four.",
+          "startMs": 31988,
+          "endMs": 32475
+        },
+        {
+          "text": "He",
+          "startMs": 33325,
+          "endMs": 33538
+        },
+        {
+          "text": "has",
+          "startMs": 33550,
+          "endMs": 33750
+        },
+        {
+          "text": "so",
+          "startMs": 33763,
+          "endMs": 34050
+        },
+        {
+          "text": "much",
+          "startMs": 34063,
+          "endMs": 34300
+        },
+        {
+          "text": "energy!",
+          "startMs": 34313,
+          "endMs": 34925
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "davis",
+      "text": "Do you come here a lot?",
+      "key": true,
+      "startMs": 36425,
+      "endMs": 37538,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 36425,
+          "endMs": 36563
+        },
+        {
+          "text": "you",
+          "startMs": 36575,
+          "endMs": 36713
+        },
+        {
+          "text": "come",
+          "startMs": 36725,
+          "endMs": 36925
+        },
+        {
+          "text": "here",
+          "startMs": 36938,
+          "endMs": 37100
+        },
+        {
+          "text": "a",
+          "startMs": 37113,
+          "endMs": 37175
+        },
+        {
+          "text": "lot?",
+          "startMs": 37188,
+          "endMs": 37538
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "jenny",
+      "text": "Almost every morning, before work. It's the best part of my day.",
+      "startMs": 39063,
+      "endMs": 43538,
+      "words": [
+        {
+          "text": "Almost",
+          "startMs": 39063,
+          "endMs": 39488
+        },
+        {
+          "text": "every",
+          "startMs": 39500,
+          "endMs": 39700
+        },
+        {
+          "text": "morning,",
+          "startMs": 39713,
+          "endMs": 40175
+        },
+        {
+          "text": "before",
+          "startMs": 40325,
+          "endMs": 40688
+        },
+        {
+          "text": "work.",
+          "startMs": 40700,
+          "endMs": 41138
+        },
+        {
+          "text": "It's",
+          "startMs": 42000,
+          "endMs": 42188
+        },
+        {
+          "text": "the",
+          "startMs": 42200,
+          "endMs": 42300
+        },
+        {
+          "text": "best",
+          "startMs": 42313,
+          "endMs": 42625
+        },
+        {
+          "text": "part",
+          "startMs": 42638,
+          "endMs": 42850
+        },
+        {
+          "text": "of",
+          "startMs": 42863,
+          "endMs": 42925
+        },
+        {
+          "text": "my",
+          "startMs": 42938,
+          "endMs": 43100
+        },
+        {
+          "text": "day.",
+          "startMs": 43113,
+          "endMs": 43538
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "davis",
+      "text": "Same here. Maybe we'll see you tomorrow.",
+      "startMs": 45050,
+      "endMs": 48163,
+      "words": [
+        {
+          "text": "Same",
+          "startMs": 45050,
+          "endMs": 45450
+        },
+        {
+          "text": "here.",
+          "startMs": 45463,
+          "endMs": 45863
+        },
+        {
+          "text": "Maybe",
+          "startMs": 46725,
+          "endMs": 47050
+        },
+        {
+          "text": "we'll",
+          "startMs": 47063,
+          "endMs": 47225
+        },
+        {
+          "text": "see",
+          "startMs": 47238,
+          "endMs": 47400
+        },
+        {
+          "text": "you",
+          "startMs": 47413,
+          "endMs": 47563
+        },
+        {
+          "text": "tomorrow.",
+          "startMs": 47575,
+          "endMs": 48163
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "jenny",
+      "text": "I hope so! Have a good one.",
+      "key": true,
+      "startMs": 49688,
+      "endMs": 52263,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 49688,
+          "endMs": 49825
+        },
+        {
+          "text": "hope",
+          "startMs": 49838,
+          "endMs": 50063
+        },
+        {
+          "text": "so!",
+          "startMs": 50075,
+          "endMs": 50500
+        },
+        {
+          "text": "Have",
+          "startMs": 51363,
+          "endMs": 51550
+        },
+        {
+          "text": "a",
+          "startMs": 51563,
+          "endMs": 51638
+        },
+        {
+          "text": "good",
+          "startMs": 51650,
+          "endMs": 51850
+        },
+        {
+          "text": "one.",
+          "startMs": 51863,
+          "endMs": 52263
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Start a conversation with a stranger",
+    "Ask simple questions about a pet",
+    "End a chat in a friendly way"
+  ],
+  "preListening": [
+    "Do you have a pet? What's its name?",
+    "Where do you have small conversations with strangers?"
+  ],
+  "opinions": [
+    "Pets make it easier to talk to strangers.",
+    "Adopting from a shelter is a good idea.",
+    "Mornings are the best time for a walk."
+  ],
+  "vocabulary": [
+    {
+      "term": "cute",
+      "meaning": "Nice to look at, sweet.",
+      "example": "Your dog is so cute!"
+    },
+    {
+      "term": "say hi",
+      "meaning": "Greet someone; for dogs, come close and sniff.",
+      "example": "Is it okay if he says hi?"
+    },
+    {
+      "term": "shelter",
+      "meaning": "A place that cares for animals without homes.",
+      "example": "We got her from a shelter."
+    },
+    {
+      "term": "energy",
+      "meaning": "Being active and full of life.",
+      "example": "He has so much energy!"
+    },
+    {
+      "term": "a lot",
+      "meaning": "Often, many times.",
+      "example": "Do you come here a lot?"
+    },
+    {
+      "term": "Same here",
+      "meaning": "Me too.",
+      "example": "Same here. Maybe we'll see you tomorrow.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Have a good one",
+      "meaning": "A casual goodbye.",
+      "example": "I hope so! Have a good one.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Davis's dog's name?",
+      "choices": [
+        "Max",
+        "Daisy",
+        "Lucy",
+        "Bella"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Where did Davis get his dog?",
+      "choices": [
+        "From a friend",
+        "From a shelter",
+        "From a store",
+        "He found her"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "When does Jenny come to the park?",
+      "choices": [
+        "Every evening",
+        "On weekends",
+        "Almost every morning",
+        "Once a month"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You want to start a friendly chat with a dog owner. What can you say?",
+      "choices": [
+        "Your dog is so cute! What's her name?",
+        "Same here.",
+        "Have a good one."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Asking before petting",
+      "body": "In the US, people usually ask \"Is it okay if…?\" before their dog greets another dog or before petting someone's dog.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Start a short, friendly chat with someone this week using a compliment and a question.",
+    "End a conversation with \"Have a good one!\""
+  ],
+  "retell": {
+    "prompt": "Tell your family about the dog you met at the park.",
+    "keyPoints": [
+      "her name is Daisy",
+      "she's two",
+      "from a shelter",
+      "almost every morning"
+    ]
+  },
+  "investigation": [
+    "Find a park near you. What can people do there?",
+    "Learn the English names of five animals you like."
+  ],
+  "related": [
+    "joining-a-gym",
+    "catching-up"
+  ],
+  "nextChallenge": "neighbor-small-talk",
+  "durationMs": 53075
+}

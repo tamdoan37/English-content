@@ -1,0 +1,811 @@
+{
+  "id": "asking-the-teacher",
+  "title": "Asking the Teacher a Question",
+  "level": "beginner",
+  "topicId": "school-study",
+  "summary": "Telling a teacher you didn't understand and asking for an example.",
+  "sceneKey": "classroom",
+  "scene": {
+    "description": "An evening English class, right after the break."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "student",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Student"
+    },
+    {
+      "id": "teacher",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Teacher"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "student",
+      "text": "Excuse me, Ms. Park. Do you have a minute?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 3600,
+      "words": [
+        {
+          "text": "Excuse",
+          "startMs": 50,
+          "endMs": 588
+        },
+        {
+          "text": "me,",
+          "startMs": 600,
+          "endMs": 825
+        },
+        {
+          "text": "Ms.",
+          "startMs": 1013,
+          "endMs": 1213
+        },
+        {
+          "text": "Park.",
+          "startMs": 1225,
+          "endMs": 1638
+        },
+        {
+          "text": "Do",
+          "startMs": 2513,
+          "endMs": 2663
+        },
+        {
+          "text": "you",
+          "startMs": 2688,
+          "endMs": 2863
+        },
+        {
+          "text": "have",
+          "startMs": 2875,
+          "endMs": 3063
+        },
+        {
+          "text": "a",
+          "startMs": 3075,
+          "endMs": 3138
+        },
+        {
+          "text": "minute?",
+          "startMs": 3163,
+          "endMs": 3600
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "teacher",
+      "text": "Sure, Guy. What's up?",
+      "startMs": 5125,
+      "endMs": 7725,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 5125,
+          "endMs": 5688
+        },
+        {
+          "text": "Guy.",
+          "startMs": 5825,
+          "endMs": 6225
+        },
+        {
+          "text": "What's",
+          "startMs": 7088,
+          "endMs": 7350
+        },
+        {
+          "text": "up?",
+          "startMs": 7363,
+          "endMs": 7725
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "student",
+      "text": "I didn't understand the homework. What does \"describe your routine\" mean?",
+      "key": true,
+      "startMs": 9238,
+      "endMs": 13850,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 9238,
+          "endMs": 9400
+        },
+        {
+          "text": "didn't",
+          "startMs": 9413,
+          "endMs": 9725
+        },
+        {
+          "text": "understand",
+          "startMs": 9750,
+          "endMs": 10338
+        },
+        {
+          "text": "the",
+          "startMs": 10350,
+          "endMs": 10438
+        },
+        {
+          "text": "homework.",
+          "startMs": 10450,
+          "endMs": 11013
+        },
+        {
+          "text": "What",
+          "startMs": 11888,
+          "endMs": 12125
+        },
+        {
+          "text": "does",
+          "startMs": 12150,
+          "endMs": 12388
+        },
+        {
+          "text": "\"describe",
+          "startMs": 12438,
+          "endMs": 12900
+        },
+        {
+          "text": "your",
+          "startMs": 12925,
+          "endMs": 13063
+        },
+        {
+          "text": "routine\"",
+          "startMs": 13088,
+          "endMs": 13475
+        },
+        {
+          "text": "mean?",
+          "startMs": 13538,
+          "endMs": 13850
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "teacher",
+      "text": "It means: write about what you do every day, like a normal day.",
+      "startMs": 15388,
+      "endMs": 19063,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 15388,
+          "endMs": 15550
+        },
+        {
+          "text": "means:",
+          "startMs": 15563,
+          "endMs": 16075
+        },
+        {
+          "text": "write",
+          "startMs": 16288,
+          "endMs": 16475
+        },
+        {
+          "text": "about",
+          "startMs": 16488,
+          "endMs": 16738
+        },
+        {
+          "text": "what",
+          "startMs": 16750,
+          "endMs": 16938
+        },
+        {
+          "text": "you",
+          "startMs": 16950,
+          "endMs": 17063
+        },
+        {
+          "text": "do",
+          "startMs": 17075,
+          "endMs": 17250
+        },
+        {
+          "text": "every",
+          "startMs": 17263,
+          "endMs": 17525
+        },
+        {
+          "text": "day,",
+          "startMs": 17538,
+          "endMs": 17913
+        },
+        {
+          "text": "like",
+          "startMs": 18088,
+          "endMs": 18263
+        },
+        {
+          "text": "a",
+          "startMs": 18275,
+          "endMs": 18313
+        },
+        {
+          "text": "normal",
+          "startMs": 18325,
+          "endMs": 18638
+        },
+        {
+          "text": "day.",
+          "startMs": 18650,
+          "endMs": 19063
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "student",
+      "text": "Can you give me an example?",
+      "key": true,
+      "startMs": 20575,
+      "endMs": 22050,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 20575,
+          "endMs": 20788
+        },
+        {
+          "text": "you",
+          "startMs": 20813,
+          "endMs": 20925
+        },
+        {
+          "text": "give",
+          "startMs": 20950,
+          "endMs": 21138
+        },
+        {
+          "text": "me",
+          "startMs": 21150,
+          "endMs": 21275
+        },
+        {
+          "text": "an",
+          "startMs": 21300,
+          "endMs": 21388
+        },
+        {
+          "text": "example?",
+          "startMs": 21400,
+          "endMs": 22050
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "teacher",
+      "text": "Of course. \"I wake up at seven. I take the bus to work. I eat lunch at noon.\"",
+      "startMs": 23575,
+      "endMs": 30650,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 23575,
+          "endMs": 23738
+        },
+        {
+          "text": "course.",
+          "startMs": 23750,
+          "endMs": 24338
+        },
+        {
+          "text": "\"I",
+          "startMs": 25200,
+          "endMs": 25325
+        },
+        {
+          "text": "wake",
+          "startMs": 25338,
+          "endMs": 25588
+        },
+        {
+          "text": "up",
+          "startMs": 25600,
+          "endMs": 25725
+        },
+        {
+          "text": "at",
+          "startMs": 25738,
+          "endMs": 25875
+        },
+        {
+          "text": "seven.",
+          "startMs": 25888,
+          "endMs": 26375
+        },
+        {
+          "text": "I",
+          "startMs": 27238,
+          "endMs": 27363
+        },
+        {
+          "text": "take",
+          "startMs": 27375,
+          "endMs": 27625
+        },
+        {
+          "text": "the",
+          "startMs": 27638,
+          "endMs": 27738
+        },
+        {
+          "text": "bus",
+          "startMs": 27750,
+          "endMs": 28000
+        },
+        {
+          "text": "to",
+          "startMs": 28013,
+          "endMs": 28113
+        },
+        {
+          "text": "work.",
+          "startMs": 28125,
+          "endMs": 28600
+        },
+        {
+          "text": "I",
+          "startMs": 29463,
+          "endMs": 29625
+        },
+        {
+          "text": "eat",
+          "startMs": 29638,
+          "endMs": 29825
+        },
+        {
+          "text": "lunch",
+          "startMs": 29838,
+          "endMs": 30075
+        },
+        {
+          "text": "at",
+          "startMs": 30088,
+          "endMs": 30200
+        },
+        {
+          "text": "noon.\"",
+          "startMs": 30213,
+          "endMs": 30650
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "student",
+      "text": "Oh, I get it now. How many sentences should I write?",
+      "startMs": 32163,
+      "endMs": 36113,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 32163,
+          "endMs": 32500
+        },
+        {
+          "text": "I",
+          "startMs": 32700,
+          "endMs": 32838
+        },
+        {
+          "text": "get",
+          "startMs": 32850,
+          "endMs": 33025
+        },
+        {
+          "text": "it",
+          "startMs": 33050,
+          "endMs": 33150
+        },
+        {
+          "text": "now.",
+          "startMs": 33163,
+          "endMs": 33513
+        },
+        {
+          "text": "How",
+          "startMs": 34400,
+          "endMs": 34575
+        },
+        {
+          "text": "many",
+          "startMs": 34588,
+          "endMs": 34825
+        },
+        {
+          "text": "sentences",
+          "startMs": 34850,
+          "endMs": 35388
+        },
+        {
+          "text": "should",
+          "startMs": 35413,
+          "endMs": 35563
+        },
+        {
+          "text": "I",
+          "startMs": 35588,
+          "endMs": 35663
+        },
+        {
+          "text": "write?",
+          "startMs": 35688,
+          "endMs": 36113
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "teacher",
+      "text": "About ten. Don't worry about mistakes. Just write what you really do.",
+      "startMs": 37625,
+      "endMs": 43288,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 37625,
+          "endMs": 37988
+        },
+        {
+          "text": "ten.",
+          "startMs": 38000,
+          "endMs": 38463
+        },
+        {
+          "text": "Don't",
+          "startMs": 39325,
+          "endMs": 39575
+        },
+        {
+          "text": "worry",
+          "startMs": 39588,
+          "endMs": 39813
+        },
+        {
+          "text": "about",
+          "startMs": 39825,
+          "endMs": 40063
+        },
+        {
+          "text": "mistakes.",
+          "startMs": 40075,
+          "endMs": 40813
+        },
+        {
+          "text": "Just",
+          "startMs": 41675,
+          "endMs": 41975
+        },
+        {
+          "text": "write",
+          "startMs": 41988,
+          "endMs": 42263
+        },
+        {
+          "text": "what",
+          "startMs": 42275,
+          "endMs": 42438
+        },
+        {
+          "text": "you",
+          "startMs": 42450,
+          "endMs": 42575
+        },
+        {
+          "text": "really",
+          "startMs": 42588,
+          "endMs": 42850
+        },
+        {
+          "text": "do.",
+          "startMs": 42863,
+          "endMs": 43288
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "student",
+      "text": "Okay. Can I hand it in on Thursday?",
+      "key": true,
+      "startMs": 44800,
+      "endMs": 47938,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 44800,
+          "endMs": 45488
+        },
+        {
+          "text": "Can",
+          "startMs": 46350,
+          "endMs": 46538
+        },
+        {
+          "text": "I",
+          "startMs": 46563,
+          "endMs": 46650
+        },
+        {
+          "text": "hand",
+          "startMs": 46675,
+          "endMs": 46975
+        },
+        {
+          "text": "it",
+          "startMs": 46988,
+          "endMs": 47075
+        },
+        {
+          "text": "in",
+          "startMs": 47100,
+          "endMs": 47225
+        },
+        {
+          "text": "on",
+          "startMs": 47250,
+          "endMs": 47375
+        },
+        {
+          "text": "Thursday?",
+          "startMs": 47400,
+          "endMs": 47938
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "teacher",
+      "text": "Thursday is perfect. And Guy, thanks for asking. Good questions help everyone.",
+      "direction": "warm",
+      "startMs": 49475,
+      "endMs": 56250,
+      "words": [
+        {
+          "text": "Thursday",
+          "startMs": 49475,
+          "endMs": 50050
+        },
+        {
+          "text": "is",
+          "startMs": 50063,
+          "endMs": 50238
+        },
+        {
+          "text": "perfect.",
+          "startMs": 50250,
+          "endMs": 50950
+        },
+        {
+          "text": "And",
+          "startMs": 51825,
+          "endMs": 52013
+        },
+        {
+          "text": "Guy,",
+          "startMs": 52025,
+          "endMs": 52388
+        },
+        {
+          "text": "thanks",
+          "startMs": 52675,
+          "endMs": 52988
+        },
+        {
+          "text": "for",
+          "startMs": 53000,
+          "endMs": 53125
+        },
+        {
+          "text": "asking.",
+          "startMs": 53138,
+          "endMs": 53713
+        },
+        {
+          "text": "Good",
+          "startMs": 54588,
+          "endMs": 54850
+        },
+        {
+          "text": "questions",
+          "startMs": 54863,
+          "endMs": 55400
+        },
+        {
+          "text": "help",
+          "startMs": 55413,
+          "endMs": 55638
+        },
+        {
+          "text": "everyone.",
+          "startMs": 55650,
+          "endMs": 56250
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "student",
+      "text": "Thank you. That really helps.",
+      "key": true,
+      "startMs": 57775,
+      "endMs": 60413,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 57775,
+          "endMs": 58113
+        },
+        {
+          "text": "you.",
+          "startMs": 58125,
+          "endMs": 58400
+        },
+        {
+          "text": "That",
+          "startMs": 59275,
+          "endMs": 59575
+        },
+        {
+          "text": "really",
+          "startMs": 59588,
+          "endMs": 59888
+        },
+        {
+          "text": "helps.",
+          "startMs": 59913,
+          "endMs": 60413
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Say you didn't understand",
+    "Ask for an example",
+    "Check how much work to do and when it's due"
+  ],
+  "preListening": [
+    "Is it easy for you to ask a teacher a question? Why or why not?",
+    "What do you say when you don't understand something?"
+  ],
+  "opinions": [
+    "Asking questions in class is brave.",
+    "Examples are the best way to understand something.",
+    "Mistakes in homework are okay."
+  ],
+  "vocabulary": [
+    {
+      "term": "homework",
+      "meaning": "Work a teacher gives you to do at home.",
+      "example": "I didn't understand the homework."
+    },
+    {
+      "term": "routine",
+      "meaning": "The things you usually do every day.",
+      "example": "describe your routine"
+    },
+    {
+      "term": "example",
+      "meaning": "Something that shows what you mean.",
+      "example": "Can you give me an example?"
+    },
+    {
+      "term": "hand in",
+      "meaning": "Give your work to the teacher.",
+      "example": "Can I hand it in on Thursday?"
+    },
+    {
+      "term": "I get it",
+      "meaning": "I understand now.",
+      "example": "Oh, I get it now."
+    },
+    {
+      "term": "Do you have a minute?",
+      "meaning": "A polite way to ask for someone's time.",
+      "example": "Excuse me, do you have a minute?",
+      "kind": "idiom"
+    },
+    {
+      "term": "What's up?",
+      "meaning": "A casual \"What do you need?\" or \"How are you?\"",
+      "example": "Sure, Guy. What's up?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What didn't Guy understand?",
+      "choices": [
+        "The test",
+        "The homework",
+        "The book",
+        "The schedule"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "How many sentences should he write?",
+      "choices": [
+        "Five",
+        "About ten",
+        "Twenty",
+        "One page"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "When will he hand it in?",
+      "choices": [
+        "Tomorrow",
+        "On Thursday",
+        "Next week",
+        "Tonight"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You don't understand something. What's a natural question?",
+      "choices": [
+        "Can you give me an example?",
+        "What's up?",
+        "I get it."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"What's up?\"",
+      "body": "\"What's up?\" can mean \"Hello, how are you?\" or, like here, \"What do you need?\" A simple answer is fine.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Ask someone \"Can you give me an example?\" this week, in class or at work.",
+    "Write five sentences about your routine, then read them out loud."
+  ],
+  "retell": {
+    "prompt": "Tell a classmate what the homework is.",
+    "keyPoints": [
+      "describe your routine",
+      "what you do every day",
+      "about ten sentences",
+      "hand it in on Thursday"
+    ]
+  },
+  "investigation": [
+    "Write down one question you were afraid to ask recently. Practice asking it in English.",
+    "Notice how people ask for help politely at work or school."
+  ],
+  "related": [
+    "first-day-of-class",
+    "study-group"
+  ],
+  "nextChallenge": "scheduling-a-meeting",
+  "durationMs": 61238
+}

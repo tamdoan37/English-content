@@ -1,0 +1,889 @@
+{
+  "id": "joining-a-gym",
+  "title": "Joining a Gym",
+  "level": "beginner",
+  "topicId": "leisure",
+  "summary": "Asking about membership, hours and a free trial at a gym.",
+  "sceneKey": "gym_floor",
+  "scene": {
+    "description": "The front desk of a neighborhood gym."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "visitor",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Visitor"
+    },
+    {
+      "id": "staff",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Gym Staff"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "staff",
+      "text": "Hi, welcome! Can I help you?",
+      "startMs": 50,
+      "endMs": 2938,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 400
+        },
+        {
+          "text": "welcome!",
+          "startMs": 688,
+          "endMs": 1225
+        },
+        {
+          "text": "Can",
+          "startMs": 2088,
+          "endMs": 2263
+        },
+        {
+          "text": "I",
+          "startMs": 2275,
+          "endMs": 2388
+        },
+        {
+          "text": "help",
+          "startMs": 2400,
+          "endMs": 2625
+        },
+        {
+          "text": "you?",
+          "startMs": 2638,
+          "endMs": 2938
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "visitor",
+      "text": "Hi. I'm thinking about joining. How much is a membership?",
+      "key": true,
+      "startMs": 4463,
+      "endMs": 9525,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 4463,
+          "endMs": 5038
+        },
+        {
+          "text": "I'm",
+          "startMs": 5900,
+          "endMs": 6113
+        },
+        {
+          "text": "thinking",
+          "startMs": 6125,
+          "endMs": 6488
+        },
+        {
+          "text": "about",
+          "startMs": 6500,
+          "endMs": 6788
+        },
+        {
+          "text": "joining.",
+          "startMs": 6800,
+          "endMs": 7300
+        },
+        {
+          "text": "How",
+          "startMs": 8163,
+          "endMs": 8388
+        },
+        {
+          "text": "much",
+          "startMs": 8400,
+          "endMs": 8625
+        },
+        {
+          "text": "is",
+          "startMs": 8638,
+          "endMs": 8738
+        },
+        {
+          "text": "a",
+          "startMs": 8750,
+          "endMs": 8800
+        },
+        {
+          "text": "membership?",
+          "startMs": 8813,
+          "endMs": 9525
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "staff",
+      "text": "It's thirty dollars a month. There's no contract, so you can cancel anytime.",
+      "startMs": 11038,
+      "endMs": 16100,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 11038,
+          "endMs": 11288
+        },
+        {
+          "text": "thirty",
+          "startMs": 11300,
+          "endMs": 11563
+        },
+        {
+          "text": "dollars",
+          "startMs": 11575,
+          "endMs": 11963
+        },
+        {
+          "text": "a",
+          "startMs": 11975,
+          "endMs": 12025
+        },
+        {
+          "text": "month.",
+          "startMs": 12038,
+          "endMs": 12438
+        },
+        {
+          "text": "There's",
+          "startMs": 13300,
+          "endMs": 13563
+        },
+        {
+          "text": "no",
+          "startMs": 13575,
+          "endMs": 13738
+        },
+        {
+          "text": "contract,",
+          "startMs": 13750,
+          "endMs": 14350
+        },
+        {
+          "text": "so",
+          "startMs": 14513,
+          "endMs": 14650
+        },
+        {
+          "text": "you",
+          "startMs": 14663,
+          "endMs": 14800
+        },
+        {
+          "text": "can",
+          "startMs": 14813,
+          "endMs": 14950
+        },
+        {
+          "text": "cancel",
+          "startMs": 14963,
+          "endMs": 15400
+        },
+        {
+          "text": "anytime.",
+          "startMs": 15413,
+          "endMs": 16100
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "visitor",
+      "text": "What are your hours?",
+      "key": true,
+      "startMs": 17613,
+      "endMs": 18675,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 17613,
+          "endMs": 17850
+        },
+        {
+          "text": "are",
+          "startMs": 17863,
+          "endMs": 17925
+        },
+        {
+          "text": "your",
+          "startMs": 17938,
+          "endMs": 18125
+        },
+        {
+          "text": "hours?",
+          "startMs": 18138,
+          "endMs": 18675
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "staff",
+      "text": "We're open from five in the morning to eleven at night, every day.",
+      "startMs": 20188,
+      "endMs": 23625,
+      "words": [
+        {
+          "text": "We're",
+          "startMs": 20188,
+          "endMs": 20413
+        },
+        {
+          "text": "open",
+          "startMs": 20425,
+          "endMs": 20675
+        },
+        {
+          "text": "from",
+          "startMs": 20688,
+          "endMs": 20863
+        },
+        {
+          "text": "five",
+          "startMs": 20875,
+          "endMs": 21250
+        },
+        {
+          "text": "in",
+          "startMs": 21263,
+          "endMs": 21313
+        },
+        {
+          "text": "the",
+          "startMs": 21325,
+          "endMs": 21388
+        },
+        {
+          "text": "morning",
+          "startMs": 21400,
+          "endMs": 21750
+        },
+        {
+          "text": "to",
+          "startMs": 21763,
+          "endMs": 21888
+        },
+        {
+          "text": "eleven",
+          "startMs": 21900,
+          "endMs": 22313
+        },
+        {
+          "text": "at",
+          "startMs": 22325,
+          "endMs": 22425
+        },
+        {
+          "text": "night,",
+          "startMs": 22438,
+          "endMs": 22750
+        },
+        {
+          "text": "every",
+          "startMs": 23000,
+          "endMs": 23225
+        },
+        {
+          "text": "day.",
+          "startMs": 23238,
+          "endMs": 23625
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "visitor",
+      "text": "Great. Do you have classes, like yoga?",
+      "startMs": 25150,
+      "endMs": 28488,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 25150,
+          "endMs": 25738
+        },
+        {
+          "text": "Do",
+          "startMs": 26588,
+          "endMs": 26738
+        },
+        {
+          "text": "you",
+          "startMs": 26750,
+          "endMs": 26850
+        },
+        {
+          "text": "have",
+          "startMs": 26863,
+          "endMs": 27075
+        },
+        {
+          "text": "classes,",
+          "startMs": 27088,
+          "endMs": 27638
+        },
+        {
+          "text": "like",
+          "startMs": 27788,
+          "endMs": 28000
+        },
+        {
+          "text": "yoga?",
+          "startMs": 28013,
+          "endMs": 28488
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "staff",
+      "text": "Yes, yoga is on Tuesday and Thursday evenings. Classes are free with a membership.",
+      "startMs": 30000,
+      "endMs": 35575,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 30000,
+          "endMs": 30450
+        },
+        {
+          "text": "yoga",
+          "startMs": 30638,
+          "endMs": 30963
+        },
+        {
+          "text": "is",
+          "startMs": 30975,
+          "endMs": 31125
+        },
+        {
+          "text": "on",
+          "startMs": 31138,
+          "endMs": 31275
+        },
+        {
+          "text": "Tuesday",
+          "startMs": 31288,
+          "endMs": 31750
+        },
+        {
+          "text": "and",
+          "startMs": 31763,
+          "endMs": 31888
+        },
+        {
+          "text": "Thursday",
+          "startMs": 31900,
+          "endMs": 32313
+        },
+        {
+          "text": "evenings.",
+          "startMs": 32325,
+          "endMs": 32938
+        },
+        {
+          "text": "Classes",
+          "startMs": 33813,
+          "endMs": 34313
+        },
+        {
+          "text": "are",
+          "startMs": 34325,
+          "endMs": 34413
+        },
+        {
+          "text": "free",
+          "startMs": 34425,
+          "endMs": 34713
+        },
+        {
+          "text": "with",
+          "startMs": 34725,
+          "endMs": 34888
+        },
+        {
+          "text": "a",
+          "startMs": 34900,
+          "endMs": 34950
+        },
+        {
+          "text": "membership.",
+          "startMs": 34963,
+          "endMs": 35575
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "visitor",
+      "text": "Nice. Can I try it before I sign up?",
+      "key": true,
+      "startMs": 37088,
+      "endMs": 40375,
+      "words": [
+        {
+          "text": "Nice.",
+          "startMs": 37088,
+          "endMs": 37763
+        },
+        {
+          "text": "Can",
+          "startMs": 38613,
+          "endMs": 38788
+        },
+        {
+          "text": "I",
+          "startMs": 38800,
+          "endMs": 38875
+        },
+        {
+          "text": "try",
+          "startMs": 38888,
+          "endMs": 39188
+        },
+        {
+          "text": "it",
+          "startMs": 39200,
+          "endMs": 39325
+        },
+        {
+          "text": "before",
+          "startMs": 39338,
+          "endMs": 39638
+        },
+        {
+          "text": "I",
+          "startMs": 39650,
+          "endMs": 39738
+        },
+        {
+          "text": "sign",
+          "startMs": 39750,
+          "endMs": 40050
+        },
+        {
+          "text": "up?",
+          "startMs": 40063,
+          "endMs": 40375
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "staff",
+      "text": "Sure, you can get a free day pass today. Do you want a quick tour?",
+      "startMs": 41900,
+      "endMs": 46238,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 41900,
+          "endMs": 42313
+        },
+        {
+          "text": "you",
+          "startMs": 42550,
+          "endMs": 42650
+        },
+        {
+          "text": "can",
+          "startMs": 42663,
+          "endMs": 42763
+        },
+        {
+          "text": "get",
+          "startMs": 42775,
+          "endMs": 42888
+        },
+        {
+          "text": "a",
+          "startMs": 42900,
+          "endMs": 42950
+        },
+        {
+          "text": "free",
+          "startMs": 42963,
+          "endMs": 43200
+        },
+        {
+          "text": "day",
+          "startMs": 43213,
+          "endMs": 43375
+        },
+        {
+          "text": "pass",
+          "startMs": 43388,
+          "endMs": 43688
+        },
+        {
+          "text": "today.",
+          "startMs": 43700,
+          "endMs": 44125
+        },
+        {
+          "text": "Do",
+          "startMs": 44988,
+          "endMs": 45125
+        },
+        {
+          "text": "you",
+          "startMs": 45138,
+          "endMs": 45263
+        },
+        {
+          "text": "want",
+          "startMs": 45275,
+          "endMs": 45463
+        },
+        {
+          "text": "a",
+          "startMs": 45475,
+          "endMs": 45525
+        },
+        {
+          "text": "quick",
+          "startMs": 45538,
+          "endMs": 45800
+        },
+        {
+          "text": "tour?",
+          "startMs": 45813,
+          "endMs": 46238
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "visitor",
+      "text": "Yes, please. That would be great.",
+      "key": true,
+      "startMs": 47763,
+      "endMs": 50850,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 47763,
+          "endMs": 48225
+        },
+        {
+          "text": "please.",
+          "startMs": 48363,
+          "endMs": 48925
+        },
+        {
+          "text": "That",
+          "startMs": 49788,
+          "endMs": 50063
+        },
+        {
+          "text": "would",
+          "startMs": 50075,
+          "endMs": 50188
+        },
+        {
+          "text": "be",
+          "startMs": 50200,
+          "endMs": 50313
+        },
+        {
+          "text": "great.",
+          "startMs": 50325,
+          "endMs": 50850
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "staff",
+      "text": "Follow me. The weights are over here, and the locker rooms are in the back.",
+      "startMs": 52363,
+      "endMs": 56938,
+      "words": [
+        {
+          "text": "Follow",
+          "startMs": 52363,
+          "endMs": 52775
+        },
+        {
+          "text": "me.",
+          "startMs": 52788,
+          "endMs": 53163
+        },
+        {
+          "text": "The",
+          "startMs": 54038,
+          "endMs": 54188
+        },
+        {
+          "text": "weights",
+          "startMs": 54200,
+          "endMs": 54450
+        },
+        {
+          "text": "are",
+          "startMs": 54463,
+          "endMs": 54550
+        },
+        {
+          "text": "over",
+          "startMs": 54563,
+          "endMs": 54775
+        },
+        {
+          "text": "here,",
+          "startMs": 54788,
+          "endMs": 55163
+        },
+        {
+          "text": "and",
+          "startMs": 55400,
+          "endMs": 55488
+        },
+        {
+          "text": "the",
+          "startMs": 55500,
+          "endMs": 55600
+        },
+        {
+          "text": "locker",
+          "startMs": 55613,
+          "endMs": 55938
+        },
+        {
+          "text": "rooms",
+          "startMs": 55950,
+          "endMs": 56213
+        },
+        {
+          "text": "are",
+          "startMs": 56225,
+          "endMs": 56338
+        },
+        {
+          "text": "in",
+          "startMs": 56350,
+          "endMs": 56413
+        },
+        {
+          "text": "the",
+          "startMs": 56425,
+          "endMs": 56500
+        },
+        {
+          "text": "back.",
+          "startMs": 56513,
+          "endMs": 56938
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "visitor",
+      "text": "This looks good. I think I'll sign up after my workout.",
+      "key": true,
+      "startMs": 58463,
+      "endMs": 62450,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 58463,
+          "endMs": 58738
+        },
+        {
+          "text": "looks",
+          "startMs": 58750,
+          "endMs": 59038
+        },
+        {
+          "text": "good.",
+          "startMs": 59050,
+          "endMs": 59463
+        },
+        {
+          "text": "I",
+          "startMs": 60325,
+          "endMs": 60475
+        },
+        {
+          "text": "think",
+          "startMs": 60488,
+          "endMs": 60750
+        },
+        {
+          "text": "I'll",
+          "startMs": 60763,
+          "endMs": 60875
+        },
+        {
+          "text": "sign",
+          "startMs": 60888,
+          "endMs": 61163
+        },
+        {
+          "text": "up",
+          "startMs": 61175,
+          "endMs": 61325
+        },
+        {
+          "text": "after",
+          "startMs": 61338,
+          "endMs": 61625
+        },
+        {
+          "text": "my",
+          "startMs": 61638,
+          "endMs": 61775
+        },
+        {
+          "text": "workout.",
+          "startMs": 61788,
+          "endMs": 62450
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask about price and hours",
+    "Ask to try something first",
+    "Accept an offer politely"
+  ],
+  "preListening": [
+    "Do you exercise? Where?",
+    "What do you want to know before you join a gym or club?"
+  ],
+  "opinions": [
+    "Exercising at a gym is better than at home.",
+    "Group classes make exercise more fun.",
+    "Thirty dollars a month is a fair price for a gym."
+  ],
+  "vocabulary": [
+    {
+      "term": "membership",
+      "meaning": "Paying to belong to a club or gym.",
+      "example": "How much is a membership?"
+    },
+    {
+      "term": "cancel",
+      "meaning": "Stop something you signed up for.",
+      "example": "You can cancel anytime."
+    },
+    {
+      "term": "day pass",
+      "meaning": "A ticket to use a place for one day.",
+      "example": "a free day pass"
+    },
+    {
+      "term": "tour",
+      "meaning": "A short walk to show someone a place.",
+      "example": "Do you want a quick tour?"
+    },
+    {
+      "term": "locker room",
+      "meaning": "A room where you change clothes.",
+      "example": "The locker rooms are in the back."
+    },
+    {
+      "term": "sign up",
+      "meaning": "Join or register for something.",
+      "example": "Can I try it before I sign up?",
+      "kind": "idiom"
+    },
+    {
+      "term": "workout",
+      "meaning": "A session of exercise.",
+      "example": "I'll sign up after my workout.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much is a membership?",
+      "choices": [
+        "Ten dollars a month",
+        "Twenty dollars a month",
+        "Thirty dollars a month",
+        "Fifty dollars a month"
+      ],
+      "answer": 2,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "When are the yoga classes?",
+      "choices": [
+        "Every morning",
+        "Tuesday and Thursday evenings",
+        "Weekends only",
+        "Monday and Wednesday"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What does Aria get today?",
+      "choices": [
+        "A discount",
+        "A free day pass",
+        "A free T-shirt",
+        "A personal trainer"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You want to test something before you pay. What do you ask?",
+      "choices": [
+        "Can I try it before I sign up?",
+        "Follow me.",
+        "What are your hours?"
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"No contract\"",
+      "body": "Many US gyms ask you to sign a contract for a year. \"No contract\" or \"month-to-month\" means you can stop paying anytime.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Ask a gym, club or class: \"Can I try it before I sign up?\"",
+    "Say the opening hours of a place you know, like \"from nine to five, every day.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the gym you visited.",
+    "keyPoints": [
+      "thirty dollars a month",
+      "no contract",
+      "yoga is free",
+      "a free day pass"
+    ]
+  },
+  "investigation": [
+    "Find the hours and price of a gym or pool near you.",
+    "List three exercises you can do at home, in English."
+  ],
+  "related": [
+    "movie-tickets",
+    "dog-park"
+  ],
+  "nextChallenge": "phone-plan-upgrade",
+  "durationMs": 63263
+}

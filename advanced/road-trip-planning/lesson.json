@@ -1,0 +1,1910 @@
+{
+  "id": "road-trip-planning",
+  "title": "Planning a Road Trip",
+  "level": "advanced",
+  "topicId": "travel",
+  "summary": "Three friends debate route, budget and where to stop.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "Friends with a map and laptops on a sunny porch."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "guy",
+      "text": "Okay, we've got seven days, one car and a lot of opinions. Let's figure out this road trip.",
+      "direction": "laughing",
+      "startMs": 50,
+      "endMs": 6800,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 50,
+          "endMs": 513
+        },
+        {
+          "text": "we've",
+          "startMs": 875,
+          "endMs": 1100
+        },
+        {
+          "text": "got",
+          "startMs": 1113,
+          "endMs": 1325
+        },
+        {
+          "text": "seven",
+          "startMs": 1338,
+          "endMs": 1663
+        },
+        {
+          "text": "days,",
+          "startMs": 1675,
+          "endMs": 2138
+        },
+        {
+          "text": "one",
+          "startMs": 2363,
+          "endMs": 2625
+        },
+        {
+          "text": "car",
+          "startMs": 2638,
+          "endMs": 3088
+        },
+        {
+          "text": "and",
+          "startMs": 3200,
+          "endMs": 3263
+        },
+        {
+          "text": "a",
+          "startMs": 3275,
+          "endMs": 3313
+        },
+        {
+          "text": "lot",
+          "startMs": 3325,
+          "endMs": 3563
+        },
+        {
+          "text": "of",
+          "startMs": 3575,
+          "endMs": 3625
+        },
+        {
+          "text": "opinions.",
+          "startMs": 3638,
+          "endMs": 4325
+        },
+        {
+          "text": "Let's",
+          "startMs": 5188,
+          "endMs": 5463
+        },
+        {
+          "text": "figure",
+          "startMs": 5475,
+          "endMs": 5813
+        },
+        {
+          "text": "out",
+          "startMs": 5825,
+          "endMs": 5963
+        },
+        {
+          "text": "this",
+          "startMs": 5975,
+          "endMs": 6150
+        },
+        {
+          "text": "road",
+          "startMs": 6163,
+          "endMs": 6413
+        },
+        {
+          "text": "trip.",
+          "startMs": 6425,
+          "endMs": 6800
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "aria",
+      "text": "I'll start. I really want to see the Grand Canyon. I've wanted to go since I was a kid.",
+      "key": true,
+      "startMs": 8325,
+      "endMs": 14863,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 8325,
+          "endMs": 8563
+        },
+        {
+          "text": "start.",
+          "startMs": 8575,
+          "endMs": 9125
+        },
+        {
+          "text": "I",
+          "startMs": 9988,
+          "endMs": 10138
+        },
+        {
+          "text": "really",
+          "startMs": 10150,
+          "endMs": 10463
+        },
+        {
+          "text": "want",
+          "startMs": 10475,
+          "endMs": 10700
+        },
+        {
+          "text": "to",
+          "startMs": 10713,
+          "endMs": 10775
+        },
+        {
+          "text": "see",
+          "startMs": 10788,
+          "endMs": 11000
+        },
+        {
+          "text": "the",
+          "startMs": 11013,
+          "endMs": 11113
+        },
+        {
+          "text": "Grand",
+          "startMs": 11125,
+          "endMs": 11450
+        },
+        {
+          "text": "Canyon.",
+          "startMs": 11463,
+          "endMs": 12025
+        },
+        {
+          "text": "I've",
+          "startMs": 12888,
+          "endMs": 13100
+        },
+        {
+          "text": "wanted",
+          "startMs": 13113,
+          "endMs": 13450
+        },
+        {
+          "text": "to",
+          "startMs": 13463,
+          "endMs": 13550
+        },
+        {
+          "text": "go",
+          "startMs": 13563,
+          "endMs": 13813
+        },
+        {
+          "text": "since",
+          "startMs": 13825,
+          "endMs": 14075
+        },
+        {
+          "text": "I",
+          "startMs": 14088,
+          "endMs": 14163
+        },
+        {
+          "text": "was",
+          "startMs": 14175,
+          "endMs": 14313
+        },
+        {
+          "text": "a",
+          "startMs": 14325,
+          "endMs": 14388
+        },
+        {
+          "text": "kid.",
+          "startMs": 14400,
+          "endMs": 14863
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "davis",
+      "text": "Same, it's on my list. But I'd also love to drive the coast in California. Is it possible to do both in a week?",
+      "startMs": 16388,
+      "endMs": 24075,
+      "words": [
+        {
+          "text": "Same,",
+          "startMs": 16388,
+          "endMs": 16888
+        },
+        {
+          "text": "it's",
+          "startMs": 17063,
+          "endMs": 17200
+        },
+        {
+          "text": "on",
+          "startMs": 17213,
+          "endMs": 17313
+        },
+        {
+          "text": "my",
+          "startMs": 17325,
+          "endMs": 17463
+        },
+        {
+          "text": "list.",
+          "startMs": 17475,
+          "endMs": 17925
+        },
+        {
+          "text": "But",
+          "startMs": 18788,
+          "endMs": 18938
+        },
+        {
+          "text": "I'd",
+          "startMs": 18950,
+          "endMs": 19063
+        },
+        {
+          "text": "also",
+          "startMs": 19075,
+          "endMs": 19388
+        },
+        {
+          "text": "love",
+          "startMs": 19400,
+          "endMs": 19688
+        },
+        {
+          "text": "to",
+          "startMs": 19700,
+          "endMs": 19800
+        },
+        {
+          "text": "drive",
+          "startMs": 19813,
+          "endMs": 20125
+        },
+        {
+          "text": "the",
+          "startMs": 20138,
+          "endMs": 20213
+        },
+        {
+          "text": "coast",
+          "startMs": 20225,
+          "endMs": 20525
+        },
+        {
+          "text": "in",
+          "startMs": 20538,
+          "endMs": 20613
+        },
+        {
+          "text": "California.",
+          "startMs": 20625,
+          "endMs": 21375
+        },
+        {
+          "text": "Is",
+          "startMs": 22238,
+          "endMs": 22413
+        },
+        {
+          "text": "it",
+          "startMs": 22425,
+          "endMs": 22538
+        },
+        {
+          "text": "possible",
+          "startMs": 22550,
+          "endMs": 22975
+        },
+        {
+          "text": "to",
+          "startMs": 22988,
+          "endMs": 23075
+        },
+        {
+          "text": "do",
+          "startMs": 23088,
+          "endMs": 23238
+        },
+        {
+          "text": "both",
+          "startMs": 23250,
+          "endMs": 23538
+        },
+        {
+          "text": "in",
+          "startMs": 23550,
+          "endMs": 23625
+        },
+        {
+          "text": "a",
+          "startMs": 23638,
+          "endMs": 23688
+        },
+        {
+          "text": "week?",
+          "startMs": 23700,
+          "endMs": 24075
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guy",
+      "text": "Technically, yes, but it's a lot of driving. From Phoenix to the Grand Canyon, then to Los Angeles and up the coast is about fifteen hundred miles.",
+      "key": true,
+      "startMs": 25600,
+      "endMs": 34125,
+      "words": [
+        {
+          "text": "Technically,",
+          "startMs": 25600,
+          "endMs": 26225
+        },
+        {
+          "text": "yes,",
+          "startMs": 26450,
+          "endMs": 26813
+        },
+        {
+          "text": "but",
+          "startMs": 26988,
+          "endMs": 27125
+        },
+        {
+          "text": "it's",
+          "startMs": 27150,
+          "endMs": 27263
+        },
+        {
+          "text": "a",
+          "startMs": 27275,
+          "endMs": 27338
+        },
+        {
+          "text": "lot",
+          "startMs": 27363,
+          "endMs": 27575
+        },
+        {
+          "text": "of",
+          "startMs": 27600,
+          "endMs": 27663
+        },
+        {
+          "text": "driving.",
+          "startMs": 27675,
+          "endMs": 28138
+        },
+        {
+          "text": "From",
+          "startMs": 29025,
+          "endMs": 29250
+        },
+        {
+          "text": "Phoenix",
+          "startMs": 29275,
+          "endMs": 29650
+        },
+        {
+          "text": "to",
+          "startMs": 29675,
+          "endMs": 29763
+        },
+        {
+          "text": "the",
+          "startMs": 29775,
+          "endMs": 29875
+        },
+        {
+          "text": "Grand",
+          "startMs": 29900,
+          "endMs": 30188
+        },
+        {
+          "text": "Canyon,",
+          "startMs": 30200,
+          "endMs": 30575
+        },
+        {
+          "text": "then",
+          "startMs": 30763,
+          "endMs": 30913
+        },
+        {
+          "text": "to",
+          "startMs": 30938,
+          "endMs": 31025
+        },
+        {
+          "text": "Los",
+          "startMs": 31038,
+          "endMs": 31250
+        },
+        {
+          "text": "Angeles",
+          "startMs": 31263,
+          "endMs": 31713
+        },
+        {
+          "text": "and",
+          "startMs": 31738,
+          "endMs": 31838
+        },
+        {
+          "text": "up",
+          "startMs": 31863,
+          "endMs": 31975
+        },
+        {
+          "text": "the",
+          "startMs": 32000,
+          "endMs": 32100
+        },
+        {
+          "text": "coast",
+          "startMs": 32125,
+          "endMs": 32488
+        },
+        {
+          "text": "is",
+          "startMs": 32513,
+          "endMs": 32613
+        },
+        {
+          "text": "about",
+          "startMs": 32638,
+          "endMs": 32875
+        },
+        {
+          "text": "fifteen",
+          "startMs": 32888,
+          "endMs": 33300
+        },
+        {
+          "text": "hundred",
+          "startMs": 33325,
+          "endMs": 33613
+        },
+        {
+          "text": "miles.",
+          "startMs": 33638,
+          "endMs": 34125
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "aria",
+      "text": "That's around twenty-five hours in the car. Split three ways, it's not terrible, but we wouldn't have much time to actually enjoy anything.",
+      "startMs": 35650,
+      "endMs": 44125,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 35650,
+          "endMs": 35963
+        },
+        {
+          "text": "around",
+          "startMs": 35975,
+          "endMs": 36300
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 36313,
+          "endMs": 36925
+        },
+        {
+          "text": "hours",
+          "startMs": 36938,
+          "endMs": 37300
+        },
+        {
+          "text": "in",
+          "startMs": 37313,
+          "endMs": 37388
+        },
+        {
+          "text": "the",
+          "startMs": 37400,
+          "endMs": 37475
+        },
+        {
+          "text": "car.",
+          "startMs": 37488,
+          "endMs": 37938
+        },
+        {
+          "text": "Split",
+          "startMs": 38813,
+          "endMs": 39263
+        },
+        {
+          "text": "three",
+          "startMs": 39275,
+          "endMs": 39500
+        },
+        {
+          "text": "ways,",
+          "startMs": 39513,
+          "endMs": 39938
+        },
+        {
+          "text": "it's",
+          "startMs": 40138,
+          "endMs": 40313
+        },
+        {
+          "text": "not",
+          "startMs": 40325,
+          "endMs": 40575
+        },
+        {
+          "text": "terrible,",
+          "startMs": 40588,
+          "endMs": 41113
+        },
+        {
+          "text": "but",
+          "startMs": 41275,
+          "endMs": 41425
+        },
+        {
+          "text": "we",
+          "startMs": 41438,
+          "endMs": 41550
+        },
+        {
+          "text": "wouldn't",
+          "startMs": 41563,
+          "endMs": 41838
+        },
+        {
+          "text": "have",
+          "startMs": 41850,
+          "endMs": 42038
+        },
+        {
+          "text": "much",
+          "startMs": 42050,
+          "endMs": 42300
+        },
+        {
+          "text": "time",
+          "startMs": 42313,
+          "endMs": 42563
+        },
+        {
+          "text": "to",
+          "startMs": 42575,
+          "endMs": 42663
+        },
+        {
+          "text": "actually",
+          "startMs": 42675,
+          "endMs": 43150
+        },
+        {
+          "text": "enjoy",
+          "startMs": 43163,
+          "endMs": 43525
+        },
+        {
+          "text": "anything.",
+          "startMs": 43538,
+          "endMs": 44125
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "davis",
+      "text": "Fair point. What if we pick one and do it properly? I'd rather see fewer places and actually relax.",
+      "key": true,
+      "startMs": 45650,
+      "endMs": 52825,
+      "words": [
+        {
+          "text": "Fair",
+          "startMs": 45650,
+          "endMs": 45988
+        },
+        {
+          "text": "point.",
+          "startMs": 46000,
+          "endMs": 46375
+        },
+        {
+          "text": "What",
+          "startMs": 47238,
+          "endMs": 47400
+        },
+        {
+          "text": "if",
+          "startMs": 47413,
+          "endMs": 47513
+        },
+        {
+          "text": "we",
+          "startMs": 47525,
+          "endMs": 47613
+        },
+        {
+          "text": "pick",
+          "startMs": 47625,
+          "endMs": 47850
+        },
+        {
+          "text": "one",
+          "startMs": 47863,
+          "endMs": 48125
+        },
+        {
+          "text": "and",
+          "startMs": 48138,
+          "endMs": 48238
+        },
+        {
+          "text": "do",
+          "startMs": 48250,
+          "endMs": 48413
+        },
+        {
+          "text": "it",
+          "startMs": 48425,
+          "endMs": 48538
+        },
+        {
+          "text": "properly?",
+          "startMs": 48550,
+          "endMs": 49113
+        },
+        {
+          "text": "I'd",
+          "startMs": 49988,
+          "endMs": 50188
+        },
+        {
+          "text": "rather",
+          "startMs": 50200,
+          "endMs": 50463
+        },
+        {
+          "text": "see",
+          "startMs": 50475,
+          "endMs": 50650
+        },
+        {
+          "text": "fewer",
+          "startMs": 50663,
+          "endMs": 51013
+        },
+        {
+          "text": "places",
+          "startMs": 51025,
+          "endMs": 51550
+        },
+        {
+          "text": "and",
+          "startMs": 51563,
+          "endMs": 51763
+        },
+        {
+          "text": "actually",
+          "startMs": 51775,
+          "endMs": 52188
+        },
+        {
+          "text": "relax.",
+          "startMs": 52200,
+          "endMs": 52825
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guy",
+      "text": "I'm with Davis. How about this: Grand Canyon for two days, then Sedona, then Joshua Tree, and finish in Palm Springs. It's a loop, so no long drive back.",
+      "startMs": 54338,
+      "endMs": 65088,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 54338,
+          "endMs": 54600
+        },
+        {
+          "text": "with",
+          "startMs": 54625,
+          "endMs": 54800
+        },
+        {
+          "text": "Davis.",
+          "startMs": 54825,
+          "endMs": 55375
+        },
+        {
+          "text": "How",
+          "startMs": 56263,
+          "endMs": 56450
+        },
+        {
+          "text": "about",
+          "startMs": 56463,
+          "endMs": 56713
+        },
+        {
+          "text": "this:",
+          "startMs": 56738,
+          "endMs": 57025
+        },
+        {
+          "text": "Grand",
+          "startMs": 57188,
+          "endMs": 57475
+        },
+        {
+          "text": "Canyon",
+          "startMs": 57488,
+          "endMs": 57850
+        },
+        {
+          "text": "for",
+          "startMs": 57863,
+          "endMs": 58000
+        },
+        {
+          "text": "two",
+          "startMs": 58025,
+          "endMs": 58163
+        },
+        {
+          "text": "days,",
+          "startMs": 58188,
+          "endMs": 58513
+        },
+        {
+          "text": "then",
+          "startMs": 58688,
+          "endMs": 58863
+        },
+        {
+          "text": "Sedona,",
+          "startMs": 58888,
+          "endMs": 59300
+        },
+        {
+          "text": "then",
+          "startMs": 59525,
+          "endMs": 59700
+        },
+        {
+          "text": "Joshua",
+          "startMs": 59725,
+          "endMs": 60100
+        },
+        {
+          "text": "Tree,",
+          "startMs": 60113,
+          "endMs": 60463
+        },
+        {
+          "text": "and",
+          "startMs": 60650,
+          "endMs": 60788
+        },
+        {
+          "text": "finish",
+          "startMs": 60813,
+          "endMs": 61150
+        },
+        {
+          "text": "in",
+          "startMs": 61175,
+          "endMs": 61275
+        },
+        {
+          "text": "Palm",
+          "startMs": 61300,
+          "endMs": 61550
+        },
+        {
+          "text": "Springs.",
+          "startMs": 61575,
+          "endMs": 62113
+        },
+        {
+          "text": "It's",
+          "startMs": 63000,
+          "endMs": 63188
+        },
+        {
+          "text": "a",
+          "startMs": 63213,
+          "endMs": 63275
+        },
+        {
+          "text": "loop,",
+          "startMs": 63300,
+          "endMs": 63575
+        },
+        {
+          "text": "so",
+          "startMs": 63750,
+          "endMs": 63875
+        },
+        {
+          "text": "no",
+          "startMs": 63900,
+          "endMs": 64100
+        },
+        {
+          "text": "long",
+          "startMs": 64113,
+          "endMs": 64375
+        },
+        {
+          "text": "drive",
+          "startMs": 64400,
+          "endMs": 64688
+        },
+        {
+          "text": "back.",
+          "startMs": 64713,
+          "endMs": 65088
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "aria",
+      "text": "I like that. I've seen photos of Sedona. Those red rocks are unreal. What about money? I'm on a tight budget this month.",
+      "key": true,
+      "startMs": 66613,
+      "endMs": 77013,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 66613,
+          "endMs": 66763
+        },
+        {
+          "text": "like",
+          "startMs": 66775,
+          "endMs": 67075
+        },
+        {
+          "text": "that.",
+          "startMs": 67088,
+          "endMs": 67513
+        },
+        {
+          "text": "I've",
+          "startMs": 68375,
+          "endMs": 68588
+        },
+        {
+          "text": "seen",
+          "startMs": 68600,
+          "endMs": 68888
+        },
+        {
+          "text": "photos",
+          "startMs": 68900,
+          "endMs": 69313
+        },
+        {
+          "text": "of",
+          "startMs": 69325,
+          "endMs": 69400
+        },
+        {
+          "text": "Sedona.",
+          "startMs": 69413,
+          "endMs": 69988
+        },
+        {
+          "text": "Those",
+          "startMs": 70850,
+          "endMs": 71200
+        },
+        {
+          "text": "red",
+          "startMs": 71213,
+          "endMs": 71425
+        },
+        {
+          "text": "rocks",
+          "startMs": 71438,
+          "endMs": 71788
+        },
+        {
+          "text": "are",
+          "startMs": 71800,
+          "endMs": 71988
+        },
+        {
+          "text": "unreal.",
+          "startMs": 72000,
+          "endMs": 72588
+        },
+        {
+          "text": "What",
+          "startMs": 73463,
+          "endMs": 73713
+        },
+        {
+          "text": "about",
+          "startMs": 73725,
+          "endMs": 73963
+        },
+        {
+          "text": "money?",
+          "startMs": 73975,
+          "endMs": 74388
+        },
+        {
+          "text": "I'm",
+          "startMs": 75250,
+          "endMs": 75475
+        },
+        {
+          "text": "on",
+          "startMs": 75488,
+          "endMs": 75625
+        },
+        {
+          "text": "a",
+          "startMs": 75638,
+          "endMs": 75700
+        },
+        {
+          "text": "tight",
+          "startMs": 75713,
+          "endMs": 76025
+        },
+        {
+          "text": "budget",
+          "startMs": 76038,
+          "endMs": 76388
+        },
+        {
+          "text": "this",
+          "startMs": 76400,
+          "endMs": 76575
+        },
+        {
+          "text": "month.",
+          "startMs": 76588,
+          "endMs": 77013
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "davis",
+      "text": "If we camp at Joshua Tree and share hotel rooms the other nights, I think we can keep it under six hundred each, including gas.",
+      "startMs": 78538,
+      "endMs": 85500,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 78538,
+          "endMs": 78713
+        },
+        {
+          "text": "we",
+          "startMs": 78725,
+          "endMs": 78838
+        },
+        {
+          "text": "camp",
+          "startMs": 78850,
+          "endMs": 79125
+        },
+        {
+          "text": "at",
+          "startMs": 79138,
+          "endMs": 79238
+        },
+        {
+          "text": "Joshua",
+          "startMs": 79250,
+          "endMs": 79713
+        },
+        {
+          "text": "Tree",
+          "startMs": 79725,
+          "endMs": 80138
+        },
+        {
+          "text": "and",
+          "startMs": 80150,
+          "endMs": 80275
+        },
+        {
+          "text": "share",
+          "startMs": 80288,
+          "endMs": 80625
+        },
+        {
+          "text": "hotel",
+          "startMs": 80638,
+          "endMs": 81100
+        },
+        {
+          "text": "rooms",
+          "startMs": 81113,
+          "endMs": 81363
+        },
+        {
+          "text": "the",
+          "startMs": 81375,
+          "endMs": 81475
+        },
+        {
+          "text": "other",
+          "startMs": 81488,
+          "endMs": 81688
+        },
+        {
+          "text": "nights,",
+          "startMs": 81700,
+          "endMs": 82075
+        },
+        {
+          "text": "I",
+          "startMs": 82313,
+          "endMs": 82375
+        },
+        {
+          "text": "think",
+          "startMs": 82388,
+          "endMs": 82588
+        },
+        {
+          "text": "we",
+          "startMs": 82600,
+          "endMs": 82700
+        },
+        {
+          "text": "can",
+          "startMs": 82713,
+          "endMs": 82850
+        },
+        {
+          "text": "keep",
+          "startMs": 82863,
+          "endMs": 83063
+        },
+        {
+          "text": "it",
+          "startMs": 83075,
+          "endMs": 83163
+        },
+        {
+          "text": "under",
+          "startMs": 83175,
+          "endMs": 83388
+        },
+        {
+          "text": "six",
+          "startMs": 83400,
+          "endMs": 83675
+        },
+        {
+          "text": "hundred",
+          "startMs": 83688,
+          "endMs": 83975
+        },
+        {
+          "text": "each,",
+          "startMs": 83988,
+          "endMs": 84263
+        },
+        {
+          "text": "including",
+          "startMs": 84463,
+          "endMs": 84938
+        },
+        {
+          "text": "gas.",
+          "startMs": 84950,
+          "endMs": 85500
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guy",
+      "text": "And we should cook some meals instead of eating out every time. That adds up fast.",
+      "startMs": 87013,
+      "endMs": 92063,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 87013,
+          "endMs": 87200
+        },
+        {
+          "text": "we",
+          "startMs": 87225,
+          "endMs": 87325
+        },
+        {
+          "text": "should",
+          "startMs": 87350,
+          "endMs": 87538
+        },
+        {
+          "text": "cook",
+          "startMs": 87563,
+          "endMs": 87763
+        },
+        {
+          "text": "some",
+          "startMs": 87788,
+          "endMs": 88000
+        },
+        {
+          "text": "meals",
+          "startMs": 88025,
+          "endMs": 88338
+        },
+        {
+          "text": "instead",
+          "startMs": 88363,
+          "endMs": 88725
+        },
+        {
+          "text": "of",
+          "startMs": 88738,
+          "endMs": 88838
+        },
+        {
+          "text": "eating",
+          "startMs": 88863,
+          "endMs": 89138
+        },
+        {
+          "text": "out",
+          "startMs": 89150,
+          "endMs": 89325
+        },
+        {
+          "text": "every",
+          "startMs": 89338,
+          "endMs": 89563
+        },
+        {
+          "text": "time.",
+          "startMs": 89588,
+          "endMs": 89988
+        },
+        {
+          "text": "That",
+          "startMs": 90863,
+          "endMs": 91138
+        },
+        {
+          "text": "adds",
+          "startMs": 91163,
+          "endMs": 91388
+        },
+        {
+          "text": "up",
+          "startMs": 91413,
+          "endMs": 91525
+        },
+        {
+          "text": "fast.",
+          "startMs": 91550,
+          "endMs": 92063
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "aria",
+      "text": "Okay. Let's say we keep driving to five hours max a day. Anything more and someone gets cranky, and it'll probably be me.",
+      "direction": "laughing",
+      "startMs": 93588,
+      "endMs": 102588,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 93588,
+          "endMs": 94250
+        },
+        {
+          "text": "Let's",
+          "startMs": 95113,
+          "endMs": 95513
+        },
+        {
+          "text": "say",
+          "startMs": 95525,
+          "endMs": 95725
+        },
+        {
+          "text": "we",
+          "startMs": 95738,
+          "endMs": 95863
+        },
+        {
+          "text": "keep",
+          "startMs": 95875,
+          "endMs": 96100
+        },
+        {
+          "text": "driving",
+          "startMs": 96113,
+          "endMs": 96488
+        },
+        {
+          "text": "to",
+          "startMs": 96500,
+          "endMs": 96588
+        },
+        {
+          "text": "five",
+          "startMs": 96600,
+          "endMs": 96925
+        },
+        {
+          "text": "hours",
+          "startMs": 96938,
+          "endMs": 97263
+        },
+        {
+          "text": "max",
+          "startMs": 97275,
+          "endMs": 97588
+        },
+        {
+          "text": "a",
+          "startMs": 97600,
+          "endMs": 97675
+        },
+        {
+          "text": "day.",
+          "startMs": 97688,
+          "endMs": 98075
+        },
+        {
+          "text": "Anything",
+          "startMs": 98950,
+          "endMs": 99450
+        },
+        {
+          "text": "more",
+          "startMs": 99463,
+          "endMs": 99713
+        },
+        {
+          "text": "and",
+          "startMs": 99725,
+          "endMs": 99863
+        },
+        {
+          "text": "someone",
+          "startMs": 99875,
+          "endMs": 100238
+        },
+        {
+          "text": "gets",
+          "startMs": 100250,
+          "endMs": 100475
+        },
+        {
+          "text": "cranky,",
+          "startMs": 100488,
+          "endMs": 101025
+        },
+        {
+          "text": "and",
+          "startMs": 101213,
+          "endMs": 101363
+        },
+        {
+          "text": "it'll",
+          "startMs": 101375,
+          "endMs": 101538
+        },
+        {
+          "text": "probably",
+          "startMs": 101550,
+          "endMs": 102075
+        },
+        {
+          "text": "be",
+          "startMs": 102088,
+          "endMs": 102263
+        },
+        {
+          "text": "me.",
+          "startMs": 102275,
+          "endMs": 102588
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "davis",
+      "text": "Deal. And we rotate who drives and who picks the music. No arguments.",
+      "key": true,
+      "startMs": 104113,
+      "endMs": 109963,
+      "words": [
+        {
+          "text": "Deal.",
+          "startMs": 104113,
+          "endMs": 104638
+        },
+        {
+          "text": "And",
+          "startMs": 105488,
+          "endMs": 105650
+        },
+        {
+          "text": "we",
+          "startMs": 105663,
+          "endMs": 105788
+        },
+        {
+          "text": "rotate",
+          "startMs": 105800,
+          "endMs": 106200
+        },
+        {
+          "text": "who",
+          "startMs": 106213,
+          "endMs": 106338
+        },
+        {
+          "text": "drives",
+          "startMs": 106350,
+          "endMs": 106875
+        },
+        {
+          "text": "and",
+          "startMs": 106888,
+          "endMs": 107013
+        },
+        {
+          "text": "who",
+          "startMs": 107025,
+          "endMs": 107150
+        },
+        {
+          "text": "picks",
+          "startMs": 107163,
+          "endMs": 107438
+        },
+        {
+          "text": "the",
+          "startMs": 107450,
+          "endMs": 107525
+        },
+        {
+          "text": "music.",
+          "startMs": 107538,
+          "endMs": 108050
+        },
+        {
+          "text": "No",
+          "startMs": 108913,
+          "endMs": 109250
+        },
+        {
+          "text": "arguments.",
+          "startMs": 109263,
+          "endMs": 109963
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "guy",
+      "text": "Ha, we'll see about that. I'll put the route in a shared map tonight and book the first two nights.",
+      "startMs": 111488,
+      "endMs": 117163,
+      "words": [
+        {
+          "text": "Ha,",
+          "startMs": 111488,
+          "endMs": 111825
+        },
+        {
+          "text": "we'll",
+          "startMs": 112075,
+          "endMs": 112238
+        },
+        {
+          "text": "see",
+          "startMs": 112263,
+          "endMs": 112425
+        },
+        {
+          "text": "about",
+          "startMs": 112450,
+          "endMs": 112713
+        },
+        {
+          "text": "that.",
+          "startMs": 112738,
+          "endMs": 113075
+        },
+        {
+          "text": "I'll",
+          "startMs": 113950,
+          "endMs": 114125
+        },
+        {
+          "text": "put",
+          "startMs": 114150,
+          "endMs": 114325
+        },
+        {
+          "text": "the",
+          "startMs": 114350,
+          "endMs": 114450
+        },
+        {
+          "text": "route",
+          "startMs": 114463,
+          "endMs": 114675
+        },
+        {
+          "text": "in",
+          "startMs": 114688,
+          "endMs": 114775
+        },
+        {
+          "text": "a",
+          "startMs": 114800,
+          "endMs": 114838
+        },
+        {
+          "text": "shared",
+          "startMs": 114850,
+          "endMs": 115163
+        },
+        {
+          "text": "map",
+          "startMs": 115188,
+          "endMs": 115425
+        },
+        {
+          "text": "tonight",
+          "startMs": 115438,
+          "endMs": 115775
+        },
+        {
+          "text": "and",
+          "startMs": 115788,
+          "endMs": 115888
+        },
+        {
+          "text": "book",
+          "startMs": 115913,
+          "endMs": 116113
+        },
+        {
+          "text": "the",
+          "startMs": 116138,
+          "endMs": 116250
+        },
+        {
+          "text": "first",
+          "startMs": 116263,
+          "endMs": 116550
+        },
+        {
+          "text": "two",
+          "startMs": 116575,
+          "endMs": 116713
+        },
+        {
+          "text": "nights.",
+          "startMs": 116738,
+          "endMs": 117163
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "aria",
+      "text": "Perfect. I'll find the campsite at Joshua Tree. They fill up fast, so I'll do it tomorrow morning.",
+      "startMs": 118688,
+      "endMs": 125988,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 118688,
+          "endMs": 119388
+        },
+        {
+          "text": "I'll",
+          "startMs": 120238,
+          "endMs": 120450
+        },
+        {
+          "text": "find",
+          "startMs": 120463,
+          "endMs": 120738
+        },
+        {
+          "text": "the",
+          "startMs": 120750,
+          "endMs": 120825
+        },
+        {
+          "text": "campsite",
+          "startMs": 120838,
+          "endMs": 121413
+        },
+        {
+          "text": "at",
+          "startMs": 121425,
+          "endMs": 121538
+        },
+        {
+          "text": "Joshua",
+          "startMs": 121550,
+          "endMs": 121975
+        },
+        {
+          "text": "Tree.",
+          "startMs": 121988,
+          "endMs": 122425
+        },
+        {
+          "text": "They",
+          "startMs": 123300,
+          "endMs": 123513
+        },
+        {
+          "text": "fill",
+          "startMs": 123525,
+          "endMs": 123750
+        },
+        {
+          "text": "up",
+          "startMs": 123763,
+          "endMs": 123888
+        },
+        {
+          "text": "fast,",
+          "startMs": 123900,
+          "endMs": 124388
+        },
+        {
+          "text": "so",
+          "startMs": 124588,
+          "endMs": 124738
+        },
+        {
+          "text": "I'll",
+          "startMs": 124750,
+          "endMs": 124863
+        },
+        {
+          "text": "do",
+          "startMs": 124875,
+          "endMs": 125025
+        },
+        {
+          "text": "it",
+          "startMs": 125038,
+          "endMs": 125150
+        },
+        {
+          "text": "tomorrow",
+          "startMs": 125163,
+          "endMs": 125513
+        },
+        {
+          "text": "morning.",
+          "startMs": 125525,
+          "endMs": 125988
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "davis",
+      "text": "And I'll make a packing list. Last time, nobody brought a phone charger for the car.",
+      "startMs": 127500,
+      "endMs": 132550,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 127500,
+          "endMs": 127663
+        },
+        {
+          "text": "I'll",
+          "startMs": 127675,
+          "endMs": 127800
+        },
+        {
+          "text": "make",
+          "startMs": 127813,
+          "endMs": 127963
+        },
+        {
+          "text": "a",
+          "startMs": 127975,
+          "endMs": 128050
+        },
+        {
+          "text": "packing",
+          "startMs": 128063,
+          "endMs": 128438
+        },
+        {
+          "text": "list.",
+          "startMs": 128450,
+          "endMs": 128825
+        },
+        {
+          "text": "Last",
+          "startMs": 129688,
+          "endMs": 130025
+        },
+        {
+          "text": "time,",
+          "startMs": 130038,
+          "endMs": 130425
+        },
+        {
+          "text": "nobody",
+          "startMs": 130613,
+          "endMs": 130975
+        },
+        {
+          "text": "brought",
+          "startMs": 130988,
+          "endMs": 131200
+        },
+        {
+          "text": "a",
+          "startMs": 131213,
+          "endMs": 131250
+        },
+        {
+          "text": "phone",
+          "startMs": 131263,
+          "endMs": 131550
+        },
+        {
+          "text": "charger",
+          "startMs": 131563,
+          "endMs": 131888
+        },
+        {
+          "text": "for",
+          "startMs": 131900,
+          "endMs": 132025
+        },
+        {
+          "text": "the",
+          "startMs": 132038,
+          "endMs": 132125
+        },
+        {
+          "text": "car.",
+          "startMs": 132138,
+          "endMs": 132550
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Share what you want and listen to others",
+    "Use facts (time, distance, money) to decide",
+    "Divide tasks fairly"
+  ],
+  "preListening": [
+    "Would you rather see many places quickly or a few places slowly?",
+    "What do friends usually argue about on trips?"
+  ],
+  "opinions": [
+    "Road trips are the best way to see a country.",
+    "It's better to see fewer places and relax.",
+    "Friends should share all costs equally on a trip."
+  ],
+  "vocabulary": [
+    {
+      "term": "road trip",
+      "meaning": "A long trip by car.",
+      "example": "this road trip"
+    },
+    {
+      "term": "coast",
+      "meaning": "The land next to the ocean.",
+      "example": "drive the coast in California"
+    },
+    {
+      "term": "technically",
+      "meaning": "According to the facts, but maybe not practically.",
+      "example": "Technically, yes."
+    },
+    {
+      "term": "split",
+      "meaning": "Divide between people.",
+      "example": "Split three ways"
+    },
+    {
+      "term": "loop",
+      "meaning": "A route that ends where it started.",
+      "example": "It's a loop."
+    },
+    {
+      "term": "tight budget",
+      "meaning": "Not much money to spend.",
+      "example": "I'm on a tight budget this month."
+    },
+    {
+      "term": "rotate",
+      "meaning": "Take turns in order.",
+      "example": "we rotate who drives"
+    },
+    {
+      "term": "cranky",
+      "meaning": "Grumpy and easily annoyed.",
+      "example": "someone gets cranky"
+    },
+    {
+      "term": "campsite",
+      "meaning": "A place where you can put up a tent.",
+      "example": "the campsite at Joshua Tree"
+    },
+    {
+      "term": "on my list",
+      "meaning": "Something I want to do.",
+      "example": "it's on my list",
+      "kind": "idiom"
+    },
+    {
+      "term": "add up",
+      "meaning": "Become a big amount over time.",
+      "example": "That adds up fast.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where does Aria really want to go?",
+      "choices": [
+        "Las Vegas",
+        "The Grand Canyon",
+        "San Francisco",
+        "Seattle"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why don't they try to do the coast too?",
+      "choices": [
+        "It's closed",
+        "Too much driving to enjoy anything",
+        "It's too expensive",
+        "Nobody wants to"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What's their budget per person?",
+      "choices": [
+        "Under three hundred",
+        "Under six hundred, including gas",
+        "A thousand",
+        "No limit"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What's the daily driving limit?",
+      "choices": [
+        "Three hours",
+        "Five hours",
+        "Eight hours",
+        "No limit"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q5",
+      "question": "Friends want to do too much on a trip. How can you suggest a calmer plan?",
+      "choices": [
+        "What if we pick one and do it properly? I'd rather see fewer places and actually relax.",
+        "No, that's stupid.",
+        "Fine, let's drive all day."
+      ],
+      "answer": 0,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Facts end debates",
+      "body": "Turning wishes into numbers (fifteen hundred miles, twenty-five hours) helps a group decide without anyone feeling ignored.",
+      "lineId": "l4"
+    },
+    {
+      "title": "\"I'm with…\"",
+      "body": "\"I'm with Davis\" is a casual way to agree with one person in a group discussion. \"I'm with you on that\" works too.",
+      "lineId": "l7"
+    }
+  ],
+  "postListening": [
+    "Plan a three-day trip out loud: where, how far, how much.",
+    "Agree with someone in a group using \"I'm with…\""
+  ],
+  "retell": {
+    "prompt": "Tell another friend the road trip plan.",
+    "keyPoints": [
+      "skipped the coast; too much driving",
+      "Grand Canyon, Sedona, Joshua Tree, Palm Springs loop",
+      "under six hundred each",
+      "five hours of driving max a day"
+    ]
+  },
+  "investigation": [
+    "Use a map app to plan a road trip between three places you'd like to visit. How long is it?",
+    "Make a road trip packing list in English."
+  ],
+  "related": [
+    "missed-connection",
+    "customs-immigration"
+  ],
+  "durationMs": 133363
+}

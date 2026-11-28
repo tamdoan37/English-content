@@ -1,0 +1,2144 @@
+{
+  "id": "billing-dispute",
+  "title": "Disputing a Charge",
+  "level": "advanced",
+  "topicId": "grocery-retail",
+  "summary": "A double charge on a card: staying firm and polite, all the way to a supervisor.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A phone call to a credit card company's support line."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Cardholder"
+    },
+    {
+      "id": "agent",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Support Agent"
+    },
+    {
+      "id": "supervisor",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Supervisor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Thank you for calling. This is Guy. Can I start with the last four digits of your card?",
+      "startMs": 50,
+      "endMs": 6175,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 50,
+          "endMs": 363
+        },
+        {
+          "text": "you",
+          "startMs": 375,
+          "endMs": 488
+        },
+        {
+          "text": "for",
+          "startMs": 513,
+          "endMs": 688
+        },
+        {
+          "text": "calling.",
+          "startMs": 713,
+          "endMs": 1188
+        },
+        {
+          "text": "This",
+          "startMs": 2050,
+          "endMs": 2325
+        },
+        {
+          "text": "is",
+          "startMs": 2338,
+          "endMs": 2475
+        },
+        {
+          "text": "Guy.",
+          "startMs": 2500,
+          "endMs": 2875
+        },
+        {
+          "text": "Can",
+          "startMs": 3750,
+          "endMs": 3925
+        },
+        {
+          "text": "I",
+          "startMs": 3950,
+          "endMs": 4013
+        },
+        {
+          "text": "start",
+          "startMs": 4025,
+          "endMs": 4350
+        },
+        {
+          "text": "with",
+          "startMs": 4375,
+          "endMs": 4513
+        },
+        {
+          "text": "the",
+          "startMs": 4538,
+          "endMs": 4638
+        },
+        {
+          "text": "last",
+          "startMs": 4663,
+          "endMs": 4950
+        },
+        {
+          "text": "four",
+          "startMs": 4975,
+          "endMs": 5163
+        },
+        {
+          "text": "digits",
+          "startMs": 5175,
+          "endMs": 5538
+        },
+        {
+          "text": "of",
+          "startMs": 5550,
+          "endMs": 5625
+        },
+        {
+          "text": "your",
+          "startMs": 5650,
+          "endMs": 5788
+        },
+        {
+          "text": "card?",
+          "startMs": 5813,
+          "endMs": 6175
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Sure, it's four, four, one, eight. I'm calling because I was charged twice for the same purchase, and I'd like it reversed.",
+      "key": true,
+      "startMs": 7700,
+      "endMs": 15888,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 7700,
+          "endMs": 8225
+        },
+        {
+          "text": "it's",
+          "startMs": 8338,
+          "endMs": 8525
+        },
+        {
+          "text": "four,",
+          "startMs": 8538,
+          "endMs": 8938
+        },
+        {
+          "text": "four,",
+          "startMs": 9100,
+          "endMs": 9488
+        },
+        {
+          "text": "one,",
+          "startMs": 9675,
+          "endMs": 10013
+        },
+        {
+          "text": "eight.",
+          "startMs": 10225,
+          "endMs": 10600
+        },
+        {
+          "text": "I'm",
+          "startMs": 11475,
+          "endMs": 11688
+        },
+        {
+          "text": "calling",
+          "startMs": 11700,
+          "endMs": 12075
+        },
+        {
+          "text": "because",
+          "startMs": 12088,
+          "endMs": 12375
+        },
+        {
+          "text": "I",
+          "startMs": 12388,
+          "endMs": 12438
+        },
+        {
+          "text": "was",
+          "startMs": 12450,
+          "endMs": 12625
+        },
+        {
+          "text": "charged",
+          "startMs": 12638,
+          "endMs": 13100
+        },
+        {
+          "text": "twice",
+          "startMs": 13113,
+          "endMs": 13488
+        },
+        {
+          "text": "for",
+          "startMs": 13500,
+          "endMs": 13588
+        },
+        {
+          "text": "the",
+          "startMs": 13600,
+          "endMs": 13688
+        },
+        {
+          "text": "same",
+          "startMs": 13700,
+          "endMs": 13963
+        },
+        {
+          "text": "purchase,",
+          "startMs": 13975,
+          "endMs": 14488
+        },
+        {
+          "text": "and",
+          "startMs": 14675,
+          "endMs": 14825
+        },
+        {
+          "text": "I'd",
+          "startMs": 14838,
+          "endMs": 14963
+        },
+        {
+          "text": "like",
+          "startMs": 14975,
+          "endMs": 15175
+        },
+        {
+          "text": "it",
+          "startMs": 15188,
+          "endMs": 15263
+        },
+        {
+          "text": "reversed.",
+          "startMs": 15275,
+          "endMs": 15888
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "I'm sorry to hear that. I see two charges of three hundred and twelve dollars from an electronics store on the ninth. One is still pending, so it may drop off on its own within a few days.",
+      "startMs": 17400,
+      "endMs": 28563,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 17400,
+          "endMs": 17600
+        },
+        {
+          "text": "sorry",
+          "startMs": 17625,
+          "endMs": 17950
+        },
+        {
+          "text": "to",
+          "startMs": 17975,
+          "endMs": 18038
+        },
+        {
+          "text": "hear",
+          "startMs": 18050,
+          "endMs": 18275
+        },
+        {
+          "text": "that.",
+          "startMs": 18300,
+          "endMs": 18625
+        },
+        {
+          "text": "I",
+          "startMs": 19488,
+          "endMs": 19650
+        },
+        {
+          "text": "see",
+          "startMs": 19663,
+          "endMs": 19825
+        },
+        {
+          "text": "two",
+          "startMs": 19850,
+          "endMs": 20050
+        },
+        {
+          "text": "charges",
+          "startMs": 20075,
+          "endMs": 20488
+        },
+        {
+          "text": "of",
+          "startMs": 20513,
+          "endMs": 20600
+        },
+        {
+          "text": "three",
+          "startMs": 20625,
+          "endMs": 20838
+        },
+        {
+          "text": "hundred",
+          "startMs": 20863,
+          "endMs": 21175
+        },
+        {
+          "text": "and",
+          "startMs": 21200,
+          "endMs": 21288
+        },
+        {
+          "text": "twelve",
+          "startMs": 21300,
+          "endMs": 21588
+        },
+        {
+          "text": "dollars",
+          "startMs": 21613,
+          "endMs": 22038
+        },
+        {
+          "text": "from",
+          "startMs": 22063,
+          "endMs": 22225
+        },
+        {
+          "text": "an",
+          "startMs": 22250,
+          "endMs": 22325
+        },
+        {
+          "text": "electronics",
+          "startMs": 22350,
+          "endMs": 22963
+        },
+        {
+          "text": "store",
+          "startMs": 22988,
+          "endMs": 23263
+        },
+        {
+          "text": "on",
+          "startMs": 23288,
+          "endMs": 23363
+        },
+        {
+          "text": "the",
+          "startMs": 23375,
+          "endMs": 23450
+        },
+        {
+          "text": "ninth.",
+          "startMs": 23463,
+          "endMs": 23850
+        },
+        {
+          "text": "One",
+          "startMs": 24738,
+          "endMs": 25000
+        },
+        {
+          "text": "is",
+          "startMs": 25025,
+          "endMs": 25138
+        },
+        {
+          "text": "still",
+          "startMs": 25163,
+          "endMs": 25413
+        },
+        {
+          "text": "pending,",
+          "startMs": 25438,
+          "endMs": 25838
+        },
+        {
+          "text": "so",
+          "startMs": 26075,
+          "endMs": 26213
+        },
+        {
+          "text": "it",
+          "startMs": 26238,
+          "endMs": 26325
+        },
+        {
+          "text": "may",
+          "startMs": 26350,
+          "endMs": 26500
+        },
+        {
+          "text": "drop",
+          "startMs": 26513,
+          "endMs": 26800
+        },
+        {
+          "text": "off",
+          "startMs": 26813,
+          "endMs": 27013
+        },
+        {
+          "text": "on",
+          "startMs": 27038,
+          "endMs": 27150
+        },
+        {
+          "text": "its",
+          "startMs": 27175,
+          "endMs": 27325
+        },
+        {
+          "text": "own",
+          "startMs": 27350,
+          "endMs": 27550
+        },
+        {
+          "text": "within",
+          "startMs": 27563,
+          "endMs": 27838
+        },
+        {
+          "text": "a",
+          "startMs": 27863,
+          "endMs": 27913
+        },
+        {
+          "text": "few",
+          "startMs": 27925,
+          "endMs": 28113
+        },
+        {
+          "text": "days.",
+          "startMs": 28125,
+          "endMs": 28563
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "I understand that's usually the case, but they both posted on Monday. Neither one is pending on my end. I'm looking at the statement right now.",
+      "startMs": 30088,
+      "endMs": 39400,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 30088,
+          "endMs": 30275
+        },
+        {
+          "text": "understand",
+          "startMs": 30288,
+          "endMs": 30925
+        },
+        {
+          "text": "that's",
+          "startMs": 30938,
+          "endMs": 31125
+        },
+        {
+          "text": "usually",
+          "startMs": 31138,
+          "endMs": 31538
+        },
+        {
+          "text": "the",
+          "startMs": 31550,
+          "endMs": 31650
+        },
+        {
+          "text": "case,",
+          "startMs": 31663,
+          "endMs": 32100
+        },
+        {
+          "text": "but",
+          "startMs": 32263,
+          "endMs": 32388
+        },
+        {
+          "text": "they",
+          "startMs": 32400,
+          "endMs": 32525
+        },
+        {
+          "text": "both",
+          "startMs": 32538,
+          "endMs": 32825
+        },
+        {
+          "text": "posted",
+          "startMs": 32838,
+          "endMs": 33263
+        },
+        {
+          "text": "on",
+          "startMs": 33275,
+          "endMs": 33400
+        },
+        {
+          "text": "Monday.",
+          "startMs": 33413,
+          "endMs": 33950
+        },
+        {
+          "text": "Neither",
+          "startMs": 34825,
+          "endMs": 35275
+        },
+        {
+          "text": "one",
+          "startMs": 35288,
+          "endMs": 35488
+        },
+        {
+          "text": "is",
+          "startMs": 35500,
+          "endMs": 35613
+        },
+        {
+          "text": "pending",
+          "startMs": 35625,
+          "endMs": 36013
+        },
+        {
+          "text": "on",
+          "startMs": 36025,
+          "endMs": 36150
+        },
+        {
+          "text": "my",
+          "startMs": 36163,
+          "endMs": 36363
+        },
+        {
+          "text": "end.",
+          "startMs": 36375,
+          "endMs": 36838
+        },
+        {
+          "text": "I'm",
+          "startMs": 37713,
+          "endMs": 37900
+        },
+        {
+          "text": "looking",
+          "startMs": 37913,
+          "endMs": 38188
+        },
+        {
+          "text": "at",
+          "startMs": 38200,
+          "endMs": 38275
+        },
+        {
+          "text": "the",
+          "startMs": 38288,
+          "endMs": 38375
+        },
+        {
+          "text": "statement",
+          "startMs": 38388,
+          "endMs": 38813
+        },
+        {
+          "text": "right",
+          "startMs": 38825,
+          "endMs": 39025
+        },
+        {
+          "text": "now.",
+          "startMs": 39038,
+          "endMs": 39400
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Let me take another look. You're right, they've both posted. In that case, our policy is that you contact the merchant first and ask them for a refund.",
+      "startMs": 40913,
+      "endMs": 50488,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 40913,
+          "endMs": 41125
+        },
+        {
+          "text": "me",
+          "startMs": 41138,
+          "endMs": 41263
+        },
+        {
+          "text": "take",
+          "startMs": 41288,
+          "endMs": 41538
+        },
+        {
+          "text": "another",
+          "startMs": 41550,
+          "endMs": 41925
+        },
+        {
+          "text": "look.",
+          "startMs": 41950,
+          "endMs": 42300
+        },
+        {
+          "text": "You're",
+          "startMs": 43163,
+          "endMs": 43400
+        },
+        {
+          "text": "right,",
+          "startMs": 43425,
+          "endMs": 43700
+        },
+        {
+          "text": "they've",
+          "startMs": 43913,
+          "endMs": 44100
+        },
+        {
+          "text": "both",
+          "startMs": 44125,
+          "endMs": 44400
+        },
+        {
+          "text": "posted.",
+          "startMs": 44425,
+          "endMs": 44938
+        },
+        {
+          "text": "In",
+          "startMs": 45813,
+          "endMs": 46000
+        },
+        {
+          "text": "that",
+          "startMs": 46025,
+          "endMs": 46200
+        },
+        {
+          "text": "case,",
+          "startMs": 46225,
+          "endMs": 46500
+        },
+        {
+          "text": "our",
+          "startMs": 46713,
+          "endMs": 46838
+        },
+        {
+          "text": "policy",
+          "startMs": 46850,
+          "endMs": 47313
+        },
+        {
+          "text": "is",
+          "startMs": 47338,
+          "endMs": 47450
+        },
+        {
+          "text": "that",
+          "startMs": 47475,
+          "endMs": 47613
+        },
+        {
+          "text": "you",
+          "startMs": 47638,
+          "endMs": 47763
+        },
+        {
+          "text": "contact",
+          "startMs": 47788,
+          "endMs": 48263
+        },
+        {
+          "text": "the",
+          "startMs": 48275,
+          "endMs": 48350
+        },
+        {
+          "text": "merchant",
+          "startMs": 48375,
+          "endMs": 48750
+        },
+        {
+          "text": "first",
+          "startMs": 48775,
+          "endMs": 49150
+        },
+        {
+          "text": "and",
+          "startMs": 49175,
+          "endMs": 49263
+        },
+        {
+          "text": "ask",
+          "startMs": 49288,
+          "endMs": 49488
+        },
+        {
+          "text": "them",
+          "startMs": 49513,
+          "endMs": 49663
+        },
+        {
+          "text": "for",
+          "startMs": 49688,
+          "endMs": 49850
+        },
+        {
+          "text": "a",
+          "startMs": 49863,
+          "endMs": 49925
+        },
+        {
+          "text": "refund.",
+          "startMs": 49950,
+          "endMs": 50488
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "I already did that. I called the store twice and sent an email with my receipt. They told me to talk to my card company. That's why I'm calling you.",
+      "key": true,
+      "startMs": 52025,
+      "endMs": 62588,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 52025,
+          "endMs": 52213
+        },
+        {
+          "text": "already",
+          "startMs": 52225,
+          "endMs": 52638
+        },
+        {
+          "text": "did",
+          "startMs": 52650,
+          "endMs": 52875
+        },
+        {
+          "text": "that.",
+          "startMs": 52888,
+          "endMs": 53313
+        },
+        {
+          "text": "I",
+          "startMs": 54175,
+          "endMs": 54338
+        },
+        {
+          "text": "called",
+          "startMs": 54350,
+          "endMs": 54625
+        },
+        {
+          "text": "the",
+          "startMs": 54638,
+          "endMs": 54713
+        },
+        {
+          "text": "store",
+          "startMs": 54725,
+          "endMs": 55013
+        },
+        {
+          "text": "twice",
+          "startMs": 55025,
+          "endMs": 55463
+        },
+        {
+          "text": "and",
+          "startMs": 55475,
+          "endMs": 55700
+        },
+        {
+          "text": "sent",
+          "startMs": 55713,
+          "endMs": 55938
+        },
+        {
+          "text": "an",
+          "startMs": 55950,
+          "endMs": 56050
+        },
+        {
+          "text": "email",
+          "startMs": 56063,
+          "endMs": 56475
+        },
+        {
+          "text": "with",
+          "startMs": 56488,
+          "endMs": 56625
+        },
+        {
+          "text": "my",
+          "startMs": 56638,
+          "endMs": 56800
+        },
+        {
+          "text": "receipt.",
+          "startMs": 56813,
+          "endMs": 57388
+        },
+        {
+          "text": "They",
+          "startMs": 58250,
+          "endMs": 58450
+        },
+        {
+          "text": "told",
+          "startMs": 58463,
+          "endMs": 58725
+        },
+        {
+          "text": "me",
+          "startMs": 58738,
+          "endMs": 58850
+        },
+        {
+          "text": "to",
+          "startMs": 58863,
+          "endMs": 58938
+        },
+        {
+          "text": "talk",
+          "startMs": 58950,
+          "endMs": 59250
+        },
+        {
+          "text": "to",
+          "startMs": 59263,
+          "endMs": 59350
+        },
+        {
+          "text": "my",
+          "startMs": 59363,
+          "endMs": 59513
+        },
+        {
+          "text": "card",
+          "startMs": 59525,
+          "endMs": 59813
+        },
+        {
+          "text": "company.",
+          "startMs": 59825,
+          "endMs": 60363
+        },
+        {
+          "text": "That's",
+          "startMs": 61238,
+          "endMs": 61563
+        },
+        {
+          "text": "why",
+          "startMs": 61575,
+          "endMs": 61763
+        },
+        {
+          "text": "I'm",
+          "startMs": 61775,
+          "endMs": 61913
+        },
+        {
+          "text": "calling",
+          "startMs": 61925,
+          "endMs": 62275
+        },
+        {
+          "text": "you.",
+          "startMs": 62288,
+          "endMs": 62588
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "I see. Unfortunately, at my level, all I can do is open a ticket, and that could take a couple of billing cycles.",
+      "startMs": 64113,
+      "endMs": 71300,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 64113,
+          "endMs": 64325
+        },
+        {
+          "text": "see.",
+          "startMs": 64350,
+          "endMs": 64863
+        },
+        {
+          "text": "Unfortunately,",
+          "startMs": 65738,
+          "endMs": 66538
+        },
+        {
+          "text": "at",
+          "startMs": 66713,
+          "endMs": 66825
+        },
+        {
+          "text": "my",
+          "startMs": 66850,
+          "endMs": 66975
+        },
+        {
+          "text": "level,",
+          "startMs": 67000,
+          "endMs": 67313
+        },
+        {
+          "text": "all",
+          "startMs": 67538,
+          "endMs": 67663
+        },
+        {
+          "text": "I",
+          "startMs": 67688,
+          "endMs": 67763
+        },
+        {
+          "text": "can",
+          "startMs": 67788,
+          "endMs": 67925
+        },
+        {
+          "text": "do",
+          "startMs": 67950,
+          "endMs": 68100
+        },
+        {
+          "text": "is",
+          "startMs": 68113,
+          "endMs": 68238
+        },
+        {
+          "text": "open",
+          "startMs": 68263,
+          "endMs": 68513
+        },
+        {
+          "text": "a",
+          "startMs": 68538,
+          "endMs": 68588
+        },
+        {
+          "text": "ticket,",
+          "startMs": 68613,
+          "endMs": 68963
+        },
+        {
+          "text": "and",
+          "startMs": 69250,
+          "endMs": 69325
+        },
+        {
+          "text": "that",
+          "startMs": 69338,
+          "endMs": 69500
+        },
+        {
+          "text": "could",
+          "startMs": 69525,
+          "endMs": 69675
+        },
+        {
+          "text": "take",
+          "startMs": 69688,
+          "endMs": 69863
+        },
+        {
+          "text": "a",
+          "startMs": 69875,
+          "endMs": 69938
+        },
+        {
+          "text": "couple",
+          "startMs": 69963,
+          "endMs": 70263
+        },
+        {
+          "text": "of",
+          "startMs": 70288,
+          "endMs": 70400
+        },
+        {
+          "text": "billing",
+          "startMs": 70425,
+          "endMs": 70738
+        },
+        {
+          "text": "cycles.",
+          "startMs": 70763,
+          "endMs": 71300
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "I appreciate you explaining that, but I'm not comfortable waiting two months for a charge that's clearly a mistake. Would it be possible to speak with a supervisor?",
+      "key": true,
+      "startMs": 72838,
+      "endMs": 81938,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 72838,
+          "endMs": 73000
+        },
+        {
+          "text": "appreciate",
+          "startMs": 73013,
+          "endMs": 73588
+        },
+        {
+          "text": "you",
+          "startMs": 73600,
+          "endMs": 73700
+        },
+        {
+          "text": "explaining",
+          "startMs": 73713,
+          "endMs": 74275
+        },
+        {
+          "text": "that,",
+          "startMs": 74288,
+          "endMs": 74563
+        },
+        {
+          "text": "but",
+          "startMs": 74863,
+          "endMs": 75013
+        },
+        {
+          "text": "I'm",
+          "startMs": 75025,
+          "endMs": 75138
+        },
+        {
+          "text": "not",
+          "startMs": 75150,
+          "endMs": 75375
+        },
+        {
+          "text": "comfortable",
+          "startMs": 75388,
+          "endMs": 75913
+        },
+        {
+          "text": "waiting",
+          "startMs": 75925,
+          "endMs": 76238
+        },
+        {
+          "text": "two",
+          "startMs": 76250,
+          "endMs": 76425
+        },
+        {
+          "text": "months",
+          "startMs": 76438,
+          "endMs": 76763
+        },
+        {
+          "text": "for",
+          "startMs": 76775,
+          "endMs": 76925
+        },
+        {
+          "text": "a",
+          "startMs": 76938,
+          "endMs": 76988
+        },
+        {
+          "text": "charge",
+          "startMs": 77000,
+          "endMs": 77438
+        },
+        {
+          "text": "that's",
+          "startMs": 77450,
+          "endMs": 77650
+        },
+        {
+          "text": "clearly",
+          "startMs": 77663,
+          "endMs": 78038
+        },
+        {
+          "text": "a",
+          "startMs": 78050,
+          "endMs": 78088
+        },
+        {
+          "text": "mistake.",
+          "startMs": 78100,
+          "endMs": 78713
+        },
+        {
+          "text": "Would",
+          "startMs": 79575,
+          "endMs": 79775
+        },
+        {
+          "text": "it",
+          "startMs": 79788,
+          "endMs": 79875
+        },
+        {
+          "text": "be",
+          "startMs": 79888,
+          "endMs": 80000
+        },
+        {
+          "text": "possible",
+          "startMs": 80013,
+          "endMs": 80500
+        },
+        {
+          "text": "to",
+          "startMs": 80513,
+          "endMs": 80600
+        },
+        {
+          "text": "speak",
+          "startMs": 80613,
+          "endMs": 80925
+        },
+        {
+          "text": "with",
+          "startMs": 80938,
+          "endMs": 81063
+        },
+        {
+          "text": "a",
+          "startMs": 81075,
+          "endMs": 81138
+        },
+        {
+          "text": "supervisor?",
+          "startMs": 81150,
+          "endMs": 81938
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Of course. Please hold for just a moment.",
+      "direction": "friendly",
+      "startMs": 83450,
+      "endMs": 86700,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 83450,
+          "endMs": 83638
+        },
+        {
+          "text": "course.",
+          "startMs": 83650,
+          "endMs": 84350
+        },
+        {
+          "text": "Please",
+          "startMs": 85238,
+          "endMs": 85538
+        },
+        {
+          "text": "hold",
+          "startMs": 85550,
+          "endMs": 85800
+        },
+        {
+          "text": "for",
+          "startMs": 85813,
+          "endMs": 85913
+        },
+        {
+          "text": "just",
+          "startMs": 85925,
+          "endMs": 86163
+        },
+        {
+          "text": "a",
+          "startMs": 86175,
+          "endMs": 86200
+        },
+        {
+          "text": "moment.",
+          "startMs": 86213,
+          "endMs": 86700
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "supervisor",
+      "text": "Hi, this is Jenny, one of the supervisors. I've read the notes. I understand you were charged twice and the merchant hasn't helped.",
+      "startMs": 88238,
+      "endMs": 97125,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 88238,
+          "endMs": 88625
+        },
+        {
+          "text": "this",
+          "startMs": 88850,
+          "endMs": 89050
+        },
+        {
+          "text": "is",
+          "startMs": 89063,
+          "endMs": 89188
+        },
+        {
+          "text": "Jenny,",
+          "startMs": 89200,
+          "endMs": 89575
+        },
+        {
+          "text": "one",
+          "startMs": 89800,
+          "endMs": 89925
+        },
+        {
+          "text": "of",
+          "startMs": 89938,
+          "endMs": 90000
+        },
+        {
+          "text": "the",
+          "startMs": 90013,
+          "endMs": 90100
+        },
+        {
+          "text": "supervisors.",
+          "startMs": 90113,
+          "endMs": 91088
+        },
+        {
+          "text": "I've",
+          "startMs": 91950,
+          "endMs": 92138
+        },
+        {
+          "text": "read",
+          "startMs": 92150,
+          "endMs": 92325
+        },
+        {
+          "text": "the",
+          "startMs": 92338,
+          "endMs": 92413
+        },
+        {
+          "text": "notes.",
+          "startMs": 92425,
+          "endMs": 92950
+        },
+        {
+          "text": "I",
+          "startMs": 93813,
+          "endMs": 94000
+        },
+        {
+          "text": "understand",
+          "startMs": 94013,
+          "endMs": 94513
+        },
+        {
+          "text": "you",
+          "startMs": 94525,
+          "endMs": 94613
+        },
+        {
+          "text": "were",
+          "startMs": 94625,
+          "endMs": 94750
+        },
+        {
+          "text": "charged",
+          "startMs": 94763,
+          "endMs": 95188
+        },
+        {
+          "text": "twice",
+          "startMs": 95200,
+          "endMs": 95650
+        },
+        {
+          "text": "and",
+          "startMs": 95663,
+          "endMs": 95850
+        },
+        {
+          "text": "the",
+          "startMs": 95863,
+          "endMs": 95938
+        },
+        {
+          "text": "merchant",
+          "startMs": 95950,
+          "endMs": 96300
+        },
+        {
+          "text": "hasn't",
+          "startMs": 96313,
+          "endMs": 96663
+        },
+        {
+          "text": "helped.",
+          "startMs": 96675,
+          "endMs": 97125
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "customer",
+      "text": "That's right. I've been a customer for eight years, I've never disputed a charge before, and I have the receipt showing a single purchase.",
+      "startMs": 98638,
+      "endMs": 106825,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 98638,
+          "endMs": 99000
+        },
+        {
+          "text": "right.",
+          "startMs": 99013,
+          "endMs": 99500
+        },
+        {
+          "text": "I've",
+          "startMs": 100363,
+          "endMs": 100563
+        },
+        {
+          "text": "been",
+          "startMs": 100575,
+          "endMs": 100700
+        },
+        {
+          "text": "a",
+          "startMs": 100713,
+          "endMs": 100775
+        },
+        {
+          "text": "customer",
+          "startMs": 100788,
+          "endMs": 101288
+        },
+        {
+          "text": "for",
+          "startMs": 101300,
+          "endMs": 101513
+        },
+        {
+          "text": "eight",
+          "startMs": 101525,
+          "endMs": 101700
+        },
+        {
+          "text": "years,",
+          "startMs": 101713,
+          "endMs": 102100
+        },
+        {
+          "text": "I've",
+          "startMs": 102300,
+          "endMs": 102438
+        },
+        {
+          "text": "never",
+          "startMs": 102450,
+          "endMs": 102738
+        },
+        {
+          "text": "disputed",
+          "startMs": 102750,
+          "endMs": 103225
+        },
+        {
+          "text": "a",
+          "startMs": 103238,
+          "endMs": 103288
+        },
+        {
+          "text": "charge",
+          "startMs": 103300,
+          "endMs": 103688
+        },
+        {
+          "text": "before,",
+          "startMs": 103700,
+          "endMs": 104200
+        },
+        {
+          "text": "and",
+          "startMs": 104438,
+          "endMs": 104538
+        },
+        {
+          "text": "I",
+          "startMs": 104550,
+          "endMs": 104613
+        },
+        {
+          "text": "have",
+          "startMs": 104625,
+          "endMs": 104863
+        },
+        {
+          "text": "the",
+          "startMs": 104875,
+          "endMs": 104963
+        },
+        {
+          "text": "receipt",
+          "startMs": 104975,
+          "endMs": 105388
+        },
+        {
+          "text": "showing",
+          "startMs": 105400,
+          "endMs": 105763
+        },
+        {
+          "text": "a",
+          "startMs": 105775,
+          "endMs": 105838
+        },
+        {
+          "text": "single",
+          "startMs": 105850,
+          "endMs": 106175
+        },
+        {
+          "text": "purchase.",
+          "startMs": 106188,
+          "endMs": 106825
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "supervisor",
+      "text": "That history helps. Here's what I can do: I'll file a formal dispute and give you a temporary credit for the duplicate charge today, so you're not paying interest on it while we investigate.",
+      "key": true,
+      "startMs": 108350,
+      "endMs": 118738,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 108350,
+          "endMs": 108588
+        },
+        {
+          "text": "history",
+          "startMs": 108600,
+          "endMs": 108975
+        },
+        {
+          "text": "helps.",
+          "startMs": 108988,
+          "endMs": 109525
+        },
+        {
+          "text": "Here's",
+          "startMs": 110388,
+          "endMs": 110688
+        },
+        {
+          "text": "what",
+          "startMs": 110700,
+          "endMs": 110825
+        },
+        {
+          "text": "I",
+          "startMs": 110838,
+          "endMs": 110925
+        },
+        {
+          "text": "can",
+          "startMs": 110938,
+          "endMs": 111113
+        },
+        {
+          "text": "do:",
+          "startMs": 111125,
+          "endMs": 111475
+        },
+        {
+          "text": "I'll",
+          "startMs": 111713,
+          "endMs": 111863
+        },
+        {
+          "text": "file",
+          "startMs": 111875,
+          "endMs": 112113
+        },
+        {
+          "text": "a",
+          "startMs": 112125,
+          "endMs": 112175
+        },
+        {
+          "text": "formal",
+          "startMs": 112188,
+          "endMs": 112500
+        },
+        {
+          "text": "dispute",
+          "startMs": 112513,
+          "endMs": 113038
+        },
+        {
+          "text": "and",
+          "startMs": 113050,
+          "endMs": 113175
+        },
+        {
+          "text": "give",
+          "startMs": 113188,
+          "endMs": 113338
+        },
+        {
+          "text": "you",
+          "startMs": 113350,
+          "endMs": 113475
+        },
+        {
+          "text": "a",
+          "startMs": 113488,
+          "endMs": 113550
+        },
+        {
+          "text": "temporary",
+          "startMs": 113563,
+          "endMs": 114063
+        },
+        {
+          "text": "credit",
+          "startMs": 114075,
+          "endMs": 114450
+        },
+        {
+          "text": "for",
+          "startMs": 114463,
+          "endMs": 114588
+        },
+        {
+          "text": "the",
+          "startMs": 114600,
+          "endMs": 114688
+        },
+        {
+          "text": "duplicate",
+          "startMs": 114700,
+          "endMs": 115150
+        },
+        {
+          "text": "charge",
+          "startMs": 115163,
+          "endMs": 115500
+        },
+        {
+          "text": "today,",
+          "startMs": 115513,
+          "endMs": 115900
+        },
+        {
+          "text": "so",
+          "startMs": 116150,
+          "endMs": 116275
+        },
+        {
+          "text": "you're",
+          "startMs": 116288,
+          "endMs": 116425
+        },
+        {
+          "text": "not",
+          "startMs": 116438,
+          "endMs": 116625
+        },
+        {
+          "text": "paying",
+          "startMs": 116638,
+          "endMs": 116913
+        },
+        {
+          "text": "interest",
+          "startMs": 116925,
+          "endMs": 117313
+        },
+        {
+          "text": "on",
+          "startMs": 117325,
+          "endMs": 117450
+        },
+        {
+          "text": "it",
+          "startMs": 117463,
+          "endMs": 117588
+        },
+        {
+          "text": "while",
+          "startMs": 117600,
+          "endMs": 117738
+        },
+        {
+          "text": "we",
+          "startMs": 117750,
+          "endMs": 117863
+        },
+        {
+          "text": "investigate.",
+          "startMs": 117875,
+          "endMs": 118738
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "customer",
+      "text": "That would solve the problem for now. What do you need from me?",
+      "startMs": 120250,
+      "endMs": 124038,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 120250,
+          "endMs": 120500
+        },
+        {
+          "text": "would",
+          "startMs": 120513,
+          "endMs": 120663
+        },
+        {
+          "text": "solve",
+          "startMs": 120675,
+          "endMs": 120963
+        },
+        {
+          "text": "the",
+          "startMs": 120975,
+          "endMs": 121063
+        },
+        {
+          "text": "problem",
+          "startMs": 121075,
+          "endMs": 121488
+        },
+        {
+          "text": "for",
+          "startMs": 121500,
+          "endMs": 121613
+        },
+        {
+          "text": "now.",
+          "startMs": 121625,
+          "endMs": 122013
+        },
+        {
+          "text": "What",
+          "startMs": 122888,
+          "endMs": 123125
+        },
+        {
+          "text": "do",
+          "startMs": 123138,
+          "endMs": 123200
+        },
+        {
+          "text": "you",
+          "startMs": 123213,
+          "endMs": 123313
+        },
+        {
+          "text": "need",
+          "startMs": 123325,
+          "endMs": 123550
+        },
+        {
+          "text": "from",
+          "startMs": 123563,
+          "endMs": 123750
+        },
+        {
+          "text": "me?",
+          "startMs": 123763,
+          "endMs": 124038
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "supervisor",
+      "text": "Just upload the receipt and the store's email to the dispute page. You'll get a decision within thirty days, and you won't owe anything on that amount in the meantime.",
+      "startMs": 125563,
+      "endMs": 134400,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 125563,
+          "endMs": 125863
+        },
+        {
+          "text": "upload",
+          "startMs": 125875,
+          "endMs": 126163
+        },
+        {
+          "text": "the",
+          "startMs": 126175,
+          "endMs": 126250
+        },
+        {
+          "text": "receipt",
+          "startMs": 126263,
+          "endMs": 126750
+        },
+        {
+          "text": "and",
+          "startMs": 126763,
+          "endMs": 126850
+        },
+        {
+          "text": "the",
+          "startMs": 126863,
+          "endMs": 126938
+        },
+        {
+          "text": "store's",
+          "startMs": 126950,
+          "endMs": 127275
+        },
+        {
+          "text": "email",
+          "startMs": 127288,
+          "endMs": 127663
+        },
+        {
+          "text": "to",
+          "startMs": 127675,
+          "endMs": 127763
+        },
+        {
+          "text": "the",
+          "startMs": 127775,
+          "endMs": 127863
+        },
+        {
+          "text": "dispute",
+          "startMs": 127875,
+          "endMs": 128275
+        },
+        {
+          "text": "page.",
+          "startMs": 128288,
+          "endMs": 128838
+        },
+        {
+          "text": "You'll",
+          "startMs": 129700,
+          "endMs": 129900
+        },
+        {
+          "text": "get",
+          "startMs": 129913,
+          "endMs": 130063
+        },
+        {
+          "text": "a",
+          "startMs": 130075,
+          "endMs": 130125
+        },
+        {
+          "text": "decision",
+          "startMs": 130138,
+          "endMs": 130613
+        },
+        {
+          "text": "within",
+          "startMs": 130625,
+          "endMs": 130900
+        },
+        {
+          "text": "thirty",
+          "startMs": 130913,
+          "endMs": 131188
+        },
+        {
+          "text": "days,",
+          "startMs": 131200,
+          "endMs": 131675
+        },
+        {
+          "text": "and",
+          "startMs": 131863,
+          "endMs": 132000
+        },
+        {
+          "text": "you",
+          "startMs": 132013,
+          "endMs": 132100
+        },
+        {
+          "text": "won't",
+          "startMs": 132113,
+          "endMs": 132325
+        },
+        {
+          "text": "owe",
+          "startMs": 132338,
+          "endMs": 132463
+        },
+        {
+          "text": "anything",
+          "startMs": 132475,
+          "endMs": 132925
+        },
+        {
+          "text": "on",
+          "startMs": 132938,
+          "endMs": 133050
+        },
+        {
+          "text": "that",
+          "startMs": 133063,
+          "endMs": 133238
+        },
+        {
+          "text": "amount",
+          "startMs": 133250,
+          "endMs": 133575
+        },
+        {
+          "text": "in",
+          "startMs": 133588,
+          "endMs": 133675
+        },
+        {
+          "text": "the",
+          "startMs": 133688,
+          "endMs": 133750
+        },
+        {
+          "text": "meantime.",
+          "startMs": 133763,
+          "endMs": 134400
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "customer",
+      "text": "Thank you, Jenny. I really appreciate you taking the time to sort this out properly.",
+      "key": true,
+      "startMs": 135913,
+      "endMs": 141300,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 135913,
+          "endMs": 136188
+        },
+        {
+          "text": "you,",
+          "startMs": 136200,
+          "endMs": 136413
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 136600,
+          "endMs": 137100
+        },
+        {
+          "text": "I",
+          "startMs": 137963,
+          "endMs": 138113
+        },
+        {
+          "text": "really",
+          "startMs": 138125,
+          "endMs": 138438
+        },
+        {
+          "text": "appreciate",
+          "startMs": 138450,
+          "endMs": 139013
+        },
+        {
+          "text": "you",
+          "startMs": 139025,
+          "endMs": 139138
+        },
+        {
+          "text": "taking",
+          "startMs": 139150,
+          "endMs": 139475
+        },
+        {
+          "text": "the",
+          "startMs": 139488,
+          "endMs": 139575
+        },
+        {
+          "text": "time",
+          "startMs": 139588,
+          "endMs": 139900
+        },
+        {
+          "text": "to",
+          "startMs": 139913,
+          "endMs": 139988
+        },
+        {
+          "text": "sort",
+          "startMs": 140000,
+          "endMs": 140288
+        },
+        {
+          "text": "this",
+          "startMs": 140300,
+          "endMs": 140475
+        },
+        {
+          "text": "out",
+          "startMs": 140488,
+          "endMs": 140675
+        },
+        {
+          "text": "properly.",
+          "startMs": 140688,
+          "endMs": 141300
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a billing problem clearly with facts",
+    "Stay firm without being rude",
+    "Escalate politely to a supervisor"
+  ],
+  "preListening": [
+    "Have you ever been charged the wrong amount? How did you fix it?",
+    "When is it reasonable to ask for a supervisor?"
+  ],
+  "opinions": [
+    "You should always ask for a supervisor if the first person can't help.",
+    "Being a long-time customer should get you better service.",
+    "Companies make it hard to get refunds on purpose."
+  ],
+  "vocabulary": [
+    {
+      "term": "charge",
+      "meaning": "Money taken from your card for a purchase.",
+      "example": "I was charged twice."
+    },
+    {
+      "term": "reverse",
+      "meaning": "Undo; cancel.",
+      "example": "I'd like it reversed."
+    },
+    {
+      "term": "pending",
+      "meaning": "Not final yet.",
+      "example": "One is still pending."
+    },
+    {
+      "term": "post",
+      "meaning": "Become a final, official charge on an account.",
+      "example": "They both posted on Monday."
+    },
+    {
+      "term": "merchant",
+      "meaning": "The business that charged you.",
+      "example": "contact the merchant first"
+    },
+    {
+      "term": "billing cycle",
+      "meaning": "The period between statements, usually a month.",
+      "example": "a couple of billing cycles"
+    },
+    {
+      "term": "dispute",
+      "meaning": "An official complaint that a charge is wrong.",
+      "example": "I'll file a formal dispute."
+    },
+    {
+      "term": "temporary credit",
+      "meaning": "Money given back for now while a problem is checked.",
+      "example": "a temporary credit for the duplicate charge"
+    },
+    {
+      "term": "in the meantime",
+      "meaning": "While waiting for something else.",
+      "example": "you won't owe anything in the meantime"
+    },
+    {
+      "term": "on my end",
+      "meaning": "From my side; in my records.",
+      "example": "Neither one is pending on my end.",
+      "kind": "idiom"
+    },
+    {
+      "term": "at my level",
+      "meaning": "With the authority I have.",
+      "example": "At my level, all I can do is open a ticket.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is the problem?",
+      "choices": [
+        "A charge she doesn't recognize",
+        "She was charged twice for one purchase",
+        "Her card was stolen",
+        "She was charged a late fee"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why does Aria disagree that the charge will drop off?",
+      "choices": [
+        "Both charges have already posted",
+        "The store said so",
+        "She has no receipt",
+        "She checked the wrong card"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What had she already done before calling?",
+      "choices": [
+        "Nothing",
+        "Called the store twice and emailed her receipt",
+        "Canceled her card",
+        "Gone to the bank"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q4",
+      "question": "What does the supervisor offer?",
+      "choices": [
+        "A new card",
+        "A formal dispute and a temporary credit today",
+        "Cash back points",
+        "To call the store for her"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "The first agent can't help and you want to escalate politely. What do you say?",
+      "choices": [
+        "Would it be possible to speak with a supervisor?",
+        "Give me your manager now.",
+        "Never mind, I'll wait two months."
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Firm and polite",
+      "body": "\"I appreciate you explaining that, but I'm not comfortable…\" thanks the person first, then clearly says no. It's firm without sounding angry.",
+      "lineId": "l8"
+    },
+    {
+      "title": "Pending vs. posted",
+      "body": "A pending charge is a hold that can disappear. A posted charge is final. Knowing the difference helps when you dispute something.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Practice saying no politely with \"I appreciate that, but I'm not comfortable…\"",
+    "Explain a problem in three facts: what happened, what you already tried, and what you want."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you got the double charge fixed.",
+    "keyPoints": [
+      "charged twice, both posted",
+      "the store sent her to the card company",
+      "asked for a supervisor",
+      "a formal dispute and a temporary credit"
+    ]
+  },
+  "investigation": [
+    "Find your card company's page about disputing a charge. How many days do you have?",
+    "Write down three facts you'd give if you called about a billing problem."
+  ],
+  "related": [
+    "salary-negotiation",
+    "reservation-mixup"
+  ],
+  "durationMs": 142125
+}

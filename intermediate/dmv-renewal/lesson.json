@@ -1,0 +1,1073 @@
+{
+  "id": "dmv-renewal",
+  "title": "Renewing a Driver's License",
+  "level": "intermediate",
+  "topicId": "daily-life",
+  "summary": "Forms, a photo, a vision test and waiting your turn at the DMV.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A busy Department of Motor Vehicles office."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "driver",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Driver"
+    },
+    {
+      "id": "clerk",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "DMV Clerk"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "clerk",
+      "text": "Number forty-two? Come on up. What can I do for you today?",
+      "startMs": 50,
+      "endMs": 5250,
+      "words": [
+        {
+          "text": "Number",
+          "startMs": 50,
+          "endMs": 475
+        },
+        {
+          "text": "forty-two?",
+          "startMs": 500,
+          "endMs": 1288
+        },
+        {
+          "text": "Come",
+          "startMs": 2163,
+          "endMs": 2425
+        },
+        {
+          "text": "on",
+          "startMs": 2450,
+          "endMs": 2613
+        },
+        {
+          "text": "up.",
+          "startMs": 2638,
+          "endMs": 2950
+        },
+        {
+          "text": "What",
+          "startMs": 3813,
+          "endMs": 4013
+        },
+        {
+          "text": "can",
+          "startMs": 4038,
+          "endMs": 4188
+        },
+        {
+          "text": "I",
+          "startMs": 4213,
+          "endMs": 4275
+        },
+        {
+          "text": "do",
+          "startMs": 4300,
+          "endMs": 4500
+        },
+        {
+          "text": "for",
+          "startMs": 4513,
+          "endMs": 4688
+        },
+        {
+          "text": "you",
+          "startMs": 4713,
+          "endMs": 4825
+        },
+        {
+          "text": "today?",
+          "startMs": 4850,
+          "endMs": 5250
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "driver",
+      "text": "Hi. My license expires next month, and I'd like to renew it.",
+      "key": true,
+      "startMs": 6788,
+      "endMs": 11525,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 6788,
+          "endMs": 7363
+        },
+        {
+          "text": "My",
+          "startMs": 8225,
+          "endMs": 8438
+        },
+        {
+          "text": "license",
+          "startMs": 8450,
+          "endMs": 8888
+        },
+        {
+          "text": "expires",
+          "startMs": 8900,
+          "endMs": 9500
+        },
+        {
+          "text": "next",
+          "startMs": 9513,
+          "endMs": 9825
+        },
+        {
+          "text": "month,",
+          "startMs": 9838,
+          "endMs": 10138
+        },
+        {
+          "text": "and",
+          "startMs": 10313,
+          "endMs": 10450
+        },
+        {
+          "text": "I'd",
+          "startMs": 10463,
+          "endMs": 10575
+        },
+        {
+          "text": "like",
+          "startMs": 10588,
+          "endMs": 10775
+        },
+        {
+          "text": "to",
+          "startMs": 10788,
+          "endMs": 10888
+        },
+        {
+          "text": "renew",
+          "startMs": 10900,
+          "endMs": 11188
+        },
+        {
+          "text": "it.",
+          "startMs": 11200,
+          "endMs": 11525
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "clerk",
+      "text": "Sure. Did you fill out the renewal form online or bring a paper copy?",
+      "startMs": 13050,
+      "endMs": 17875,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 13050,
+          "endMs": 13638
+        },
+        {
+          "text": "Did",
+          "startMs": 14488,
+          "endMs": 14663
+        },
+        {
+          "text": "you",
+          "startMs": 14688,
+          "endMs": 14800
+        },
+        {
+          "text": "fill",
+          "startMs": 14825,
+          "endMs": 15025
+        },
+        {
+          "text": "out",
+          "startMs": 15050,
+          "endMs": 15175
+        },
+        {
+          "text": "the",
+          "startMs": 15200,
+          "endMs": 15300
+        },
+        {
+          "text": "renewal",
+          "startMs": 15313,
+          "endMs": 15700
+        },
+        {
+          "text": "form",
+          "startMs": 15725,
+          "endMs": 16000
+        },
+        {
+          "text": "online",
+          "startMs": 16013,
+          "endMs": 16563
+        },
+        {
+          "text": "or",
+          "startMs": 16575,
+          "endMs": 16700
+        },
+        {
+          "text": "bring",
+          "startMs": 16725,
+          "endMs": 16963
+        },
+        {
+          "text": "a",
+          "startMs": 16988,
+          "endMs": 17050
+        },
+        {
+          "text": "paper",
+          "startMs": 17063,
+          "endMs": 17413
+        },
+        {
+          "text": "copy?",
+          "startMs": 17438,
+          "endMs": 17875
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "driver",
+      "text": "I filled it out online. Here's the confirmation number.",
+      "key": true,
+      "startMs": 19413,
+      "endMs": 23175,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 19413,
+          "endMs": 19575
+        },
+        {
+          "text": "filled",
+          "startMs": 19588,
+          "endMs": 19913
+        },
+        {
+          "text": "it",
+          "startMs": 19925,
+          "endMs": 20000
+        },
+        {
+          "text": "out",
+          "startMs": 20013,
+          "endMs": 20188
+        },
+        {
+          "text": "online.",
+          "startMs": 20200,
+          "endMs": 20788
+        },
+        {
+          "text": "Here's",
+          "startMs": 21650,
+          "endMs": 21950
+        },
+        {
+          "text": "the",
+          "startMs": 21963,
+          "endMs": 22063
+        },
+        {
+          "text": "confirmation",
+          "startMs": 22075,
+          "endMs": 22750
+        },
+        {
+          "text": "number.",
+          "startMs": 22763,
+          "endMs": 23175
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "clerk",
+      "text": "Great, that saves time. I'll need your current license and proof of address.",
+      "startMs": 24688,
+      "endMs": 29563,
+      "words": [
+        {
+          "text": "Great,",
+          "startMs": 24688,
+          "endMs": 25013
+        },
+        {
+          "text": "that",
+          "startMs": 25275,
+          "endMs": 25463
+        },
+        {
+          "text": "saves",
+          "startMs": 25488,
+          "endMs": 25813
+        },
+        {
+          "text": "time.",
+          "startMs": 25838,
+          "endMs": 26188
+        },
+        {
+          "text": "I'll",
+          "startMs": 27063,
+          "endMs": 27288
+        },
+        {
+          "text": "need",
+          "startMs": 27313,
+          "endMs": 27475
+        },
+        {
+          "text": "your",
+          "startMs": 27500,
+          "endMs": 27638
+        },
+        {
+          "text": "current",
+          "startMs": 27663,
+          "endMs": 27988
+        },
+        {
+          "text": "license",
+          "startMs": 28013,
+          "endMs": 28438
+        },
+        {
+          "text": "and",
+          "startMs": 28450,
+          "endMs": 28563
+        },
+        {
+          "text": "proof",
+          "startMs": 28588,
+          "endMs": 28875
+        },
+        {
+          "text": "of",
+          "startMs": 28900,
+          "endMs": 29013
+        },
+        {
+          "text": "address.",
+          "startMs": 29025,
+          "endMs": 29563
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "driver",
+      "text": "Here's my license and a recent bank statement. Will that work?",
+      "startMs": 31088,
+      "endMs": 35275,
+      "words": [
+        {
+          "text": "Here's",
+          "startMs": 31088,
+          "endMs": 31388
+        },
+        {
+          "text": "my",
+          "startMs": 31400,
+          "endMs": 31538
+        },
+        {
+          "text": "license",
+          "startMs": 31550,
+          "endMs": 32063
+        },
+        {
+          "text": "and",
+          "startMs": 32075,
+          "endMs": 32238
+        },
+        {
+          "text": "a",
+          "startMs": 32250,
+          "endMs": 32300
+        },
+        {
+          "text": "recent",
+          "startMs": 32313,
+          "endMs": 32688
+        },
+        {
+          "text": "bank",
+          "startMs": 32700,
+          "endMs": 32925
+        },
+        {
+          "text": "statement.",
+          "startMs": 32938,
+          "endMs": 33538
+        },
+        {
+          "text": "Will",
+          "startMs": 34400,
+          "endMs": 34613
+        },
+        {
+          "text": "that",
+          "startMs": 34625,
+          "endMs": 34825
+        },
+        {
+          "text": "work?",
+          "startMs": 34838,
+          "endMs": 35275
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "clerk",
+      "text": "That works. Now, please look into this machine and read the third line for me.",
+      "startMs": 36788,
+      "endMs": 41725,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 36788,
+          "endMs": 37100
+        },
+        {
+          "text": "works.",
+          "startMs": 37113,
+          "endMs": 37650
+        },
+        {
+          "text": "Now,",
+          "startMs": 38525,
+          "endMs": 38838
+        },
+        {
+          "text": "please",
+          "startMs": 39075,
+          "endMs": 39313
+        },
+        {
+          "text": "look",
+          "startMs": 39338,
+          "endMs": 39513
+        },
+        {
+          "text": "into",
+          "startMs": 39525,
+          "endMs": 39688
+        },
+        {
+          "text": "this",
+          "startMs": 39713,
+          "endMs": 39900
+        },
+        {
+          "text": "machine",
+          "startMs": 39913,
+          "endMs": 40375
+        },
+        {
+          "text": "and",
+          "startMs": 40388,
+          "endMs": 40500
+        },
+        {
+          "text": "read",
+          "startMs": 40525,
+          "endMs": 40688
+        },
+        {
+          "text": "the",
+          "startMs": 40713,
+          "endMs": 40800
+        },
+        {
+          "text": "third",
+          "startMs": 40825,
+          "endMs": 41088
+        },
+        {
+          "text": "line",
+          "startMs": 41113,
+          "endMs": 41300
+        },
+        {
+          "text": "for",
+          "startMs": 41313,
+          "endMs": 41488
+        },
+        {
+          "text": "me.",
+          "startMs": 41500,
+          "endMs": 41725
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "driver",
+      "text": "E, F, P, T, O, Z.",
+      "key": true,
+      "startMs": 43263,
+      "endMs": 46213,
+      "words": [
+        {
+          "text": "E,",
+          "startMs": 43263,
+          "endMs": 43600
+        },
+        {
+          "text": "F,",
+          "startMs": 43800,
+          "endMs": 44125
+        },
+        {
+          "text": "P,",
+          "startMs": 44300,
+          "endMs": 44663
+        },
+        {
+          "text": "T,",
+          "startMs": 44825,
+          "endMs": 45150
+        },
+        {
+          "text": "O,",
+          "startMs": 45363,
+          "endMs": 45575
+        },
+        {
+          "text": "Z.",
+          "startMs": 45800,
+          "endMs": 46213
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "clerk",
+      "text": "Perfect, you passed the vision test. Next, we'll take a new photo. Please stand on the line.",
+      "startMs": 47738,
+      "endMs": 54775,
+      "words": [
+        {
+          "text": "Perfect,",
+          "startMs": 47738,
+          "endMs": 48263
+        },
+        {
+          "text": "you",
+          "startMs": 48513,
+          "endMs": 48638
+        },
+        {
+          "text": "passed",
+          "startMs": 48663,
+          "endMs": 49025
+        },
+        {
+          "text": "the",
+          "startMs": 49050,
+          "endMs": 49138
+        },
+        {
+          "text": "vision",
+          "startMs": 49163,
+          "endMs": 49488
+        },
+        {
+          "text": "test.",
+          "startMs": 49513,
+          "endMs": 49925
+        },
+        {
+          "text": "Next,",
+          "startMs": 50800,
+          "endMs": 51250
+        },
+        {
+          "text": "we'll",
+          "startMs": 51425,
+          "endMs": 51600
+        },
+        {
+          "text": "take",
+          "startMs": 51625,
+          "endMs": 51813
+        },
+        {
+          "text": "a",
+          "startMs": 51825,
+          "endMs": 51875
+        },
+        {
+          "text": "new",
+          "startMs": 51888,
+          "endMs": 52050
+        },
+        {
+          "text": "photo.",
+          "startMs": 52075,
+          "endMs": 52563
+        },
+        {
+          "text": "Please",
+          "startMs": 53450,
+          "endMs": 53738
+        },
+        {
+          "text": "stand",
+          "startMs": 53763,
+          "endMs": 54113
+        },
+        {
+          "text": "on",
+          "startMs": 54138,
+          "endMs": 54250
+        },
+        {
+          "text": "the",
+          "startMs": 54275,
+          "endMs": 54363
+        },
+        {
+          "text": "line.",
+          "startMs": 54388,
+          "endMs": 54775
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "driver",
+      "text": "Should I smile?",
+      "direction": "laughing",
+      "startMs": 56300,
+      "endMs": 57225,
+      "words": [
+        {
+          "text": "Should",
+          "startMs": 56300,
+          "endMs": 56550
+        },
+        {
+          "text": "I",
+          "startMs": 56563,
+          "endMs": 56663
+        },
+        {
+          "text": "smile?",
+          "startMs": 56675,
+          "endMs": 57225
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "clerk",
+      "text": "Totally up to you. Okay, done. The fee is thirty-five dollars.",
+      "startMs": 58738,
+      "endMs": 64400,
+      "words": [
+        {
+          "text": "Totally",
+          "startMs": 58738,
+          "endMs": 59263
+        },
+        {
+          "text": "up",
+          "startMs": 59288,
+          "endMs": 59438
+        },
+        {
+          "text": "to",
+          "startMs": 59463,
+          "endMs": 59550
+        },
+        {
+          "text": "you.",
+          "startMs": 59575,
+          "endMs": 59900
+        },
+        {
+          "text": "Okay,",
+          "startMs": 60775,
+          "endMs": 61250
+        },
+        {
+          "text": "done.",
+          "startMs": 61463,
+          "endMs": 61875
+        },
+        {
+          "text": "The",
+          "startMs": 62738,
+          "endMs": 62888
+        },
+        {
+          "text": "fee",
+          "startMs": 62913,
+          "endMs": 63125
+        },
+        {
+          "text": "is",
+          "startMs": 63138,
+          "endMs": 63275
+        },
+        {
+          "text": "thirty-five",
+          "startMs": 63300,
+          "endMs": 63863
+        },
+        {
+          "text": "dollars.",
+          "startMs": 63888,
+          "endMs": 64400
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "driver",
+      "text": "When will I get the new license?",
+      "key": true,
+      "startMs": 65938,
+      "endMs": 67625,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 65938,
+          "endMs": 66225
+        },
+        {
+          "text": "will",
+          "startMs": 66238,
+          "endMs": 66363
+        },
+        {
+          "text": "I",
+          "startMs": 66375,
+          "endMs": 66463
+        },
+        {
+          "text": "get",
+          "startMs": 66475,
+          "endMs": 66663
+        },
+        {
+          "text": "the",
+          "startMs": 66675,
+          "endMs": 66750
+        },
+        {
+          "text": "new",
+          "startMs": 66763,
+          "endMs": 66938
+        },
+        {
+          "text": "license?",
+          "startMs": 66950,
+          "endMs": 67625
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "clerk",
+      "text": "It'll come in the mail in two to three weeks. This paper is your temporary license until then.",
+      "startMs": 69138,
+      "endMs": 74850,
+      "words": [
+        {
+          "text": "It'll",
+          "startMs": 69138,
+          "endMs": 69413
+        },
+        {
+          "text": "come",
+          "startMs": 69438,
+          "endMs": 69625
+        },
+        {
+          "text": "in",
+          "startMs": 69650,
+          "endMs": 69713
+        },
+        {
+          "text": "the",
+          "startMs": 69738,
+          "endMs": 69838
+        },
+        {
+          "text": "mail",
+          "startMs": 69850,
+          "endMs": 70150
+        },
+        {
+          "text": "in",
+          "startMs": 70163,
+          "endMs": 70263
+        },
+        {
+          "text": "two",
+          "startMs": 70288,
+          "endMs": 70488
+        },
+        {
+          "text": "to",
+          "startMs": 70513,
+          "endMs": 70613
+        },
+        {
+          "text": "three",
+          "startMs": 70638,
+          "endMs": 70875
+        },
+        {
+          "text": "weeks.",
+          "startMs": 70900,
+          "endMs": 71363
+        },
+        {
+          "text": "This",
+          "startMs": 72238,
+          "endMs": 72488
+        },
+        {
+          "text": "paper",
+          "startMs": 72513,
+          "endMs": 72900
+        },
+        {
+          "text": "is",
+          "startMs": 72925,
+          "endMs": 73038
+        },
+        {
+          "text": "your",
+          "startMs": 73063,
+          "endMs": 73188
+        },
+        {
+          "text": "temporary",
+          "startMs": 73213,
+          "endMs": 73750
+        },
+        {
+          "text": "license",
+          "startMs": 73775,
+          "endMs": 74213
+        },
+        {
+          "text": "until",
+          "startMs": 74225,
+          "endMs": 74525
+        },
+        {
+          "text": "then.",
+          "startMs": 74538,
+          "endMs": 74850
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "driver",
+      "text": "Great. Thanks for making that painless!",
+      "key": true,
+      "startMs": 76388,
+      "endMs": 79538,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 76388,
+          "endMs": 76975
+        },
+        {
+          "text": "Thanks",
+          "startMs": 77825,
+          "endMs": 78163
+        },
+        {
+          "text": "for",
+          "startMs": 78175,
+          "endMs": 78300
+        },
+        {
+          "text": "making",
+          "startMs": 78313,
+          "endMs": 78638
+        },
+        {
+          "text": "that",
+          "startMs": 78650,
+          "endMs": 78850
+        },
+        {
+          "text": "painless!",
+          "startMs": 78863,
+          "endMs": 79538
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain what you need at a government office",
+    "Follow simple instructions",
+    "Ask when you'll receive something"
+  ],
+  "preListening": [
+    "What's the most annoying government office visit you've had?",
+    "What documents do you usually need to renew an ID?"
+  ],
+  "opinions": [
+    "Doing forms online before you go saves a lot of time.",
+    "ID photos are never flattering.",
+    "Government offices should be open on weekends."
+  ],
+  "vocabulary": [
+    {
+      "term": "expire",
+      "meaning": "Stop being valid after a date.",
+      "example": "My license expires next month."
+    },
+    {
+      "term": "renew",
+      "meaning": "Make something valid for longer.",
+      "example": "I'd like to renew it."
+    },
+    {
+      "term": "confirmation number",
+      "meaning": "A code that proves you completed something.",
+      "example": "Here's the confirmation number."
+    },
+    {
+      "term": "proof of address",
+      "meaning": "A document showing where you live.",
+      "example": "proof of address"
+    },
+    {
+      "term": "vision test",
+      "meaning": "A test of how well you see.",
+      "example": "You passed the vision test."
+    },
+    {
+      "term": "fee",
+      "meaning": "Money you pay for a service.",
+      "example": "The fee is thirty-five dollars."
+    },
+    {
+      "term": "temporary",
+      "meaning": "Only for a short time.",
+      "example": "your temporary license"
+    },
+    {
+      "term": "up to you",
+      "meaning": "Your choice.",
+      "example": "Totally up to you.",
+      "kind": "idiom"
+    },
+    {
+      "term": "painless",
+      "meaning": "Easy, without problems.",
+      "example": "Thanks for making that painless!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When does Aria's license expire?",
+      "choices": [
+        "Today",
+        "Next week",
+        "Next month",
+        "Next year"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What did she use as proof of address?",
+      "choices": [
+        "A lease",
+        "A bank statement",
+        "A phone bill",
+        "Her passport"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "When will the new license arrive?",
+      "choices": [
+        "Today",
+        "In two to three weeks",
+        "In two months",
+        "Next year"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q4",
+      "question": "An office visit went smoothly. How can you thank the clerk?",
+      "choices": [
+        "Thanks for making that painless!",
+        "Up to you.",
+        "Should I smile?"
+      ],
+      "answer": 0,
+      "lineId": "l13",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "The DMV",
+      "body": "The DMV (Department of Motor Vehicles) handles driver's licenses and car registration in each US state. Many tasks can be started online to shorten the visit.",
+      "lineId": "l1"
+    }
+  ],
+  "postListening": [
+    "Explain what documents you'd need to renew an ID in your country, in English.",
+    "Practice spelling letters clearly, like a vision test."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how your DMV visit went.",
+    "keyPoints": [
+      "renewed her license",
+      "filled out the form online",
+      "passed the vision test",
+      "new license in two to three weeks"
+    ]
+  },
+  "investigation": [
+    "Look up what your local license office needs for a renewal.",
+    "Find out what \"proof of address\" means for one government office near you."
+  ],
+  "related": [
+    "lost-and-found",
+    "neighbor-small-talk"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 80350
+}

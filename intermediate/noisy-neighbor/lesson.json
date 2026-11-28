@@ -1,0 +1,1104 @@
+{
+  "id": "noisy-neighbor",
+  "title": "Talking to a Noisy Neighbor",
+  "level": "intermediate",
+  "topicId": "home-housing",
+  "summary": "A friendly but clear request about late-night noise.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "Two neighbors at an apartment door on a Saturday morning."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Neighbor (2B)"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Neighbor (3B)"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "guy",
+      "text": "Oh, hi! You're from downstairs, right?",
+      "startMs": 50,
+      "endMs": 3613,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 50,
+          "endMs": 375
+        },
+        {
+          "text": "hi!",
+          "startMs": 600,
+          "endMs": 1025
+        },
+        {
+          "text": "You're",
+          "startMs": 1900,
+          "endMs": 2125
+        },
+        {
+          "text": "from",
+          "startMs": 2138,
+          "endMs": 2338
+        },
+        {
+          "text": "downstairs,",
+          "startMs": 2363,
+          "endMs": 3038
+        },
+        {
+          "text": "right?",
+          "startMs": 3225,
+          "endMs": 3613
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "aria",
+      "text": "Yes, I'm Aria from 2B. Sorry to bother you. Do you have a minute?",
+      "key": true,
+      "startMs": 5125,
+      "endMs": 10963,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 5125,
+          "endMs": 5575
+        },
+        {
+          "text": "I'm",
+          "startMs": 5725,
+          "endMs": 5850
+        },
+        {
+          "text": "Aria",
+          "startMs": 5863,
+          "endMs": 6225
+        },
+        {
+          "text": "from",
+          "startMs": 6238,
+          "endMs": 6400
+        },
+        {
+          "text": "2B.",
+          "startMs": 6413,
+          "endMs": 7013
+        },
+        {
+          "text": "Sorry",
+          "startMs": 7888,
+          "endMs": 8338
+        },
+        {
+          "text": "to",
+          "startMs": 8350,
+          "endMs": 8450
+        },
+        {
+          "text": "bother",
+          "startMs": 8463,
+          "endMs": 8788
+        },
+        {
+          "text": "you.",
+          "startMs": 8800,
+          "endMs": 9100
+        },
+        {
+          "text": "Do",
+          "startMs": 9975,
+          "endMs": 10100
+        },
+        {
+          "text": "you",
+          "startMs": 10113,
+          "endMs": 10213
+        },
+        {
+          "text": "have",
+          "startMs": 10225,
+          "endMs": 10413
+        },
+        {
+          "text": "a",
+          "startMs": 10425,
+          "endMs": 10475
+        },
+        {
+          "text": "minute?",
+          "startMs": 10488,
+          "endMs": 10963
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "guy",
+      "text": "Sure. Is everything okay?",
+      "startMs": 12475,
+      "endMs": 15150,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 12475,
+          "endMs": 13063
+        },
+        {
+          "text": "Is",
+          "startMs": 13913,
+          "endMs": 14150
+        },
+        {
+          "text": "everything",
+          "startMs": 14175,
+          "endMs": 14625
+        },
+        {
+          "text": "okay?",
+          "startMs": 14638,
+          "endMs": 15150
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "aria",
+      "text": "Mostly. I just wanted to mention something. The last few nights, there's been music pretty late, around one or two.",
+      "key": true,
+      "startMs": 16688,
+      "endMs": 25000,
+      "words": [
+        {
+          "text": "Mostly.",
+          "startMs": 16688,
+          "endMs": 17450
+        },
+        {
+          "text": "I",
+          "startMs": 18313,
+          "endMs": 18463
+        },
+        {
+          "text": "just",
+          "startMs": 18475,
+          "endMs": 18763
+        },
+        {
+          "text": "wanted",
+          "startMs": 18775,
+          "endMs": 19088
+        },
+        {
+          "text": "to",
+          "startMs": 19100,
+          "endMs": 19175
+        },
+        {
+          "text": "mention",
+          "startMs": 19188,
+          "endMs": 19575
+        },
+        {
+          "text": "something.",
+          "startMs": 19588,
+          "endMs": 20113
+        },
+        {
+          "text": "The",
+          "startMs": 20988,
+          "endMs": 21163
+        },
+        {
+          "text": "last",
+          "startMs": 21175,
+          "endMs": 21538
+        },
+        {
+          "text": "few",
+          "startMs": 21550,
+          "endMs": 21713
+        },
+        {
+          "text": "nights,",
+          "startMs": 21725,
+          "endMs": 22138
+        },
+        {
+          "text": "there's",
+          "startMs": 22288,
+          "endMs": 22475
+        },
+        {
+          "text": "been",
+          "startMs": 22488,
+          "endMs": 22663
+        },
+        {
+          "text": "music",
+          "startMs": 22675,
+          "endMs": 23075
+        },
+        {
+          "text": "pretty",
+          "startMs": 23088,
+          "endMs": 23338
+        },
+        {
+          "text": "late,",
+          "startMs": 23350,
+          "endMs": 23713
+        },
+        {
+          "text": "around",
+          "startMs": 23888,
+          "endMs": 24263
+        },
+        {
+          "text": "one",
+          "startMs": 24275,
+          "endMs": 24463
+        },
+        {
+          "text": "or",
+          "startMs": 24475,
+          "endMs": 24563
+        },
+        {
+          "text": "two.",
+          "startMs": 24575,
+          "endMs": 25000
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guy",
+      "text": "Oh no, I'm so sorry. My roommate just got new speakers, and I don't think he realizes how loud they are.",
+      "startMs": 26513,
+      "endMs": 32988,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 26513,
+          "endMs": 26663
+        },
+        {
+          "text": "no,",
+          "startMs": 26688,
+          "endMs": 26938
+        },
+        {
+          "text": "I'm",
+          "startMs": 27150,
+          "endMs": 27300
+        },
+        {
+          "text": "so",
+          "startMs": 27325,
+          "endMs": 27538
+        },
+        {
+          "text": "sorry.",
+          "startMs": 27563,
+          "endMs": 28075
+        },
+        {
+          "text": "My",
+          "startMs": 28950,
+          "endMs": 29125
+        },
+        {
+          "text": "roommate",
+          "startMs": 29150,
+          "endMs": 29525
+        },
+        {
+          "text": "just",
+          "startMs": 29538,
+          "endMs": 29750
+        },
+        {
+          "text": "got",
+          "startMs": 29775,
+          "endMs": 29938
+        },
+        {
+          "text": "new",
+          "startMs": 29963,
+          "endMs": 30088
+        },
+        {
+          "text": "speakers,",
+          "startMs": 30113,
+          "endMs": 30588
+        },
+        {
+          "text": "and",
+          "startMs": 30788,
+          "endMs": 30900
+        },
+        {
+          "text": "I",
+          "startMs": 30925,
+          "endMs": 30975
+        },
+        {
+          "text": "don't",
+          "startMs": 31000,
+          "endMs": 31200
+        },
+        {
+          "text": "think",
+          "startMs": 31213,
+          "endMs": 31388
+        },
+        {
+          "text": "he",
+          "startMs": 31400,
+          "endMs": 31513
+        },
+        {
+          "text": "realizes",
+          "startMs": 31525,
+          "endMs": 32063
+        },
+        {
+          "text": "how",
+          "startMs": 32088,
+          "endMs": 32200
+        },
+        {
+          "text": "loud",
+          "startMs": 32225,
+          "endMs": 32500
+        },
+        {
+          "text": "they",
+          "startMs": 32525,
+          "endMs": 32675
+        },
+        {
+          "text": "are.",
+          "startMs": 32700,
+          "endMs": 32988
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "aria",
+      "text": "I figured it might be something like that. I start work at seven, so it's been hard to sleep.",
+      "key": true,
+      "startMs": 34513,
+      "endMs": 40163,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 34513,
+          "endMs": 34675
+        },
+        {
+          "text": "figured",
+          "startMs": 34688,
+          "endMs": 35075
+        },
+        {
+          "text": "it",
+          "startMs": 35088,
+          "endMs": 35163
+        },
+        {
+          "text": "might",
+          "startMs": 35175,
+          "endMs": 35400
+        },
+        {
+          "text": "be",
+          "startMs": 35413,
+          "endMs": 35513
+        },
+        {
+          "text": "something",
+          "startMs": 35525,
+          "endMs": 35875
+        },
+        {
+          "text": "like",
+          "startMs": 35888,
+          "endMs": 36100
+        },
+        {
+          "text": "that.",
+          "startMs": 36113,
+          "endMs": 36525
+        },
+        {
+          "text": "I",
+          "startMs": 37400,
+          "endMs": 37550
+        },
+        {
+          "text": "start",
+          "startMs": 37563,
+          "endMs": 37875
+        },
+        {
+          "text": "work",
+          "startMs": 37888,
+          "endMs": 38100
+        },
+        {
+          "text": "at",
+          "startMs": 38113,
+          "endMs": 38225
+        },
+        {
+          "text": "seven,",
+          "startMs": 38238,
+          "endMs": 38650
+        },
+        {
+          "text": "so",
+          "startMs": 38813,
+          "endMs": 38963
+        },
+        {
+          "text": "it's",
+          "startMs": 38975,
+          "endMs": 39113
+        },
+        {
+          "text": "been",
+          "startMs": 39125,
+          "endMs": 39263
+        },
+        {
+          "text": "hard",
+          "startMs": 39275,
+          "endMs": 39563
+        },
+        {
+          "text": "to",
+          "startMs": 39575,
+          "endMs": 39638
+        },
+        {
+          "text": "sleep.",
+          "startMs": 39650,
+          "endMs": 40163
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guy",
+      "text": "That's totally fair. I'll talk to him today. Would it help if we turned it off by ten on weeknights?",
+      "startMs": 41675,
+      "endMs": 48738,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 41675,
+          "endMs": 41988
+        },
+        {
+          "text": "totally",
+          "startMs": 42013,
+          "endMs": 42463
+        },
+        {
+          "text": "fair.",
+          "startMs": 42488,
+          "endMs": 42988
+        },
+        {
+          "text": "I'll",
+          "startMs": 43850,
+          "endMs": 44075
+        },
+        {
+          "text": "talk",
+          "startMs": 44100,
+          "endMs": 44338
+        },
+        {
+          "text": "to",
+          "startMs": 44363,
+          "endMs": 44463
+        },
+        {
+          "text": "him",
+          "startMs": 44488,
+          "endMs": 44638
+        },
+        {
+          "text": "today.",
+          "startMs": 44663,
+          "endMs": 45113
+        },
+        {
+          "text": "Would",
+          "startMs": 45988,
+          "endMs": 46188
+        },
+        {
+          "text": "it",
+          "startMs": 46200,
+          "endMs": 46275
+        },
+        {
+          "text": "help",
+          "startMs": 46300,
+          "endMs": 46513
+        },
+        {
+          "text": "if",
+          "startMs": 46525,
+          "endMs": 46638
+        },
+        {
+          "text": "we",
+          "startMs": 46663,
+          "endMs": 46775
+        },
+        {
+          "text": "turned",
+          "startMs": 46800,
+          "endMs": 47088
+        },
+        {
+          "text": "it",
+          "startMs": 47113,
+          "endMs": 47200
+        },
+        {
+          "text": "off",
+          "startMs": 47225,
+          "endMs": 47425
+        },
+        {
+          "text": "by",
+          "startMs": 47438,
+          "endMs": 47588
+        },
+        {
+          "text": "ten",
+          "startMs": 47613,
+          "endMs": 47900
+        },
+        {
+          "text": "on",
+          "startMs": 47925,
+          "endMs": 48063
+        },
+        {
+          "text": "weeknights?",
+          "startMs": 48088,
+          "endMs": 48738
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "aria",
+      "text": "That would be great. Weekends are a little different, I get that. Maybe midnight?",
+      "key": true,
+      "startMs": 50263,
+      "endMs": 56400,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 50263,
+          "endMs": 50538
+        },
+        {
+          "text": "would",
+          "startMs": 50550,
+          "endMs": 50663
+        },
+        {
+          "text": "be",
+          "startMs": 50675,
+          "endMs": 50788
+        },
+        {
+          "text": "great.",
+          "startMs": 50800,
+          "endMs": 51325
+        },
+        {
+          "text": "Weekends",
+          "startMs": 52188,
+          "endMs": 52750
+        },
+        {
+          "text": "are",
+          "startMs": 52763,
+          "endMs": 52850
+        },
+        {
+          "text": "a",
+          "startMs": 52863,
+          "endMs": 52913
+        },
+        {
+          "text": "little",
+          "startMs": 52925,
+          "endMs": 53150
+        },
+        {
+          "text": "different,",
+          "startMs": 53163,
+          "endMs": 53588
+        },
+        {
+          "text": "I",
+          "startMs": 53800,
+          "endMs": 53888
+        },
+        {
+          "text": "get",
+          "startMs": 53900,
+          "endMs": 54088
+        },
+        {
+          "text": "that.",
+          "startMs": 54100,
+          "endMs": 54513
+        },
+        {
+          "text": "Maybe",
+          "startMs": 55388,
+          "endMs": 55738
+        },
+        {
+          "text": "midnight?",
+          "startMs": 55750,
+          "endMs": 56400
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guy",
+      "text": "Deal. And if it ever gets loud again, just text me. Here's my number.",
+      "startMs": 57913,
+      "endMs": 63725,
+      "words": [
+        {
+          "text": "Deal.",
+          "startMs": 57913,
+          "endMs": 58450
+        },
+        {
+          "text": "And",
+          "startMs": 59313,
+          "endMs": 59475
+        },
+        {
+          "text": "if",
+          "startMs": 59488,
+          "endMs": 59600
+        },
+        {
+          "text": "it",
+          "startMs": 59625,
+          "endMs": 59738
+        },
+        {
+          "text": "ever",
+          "startMs": 59763,
+          "endMs": 59975
+        },
+        {
+          "text": "gets",
+          "startMs": 60000,
+          "endMs": 60200
+        },
+        {
+          "text": "loud",
+          "startMs": 60225,
+          "endMs": 60475
+        },
+        {
+          "text": "again,",
+          "startMs": 60500,
+          "endMs": 60838
+        },
+        {
+          "text": "just",
+          "startMs": 61025,
+          "endMs": 61263
+        },
+        {
+          "text": "text",
+          "startMs": 61275,
+          "endMs": 61575
+        },
+        {
+          "text": "me.",
+          "startMs": 61588,
+          "endMs": 61800
+        },
+        {
+          "text": "Here's",
+          "startMs": 62688,
+          "endMs": 63025
+        },
+        {
+          "text": "my",
+          "startMs": 63050,
+          "endMs": 63175
+        },
+        {
+          "text": "number.",
+          "startMs": 63200,
+          "endMs": 63725
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "aria",
+      "text": "Thanks, I really appreciate you being so understanding.",
+      "key": true,
+      "startMs": 65250,
+      "endMs": 68413,
+      "words": [
+        {
+          "text": "Thanks,",
+          "startMs": 65250,
+          "endMs": 65725
+        },
+        {
+          "text": "I",
+          "startMs": 65925,
+          "endMs": 66013
+        },
+        {
+          "text": "really",
+          "startMs": 66025,
+          "endMs": 66338
+        },
+        {
+          "text": "appreciate",
+          "startMs": 66350,
+          "endMs": 66925
+        },
+        {
+          "text": "you",
+          "startMs": 66938,
+          "endMs": 67050
+        },
+        {
+          "text": "being",
+          "startMs": 67063,
+          "endMs": 67338
+        },
+        {
+          "text": "so",
+          "startMs": 67350,
+          "endMs": 67588
+        },
+        {
+          "text": "understanding.",
+          "startMs": 67600,
+          "endMs": 68413
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "guy",
+      "text": "Of course. Sorry again. We should all be able to get some sleep.",
+      "startMs": 69938,
+      "endMs": 75275,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 69938,
+          "endMs": 70138
+        },
+        {
+          "text": "course.",
+          "startMs": 70163,
+          "endMs": 70675
+        },
+        {
+          "text": "Sorry",
+          "startMs": 71550,
+          "endMs": 72025
+        },
+        {
+          "text": "again.",
+          "startMs": 72050,
+          "endMs": 72500
+        },
+        {
+          "text": "We",
+          "startMs": 73363,
+          "endMs": 73525
+        },
+        {
+          "text": "should",
+          "startMs": 73538,
+          "endMs": 73750
+        },
+        {
+          "text": "all",
+          "startMs": 73763,
+          "endMs": 73950
+        },
+        {
+          "text": "be",
+          "startMs": 73963,
+          "endMs": 74100
+        },
+        {
+          "text": "able",
+          "startMs": 74125,
+          "endMs": 74350
+        },
+        {
+          "text": "to",
+          "startMs": 74363,
+          "endMs": 74450
+        },
+        {
+          "text": "get",
+          "startMs": 74475,
+          "endMs": 74650
+        },
+        {
+          "text": "some",
+          "startMs": 74675,
+          "endMs": 74863
+        },
+        {
+          "text": "sleep.",
+          "startMs": 74875,
+          "endMs": 75275
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "aria",
+      "text": "No worries. Thanks for hearing me out. Have a good weekend!",
+      "startMs": 76800,
+      "endMs": 81925,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 76800,
+          "endMs": 77088
+        },
+        {
+          "text": "worries.",
+          "startMs": 77100,
+          "endMs": 77663
+        },
+        {
+          "text": "Thanks",
+          "startMs": 78538,
+          "endMs": 78875
+        },
+        {
+          "text": "for",
+          "startMs": 78888,
+          "endMs": 79000
+        },
+        {
+          "text": "hearing",
+          "startMs": 79013,
+          "endMs": 79325
+        },
+        {
+          "text": "me",
+          "startMs": 79338,
+          "endMs": 79500
+        },
+        {
+          "text": "out.",
+          "startMs": 79513,
+          "endMs": 79950
+        },
+        {
+          "text": "Have",
+          "startMs": 80813,
+          "endMs": 81025
+        },
+        {
+          "text": "a",
+          "startMs": 81038,
+          "endMs": 81113
+        },
+        {
+          "text": "good",
+          "startMs": 81125,
+          "endMs": 81313
+        },
+        {
+          "text": "weekend!",
+          "startMs": 81325,
+          "endMs": 81925
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Raise a problem politely but clearly",
+    "Explain how it affects you",
+    "Agree on a solution"
+  ],
+  "preListening": [
+    "Have you ever had a noisy neighbor? What did you do?",
+    "Is it better to talk to a neighbor directly or call the landlord?"
+  ],
+  "opinions": [
+    "Talking face to face is better than leaving a note.",
+    "Neighbors should be quiet after ten on weeknights.",
+    "Most people don't realize when they're too loud."
+  ],
+  "vocabulary": [
+    {
+      "term": "downstairs",
+      "meaning": "On a lower floor.",
+      "example": "You're from downstairs, right?"
+    },
+    {
+      "term": "mention",
+      "meaning": "Say something briefly.",
+      "example": "I just wanted to mention something."
+    },
+    {
+      "term": "speakers",
+      "meaning": "Devices that play music loudly.",
+      "example": "new speakers"
+    },
+    {
+      "term": "realize",
+      "meaning": "Notice or understand.",
+      "example": "I don't think he realizes how loud they are."
+    },
+    {
+      "term": "weeknights",
+      "meaning": "Monday to Thursday nights.",
+      "example": "by ten on weeknights"
+    },
+    {
+      "term": "understanding",
+      "meaning": "Patient and kind.",
+      "example": "you being so understanding"
+    },
+    {
+      "term": "I figured…",
+      "meaning": "I guessed.",
+      "example": "I figured it might be something like that."
+    },
+    {
+      "term": "hear (someone) out",
+      "meaning": "Listen to everything someone wants to say.",
+      "example": "Thanks for hearing me out.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Sorry to bother you",
+      "meaning": "A polite way to start a conversation that asks for time.",
+      "example": "Sorry to bother you. Do you have a minute?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When has the music been playing?",
+      "choices": [
+        "In the morning",
+        "Around one or two at night",
+        "Only on Sundays",
+        "During lunch"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Why is the music so loud?",
+      "choices": [
+        "A party",
+        "His roommate's new speakers",
+        "A TV",
+        "Construction"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What do they agree on for weekends?",
+      "choices": [
+        "Ten",
+        "Eleven",
+        "Midnight",
+        "No music at all"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "You need to bring up a problem with a neighbor. How can you start?",
+      "choices": [
+        "Sorry to bother you. Do you have a minute?",
+        "Turn it down!",
+        "Have a good weekend!"
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Quiet hours",
+      "body": "Many US apartment buildings have \"quiet hours,\" often 10 p.m. to 7 a.m. A friendly conversation usually works better than a complaint to the landlord.",
+      "lineId": "l7"
+    }
+  ],
+  "postListening": [
+    "Practice raising a small problem: what happened, how it affects you, and a suggestion.",
+    "Thank someone with \"Thanks for hearing me out.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you talked to your neighbor.",
+    "keyPoints": [
+      "music at one or two in the morning",
+      "his roommate's new speakers",
+      "off by ten on weeknights",
+      "midnight on weekends"
+    ]
+  },
+  "investigation": [
+    "Find out if your building or area has quiet hours.",
+    "Write a friendly note to a neighbor in English (just for practice)."
+  ],
+  "related": [
+    "signing-a-lease",
+    "hiring-movers"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 82738
+}

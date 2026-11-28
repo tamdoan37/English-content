@@ -1,0 +1,1746 @@
+{
+  "id": "dinner-party",
+  "title": "Hosting a Dinner Party",
+  "level": "advanced",
+  "topicId": "food-dining",
+  "summary": "Welcoming guests, handling dietary needs, a toast and small talk between strangers.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A small apartment dinner party on a Saturday evening."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "host",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Host"
+    },
+    {
+      "id": "guest1",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Guest"
+    },
+    {
+      "id": "guest2",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Guest"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "host",
+      "text": "Come in, come in! Let me take your coats. Guy, this is Aria, my friend from college. Aria, Guy is my coworker who makes the best jokes in our office.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 11438,
+      "words": [
+        {
+          "text": "Come",
+          "startMs": 50,
+          "endMs": 275
+        },
+        {
+          "text": "in,",
+          "startMs": 288,
+          "endMs": 538
+        },
+        {
+          "text": "come",
+          "startMs": 675,
+          "endMs": 875
+        },
+        {
+          "text": "in!",
+          "startMs": 888,
+          "endMs": 1213
+        },
+        {
+          "text": "Let",
+          "startMs": 2075,
+          "endMs": 2250
+        },
+        {
+          "text": "me",
+          "startMs": 2263,
+          "endMs": 2363
+        },
+        {
+          "text": "take",
+          "startMs": 2375,
+          "endMs": 2600
+        },
+        {
+          "text": "your",
+          "startMs": 2613,
+          "endMs": 2750
+        },
+        {
+          "text": "coats.",
+          "startMs": 2763,
+          "endMs": 3325
+        },
+        {
+          "text": "Guy,",
+          "startMs": 4188,
+          "endMs": 4600
+        },
+        {
+          "text": "this",
+          "startMs": 4825,
+          "endMs": 5000
+        },
+        {
+          "text": "is",
+          "startMs": 5013,
+          "endMs": 5138
+        },
+        {
+          "text": "Aria,",
+          "startMs": 5150,
+          "endMs": 5588
+        },
+        {
+          "text": "my",
+          "startMs": 5775,
+          "endMs": 5875
+        },
+        {
+          "text": "friend",
+          "startMs": 5888,
+          "endMs": 6175
+        },
+        {
+          "text": "from",
+          "startMs": 6188,
+          "endMs": 6338
+        },
+        {
+          "text": "college.",
+          "startMs": 6350,
+          "endMs": 7000
+        },
+        {
+          "text": "Aria,",
+          "startMs": 7863,
+          "endMs": 8363
+        },
+        {
+          "text": "Guy",
+          "startMs": 8463,
+          "endMs": 8675
+        },
+        {
+          "text": "is",
+          "startMs": 8688,
+          "endMs": 8800
+        },
+        {
+          "text": "my",
+          "startMs": 8813,
+          "endMs": 8938
+        },
+        {
+          "text": "coworker",
+          "startMs": 8950,
+          "endMs": 9475
+        },
+        {
+          "text": "who",
+          "startMs": 9488,
+          "endMs": 9588
+        },
+        {
+          "text": "makes",
+          "startMs": 9600,
+          "endMs": 9850
+        },
+        {
+          "text": "the",
+          "startMs": 9863,
+          "endMs": 9950
+        },
+        {
+          "text": "best",
+          "startMs": 9963,
+          "endMs": 10288
+        },
+        {
+          "text": "jokes",
+          "startMs": 10300,
+          "endMs": 10613
+        },
+        {
+          "text": "in",
+          "startMs": 10625,
+          "endMs": 10713
+        },
+        {
+          "text": "our",
+          "startMs": 10725,
+          "endMs": 10850
+        },
+        {
+          "text": "office.",
+          "startMs": 10863,
+          "endMs": 11438
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guest1",
+      "text": "No pressure, then. Nice to meet you, Aria.",
+      "direction": "laughing",
+      "startMs": 12950,
+      "endMs": 16888,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 12950,
+          "endMs": 13238
+        },
+        {
+          "text": "pressure,",
+          "startMs": 13250,
+          "endMs": 13738
+        },
+        {
+          "text": "then.",
+          "startMs": 13963,
+          "endMs": 14325
+        },
+        {
+          "text": "Nice",
+          "startMs": 15200,
+          "endMs": 15513
+        },
+        {
+          "text": "to",
+          "startMs": 15525,
+          "endMs": 15613
+        },
+        {
+          "text": "meet",
+          "startMs": 15625,
+          "endMs": 15850
+        },
+        {
+          "text": "you,",
+          "startMs": 15863,
+          "endMs": 16050
+        },
+        {
+          "text": "Aria.",
+          "startMs": 16238,
+          "endMs": 16888
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "guest2",
+      "text": "Nice to meet you too. So you two work together? What do you do?",
+      "startMs": 18413,
+      "endMs": 23650,
+      "words": [
+        {
+          "text": "Nice",
+          "startMs": 18413,
+          "endMs": 18788
+        },
+        {
+          "text": "to",
+          "startMs": 18800,
+          "endMs": 18888
+        },
+        {
+          "text": "meet",
+          "startMs": 18900,
+          "endMs": 19075
+        },
+        {
+          "text": "you",
+          "startMs": 19088,
+          "endMs": 19225
+        },
+        {
+          "text": "too.",
+          "startMs": 19238,
+          "endMs": 19675
+        },
+        {
+          "text": "So",
+          "startMs": 20538,
+          "endMs": 20738
+        },
+        {
+          "text": "you",
+          "startMs": 20750,
+          "endMs": 20950
+        },
+        {
+          "text": "two",
+          "startMs": 20963,
+          "endMs": 21175
+        },
+        {
+          "text": "work",
+          "startMs": 21188,
+          "endMs": 21400
+        },
+        {
+          "text": "together?",
+          "startMs": 21413,
+          "endMs": 21913
+        },
+        {
+          "text": "What",
+          "startMs": 22775,
+          "endMs": 23025
+        },
+        {
+          "text": "do",
+          "startMs": 23038,
+          "endMs": 23100
+        },
+        {
+          "text": "you",
+          "startMs": 23113,
+          "endMs": 23225
+        },
+        {
+          "text": "do?",
+          "startMs": 23238,
+          "endMs": 23650
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guest1",
+      "text": "We're both in product design. Jenny's the one with the good ideas, and I'm the one who makes them look nice. How about you?",
+      "startMs": 25163,
+      "endMs": 33100,
+      "words": [
+        {
+          "text": "We're",
+          "startMs": 25163,
+          "endMs": 25388
+        },
+        {
+          "text": "both",
+          "startMs": 25413,
+          "endMs": 25663
+        },
+        {
+          "text": "in",
+          "startMs": 25688,
+          "endMs": 25800
+        },
+        {
+          "text": "product",
+          "startMs": 25825,
+          "endMs": 26200
+        },
+        {
+          "text": "design.",
+          "startMs": 26225,
+          "endMs": 26750
+        },
+        {
+          "text": "Jenny's",
+          "startMs": 27638,
+          "endMs": 28038
+        },
+        {
+          "text": "the",
+          "startMs": 28063,
+          "endMs": 28163
+        },
+        {
+          "text": "one",
+          "startMs": 28175,
+          "endMs": 28350
+        },
+        {
+          "text": "with",
+          "startMs": 28375,
+          "endMs": 28513
+        },
+        {
+          "text": "the",
+          "startMs": 28538,
+          "endMs": 28625
+        },
+        {
+          "text": "good",
+          "startMs": 28650,
+          "endMs": 28813
+        },
+        {
+          "text": "ideas,",
+          "startMs": 28838,
+          "endMs": 29338
+        },
+        {
+          "text": "and",
+          "startMs": 29538,
+          "endMs": 29675
+        },
+        {
+          "text": "I'm",
+          "startMs": 29700,
+          "endMs": 29800
+        },
+        {
+          "text": "the",
+          "startMs": 29825,
+          "endMs": 29925
+        },
+        {
+          "text": "one",
+          "startMs": 29938,
+          "endMs": 30100
+        },
+        {
+          "text": "who",
+          "startMs": 30125,
+          "endMs": 30225
+        },
+        {
+          "text": "makes",
+          "startMs": 30250,
+          "endMs": 30475
+        },
+        {
+          "text": "them",
+          "startMs": 30500,
+          "endMs": 30638
+        },
+        {
+          "text": "look",
+          "startMs": 30650,
+          "endMs": 30813
+        },
+        {
+          "text": "nice.",
+          "startMs": 30825,
+          "endMs": 31263
+        },
+        {
+          "text": "How",
+          "startMs": 32138,
+          "endMs": 32375
+        },
+        {
+          "text": "about",
+          "startMs": 32388,
+          "endMs": 32700
+        },
+        {
+          "text": "you?",
+          "startMs": 32725,
+          "endMs": 33100
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guest2",
+      "text": "I'm a nurse at the children's hospital. Mostly night shifts, so a dinner party on a Saturday is a rare treat.",
+      "key": true,
+      "startMs": 34625,
+      "endMs": 41363,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 34625,
+          "endMs": 34825
+        },
+        {
+          "text": "a",
+          "startMs": 34838,
+          "endMs": 34875
+        },
+        {
+          "text": "nurse",
+          "startMs": 34888,
+          "endMs": 35238
+        },
+        {
+          "text": "at",
+          "startMs": 35250,
+          "endMs": 35300
+        },
+        {
+          "text": "the",
+          "startMs": 35313,
+          "endMs": 35400
+        },
+        {
+          "text": "children's",
+          "startMs": 35413,
+          "endMs": 35825
+        },
+        {
+          "text": "hospital.",
+          "startMs": 35838,
+          "endMs": 36425
+        },
+        {
+          "text": "Mostly",
+          "startMs": 37300,
+          "endMs": 37775
+        },
+        {
+          "text": "night",
+          "startMs": 37788,
+          "endMs": 38050
+        },
+        {
+          "text": "shifts,",
+          "startMs": 38063,
+          "endMs": 38538
+        },
+        {
+          "text": "so",
+          "startMs": 38738,
+          "endMs": 38913
+        },
+        {
+          "text": "a",
+          "startMs": 38925,
+          "endMs": 39000
+        },
+        {
+          "text": "dinner",
+          "startMs": 39013,
+          "endMs": 39288
+        },
+        {
+          "text": "party",
+          "startMs": 39300,
+          "endMs": 39638
+        },
+        {
+          "text": "on",
+          "startMs": 39650,
+          "endMs": 39763
+        },
+        {
+          "text": "a",
+          "startMs": 39775,
+          "endMs": 39838
+        },
+        {
+          "text": "Saturday",
+          "startMs": 39850,
+          "endMs": 40388
+        },
+        {
+          "text": "is",
+          "startMs": 40400,
+          "endMs": 40525
+        },
+        {
+          "text": "a",
+          "startMs": 40538,
+          "endMs": 40613
+        },
+        {
+          "text": "rare",
+          "startMs": 40625,
+          "endMs": 40875
+        },
+        {
+          "text": "treat.",
+          "startMs": 40888,
+          "endMs": 41363
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "host",
+      "text": "Speaking of dinner, I want to double-check something. Aria, you mentioned you're vegetarian, right? I made a mushroom risotto just for you, and everything else is labeled.",
+      "startMs": 42875,
+      "endMs": 53450,
+      "words": [
+        {
+          "text": "Speaking",
+          "startMs": 42875,
+          "endMs": 43338
+        },
+        {
+          "text": "of",
+          "startMs": 43350,
+          "endMs": 43438
+        },
+        {
+          "text": "dinner,",
+          "startMs": 43450,
+          "endMs": 43825
+        },
+        {
+          "text": "I",
+          "startMs": 44025,
+          "endMs": 44050
+        },
+        {
+          "text": "want",
+          "startMs": 44063,
+          "endMs": 44263
+        },
+        {
+          "text": "to",
+          "startMs": 44275,
+          "endMs": 44350
+        },
+        {
+          "text": "double-check",
+          "startMs": 44363,
+          "endMs": 44850
+        },
+        {
+          "text": "something.",
+          "startMs": 44863,
+          "endMs": 45400
+        },
+        {
+          "text": "Aria,",
+          "startMs": 46263,
+          "endMs": 46775
+        },
+        {
+          "text": "you",
+          "startMs": 46975,
+          "endMs": 47063
+        },
+        {
+          "text": "mentioned",
+          "startMs": 47075,
+          "endMs": 47450
+        },
+        {
+          "text": "you're",
+          "startMs": 47463,
+          "endMs": 47563
+        },
+        {
+          "text": "vegetarian,",
+          "startMs": 47575,
+          "endMs": 48338
+        },
+        {
+          "text": "right?",
+          "startMs": 48525,
+          "endMs": 48950
+        },
+        {
+          "text": "I",
+          "startMs": 49813,
+          "endMs": 49938
+        },
+        {
+          "text": "made",
+          "startMs": 49950,
+          "endMs": 50138
+        },
+        {
+          "text": "a",
+          "startMs": 50150,
+          "endMs": 50200
+        },
+        {
+          "text": "mushroom",
+          "startMs": 50213,
+          "endMs": 50625
+        },
+        {
+          "text": "risotto",
+          "startMs": 50638,
+          "endMs": 51063
+        },
+        {
+          "text": "just",
+          "startMs": 51075,
+          "endMs": 51350
+        },
+        {
+          "text": "for",
+          "startMs": 51363,
+          "endMs": 51488
+        },
+        {
+          "text": "you,",
+          "startMs": 51500,
+          "endMs": 51763
+        },
+        {
+          "text": "and",
+          "startMs": 52000,
+          "endMs": 52163
+        },
+        {
+          "text": "everything",
+          "startMs": 52175,
+          "endMs": 52600
+        },
+        {
+          "text": "else",
+          "startMs": 52613,
+          "endMs": 52813
+        },
+        {
+          "text": "is",
+          "startMs": 52825,
+          "endMs": 52963
+        },
+        {
+          "text": "labeled.",
+          "startMs": 52975,
+          "endMs": 53450
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guest2",
+      "text": "That's so thoughtful. You really didn't have to go to all that trouble.",
+      "key": true,
+      "startMs": 54963,
+      "endMs": 59225,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 54963,
+          "endMs": 55313
+        },
+        {
+          "text": "so",
+          "startMs": 55325,
+          "endMs": 55500
+        },
+        {
+          "text": "thoughtful.",
+          "startMs": 55513,
+          "endMs": 56088
+        },
+        {
+          "text": "You",
+          "startMs": 56963,
+          "endMs": 57175
+        },
+        {
+          "text": "really",
+          "startMs": 57188,
+          "endMs": 57450
+        },
+        {
+          "text": "didn't",
+          "startMs": 57463,
+          "endMs": 57713
+        },
+        {
+          "text": "have",
+          "startMs": 57725,
+          "endMs": 57925
+        },
+        {
+          "text": "to",
+          "startMs": 57938,
+          "endMs": 58038
+        },
+        {
+          "text": "go",
+          "startMs": 58050,
+          "endMs": 58213
+        },
+        {
+          "text": "to",
+          "startMs": 58225,
+          "endMs": 58325
+        },
+        {
+          "text": "all",
+          "startMs": 58338,
+          "endMs": 58538
+        },
+        {
+          "text": "that",
+          "startMs": 58550,
+          "endMs": 58750
+        },
+        {
+          "text": "trouble.",
+          "startMs": 58763,
+          "endMs": 59225
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "host",
+      "text": "Not at all. And Guy, I remembered your nut allergy. There are no nuts in anything tonight, not even the dessert.",
+      "startMs": 60750,
+      "endMs": 68713,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 60750,
+          "endMs": 61025
+        },
+        {
+          "text": "at",
+          "startMs": 61038,
+          "endMs": 61138
+        },
+        {
+          "text": "all.",
+          "startMs": 61150,
+          "endMs": 61538
+        },
+        {
+          "text": "And",
+          "startMs": 62400,
+          "endMs": 62588
+        },
+        {
+          "text": "Guy,",
+          "startMs": 62600,
+          "endMs": 62988
+        },
+        {
+          "text": "I",
+          "startMs": 63175,
+          "endMs": 63275
+        },
+        {
+          "text": "remembered",
+          "startMs": 63288,
+          "endMs": 63700
+        },
+        {
+          "text": "your",
+          "startMs": 63713,
+          "endMs": 63825
+        },
+        {
+          "text": "nut",
+          "startMs": 63838,
+          "endMs": 64050
+        },
+        {
+          "text": "allergy.",
+          "startMs": 64063,
+          "endMs": 64688
+        },
+        {
+          "text": "There",
+          "startMs": 65550,
+          "endMs": 65738
+        },
+        {
+          "text": "are",
+          "startMs": 65750,
+          "endMs": 65825
+        },
+        {
+          "text": "no",
+          "startMs": 65838,
+          "endMs": 66025
+        },
+        {
+          "text": "nuts",
+          "startMs": 66038,
+          "endMs": 66363
+        },
+        {
+          "text": "in",
+          "startMs": 66375,
+          "endMs": 66513
+        },
+        {
+          "text": "anything",
+          "startMs": 66525,
+          "endMs": 66938
+        },
+        {
+          "text": "tonight,",
+          "startMs": 66950,
+          "endMs": 67450
+        },
+        {
+          "text": "not",
+          "startMs": 67625,
+          "endMs": 67863
+        },
+        {
+          "text": "even",
+          "startMs": 67875,
+          "endMs": 68063
+        },
+        {
+          "text": "the",
+          "startMs": 68075,
+          "endMs": 68163
+        },
+        {
+          "text": "dessert.",
+          "startMs": 68175,
+          "endMs": 68713
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guest1",
+      "text": "You're the best. Usually I'm the guy asking a hundred questions about every dish.",
+      "startMs": 70225,
+      "endMs": 75350,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 70225,
+          "endMs": 70450
+        },
+        {
+          "text": "the",
+          "startMs": 70475,
+          "endMs": 70588
+        },
+        {
+          "text": "best.",
+          "startMs": 70600,
+          "endMs": 71125
+        },
+        {
+          "text": "Usually",
+          "startMs": 71988,
+          "endMs": 72500
+        },
+        {
+          "text": "I'm",
+          "startMs": 72525,
+          "endMs": 72650
+        },
+        {
+          "text": "the",
+          "startMs": 72675,
+          "endMs": 72775
+        },
+        {
+          "text": "guy",
+          "startMs": 72800,
+          "endMs": 73000
+        },
+        {
+          "text": "asking",
+          "startMs": 73013,
+          "endMs": 73413
+        },
+        {
+          "text": "a",
+          "startMs": 73438,
+          "endMs": 73488
+        },
+        {
+          "text": "hundred",
+          "startMs": 73513,
+          "endMs": 73850
+        },
+        {
+          "text": "questions",
+          "startMs": 73875,
+          "endMs": 74350
+        },
+        {
+          "text": "about",
+          "startMs": 74363,
+          "endMs": 74663
+        },
+        {
+          "text": "every",
+          "startMs": 74675,
+          "endMs": 74900
+        },
+        {
+          "text": "dish.",
+          "startMs": 74913,
+          "endMs": 75350
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "host",
+      "text": "Okay, before we eat, I'd like to say a few words. Everyone grab a glass.",
+      "startMs": 76888,
+      "endMs": 82450,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 76888,
+          "endMs": 77388
+        },
+        {
+          "text": "before",
+          "startMs": 77538,
+          "endMs": 77913
+        },
+        {
+          "text": "we",
+          "startMs": 77925,
+          "endMs": 78075
+        },
+        {
+          "text": "eat,",
+          "startMs": 78088,
+          "endMs": 78438
+        },
+        {
+          "text": "I'd",
+          "startMs": 78638,
+          "endMs": 78775
+        },
+        {
+          "text": "like",
+          "startMs": 78788,
+          "endMs": 78975
+        },
+        {
+          "text": "to",
+          "startMs": 78988,
+          "endMs": 79075
+        },
+        {
+          "text": "say",
+          "startMs": 79088,
+          "endMs": 79288
+        },
+        {
+          "text": "a",
+          "startMs": 79300,
+          "endMs": 79350
+        },
+        {
+          "text": "few",
+          "startMs": 79363,
+          "endMs": 79563
+        },
+        {
+          "text": "words.",
+          "startMs": 79575,
+          "endMs": 80138
+        },
+        {
+          "text": "Everyone",
+          "startMs": 81000,
+          "endMs": 81463
+        },
+        {
+          "text": "grab",
+          "startMs": 81475,
+          "endMs": 81725
+        },
+        {
+          "text": "a",
+          "startMs": 81738,
+          "endMs": 81800
+        },
+        {
+          "text": "glass.",
+          "startMs": 81813,
+          "endMs": 82450
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "host",
+      "text": "This has been a long, busy year for all of us. I'm so grateful to have people in my life who make the hard weeks easier. Here's to good food, good friends, and new ones.",
+      "key": true,
+      "direction": "warm",
+      "startMs": 83963,
+      "endMs": 95088,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 83963,
+          "endMs": 84188
+        },
+        {
+          "text": "has",
+          "startMs": 84200,
+          "endMs": 84325
+        },
+        {
+          "text": "been",
+          "startMs": 84338,
+          "endMs": 84513
+        },
+        {
+          "text": "a",
+          "startMs": 84525,
+          "endMs": 84600
+        },
+        {
+          "text": "long,",
+          "startMs": 84613,
+          "endMs": 85063
+        },
+        {
+          "text": "busy",
+          "startMs": 85275,
+          "endMs": 85525
+        },
+        {
+          "text": "year",
+          "startMs": 85538,
+          "endMs": 85763
+        },
+        {
+          "text": "for",
+          "startMs": 85775,
+          "endMs": 85963
+        },
+        {
+          "text": "all",
+          "startMs": 85975,
+          "endMs": 86138
+        },
+        {
+          "text": "of",
+          "startMs": 86150,
+          "endMs": 86250
+        },
+        {
+          "text": "us.",
+          "startMs": 86263,
+          "endMs": 86700
+        },
+        {
+          "text": "I'm",
+          "startMs": 87575,
+          "endMs": 87763
+        },
+        {
+          "text": "so",
+          "startMs": 87775,
+          "endMs": 88063
+        },
+        {
+          "text": "grateful",
+          "startMs": 88075,
+          "endMs": 88550
+        },
+        {
+          "text": "to",
+          "startMs": 88563,
+          "endMs": 88638
+        },
+        {
+          "text": "have",
+          "startMs": 88650,
+          "endMs": 88800
+        },
+        {
+          "text": "people",
+          "startMs": 88813,
+          "endMs": 89113
+        },
+        {
+          "text": "in",
+          "startMs": 89125,
+          "endMs": 89200
+        },
+        {
+          "text": "my",
+          "startMs": 89213,
+          "endMs": 89363
+        },
+        {
+          "text": "life",
+          "startMs": 89375,
+          "endMs": 89713
+        },
+        {
+          "text": "who",
+          "startMs": 89725,
+          "endMs": 89825
+        },
+        {
+          "text": "make",
+          "startMs": 89838,
+          "endMs": 90025
+        },
+        {
+          "text": "the",
+          "startMs": 90038,
+          "endMs": 90113
+        },
+        {
+          "text": "hard",
+          "startMs": 90125,
+          "endMs": 90438
+        },
+        {
+          "text": "weeks",
+          "startMs": 90450,
+          "endMs": 90725
+        },
+        {
+          "text": "easier.",
+          "startMs": 90738,
+          "endMs": 91263
+        },
+        {
+          "text": "Here's",
+          "startMs": 92125,
+          "endMs": 92438
+        },
+        {
+          "text": "to",
+          "startMs": 92450,
+          "endMs": 92550
+        },
+        {
+          "text": "good",
+          "startMs": 92563,
+          "endMs": 92775
+        },
+        {
+          "text": "food,",
+          "startMs": 92788,
+          "endMs": 93213
+        },
+        {
+          "text": "good",
+          "startMs": 93363,
+          "endMs": 93563
+        },
+        {
+          "text": "friends,",
+          "startMs": 93575,
+          "endMs": 94075
+        },
+        {
+          "text": "and",
+          "startMs": 94238,
+          "endMs": 94388
+        },
+        {
+          "text": "new",
+          "startMs": 94400,
+          "endMs": 94575
+        },
+        {
+          "text": "ones.",
+          "startMs": 94588,
+          "endMs": 95088
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "guest1",
+      "text": "Cheers! And here's to our host, who clearly planned this better than our last product launch.",
+      "direction": "laughing",
+      "startMs": 96613,
+      "endMs": 102238,
+      "words": [
+        {
+          "text": "Cheers!",
+          "startMs": 96613,
+          "endMs": 97400
+        },
+        {
+          "text": "And",
+          "startMs": 98263,
+          "endMs": 98425
+        },
+        {
+          "text": "here's",
+          "startMs": 98438,
+          "endMs": 98688
+        },
+        {
+          "text": "to",
+          "startMs": 98700,
+          "endMs": 98813
+        },
+        {
+          "text": "our",
+          "startMs": 98825,
+          "endMs": 98963
+        },
+        {
+          "text": "host,",
+          "startMs": 98975,
+          "endMs": 99375
+        },
+        {
+          "text": "who",
+          "startMs": 99588,
+          "endMs": 99700
+        },
+        {
+          "text": "clearly",
+          "startMs": 99713,
+          "endMs": 100100
+        },
+        {
+          "text": "planned",
+          "startMs": 100113,
+          "endMs": 100425
+        },
+        {
+          "text": "this",
+          "startMs": 100438,
+          "endMs": 100575
+        },
+        {
+          "text": "better",
+          "startMs": 100588,
+          "endMs": 100863
+        },
+        {
+          "text": "than",
+          "startMs": 100875,
+          "endMs": 100988
+        },
+        {
+          "text": "our",
+          "startMs": 101000,
+          "endMs": 101113
+        },
+        {
+          "text": "last",
+          "startMs": 101125,
+          "endMs": 101425
+        },
+        {
+          "text": "product",
+          "startMs": 101438,
+          "endMs": 101775
+        },
+        {
+          "text": "launch.",
+          "startMs": 101788,
+          "endMs": 102238
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "guest2",
+      "text": "Cheers! Everything smells amazing. Jenny, you've outdone yourself.",
+      "key": true,
+      "startMs": 103750,
+      "endMs": 109425,
+      "words": [
+        {
+          "text": "Cheers!",
+          "startMs": 103750,
+          "endMs": 104450
+        },
+        {
+          "text": "Everything",
+          "startMs": 105313,
+          "endMs": 105838
+        },
+        {
+          "text": "smells",
+          "startMs": 105850,
+          "endMs": 106225
+        },
+        {
+          "text": "amazing.",
+          "startMs": 106238,
+          "endMs": 106813
+        },
+        {
+          "text": "Jenny,",
+          "startMs": 107688,
+          "endMs": 108100
+        },
+        {
+          "text": "you've",
+          "startMs": 108263,
+          "endMs": 108400
+        },
+        {
+          "text": "outdone",
+          "startMs": 108413,
+          "endMs": 108800
+        },
+        {
+          "text": "yourself.",
+          "startMs": 108813,
+          "endMs": 109425
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "host",
+      "text": "Thank you. Please, dig in. And make sure you save room for dessert. It's a chocolate cake, and it's enormous.",
+      "startMs": 110938,
+      "endMs": 119563,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 110938,
+          "endMs": 111225
+        },
+        {
+          "text": "you.",
+          "startMs": 111238,
+          "endMs": 111575
+        },
+        {
+          "text": "Please,",
+          "startMs": 112438,
+          "endMs": 112950
+        },
+        {
+          "text": "dig",
+          "startMs": 113125,
+          "endMs": 113325
+        },
+        {
+          "text": "in.",
+          "startMs": 113338,
+          "endMs": 113650
+        },
+        {
+          "text": "And",
+          "startMs": 114513,
+          "endMs": 114688
+        },
+        {
+          "text": "make",
+          "startMs": 114700,
+          "endMs": 114888
+        },
+        {
+          "text": "sure",
+          "startMs": 114900,
+          "endMs": 115113
+        },
+        {
+          "text": "you",
+          "startMs": 115125,
+          "endMs": 115250
+        },
+        {
+          "text": "save",
+          "startMs": 115263,
+          "endMs": 115575
+        },
+        {
+          "text": "room",
+          "startMs": 115588,
+          "endMs": 115775
+        },
+        {
+          "text": "for",
+          "startMs": 115788,
+          "endMs": 115938
+        },
+        {
+          "text": "dessert.",
+          "startMs": 115950,
+          "endMs": 116500
+        },
+        {
+          "text": "It's",
+          "startMs": 117363,
+          "endMs": 117550
+        },
+        {
+          "text": "a",
+          "startMs": 117563,
+          "endMs": 117625
+        },
+        {
+          "text": "chocolate",
+          "startMs": 117638,
+          "endMs": 118075
+        },
+        {
+          "text": "cake,",
+          "startMs": 118088,
+          "endMs": 118463
+        },
+        {
+          "text": "and",
+          "startMs": 118613,
+          "endMs": 118713
+        },
+        {
+          "text": "it's",
+          "startMs": 118725,
+          "endMs": 118863
+        },
+        {
+          "text": "enormous.",
+          "startMs": 118875,
+          "endMs": 119563
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "guest2",
+      "text": "Well, I'm off tonight and nobody's paging me, so I'm definitely having two slices.",
+      "startMs": 121075,
+      "endMs": 125938,
+      "words": [
+        {
+          "text": "Well,",
+          "startMs": 121075,
+          "endMs": 121450
+        },
+        {
+          "text": "I'm",
+          "startMs": 121575,
+          "endMs": 121688
+        },
+        {
+          "text": "off",
+          "startMs": 121700,
+          "endMs": 121925
+        },
+        {
+          "text": "tonight",
+          "startMs": 121938,
+          "endMs": 122363
+        },
+        {
+          "text": "and",
+          "startMs": 122375,
+          "endMs": 122500
+        },
+        {
+          "text": "nobody's",
+          "startMs": 122513,
+          "endMs": 122950
+        },
+        {
+          "text": "paging",
+          "startMs": 122963,
+          "endMs": 123363
+        },
+        {
+          "text": "me,",
+          "startMs": 123375,
+          "endMs": 123613
+        },
+        {
+          "text": "so",
+          "startMs": 123875,
+          "endMs": 124025
+        },
+        {
+          "text": "I'm",
+          "startMs": 124038,
+          "endMs": 124163
+        },
+        {
+          "text": "definitely",
+          "startMs": 124175,
+          "endMs": 124688
+        },
+        {
+          "text": "having",
+          "startMs": 124700,
+          "endMs": 125013
+        },
+        {
+          "text": "two",
+          "startMs": 125025,
+          "endMs": 125225
+        },
+        {
+          "text": "slices.",
+          "startMs": 125238,
+          "endMs": 125938
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Introduce two people with a detail that starts a conversation",
+    "Check dietary needs warmly",
+    "Give a short toast"
+  ],
+  "preListening": [
+    "How do you introduce two friends who don't know each other?",
+    "What do you say when you give a toast in your language?"
+  ],
+  "opinions": [
+    "A good host introduces guests with something interesting about each one.",
+    "Hosts should always ask about food allergies.",
+    "Toasts should be short."
+  ],
+  "vocabulary": [
+    {
+      "term": "coworker",
+      "meaning": "Someone who works at the same company.",
+      "example": "Guy is my coworker."
+    },
+    {
+      "term": "night shift",
+      "meaning": "Working hours during the night.",
+      "example": "Mostly night shifts"
+    },
+    {
+      "term": "a rare treat",
+      "meaning": "Something nice that doesn't happen often.",
+      "example": "a dinner party on a Saturday is a rare treat"
+    },
+    {
+      "term": "vegetarian",
+      "meaning": "A person who doesn't eat meat.",
+      "example": "you're vegetarian, right?"
+    },
+    {
+      "term": "labeled",
+      "meaning": "Marked with a small sign or note.",
+      "example": "everything else is labeled"
+    },
+    {
+      "term": "thoughtful",
+      "meaning": "Showing care for others.",
+      "example": "That's so thoughtful."
+    },
+    {
+      "term": "grateful",
+      "meaning": "Thankful.",
+      "example": "I'm so grateful to have people in my life…"
+    },
+    {
+      "term": "Here's to…",
+      "meaning": "Words to start a toast.",
+      "example": "Here's to good food, good friends, and new ones."
+    },
+    {
+      "term": "save room for",
+      "meaning": "Leave space in your stomach for later food.",
+      "example": "save room for dessert"
+    },
+    {
+      "term": "outdo yourself",
+      "meaning": "Do even better than usual.",
+      "example": "Jenny, you've outdone yourself.",
+      "kind": "idiom"
+    },
+    {
+      "term": "dig in",
+      "meaning": "Start eating (casual).",
+      "example": "Please, dig in.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How does Jenny know Aria?",
+      "choices": [
+        "From work",
+        "From college",
+        "From the gym",
+        "From the hospital"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "What does Aria do?",
+      "choices": [
+        "Product designer",
+        "Nurse at a children's hospital",
+        "Chef",
+        "Teacher"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What did Jenny make for Aria?",
+      "choices": [
+        "A salad",
+        "A mushroom risotto",
+        "Pasta",
+        "Soup"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q4",
+      "question": "What did Jenny avoid in every dish?",
+      "choices": [
+        "Meat",
+        "Nuts",
+        "Dairy",
+        "Gluten"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q5",
+      "question": "A host made something special for you. How can you thank them?",
+      "choices": [
+        "That's so thoughtful. You really didn't have to go to all that trouble.",
+        "Finally.",
+        "I guess that's fine."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Introductions with a hook",
+      "body": "When Americans introduce people, they often add a fun detail (\"makes the best jokes in our office\"). It gives both people something easy to talk about.",
+      "lineId": "l1"
+    },
+    {
+      "title": "Toasts",
+      "body": "A good toast is short: a feeling (grateful), a reason (hard weeks), and \"Here's to…\". Everyone answers \"Cheers!\"",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Introduce two people you know with one interesting detail each.",
+    "Give a three-sentence toast that ends with \"Here's to…\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about Jenny's dinner party.",
+    "keyPoints": [
+      "Jenny introduced Guy and Aria",
+      "a risotto for the vegetarian, no nuts for Guy",
+      "a toast to good friends",
+      "a huge chocolate cake"
+    ]
+  },
+  "investigation": [
+    "Find three ways to say \"Cheers!\" in other languages and the story behind one.",
+    "Plan a menu for four guests with one vegetarian and one allergy, in English."
+  ],
+  "related": [
+    "reservation-mixup",
+    "roommate-conflict"
+  ],
+  "durationMs": 126763
+}

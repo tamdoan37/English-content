@@ -1,0 +1,797 @@
+{
+  "id": "talking-about-family",
+  "title": "Talking About Your Family",
+  "level": "beginner",
+  "topicId": "relationships",
+  "summary": "Two new coworkers share a little about their families.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A break room with coffee and a window."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Coworker"
+    },
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Coworker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "jenny",
+      "text": "Is that your family in the photo on your desk?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 2263,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 50,
+          "endMs": 213
+        },
+        {
+          "text": "that",
+          "startMs": 225,
+          "endMs": 388
+        },
+        {
+          "text": "your",
+          "startMs": 400,
+          "endMs": 525
+        },
+        {
+          "text": "family",
+          "startMs": 538,
+          "endMs": 938
+        },
+        {
+          "text": "in",
+          "startMs": 950,
+          "endMs": 1038
+        },
+        {
+          "text": "the",
+          "startMs": 1050,
+          "endMs": 1125
+        },
+        {
+          "text": "photo",
+          "startMs": 1138,
+          "endMs": 1463
+        },
+        {
+          "text": "on",
+          "startMs": 1475,
+          "endMs": 1575
+        },
+        {
+          "text": "your",
+          "startMs": 1588,
+          "endMs": 1713
+        },
+        {
+          "text": "desk?",
+          "startMs": 1725,
+          "endMs": 2263
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "davis",
+      "text": "Yeah, that's my parents, my sister and me at the beach last summer.",
+      "key": true,
+      "startMs": 3775,
+      "endMs": 7713,
+      "words": [
+        {
+          "text": "Yeah,",
+          "startMs": 3775,
+          "endMs": 4150
+        },
+        {
+          "text": "that's",
+          "startMs": 4363,
+          "endMs": 4625
+        },
+        {
+          "text": "my",
+          "startMs": 4638,
+          "endMs": 4788
+        },
+        {
+          "text": "parents,",
+          "startMs": 4800,
+          "endMs": 5300
+        },
+        {
+          "text": "my",
+          "startMs": 5475,
+          "endMs": 5650
+        },
+        {
+          "text": "sister",
+          "startMs": 5663,
+          "endMs": 6125
+        },
+        {
+          "text": "and",
+          "startMs": 6213,
+          "endMs": 6275
+        },
+        {
+          "text": "me",
+          "startMs": 6288,
+          "endMs": 6488
+        },
+        {
+          "text": "at",
+          "startMs": 6500,
+          "endMs": 6600
+        },
+        {
+          "text": "the",
+          "startMs": 6613,
+          "endMs": 6700
+        },
+        {
+          "text": "beach",
+          "startMs": 6713,
+          "endMs": 6975
+        },
+        {
+          "text": "last",
+          "startMs": 6988,
+          "endMs": 7300
+        },
+        {
+          "text": "summer.",
+          "startMs": 7313,
+          "endMs": 7713
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "jenny",
+      "text": "Aw, nice. Do they live around here?",
+      "startMs": 9225,
+      "endMs": 12200,
+      "words": [
+        {
+          "text": "Aw,",
+          "startMs": 9225,
+          "endMs": 9563
+        },
+        {
+          "text": "nice.",
+          "startMs": 9675,
+          "endMs": 10213
+        },
+        {
+          "text": "Do",
+          "startMs": 11075,
+          "endMs": 11200
+        },
+        {
+          "text": "they",
+          "startMs": 11213,
+          "endMs": 11350
+        },
+        {
+          "text": "live",
+          "startMs": 11363,
+          "endMs": 11525
+        },
+        {
+          "text": "around",
+          "startMs": 11538,
+          "endMs": 11850
+        },
+        {
+          "text": "here?",
+          "startMs": 11863,
+          "endMs": 12200
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "davis",
+      "text": "My parents live in Texas. My sister lives in Chicago. She's a nurse.",
+      "startMs": 13713,
+      "endMs": 19575,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 13713,
+          "endMs": 13913
+        },
+        {
+          "text": "parents",
+          "startMs": 13925,
+          "endMs": 14313
+        },
+        {
+          "text": "live",
+          "startMs": 14325,
+          "endMs": 14575
+        },
+        {
+          "text": "in",
+          "startMs": 14588,
+          "endMs": 14688
+        },
+        {
+          "text": "Texas.",
+          "startMs": 14700,
+          "endMs": 15288
+        },
+        {
+          "text": "My",
+          "startMs": 16150,
+          "endMs": 16363
+        },
+        {
+          "text": "sister",
+          "startMs": 16375,
+          "endMs": 16750
+        },
+        {
+          "text": "lives",
+          "startMs": 16763,
+          "endMs": 17050
+        },
+        {
+          "text": "in",
+          "startMs": 17063,
+          "endMs": 17150
+        },
+        {
+          "text": "Chicago.",
+          "startMs": 17163,
+          "endMs": 17775
+        },
+        {
+          "text": "She's",
+          "startMs": 18638,
+          "endMs": 18975
+        },
+        {
+          "text": "a",
+          "startMs": 18988,
+          "endMs": 19050
+        },
+        {
+          "text": "nurse.",
+          "startMs": 19063,
+          "endMs": 19575
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "jenny",
+      "text": "Wow, you're all over the place. Do you see them often?",
+      "key": true,
+      "startMs": 21100,
+      "endMs": 25013,
+      "words": [
+        {
+          "text": "Wow,",
+          "startMs": 21100,
+          "endMs": 21563
+        },
+        {
+          "text": "you're",
+          "startMs": 21763,
+          "endMs": 21950
+        },
+        {
+          "text": "all",
+          "startMs": 21963,
+          "endMs": 22138
+        },
+        {
+          "text": "over",
+          "startMs": 22150,
+          "endMs": 22338
+        },
+        {
+          "text": "the",
+          "startMs": 22350,
+          "endMs": 22450
+        },
+        {
+          "text": "place.",
+          "startMs": 22463,
+          "endMs": 23075
+        },
+        {
+          "text": "Do",
+          "startMs": 23938,
+          "endMs": 24050
+        },
+        {
+          "text": "you",
+          "startMs": 24063,
+          "endMs": 24163
+        },
+        {
+          "text": "see",
+          "startMs": 24175,
+          "endMs": 24350
+        },
+        {
+          "text": "them",
+          "startMs": 24363,
+          "endMs": 24513
+        },
+        {
+          "text": "often?",
+          "startMs": 24525,
+          "endMs": 25013
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "davis",
+      "text": "Not as much as I'd like. We video chat every Sunday, though.",
+      "startMs": 26525,
+      "endMs": 30963,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 26525,
+          "endMs": 26813
+        },
+        {
+          "text": "as",
+          "startMs": 26825,
+          "endMs": 26938
+        },
+        {
+          "text": "much",
+          "startMs": 26950,
+          "endMs": 27150
+        },
+        {
+          "text": "as",
+          "startMs": 27163,
+          "endMs": 27275
+        },
+        {
+          "text": "I'd",
+          "startMs": 27288,
+          "endMs": 27488
+        },
+        {
+          "text": "like.",
+          "startMs": 27500,
+          "endMs": 27900
+        },
+        {
+          "text": "We",
+          "startMs": 28763,
+          "endMs": 28950
+        },
+        {
+          "text": "video",
+          "startMs": 28963,
+          "endMs": 29325
+        },
+        {
+          "text": "chat",
+          "startMs": 29338,
+          "endMs": 29613
+        },
+        {
+          "text": "every",
+          "startMs": 29625,
+          "endMs": 29850
+        },
+        {
+          "text": "Sunday,",
+          "startMs": 29863,
+          "endMs": 30338
+        },
+        {
+          "text": "though.",
+          "startMs": 30625,
+          "endMs": 30963
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "jenny",
+      "text": "That's sweet. I have two younger brothers. They're both in college.",
+      "direction": "smiling",
+      "startMs": 32488,
+      "endMs": 38138,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 32488,
+          "endMs": 32863
+        },
+        {
+          "text": "sweet.",
+          "startMs": 32875,
+          "endMs": 33400
+        },
+        {
+          "text": "I",
+          "startMs": 34250,
+          "endMs": 34438
+        },
+        {
+          "text": "have",
+          "startMs": 34450,
+          "endMs": 34688
+        },
+        {
+          "text": "two",
+          "startMs": 34700,
+          "endMs": 34925
+        },
+        {
+          "text": "younger",
+          "startMs": 34938,
+          "endMs": 35350
+        },
+        {
+          "text": "brothers.",
+          "startMs": 35363,
+          "endMs": 35950
+        },
+        {
+          "text": "They're",
+          "startMs": 36800,
+          "endMs": 37063
+        },
+        {
+          "text": "both",
+          "startMs": 37075,
+          "endMs": 37375
+        },
+        {
+          "text": "in",
+          "startMs": 37388,
+          "endMs": 37525
+        },
+        {
+          "text": "college.",
+          "startMs": 37538,
+          "endMs": 38138
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "davis",
+      "text": "Are you close with them?",
+      "key": true,
+      "startMs": 39650,
+      "endMs": 40750,
+      "words": [
+        {
+          "text": "Are",
+          "startMs": 39650,
+          "endMs": 39775
+        },
+        {
+          "text": "you",
+          "startMs": 39788,
+          "endMs": 39913
+        },
+        {
+          "text": "close",
+          "startMs": 39925,
+          "endMs": 40225
+        },
+        {
+          "text": "with",
+          "startMs": 40238,
+          "endMs": 40388
+        },
+        {
+          "text": "them?",
+          "startMs": 40400,
+          "endMs": 40750
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "jenny",
+      "text": "Pretty close. They text me when they need money!",
+      "direction": "laughing",
+      "startMs": 42275,
+      "endMs": 46138,
+      "words": [
+        {
+          "text": "Pretty",
+          "startMs": 42275,
+          "endMs": 43225
+        },
+        {
+          "text": "close.",
+          "startMs": 44075,
+          "endMs": 44288
+        },
+        {
+          "text": "They",
+          "startMs": 44300,
+          "endMs": 44675
+        },
+        {
+          "text": "text",
+          "startMs": 44688,
+          "endMs": 44850
+        },
+        {
+          "text": "me",
+          "startMs": 44863,
+          "endMs": 45013
+        },
+        {
+          "text": "when",
+          "startMs": 45025,
+          "endMs": 45138
+        },
+        {
+          "text": "they",
+          "startMs": 45150,
+          "endMs": 45400
+        },
+        {
+          "text": "need",
+          "startMs": 45413,
+          "endMs": 45838
+        },
+        {
+          "text": "money!",
+          "startMs": 45838,
+          "endMs": 46138
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "davis",
+      "text": "Ha! That sounds like my sister ten years ago.",
+      "startMs": 47338,
+      "endMs": 50800,
+      "words": [
+        {
+          "text": "Ha!",
+          "startMs": 47338,
+          "endMs": 47725
+        },
+        {
+          "text": "That",
+          "startMs": 48588,
+          "endMs": 48838
+        },
+        {
+          "text": "sounds",
+          "startMs": 48850,
+          "endMs": 49125
+        },
+        {
+          "text": "like",
+          "startMs": 49138,
+          "endMs": 49288
+        },
+        {
+          "text": "my",
+          "startMs": 49300,
+          "endMs": 49425
+        },
+        {
+          "text": "sister",
+          "startMs": 49438,
+          "endMs": 49850
+        },
+        {
+          "text": "ten",
+          "startMs": 49863,
+          "endMs": 50113
+        },
+        {
+          "text": "years",
+          "startMs": 50125,
+          "endMs": 50413
+        },
+        {
+          "text": "ago.",
+          "startMs": 50425,
+          "endMs": 50800
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "jenny",
+      "text": "Family, right? I miss them, though.",
+      "key": true,
+      "startMs": 52313,
+      "endMs": 55613,
+      "words": [
+        {
+          "text": "Family,",
+          "startMs": 52313,
+          "endMs": 52850
+        },
+        {
+          "text": "right?",
+          "startMs": 53050,
+          "endMs": 53513
+        },
+        {
+          "text": "I",
+          "startMs": 54375,
+          "endMs": 54500
+        },
+        {
+          "text": "miss",
+          "startMs": 54513,
+          "endMs": 54763
+        },
+        {
+          "text": "them,",
+          "startMs": 54775,
+          "endMs": 55075
+        },
+        {
+          "text": "though.",
+          "startMs": 55263,
+          "endMs": 55613
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Talk about your family members",
+    "Ask simple questions about someone's family",
+    "Say how often you see people"
+  ],
+  "preListening": [
+    "How many people are in your family?",
+    "How often do you talk to your family?"
+  ],
+  "opinions": [
+    "It's good to live close to your family.",
+    "A weekly video call is enough to stay close.",
+    "Talking about family is a good way to make friends."
+  ],
+  "vocabulary": [
+    {
+      "term": "parents",
+      "meaning": "Your mother and father.",
+      "example": "my parents"
+    },
+    {
+      "term": "younger / older",
+      "meaning": "Born after you / before you.",
+      "example": "two younger brothers"
+    },
+    {
+      "term": "video chat",
+      "meaning": "Talk to someone on a call with video.",
+      "example": "We video chat every Sunday."
+    },
+    {
+      "term": "be close with (someone)",
+      "meaning": "Have a strong, friendly relationship.",
+      "example": "Are you close with them?"
+    },
+    {
+      "term": "text",
+      "meaning": "Send a message from your phone.",
+      "example": "They text me when they need money."
+    },
+    {
+      "term": "all over the place",
+      "meaning": "In many different places.",
+      "example": "You're all over the place.",
+      "kind": "idiom"
+    },
+    {
+      "term": "not as much as I'd like",
+      "meaning": "Less often than you want.",
+      "example": "Not as much as I'd like.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where does Davis's sister live?",
+      "choices": [
+        "Texas",
+        "Chicago",
+        "At the beach",
+        "In California"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "How often does Davis talk to his family?",
+      "choices": [
+        "Every day",
+        "Every Sunday",
+        "Once a month",
+        "Every summer"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What do Jenny's brothers do?",
+      "choices": [
+        "They're nurses",
+        "They're in college",
+        "They work at the bank",
+        "They live with her"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "Someone asks, \"Do you see your family often?\" You don't. What's a natural answer?",
+      "choices": [
+        "Not as much as I'd like.",
+        "All over the place.",
+        "That's sweet."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Family, right?\"",
+      "body": "\"Family, right?\" is a friendly way to say \"you know how families are\" — it invites the other person to agree and smile.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Describe your family in five sentences: who, where they live, and what they do.",
+    "Ask a friend one question about their family this week."
+  ],
+  "retell": {
+    "prompt": "Tell another coworker what you learned about Davis and Jenny.",
+    "keyPoints": [
+      "parents live in Texas",
+      "sister is a nurse",
+      "video chat every Sunday",
+      "two younger brothers in college"
+    ]
+  },
+  "investigation": [
+    "Make a simple family tree with English words: parents, brother, sister, cousin, aunt, uncle.",
+    "Notice how people in English shows talk about their families."
+  ],
+  "related": [
+    "birthday-invitation",
+    "catching-up"
+  ],
+  "nextChallenge": "neighbor-small-talk",
+  "durationMs": 56425
+}

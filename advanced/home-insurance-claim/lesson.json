@@ -1,0 +1,1952 @@
+{
+  "id": "home-insurance-claim",
+  "title": "Filing a Home Insurance Claim",
+  "level": "advanced",
+  "topicId": "home-housing",
+  "summary": "Water damage: describing it, the deductible and next steps with an insurance adjuster.",
+  "sceneKey": "apartment_window",
+  "scene": {
+    "description": "A phone call to a home insurance company the morning after a pipe burst."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "owner",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Homeowner"
+    },
+    {
+      "id": "agent",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Claims Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Thank you for calling. I'm sorry you're dealing with this. Can you tell me what happened?",
+      "startMs": 50,
+      "endMs": 5738,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 50,
+          "endMs": 300
+        },
+        {
+          "text": "you",
+          "startMs": 313,
+          "endMs": 400
+        },
+        {
+          "text": "for",
+          "startMs": 413,
+          "endMs": 575
+        },
+        {
+          "text": "calling.",
+          "startMs": 588,
+          "endMs": 1125
+        },
+        {
+          "text": "I'm",
+          "startMs": 1988,
+          "endMs": 2175
+        },
+        {
+          "text": "sorry",
+          "startMs": 2188,
+          "endMs": 2500
+        },
+        {
+          "text": "you're",
+          "startMs": 2513,
+          "endMs": 2650
+        },
+        {
+          "text": "dealing",
+          "startMs": 2663,
+          "endMs": 2975
+        },
+        {
+          "text": "with",
+          "startMs": 2988,
+          "endMs": 3113
+        },
+        {
+          "text": "this.",
+          "startMs": 3125,
+          "endMs": 3588
+        },
+        {
+          "text": "Can",
+          "startMs": 4450,
+          "endMs": 4600
+        },
+        {
+          "text": "you",
+          "startMs": 4613,
+          "endMs": 4700
+        },
+        {
+          "text": "tell",
+          "startMs": 4713,
+          "endMs": 4888
+        },
+        {
+          "text": "me",
+          "startMs": 4900,
+          "endMs": 5000
+        },
+        {
+          "text": "what",
+          "startMs": 5013,
+          "endMs": 5163
+        },
+        {
+          "text": "happened?",
+          "startMs": 5175,
+          "endMs": 5738
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "owner",
+      "text": "Last night, a pipe burst under the kitchen sink while we were asleep. By the time we woke up, there was about an inch of water across the kitchen and part of the living room.",
+      "key": true,
+      "startMs": 7250,
+      "endMs": 16488,
+      "words": [
+        {
+          "text": "Last",
+          "startMs": 7250,
+          "endMs": 7575
+        },
+        {
+          "text": "night,",
+          "startMs": 7588,
+          "endMs": 7838
+        },
+        {
+          "text": "a",
+          "startMs": 8075,
+          "endMs": 8150
+        },
+        {
+          "text": "pipe",
+          "startMs": 8175,
+          "endMs": 8425
+        },
+        {
+          "text": "burst",
+          "startMs": 8450,
+          "endMs": 8750
+        },
+        {
+          "text": "under",
+          "startMs": 8775,
+          "endMs": 8988
+        },
+        {
+          "text": "the",
+          "startMs": 9000,
+          "endMs": 9113
+        },
+        {
+          "text": "kitchen",
+          "startMs": 9138,
+          "endMs": 9500
+        },
+        {
+          "text": "sink",
+          "startMs": 9525,
+          "endMs": 9825
+        },
+        {
+          "text": "while",
+          "startMs": 9850,
+          "endMs": 10025
+        },
+        {
+          "text": "we",
+          "startMs": 10050,
+          "endMs": 10175
+        },
+        {
+          "text": "were",
+          "startMs": 10200,
+          "endMs": 10363
+        },
+        {
+          "text": "asleep.",
+          "startMs": 10388,
+          "endMs": 10838
+        },
+        {
+          "text": "By",
+          "startMs": 11700,
+          "endMs": 11863
+        },
+        {
+          "text": "the",
+          "startMs": 11875,
+          "endMs": 11988
+        },
+        {
+          "text": "time",
+          "startMs": 12013,
+          "endMs": 12250
+        },
+        {
+          "text": "we",
+          "startMs": 12263,
+          "endMs": 12375
+        },
+        {
+          "text": "woke",
+          "startMs": 12400,
+          "endMs": 12650
+        },
+        {
+          "text": "up,",
+          "startMs": 12663,
+          "endMs": 12875
+        },
+        {
+          "text": "there",
+          "startMs": 13138,
+          "endMs": 13263
+        },
+        {
+          "text": "was",
+          "startMs": 13275,
+          "endMs": 13388
+        },
+        {
+          "text": "about",
+          "startMs": 13400,
+          "endMs": 13638
+        },
+        {
+          "text": "an",
+          "startMs": 13650,
+          "endMs": 13763
+        },
+        {
+          "text": "inch",
+          "startMs": 13788,
+          "endMs": 13975
+        },
+        {
+          "text": "of",
+          "startMs": 13988,
+          "endMs": 14100
+        },
+        {
+          "text": "water",
+          "startMs": 14125,
+          "endMs": 14450
+        },
+        {
+          "text": "across",
+          "startMs": 14475,
+          "endMs": 14813
+        },
+        {
+          "text": "the",
+          "startMs": 14838,
+          "endMs": 14938
+        },
+        {
+          "text": "kitchen",
+          "startMs": 14963,
+          "endMs": 15338
+        },
+        {
+          "text": "and",
+          "startMs": 15363,
+          "endMs": 15463
+        },
+        {
+          "text": "part",
+          "startMs": 15475,
+          "endMs": 15688
+        },
+        {
+          "text": "of",
+          "startMs": 15700,
+          "endMs": 15775
+        },
+        {
+          "text": "the",
+          "startMs": 15800,
+          "endMs": 15888
+        },
+        {
+          "text": "living",
+          "startMs": 15913,
+          "endMs": 16225
+        },
+        {
+          "text": "room.",
+          "startMs": 16250,
+          "endMs": 16488
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "That sounds really stressful. Is everyone safe, and has the water been turned off?",
+      "startMs": 18025,
+      "endMs": 23225,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 18025,
+          "endMs": 18300
+        },
+        {
+          "text": "sounds",
+          "startMs": 18313,
+          "endMs": 18600
+        },
+        {
+          "text": "really",
+          "startMs": 18613,
+          "endMs": 18900
+        },
+        {
+          "text": "stressful.",
+          "startMs": 18913,
+          "endMs": 19588
+        },
+        {
+          "text": "Is",
+          "startMs": 20450,
+          "endMs": 20675
+        },
+        {
+          "text": "everyone",
+          "startMs": 20688,
+          "endMs": 21063
+        },
+        {
+          "text": "safe,",
+          "startMs": 21075,
+          "endMs": 21525
+        },
+        {
+          "text": "and",
+          "startMs": 21738,
+          "endMs": 21825
+        },
+        {
+          "text": "has",
+          "startMs": 21838,
+          "endMs": 22000
+        },
+        {
+          "text": "the",
+          "startMs": 22013,
+          "endMs": 22113
+        },
+        {
+          "text": "water",
+          "startMs": 22125,
+          "endMs": 22413
+        },
+        {
+          "text": "been",
+          "startMs": 22425,
+          "endMs": 22588
+        },
+        {
+          "text": "turned",
+          "startMs": 22600,
+          "endMs": 22838
+        },
+        {
+          "text": "off?",
+          "startMs": 22850,
+          "endMs": 23225
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "owner",
+      "text": "Yes, everyone's fine. I shut off the main water valve right away and called a plumber. He fixed the pipe this morning.",
+      "key": true,
+      "startMs": 24738,
+      "endMs": 32563,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 24738,
+          "endMs": 25100
+        },
+        {
+          "text": "everyone's",
+          "startMs": 25300,
+          "endMs": 25763
+        },
+        {
+          "text": "fine.",
+          "startMs": 25788,
+          "endMs": 26175
+        },
+        {
+          "text": "I",
+          "startMs": 27050,
+          "endMs": 27225
+        },
+        {
+          "text": "shut",
+          "startMs": 27250,
+          "endMs": 27500
+        },
+        {
+          "text": "off",
+          "startMs": 27525,
+          "endMs": 27675
+        },
+        {
+          "text": "the",
+          "startMs": 27700,
+          "endMs": 27788
+        },
+        {
+          "text": "main",
+          "startMs": 27800,
+          "endMs": 28050
+        },
+        {
+          "text": "water",
+          "startMs": 28063,
+          "endMs": 28350
+        },
+        {
+          "text": "valve",
+          "startMs": 28375,
+          "endMs": 28663
+        },
+        {
+          "text": "right",
+          "startMs": 28688,
+          "endMs": 28875
+        },
+        {
+          "text": "away",
+          "startMs": 28888,
+          "endMs": 29188
+        },
+        {
+          "text": "and",
+          "startMs": 29213,
+          "endMs": 29325
+        },
+        {
+          "text": "called",
+          "startMs": 29350,
+          "endMs": 29575
+        },
+        {
+          "text": "a",
+          "startMs": 29600,
+          "endMs": 29663
+        },
+        {
+          "text": "plumber.",
+          "startMs": 29675,
+          "endMs": 30138
+        },
+        {
+          "text": "He",
+          "startMs": 31013,
+          "endMs": 31175
+        },
+        {
+          "text": "fixed",
+          "startMs": 31188,
+          "endMs": 31550
+        },
+        {
+          "text": "the",
+          "startMs": 31575,
+          "endMs": 31675
+        },
+        {
+          "text": "pipe",
+          "startMs": 31688,
+          "endMs": 31950
+        },
+        {
+          "text": "this",
+          "startMs": 31963,
+          "endMs": 32138
+        },
+        {
+          "text": "morning.",
+          "startMs": 32163,
+          "endMs": 32563
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Good, that's exactly what you should do. Can you describe the damage?",
+      "startMs": 34088,
+      "endMs": 38538,
+      "words": [
+        {
+          "text": "Good,",
+          "startMs": 34088,
+          "endMs": 34450
+        },
+        {
+          "text": "that's",
+          "startMs": 34650,
+          "endMs": 34875
+        },
+        {
+          "text": "exactly",
+          "startMs": 34888,
+          "endMs": 35388
+        },
+        {
+          "text": "what",
+          "startMs": 35400,
+          "endMs": 35600
+        },
+        {
+          "text": "you",
+          "startMs": 35613,
+          "endMs": 35713
+        },
+        {
+          "text": "should",
+          "startMs": 35725,
+          "endMs": 35938
+        },
+        {
+          "text": "do.",
+          "startMs": 35950,
+          "endMs": 36350
+        },
+        {
+          "text": "Can",
+          "startMs": 37213,
+          "endMs": 37363
+        },
+        {
+          "text": "you",
+          "startMs": 37375,
+          "endMs": 37463
+        },
+        {
+          "text": "describe",
+          "startMs": 37475,
+          "endMs": 37863
+        },
+        {
+          "text": "the",
+          "startMs": 37875,
+          "endMs": 37963
+        },
+        {
+          "text": "damage?",
+          "startMs": 37975,
+          "endMs": 38538
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "owner",
+      "text": "The wood floors in the kitchen are swelling, the bottom of the cabinets is soaked, and the living room carpet is wet. I took photos and videos before we started cleaning up.",
+      "startMs": 40063,
+      "endMs": 49438,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40063,
+          "endMs": 40200
+        },
+        {
+          "text": "wood",
+          "startMs": 40225,
+          "endMs": 40400
+        },
+        {
+          "text": "floors",
+          "startMs": 40425,
+          "endMs": 40763
+        },
+        {
+          "text": "in",
+          "startMs": 40788,
+          "endMs": 40850
+        },
+        {
+          "text": "the",
+          "startMs": 40863,
+          "endMs": 40963
+        },
+        {
+          "text": "kitchen",
+          "startMs": 40988,
+          "endMs": 41325
+        },
+        {
+          "text": "are",
+          "startMs": 41350,
+          "endMs": 41438
+        },
+        {
+          "text": "swelling,",
+          "startMs": 41450,
+          "endMs": 41850
+        },
+        {
+          "text": "the",
+          "startMs": 42013,
+          "endMs": 42113
+        },
+        {
+          "text": "bottom",
+          "startMs": 42138,
+          "endMs": 42463
+        },
+        {
+          "text": "of",
+          "startMs": 42488,
+          "endMs": 42563
+        },
+        {
+          "text": "the",
+          "startMs": 42588,
+          "endMs": 42675
+        },
+        {
+          "text": "cabinets",
+          "startMs": 42700,
+          "endMs": 43200
+        },
+        {
+          "text": "is",
+          "startMs": 43213,
+          "endMs": 43325
+        },
+        {
+          "text": "soaked,",
+          "startMs": 43350,
+          "endMs": 43713
+        },
+        {
+          "text": "and",
+          "startMs": 44013,
+          "endMs": 44088
+        },
+        {
+          "text": "the",
+          "startMs": 44113,
+          "endMs": 44213
+        },
+        {
+          "text": "living",
+          "startMs": 44238,
+          "endMs": 44550
+        },
+        {
+          "text": "room",
+          "startMs": 44563,
+          "endMs": 44750
+        },
+        {
+          "text": "carpet",
+          "startMs": 44763,
+          "endMs": 45113
+        },
+        {
+          "text": "is",
+          "startMs": 45138,
+          "endMs": 45263
+        },
+        {
+          "text": "wet.",
+          "startMs": 45288,
+          "endMs": 45638
+        },
+        {
+          "text": "I",
+          "startMs": 46525,
+          "endMs": 46688
+        },
+        {
+          "text": "took",
+          "startMs": 46700,
+          "endMs": 46925
+        },
+        {
+          "text": "photos",
+          "startMs": 46950,
+          "endMs": 47325
+        },
+        {
+          "text": "and",
+          "startMs": 47350,
+          "endMs": 47438
+        },
+        {
+          "text": "videos",
+          "startMs": 47463,
+          "endMs": 47938
+        },
+        {
+          "text": "before",
+          "startMs": 47963,
+          "endMs": 48300
+        },
+        {
+          "text": "we",
+          "startMs": 48313,
+          "endMs": 48438
+        },
+        {
+          "text": "started",
+          "startMs": 48463,
+          "endMs": 48800
+        },
+        {
+          "text": "cleaning",
+          "startMs": 48825,
+          "endMs": 49200
+        },
+        {
+          "text": "up.",
+          "startMs": 49225,
+          "endMs": 49438
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "Perfect. Please upload those to your claim. Your policy covers sudden water damage like a burst pipe. Your deductible is one thousand dollars.",
+      "startMs": 50975,
+      "endMs": 61150,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 50975,
+          "endMs": 51638
+        },
+        {
+          "text": "Please",
+          "startMs": 52500,
+          "endMs": 52788
+        },
+        {
+          "text": "upload",
+          "startMs": 52800,
+          "endMs": 53113
+        },
+        {
+          "text": "those",
+          "startMs": 53125,
+          "endMs": 53350
+        },
+        {
+          "text": "to",
+          "startMs": 53363,
+          "endMs": 53438
+        },
+        {
+          "text": "your",
+          "startMs": 53450,
+          "endMs": 53600
+        },
+        {
+          "text": "claim.",
+          "startMs": 53613,
+          "endMs": 54113
+        },
+        {
+          "text": "Your",
+          "startMs": 54975,
+          "endMs": 55163
+        },
+        {
+          "text": "policy",
+          "startMs": 55175,
+          "endMs": 55650
+        },
+        {
+          "text": "covers",
+          "startMs": 55663,
+          "endMs": 56000
+        },
+        {
+          "text": "sudden",
+          "startMs": 56013,
+          "endMs": 56275
+        },
+        {
+          "text": "water",
+          "startMs": 56288,
+          "endMs": 56563
+        },
+        {
+          "text": "damage",
+          "startMs": 56575,
+          "endMs": 56975
+        },
+        {
+          "text": "like",
+          "startMs": 56988,
+          "endMs": 57150
+        },
+        {
+          "text": "a",
+          "startMs": 57163,
+          "endMs": 57213
+        },
+        {
+          "text": "burst",
+          "startMs": 57225,
+          "endMs": 57563
+        },
+        {
+          "text": "pipe.",
+          "startMs": 57575,
+          "endMs": 58000
+        },
+        {
+          "text": "Your",
+          "startMs": 58863,
+          "endMs": 59063
+        },
+        {
+          "text": "deductible",
+          "startMs": 59075,
+          "endMs": 59725
+        },
+        {
+          "text": "is",
+          "startMs": 59738,
+          "endMs": 59900
+        },
+        {
+          "text": "one",
+          "startMs": 59913,
+          "endMs": 60138
+        },
+        {
+          "text": "thousand",
+          "startMs": 60150,
+          "endMs": 60525
+        },
+        {
+          "text": "dollars.",
+          "startMs": 60538,
+          "endMs": 61150
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "owner",
+      "text": "Just to make sure I understand: you'd pay for repairs above the first thousand, and I'd pay the first thousand myself?",
+      "key": true,
+      "startMs": 62663,
+      "endMs": 68363,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 62663,
+          "endMs": 62875
+        },
+        {
+          "text": "to",
+          "startMs": 62900,
+          "endMs": 62963
+        },
+        {
+          "text": "make",
+          "startMs": 62988,
+          "endMs": 63163
+        },
+        {
+          "text": "sure",
+          "startMs": 63188,
+          "endMs": 63388
+        },
+        {
+          "text": "I",
+          "startMs": 63413,
+          "endMs": 63488
+        },
+        {
+          "text": "understand:",
+          "startMs": 63513,
+          "endMs": 64113
+        },
+        {
+          "text": "you'd",
+          "startMs": 64375,
+          "endMs": 64550
+        },
+        {
+          "text": "pay",
+          "startMs": 64575,
+          "endMs": 64750
+        },
+        {
+          "text": "for",
+          "startMs": 64775,
+          "endMs": 64925
+        },
+        {
+          "text": "repairs",
+          "startMs": 64938,
+          "endMs": 65338
+        },
+        {
+          "text": "above",
+          "startMs": 65363,
+          "endMs": 65613
+        },
+        {
+          "text": "the",
+          "startMs": 65638,
+          "endMs": 65725
+        },
+        {
+          "text": "first",
+          "startMs": 65738,
+          "endMs": 66013
+        },
+        {
+          "text": "thousand,",
+          "startMs": 66038,
+          "endMs": 66475
+        },
+        {
+          "text": "and",
+          "startMs": 66663,
+          "endMs": 66788
+        },
+        {
+          "text": "I'd",
+          "startMs": 66813,
+          "endMs": 66938
+        },
+        {
+          "text": "pay",
+          "startMs": 66950,
+          "endMs": 67088
+        },
+        {
+          "text": "the",
+          "startMs": 67100,
+          "endMs": 67200
+        },
+        {
+          "text": "first",
+          "startMs": 67213,
+          "endMs": 67463
+        },
+        {
+          "text": "thousand",
+          "startMs": 67488,
+          "endMs": 67813
+        },
+        {
+          "text": "myself?",
+          "startMs": 67838,
+          "endMs": 68363
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Exactly. Now, the most important thing is to dry everything quickly, to prevent mold. Your policy covers a water removal company, and I can send one today.",
+      "startMs": 69888,
+      "endMs": 80763,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 69888,
+          "endMs": 70688
+        },
+        {
+          "text": "Now,",
+          "startMs": 71550,
+          "endMs": 72038
+        },
+        {
+          "text": "the",
+          "startMs": 72163,
+          "endMs": 72250
+        },
+        {
+          "text": "most",
+          "startMs": 72263,
+          "endMs": 72575
+        },
+        {
+          "text": "important",
+          "startMs": 72588,
+          "endMs": 73038
+        },
+        {
+          "text": "thing",
+          "startMs": 73050,
+          "endMs": 73375
+        },
+        {
+          "text": "is",
+          "startMs": 73388,
+          "endMs": 73513
+        },
+        {
+          "text": "to",
+          "startMs": 73525,
+          "endMs": 73613
+        },
+        {
+          "text": "dry",
+          "startMs": 73625,
+          "endMs": 73900
+        },
+        {
+          "text": "everything",
+          "startMs": 73913,
+          "endMs": 74350
+        },
+        {
+          "text": "quickly,",
+          "startMs": 74363,
+          "endMs": 74900
+        },
+        {
+          "text": "to",
+          "startMs": 75075,
+          "endMs": 75175
+        },
+        {
+          "text": "prevent",
+          "startMs": 75188,
+          "endMs": 75575
+        },
+        {
+          "text": "mold.",
+          "startMs": 75588,
+          "endMs": 76050
+        },
+        {
+          "text": "Your",
+          "startMs": 76913,
+          "endMs": 77100
+        },
+        {
+          "text": "policy",
+          "startMs": 77113,
+          "endMs": 77600
+        },
+        {
+          "text": "covers",
+          "startMs": 77613,
+          "endMs": 77938
+        },
+        {
+          "text": "a",
+          "startMs": 77950,
+          "endMs": 78013
+        },
+        {
+          "text": "water",
+          "startMs": 78025,
+          "endMs": 78350
+        },
+        {
+          "text": "removal",
+          "startMs": 78363,
+          "endMs": 78725
+        },
+        {
+          "text": "company,",
+          "startMs": 78738,
+          "endMs": 79213
+        },
+        {
+          "text": "and",
+          "startMs": 79450,
+          "endMs": 79575
+        },
+        {
+          "text": "I",
+          "startMs": 79588,
+          "endMs": 79663
+        },
+        {
+          "text": "can",
+          "startMs": 79675,
+          "endMs": 79850
+        },
+        {
+          "text": "send",
+          "startMs": 79863,
+          "endMs": 80113
+        },
+        {
+          "text": "one",
+          "startMs": 80125,
+          "endMs": 80300
+        },
+        {
+          "text": "today.",
+          "startMs": 80313,
+          "endMs": 80763
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "owner",
+      "text": "Yes, please. How long before someone can look at the damage and tell us what will be covered?",
+      "startMs": 82275,
+      "endMs": 87788,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 82275,
+          "endMs": 82725
+        },
+        {
+          "text": "please.",
+          "startMs": 82875,
+          "endMs": 83363
+        },
+        {
+          "text": "How",
+          "startMs": 84238,
+          "endMs": 84438
+        },
+        {
+          "text": "long",
+          "startMs": 84450,
+          "endMs": 84688
+        },
+        {
+          "text": "before",
+          "startMs": 84713,
+          "endMs": 85013
+        },
+        {
+          "text": "someone",
+          "startMs": 85038,
+          "endMs": 85375
+        },
+        {
+          "text": "can",
+          "startMs": 85400,
+          "endMs": 85550
+        },
+        {
+          "text": "look",
+          "startMs": 85575,
+          "endMs": 85750
+        },
+        {
+          "text": "at",
+          "startMs": 85775,
+          "endMs": 85838
+        },
+        {
+          "text": "the",
+          "startMs": 85863,
+          "endMs": 85975
+        },
+        {
+          "text": "damage",
+          "startMs": 86000,
+          "endMs": 86375
+        },
+        {
+          "text": "and",
+          "startMs": 86388,
+          "endMs": 86488
+        },
+        {
+          "text": "tell",
+          "startMs": 86513,
+          "endMs": 86725
+        },
+        {
+          "text": "us",
+          "startMs": 86738,
+          "endMs": 86863
+        },
+        {
+          "text": "what",
+          "startMs": 86888,
+          "endMs": 87038
+        },
+        {
+          "text": "will",
+          "startMs": 87063,
+          "endMs": 87175
+        },
+        {
+          "text": "be",
+          "startMs": 87200,
+          "endMs": 87313
+        },
+        {
+          "text": "covered?",
+          "startMs": 87338,
+          "endMs": 87788
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "An adjuster will come out within three business days. They'll inspect everything and write up an estimate for the repairs.",
+      "startMs": 89313,
+      "endMs": 96038,
+      "words": [
+        {
+          "text": "An",
+          "startMs": 89313,
+          "endMs": 89475
+        },
+        {
+          "text": "adjuster",
+          "startMs": 89488,
+          "endMs": 89925
+        },
+        {
+          "text": "will",
+          "startMs": 89938,
+          "endMs": 90063
+        },
+        {
+          "text": "come",
+          "startMs": 90075,
+          "endMs": 90275
+        },
+        {
+          "text": "out",
+          "startMs": 90288,
+          "endMs": 90475
+        },
+        {
+          "text": "within",
+          "startMs": 90488,
+          "endMs": 90763
+        },
+        {
+          "text": "three",
+          "startMs": 90775,
+          "endMs": 91000
+        },
+        {
+          "text": "business",
+          "startMs": 91013,
+          "endMs": 91413
+        },
+        {
+          "text": "days.",
+          "startMs": 91425,
+          "endMs": 91925
+        },
+        {
+          "text": "They'll",
+          "startMs": 92788,
+          "endMs": 93038
+        },
+        {
+          "text": "inspect",
+          "startMs": 93050,
+          "endMs": 93500
+        },
+        {
+          "text": "everything",
+          "startMs": 93513,
+          "endMs": 94038
+        },
+        {
+          "text": "and",
+          "startMs": 94050,
+          "endMs": 94163
+        },
+        {
+          "text": "write",
+          "startMs": 94175,
+          "endMs": 94400
+        },
+        {
+          "text": "up",
+          "startMs": 94413,
+          "endMs": 94513
+        },
+        {
+          "text": "an",
+          "startMs": 94525,
+          "endMs": 94650
+        },
+        {
+          "text": "estimate",
+          "startMs": 94663,
+          "endMs": 95100
+        },
+        {
+          "text": "for",
+          "startMs": 95113,
+          "endMs": 95238
+        },
+        {
+          "text": "the",
+          "startMs": 95250,
+          "endMs": 95325
+        },
+        {
+          "text": "repairs.",
+          "startMs": 95338,
+          "endMs": 96038
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "owner",
+      "text": "What about the plumber's bill? I already paid him two hundred and fifty dollars.",
+      "key": true,
+      "startMs": 97550,
+      "endMs": 102463,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 97550,
+          "endMs": 97763
+        },
+        {
+          "text": "about",
+          "startMs": 97788,
+          "endMs": 98025
+        },
+        {
+          "text": "the",
+          "startMs": 98050,
+          "endMs": 98163
+        },
+        {
+          "text": "plumber's",
+          "startMs": 98175,
+          "endMs": 98600
+        },
+        {
+          "text": "bill?",
+          "startMs": 98625,
+          "endMs": 98988
+        },
+        {
+          "text": "I",
+          "startMs": 99863,
+          "endMs": 100038
+        },
+        {
+          "text": "already",
+          "startMs": 100063,
+          "endMs": 100438
+        },
+        {
+          "text": "paid",
+          "startMs": 100450,
+          "endMs": 100688
+        },
+        {
+          "text": "him",
+          "startMs": 100700,
+          "endMs": 100850
+        },
+        {
+          "text": "two",
+          "startMs": 100875,
+          "endMs": 101063
+        },
+        {
+          "text": "hundred",
+          "startMs": 101088,
+          "endMs": 101463
+        },
+        {
+          "text": "and",
+          "startMs": 101488,
+          "endMs": 101575
+        },
+        {
+          "text": "fifty",
+          "startMs": 101600,
+          "endMs": 101913
+        },
+        {
+          "text": "dollars.",
+          "startMs": 101938,
+          "endMs": 102463
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "Keep the receipt. Repairing the pipe itself usually isn't covered, but some policies do include it. The adjuster will review it.",
+      "startMs": 104000,
+      "endMs": 112538,
+      "words": [
+        {
+          "text": "Keep",
+          "startMs": 104000,
+          "endMs": 104238
+        },
+        {
+          "text": "the",
+          "startMs": 104250,
+          "endMs": 104350
+        },
+        {
+          "text": "receipt.",
+          "startMs": 104363,
+          "endMs": 104963
+        },
+        {
+          "text": "Repairing",
+          "startMs": 105825,
+          "endMs": 106288
+        },
+        {
+          "text": "the",
+          "startMs": 106300,
+          "endMs": 106400
+        },
+        {
+          "text": "pipe",
+          "startMs": 106413,
+          "endMs": 106688
+        },
+        {
+          "text": "itself",
+          "startMs": 106700,
+          "endMs": 107088
+        },
+        {
+          "text": "usually",
+          "startMs": 107100,
+          "endMs": 107538
+        },
+        {
+          "text": "isn't",
+          "startMs": 107550,
+          "endMs": 107813
+        },
+        {
+          "text": "covered,",
+          "startMs": 107825,
+          "endMs": 108263
+        },
+        {
+          "text": "but",
+          "startMs": 108400,
+          "endMs": 108575
+        },
+        {
+          "text": "some",
+          "startMs": 108588,
+          "endMs": 108813
+        },
+        {
+          "text": "policies",
+          "startMs": 108825,
+          "endMs": 109438
+        },
+        {
+          "text": "do",
+          "startMs": 109450,
+          "endMs": 109588
+        },
+        {
+          "text": "include",
+          "startMs": 109600,
+          "endMs": 109975
+        },
+        {
+          "text": "it.",
+          "startMs": 109988,
+          "endMs": 110263
+        },
+        {
+          "text": "The",
+          "startMs": 111125,
+          "endMs": 111263
+        },
+        {
+          "text": "adjuster",
+          "startMs": 111275,
+          "endMs": 111738
+        },
+        {
+          "text": "will",
+          "startMs": 111750,
+          "endMs": 111875
+        },
+        {
+          "text": "review",
+          "startMs": 111888,
+          "endMs": 112213
+        },
+        {
+          "text": "it.",
+          "startMs": 112225,
+          "endMs": 112538
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "owner",
+      "text": "Okay. And if we need to stay somewhere else while the floors are replaced, is that covered too?",
+      "startMs": 114050,
+      "endMs": 119588,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 114050,
+          "endMs": 114738
+        },
+        {
+          "text": "And",
+          "startMs": 115600,
+          "endMs": 115750
+        },
+        {
+          "text": "if",
+          "startMs": 115763,
+          "endMs": 115875
+        },
+        {
+          "text": "we",
+          "startMs": 115900,
+          "endMs": 116000
+        },
+        {
+          "text": "need",
+          "startMs": 116025,
+          "endMs": 116188
+        },
+        {
+          "text": "to",
+          "startMs": 116200,
+          "endMs": 116263
+        },
+        {
+          "text": "stay",
+          "startMs": 116288,
+          "endMs": 116488
+        },
+        {
+          "text": "somewhere",
+          "startMs": 116513,
+          "endMs": 116900
+        },
+        {
+          "text": "else",
+          "startMs": 116925,
+          "endMs": 117125
+        },
+        {
+          "text": "while",
+          "startMs": 117138,
+          "endMs": 117300
+        },
+        {
+          "text": "the",
+          "startMs": 117313,
+          "endMs": 117425
+        },
+        {
+          "text": "floors",
+          "startMs": 117438,
+          "endMs": 117763
+        },
+        {
+          "text": "are",
+          "startMs": 117788,
+          "endMs": 117863
+        },
+        {
+          "text": "replaced,",
+          "startMs": 117875,
+          "endMs": 118388
+        },
+        {
+          "text": "is",
+          "startMs": 118563,
+          "endMs": 118688
+        },
+        {
+          "text": "that",
+          "startMs": 118713,
+          "endMs": 118888
+        },
+        {
+          "text": "covered",
+          "startMs": 118913,
+          "endMs": 119250
+        },
+        {
+          "text": "too?",
+          "startMs": 119275,
+          "endMs": 119588
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "agent",
+      "text": "If your home isn't livable, yes. Your policy includes up to two weeks of hotel costs. Keep every receipt, and I'll email you a claim number and checklist right now.",
+      "key": true,
+      "startMs": 121125,
+      "endMs": 131613,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 121125,
+          "endMs": 121288
+        },
+        {
+          "text": "your",
+          "startMs": 121300,
+          "endMs": 121425
+        },
+        {
+          "text": "home",
+          "startMs": 121438,
+          "endMs": 121663
+        },
+        {
+          "text": "isn't",
+          "startMs": 121675,
+          "endMs": 121950
+        },
+        {
+          "text": "livable,",
+          "startMs": 121963,
+          "endMs": 122425
+        },
+        {
+          "text": "yes.",
+          "startMs": 122538,
+          "endMs": 123075
+        },
+        {
+          "text": "Your",
+          "startMs": 123938,
+          "endMs": 124138
+        },
+        {
+          "text": "policy",
+          "startMs": 124150,
+          "endMs": 124638
+        },
+        {
+          "text": "includes",
+          "startMs": 124650,
+          "endMs": 125050
+        },
+        {
+          "text": "up",
+          "startMs": 125063,
+          "endMs": 125188
+        },
+        {
+          "text": "to",
+          "startMs": 125200,
+          "endMs": 125288
+        },
+        {
+          "text": "two",
+          "startMs": 125300,
+          "endMs": 125513
+        },
+        {
+          "text": "weeks",
+          "startMs": 125525,
+          "endMs": 125800
+        },
+        {
+          "text": "of",
+          "startMs": 125813,
+          "endMs": 125888
+        },
+        {
+          "text": "hotel",
+          "startMs": 125900,
+          "endMs": 126275
+        },
+        {
+          "text": "costs.",
+          "startMs": 126288,
+          "endMs": 126950
+        },
+        {
+          "text": "Keep",
+          "startMs": 127813,
+          "endMs": 128038
+        },
+        {
+          "text": "every",
+          "startMs": 128050,
+          "endMs": 128275
+        },
+        {
+          "text": "receipt,",
+          "startMs": 128288,
+          "endMs": 128788
+        },
+        {
+          "text": "and",
+          "startMs": 128988,
+          "endMs": 129100
+        },
+        {
+          "text": "I'll",
+          "startMs": 129113,
+          "endMs": 129238
+        },
+        {
+          "text": "email",
+          "startMs": 129250,
+          "endMs": 129600
+        },
+        {
+          "text": "you",
+          "startMs": 129613,
+          "endMs": 129738
+        },
+        {
+          "text": "a",
+          "startMs": 129750,
+          "endMs": 129813
+        },
+        {
+          "text": "claim",
+          "startMs": 129825,
+          "endMs": 130100
+        },
+        {
+          "text": "number",
+          "startMs": 130113,
+          "endMs": 130413
+        },
+        {
+          "text": "and",
+          "startMs": 130425,
+          "endMs": 130525
+        },
+        {
+          "text": "checklist",
+          "startMs": 130538,
+          "endMs": 131050
+        },
+        {
+          "text": "right",
+          "startMs": 131063,
+          "endMs": 131250
+        },
+        {
+          "text": "now.",
+          "startMs": 131263,
+          "endMs": 131613
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe damage in clear detail",
+    "Check that you understand money terms",
+    "Ask what's covered and what to do next"
+  ],
+  "preListening": [
+    "What would you do first if water flooded your home?",
+    "Do you know what your home or renter's insurance covers?"
+  ],
+  "opinions": [
+    "Everyone should have renter's or home insurance.",
+    "Taking photos before cleaning up is the most important step.",
+    "Insurance policies are too hard to understand."
+  ],
+  "vocabulary": [
+    {
+      "term": "burst",
+      "meaning": "Break open suddenly.",
+      "example": "a pipe burst under the kitchen sink"
+    },
+    {
+      "term": "main water valve",
+      "meaning": "The switch that turns off water to the whole house.",
+      "example": "I shut off the main water valve."
+    },
+    {
+      "term": "swell",
+      "meaning": "Become bigger, often from water.",
+      "example": "the wood floors are swelling"
+    },
+    {
+      "term": "soaked",
+      "meaning": "Completely wet.",
+      "example": "the cabinets are soaked"
+    },
+    {
+      "term": "policy",
+      "meaning": "An insurance contract.",
+      "example": "Your policy covers sudden water damage."
+    },
+    {
+      "term": "deductible",
+      "meaning": "The amount you pay before insurance pays.",
+      "example": "Your deductible is one thousand dollars."
+    },
+    {
+      "term": "mold",
+      "meaning": "A fungus that grows in damp places.",
+      "example": "to prevent mold"
+    },
+    {
+      "term": "adjuster",
+      "meaning": "A person who inspects damage for an insurance company.",
+      "example": "An adjuster will come out."
+    },
+    {
+      "term": "livable",
+      "meaning": "Safe and comfortable enough to live in.",
+      "example": "If your home isn't livable…"
+    },
+    {
+      "term": "come out",
+      "meaning": "Visit a place to do a job.",
+      "example": "An adjuster will come out within three business days.",
+      "kind": "idiom"
+    },
+    {
+      "term": "write up",
+      "meaning": "Prepare a written document.",
+      "example": "write up an estimate",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What caused the damage?",
+      "choices": [
+        "A storm",
+        "A burst pipe under the kitchen sink",
+        "A roof leak",
+        "The washing machine"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What did Guy do first?",
+      "choices": [
+        "Called insurance",
+        "Shut off the main water valve and called a plumber",
+        "Went to a hotel",
+        "Started cleaning"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "How much is the deductible?",
+      "choices": [
+        "Two hundred and fifty dollars",
+        "Five hundred dollars",
+        "One thousand dollars",
+        "Nothing"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "Why is drying everything quickly important?",
+      "choices": [
+        "To save money",
+        "To prevent mold",
+        "The adjuster requires it",
+        "For the photos"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q5",
+      "question": "You want to check you understand a money term. What can you say?",
+      "choices": [
+        "Just to make sure I understand: you'd pay…, and I'd pay…?",
+        "Okay, whatever.",
+        "That's confusing."
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Describe, then document",
+      "body": "Guy describes the damage room by room and says he took photos before cleaning. Insurance companies in the US rely heavily on photos and receipts.",
+      "lineId": "l6"
+    },
+    {
+      "title": "The deductible",
+      "body": "A deductible is what you pay first. With a $1,000 deductible and $8,000 of damage, insurance pays $7,000. Repeating it back is a smart way to be sure.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Describe damage to something you own, room by room or part by part.",
+    "Explain \"deductible\" to a friend using your own example numbers."
+  ],
+  "retell": {
+    "prompt": "Tell a friend what the insurance company said about the flood.",
+    "keyPoints": [
+      "a burst pipe flooded the kitchen and living room",
+      "a thousand-dollar deductible",
+      "a water removal company today; adjuster in three days",
+      "hotel covered if the home isn't livable"
+    ]
+  },
+  "investigation": [
+    "Find your home or renter's insurance policy and look up your deductible.",
+    "Find where the main water valve is in your home."
+  ],
+  "related": [
+    "security-deposit",
+    "first-home"
+  ],
+  "durationMs": 132425
+}

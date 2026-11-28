@@ -1,0 +1,1918 @@
+{
+  "id": "therapy-intake",
+  "title": "A First Therapy Appointment",
+  "level": "advanced",
+  "topicId": "healthcare",
+  "summary": "Explaining what's going on and what you hope to get from therapy.",
+  "sceneKey": "clinic_desk",
+  "scene": {
+    "description": "A calm therapist's office with two armchairs."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "therapist",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Therapist"
+    },
+    {
+      "id": "client",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Client"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "therapist",
+      "text": "Welcome, Davis. Before we start, I want you to know that everything you say here is confidential, and there are no wrong answers. What brought you in today?",
+      "startMs": 50,
+      "endMs": 10188,
+      "words": [
+        {
+          "text": "Welcome,",
+          "startMs": 50,
+          "endMs": 588
+        },
+        {
+          "text": "Davis.",
+          "startMs": 788,
+          "endMs": 1388
+        },
+        {
+          "text": "Before",
+          "startMs": 2250,
+          "endMs": 2638
+        },
+        {
+          "text": "we",
+          "startMs": 2650,
+          "endMs": 2750
+        },
+        {
+          "text": "start,",
+          "startMs": 2763,
+          "endMs": 3138
+        },
+        {
+          "text": "I",
+          "startMs": 3388,
+          "endMs": 3438
+        },
+        {
+          "text": "want",
+          "startMs": 3450,
+          "endMs": 3688
+        },
+        {
+          "text": "you",
+          "startMs": 3700,
+          "endMs": 3788
+        },
+        {
+          "text": "to",
+          "startMs": 3800,
+          "endMs": 3863
+        },
+        {
+          "text": "know",
+          "startMs": 3875,
+          "endMs": 4100
+        },
+        {
+          "text": "that",
+          "startMs": 4113,
+          "endMs": 4325
+        },
+        {
+          "text": "everything",
+          "startMs": 4338,
+          "endMs": 4750
+        },
+        {
+          "text": "you",
+          "startMs": 4763,
+          "endMs": 4875
+        },
+        {
+          "text": "say",
+          "startMs": 4888,
+          "endMs": 5125
+        },
+        {
+          "text": "here",
+          "startMs": 5138,
+          "endMs": 5375
+        },
+        {
+          "text": "is",
+          "startMs": 5388,
+          "endMs": 5500
+        },
+        {
+          "text": "confidential,",
+          "startMs": 5513,
+          "endMs": 6263
+        },
+        {
+          "text": "and",
+          "startMs": 6525,
+          "endMs": 6600
+        },
+        {
+          "text": "there",
+          "startMs": 6613,
+          "endMs": 6738
+        },
+        {
+          "text": "are",
+          "startMs": 6750,
+          "endMs": 6850
+        },
+        {
+          "text": "no",
+          "startMs": 6863,
+          "endMs": 7113
+        },
+        {
+          "text": "wrong",
+          "startMs": 7125,
+          "endMs": 7400
+        },
+        {
+          "text": "answers.",
+          "startMs": 7413,
+          "endMs": 8050
+        },
+        {
+          "text": "What",
+          "startMs": 8925,
+          "endMs": 9188
+        },
+        {
+          "text": "brought",
+          "startMs": 9200,
+          "endMs": 9438
+        },
+        {
+          "text": "you",
+          "startMs": 9450,
+          "endMs": 9563
+        },
+        {
+          "text": "in",
+          "startMs": 9575,
+          "endMs": 9700
+        },
+        {
+          "text": "today?",
+          "startMs": 9713,
+          "endMs": 10188
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "client",
+      "text": "Honestly, it took me a long time to make this appointment. I've been feeling really overwhelmed for the past few months, and it's not getting better on its own.",
+      "key": true,
+      "direction": "sighing",
+      "startMs": 11713,
+      "endMs": 21400,
+      "words": [
+        {
+          "text": "Honestly,",
+          "startMs": 11713,
+          "endMs": 12338
+        },
+        {
+          "text": "it",
+          "startMs": 12613,
+          "endMs": 12700
+        },
+        {
+          "text": "took",
+          "startMs": 12713,
+          "endMs": 12925
+        },
+        {
+          "text": "me",
+          "startMs": 12938,
+          "endMs": 13050
+        },
+        {
+          "text": "a",
+          "startMs": 13063,
+          "endMs": 13125
+        },
+        {
+          "text": "long",
+          "startMs": 13138,
+          "endMs": 13538
+        },
+        {
+          "text": "time",
+          "startMs": 13550,
+          "endMs": 13850
+        },
+        {
+          "text": "to",
+          "startMs": 13863,
+          "endMs": 13938
+        },
+        {
+          "text": "make",
+          "startMs": 13950,
+          "endMs": 14188
+        },
+        {
+          "text": "this",
+          "startMs": 14200,
+          "endMs": 14388
+        },
+        {
+          "text": "appointment.",
+          "startMs": 14400,
+          "endMs": 14975
+        },
+        {
+          "text": "I've",
+          "startMs": 15838,
+          "endMs": 16088
+        },
+        {
+          "text": "been",
+          "startMs": 16100,
+          "endMs": 16275
+        },
+        {
+          "text": "feeling",
+          "startMs": 16288,
+          "endMs": 16788
+        },
+        {
+          "text": "really",
+          "startMs": 16800,
+          "endMs": 17138
+        },
+        {
+          "text": "overwhelmed",
+          "startMs": 17150,
+          "endMs": 17775
+        },
+        {
+          "text": "for",
+          "startMs": 17788,
+          "endMs": 17900
+        },
+        {
+          "text": "the",
+          "startMs": 17913,
+          "endMs": 18013
+        },
+        {
+          "text": "past",
+          "startMs": 18025,
+          "endMs": 18438
+        },
+        {
+          "text": "few",
+          "startMs": 18450,
+          "endMs": 18638
+        },
+        {
+          "text": "months,",
+          "startMs": 18650,
+          "endMs": 19138
+        },
+        {
+          "text": "and",
+          "startMs": 19500,
+          "endMs": 19613
+        },
+        {
+          "text": "it's",
+          "startMs": 19625,
+          "endMs": 19775
+        },
+        {
+          "text": "not",
+          "startMs": 19788,
+          "endMs": 20025
+        },
+        {
+          "text": "getting",
+          "startMs": 20038,
+          "endMs": 20325
+        },
+        {
+          "text": "better",
+          "startMs": 20338,
+          "endMs": 20700
+        },
+        {
+          "text": "on",
+          "startMs": 20713,
+          "endMs": 20813
+        },
+        {
+          "text": "its",
+          "startMs": 20825,
+          "endMs": 21000
+        },
+        {
+          "text": "own.",
+          "startMs": 21013,
+          "endMs": 21400
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "therapist",
+      "text": "I'm glad you made it. Can you tell me a little more about what overwhelmed feels like for you?",
+      "startMs": 22913,
+      "endMs": 28275,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 22913,
+          "endMs": 23100
+        },
+        {
+          "text": "glad",
+          "startMs": 23113,
+          "endMs": 23438
+        },
+        {
+          "text": "you",
+          "startMs": 23450,
+          "endMs": 23538
+        },
+        {
+          "text": "made",
+          "startMs": 23550,
+          "endMs": 23788
+        },
+        {
+          "text": "it.",
+          "startMs": 23800,
+          "endMs": 24100
+        },
+        {
+          "text": "Can",
+          "startMs": 24975,
+          "endMs": 25175
+        },
+        {
+          "text": "you",
+          "startMs": 25188,
+          "endMs": 25300
+        },
+        {
+          "text": "tell",
+          "startMs": 25313,
+          "endMs": 25525
+        },
+        {
+          "text": "me",
+          "startMs": 25538,
+          "endMs": 25638
+        },
+        {
+          "text": "a",
+          "startMs": 25650,
+          "endMs": 25725
+        },
+        {
+          "text": "little",
+          "startMs": 25738,
+          "endMs": 25938
+        },
+        {
+          "text": "more",
+          "startMs": 25950,
+          "endMs": 26225
+        },
+        {
+          "text": "about",
+          "startMs": 26238,
+          "endMs": 26488
+        },
+        {
+          "text": "what",
+          "startMs": 26500,
+          "endMs": 26738
+        },
+        {
+          "text": "overwhelmed",
+          "startMs": 26750,
+          "endMs": 27313
+        },
+        {
+          "text": "feels",
+          "startMs": 27325,
+          "endMs": 27650
+        },
+        {
+          "text": "like",
+          "startMs": 27663,
+          "endMs": 27838
+        },
+        {
+          "text": "for",
+          "startMs": 27850,
+          "endMs": 28000
+        },
+        {
+          "text": "you?",
+          "startMs": 28013,
+          "endMs": 28275
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "client",
+      "text": "It's like my mind never turns off. I lie awake at night thinking about work, about money, about whether I'm doing anything right. And I get short with people I care about.",
+      "key": true,
+      "startMs": 29800,
+      "endMs": 40050,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 29800,
+          "endMs": 30000
+        },
+        {
+          "text": "like",
+          "startMs": 30013,
+          "endMs": 30188
+        },
+        {
+          "text": "my",
+          "startMs": 30200,
+          "endMs": 30325
+        },
+        {
+          "text": "mind",
+          "startMs": 30338,
+          "endMs": 30638
+        },
+        {
+          "text": "never",
+          "startMs": 30650,
+          "endMs": 30900
+        },
+        {
+          "text": "turns",
+          "startMs": 30913,
+          "endMs": 31263
+        },
+        {
+          "text": "off.",
+          "startMs": 31275,
+          "endMs": 31688
+        },
+        {
+          "text": "I",
+          "startMs": 32550,
+          "endMs": 32688
+        },
+        {
+          "text": "lie",
+          "startMs": 32700,
+          "endMs": 32938
+        },
+        {
+          "text": "awake",
+          "startMs": 32950,
+          "endMs": 33238
+        },
+        {
+          "text": "at",
+          "startMs": 33250,
+          "endMs": 33338
+        },
+        {
+          "text": "night",
+          "startMs": 33350,
+          "endMs": 33588
+        },
+        {
+          "text": "thinking",
+          "startMs": 33600,
+          "endMs": 33925
+        },
+        {
+          "text": "about",
+          "startMs": 33938,
+          "endMs": 34200
+        },
+        {
+          "text": "work,",
+          "startMs": 34213,
+          "endMs": 34513
+        },
+        {
+          "text": "about",
+          "startMs": 34700,
+          "endMs": 34963
+        },
+        {
+          "text": "money,",
+          "startMs": 34975,
+          "endMs": 35313
+        },
+        {
+          "text": "about",
+          "startMs": 35525,
+          "endMs": 35763
+        },
+        {
+          "text": "whether",
+          "startMs": 35775,
+          "endMs": 36038
+        },
+        {
+          "text": "I'm",
+          "startMs": 36050,
+          "endMs": 36200
+        },
+        {
+          "text": "doing",
+          "startMs": 36213,
+          "endMs": 36563
+        },
+        {
+          "text": "anything",
+          "startMs": 36575,
+          "endMs": 36950
+        },
+        {
+          "text": "right.",
+          "startMs": 36963,
+          "endMs": 37275
+        },
+        {
+          "text": "And",
+          "startMs": 38138,
+          "endMs": 38288
+        },
+        {
+          "text": "I",
+          "startMs": 38300,
+          "endMs": 38375
+        },
+        {
+          "text": "get",
+          "startMs": 38388,
+          "endMs": 38538
+        },
+        {
+          "text": "short",
+          "startMs": 38550,
+          "endMs": 38813
+        },
+        {
+          "text": "with",
+          "startMs": 38825,
+          "endMs": 38963
+        },
+        {
+          "text": "people",
+          "startMs": 38975,
+          "endMs": 39288
+        },
+        {
+          "text": "I",
+          "startMs": 39300,
+          "endMs": 39400
+        },
+        {
+          "text": "care",
+          "startMs": 39413,
+          "endMs": 39675
+        },
+        {
+          "text": "about.",
+          "startMs": 39688,
+          "endMs": 40050
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "therapist",
+      "text": "That sounds exhausting. When did you first notice it?",
+      "startMs": 41563,
+      "endMs": 45375,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 41563,
+          "endMs": 41875
+        },
+        {
+          "text": "sounds",
+          "startMs": 41888,
+          "endMs": 42188
+        },
+        {
+          "text": "exhausting.",
+          "startMs": 42200,
+          "endMs": 42925
+        },
+        {
+          "text": "When",
+          "startMs": 43800,
+          "endMs": 44063
+        },
+        {
+          "text": "did",
+          "startMs": 44075,
+          "endMs": 44200
+        },
+        {
+          "text": "you",
+          "startMs": 44213,
+          "endMs": 44325
+        },
+        {
+          "text": "first",
+          "startMs": 44338,
+          "endMs": 44663
+        },
+        {
+          "text": "notice",
+          "startMs": 44675,
+          "endMs": 45038
+        },
+        {
+          "text": "it?",
+          "startMs": 45050,
+          "endMs": 45375
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "client",
+      "text": "Probably in the spring, when I took on a new role at work. More responsibility, longer hours. I thought I'd adjust, but I haven't.",
+      "startMs": 46900,
+      "endMs": 55525,
+      "words": [
+        {
+          "text": "Probably",
+          "startMs": 46900,
+          "endMs": 47325
+        },
+        {
+          "text": "in",
+          "startMs": 47338,
+          "endMs": 47413
+        },
+        {
+          "text": "the",
+          "startMs": 47425,
+          "endMs": 47513
+        },
+        {
+          "text": "spring,",
+          "startMs": 47525,
+          "endMs": 47900
+        },
+        {
+          "text": "when",
+          "startMs": 48100,
+          "endMs": 48200
+        },
+        {
+          "text": "I",
+          "startMs": 48213,
+          "endMs": 48275
+        },
+        {
+          "text": "took",
+          "startMs": 48288,
+          "endMs": 48513
+        },
+        {
+          "text": "on",
+          "startMs": 48525,
+          "endMs": 48650
+        },
+        {
+          "text": "a",
+          "startMs": 48663,
+          "endMs": 48688
+        },
+        {
+          "text": "new",
+          "startMs": 48700,
+          "endMs": 48863
+        },
+        {
+          "text": "role",
+          "startMs": 48875,
+          "endMs": 49150
+        },
+        {
+          "text": "at",
+          "startMs": 49163,
+          "endMs": 49263
+        },
+        {
+          "text": "work.",
+          "startMs": 49275,
+          "endMs": 49675
+        },
+        {
+          "text": "More",
+          "startMs": 50550,
+          "endMs": 50863
+        },
+        {
+          "text": "responsibility,",
+          "startMs": 50875,
+          "endMs": 51750
+        },
+        {
+          "text": "longer",
+          "startMs": 51963,
+          "endMs": 52325
+        },
+        {
+          "text": "hours.",
+          "startMs": 52338,
+          "endMs": 52913
+        },
+        {
+          "text": "I",
+          "startMs": 53788,
+          "endMs": 53925
+        },
+        {
+          "text": "thought",
+          "startMs": 53938,
+          "endMs": 54175
+        },
+        {
+          "text": "I'd",
+          "startMs": 54188,
+          "endMs": 54313
+        },
+        {
+          "text": "adjust,",
+          "startMs": 54325,
+          "endMs": 54788
+        },
+        {
+          "text": "but",
+          "startMs": 54913,
+          "endMs": 55050
+        },
+        {
+          "text": "I",
+          "startMs": 55063,
+          "endMs": 55138
+        },
+        {
+          "text": "haven't.",
+          "startMs": 55150,
+          "endMs": 55525
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "therapist",
+      "text": "Thank you for sharing that. How are you sleeping, and how's your appetite?",
+      "startMs": 57050,
+      "endMs": 61625,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 57050,
+          "endMs": 57325
+        },
+        {
+          "text": "you",
+          "startMs": 57338,
+          "endMs": 57463
+        },
+        {
+          "text": "for",
+          "startMs": 57475,
+          "endMs": 57600
+        },
+        {
+          "text": "sharing",
+          "startMs": 57613,
+          "endMs": 57975
+        },
+        {
+          "text": "that.",
+          "startMs": 57988,
+          "endMs": 58388
+        },
+        {
+          "text": "How",
+          "startMs": 59250,
+          "endMs": 59475
+        },
+        {
+          "text": "are",
+          "startMs": 59488,
+          "endMs": 59575
+        },
+        {
+          "text": "you",
+          "startMs": 59588,
+          "endMs": 59700
+        },
+        {
+          "text": "sleeping,",
+          "startMs": 59713,
+          "endMs": 60238
+        },
+        {
+          "text": "and",
+          "startMs": 60400,
+          "endMs": 60500
+        },
+        {
+          "text": "how's",
+          "startMs": 60513,
+          "endMs": 60763
+        },
+        {
+          "text": "your",
+          "startMs": 60775,
+          "endMs": 60925
+        },
+        {
+          "text": "appetite?",
+          "startMs": 60938,
+          "endMs": 61625
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "client",
+      "text": "Sleep is maybe five hours a night. I eat, but mostly fast food because I don't have the energy to cook.",
+      "startMs": 63138,
+      "endMs": 69425,
+      "words": [
+        {
+          "text": "Sleep",
+          "startMs": 63138,
+          "endMs": 63500
+        },
+        {
+          "text": "is",
+          "startMs": 63513,
+          "endMs": 63625
+        },
+        {
+          "text": "maybe",
+          "startMs": 63638,
+          "endMs": 63900
+        },
+        {
+          "text": "five",
+          "startMs": 63913,
+          "endMs": 64250
+        },
+        {
+          "text": "hours",
+          "startMs": 64263,
+          "endMs": 64563
+        },
+        {
+          "text": "a",
+          "startMs": 64575,
+          "endMs": 64625
+        },
+        {
+          "text": "night.",
+          "startMs": 64638,
+          "endMs": 65000
+        },
+        {
+          "text": "I",
+          "startMs": 65863,
+          "endMs": 66063
+        },
+        {
+          "text": "eat,",
+          "startMs": 66075,
+          "endMs": 66325
+        },
+        {
+          "text": "but",
+          "startMs": 66488,
+          "endMs": 66625
+        },
+        {
+          "text": "mostly",
+          "startMs": 66638,
+          "endMs": 67038
+        },
+        {
+          "text": "fast",
+          "startMs": 67050,
+          "endMs": 67413
+        },
+        {
+          "text": "food",
+          "startMs": 67425,
+          "endMs": 67713
+        },
+        {
+          "text": "because",
+          "startMs": 67725,
+          "endMs": 68000
+        },
+        {
+          "text": "I",
+          "startMs": 68013,
+          "endMs": 68075
+        },
+        {
+          "text": "don't",
+          "startMs": 68088,
+          "endMs": 68263
+        },
+        {
+          "text": "have",
+          "startMs": 68275,
+          "endMs": 68475
+        },
+        {
+          "text": "the",
+          "startMs": 68488,
+          "endMs": 68538
+        },
+        {
+          "text": "energy",
+          "startMs": 68550,
+          "endMs": 68900
+        },
+        {
+          "text": "to",
+          "startMs": 68913,
+          "endMs": 69013
+        },
+        {
+          "text": "cook.",
+          "startMs": 69025,
+          "endMs": 69425
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "therapist",
+      "text": "That's helpful to know. Do you have people you can talk to? Friends, family?",
+      "startMs": 70950,
+      "endMs": 76663,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 70950,
+          "endMs": 71225
+        },
+        {
+          "text": "helpful",
+          "startMs": 71238,
+          "endMs": 71625
+        },
+        {
+          "text": "to",
+          "startMs": 71638,
+          "endMs": 71725
+        },
+        {
+          "text": "know.",
+          "startMs": 71738,
+          "endMs": 72113
+        },
+        {
+          "text": "Do",
+          "startMs": 72988,
+          "endMs": 73138
+        },
+        {
+          "text": "you",
+          "startMs": 73150,
+          "endMs": 73250
+        },
+        {
+          "text": "have",
+          "startMs": 73263,
+          "endMs": 73450
+        },
+        {
+          "text": "people",
+          "startMs": 73463,
+          "endMs": 73750
+        },
+        {
+          "text": "you",
+          "startMs": 73763,
+          "endMs": 73875
+        },
+        {
+          "text": "can",
+          "startMs": 73888,
+          "endMs": 74025
+        },
+        {
+          "text": "talk",
+          "startMs": 74038,
+          "endMs": 74288
+        },
+        {
+          "text": "to?",
+          "startMs": 74300,
+          "endMs": 74613
+        },
+        {
+          "text": "Friends,",
+          "startMs": 75488,
+          "endMs": 76025
+        },
+        {
+          "text": "family?",
+          "startMs": 76163,
+          "endMs": 76663
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "client",
+      "text": "My sister, mostly. But I don't want to be a burden, so I usually say I'm fine.",
+      "key": true,
+      "startMs": 78175,
+      "endMs": 83650,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 78175,
+          "endMs": 78400
+        },
+        {
+          "text": "sister,",
+          "startMs": 78413,
+          "endMs": 78888
+        },
+        {
+          "text": "mostly.",
+          "startMs": 79125,
+          "endMs": 79725
+        },
+        {
+          "text": "But",
+          "startMs": 80588,
+          "endMs": 80738
+        },
+        {
+          "text": "I",
+          "startMs": 80750,
+          "endMs": 80775
+        },
+        {
+          "text": "don't",
+          "startMs": 80788,
+          "endMs": 80950
+        },
+        {
+          "text": "want",
+          "startMs": 80963,
+          "endMs": 81088
+        },
+        {
+          "text": "to",
+          "startMs": 81100,
+          "endMs": 81138
+        },
+        {
+          "text": "be",
+          "startMs": 81150,
+          "endMs": 81275
+        },
+        {
+          "text": "a",
+          "startMs": 81288,
+          "endMs": 81363
+        },
+        {
+          "text": "burden,",
+          "startMs": 81375,
+          "endMs": 81775
+        },
+        {
+          "text": "so",
+          "startMs": 81950,
+          "endMs": 82150
+        },
+        {
+          "text": "I",
+          "startMs": 82163,
+          "endMs": 82200
+        },
+        {
+          "text": "usually",
+          "startMs": 82213,
+          "endMs": 82675
+        },
+        {
+          "text": "say",
+          "startMs": 82688,
+          "endMs": 82975
+        },
+        {
+          "text": "I'm",
+          "startMs": 82988,
+          "endMs": 83163
+        },
+        {
+          "text": "fine.",
+          "startMs": 83175,
+          "endMs": 83650
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "therapist",
+      "text": "A lot of people feel that way. What would you hope to get out of our time together?",
+      "startMs": 85175,
+      "endMs": 89875,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 85175,
+          "endMs": 85313
+        },
+        {
+          "text": "lot",
+          "startMs": 85325,
+          "endMs": 85563
+        },
+        {
+          "text": "of",
+          "startMs": 85575,
+          "endMs": 85663
+        },
+        {
+          "text": "people",
+          "startMs": 85675,
+          "endMs": 86000
+        },
+        {
+          "text": "feel",
+          "startMs": 86013,
+          "endMs": 86263
+        },
+        {
+          "text": "that",
+          "startMs": 86275,
+          "endMs": 86450
+        },
+        {
+          "text": "way.",
+          "startMs": 86463,
+          "endMs": 86825
+        },
+        {
+          "text": "What",
+          "startMs": 87700,
+          "endMs": 87925
+        },
+        {
+          "text": "would",
+          "startMs": 87938,
+          "endMs": 88063
+        },
+        {
+          "text": "you",
+          "startMs": 88075,
+          "endMs": 88188
+        },
+        {
+          "text": "hope",
+          "startMs": 88200,
+          "endMs": 88425
+        },
+        {
+          "text": "to",
+          "startMs": 88438,
+          "endMs": 88525
+        },
+        {
+          "text": "get",
+          "startMs": 88538,
+          "endMs": 88688
+        },
+        {
+          "text": "out",
+          "startMs": 88700,
+          "endMs": 88850
+        },
+        {
+          "text": "of",
+          "startMs": 88863,
+          "endMs": 88938
+        },
+        {
+          "text": "our",
+          "startMs": 88950,
+          "endMs": 89075
+        },
+        {
+          "text": "time",
+          "startMs": 89088,
+          "endMs": 89350
+        },
+        {
+          "text": "together?",
+          "startMs": 89363,
+          "endMs": 89875
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "client",
+      "text": "I'd like to learn how to quiet my mind at night. And I want to figure out whether this job is right for me, or if I just need to set better boundaries.",
+      "key": true,
+      "startMs": 91388,
+      "endMs": 99263,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 91388,
+          "endMs": 91588
+        },
+        {
+          "text": "like",
+          "startMs": 91600,
+          "endMs": 91738
+        },
+        {
+          "text": "to",
+          "startMs": 91750,
+          "endMs": 91850
+        },
+        {
+          "text": "learn",
+          "startMs": 91863,
+          "endMs": 92100
+        },
+        {
+          "text": "how",
+          "startMs": 92113,
+          "endMs": 92213
+        },
+        {
+          "text": "to",
+          "startMs": 92225,
+          "endMs": 92313
+        },
+        {
+          "text": "quiet",
+          "startMs": 92325,
+          "endMs": 92688
+        },
+        {
+          "text": "my",
+          "startMs": 92700,
+          "endMs": 92800
+        },
+        {
+          "text": "mind",
+          "startMs": 92813,
+          "endMs": 93100
+        },
+        {
+          "text": "at",
+          "startMs": 93113,
+          "endMs": 93188
+        },
+        {
+          "text": "night.",
+          "startMs": 93200,
+          "endMs": 93538
+        },
+        {
+          "text": "And",
+          "startMs": 94400,
+          "endMs": 94538
+        },
+        {
+          "text": "I",
+          "startMs": 94550,
+          "endMs": 94588
+        },
+        {
+          "text": "want",
+          "startMs": 94600,
+          "endMs": 94763
+        },
+        {
+          "text": "to",
+          "startMs": 94775,
+          "endMs": 94838
+        },
+        {
+          "text": "figure",
+          "startMs": 94850,
+          "endMs": 95175
+        },
+        {
+          "text": "out",
+          "startMs": 95188,
+          "endMs": 95350
+        },
+        {
+          "text": "whether",
+          "startMs": 95363,
+          "endMs": 95613
+        },
+        {
+          "text": "this",
+          "startMs": 95625,
+          "endMs": 95788
+        },
+        {
+          "text": "job",
+          "startMs": 95800,
+          "endMs": 96125
+        },
+        {
+          "text": "is",
+          "startMs": 96138,
+          "endMs": 96250
+        },
+        {
+          "text": "right",
+          "startMs": 96263,
+          "endMs": 96500
+        },
+        {
+          "text": "for",
+          "startMs": 96513,
+          "endMs": 96675
+        },
+        {
+          "text": "me,",
+          "startMs": 96688,
+          "endMs": 96975
+        },
+        {
+          "text": "or",
+          "startMs": 97188,
+          "endMs": 97350
+        },
+        {
+          "text": "if",
+          "startMs": 97363,
+          "endMs": 97475
+        },
+        {
+          "text": "I",
+          "startMs": 97488,
+          "endMs": 97575
+        },
+        {
+          "text": "just",
+          "startMs": 97588,
+          "endMs": 97800
+        },
+        {
+          "text": "need",
+          "startMs": 97813,
+          "endMs": 97988
+        },
+        {
+          "text": "to",
+          "startMs": 98000,
+          "endMs": 98075
+        },
+        {
+          "text": "set",
+          "startMs": 98088,
+          "endMs": 98338
+        },
+        {
+          "text": "better",
+          "startMs": 98350,
+          "endMs": 98550
+        },
+        {
+          "text": "boundaries.",
+          "startMs": 98563,
+          "endMs": 99263
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "therapist",
+      "text": "Those are really clear goals. I'd suggest we meet weekly for now. We'll work on some practical tools for sleep and stress, and explore the bigger questions about work as we go.",
+      "startMs": 100775,
+      "endMs": 111938,
+      "words": [
+        {
+          "text": "Those",
+          "startMs": 100775,
+          "endMs": 101088
+        },
+        {
+          "text": "are",
+          "startMs": 101100,
+          "endMs": 101225
+        },
+        {
+          "text": "really",
+          "startMs": 101238,
+          "endMs": 101513
+        },
+        {
+          "text": "clear",
+          "startMs": 101525,
+          "endMs": 101825
+        },
+        {
+          "text": "goals.",
+          "startMs": 101838,
+          "endMs": 102375
+        },
+        {
+          "text": "I'd",
+          "startMs": 103238,
+          "endMs": 103500
+        },
+        {
+          "text": "suggest",
+          "startMs": 103513,
+          "endMs": 104013
+        },
+        {
+          "text": "we",
+          "startMs": 104025,
+          "endMs": 104113
+        },
+        {
+          "text": "meet",
+          "startMs": 104125,
+          "endMs": 104338
+        },
+        {
+          "text": "weekly",
+          "startMs": 104350,
+          "endMs": 104700
+        },
+        {
+          "text": "for",
+          "startMs": 104713,
+          "endMs": 104850
+        },
+        {
+          "text": "now.",
+          "startMs": 104863,
+          "endMs": 105238
+        },
+        {
+          "text": "We'll",
+          "startMs": 106113,
+          "endMs": 106375
+        },
+        {
+          "text": "work",
+          "startMs": 106388,
+          "endMs": 106638
+        },
+        {
+          "text": "on",
+          "startMs": 106650,
+          "endMs": 106800
+        },
+        {
+          "text": "some",
+          "startMs": 106813,
+          "endMs": 106975
+        },
+        {
+          "text": "practical",
+          "startMs": 106988,
+          "endMs": 107500
+        },
+        {
+          "text": "tools",
+          "startMs": 107513,
+          "endMs": 107850
+        },
+        {
+          "text": "for",
+          "startMs": 107863,
+          "endMs": 107988
+        },
+        {
+          "text": "sleep",
+          "startMs": 108000,
+          "endMs": 108300
+        },
+        {
+          "text": "and",
+          "startMs": 108313,
+          "endMs": 108425
+        },
+        {
+          "text": "stress,",
+          "startMs": 108438,
+          "endMs": 108875
+        },
+        {
+          "text": "and",
+          "startMs": 109188,
+          "endMs": 109338
+        },
+        {
+          "text": "explore",
+          "startMs": 109350,
+          "endMs": 109838
+        },
+        {
+          "text": "the",
+          "startMs": 109850,
+          "endMs": 109950
+        },
+        {
+          "text": "bigger",
+          "startMs": 109963,
+          "endMs": 110238
+        },
+        {
+          "text": "questions",
+          "startMs": 110250,
+          "endMs": 110800
+        },
+        {
+          "text": "about",
+          "startMs": 110813,
+          "endMs": 111050
+        },
+        {
+          "text": "work",
+          "startMs": 111063,
+          "endMs": 111300
+        },
+        {
+          "text": "as",
+          "startMs": 111313,
+          "endMs": 111413
+        },
+        {
+          "text": "we",
+          "startMs": 111425,
+          "endMs": 111538
+        },
+        {
+          "text": "go.",
+          "startMs": 111550,
+          "endMs": 111938
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "client",
+      "text": "That sounds good. I feel a little lighter just saying all this out loud.",
+      "key": true,
+      "startMs": 113463,
+      "endMs": 118000,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 113463,
+          "endMs": 113763
+        },
+        {
+          "text": "sounds",
+          "startMs": 113775,
+          "endMs": 114088
+        },
+        {
+          "text": "good.",
+          "startMs": 114100,
+          "endMs": 114500
+        },
+        {
+          "text": "I",
+          "startMs": 115363,
+          "endMs": 115500
+        },
+        {
+          "text": "feel",
+          "startMs": 115513,
+          "endMs": 115750
+        },
+        {
+          "text": "a",
+          "startMs": 115763,
+          "endMs": 115813
+        },
+        {
+          "text": "little",
+          "startMs": 115825,
+          "endMs": 116075
+        },
+        {
+          "text": "lighter",
+          "startMs": 116088,
+          "endMs": 116375
+        },
+        {
+          "text": "just",
+          "startMs": 116388,
+          "endMs": 116613
+        },
+        {
+          "text": "saying",
+          "startMs": 116625,
+          "endMs": 116925
+        },
+        {
+          "text": "all",
+          "startMs": 116938,
+          "endMs": 117100
+        },
+        {
+          "text": "this",
+          "startMs": 117113,
+          "endMs": 117313
+        },
+        {
+          "text": "out",
+          "startMs": 117325,
+          "endMs": 117525
+        },
+        {
+          "text": "loud.",
+          "startMs": 117538,
+          "endMs": 118000
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "therapist",
+      "text": "That's very common. You did the hardest part today, which was showing up.",
+      "startMs": 119525,
+      "endMs": 124300,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 119525,
+          "endMs": 119850
+        },
+        {
+          "text": "very",
+          "startMs": 119863,
+          "endMs": 120163
+        },
+        {
+          "text": "common.",
+          "startMs": 120175,
+          "endMs": 120688
+        },
+        {
+          "text": "You",
+          "startMs": 121550,
+          "endMs": 121725
+        },
+        {
+          "text": "did",
+          "startMs": 121738,
+          "endMs": 121925
+        },
+        {
+          "text": "the",
+          "startMs": 121938,
+          "endMs": 122013
+        },
+        {
+          "text": "hardest",
+          "startMs": 122025,
+          "endMs": 122450
+        },
+        {
+          "text": "part",
+          "startMs": 122463,
+          "endMs": 122688
+        },
+        {
+          "text": "today,",
+          "startMs": 122700,
+          "endMs": 123050
+        },
+        {
+          "text": "which",
+          "startMs": 123313,
+          "endMs": 123463
+        },
+        {
+          "text": "was",
+          "startMs": 123475,
+          "endMs": 123613
+        },
+        {
+          "text": "showing",
+          "startMs": 123625,
+          "endMs": 123963
+        },
+        {
+          "text": "up.",
+          "startMs": 123975,
+          "endMs": 124300
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe feelings with specific examples",
+    "Answer questions about daily life honestly",
+    "Say what you hope to change"
+  ],
+  "preListening": [
+    "Why do people sometimes wait a long time before asking for help?",
+    "How would you describe stress to someone?"
+  ],
+  "opinions": [
+    "Talking to a therapist should be as normal as seeing a doctor.",
+    "People often hide stress from their families.",
+    "Setting boundaries at work is a skill everyone needs."
+  ],
+  "vocabulary": [
+    {
+      "term": "confidential",
+      "meaning": "Kept private.",
+      "example": "everything you say here is confidential"
+    },
+    {
+      "term": "overwhelmed",
+      "meaning": "Feeling that there's too much to handle.",
+      "example": "I've been feeling really overwhelmed."
+    },
+    {
+      "term": "lie awake",
+      "meaning": "Stay in bed without sleeping.",
+      "example": "I lie awake at night."
+    },
+    {
+      "term": "exhausting",
+      "meaning": "Making you extremely tired.",
+      "example": "That sounds exhausting."
+    },
+    {
+      "term": "adjust",
+      "meaning": "Get used to something new.",
+      "example": "I thought I'd adjust."
+    },
+    {
+      "term": "appetite",
+      "meaning": "Wanting to eat.",
+      "example": "how's your appetite?"
+    },
+    {
+      "term": "burden",
+      "meaning": "Something heavy or difficult for others to carry.",
+      "example": "I don't want to be a burden."
+    },
+    {
+      "term": "boundaries",
+      "meaning": "Limits you set to protect your time and energy.",
+      "example": "set better boundaries"
+    },
+    {
+      "term": "explore",
+      "meaning": "Look at or think about carefully.",
+      "example": "explore the bigger questions"
+    },
+    {
+      "term": "get short with (someone)",
+      "meaning": "Speak to someone impatiently.",
+      "example": "I get short with people I care about.",
+      "kind": "idiom"
+    },
+    {
+      "term": "as we go",
+      "meaning": "Gradually, during the process.",
+      "example": "explore the bigger questions as we go",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How has Davis been feeling?",
+      "choices": [
+        "Bored",
+        "Overwhelmed",
+        "Excited",
+        "Angry at his sister"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "When did it start?",
+      "choices": [
+        "Last week",
+        "In the spring, with a new role at work",
+        "As a child",
+        "After a move"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "Why does he tell his sister he's fine?",
+      "choices": [
+        "He is fine",
+        "He doesn't want to be a burden",
+        "She doesn't care",
+        "She lives far away"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What are his goals?",
+      "choices": [
+        "Get a new job right away",
+        "Quiet his mind at night and decide about his job or boundaries",
+        "Lose weight",
+        "Make new friends"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "You want to explain why you finally asked for help. What's a clear way to say it?",
+      "choices": [
+        "I've been feeling really overwhelmed for months, and it's not getting better on its own.",
+        "I don't know. Nothing.",
+        "Everything is terrible."
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Specific helps",
+      "body": "\"I lie awake at night thinking about work\" is more useful than \"I feel bad.\" Specific examples help doctors and therapists understand you.",
+      "lineId": "l4"
+    },
+    {
+      "title": "Talking about therapy",
+      "body": "In the US, many people talk openly about seeing a therapist. Phrases like \"What brought you in?\" and \"What would you hope to get out of this?\" are common at a first visit.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Describe a stressful time in your life with one specific example.",
+    "Say one goal you have for your well-being, starting with \"I'd like to learn how to…\""
+  ],
+  "retell": {
+    "prompt": "Tell a close friend about your first appointment.",
+    "keyPoints": [
+      "feeling overwhelmed since a new role at work",
+      "five hours of sleep, short with people",
+      "doesn't want to be a burden to his sister",
+      "weekly sessions for sleep, stress and work questions"
+    ]
+  },
+  "investigation": [
+    "Find a free mental health resource or hotline in your area.",
+    "Learn five words in English to describe feelings more precisely than \"good\" or \"bad.\""
+  ],
+  "related": [
+    "caring-for-a-parent",
+    "second-opinion"
+  ],
+  "durationMs": 125113
+}

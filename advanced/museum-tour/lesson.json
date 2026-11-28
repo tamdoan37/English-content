@@ -1,0 +1,1769 @@
+{
+  "id": "museum-tour",
+  "title": "A Museum Tour Q&A",
+  "level": "advanced",
+  "topicId": "leisure",
+  "summary": "A guide explains a painting and visitors ask deeper questions.",
+  "sceneKey": "library_stacks",
+  "scene": {
+    "description": "A quiet gallery in an art museum."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "guide",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Museum Guide"
+    },
+    {
+      "id": "visitor1",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Visitor"
+    },
+    {
+      "id": "visitor2",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Visitor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "guide",
+      "text": "This next painting is one of the most popular in our collection. It was painted in 1931, during the Great Depression, by an artist who grew up on a farm in Iowa.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 10588,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 50,
+          "endMs": 300
+        },
+        {
+          "text": "next",
+          "startMs": 313,
+          "endMs": 638
+        },
+        {
+          "text": "painting",
+          "startMs": 650,
+          "endMs": 1150
+        },
+        {
+          "text": "is",
+          "startMs": 1163,
+          "endMs": 1288
+        },
+        {
+          "text": "one",
+          "startMs": 1300,
+          "endMs": 1438
+        },
+        {
+          "text": "of",
+          "startMs": 1450,
+          "endMs": 1513
+        },
+        {
+          "text": "the",
+          "startMs": 1525,
+          "endMs": 1600
+        },
+        {
+          "text": "most",
+          "startMs": 1613,
+          "endMs": 1913
+        },
+        {
+          "text": "popular",
+          "startMs": 1925,
+          "endMs": 2425
+        },
+        {
+          "text": "in",
+          "startMs": 2438,
+          "endMs": 2538
+        },
+        {
+          "text": "our",
+          "startMs": 2550,
+          "endMs": 2675
+        },
+        {
+          "text": "collection.",
+          "startMs": 2688,
+          "endMs": 3413
+        },
+        {
+          "text": "It",
+          "startMs": 4275,
+          "endMs": 4413
+        },
+        {
+          "text": "was",
+          "startMs": 4425,
+          "endMs": 4563
+        },
+        {
+          "text": "painted",
+          "startMs": 4575,
+          "endMs": 4950
+        },
+        {
+          "text": "in",
+          "startMs": 4963,
+          "endMs": 6175
+        },
+        {
+          "text": "1931,",
+          "startMs": 6388,
+          "endMs": 6625
+        },
+        {
+          "text": "during",
+          "startMs": 6638,
+          "endMs": 6738
+        },
+        {
+          "text": "the",
+          "startMs": 6750,
+          "endMs": 7013
+        },
+        {
+          "text": "Great",
+          "startMs": 7025,
+          "endMs": 7675
+        },
+        {
+          "text": "Depression,",
+          "startMs": 7913,
+          "endMs": 8063
+        },
+        {
+          "text": "by",
+          "startMs": 8075,
+          "endMs": 8200
+        },
+        {
+          "text": "an",
+          "startMs": 8213,
+          "endMs": 8650
+        },
+        {
+          "text": "artist",
+          "startMs": 8663,
+          "endMs": 8763
+        },
+        {
+          "text": "who",
+          "startMs": 8775,
+          "endMs": 9000
+        },
+        {
+          "text": "grew",
+          "startMs": 9013,
+          "endMs": 9150
+        },
+        {
+          "text": "up",
+          "startMs": 9163,
+          "endMs": 9275
+        },
+        {
+          "text": "on",
+          "startMs": 9288,
+          "endMs": 9338
+        },
+        {
+          "text": "a",
+          "startMs": 9350,
+          "endMs": 9650
+        },
+        {
+          "text": "farm",
+          "startMs": 9663,
+          "endMs": 9763
+        },
+        {
+          "text": "in",
+          "startMs": 9775,
+          "endMs": 10288
+        },
+        {
+          "text": "Iowa.",
+          "startMs": 10288,
+          "endMs": 10588
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guide",
+      "text": "Take a moment to look. What do you notice first?",
+      "direction": "pause",
+      "startMs": 12500,
+      "endMs": 15850,
+      "words": [
+        {
+          "text": "Take",
+          "startMs": 12500,
+          "endMs": 12738
+        },
+        {
+          "text": "a",
+          "startMs": 12750,
+          "endMs": 12800
+        },
+        {
+          "text": "moment",
+          "startMs": 12813,
+          "endMs": 13150
+        },
+        {
+          "text": "to",
+          "startMs": 13163,
+          "endMs": 13263
+        },
+        {
+          "text": "look.",
+          "startMs": 13275,
+          "endMs": 13700
+        },
+        {
+          "text": "What",
+          "startMs": 14563,
+          "endMs": 14763
+        },
+        {
+          "text": "do",
+          "startMs": 14775,
+          "endMs": 14850
+        },
+        {
+          "text": "you",
+          "startMs": 14863,
+          "endMs": 14963
+        },
+        {
+          "text": "notice",
+          "startMs": 14975,
+          "endMs": 15313
+        },
+        {
+          "text": "first?",
+          "startMs": 15325,
+          "endMs": 15850
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "visitor1",
+      "text": "The colors. Everything is gray and brown, except the little girl's red coat. It really stands out.",
+      "key": true,
+      "startMs": 17363,
+      "endMs": 24363,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 17363,
+          "endMs": 17525
+        },
+        {
+          "text": "colors.",
+          "startMs": 17538,
+          "endMs": 18138
+        },
+        {
+          "text": "Everything",
+          "startMs": 19013,
+          "endMs": 19488
+        },
+        {
+          "text": "is",
+          "startMs": 19500,
+          "endMs": 19600
+        },
+        {
+          "text": "gray",
+          "startMs": 19613,
+          "endMs": 19888
+        },
+        {
+          "text": "and",
+          "startMs": 19900,
+          "endMs": 20013
+        },
+        {
+          "text": "brown,",
+          "startMs": 20025,
+          "endMs": 20463
+        },
+        {
+          "text": "except",
+          "startMs": 20650,
+          "endMs": 20988
+        },
+        {
+          "text": "the",
+          "startMs": 21000,
+          "endMs": 21088
+        },
+        {
+          "text": "little",
+          "startMs": 21100,
+          "endMs": 21325
+        },
+        {
+          "text": "girl's",
+          "startMs": 21338,
+          "endMs": 21675
+        },
+        {
+          "text": "red",
+          "startMs": 21688,
+          "endMs": 21900
+        },
+        {
+          "text": "coat.",
+          "startMs": 21913,
+          "endMs": 22288
+        },
+        {
+          "text": "It",
+          "startMs": 23163,
+          "endMs": 23350
+        },
+        {
+          "text": "really",
+          "startMs": 23363,
+          "endMs": 23625
+        },
+        {
+          "text": "stands",
+          "startMs": 23638,
+          "endMs": 24038
+        },
+        {
+          "text": "out.",
+          "startMs": 24050,
+          "endMs": 24363
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guide",
+      "text": "Great eye. Many people say the same thing. Why do you think the artist made that choice?",
+      "startMs": 25875,
+      "endMs": 32225,
+      "words": [
+        {
+          "text": "Great",
+          "startMs": 25875,
+          "endMs": 26188
+        },
+        {
+          "text": "eye.",
+          "startMs": 26200,
+          "endMs": 26588
+        },
+        {
+          "text": "Many",
+          "startMs": 27450,
+          "endMs": 27738
+        },
+        {
+          "text": "people",
+          "startMs": 27750,
+          "endMs": 28075
+        },
+        {
+          "text": "say",
+          "startMs": 28088,
+          "endMs": 28275
+        },
+        {
+          "text": "the",
+          "startMs": 28288,
+          "endMs": 28388
+        },
+        {
+          "text": "same",
+          "startMs": 28400,
+          "endMs": 28700
+        },
+        {
+          "text": "thing.",
+          "startMs": 28713,
+          "endMs": 29163
+        },
+        {
+          "text": "Why",
+          "startMs": 30025,
+          "endMs": 30238
+        },
+        {
+          "text": "do",
+          "startMs": 30250,
+          "endMs": 30338
+        },
+        {
+          "text": "you",
+          "startMs": 30350,
+          "endMs": 30450
+        },
+        {
+          "text": "think",
+          "startMs": 30463,
+          "endMs": 30688
+        },
+        {
+          "text": "the",
+          "startMs": 30700,
+          "endMs": 30800
+        },
+        {
+          "text": "artist",
+          "startMs": 30813,
+          "endMs": 31213
+        },
+        {
+          "text": "made",
+          "startMs": 31225,
+          "endMs": 31413
+        },
+        {
+          "text": "that",
+          "startMs": 31425,
+          "endMs": 31625
+        },
+        {
+          "text": "choice?",
+          "startMs": 31638,
+          "endMs": 32225
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "visitor1",
+      "text": "Maybe to show hope? Like, even in a hard time, there's still something bright.",
+      "startMs": 33738,
+      "endMs": 38763,
+      "words": [
+        {
+          "text": "Maybe",
+          "startMs": 33738,
+          "endMs": 34075
+        },
+        {
+          "text": "to",
+          "startMs": 34088,
+          "endMs": 34188
+        },
+        {
+          "text": "show",
+          "startMs": 34200,
+          "endMs": 34438
+        },
+        {
+          "text": "hope?",
+          "startMs": 34450,
+          "endMs": 34800
+        },
+        {
+          "text": "Like,",
+          "startMs": 35663,
+          "endMs": 36013
+        },
+        {
+          "text": "even",
+          "startMs": 36213,
+          "endMs": 36413
+        },
+        {
+          "text": "in",
+          "startMs": 36425,
+          "endMs": 36513
+        },
+        {
+          "text": "a",
+          "startMs": 36525,
+          "endMs": 36550
+        },
+        {
+          "text": "hard",
+          "startMs": 36563,
+          "endMs": 36850
+        },
+        {
+          "text": "time,",
+          "startMs": 36863,
+          "endMs": 37300
+        },
+        {
+          "text": "there's",
+          "startMs": 37463,
+          "endMs": 37675
+        },
+        {
+          "text": "still",
+          "startMs": 37688,
+          "endMs": 37988
+        },
+        {
+          "text": "something",
+          "startMs": 38000,
+          "endMs": 38388
+        },
+        {
+          "text": "bright.",
+          "startMs": 38400,
+          "endMs": 38763
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guide",
+      "text": "That's one of the most common interpretations. The artist never explained it, which is part of why people still debate it.",
+      "startMs": 40288,
+      "endMs": 47225,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 40288,
+          "endMs": 40575
+        },
+        {
+          "text": "one",
+          "startMs": 40588,
+          "endMs": 40725
+        },
+        {
+          "text": "of",
+          "startMs": 40738,
+          "endMs": 40800
+        },
+        {
+          "text": "the",
+          "startMs": 40813,
+          "endMs": 40900
+        },
+        {
+          "text": "most",
+          "startMs": 40913,
+          "endMs": 41225
+        },
+        {
+          "text": "common",
+          "startMs": 41238,
+          "endMs": 41538
+        },
+        {
+          "text": "interpretations.",
+          "startMs": 41550,
+          "endMs": 42638
+        },
+        {
+          "text": "The",
+          "startMs": 43500,
+          "endMs": 43663
+        },
+        {
+          "text": "artist",
+          "startMs": 43675,
+          "endMs": 44075
+        },
+        {
+          "text": "never",
+          "startMs": 44088,
+          "endMs": 44350
+        },
+        {
+          "text": "explained",
+          "startMs": 44363,
+          "endMs": 44825
+        },
+        {
+          "text": "it,",
+          "startMs": 44838,
+          "endMs": 45038
+        },
+        {
+          "text": "which",
+          "startMs": 45213,
+          "endMs": 45363
+        },
+        {
+          "text": "is",
+          "startMs": 45375,
+          "endMs": 45475
+        },
+        {
+          "text": "part",
+          "startMs": 45488,
+          "endMs": 45738
+        },
+        {
+          "text": "of",
+          "startMs": 45750,
+          "endMs": 45838
+        },
+        {
+          "text": "why",
+          "startMs": 45850,
+          "endMs": 46013
+        },
+        {
+          "text": "people",
+          "startMs": 46025,
+          "endMs": 46388
+        },
+        {
+          "text": "still",
+          "startMs": 46400,
+          "endMs": 46625
+        },
+        {
+          "text": "debate",
+          "startMs": 46638,
+          "endMs": 46938
+        },
+        {
+          "text": "it.",
+          "startMs": 46950,
+          "endMs": 47225
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "visitor2",
+      "text": "Can I ask something? Was the girl a real person, or was she imagined?",
+      "key": true,
+      "startMs": 48738,
+      "endMs": 53325,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 48738,
+          "endMs": 48925
+        },
+        {
+          "text": "I",
+          "startMs": 48938,
+          "endMs": 49038
+        },
+        {
+          "text": "ask",
+          "startMs": 49050,
+          "endMs": 49338
+        },
+        {
+          "text": "something?",
+          "startMs": 49350,
+          "endMs": 49838
+        },
+        {
+          "text": "Was",
+          "startMs": 50700,
+          "endMs": 50938
+        },
+        {
+          "text": "the",
+          "startMs": 50950,
+          "endMs": 51050
+        },
+        {
+          "text": "girl",
+          "startMs": 51063,
+          "endMs": 51313
+        },
+        {
+          "text": "a",
+          "startMs": 51325,
+          "endMs": 51375
+        },
+        {
+          "text": "real",
+          "startMs": 51388,
+          "endMs": 51625
+        },
+        {
+          "text": "person,",
+          "startMs": 51638,
+          "endMs": 52063
+        },
+        {
+          "text": "or",
+          "startMs": 52288,
+          "endMs": 52413
+        },
+        {
+          "text": "was",
+          "startMs": 52425,
+          "endMs": 52563
+        },
+        {
+          "text": "she",
+          "startMs": 52575,
+          "endMs": 52688
+        },
+        {
+          "text": "imagined?",
+          "startMs": 52700,
+          "endMs": 53325
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guide",
+      "text": "Good question. We believe she was the artist's niece. We have letters where he mentions painting her that winter. But we can't be completely sure.",
+      "startMs": 54838,
+      "endMs": 64713,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 54838,
+          "endMs": 55038
+        },
+        {
+          "text": "question.",
+          "startMs": 55050,
+          "endMs": 55700
+        },
+        {
+          "text": "We",
+          "startMs": 56563,
+          "endMs": 56738
+        },
+        {
+          "text": "believe",
+          "startMs": 56750,
+          "endMs": 57088
+        },
+        {
+          "text": "she",
+          "startMs": 57100,
+          "endMs": 57238
+        },
+        {
+          "text": "was",
+          "startMs": 57250,
+          "endMs": 57400
+        },
+        {
+          "text": "the",
+          "startMs": 57413,
+          "endMs": 57500
+        },
+        {
+          "text": "artist's",
+          "startMs": 57513,
+          "endMs": 57988
+        },
+        {
+          "text": "niece.",
+          "startMs": 58000,
+          "endMs": 58513
+        },
+        {
+          "text": "We",
+          "startMs": 59375,
+          "endMs": 59538
+        },
+        {
+          "text": "have",
+          "startMs": 59550,
+          "endMs": 59700
+        },
+        {
+          "text": "letters",
+          "startMs": 59713,
+          "endMs": 60088
+        },
+        {
+          "text": "where",
+          "startMs": 60100,
+          "endMs": 60238
+        },
+        {
+          "text": "he",
+          "startMs": 60250,
+          "endMs": 60375
+        },
+        {
+          "text": "mentions",
+          "startMs": 60388,
+          "endMs": 60875
+        },
+        {
+          "text": "painting",
+          "startMs": 60888,
+          "endMs": 61275
+        },
+        {
+          "text": "her",
+          "startMs": 61288,
+          "endMs": 61413
+        },
+        {
+          "text": "that",
+          "startMs": 61425,
+          "endMs": 61613
+        },
+        {
+          "text": "winter.",
+          "startMs": 61625,
+          "endMs": 62125
+        },
+        {
+          "text": "But",
+          "startMs": 62988,
+          "endMs": 63125
+        },
+        {
+          "text": "we",
+          "startMs": 63138,
+          "endMs": 63238
+        },
+        {
+          "text": "can't",
+          "startMs": 63250,
+          "endMs": 63513
+        },
+        {
+          "text": "be",
+          "startMs": 63525,
+          "endMs": 63638
+        },
+        {
+          "text": "completely",
+          "startMs": 63650,
+          "endMs": 64200
+        },
+        {
+          "text": "sure.",
+          "startMs": 64213,
+          "endMs": 64713
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "visitor2",
+      "text": "That's interesting. And how was the painting received at the time? Did people like it?",
+      "startMs": 66225,
+      "endMs": 72313,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 66225,
+          "endMs": 66563
+        },
+        {
+          "text": "interesting.",
+          "startMs": 66575,
+          "endMs": 67325
+        },
+        {
+          "text": "And",
+          "startMs": 68188,
+          "endMs": 68363
+        },
+        {
+          "text": "how",
+          "startMs": 68375,
+          "endMs": 68563
+        },
+        {
+          "text": "was",
+          "startMs": 68575,
+          "endMs": 68725
+        },
+        {
+          "text": "the",
+          "startMs": 68738,
+          "endMs": 68838
+        },
+        {
+          "text": "painting",
+          "startMs": 68850,
+          "endMs": 69275
+        },
+        {
+          "text": "received",
+          "startMs": 69288,
+          "endMs": 69713
+        },
+        {
+          "text": "at",
+          "startMs": 69725,
+          "endMs": 69788
+        },
+        {
+          "text": "the",
+          "startMs": 69800,
+          "endMs": 69875
+        },
+        {
+          "text": "time?",
+          "startMs": 69888,
+          "endMs": 70350
+        },
+        {
+          "text": "Did",
+          "startMs": 71213,
+          "endMs": 71450
+        },
+        {
+          "text": "people",
+          "startMs": 71463,
+          "endMs": 71775
+        },
+        {
+          "text": "like",
+          "startMs": 71788,
+          "endMs": 72013
+        },
+        {
+          "text": "it?",
+          "startMs": 72025,
+          "endMs": 72313
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guide",
+      "text": "Not at first. Critics called it too sad and too simple. It wasn't until the 1960s that people started to see it as a masterpiece.",
+      "key": true,
+      "startMs": 73825,
+      "endMs": 82875,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 73825,
+          "endMs": 74100
+        },
+        {
+          "text": "at",
+          "startMs": 74113,
+          "endMs": 74213
+        },
+        {
+          "text": "first.",
+          "startMs": 74225,
+          "endMs": 74788
+        },
+        {
+          "text": "Critics",
+          "startMs": 75650,
+          "endMs": 76063
+        },
+        {
+          "text": "called",
+          "startMs": 76075,
+          "endMs": 76288
+        },
+        {
+          "text": "it",
+          "startMs": 76300,
+          "endMs": 76400
+        },
+        {
+          "text": "too",
+          "startMs": 76413,
+          "endMs": 76588
+        },
+        {
+          "text": "sad",
+          "startMs": 76600,
+          "endMs": 76938
+        },
+        {
+          "text": "and",
+          "startMs": 76950,
+          "endMs": 77038
+        },
+        {
+          "text": "too",
+          "startMs": 77050,
+          "endMs": 77213
+        },
+        {
+          "text": "simple.",
+          "startMs": 77225,
+          "endMs": 77750
+        },
+        {
+          "text": "It",
+          "startMs": 78613,
+          "endMs": 78775
+        },
+        {
+          "text": "wasn't",
+          "startMs": 78788,
+          "endMs": 79113
+        },
+        {
+          "text": "until",
+          "startMs": 79125,
+          "endMs": 79388
+        },
+        {
+          "text": "the",
+          "startMs": 79400,
+          "endMs": 79488
+        },
+        {
+          "text": "1960s",
+          "startMs": 79500,
+          "endMs": 80500
+        },
+        {
+          "text": "that",
+          "startMs": 80513,
+          "endMs": 80650
+        },
+        {
+          "text": "people",
+          "startMs": 80663,
+          "endMs": 80950
+        },
+        {
+          "text": "started",
+          "startMs": 80963,
+          "endMs": 81350
+        },
+        {
+          "text": "to",
+          "startMs": 81363,
+          "endMs": 81450
+        },
+        {
+          "text": "see",
+          "startMs": 81463,
+          "endMs": 81663
+        },
+        {
+          "text": "it",
+          "startMs": 81675,
+          "endMs": 81763
+        },
+        {
+          "text": "as",
+          "startMs": 81775,
+          "endMs": 81888
+        },
+        {
+          "text": "a",
+          "startMs": 81900,
+          "endMs": 81950
+        },
+        {
+          "text": "masterpiece.",
+          "startMs": 81963,
+          "endMs": 82875
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "visitor1",
+      "text": "Why do you think opinions changed so much?",
+      "startMs": 84388,
+      "endMs": 86725,
+      "words": [
+        {
+          "text": "Why",
+          "startMs": 84388,
+          "endMs": 84613
+        },
+        {
+          "text": "do",
+          "startMs": 84625,
+          "endMs": 84713
+        },
+        {
+          "text": "you",
+          "startMs": 84725,
+          "endMs": 84850
+        },
+        {
+          "text": "think",
+          "startMs": 84863,
+          "endMs": 85050
+        },
+        {
+          "text": "opinions",
+          "startMs": 85063,
+          "endMs": 85575
+        },
+        {
+          "text": "changed",
+          "startMs": 85588,
+          "endMs": 86063
+        },
+        {
+          "text": "so",
+          "startMs": 86075,
+          "endMs": 86263
+        },
+        {
+          "text": "much?",
+          "startMs": 86275,
+          "endMs": 86725
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "guide",
+      "text": "Part of it is that people who lived through the Depression didn't want to be reminded of it. Later generations could look at it with more distance, and see the hope in it.",
+      "startMs": 88250,
+      "endMs": 96888,
+      "words": [
+        {
+          "text": "Part",
+          "startMs": 88250,
+          "endMs": 88500
+        },
+        {
+          "text": "of",
+          "startMs": 88513,
+          "endMs": 88588
+        },
+        {
+          "text": "it",
+          "startMs": 88600,
+          "endMs": 88700
+        },
+        {
+          "text": "is",
+          "startMs": 88713,
+          "endMs": 88838
+        },
+        {
+          "text": "that",
+          "startMs": 88850,
+          "endMs": 89000
+        },
+        {
+          "text": "people",
+          "startMs": 89013,
+          "endMs": 89338
+        },
+        {
+          "text": "who",
+          "startMs": 89350,
+          "endMs": 89488
+        },
+        {
+          "text": "lived",
+          "startMs": 89500,
+          "endMs": 89738
+        },
+        {
+          "text": "through",
+          "startMs": 89750,
+          "endMs": 89913
+        },
+        {
+          "text": "the",
+          "startMs": 89925,
+          "endMs": 90013
+        },
+        {
+          "text": "Depression",
+          "startMs": 90025,
+          "endMs": 90588
+        },
+        {
+          "text": "didn't",
+          "startMs": 90600,
+          "endMs": 90838
+        },
+        {
+          "text": "want",
+          "startMs": 90850,
+          "endMs": 91038
+        },
+        {
+          "text": "to",
+          "startMs": 91050,
+          "endMs": 91125
+        },
+        {
+          "text": "be",
+          "startMs": 91138,
+          "endMs": 91275
+        },
+        {
+          "text": "reminded",
+          "startMs": 91288,
+          "endMs": 91700
+        },
+        {
+          "text": "of",
+          "startMs": 91713,
+          "endMs": 91800
+        },
+        {
+          "text": "it.",
+          "startMs": 91813,
+          "endMs": 92088
+        },
+        {
+          "text": "Later",
+          "startMs": 92950,
+          "endMs": 93275
+        },
+        {
+          "text": "generations",
+          "startMs": 93288,
+          "endMs": 93988
+        },
+        {
+          "text": "could",
+          "startMs": 94000,
+          "endMs": 94175
+        },
+        {
+          "text": "look",
+          "startMs": 94188,
+          "endMs": 94363
+        },
+        {
+          "text": "at",
+          "startMs": 94375,
+          "endMs": 94463
+        },
+        {
+          "text": "it",
+          "startMs": 94475,
+          "endMs": 94588
+        },
+        {
+          "text": "with",
+          "startMs": 94600,
+          "endMs": 94738
+        },
+        {
+          "text": "more",
+          "startMs": 94750,
+          "endMs": 94963
+        },
+        {
+          "text": "distance,",
+          "startMs": 94975,
+          "endMs": 95600
+        },
+        {
+          "text": "and",
+          "startMs": 95800,
+          "endMs": 95950
+        },
+        {
+          "text": "see",
+          "startMs": 95963,
+          "endMs": 96113
+        },
+        {
+          "text": "the",
+          "startMs": 96125,
+          "endMs": 96213
+        },
+        {
+          "text": "hope",
+          "startMs": 96225,
+          "endMs": 96475
+        },
+        {
+          "text": "in",
+          "startMs": 96488,
+          "endMs": 96600
+        },
+        {
+          "text": "it.",
+          "startMs": 96613,
+          "endMs": 96888
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "visitor2",
+      "text": "That makes me think about how we judge art from our own time. Maybe we're missing things too.",
+      "key": true,
+      "startMs": 98400,
+      "endMs": 104125,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 98400,
+          "endMs": 98675
+        },
+        {
+          "text": "makes",
+          "startMs": 98688,
+          "endMs": 98963
+        },
+        {
+          "text": "me",
+          "startMs": 98975,
+          "endMs": 99088
+        },
+        {
+          "text": "think",
+          "startMs": 99100,
+          "endMs": 99338
+        },
+        {
+          "text": "about",
+          "startMs": 99350,
+          "endMs": 99588
+        },
+        {
+          "text": "how",
+          "startMs": 99600,
+          "endMs": 99788
+        },
+        {
+          "text": "we",
+          "startMs": 99800,
+          "endMs": 99938
+        },
+        {
+          "text": "judge",
+          "startMs": 99950,
+          "endMs": 100288
+        },
+        {
+          "text": "art",
+          "startMs": 100300,
+          "endMs": 100575
+        },
+        {
+          "text": "from",
+          "startMs": 100588,
+          "endMs": 100750
+        },
+        {
+          "text": "our",
+          "startMs": 100763,
+          "endMs": 100913
+        },
+        {
+          "text": "own",
+          "startMs": 100925,
+          "endMs": 101100
+        },
+        {
+          "text": "time.",
+          "startMs": 101113,
+          "endMs": 101588
+        },
+        {
+          "text": "Maybe",
+          "startMs": 102450,
+          "endMs": 102850
+        },
+        {
+          "text": "we're",
+          "startMs": 102863,
+          "endMs": 102988
+        },
+        {
+          "text": "missing",
+          "startMs": 103000,
+          "endMs": 103350
+        },
+        {
+          "text": "things",
+          "startMs": 103363,
+          "endMs": 103688
+        },
+        {
+          "text": "too.",
+          "startMs": 103700,
+          "endMs": 104125
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "guide",
+      "text": "I couldn't agree more. That's one of my favorite things about this job. Every group notices something new.",
+      "startMs": 105638,
+      "endMs": 112600,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 105638,
+          "endMs": 105763
+        },
+        {
+          "text": "couldn't",
+          "startMs": 105775,
+          "endMs": 106075
+        },
+        {
+          "text": "agree",
+          "startMs": 106088,
+          "endMs": 106338
+        },
+        {
+          "text": "more.",
+          "startMs": 106350,
+          "endMs": 106813
+        },
+        {
+          "text": "That's",
+          "startMs": 107675,
+          "endMs": 107975
+        },
+        {
+          "text": "one",
+          "startMs": 107988,
+          "endMs": 108125
+        },
+        {
+          "text": "of",
+          "startMs": 108138,
+          "endMs": 108213
+        },
+        {
+          "text": "my",
+          "startMs": 108225,
+          "endMs": 108375
+        },
+        {
+          "text": "favorite",
+          "startMs": 108388,
+          "endMs": 108788
+        },
+        {
+          "text": "things",
+          "startMs": 108800,
+          "endMs": 109063
+        },
+        {
+          "text": "about",
+          "startMs": 109075,
+          "endMs": 109325
+        },
+        {
+          "text": "this",
+          "startMs": 109338,
+          "endMs": 109525
+        },
+        {
+          "text": "job.",
+          "startMs": 109538,
+          "endMs": 109950
+        },
+        {
+          "text": "Every",
+          "startMs": 110813,
+          "endMs": 111100
+        },
+        {
+          "text": "group",
+          "startMs": 111113,
+          "endMs": 111375
+        },
+        {
+          "text": "notices",
+          "startMs": 111388,
+          "endMs": 111863
+        },
+        {
+          "text": "something",
+          "startMs": 111875,
+          "endMs": 112225
+        },
+        {
+          "text": "new.",
+          "startMs": 112238,
+          "endMs": 112600
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "visitor1",
+      "text": "Thanks. This was much better than just reading the little signs. It really brought the painting to life.",
+      "startMs": 114113,
+      "endMs": 120663,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 114113,
+          "endMs": 114663
+        },
+        {
+          "text": "This",
+          "startMs": 115513,
+          "endMs": 115750
+        },
+        {
+          "text": "was",
+          "startMs": 115763,
+          "endMs": 115900
+        },
+        {
+          "text": "much",
+          "startMs": 115913,
+          "endMs": 116138
+        },
+        {
+          "text": "better",
+          "startMs": 116150,
+          "endMs": 116400
+        },
+        {
+          "text": "than",
+          "startMs": 116413,
+          "endMs": 116563
+        },
+        {
+          "text": "just",
+          "startMs": 116575,
+          "endMs": 116800
+        },
+        {
+          "text": "reading",
+          "startMs": 116813,
+          "endMs": 117125
+        },
+        {
+          "text": "the",
+          "startMs": 117138,
+          "endMs": 117238
+        },
+        {
+          "text": "little",
+          "startMs": 117250,
+          "endMs": 117488
+        },
+        {
+          "text": "signs.",
+          "startMs": 117500,
+          "endMs": 118100
+        },
+        {
+          "text": "It",
+          "startMs": 118963,
+          "endMs": 119150
+        },
+        {
+          "text": "really",
+          "startMs": 119163,
+          "endMs": 119400
+        },
+        {
+          "text": "brought",
+          "startMs": 119413,
+          "endMs": 119650
+        },
+        {
+          "text": "the",
+          "startMs": 119663,
+          "endMs": 119750
+        },
+        {
+          "text": "painting",
+          "startMs": 119763,
+          "endMs": 120125
+        },
+        {
+          "text": "to",
+          "startMs": 120138,
+          "endMs": 120238
+        },
+        {
+          "text": "life.",
+          "startMs": 120250,
+          "endMs": 120663
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe what you see in a work of art",
+    "Ask follow-up questions that go deeper",
+    "Share an interpretation or reflection"
+  ],
+  "preListening": [
+    "Do you prefer museums with a guide or on your own?",
+    "What do you usually notice first in a painting or photo?"
+  ],
+  "opinions": [
+    "A good guide makes art much more interesting.",
+    "People can't fully judge art from their own time.",
+    "Art doesn't need to be explained by the artist."
+  ],
+  "vocabulary": [
+    {
+      "term": "collection",
+      "meaning": "A group of objects a museum owns.",
+      "example": "one of the most popular in our collection"
+    },
+    {
+      "term": "the Great Depression",
+      "meaning": "A period of severe economic hardship in the 1930s.",
+      "example": "during the Great Depression"
+    },
+    {
+      "term": "stand out",
+      "meaning": "Be easy to notice.",
+      "example": "It really stands out."
+    },
+    {
+      "term": "interpretation",
+      "meaning": "An explanation of the meaning of something.",
+      "example": "the most common interpretations"
+    },
+    {
+      "term": "niece",
+      "meaning": "Your brother's or sister's daughter.",
+      "example": "the artist's niece"
+    },
+    {
+      "term": "be received",
+      "meaning": "Get a reaction from people.",
+      "example": "how was the painting received at the time?"
+    },
+    {
+      "term": "critics",
+      "meaning": "People who judge art professionally.",
+      "example": "Critics called it too sad."
+    },
+    {
+      "term": "masterpiece",
+      "meaning": "An excellent work of art.",
+      "example": "to see it as a masterpiece"
+    },
+    {
+      "term": "generation",
+      "meaning": "People born around the same time.",
+      "example": "Later generations"
+    },
+    {
+      "term": "great eye",
+      "meaning": "Good at noticing details.",
+      "example": "Great eye.",
+      "kind": "idiom"
+    },
+    {
+      "term": "bring (something) to life",
+      "meaning": "Make it feel real and interesting.",
+      "example": "It really brought the painting to life.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When was the painting made?",
+      "choices": [
+        "1901",
+        "1931",
+        "1961",
+        "1991"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "What stands out in the painting?",
+      "choices": [
+        "A blue sky",
+        "The little girl's red coat",
+        "A golden frame",
+        "A big house"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q3",
+      "question": "Who was the girl probably?",
+      "choices": [
+        "The artist's daughter",
+        "The artist's niece",
+        "A stranger",
+        "Nobody real"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "Why didn't people like it at first?",
+      "choices": [
+        "It was too expensive",
+        "Critics said it was too sad and simple",
+        "It was too big",
+        "Nobody saw it"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q5",
+      "question": "You want to ask a deeper question on a tour. How can you start politely?",
+      "choices": [
+        "Can I ask something? …",
+        "Just tell me the price.",
+        "This is boring."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Hedging an interpretation",
+      "body": "\"Maybe to show hope?\" offers an idea without claiming it's certain. Guides and teachers love this kind of answer because it invites discussion.",
+      "lineId": "l5"
+    },
+    {
+      "title": "Follow-up questions",
+      "body": "Aria's questions go deeper step by step: who the girl was, how people reacted, why opinions changed. Good follow-ups build on the last answer.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Describe a painting or photo you like: what you notice first and what you think it means.",
+    "Ask two follow-up questions about something someone tells you today."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the museum tour.",
+    "keyPoints": [
+      "a 1931 painting from the Great Depression",
+      "a girl in a red coat, maybe the artist's niece",
+      "critics didn't like it at first",
+      "later seen as a masterpiece about hope"
+    ]
+  },
+  "investigation": [
+    "Look at one painting online from a museum and write three things you notice.",
+    "Find out what the Great Depression was and write two sentences about it."
+  ],
+  "related": [
+    "podcast-interview",
+    "community-theater"
+  ],
+  "durationMs": 121475
+}

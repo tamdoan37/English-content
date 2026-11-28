@@ -1,0 +1,1929 @@
+{
+  "id": "neighborhood-meeting",
+  "title": "Speaking Up at a Community Meeting",
+  "level": "advanced",
+  "topicId": "daily-life",
+  "summary": "Raising a traffic-safety concern and answering pushback at a town meeting.",
+  "sceneKey": "classroom",
+  "scene": {
+    "description": "A neighborhood association meeting in a library community room."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "chair",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Meeting Chair"
+    },
+    {
+      "id": "resident",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Resident"
+    },
+    {
+      "id": "neighbor",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Neighbor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "chair",
+      "text": "Next on the agenda is public comment. Each speaker has three minutes. Please state your name and street.",
+      "startMs": 50,
+      "endMs": 6975,
+      "words": [
+        {
+          "text": "Next",
+          "startMs": 50,
+          "endMs": 425
+        },
+        {
+          "text": "on",
+          "startMs": 438,
+          "endMs": 513
+        },
+        {
+          "text": "the",
+          "startMs": 525,
+          "endMs": 613
+        },
+        {
+          "text": "agenda",
+          "startMs": 625,
+          "endMs": 1125
+        },
+        {
+          "text": "is",
+          "startMs": 1138,
+          "endMs": 1275
+        },
+        {
+          "text": "public",
+          "startMs": 1288,
+          "endMs": 1638
+        },
+        {
+          "text": "comment.",
+          "startMs": 1650,
+          "endMs": 2088
+        },
+        {
+          "text": "Each",
+          "startMs": 2963,
+          "endMs": 3250
+        },
+        {
+          "text": "speaker",
+          "startMs": 3263,
+          "endMs": 3638
+        },
+        {
+          "text": "has",
+          "startMs": 3650,
+          "endMs": 3838
+        },
+        {
+          "text": "three",
+          "startMs": 3850,
+          "endMs": 4088
+        },
+        {
+          "text": "minutes.",
+          "startMs": 4100,
+          "endMs": 4638
+        },
+        {
+          "text": "Please",
+          "startMs": 5500,
+          "endMs": 5788
+        },
+        {
+          "text": "state",
+          "startMs": 5800,
+          "endMs": 6025
+        },
+        {
+          "text": "your",
+          "startMs": 6038,
+          "endMs": 6163
+        },
+        {
+          "text": "name",
+          "startMs": 6175,
+          "endMs": 6475
+        },
+        {
+          "text": "and",
+          "startMs": 6488,
+          "endMs": 6575
+        },
+        {
+          "text": "street.",
+          "startMs": 6588,
+          "endMs": 6975
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "resident",
+      "text": "Good evening. I'm Jenny Ortiz, and I live on Oak Avenue, near the elementary school. I'd like to talk about traffic safety on our street.",
+      "key": true,
+      "startMs": 8488,
+      "endMs": 17900,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 8488,
+          "endMs": 8663
+        },
+        {
+          "text": "evening.",
+          "startMs": 8675,
+          "endMs": 9150
+        },
+        {
+          "text": "I'm",
+          "startMs": 10013,
+          "endMs": 10200
+        },
+        {
+          "text": "Jenny",
+          "startMs": 10213,
+          "endMs": 10488
+        },
+        {
+          "text": "Ortiz,",
+          "startMs": 10500,
+          "endMs": 11150
+        },
+        {
+          "text": "and",
+          "startMs": 11338,
+          "endMs": 11463
+        },
+        {
+          "text": "I",
+          "startMs": 11475,
+          "endMs": 11550
+        },
+        {
+          "text": "live",
+          "startMs": 11563,
+          "endMs": 11738
+        },
+        {
+          "text": "on",
+          "startMs": 11750,
+          "endMs": 11875
+        },
+        {
+          "text": "Oak",
+          "startMs": 11888,
+          "endMs": 12513
+        },
+        {
+          "text": "Avenue,",
+          "startMs": 12788,
+          "endMs": 12925
+        },
+        {
+          "text": "near",
+          "startMs": 12938,
+          "endMs": 13025
+        },
+        {
+          "text": "the",
+          "startMs": 13038,
+          "endMs": 13613
+        },
+        {
+          "text": "elementary",
+          "startMs": 13625,
+          "endMs": 14125
+        },
+        {
+          "text": "school.",
+          "startMs": 14988,
+          "endMs": 15200
+        },
+        {
+          "text": "I'd",
+          "startMs": 15213,
+          "endMs": 15400
+        },
+        {
+          "text": "like",
+          "startMs": 15413,
+          "endMs": 15488
+        },
+        {
+          "text": "to",
+          "startMs": 15500,
+          "endMs": 15763
+        },
+        {
+          "text": "talk",
+          "startMs": 15775,
+          "endMs": 16038
+        },
+        {
+          "text": "about",
+          "startMs": 16050,
+          "endMs": 16450
+        },
+        {
+          "text": "traffic",
+          "startMs": 16463,
+          "endMs": 16850
+        },
+        {
+          "text": "safety",
+          "startMs": 16863,
+          "endMs": 16963
+        },
+        {
+          "text": "on",
+          "startMs": 16975,
+          "endMs": 17088
+        },
+        {
+          "text": "our",
+          "startMs": 17100,
+          "endMs": 17600
+        },
+        {
+          "text": "street.",
+          "startMs": 17600,
+          "endMs": 17900
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "resident",
+      "text": "Over the past year, cars have been using Oak as a shortcut during rush hour. Many of them are going well over the speed limit, right when kids are walking to school.",
+      "startMs": 19113,
+      "endMs": 28413,
+      "words": [
+        {
+          "text": "Over",
+          "startMs": 19113,
+          "endMs": 19350
+        },
+        {
+          "text": "the",
+          "startMs": 19363,
+          "endMs": 19450
+        },
+        {
+          "text": "past",
+          "startMs": 19463,
+          "endMs": 19825
+        },
+        {
+          "text": "year,",
+          "startMs": 19838,
+          "endMs": 20188
+        },
+        {
+          "text": "cars",
+          "startMs": 20400,
+          "endMs": 20725
+        },
+        {
+          "text": "have",
+          "startMs": 20738,
+          "endMs": 20838
+        },
+        {
+          "text": "been",
+          "startMs": 20850,
+          "endMs": 21000
+        },
+        {
+          "text": "using",
+          "startMs": 21013,
+          "endMs": 21363
+        },
+        {
+          "text": "Oak",
+          "startMs": 21375,
+          "endMs": 21550
+        },
+        {
+          "text": "as",
+          "startMs": 21563,
+          "endMs": 21663
+        },
+        {
+          "text": "a",
+          "startMs": 21675,
+          "endMs": 21725
+        },
+        {
+          "text": "shortcut",
+          "startMs": 21738,
+          "endMs": 22263
+        },
+        {
+          "text": "during",
+          "startMs": 22275,
+          "endMs": 22538
+        },
+        {
+          "text": "rush",
+          "startMs": 22550,
+          "endMs": 22800
+        },
+        {
+          "text": "hour.",
+          "startMs": 22813,
+          "endMs": 23238
+        },
+        {
+          "text": "Many",
+          "startMs": 24100,
+          "endMs": 24413
+        },
+        {
+          "text": "of",
+          "startMs": 24425,
+          "endMs": 24488
+        },
+        {
+          "text": "them",
+          "startMs": 24500,
+          "endMs": 24675
+        },
+        {
+          "text": "are",
+          "startMs": 24688,
+          "endMs": 24800
+        },
+        {
+          "text": "going",
+          "startMs": 24813,
+          "endMs": 25088
+        },
+        {
+          "text": "well",
+          "startMs": 25100,
+          "endMs": 25350
+        },
+        {
+          "text": "over",
+          "startMs": 25363,
+          "endMs": 25538
+        },
+        {
+          "text": "the",
+          "startMs": 25550,
+          "endMs": 25650
+        },
+        {
+          "text": "speed",
+          "startMs": 25663,
+          "endMs": 25988
+        },
+        {
+          "text": "limit,",
+          "startMs": 26000,
+          "endMs": 26400
+        },
+        {
+          "text": "right",
+          "startMs": 26613,
+          "endMs": 26850
+        },
+        {
+          "text": "when",
+          "startMs": 26863,
+          "endMs": 27013
+        },
+        {
+          "text": "kids",
+          "startMs": 27025,
+          "endMs": 27275
+        },
+        {
+          "text": "are",
+          "startMs": 27288,
+          "endMs": 27388
+        },
+        {
+          "text": "walking",
+          "startMs": 27400,
+          "endMs": 27738
+        },
+        {
+          "text": "to",
+          "startMs": 27750,
+          "endMs": 27850
+        },
+        {
+          "text": "school.",
+          "startMs": 27863,
+          "endMs": 28413
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "resident",
+      "text": "Last month, a fourth grader was almost hit in the crosswalk. Several parents saw it. I'm here because I don't want to wait until someone actually gets hurt.",
+      "key": true,
+      "startMs": 29925,
+      "endMs": 39750,
+      "words": [
+        {
+          "text": "Last",
+          "startMs": 29925,
+          "endMs": 30288
+        },
+        {
+          "text": "month,",
+          "startMs": 30300,
+          "endMs": 30663
+        },
+        {
+          "text": "a",
+          "startMs": 30838,
+          "endMs": 30900
+        },
+        {
+          "text": "fourth",
+          "startMs": 30913,
+          "endMs": 31238
+        },
+        {
+          "text": "grader",
+          "startMs": 31250,
+          "endMs": 31625
+        },
+        {
+          "text": "was",
+          "startMs": 31638,
+          "endMs": 31800
+        },
+        {
+          "text": "almost",
+          "startMs": 31813,
+          "endMs": 32175
+        },
+        {
+          "text": "hit",
+          "startMs": 32188,
+          "endMs": 32350
+        },
+        {
+          "text": "in",
+          "startMs": 32363,
+          "endMs": 32450
+        },
+        {
+          "text": "the",
+          "startMs": 32463,
+          "endMs": 32538
+        },
+        {
+          "text": "crosswalk.",
+          "startMs": 32550,
+          "endMs": 33300
+        },
+        {
+          "text": "Several",
+          "startMs": 34163,
+          "endMs": 34563
+        },
+        {
+          "text": "parents",
+          "startMs": 34575,
+          "endMs": 34975
+        },
+        {
+          "text": "saw",
+          "startMs": 34988,
+          "endMs": 35213
+        },
+        {
+          "text": "it.",
+          "startMs": 35225,
+          "endMs": 35525
+        },
+        {
+          "text": "I'm",
+          "startMs": 36388,
+          "endMs": 36588
+        },
+        {
+          "text": "here",
+          "startMs": 36600,
+          "endMs": 36888
+        },
+        {
+          "text": "because",
+          "startMs": 36900,
+          "endMs": 37200
+        },
+        {
+          "text": "I",
+          "startMs": 37213,
+          "endMs": 37263
+        },
+        {
+          "text": "don't",
+          "startMs": 37275,
+          "endMs": 37488
+        },
+        {
+          "text": "want",
+          "startMs": 37500,
+          "endMs": 37663
+        },
+        {
+          "text": "to",
+          "startMs": 37675,
+          "endMs": 37763
+        },
+        {
+          "text": "wait",
+          "startMs": 37775,
+          "endMs": 38063
+        },
+        {
+          "text": "until",
+          "startMs": 38075,
+          "endMs": 38350
+        },
+        {
+          "text": "someone",
+          "startMs": 38363,
+          "endMs": 38675
+        },
+        {
+          "text": "actually",
+          "startMs": 38688,
+          "endMs": 39100
+        },
+        {
+          "text": "gets",
+          "startMs": 39113,
+          "endMs": 39338
+        },
+        {
+          "text": "hurt.",
+          "startMs": 39350,
+          "endMs": 39750
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "chair",
+      "text": "Thank you. Do you have a specific request?",
+      "startMs": 41263,
+      "endMs": 44388,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 41263,
+          "endMs": 41538
+        },
+        {
+          "text": "you.",
+          "startMs": 41550,
+          "endMs": 41863
+        },
+        {
+          "text": "Do",
+          "startMs": 42725,
+          "endMs": 42863
+        },
+        {
+          "text": "you",
+          "startMs": 42875,
+          "endMs": 43013
+        },
+        {
+          "text": "have",
+          "startMs": 43025,
+          "endMs": 43200
+        },
+        {
+          "text": "a",
+          "startMs": 43213,
+          "endMs": 43275
+        },
+        {
+          "text": "specific",
+          "startMs": 43288,
+          "endMs": 43800
+        },
+        {
+          "text": "request?",
+          "startMs": 43813,
+          "endMs": 44388
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "resident",
+      "text": "Yes. I'm asking the association to request two speed bumps from the city, and a crossing guard during school hours. I've collected eighty-five signatures from neighbors who support this.",
+      "key": true,
+      "startMs": 45913,
+      "endMs": 57375,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 45913,
+          "endMs": 46513
+        },
+        {
+          "text": "I'm",
+          "startMs": 47375,
+          "endMs": 47563
+        },
+        {
+          "text": "asking",
+          "startMs": 47575,
+          "endMs": 47938
+        },
+        {
+          "text": "the",
+          "startMs": 47950,
+          "endMs": 48038
+        },
+        {
+          "text": "association",
+          "startMs": 48050,
+          "endMs": 48850
+        },
+        {
+          "text": "to",
+          "startMs": 48863,
+          "endMs": 48963
+        },
+        {
+          "text": "request",
+          "startMs": 48975,
+          "endMs": 49438
+        },
+        {
+          "text": "two",
+          "startMs": 49450,
+          "endMs": 49638
+        },
+        {
+          "text": "speed",
+          "startMs": 49650,
+          "endMs": 49963
+        },
+        {
+          "text": "bumps",
+          "startMs": 49975,
+          "endMs": 50275
+        },
+        {
+          "text": "from",
+          "startMs": 50288,
+          "endMs": 50413
+        },
+        {
+          "text": "the",
+          "startMs": 50425,
+          "endMs": 50513
+        },
+        {
+          "text": "city,",
+          "startMs": 50525,
+          "endMs": 50913
+        },
+        {
+          "text": "and",
+          "startMs": 51138,
+          "endMs": 51263
+        },
+        {
+          "text": "a",
+          "startMs": 51275,
+          "endMs": 51325
+        },
+        {
+          "text": "crossing",
+          "startMs": 51338,
+          "endMs": 51775
+        },
+        {
+          "text": "guard",
+          "startMs": 51788,
+          "endMs": 52088
+        },
+        {
+          "text": "during",
+          "startMs": 52100,
+          "endMs": 52338
+        },
+        {
+          "text": "school",
+          "startMs": 52350,
+          "endMs": 52638
+        },
+        {
+          "text": "hours.",
+          "startMs": 52650,
+          "endMs": 53175
+        },
+        {
+          "text": "I've",
+          "startMs": 54038,
+          "endMs": 54225
+        },
+        {
+          "text": "collected",
+          "startMs": 54238,
+          "endMs": 54775
+        },
+        {
+          "text": "eighty-five",
+          "startMs": 54788,
+          "endMs": 55250
+        },
+        {
+          "text": "signatures",
+          "startMs": 55263,
+          "endMs": 55838
+        },
+        {
+          "text": "from",
+          "startMs": 55850,
+          "endMs": 56013
+        },
+        {
+          "text": "neighbors",
+          "startMs": 56025,
+          "endMs": 56413
+        },
+        {
+          "text": "who",
+          "startMs": 56425,
+          "endMs": 56513
+        },
+        {
+          "text": "support",
+          "startMs": 56525,
+          "endMs": 56925
+        },
+        {
+          "text": "this.",
+          "startMs": 56938,
+          "endMs": 57375
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "neighbor",
+      "text": "Can I respond? I'm Guy, on Pine Street. I understand the concern, but speed bumps just push traffic onto other streets, like mine. And they're hard on emergency vehicles.",
+      "startMs": 58888,
+      "endMs": 71400,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 58888,
+          "endMs": 59063
+        },
+        {
+          "text": "I",
+          "startMs": 59088,
+          "endMs": 59200
+        },
+        {
+          "text": "respond?",
+          "startMs": 59225,
+          "endMs": 59925
+        },
+        {
+          "text": "I'm",
+          "startMs": 60813,
+          "endMs": 61075
+        },
+        {
+          "text": "Guy,",
+          "startMs": 61100,
+          "endMs": 61400
+        },
+        {
+          "text": "on",
+          "startMs": 61563,
+          "endMs": 61725
+        },
+        {
+          "text": "Pine",
+          "startMs": 61750,
+          "endMs": 62425
+        },
+        {
+          "text": "Street.",
+          "startMs": 63300,
+          "endMs": 63513
+        },
+        {
+          "text": "I",
+          "startMs": 63538,
+          "endMs": 64025
+        },
+        {
+          "text": "understand",
+          "startMs": 64038,
+          "endMs": 64125
+        },
+        {
+          "text": "the",
+          "startMs": 64150,
+          "endMs": 64625
+        },
+        {
+          "text": "concern,",
+          "startMs": 64838,
+          "endMs": 64988
+        },
+        {
+          "text": "but",
+          "startMs": 65013,
+          "endMs": 65325
+        },
+        {
+          "text": "speed",
+          "startMs": 65350,
+          "endMs": 65613
+        },
+        {
+          "text": "bumps",
+          "startMs": 65638,
+          "endMs": 65850
+        },
+        {
+          "text": "just",
+          "startMs": 65863,
+          "endMs": 66050
+        },
+        {
+          "text": "push",
+          "startMs": 66063,
+          "endMs": 66475
+        },
+        {
+          "text": "traffic",
+          "startMs": 66500,
+          "endMs": 66738
+        },
+        {
+          "text": "onto",
+          "startMs": 66763,
+          "endMs": 66975
+        },
+        {
+          "text": "other",
+          "startMs": 67000,
+          "endMs": 67363
+        },
+        {
+          "text": "streets,",
+          "startMs": 67525,
+          "endMs": 67700
+        },
+        {
+          "text": "like",
+          "startMs": 67713,
+          "endMs": 68075
+        },
+        {
+          "text": "mine.",
+          "startMs": 68963,
+          "endMs": 69163
+        },
+        {
+          "text": "And",
+          "startMs": 69188,
+          "endMs": 69363
+        },
+        {
+          "text": "they're",
+          "startMs": 69388,
+          "endMs": 69675
+        },
+        {
+          "text": "hard",
+          "startMs": 69700,
+          "endMs": 69838
+        },
+        {
+          "text": "on",
+          "startMs": 69863,
+          "endMs": 70463
+        },
+        {
+          "text": "emergency",
+          "startMs": 70488,
+          "endMs": 71100
+        },
+        {
+          "text": "vehicles.",
+          "startMs": 71100,
+          "endMs": 71400
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "resident",
+      "text": "That's a fair concern, and I don't want to move the problem to your street. What if we asked the city to do a traffic study first, to see which options would work best for the whole area?",
+      "key": true,
+      "startMs": 72625,
+      "endMs": 82525,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 72625,
+          "endMs": 72888
+        },
+        {
+          "text": "a",
+          "startMs": 72900,
+          "endMs": 72963
+        },
+        {
+          "text": "fair",
+          "startMs": 72975,
+          "endMs": 73213
+        },
+        {
+          "text": "concern,",
+          "startMs": 73225,
+          "endMs": 73825
+        },
+        {
+          "text": "and",
+          "startMs": 74050,
+          "endMs": 74150
+        },
+        {
+          "text": "I",
+          "startMs": 74163,
+          "endMs": 74213
+        },
+        {
+          "text": "don't",
+          "startMs": 74225,
+          "endMs": 74425
+        },
+        {
+          "text": "want",
+          "startMs": 74438,
+          "endMs": 74600
+        },
+        {
+          "text": "to",
+          "startMs": 74613,
+          "endMs": 74688
+        },
+        {
+          "text": "move",
+          "startMs": 74700,
+          "endMs": 74875
+        },
+        {
+          "text": "the",
+          "startMs": 74888,
+          "endMs": 74988
+        },
+        {
+          "text": "problem",
+          "startMs": 75000,
+          "endMs": 75400
+        },
+        {
+          "text": "to",
+          "startMs": 75413,
+          "endMs": 75500
+        },
+        {
+          "text": "your",
+          "startMs": 75513,
+          "endMs": 75650
+        },
+        {
+          "text": "street.",
+          "startMs": 75663,
+          "endMs": 76163
+        },
+        {
+          "text": "What",
+          "startMs": 77025,
+          "endMs": 77213
+        },
+        {
+          "text": "if",
+          "startMs": 77225,
+          "endMs": 77325
+        },
+        {
+          "text": "we",
+          "startMs": 77338,
+          "endMs": 77450
+        },
+        {
+          "text": "asked",
+          "startMs": 77463,
+          "endMs": 77750
+        },
+        {
+          "text": "the",
+          "startMs": 77763,
+          "endMs": 77850
+        },
+        {
+          "text": "city",
+          "startMs": 77863,
+          "endMs": 78163
+        },
+        {
+          "text": "to",
+          "startMs": 78175,
+          "endMs": 78275
+        },
+        {
+          "text": "do",
+          "startMs": 78288,
+          "endMs": 78425
+        },
+        {
+          "text": "a",
+          "startMs": 78438,
+          "endMs": 78500
+        },
+        {
+          "text": "traffic",
+          "startMs": 78513,
+          "endMs": 78925
+        },
+        {
+          "text": "study",
+          "startMs": 78938,
+          "endMs": 79225
+        },
+        {
+          "text": "first,",
+          "startMs": 79238,
+          "endMs": 79750
+        },
+        {
+          "text": "to",
+          "startMs": 79913,
+          "endMs": 80025
+        },
+        {
+          "text": "see",
+          "startMs": 80038,
+          "endMs": 80225
+        },
+        {
+          "text": "which",
+          "startMs": 80238,
+          "endMs": 80413
+        },
+        {
+          "text": "options",
+          "startMs": 80425,
+          "endMs": 80850
+        },
+        {
+          "text": "would",
+          "startMs": 80863,
+          "endMs": 80988
+        },
+        {
+          "text": "work",
+          "startMs": 81000,
+          "endMs": 81238
+        },
+        {
+          "text": "best",
+          "startMs": 81250,
+          "endMs": 81550
+        },
+        {
+          "text": "for",
+          "startMs": 81563,
+          "endMs": 81663
+        },
+        {
+          "text": "the",
+          "startMs": 81675,
+          "endMs": 81750
+        },
+        {
+          "text": "whole",
+          "startMs": 81763,
+          "endMs": 82025
+        },
+        {
+          "text": "area?",
+          "startMs": 82038,
+          "endMs": 82525
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "neighbor",
+      "text": "I'd support a study. That seems more balanced than just adding speed bumps on one street.",
+      "startMs": 84038,
+      "endMs": 89550,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 84038,
+          "endMs": 84300
+        },
+        {
+          "text": "support",
+          "startMs": 84325,
+          "endMs": 84713
+        },
+        {
+          "text": "a",
+          "startMs": 84738,
+          "endMs": 84800
+        },
+        {
+          "text": "study.",
+          "startMs": 84825,
+          "endMs": 85338
+        },
+        {
+          "text": "That",
+          "startMs": 86200,
+          "endMs": 86400
+        },
+        {
+          "text": "seems",
+          "startMs": 86425,
+          "endMs": 86700
+        },
+        {
+          "text": "more",
+          "startMs": 86725,
+          "endMs": 86925
+        },
+        {
+          "text": "balanced",
+          "startMs": 86938,
+          "endMs": 87375
+        },
+        {
+          "text": "than",
+          "startMs": 87400,
+          "endMs": 87538
+        },
+        {
+          "text": "just",
+          "startMs": 87563,
+          "endMs": 87813
+        },
+        {
+          "text": "adding",
+          "startMs": 87825,
+          "endMs": 88100
+        },
+        {
+          "text": "speed",
+          "startMs": 88113,
+          "endMs": 88450
+        },
+        {
+          "text": "bumps",
+          "startMs": 88475,
+          "endMs": 88750
+        },
+        {
+          "text": "on",
+          "startMs": 88775,
+          "endMs": 88900
+        },
+        {
+          "text": "one",
+          "startMs": 88925,
+          "endMs": 89113
+        },
+        {
+          "text": "street.",
+          "startMs": 89125,
+          "endMs": 89550
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "chair",
+      "text": "How about the crossing guard? Is there any opposition to that?",
+      "startMs": 91075,
+      "endMs": 94963,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 91075,
+          "endMs": 91313
+        },
+        {
+          "text": "about",
+          "startMs": 91325,
+          "endMs": 91538
+        },
+        {
+          "text": "the",
+          "startMs": 91550,
+          "endMs": 91625
+        },
+        {
+          "text": "crossing",
+          "startMs": 91638,
+          "endMs": 92050
+        },
+        {
+          "text": "guard?",
+          "startMs": 92063,
+          "endMs": 92450
+        },
+        {
+          "text": "Is",
+          "startMs": 93313,
+          "endMs": 93513
+        },
+        {
+          "text": "there",
+          "startMs": 93525,
+          "endMs": 93738
+        },
+        {
+          "text": "any",
+          "startMs": 93750,
+          "endMs": 93975
+        },
+        {
+          "text": "opposition",
+          "startMs": 93988,
+          "endMs": 94513
+        },
+        {
+          "text": "to",
+          "startMs": 94525,
+          "endMs": 94625
+        },
+        {
+          "text": "that?",
+          "startMs": 94638,
+          "endMs": 94963
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "neighbor",
+      "text": "Not from me. Kids' safety near a school is something we can all agree on.",
+      "startMs": 96488,
+      "endMs": 101200,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 96488,
+          "endMs": 96825
+        },
+        {
+          "text": "from",
+          "startMs": 96838,
+          "endMs": 97075
+        },
+        {
+          "text": "me.",
+          "startMs": 97088,
+          "endMs": 97425
+        },
+        {
+          "text": "Kids'",
+          "startMs": 98288,
+          "endMs": 98588
+        },
+        {
+          "text": "safety",
+          "startMs": 98613,
+          "endMs": 98963
+        },
+        {
+          "text": "near",
+          "startMs": 98988,
+          "endMs": 99175
+        },
+        {
+          "text": "a",
+          "startMs": 99188,
+          "endMs": 99250
+        },
+        {
+          "text": "school",
+          "startMs": 99263,
+          "endMs": 99625
+        },
+        {
+          "text": "is",
+          "startMs": 99650,
+          "endMs": 99750
+        },
+        {
+          "text": "something",
+          "startMs": 99775,
+          "endMs": 100100
+        },
+        {
+          "text": "we",
+          "startMs": 100113,
+          "endMs": 100225
+        },
+        {
+          "text": "can",
+          "startMs": 100250,
+          "endMs": 100400
+        },
+        {
+          "text": "all",
+          "startMs": 100425,
+          "endMs": 100588
+        },
+        {
+          "text": "agree",
+          "startMs": 100613,
+          "endMs": 100900
+        },
+        {
+          "text": "on.",
+          "startMs": 100913,
+          "endMs": 101200
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "resident",
+      "text": "Thank you. Then could we vote tonight on two things: asking the city for a crossing guard now, and requesting a traffic study for the neighborhood?",
+      "key": true,
+      "startMs": 102738,
+      "endMs": 111050,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 102738,
+          "endMs": 103025
+        },
+        {
+          "text": "you.",
+          "startMs": 103038,
+          "endMs": 103375
+        },
+        {
+          "text": "Then",
+          "startMs": 104238,
+          "endMs": 104475
+        },
+        {
+          "text": "could",
+          "startMs": 104488,
+          "endMs": 104625
+        },
+        {
+          "text": "we",
+          "startMs": 104638,
+          "endMs": 104750
+        },
+        {
+          "text": "vote",
+          "startMs": 104763,
+          "endMs": 104988
+        },
+        {
+          "text": "tonight",
+          "startMs": 105000,
+          "endMs": 105388
+        },
+        {
+          "text": "on",
+          "startMs": 105400,
+          "endMs": 105538
+        },
+        {
+          "text": "two",
+          "startMs": 105550,
+          "endMs": 105725
+        },
+        {
+          "text": "things:",
+          "startMs": 105738,
+          "endMs": 106300
+        },
+        {
+          "text": "asking",
+          "startMs": 106525,
+          "endMs": 106900
+        },
+        {
+          "text": "the",
+          "startMs": 106913,
+          "endMs": 107013
+        },
+        {
+          "text": "city",
+          "startMs": 107025,
+          "endMs": 107300
+        },
+        {
+          "text": "for",
+          "startMs": 107313,
+          "endMs": 107463
+        },
+        {
+          "text": "a",
+          "startMs": 107475,
+          "endMs": 107538
+        },
+        {
+          "text": "crossing",
+          "startMs": 107550,
+          "endMs": 107963
+        },
+        {
+          "text": "guard",
+          "startMs": 107975,
+          "endMs": 108225
+        },
+        {
+          "text": "now,",
+          "startMs": 108238,
+          "endMs": 108588
+        },
+        {
+          "text": "and",
+          "startMs": 108813,
+          "endMs": 108925
+        },
+        {
+          "text": "requesting",
+          "startMs": 108938,
+          "endMs": 109450
+        },
+        {
+          "text": "a",
+          "startMs": 109463,
+          "endMs": 109513
+        },
+        {
+          "text": "traffic",
+          "startMs": 109525,
+          "endMs": 109938
+        },
+        {
+          "text": "study",
+          "startMs": 109950,
+          "endMs": 110250
+        },
+        {
+          "text": "for",
+          "startMs": 110263,
+          "endMs": 110388
+        },
+        {
+          "text": "the",
+          "startMs": 110400,
+          "endMs": 110463
+        },
+        {
+          "text": "neighborhood?",
+          "startMs": 110475,
+          "endMs": 111050
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "chair",
+      "text": "That's a clear proposal. All in favor? It passes unanimously. I'll send the letter to the city this week, and we'll report back at next month's meeting.",
+      "startMs": 112563,
+      "endMs": 122813,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 112563,
+          "endMs": 112863
+        },
+        {
+          "text": "a",
+          "startMs": 112875,
+          "endMs": 112950
+        },
+        {
+          "text": "clear",
+          "startMs": 112963,
+          "endMs": 113250
+        },
+        {
+          "text": "proposal.",
+          "startMs": 113263,
+          "endMs": 113888
+        },
+        {
+          "text": "All",
+          "startMs": 114750,
+          "endMs": 114975
+        },
+        {
+          "text": "in",
+          "startMs": 114988,
+          "endMs": 115063
+        },
+        {
+          "text": "favor?",
+          "startMs": 115075,
+          "endMs": 115575
+        },
+        {
+          "text": "It",
+          "startMs": 116450,
+          "endMs": 116650
+        },
+        {
+          "text": "passes",
+          "startMs": 116663,
+          "endMs": 117063
+        },
+        {
+          "text": "unanimously.",
+          "startMs": 117075,
+          "endMs": 117900
+        },
+        {
+          "text": "I'll",
+          "startMs": 118763,
+          "endMs": 119000
+        },
+        {
+          "text": "send",
+          "startMs": 119013,
+          "endMs": 119250
+        },
+        {
+          "text": "the",
+          "startMs": 119263,
+          "endMs": 119338
+        },
+        {
+          "text": "letter",
+          "startMs": 119350,
+          "endMs": 119563
+        },
+        {
+          "text": "to",
+          "startMs": 119575,
+          "endMs": 119663
+        },
+        {
+          "text": "the",
+          "startMs": 119675,
+          "endMs": 119788
+        },
+        {
+          "text": "city",
+          "startMs": 119800,
+          "endMs": 120075
+        },
+        {
+          "text": "this",
+          "startMs": 120088,
+          "endMs": 120288
+        },
+        {
+          "text": "week,",
+          "startMs": 120300,
+          "endMs": 120613
+        },
+        {
+          "text": "and",
+          "startMs": 120813,
+          "endMs": 120913
+        },
+        {
+          "text": "we'll",
+          "startMs": 120925,
+          "endMs": 121075
+        },
+        {
+          "text": "report",
+          "startMs": 121088,
+          "endMs": 121450
+        },
+        {
+          "text": "back",
+          "startMs": 121463,
+          "endMs": 121713
+        },
+        {
+          "text": "at",
+          "startMs": 121725,
+          "endMs": 121825
+        },
+        {
+          "text": "next",
+          "startMs": 121838,
+          "endMs": 122100
+        },
+        {
+          "text": "month's",
+          "startMs": 122113,
+          "endMs": 122375
+        },
+        {
+          "text": "meeting.",
+          "startMs": 122388,
+          "endMs": 122813
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "resident",
+      "text": "Thank you, everyone. And thank you, Guy, for the input. I think it made the proposal stronger.",
+      "startMs": 124325,
+      "endMs": 131713,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 124325,
+          "endMs": 124600
+        },
+        {
+          "text": "you,",
+          "startMs": 124613,
+          "endMs": 124900
+        },
+        {
+          "text": "everyone.",
+          "startMs": 125063,
+          "endMs": 125725
+        },
+        {
+          "text": "And",
+          "startMs": 126588,
+          "endMs": 126775
+        },
+        {
+          "text": "thank",
+          "startMs": 126788,
+          "endMs": 127025
+        },
+        {
+          "text": "you,",
+          "startMs": 127038,
+          "endMs": 127325
+        },
+        {
+          "text": "Guy,",
+          "startMs": 127513,
+          "endMs": 127913
+        },
+        {
+          "text": "for",
+          "startMs": 128113,
+          "endMs": 128263
+        },
+        {
+          "text": "the",
+          "startMs": 128275,
+          "endMs": 128375
+        },
+        {
+          "text": "input.",
+          "startMs": 128388,
+          "endMs": 128925
+        },
+        {
+          "text": "I",
+          "startMs": 129788,
+          "endMs": 129938
+        },
+        {
+          "text": "think",
+          "startMs": 129950,
+          "endMs": 130188
+        },
+        {
+          "text": "it",
+          "startMs": 130200,
+          "endMs": 130275
+        },
+        {
+          "text": "made",
+          "startMs": 130288,
+          "endMs": 130475
+        },
+        {
+          "text": "the",
+          "startMs": 130488,
+          "endMs": 130563
+        },
+        {
+          "text": "proposal",
+          "startMs": 130575,
+          "endMs": 131075
+        },
+        {
+          "text": "stronger.",
+          "startMs": 131088,
+          "endMs": 131713
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Introduce a concern with facts and a real example",
+    "Make a clear, specific request",
+    "Respond to pushback by adjusting, not arguing"
+  ],
+  "preListening": [
+    "Have you ever spoken at a public meeting? How did it feel?",
+    "What makes people listen to a complaint?"
+  ],
+  "opinions": [
+    "Speed bumps are the best way to slow down traffic.",
+    "Everyone should go to at least one community meeting.",
+    "A good speaker changes their plan when they hear a fair objection."
+  ],
+  "vocabulary": [
+    {
+      "term": "agenda",
+      "meaning": "The list of topics for a meeting.",
+      "example": "Next on the agenda is public comment."
+    },
+    {
+      "term": "public comment",
+      "meaning": "Time when anyone can speak at a meeting.",
+      "example": "public comment"
+    },
+    {
+      "term": "shortcut",
+      "meaning": "A quicker way to get somewhere.",
+      "example": "using Oak as a shortcut"
+    },
+    {
+      "term": "crosswalk",
+      "meaning": "A marked place for people to cross the street.",
+      "example": "almost hit in the crosswalk"
+    },
+    {
+      "term": "speed bump",
+      "meaning": "A raised part of the road that slows cars.",
+      "example": "two speed bumps"
+    },
+    {
+      "term": "crossing guard",
+      "meaning": "A person who helps kids cross the street.",
+      "example": "a crossing guard during school hours"
+    },
+    {
+      "term": "signatures",
+      "meaning": "Names people write to show support.",
+      "example": "eighty-five signatures"
+    },
+    {
+      "term": "opposition",
+      "meaning": "Disagreement against something.",
+      "example": "any opposition to that?"
+    },
+    {
+      "term": "unanimously",
+      "meaning": "With everyone agreeing.",
+      "example": "It passes unanimously."
+    },
+    {
+      "term": "All in favor?",
+      "meaning": "Asking everyone who agrees to vote yes.",
+      "example": "All in favor?",
+      "kind": "idiom"
+    },
+    {
+      "term": "report back",
+      "meaning": "Return later with information.",
+      "example": "we'll report back at next month's meeting",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Jenny's concern?",
+      "choices": [
+        "Noise",
+        "Speeding cars on Oak Avenue near a school",
+        "Parking",
+        "Trash"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What happened last month?",
+      "choices": [
+        "A car accident",
+        "A fourth grader was almost hit",
+        "A school closed",
+        "A new road opened"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What is Guy's objection to speed bumps?",
+      "choices": [
+        "They're ugly",
+        "They push traffic to other streets and slow emergency vehicles",
+        "They're too expensive",
+        "They're illegal"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "What do they vote for?",
+      "choices": [
+        "Speed bumps only",
+        "A crossing guard now and a traffic study",
+        "Closing the street",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "Someone raises a fair objection to your idea. What's a strong reply?",
+      "choices": [
+        "That's a fair concern. What if we…?",
+        "You don't live on my street.",
+        "That's not true."
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Fact, story, request",
+      "body": "Jenny's three minutes follow a clear pattern: the problem with facts, one real example, and a specific request with support. It's easy for listeners to follow and act on.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Adjust, don't argue",
+      "body": "\"That's a fair concern… What if we…?\" turns an opponent into a partner. Jenny changes her request and gets a unanimous vote.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Give a one-minute public comment about a problem in your area: facts, example, request.",
+    "Practice responding to an objection with \"That's a fair concern. What if we…?\""
+  ],
+  "retell": {
+    "prompt": "Tell your neighbor what happened at the meeting.",
+    "keyPoints": [
+      "cars speeding on Oak near the school",
+      "a child was almost hit",
+      "Guy worried about traffic moving to Pine",
+      "vote for a crossing guard and a traffic study"
+    ]
+  },
+  "investigation": [
+    "Find when and where your neighborhood or city holds public meetings.",
+    "Write a three-minute public comment about something you'd change in your area."
+  ],
+  "related": [
+    "jury-duty",
+    "parking-ticket-appeal"
+  ],
+  "durationMs": 132525
+}

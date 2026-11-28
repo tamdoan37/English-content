@@ -1,0 +1,1134 @@
+{
+  "id": "job-interview",
+  "title": "A Job Interview",
+  "level": "intermediate",
+  "topicId": "workplace",
+  "summary": "Tell me about yourself, strengths, and asking good questions at the end.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "An interview room at a mid-size marketing company."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "interviewer",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Hiring Manager"
+    },
+    {
+      "id": "candidate",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Candidate"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "interviewer",
+      "text": "Thanks for coming in, Davis. Let's start with an easy one. Tell me a little about yourself.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 6738,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 50,
+          "endMs": 363
+        },
+        {
+          "text": "for",
+          "startMs": 375,
+          "endMs": 513
+        },
+        {
+          "text": "coming",
+          "startMs": 525,
+          "endMs": 863
+        },
+        {
+          "text": "in,",
+          "startMs": 875,
+          "endMs": 1075
+        },
+        {
+          "text": "Davis.",
+          "startMs": 1263,
+          "endMs": 1875
+        },
+        {
+          "text": "Let's",
+          "startMs": 2738,
+          "endMs": 3025
+        },
+        {
+          "text": "start",
+          "startMs": 3038,
+          "endMs": 3288
+        },
+        {
+          "text": "with",
+          "startMs": 3300,
+          "endMs": 3438
+        },
+        {
+          "text": "an",
+          "startMs": 3450,
+          "endMs": 3550
+        },
+        {
+          "text": "easy",
+          "startMs": 3563,
+          "endMs": 3825
+        },
+        {
+          "text": "one.",
+          "startMs": 3838,
+          "endMs": 4238
+        },
+        {
+          "text": "Tell",
+          "startMs": 5100,
+          "endMs": 5313
+        },
+        {
+          "text": "me",
+          "startMs": 5325,
+          "endMs": 5438
+        },
+        {
+          "text": "a",
+          "startMs": 5450,
+          "endMs": 5513
+        },
+        {
+          "text": "little",
+          "startMs": 5525,
+          "endMs": 5788
+        },
+        {
+          "text": "about",
+          "startMs": 5800,
+          "endMs": 6063
+        },
+        {
+          "text": "yourself.",
+          "startMs": 6075,
+          "endMs": 6738
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "candidate",
+      "text": "Sure. I've worked in customer support for three years, and I recently moved into marketing at a small startup.",
+      "key": true,
+      "startMs": 8250,
+      "endMs": 14813,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 8250,
+          "endMs": 8725
+        },
+        {
+          "text": "I've",
+          "startMs": 9575,
+          "endMs": 9800
+        },
+        {
+          "text": "worked",
+          "startMs": 9813,
+          "endMs": 10075
+        },
+        {
+          "text": "in",
+          "startMs": 10088,
+          "endMs": 10175
+        },
+        {
+          "text": "customer",
+          "startMs": 10188,
+          "endMs": 10588
+        },
+        {
+          "text": "support",
+          "startMs": 10600,
+          "endMs": 10963
+        },
+        {
+          "text": "for",
+          "startMs": 10975,
+          "endMs": 11088
+        },
+        {
+          "text": "three",
+          "startMs": 11100,
+          "endMs": 11363
+        },
+        {
+          "text": "years,",
+          "startMs": 11375,
+          "endMs": 11900
+        },
+        {
+          "text": "and",
+          "startMs": 12075,
+          "endMs": 12213
+        },
+        {
+          "text": "I",
+          "startMs": 12225,
+          "endMs": 12288
+        },
+        {
+          "text": "recently",
+          "startMs": 12300,
+          "endMs": 12775
+        },
+        {
+          "text": "moved",
+          "startMs": 12788,
+          "endMs": 13138
+        },
+        {
+          "text": "into",
+          "startMs": 13150,
+          "endMs": 13325
+        },
+        {
+          "text": "marketing",
+          "startMs": 13338,
+          "endMs": 13813
+        },
+        {
+          "text": "at",
+          "startMs": 13825,
+          "endMs": 13900
+        },
+        {
+          "text": "a",
+          "startMs": 13913,
+          "endMs": 13963
+        },
+        {
+          "text": "small",
+          "startMs": 13975,
+          "endMs": 14313
+        },
+        {
+          "text": "startup.",
+          "startMs": 14325,
+          "endMs": 14813
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "interviewer",
+      "text": "What drew you to this position?",
+      "startMs": 16325,
+      "endMs": 17788,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 16325,
+          "endMs": 16525
+        },
+        {
+          "text": "drew",
+          "startMs": 16538,
+          "endMs": 16700
+        },
+        {
+          "text": "you",
+          "startMs": 16713,
+          "endMs": 16825
+        },
+        {
+          "text": "to",
+          "startMs": 16838,
+          "endMs": 16925
+        },
+        {
+          "text": "this",
+          "startMs": 16938,
+          "endMs": 17138
+        },
+        {
+          "text": "position?",
+          "startMs": 17150,
+          "endMs": 17788
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "candidate",
+      "text": "I really like that your team uses customer feedback to plan campaigns. That's where my background could help.",
+      "key": true,
+      "startMs": 19300,
+      "endMs": 25575,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 19300,
+          "endMs": 19463
+        },
+        {
+          "text": "really",
+          "startMs": 19475,
+          "endMs": 19713
+        },
+        {
+          "text": "like",
+          "startMs": 19725,
+          "endMs": 19963
+        },
+        {
+          "text": "that",
+          "startMs": 19975,
+          "endMs": 20125
+        },
+        {
+          "text": "your",
+          "startMs": 20138,
+          "endMs": 20263
+        },
+        {
+          "text": "team",
+          "startMs": 20275,
+          "endMs": 20588
+        },
+        {
+          "text": "uses",
+          "startMs": 20600,
+          "endMs": 20950
+        },
+        {
+          "text": "customer",
+          "startMs": 20963,
+          "endMs": 21400
+        },
+        {
+          "text": "feedback",
+          "startMs": 21413,
+          "endMs": 21913
+        },
+        {
+          "text": "to",
+          "startMs": 21925,
+          "endMs": 22025
+        },
+        {
+          "text": "plan",
+          "startMs": 22038,
+          "endMs": 22350
+        },
+        {
+          "text": "campaigns.",
+          "startMs": 22363,
+          "endMs": 23138
+        },
+        {
+          "text": "That's",
+          "startMs": 24000,
+          "endMs": 24275
+        },
+        {
+          "text": "where",
+          "startMs": 24288,
+          "endMs": 24400
+        },
+        {
+          "text": "my",
+          "startMs": 24413,
+          "endMs": 24550
+        },
+        {
+          "text": "background",
+          "startMs": 24563,
+          "endMs": 25075
+        },
+        {
+          "text": "could",
+          "startMs": 25088,
+          "endMs": 25200
+        },
+        {
+          "text": "help.",
+          "startMs": 25213,
+          "endMs": 25575
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "interviewer",
+      "text": "Interesting. What would you say is your biggest strength?",
+      "startMs": 27100,
+      "endMs": 30588,
+      "words": [
+        {
+          "text": "Interesting.",
+          "startMs": 27100,
+          "endMs": 27850
+        },
+        {
+          "text": "What",
+          "startMs": 28713,
+          "endMs": 28900
+        },
+        {
+          "text": "would",
+          "startMs": 28913,
+          "endMs": 29050
+        },
+        {
+          "text": "you",
+          "startMs": 29063,
+          "endMs": 29163
+        },
+        {
+          "text": "say",
+          "startMs": 29175,
+          "endMs": 29425
+        },
+        {
+          "text": "is",
+          "startMs": 29438,
+          "endMs": 29575
+        },
+        {
+          "text": "your",
+          "startMs": 29588,
+          "endMs": 29700
+        },
+        {
+          "text": "biggest",
+          "startMs": 29713,
+          "endMs": 30050
+        },
+        {
+          "text": "strength?",
+          "startMs": 30063,
+          "endMs": 30588
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "candidate",
+      "text": "I'm a good listener. In support, I learned to figure out what people really need, not just what they say.",
+      "startMs": 32100,
+      "endMs": 38175,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 32100,
+          "endMs": 32313
+        },
+        {
+          "text": "a",
+          "startMs": 32325,
+          "endMs": 32388
+        },
+        {
+          "text": "good",
+          "startMs": 32400,
+          "endMs": 32588
+        },
+        {
+          "text": "listener.",
+          "startMs": 32600,
+          "endMs": 33088
+        },
+        {
+          "text": "In",
+          "startMs": 33950,
+          "endMs": 34113
+        },
+        {
+          "text": "support,",
+          "startMs": 34125,
+          "endMs": 34563
+        },
+        {
+          "text": "I",
+          "startMs": 34763,
+          "endMs": 34825
+        },
+        {
+          "text": "learned",
+          "startMs": 34838,
+          "endMs": 35088
+        },
+        {
+          "text": "to",
+          "startMs": 35100,
+          "endMs": 35163
+        },
+        {
+          "text": "figure",
+          "startMs": 35175,
+          "endMs": 35500
+        },
+        {
+          "text": "out",
+          "startMs": 35513,
+          "endMs": 35675
+        },
+        {
+          "text": "what",
+          "startMs": 35688,
+          "endMs": 35838
+        },
+        {
+          "text": "people",
+          "startMs": 35850,
+          "endMs": 36163
+        },
+        {
+          "text": "really",
+          "startMs": 36175,
+          "endMs": 36438
+        },
+        {
+          "text": "need,",
+          "startMs": 36450,
+          "endMs": 36813
+        },
+        {
+          "text": "not",
+          "startMs": 36975,
+          "endMs": 37225
+        },
+        {
+          "text": "just",
+          "startMs": 37238,
+          "endMs": 37450
+        },
+        {
+          "text": "what",
+          "startMs": 37463,
+          "endMs": 37588
+        },
+        {
+          "text": "they",
+          "startMs": 37600,
+          "endMs": 37738
+        },
+        {
+          "text": "say.",
+          "startMs": 37750,
+          "endMs": 38175
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "interviewer",
+      "text": "And an area you're working on?",
+      "startMs": 39700,
+      "endMs": 41175,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 39700,
+          "endMs": 39888
+        },
+        {
+          "text": "an",
+          "startMs": 39900,
+          "endMs": 40050
+        },
+        {
+          "text": "area",
+          "startMs": 40063,
+          "endMs": 40363
+        },
+        {
+          "text": "you're",
+          "startMs": 40375,
+          "endMs": 40513
+        },
+        {
+          "text": "working",
+          "startMs": 40525,
+          "endMs": 40863
+        },
+        {
+          "text": "on?",
+          "startMs": 40875,
+          "endMs": 41175
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "candidate",
+      "text": "Public speaking. I used to avoid it, so I joined a speaking club to get more comfortable.",
+      "key": true,
+      "startMs": 42688,
+      "endMs": 48125,
+      "words": [
+        {
+          "text": "Public",
+          "startMs": 42688,
+          "endMs": 43063
+        },
+        {
+          "text": "speaking.",
+          "startMs": 43075,
+          "endMs": 43625
+        },
+        {
+          "text": "I",
+          "startMs": 44488,
+          "endMs": 44625
+        },
+        {
+          "text": "used",
+          "startMs": 44638,
+          "endMs": 44875
+        },
+        {
+          "text": "to",
+          "startMs": 44888,
+          "endMs": 44975
+        },
+        {
+          "text": "avoid",
+          "startMs": 44988,
+          "endMs": 45375
+        },
+        {
+          "text": "it,",
+          "startMs": 45388,
+          "endMs": 45500
+        },
+        {
+          "text": "so",
+          "startMs": 45675,
+          "endMs": 45875
+        },
+        {
+          "text": "I",
+          "startMs": 45888,
+          "endMs": 45950
+        },
+        {
+          "text": "joined",
+          "startMs": 45963,
+          "endMs": 46238
+        },
+        {
+          "text": "a",
+          "startMs": 46250,
+          "endMs": 46300
+        },
+        {
+          "text": "speaking",
+          "startMs": 46313,
+          "endMs": 46713
+        },
+        {
+          "text": "club",
+          "startMs": 46725,
+          "endMs": 47000
+        },
+        {
+          "text": "to",
+          "startMs": 47013,
+          "endMs": 47100
+        },
+        {
+          "text": "get",
+          "startMs": 47113,
+          "endMs": 47250
+        },
+        {
+          "text": "more",
+          "startMs": 47263,
+          "endMs": 47475
+        },
+        {
+          "text": "comfortable.",
+          "startMs": 47488,
+          "endMs": 48125
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "interviewer",
+      "text": "I appreciate the honesty. Do you have any questions for me?",
+      "startMs": 49638,
+      "endMs": 53475,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 49638,
+          "endMs": 49788
+        },
+        {
+          "text": "appreciate",
+          "startMs": 49800,
+          "endMs": 50350
+        },
+        {
+          "text": "the",
+          "startMs": 50363,
+          "endMs": 50475
+        },
+        {
+          "text": "honesty.",
+          "startMs": 50488,
+          "endMs": 51125
+        },
+        {
+          "text": "Do",
+          "startMs": 51988,
+          "endMs": 52088
+        },
+        {
+          "text": "you",
+          "startMs": 52100,
+          "endMs": 52188
+        },
+        {
+          "text": "have",
+          "startMs": 52200,
+          "endMs": 52350
+        },
+        {
+          "text": "any",
+          "startMs": 52363,
+          "endMs": 52538
+        },
+        {
+          "text": "questions",
+          "startMs": 52550,
+          "endMs": 53050
+        },
+        {
+          "text": "for",
+          "startMs": 53063,
+          "endMs": 53200
+        },
+        {
+          "text": "me?",
+          "startMs": 53213,
+          "endMs": 53475
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "candidate",
+      "text": "Yes. What does success look like in the first six months?",
+      "key": true,
+      "startMs": 54988,
+      "endMs": 58988,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 54988,
+          "endMs": 55550
+        },
+        {
+          "text": "What",
+          "startMs": 56400,
+          "endMs": 56613
+        },
+        {
+          "text": "does",
+          "startMs": 56625,
+          "endMs": 56800
+        },
+        {
+          "text": "success",
+          "startMs": 56813,
+          "endMs": 57288
+        },
+        {
+          "text": "look",
+          "startMs": 57300,
+          "endMs": 57475
+        },
+        {
+          "text": "like",
+          "startMs": 57488,
+          "endMs": 57675
+        },
+        {
+          "text": "in",
+          "startMs": 57688,
+          "endMs": 57763
+        },
+        {
+          "text": "the",
+          "startMs": 57775,
+          "endMs": 57838
+        },
+        {
+          "text": "first",
+          "startMs": 57850,
+          "endMs": 58175
+        },
+        {
+          "text": "six",
+          "startMs": 58188,
+          "endMs": 58438
+        },
+        {
+          "text": "months?",
+          "startMs": 58450,
+          "endMs": 58988
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "interviewer",
+      "text": "Great question. Mostly, getting to know our customers and leading one small campaign.",
+      "startMs": 60513,
+      "endMs": 66088,
+      "words": [
+        {
+          "text": "Great",
+          "startMs": 60513,
+          "endMs": 60800
+        },
+        {
+          "text": "question.",
+          "startMs": 60813,
+          "endMs": 61450
+        },
+        {
+          "text": "Mostly,",
+          "startMs": 62313,
+          "endMs": 62963
+        },
+        {
+          "text": "getting",
+          "startMs": 63063,
+          "endMs": 63325
+        },
+        {
+          "text": "to",
+          "startMs": 63338,
+          "endMs": 63425
+        },
+        {
+          "text": "know",
+          "startMs": 63438,
+          "endMs": 63638
+        },
+        {
+          "text": "our",
+          "startMs": 63650,
+          "endMs": 63788
+        },
+        {
+          "text": "customers",
+          "startMs": 63800,
+          "endMs": 64413
+        },
+        {
+          "text": "and",
+          "startMs": 64425,
+          "endMs": 64625
+        },
+        {
+          "text": "leading",
+          "startMs": 64638,
+          "endMs": 64925
+        },
+        {
+          "text": "one",
+          "startMs": 64938,
+          "endMs": 65138
+        },
+        {
+          "text": "small",
+          "startMs": 65150,
+          "endMs": 65438
+        },
+        {
+          "text": "campaign.",
+          "startMs": 65450,
+          "endMs": 66088
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "candidate",
+      "text": "That sounds exciting. And what's the next step in the process?",
+      "startMs": 67600,
+      "endMs": 71613,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 67600,
+          "endMs": 67913
+        },
+        {
+          "text": "sounds",
+          "startMs": 67925,
+          "endMs": 68238
+        },
+        {
+          "text": "exciting.",
+          "startMs": 68250,
+          "endMs": 68838
+        },
+        {
+          "text": "And",
+          "startMs": 69700,
+          "endMs": 69888
+        },
+        {
+          "text": "what's",
+          "startMs": 69900,
+          "endMs": 70125
+        },
+        {
+          "text": "the",
+          "startMs": 70138,
+          "endMs": 70225
+        },
+        {
+          "text": "next",
+          "startMs": 70238,
+          "endMs": 70500
+        },
+        {
+          "text": "step",
+          "startMs": 70513,
+          "endMs": 70763
+        },
+        {
+          "text": "in",
+          "startMs": 70775,
+          "endMs": 70838
+        },
+        {
+          "text": "the",
+          "startMs": 70850,
+          "endMs": 70925
+        },
+        {
+          "text": "process?",
+          "startMs": 70938,
+          "endMs": 71613
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "interviewer",
+      "text": "We'll be in touch by Friday. Thanks again for your time.",
+      "key": true,
+      "startMs": 73138,
+      "endMs": 76913,
+      "words": [
+        {
+          "text": "We'll",
+          "startMs": 73138,
+          "endMs": 73338
+        },
+        {
+          "text": "be",
+          "startMs": 73350,
+          "endMs": 73475
+        },
+        {
+          "text": "in",
+          "startMs": 73488,
+          "endMs": 73613
+        },
+        {
+          "text": "touch",
+          "startMs": 73625,
+          "endMs": 73925
+        },
+        {
+          "text": "by",
+          "startMs": 73938,
+          "endMs": 74063
+        },
+        {
+          "text": "Friday.",
+          "startMs": 74075,
+          "endMs": 74638
+        },
+        {
+          "text": "Thanks",
+          "startMs": 75500,
+          "endMs": 75825
+        },
+        {
+          "text": "again",
+          "startMs": 75838,
+          "endMs": 76100
+        },
+        {
+          "text": "for",
+          "startMs": 76113,
+          "endMs": 76250
+        },
+        {
+          "text": "your",
+          "startMs": 76263,
+          "endMs": 76388
+        },
+        {
+          "text": "time.",
+          "startMs": 76400,
+          "endMs": 76913
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Introduce your experience briefly",
+    "Talk about a strength and a weakness honestly",
+    "Ask good questions at the end"
+  ],
+  "preListening": [
+    "What questions are common in job interviews?",
+    "How do you talk about your weaknesses?"
+  ],
+  "opinions": [
+    "Being honest about weaknesses helps in interviews.",
+    "You should always ask questions at the end of an interview.",
+    "Customer support is good experience for any job."
+  ],
+  "vocabulary": [
+    {
+      "term": "position",
+      "meaning": "A job at a company.",
+      "example": "What drew you to this position?"
+    },
+    {
+      "term": "background",
+      "meaning": "Your past experience and education.",
+      "example": "That's where my background could help."
+    },
+    {
+      "term": "campaign",
+      "meaning": "A planned set of marketing activities.",
+      "example": "to plan campaigns"
+    },
+    {
+      "term": "strength",
+      "meaning": "Something you're good at.",
+      "example": "your biggest strength"
+    },
+    {
+      "term": "an area you're working on",
+      "meaning": "A polite way to say a weakness.",
+      "example": "And an area you're working on?"
+    },
+    {
+      "term": "honesty",
+      "meaning": "Being truthful.",
+      "example": "I appreciate the honesty."
+    },
+    {
+      "term": "What drew you to…?",
+      "meaning": "Why were you attracted to…?",
+      "example": "What drew you to this position?",
+      "kind": "idiom"
+    },
+    {
+      "term": "be in touch",
+      "meaning": "Contact you.",
+      "example": "We'll be in touch by Friday.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How long has Davis worked in customer support?",
+      "choices": [
+        "One year",
+        "Three years",
+        "Five years",
+        "Ten years"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What weakness does he mention?",
+      "choices": [
+        "Being late",
+        "Public speaking",
+        "Math",
+        "Teamwork"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What does he ask the interviewer?",
+      "choices": [
+        "About salary",
+        "What success looks like in six months",
+        "About vacation",
+        "Who else applied"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "At the end of an interview, what's a strong question to ask?",
+      "choices": [
+        "What's the next step in the process?",
+        "Did I get the job?",
+        "How much is the salary?"
+      ],
+      "answer": 0,
+      "lineId": "l12",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Tell me about yourself\"",
+      "body": "In US interviews, this means a short work story (about a minute): what you've done, what you do now, and why you want this job. Personal life details aren't expected.",
+      "lineId": "l1"
+    }
+  ],
+  "postListening": [
+    "Write and say a one-minute \"Tell me about yourself\" answer.",
+    "Practice describing one weakness and what you're doing about it."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how your interview went.",
+    "keyPoints": [
+      "three years in customer support",
+      "a good listener",
+      "working on public speaking",
+      "they'll be in touch by Friday"
+    ]
+  },
+  "investigation": [
+    "Look up five common interview questions and plan short answers.",
+    "Record yourself answering one interview question, then listen back."
+  ],
+  "related": [
+    "peer-feedback",
+    "project-standup"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 77725
+}

@@ -4,12 +4,11 @@
   "level": "beginner",
   "topicId": "workplace",
   "summary": "Meeting your manager on your first day and learning the basics.",
+  "sceneKey": "office_desk",
   "scene": {
-    "image": null,
     "description": "A bright office lobby on a Monday morning."
   },
   "audio": "audio.mp3",
-  "timestamps": "timestamps.json",
   "speakers": [
     {
       "id": "manager",
@@ -29,67 +28,750 @@
       "id": "l1",
       "speakerId": "manager",
       "text": "Good morning! You must be Guy. Welcome to the team!",
-      "direction": "friendly"
+      "direction": "friendly",
+      "startMs": 50,
+      "endMs": 4463,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 50,
+          "endMs": 213
+        },
+        {
+          "text": "morning!",
+          "startMs": 225,
+          "endMs": 675
+        },
+        {
+          "text": "You",
+          "startMs": 1538,
+          "endMs": 1700
+        },
+        {
+          "text": "must",
+          "startMs": 1713,
+          "endMs": 1975
+        },
+        {
+          "text": "be",
+          "startMs": 1988,
+          "endMs": 2100
+        },
+        {
+          "text": "Guy.",
+          "startMs": 2113,
+          "endMs": 2550
+        },
+        {
+          "text": "Welcome",
+          "startMs": 3413,
+          "endMs": 3813
+        },
+        {
+          "text": "to",
+          "startMs": 3825,
+          "endMs": 3900
+        },
+        {
+          "text": "the",
+          "startMs": 3913,
+          "endMs": 4025
+        },
+        {
+          "text": "team!",
+          "startMs": 4038,
+          "endMs": 4463
+        }
+      ]
     },
     {
       "id": "l2",
       "speakerId": "newhire",
       "text": "Thank you! I'm excited to be here.",
-      "key": true
+      "key": true,
+      "startMs": 5975,
+      "endMs": 8938,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 5975,
+          "endMs": 6313
+        },
+        {
+          "text": "you!",
+          "startMs": 6338,
+          "endMs": 6638
+        },
+        {
+          "text": "I'm",
+          "startMs": 7513,
+          "endMs": 7738
+        },
+        {
+          "text": "excited",
+          "startMs": 7763,
+          "endMs": 8263
+        },
+        {
+          "text": "to",
+          "startMs": 8288,
+          "endMs": 8375
+        },
+        {
+          "text": "be",
+          "startMs": 8388,
+          "endMs": 8563
+        },
+        {
+          "text": "here.",
+          "startMs": 8575,
+          "endMs": 8938
+        }
+      ]
     },
     {
       "id": "l3",
       "speakerId": "manager",
-      "text": "Let's get you set up. First, here's your badge. You'll need it to open the doors."
+      "text": "Let's get you set up. First, here's your badge. You'll need it to open the doors.",
+      "startMs": 10463,
+      "endMs": 16750,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 10463,
+          "endMs": 10800
+        },
+        {
+          "text": "get",
+          "startMs": 10813,
+          "endMs": 11013
+        },
+        {
+          "text": "you",
+          "startMs": 11025,
+          "endMs": 11150
+        },
+        {
+          "text": "set",
+          "startMs": 11163,
+          "endMs": 11388
+        },
+        {
+          "text": "up.",
+          "startMs": 11400,
+          "endMs": 11738
+        },
+        {
+          "text": "First,",
+          "startMs": 12613,
+          "endMs": 13113
+        },
+        {
+          "text": "here's",
+          "startMs": 13288,
+          "endMs": 13563
+        },
+        {
+          "text": "your",
+          "startMs": 13575,
+          "endMs": 13700
+        },
+        {
+          "text": "badge.",
+          "startMs": 13713,
+          "endMs": 14263
+        },
+        {
+          "text": "You'll",
+          "startMs": 15125,
+          "endMs": 15338
+        },
+        {
+          "text": "need",
+          "startMs": 15350,
+          "endMs": 15550
+        },
+        {
+          "text": "it",
+          "startMs": 15563,
+          "endMs": 15650
+        },
+        {
+          "text": "to",
+          "startMs": 15663,
+          "endMs": 15763
+        },
+        {
+          "text": "open",
+          "startMs": 15775,
+          "endMs": 16075
+        },
+        {
+          "text": "the",
+          "startMs": 16088,
+          "endMs": 16175
+        },
+        {
+          "text": "doors.",
+          "startMs": 16188,
+          "endMs": 16750
+        }
+      ]
     },
     {
       "id": "l4",
       "speakerId": "newhire",
       "text": "Got it. What time do I usually start?",
-      "key": true
+      "key": true,
+      "startMs": 18263,
+      "endMs": 21450,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 18263,
+          "endMs": 18588
+        },
+        {
+          "text": "it.",
+          "startMs": 18600,
+          "endMs": 18875
+        },
+        {
+          "text": "What",
+          "startMs": 19738,
+          "endMs": 19950
+        },
+        {
+          "text": "time",
+          "startMs": 19975,
+          "endMs": 20213
+        },
+        {
+          "text": "do",
+          "startMs": 20238,
+          "endMs": 20375
+        },
+        {
+          "text": "I",
+          "startMs": 20400,
+          "endMs": 20450
+        },
+        {
+          "text": "usually",
+          "startMs": 20463,
+          "endMs": 20975
+        },
+        {
+          "text": "start?",
+          "startMs": 21000,
+          "endMs": 21450
+        }
+      ]
     },
     {
       "id": "l5",
       "speakerId": "manager",
-      "text": "Most of us come in at nine and leave at five. Lunch is from twelve to one."
+      "text": "Most of us come in at nine and leave at five. Lunch is from twelve to one.",
+      "startMs": 22975,
+      "endMs": 27838,
+      "words": [
+        {
+          "text": "Most",
+          "startMs": 22975,
+          "endMs": 23338
+        },
+        {
+          "text": "of",
+          "startMs": 23350,
+          "endMs": 23413
+        },
+        {
+          "text": "us",
+          "startMs": 23425,
+          "endMs": 23588
+        },
+        {
+          "text": "come",
+          "startMs": 23600,
+          "endMs": 23800
+        },
+        {
+          "text": "in",
+          "startMs": 23813,
+          "endMs": 23938
+        },
+        {
+          "text": "at",
+          "startMs": 23950,
+          "endMs": 24038
+        },
+        {
+          "text": "nine",
+          "startMs": 24050,
+          "endMs": 24413
+        },
+        {
+          "text": "and",
+          "startMs": 24425,
+          "endMs": 24538
+        },
+        {
+          "text": "leave",
+          "startMs": 24550,
+          "endMs": 24750
+        },
+        {
+          "text": "at",
+          "startMs": 24763,
+          "endMs": 24875
+        },
+        {
+          "text": "five.",
+          "startMs": 24888,
+          "endMs": 25425
+        },
+        {
+          "text": "Lunch",
+          "startMs": 26288,
+          "endMs": 26650
+        },
+        {
+          "text": "is",
+          "startMs": 26663,
+          "endMs": 26788
+        },
+        {
+          "text": "from",
+          "startMs": 26800,
+          "endMs": 26975
+        },
+        {
+          "text": "twelve",
+          "startMs": 26988,
+          "endMs": 27300
+        },
+        {
+          "text": "to",
+          "startMs": 27313,
+          "endMs": 27413
+        },
+        {
+          "text": "one.",
+          "startMs": 27425,
+          "endMs": 27838
+        }
+      ]
     },
     {
       "id": "l6",
       "speakerId": "newhire",
-      "text": "Great. Where should I sit?"
+      "text": "Great. Where should I sit?",
+      "startMs": 29363,
+      "endMs": 31813,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 29363,
+          "endMs": 29925
+        },
+        {
+          "text": "Where",
+          "startMs": 30788,
+          "endMs": 31025
+        },
+        {
+          "text": "should",
+          "startMs": 31050,
+          "endMs": 31225
+        },
+        {
+          "text": "I",
+          "startMs": 31250,
+          "endMs": 31338
+        },
+        {
+          "text": "sit?",
+          "startMs": 31363,
+          "endMs": 31813
+        }
+      ]
     },
     {
       "id": "l7",
       "speakerId": "manager",
-      "text": "Your desk is by the window, next to Davis. He'll show you the ropes this week."
+      "text": "Your desk is by the window, next to Davis. He'll show you the ropes this week.",
+      "startMs": 33325,
+      "endMs": 38488,
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 33325,
+          "endMs": 33550
+        },
+        {
+          "text": "desk",
+          "startMs": 33563,
+          "endMs": 33938
+        },
+        {
+          "text": "is",
+          "startMs": 33950,
+          "endMs": 34063
+        },
+        {
+          "text": "by",
+          "startMs": 34075,
+          "endMs": 34238
+        },
+        {
+          "text": "the",
+          "startMs": 34250,
+          "endMs": 34363
+        },
+        {
+          "text": "window,",
+          "startMs": 34375,
+          "endMs": 34788
+        },
+        {
+          "text": "next",
+          "startMs": 35013,
+          "endMs": 35275
+        },
+        {
+          "text": "to",
+          "startMs": 35288,
+          "endMs": 35363
+        },
+        {
+          "text": "Davis.",
+          "startMs": 35375,
+          "endMs": 35938
+        },
+        {
+          "text": "He'll",
+          "startMs": 36800,
+          "endMs": 37038
+        },
+        {
+          "text": "show",
+          "startMs": 37050,
+          "endMs": 37263
+        },
+        {
+          "text": "you",
+          "startMs": 37275,
+          "endMs": 37425
+        },
+        {
+          "text": "the",
+          "startMs": 37438,
+          "endMs": 37550
+        },
+        {
+          "text": "ropes",
+          "startMs": 37563,
+          "endMs": 37863
+        },
+        {
+          "text": "this",
+          "startMs": 37875,
+          "endMs": 38063
+        },
+        {
+          "text": "week.",
+          "startMs": 38075,
+          "endMs": 38488
+        }
+      ]
     },
     {
       "id": "l8",
       "speakerId": "newhire",
       "text": "Sounds good. Is there anything I should read first?",
-      "key": true
+      "key": true,
+      "startMs": 40000,
+      "endMs": 43588,
+      "words": [
+        {
+          "text": "Sounds",
+          "startMs": 40000,
+          "endMs": 40513
+        },
+        {
+          "text": "good.",
+          "startMs": 40525,
+          "endMs": 40913
+        },
+        {
+          "text": "Is",
+          "startMs": 41800,
+          "endMs": 42000
+        },
+        {
+          "text": "there",
+          "startMs": 42025,
+          "endMs": 42188
+        },
+        {
+          "text": "anything",
+          "startMs": 42213,
+          "endMs": 42575
+        },
+        {
+          "text": "I",
+          "startMs": 42600,
+          "endMs": 42663
+        },
+        {
+          "text": "should",
+          "startMs": 42688,
+          "endMs": 42875
+        },
+        {
+          "text": "read",
+          "startMs": 42900,
+          "endMs": 43088
+        },
+        {
+          "text": "first?",
+          "startMs": 43113,
+          "endMs": 43588
+        }
+      ]
     },
     {
       "id": "l9",
       "speakerId": "manager",
-      "text": "Just the welcome email. IT will send you your password before ten."
+      "text": "Just the welcome email. IT will send you your password before ten.",
+      "startMs": 45125,
+      "endMs": 49725,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 45125,
+          "endMs": 45463
+        },
+        {
+          "text": "the",
+          "startMs": 45475,
+          "endMs": 45563
+        },
+        {
+          "text": "welcome",
+          "startMs": 45575,
+          "endMs": 45913
+        },
+        {
+          "text": "email.",
+          "startMs": 45925,
+          "endMs": 46450
+        },
+        {
+          "text": "IT",
+          "startMs": 47313,
+          "endMs": 47763
+        },
+        {
+          "text": "will",
+          "startMs": 47775,
+          "endMs": 47900
+        },
+        {
+          "text": "send",
+          "startMs": 47913,
+          "endMs": 48175
+        },
+        {
+          "text": "you",
+          "startMs": 48188,
+          "endMs": 48263
+        },
+        {
+          "text": "your",
+          "startMs": 48275,
+          "endMs": 48413
+        },
+        {
+          "text": "password",
+          "startMs": 48425,
+          "endMs": 48925
+        },
+        {
+          "text": "before",
+          "startMs": 48938,
+          "endMs": 49288
+        },
+        {
+          "text": "ten.",
+          "startMs": 49300,
+          "endMs": 49725
+        }
+      ]
     },
     {
       "id": "l10",
       "speakerId": "newhire",
       "text": "Perfect. Who do I ask if I have questions?",
-      "key": true
+      "key": true,
+      "startMs": 51238,
+      "endMs": 54700,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 51238,
+          "endMs": 51925
+        },
+        {
+          "text": "Who",
+          "startMs": 52788,
+          "endMs": 52975
+        },
+        {
+          "text": "do",
+          "startMs": 52988,
+          "endMs": 53125
+        },
+        {
+          "text": "I",
+          "startMs": 53138,
+          "endMs": 53238
+        },
+        {
+          "text": "ask",
+          "startMs": 53263,
+          "endMs": 53588
+        },
+        {
+          "text": "if",
+          "startMs": 53613,
+          "endMs": 53725
+        },
+        {
+          "text": "I",
+          "startMs": 53750,
+          "endMs": 53838
+        },
+        {
+          "text": "have",
+          "startMs": 53863,
+          "endMs": 54050
+        },
+        {
+          "text": "questions?",
+          "startMs": 54075,
+          "endMs": 54700
+        }
+      ]
     },
     {
       "id": "l11",
       "speakerId": "manager",
-      "text": "You can always ask me or Davis. My door is always open."
+      "text": "You can always ask me or Davis. My door is always open.",
+      "startMs": 56213,
+      "endMs": 60513,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 56213,
+          "endMs": 56388
+        },
+        {
+          "text": "can",
+          "startMs": 56400,
+          "endMs": 56575
+        },
+        {
+          "text": "always",
+          "startMs": 56588,
+          "endMs": 56963
+        },
+        {
+          "text": "ask",
+          "startMs": 56975,
+          "endMs": 57288
+        },
+        {
+          "text": "me",
+          "startMs": 57300,
+          "endMs": 57463
+        },
+        {
+          "text": "or",
+          "startMs": 57475,
+          "endMs": 57588
+        },
+        {
+          "text": "Davis.",
+          "startMs": 57600,
+          "endMs": 58188
+        },
+        {
+          "text": "My",
+          "startMs": 59050,
+          "endMs": 59250
+        },
+        {
+          "text": "door",
+          "startMs": 59263,
+          "endMs": 59538
+        },
+        {
+          "text": "is",
+          "startMs": 59550,
+          "endMs": 59688
+        },
+        {
+          "text": "always",
+          "startMs": 59700,
+          "endMs": 60063
+        },
+        {
+          "text": "open.",
+          "startMs": 60075,
+          "endMs": 60513
+        }
+      ]
     },
     {
       "id": "l12",
       "speakerId": "newhire",
       "text": "Thanks, Aria. I really appreciate it.",
-      "key": true
+      "key": true,
+      "startMs": 62038,
+      "endMs": 65488,
+      "words": [
+        {
+          "text": "Thanks,",
+          "startMs": 62038,
+          "endMs": 62475
+        },
+        {
+          "text": "Aria.",
+          "startMs": 62663,
+          "endMs": 63175
+        },
+        {
+          "text": "I",
+          "startMs": 64038,
+          "endMs": 64213
+        },
+        {
+          "text": "really",
+          "startMs": 64238,
+          "endMs": 64625
+        },
+        {
+          "text": "appreciate",
+          "startMs": 64650,
+          "endMs": 65275
+        },
+        {
+          "text": "it.",
+          "startMs": 65288,
+          "endMs": 65488
+        }
+      ]
     }
   ],
   "goals": [

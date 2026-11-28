@@ -1,0 +1,1056 @@
+{
+  "id": "apologizing",
+  "title": "Apologizing to a Friend",
+  "level": "intermediate",
+  "topicId": "relationships",
+  "summary": "Owning a mistake after missing a friend's important event, and making it right.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "Two friends on a park bench on a cool evening."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "guy",
+      "text": "Hey, thanks for meeting me. I owe you an apology for Saturday.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 4600,
+      "words": [
+        {
+          "text": "Hey,",
+          "startMs": 50,
+          "endMs": 400
+        },
+        {
+          "text": "thanks",
+          "startMs": 638,
+          "endMs": 938
+        },
+        {
+          "text": "for",
+          "startMs": 963,
+          "endMs": 1088
+        },
+        {
+          "text": "meeting",
+          "startMs": 1100,
+          "endMs": 1388
+        },
+        {
+          "text": "me.",
+          "startMs": 1413,
+          "endMs": 1663
+        },
+        {
+          "text": "I",
+          "startMs": 2525,
+          "endMs": 2763
+        },
+        {
+          "text": "owe",
+          "startMs": 2788,
+          "endMs": 2925
+        },
+        {
+          "text": "you",
+          "startMs": 2938,
+          "endMs": 3075
+        },
+        {
+          "text": "an",
+          "startMs": 3100,
+          "endMs": 3188
+        },
+        {
+          "text": "apology",
+          "startMs": 3213,
+          "endMs": 3763
+        },
+        {
+          "text": "for",
+          "startMs": 3788,
+          "endMs": 3963
+        },
+        {
+          "text": "Saturday.",
+          "startMs": 3988,
+          "endMs": 4600
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "jenny",
+      "text": "Yeah, I was pretty hurt. It was my first art show, and you said you'd be there.",
+      "startMs": 6138,
+      "endMs": 11225,
+      "words": [
+        {
+          "text": "Yeah,",
+          "startMs": 6138,
+          "endMs": 6488
+        },
+        {
+          "text": "I",
+          "startMs": 6638,
+          "endMs": 6713
+        },
+        {
+          "text": "was",
+          "startMs": 6725,
+          "endMs": 6875
+        },
+        {
+          "text": "pretty",
+          "startMs": 6888,
+          "endMs": 7175
+        },
+        {
+          "text": "hurt.",
+          "startMs": 7188,
+          "endMs": 7625
+        },
+        {
+          "text": "It",
+          "startMs": 8488,
+          "endMs": 8625
+        },
+        {
+          "text": "was",
+          "startMs": 8638,
+          "endMs": 8763
+        },
+        {
+          "text": "my",
+          "startMs": 8775,
+          "endMs": 8913
+        },
+        {
+          "text": "first",
+          "startMs": 8925,
+          "endMs": 9275
+        },
+        {
+          "text": "art",
+          "startMs": 9288,
+          "endMs": 9488
+        },
+        {
+          "text": "show,",
+          "startMs": 9500,
+          "endMs": 9875
+        },
+        {
+          "text": "and",
+          "startMs": 10075,
+          "endMs": 10188
+        },
+        {
+          "text": "you",
+          "startMs": 10200,
+          "endMs": 10300
+        },
+        {
+          "text": "said",
+          "startMs": 10313,
+          "endMs": 10538
+        },
+        {
+          "text": "you'd",
+          "startMs": 10550,
+          "endMs": 10675
+        },
+        {
+          "text": "be",
+          "startMs": 10688,
+          "endMs": 10813
+        },
+        {
+          "text": "there.",
+          "startMs": 10825,
+          "endMs": 11225
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "guy",
+      "text": "I know. I completely forgot, and that's not okay. I'm really sorry.",
+      "key": true,
+      "direction": "sad",
+      "startMs": 12738,
+      "endMs": 19250,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 12738,
+          "endMs": 12900
+        },
+        {
+          "text": "know.",
+          "startMs": 12913,
+          "endMs": 13488
+        },
+        {
+          "text": "I",
+          "startMs": 14363,
+          "endMs": 14538
+        },
+        {
+          "text": "completely",
+          "startMs": 14550,
+          "endMs": 15150
+        },
+        {
+          "text": "forgot,",
+          "startMs": 15163,
+          "endMs": 15738
+        },
+        {
+          "text": "and",
+          "startMs": 16000,
+          "endMs": 16063
+        },
+        {
+          "text": "that's",
+          "startMs": 16075,
+          "endMs": 16375
+        },
+        {
+          "text": "not",
+          "startMs": 16388,
+          "endMs": 16600
+        },
+        {
+          "text": "okay.",
+          "startMs": 16613,
+          "endMs": 17188
+        },
+        {
+          "text": "I'm",
+          "startMs": 18063,
+          "endMs": 18288
+        },
+        {
+          "text": "really",
+          "startMs": 18300,
+          "endMs": 18613
+        },
+        {
+          "text": "sorry.",
+          "startMs": 18625,
+          "endMs": 19250
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "jenny",
+      "text": "I kept looking at the door. I even saved you a spot near the front.",
+      "startMs": 20775,
+      "endMs": 25188,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 20775,
+          "endMs": 20913
+        },
+        {
+          "text": "kept",
+          "startMs": 20925,
+          "endMs": 21238
+        },
+        {
+          "text": "looking",
+          "startMs": 21250,
+          "endMs": 21563
+        },
+        {
+          "text": "at",
+          "startMs": 21575,
+          "endMs": 21675
+        },
+        {
+          "text": "the",
+          "startMs": 21688,
+          "endMs": 21775
+        },
+        {
+          "text": "door.",
+          "startMs": 21788,
+          "endMs": 22225
+        },
+        {
+          "text": "I",
+          "startMs": 23088,
+          "endMs": 23263
+        },
+        {
+          "text": "even",
+          "startMs": 23275,
+          "endMs": 23563
+        },
+        {
+          "text": "saved",
+          "startMs": 23575,
+          "endMs": 23863
+        },
+        {
+          "text": "you",
+          "startMs": 23875,
+          "endMs": 23975
+        },
+        {
+          "text": "a",
+          "startMs": 23988,
+          "endMs": 24050
+        },
+        {
+          "text": "spot",
+          "startMs": 24063,
+          "endMs": 24400
+        },
+        {
+          "text": "near",
+          "startMs": 24413,
+          "endMs": 24563
+        },
+        {
+          "text": "the",
+          "startMs": 24575,
+          "endMs": 24675
+        },
+        {
+          "text": "front.",
+          "startMs": 24688,
+          "endMs": 25188
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guy",
+      "text": "That makes me feel even worse. There's no good excuse. I just messed up.",
+      "key": true,
+      "startMs": 26700,
+      "endMs": 32738,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 26700,
+          "endMs": 26988
+        },
+        {
+          "text": "makes",
+          "startMs": 27000,
+          "endMs": 27225
+        },
+        {
+          "text": "me",
+          "startMs": 27238,
+          "endMs": 27363
+        },
+        {
+          "text": "feel",
+          "startMs": 27388,
+          "endMs": 27725
+        },
+        {
+          "text": "even",
+          "startMs": 27750,
+          "endMs": 28000
+        },
+        {
+          "text": "worse.",
+          "startMs": 28025,
+          "endMs": 28475
+        },
+        {
+          "text": "There's",
+          "startMs": 29350,
+          "endMs": 29638
+        },
+        {
+          "text": "no",
+          "startMs": 29663,
+          "endMs": 29888
+        },
+        {
+          "text": "good",
+          "startMs": 29900,
+          "endMs": 30088
+        },
+        {
+          "text": "excuse.",
+          "startMs": 30113,
+          "endMs": 30763
+        },
+        {
+          "text": "I",
+          "startMs": 31638,
+          "endMs": 31800
+        },
+        {
+          "text": "just",
+          "startMs": 31813,
+          "endMs": 32125
+        },
+        {
+          "text": "messed",
+          "startMs": 32150,
+          "endMs": 32438
+        },
+        {
+          "text": "up.",
+          "startMs": 32463,
+          "endMs": 32738
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "jenny",
+      "text": "I appreciate you not making excuses. That actually means a lot.",
+      "startMs": 34263,
+      "endMs": 38925,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 34263,
+          "endMs": 34425
+        },
+        {
+          "text": "appreciate",
+          "startMs": 34438,
+          "endMs": 35013
+        },
+        {
+          "text": "you",
+          "startMs": 35025,
+          "endMs": 35125
+        },
+        {
+          "text": "not",
+          "startMs": 35138,
+          "endMs": 35325
+        },
+        {
+          "text": "making",
+          "startMs": 35338,
+          "endMs": 35663
+        },
+        {
+          "text": "excuses.",
+          "startMs": 35675,
+          "endMs": 36525
+        },
+        {
+          "text": "That",
+          "startMs": 37388,
+          "endMs": 37638
+        },
+        {
+          "text": "actually",
+          "startMs": 37650,
+          "endMs": 38075
+        },
+        {
+          "text": "means",
+          "startMs": 38088,
+          "endMs": 38350
+        },
+        {
+          "text": "a",
+          "startMs": 38363,
+          "endMs": 38425
+        },
+        {
+          "text": "lot.",
+          "startMs": 38438,
+          "endMs": 38925
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guy",
+      "text": "Is there any way I can make it up to you? Are your paintings still up anywhere?",
+      "startMs": 40438,
+      "endMs": 45125,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 40438,
+          "endMs": 40638
+        },
+        {
+          "text": "there",
+          "startMs": 40663,
+          "endMs": 40850
+        },
+        {
+          "text": "any",
+          "startMs": 40875,
+          "endMs": 41050
+        },
+        {
+          "text": "way",
+          "startMs": 41075,
+          "endMs": 41263
+        },
+        {
+          "text": "I",
+          "startMs": 41288,
+          "endMs": 41363
+        },
+        {
+          "text": "can",
+          "startMs": 41388,
+          "endMs": 41550
+        },
+        {
+          "text": "make",
+          "startMs": 41575,
+          "endMs": 41763
+        },
+        {
+          "text": "it",
+          "startMs": 41775,
+          "endMs": 41875
+        },
+        {
+          "text": "up",
+          "startMs": 41900,
+          "endMs": 42038
+        },
+        {
+          "text": "to",
+          "startMs": 42050,
+          "endMs": 42138
+        },
+        {
+          "text": "you?",
+          "startMs": 42150,
+          "endMs": 42400
+        },
+        {
+          "text": "Are",
+          "startMs": 43288,
+          "endMs": 43475
+        },
+        {
+          "text": "your",
+          "startMs": 43500,
+          "endMs": 43675
+        },
+        {
+          "text": "paintings",
+          "startMs": 43700,
+          "endMs": 44163
+        },
+        {
+          "text": "still",
+          "startMs": 44188,
+          "endMs": 44425
+        },
+        {
+          "text": "up",
+          "startMs": 44450,
+          "endMs": 44575
+        },
+        {
+          "text": "anywhere?",
+          "startMs": 44600,
+          "endMs": 45125
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "jenny",
+      "text": "The gallery is keeping them up until the end of the month.",
+      "startMs": 46663,
+      "endMs": 49288,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 46663,
+          "endMs": 46813
+        },
+        {
+          "text": "gallery",
+          "startMs": 46825,
+          "endMs": 47263
+        },
+        {
+          "text": "is",
+          "startMs": 47275,
+          "endMs": 47400
+        },
+        {
+          "text": "keeping",
+          "startMs": 47413,
+          "endMs": 47738
+        },
+        {
+          "text": "them",
+          "startMs": 47750,
+          "endMs": 47900
+        },
+        {
+          "text": "up",
+          "startMs": 47913,
+          "endMs": 48100
+        },
+        {
+          "text": "until",
+          "startMs": 48113,
+          "endMs": 48363
+        },
+        {
+          "text": "the",
+          "startMs": 48375,
+          "endMs": 48450
+        },
+        {
+          "text": "end",
+          "startMs": 48463,
+          "endMs": 48663
+        },
+        {
+          "text": "of",
+          "startMs": 48675,
+          "endMs": 48738
+        },
+        {
+          "text": "the",
+          "startMs": 48750,
+          "endMs": 48825
+        },
+        {
+          "text": "month.",
+          "startMs": 48838,
+          "endMs": 49288
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guy",
+      "text": "Then let me take you there this weekend. You can walk me through every painting.",
+      "key": true,
+      "startMs": 50800,
+      "endMs": 55675,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 50800,
+          "endMs": 51025
+        },
+        {
+          "text": "let",
+          "startMs": 51050,
+          "endMs": 51213
+        },
+        {
+          "text": "me",
+          "startMs": 51225,
+          "endMs": 51350
+        },
+        {
+          "text": "take",
+          "startMs": 51375,
+          "endMs": 51625
+        },
+        {
+          "text": "you",
+          "startMs": 51650,
+          "endMs": 51775
+        },
+        {
+          "text": "there",
+          "startMs": 51800,
+          "endMs": 52013
+        },
+        {
+          "text": "this",
+          "startMs": 52038,
+          "endMs": 52213
+        },
+        {
+          "text": "weekend.",
+          "startMs": 52238,
+          "endMs": 52813
+        },
+        {
+          "text": "You",
+          "startMs": 53688,
+          "endMs": 53875
+        },
+        {
+          "text": "can",
+          "startMs": 53900,
+          "endMs": 54063
+        },
+        {
+          "text": "walk",
+          "startMs": 54088,
+          "endMs": 54350
+        },
+        {
+          "text": "me",
+          "startMs": 54363,
+          "endMs": 54500
+        },
+        {
+          "text": "through",
+          "startMs": 54525,
+          "endMs": 54788
+        },
+        {
+          "text": "every",
+          "startMs": 54800,
+          "endMs": 55138
+        },
+        {
+          "text": "painting.",
+          "startMs": 55163,
+          "endMs": 55675
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "jenny",
+      "text": "Okay. And you're buying lunch afterward.",
+      "direction": "laughing",
+      "startMs": 57200,
+      "endMs": 60438,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 57200,
+          "endMs": 57850
+        },
+        {
+          "text": "And",
+          "startMs": 58688,
+          "endMs": 58888
+        },
+        {
+          "text": "you're",
+          "startMs": 58900,
+          "endMs": 59075
+        },
+        {
+          "text": "buying",
+          "startMs": 59088,
+          "endMs": 59488
+        },
+        {
+          "text": "lunch",
+          "startMs": 59500,
+          "endMs": 59788
+        },
+        {
+          "text": "afterward.",
+          "startMs": 59800,
+          "endMs": 60438
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "guy",
+      "text": "Deal. Lunch is on me. Thanks for giving me another chance.",
+      "key": true,
+      "startMs": 61938,
+      "endMs": 67125,
+      "words": [
+        {
+          "text": "Deal.",
+          "startMs": 61938,
+          "endMs": 62475
+        },
+        {
+          "text": "Lunch",
+          "startMs": 63338,
+          "endMs": 63713
+        },
+        {
+          "text": "is",
+          "startMs": 63725,
+          "endMs": 63875
+        },
+        {
+          "text": "on",
+          "startMs": 63900,
+          "endMs": 64088
+        },
+        {
+          "text": "me.",
+          "startMs": 64100,
+          "endMs": 64438
+        },
+        {
+          "text": "Thanks",
+          "startMs": 65300,
+          "endMs": 65638
+        },
+        {
+          "text": "for",
+          "startMs": 65663,
+          "endMs": 65800
+        },
+        {
+          "text": "giving",
+          "startMs": 65825,
+          "endMs": 66113
+        },
+        {
+          "text": "me",
+          "startMs": 66125,
+          "endMs": 66263
+        },
+        {
+          "text": "another",
+          "startMs": 66288,
+          "endMs": 66600
+        },
+        {
+          "text": "chance.",
+          "startMs": 66613,
+          "endMs": 67125
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "jenny",
+      "text": "Of course. We've been friends too long to let one mistake ruin it.",
+      "startMs": 68650,
+      "endMs": 73050,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 68650,
+          "endMs": 68813
+        },
+        {
+          "text": "course.",
+          "startMs": 68825,
+          "endMs": 69413
+        },
+        {
+          "text": "We've",
+          "startMs": 70275,
+          "endMs": 70488
+        },
+        {
+          "text": "been",
+          "startMs": 70500,
+          "endMs": 70663
+        },
+        {
+          "text": "friends",
+          "startMs": 70675,
+          "endMs": 71000
+        },
+        {
+          "text": "too",
+          "startMs": 71013,
+          "endMs": 71213
+        },
+        {
+          "text": "long",
+          "startMs": 71225,
+          "endMs": 71550
+        },
+        {
+          "text": "to",
+          "startMs": 71563,
+          "endMs": 71663
+        },
+        {
+          "text": "let",
+          "startMs": 71675,
+          "endMs": 71863
+        },
+        {
+          "text": "one",
+          "startMs": 71875,
+          "endMs": 72075
+        },
+        {
+          "text": "mistake",
+          "startMs": 72088,
+          "endMs": 72500
+        },
+        {
+          "text": "ruin",
+          "startMs": 72513,
+          "endMs": 72775
+        },
+        {
+          "text": "it.",
+          "startMs": 72788,
+          "endMs": 73050
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Apologize sincerely without excuses",
+    "Listen to how someone felt",
+    "Offer to make things right"
+  ],
+  "preListening": [
+    "What makes an apology sound sincere?",
+    "Is it hard for you to say sorry? Why?"
+  ],
+  "opinions": [
+    "A good apology doesn't include excuses.",
+    "It's easy to forgive a good friend.",
+    "Actions are more important than words in an apology."
+  ],
+  "vocabulary": [
+    {
+      "term": "owe (someone) an apology",
+      "meaning": "Need to say sorry to someone.",
+      "example": "I owe you an apology."
+    },
+    {
+      "term": "hurt",
+      "meaning": "Feeling sad because of what someone did.",
+      "example": "I was pretty hurt."
+    },
+    {
+      "term": "excuse",
+      "meaning": "A reason you give to avoid blame.",
+      "example": "There's no good excuse."
+    },
+    {
+      "term": "gallery",
+      "meaning": "A place that shows art.",
+      "example": "The gallery is keeping them up."
+    },
+    {
+      "term": "walk (someone) through",
+      "meaning": "Explain something step by step.",
+      "example": "You can walk me through every painting."
+    },
+    {
+      "term": "another chance",
+      "meaning": "An opportunity to try again.",
+      "example": "Thanks for giving me another chance."
+    },
+    {
+      "term": "mess up",
+      "meaning": "Make a mistake.",
+      "example": "I just messed up.",
+      "kind": "idiom"
+    },
+    {
+      "term": "make it up to (someone)",
+      "meaning": "Do something good to repair a mistake.",
+      "example": "Is there any way I can make it up to you?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What did Guy miss?",
+      "choices": [
+        "Jenny's birthday",
+        "Jenny's first art show",
+        "A wedding",
+        "A concert"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What does Jenny appreciate?",
+      "choices": [
+        "The flowers",
+        "That he didn't make excuses",
+        "The gift",
+        "That he called"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What will they do this weekend?",
+      "choices": [
+        "Paint together",
+        "Visit the gallery and have lunch",
+        "Go to a concert",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You made a mistake and want to repair it. What can you ask?",
+      "choices": [
+        "Is there any way I can make it up to you?",
+        "That's not my fault.",
+        "Deal."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Apologies without \"but\"",
+      "body": "In English, \"I'm sorry, but…\" can sound like an excuse. A clear apology names the mistake, takes responsibility and offers to make it right.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Practice a three-part apology: what you did, \"I'm sorry,\" and how you'll make it right.",
+    "Say \"Thanks for giving me another chance\" out loud until it feels natural."
+  ],
+  "retell": {
+    "prompt": "Tell another friend how Guy and Jenny made up.",
+    "keyPoints": [
+      "he forgot her art show",
+      "he didn't make excuses",
+      "they'll visit the gallery",
+      "lunch is on him"
+    ]
+  },
+  "investigation": [
+    "Watch a short scene from an English show where someone apologizes. What words do they use?",
+    "Think of an apology you've been putting off and write it in English."
+  ],
+  "related": [
+    "first-date-coffee",
+    "giving-advice"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 73863
+}

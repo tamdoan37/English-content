@@ -1,0 +1,1149 @@
+{
+  "id": "lost-luggage",
+  "title": "Reporting Lost Luggage",
+  "level": "intermediate",
+  "topicId": "travel",
+  "summary": "Describing a missing suitcase, giving contact details and learning what happens next.",
+  "sceneKey": "airport_gate",
+  "scene": {
+    "description": "The baggage service office at an airport, late at night."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Traveler"
+    },
+    {
+      "id": "agent",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Baggage Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "traveler",
+      "text": "Hi. My suitcase didn't come out on the carousel. I've been waiting for almost an hour.",
+      "key": true,
+      "direction": "frustrated",
+      "startMs": 50,
+      "endMs": 6338,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 50,
+          "endMs": 600
+        },
+        {
+          "text": "My",
+          "startMs": 1475,
+          "endMs": 1650
+        },
+        {
+          "text": "suitcase",
+          "startMs": 1663,
+          "endMs": 2238
+        },
+        {
+          "text": "didn't",
+          "startMs": 2250,
+          "endMs": 2475
+        },
+        {
+          "text": "come",
+          "startMs": 2488,
+          "endMs": 2688
+        },
+        {
+          "text": "out",
+          "startMs": 2700,
+          "endMs": 2838
+        },
+        {
+          "text": "on",
+          "startMs": 2850,
+          "endMs": 2900
+        },
+        {
+          "text": "the",
+          "startMs": 2913,
+          "endMs": 2988
+        },
+        {
+          "text": "carousel.",
+          "startMs": 3000,
+          "endMs": 3738
+        },
+        {
+          "text": "I've",
+          "startMs": 4613,
+          "endMs": 4800
+        },
+        {
+          "text": "been",
+          "startMs": 4813,
+          "endMs": 4963
+        },
+        {
+          "text": "waiting",
+          "startMs": 4975,
+          "endMs": 5275
+        },
+        {
+          "text": "for",
+          "startMs": 5288,
+          "endMs": 5463
+        },
+        {
+          "text": "almost",
+          "startMs": 5475,
+          "endMs": 5825
+        },
+        {
+          "text": "an",
+          "startMs": 5838,
+          "endMs": 5913
+        },
+        {
+          "text": "hour.",
+          "startMs": 5925,
+          "endMs": 6338
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "agent",
+      "text": "I'm sorry about that. Can I see your boarding pass and baggage claim tag?",
+      "startMs": 7863,
+      "endMs": 12438,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 7863,
+          "endMs": 8050
+        },
+        {
+          "text": "sorry",
+          "startMs": 8063,
+          "endMs": 8388
+        },
+        {
+          "text": "about",
+          "startMs": 8400,
+          "endMs": 8663
+        },
+        {
+          "text": "that.",
+          "startMs": 8675,
+          "endMs": 9088
+        },
+        {
+          "text": "Can",
+          "startMs": 9950,
+          "endMs": 10113
+        },
+        {
+          "text": "I",
+          "startMs": 10125,
+          "endMs": 10200
+        },
+        {
+          "text": "see",
+          "startMs": 10213,
+          "endMs": 10375
+        },
+        {
+          "text": "your",
+          "startMs": 10388,
+          "endMs": 10513
+        },
+        {
+          "text": "boarding",
+          "startMs": 10525,
+          "endMs": 10850
+        },
+        {
+          "text": "pass",
+          "startMs": 10863,
+          "endMs": 11200
+        },
+        {
+          "text": "and",
+          "startMs": 11213,
+          "endMs": 11313
+        },
+        {
+          "text": "baggage",
+          "startMs": 11325,
+          "endMs": 11700
+        },
+        {
+          "text": "claim",
+          "startMs": 11713,
+          "endMs": 11988
+        },
+        {
+          "text": "tag?",
+          "startMs": 12000,
+          "endMs": 12438
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "traveler",
+      "text": "Here they are. I flew in from Atlanta with a connection in Dallas.",
+      "key": true,
+      "startMs": 13950,
+      "endMs": 18400,
+      "words": [
+        {
+          "text": "Here",
+          "startMs": 13950,
+          "endMs": 14213
+        },
+        {
+          "text": "they",
+          "startMs": 14238,
+          "endMs": 14425
+        },
+        {
+          "text": "are.",
+          "startMs": 14450,
+          "endMs": 14863
+        },
+        {
+          "text": "I",
+          "startMs": 15738,
+          "endMs": 15913
+        },
+        {
+          "text": "flew",
+          "startMs": 15925,
+          "endMs": 16175
+        },
+        {
+          "text": "in",
+          "startMs": 16188,
+          "endMs": 16300
+        },
+        {
+          "text": "from",
+          "startMs": 16325,
+          "endMs": 16513
+        },
+        {
+          "text": "Atlanta",
+          "startMs": 16538,
+          "endMs": 16975
+        },
+        {
+          "text": "with",
+          "startMs": 17000,
+          "endMs": 17150
+        },
+        {
+          "text": "a",
+          "startMs": 17163,
+          "endMs": 17225
+        },
+        {
+          "text": "connection",
+          "startMs": 17250,
+          "endMs": 17750
+        },
+        {
+          "text": "in",
+          "startMs": 17775,
+          "endMs": 17863
+        },
+        {
+          "text": "Dallas.",
+          "startMs": 17888,
+          "endMs": 18400
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "agent",
+      "text": "Thank you. It looks like your bag missed the connection in Dallas. It's still there.",
+      "startMs": 19913,
+      "endMs": 25650,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 19913,
+          "endMs": 20200
+        },
+        {
+          "text": "you.",
+          "startMs": 20213,
+          "endMs": 20550
+        },
+        {
+          "text": "It",
+          "startMs": 21413,
+          "endMs": 21575
+        },
+        {
+          "text": "looks",
+          "startMs": 21588,
+          "endMs": 21800
+        },
+        {
+          "text": "like",
+          "startMs": 21813,
+          "endMs": 21950
+        },
+        {
+          "text": "your",
+          "startMs": 21963,
+          "endMs": 22088
+        },
+        {
+          "text": "bag",
+          "startMs": 22100,
+          "endMs": 22438
+        },
+        {
+          "text": "missed",
+          "startMs": 22450,
+          "endMs": 22650
+        },
+        {
+          "text": "the",
+          "startMs": 22663,
+          "endMs": 22750
+        },
+        {
+          "text": "connection",
+          "startMs": 22763,
+          "endMs": 23238
+        },
+        {
+          "text": "in",
+          "startMs": 23250,
+          "endMs": 23350
+        },
+        {
+          "text": "Dallas.",
+          "startMs": 23363,
+          "endMs": 23950
+        },
+        {
+          "text": "It's",
+          "startMs": 24813,
+          "endMs": 25013
+        },
+        {
+          "text": "still",
+          "startMs": 25025,
+          "endMs": 25250
+        },
+        {
+          "text": "there.",
+          "startMs": 25263,
+          "endMs": 25650
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "traveler",
+      "text": "At least it's not lost. When will it get here?",
+      "key": true,
+      "startMs": 27163,
+      "endMs": 30638,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 27163,
+          "endMs": 27363
+        },
+        {
+          "text": "least",
+          "startMs": 27375,
+          "endMs": 27638
+        },
+        {
+          "text": "it's",
+          "startMs": 27663,
+          "endMs": 27788
+        },
+        {
+          "text": "not",
+          "startMs": 27800,
+          "endMs": 28025
+        },
+        {
+          "text": "lost.",
+          "startMs": 28038,
+          "endMs": 28538
+        },
+        {
+          "text": "When",
+          "startMs": 29413,
+          "endMs": 29725
+        },
+        {
+          "text": "will",
+          "startMs": 29750,
+          "endMs": 29925
+        },
+        {
+          "text": "it",
+          "startMs": 29950,
+          "endMs": 30050
+        },
+        {
+          "text": "get",
+          "startMs": 30075,
+          "endMs": 30250
+        },
+        {
+          "text": "here?",
+          "startMs": 30275,
+          "endMs": 30638
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "agent",
+      "text": "It should be on the first flight tomorrow morning. Can you describe it, just in case?",
+      "startMs": 32175,
+      "endMs": 37238,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 32175,
+          "endMs": 32325
+        },
+        {
+          "text": "should",
+          "startMs": 32338,
+          "endMs": 32513
+        },
+        {
+          "text": "be",
+          "startMs": 32525,
+          "endMs": 32663
+        },
+        {
+          "text": "on",
+          "startMs": 32675,
+          "endMs": 32788
+        },
+        {
+          "text": "the",
+          "startMs": 32800,
+          "endMs": 32875
+        },
+        {
+          "text": "first",
+          "startMs": 32888,
+          "endMs": 33225
+        },
+        {
+          "text": "flight",
+          "startMs": 33238,
+          "endMs": 33563
+        },
+        {
+          "text": "tomorrow",
+          "startMs": 33575,
+          "endMs": 33925
+        },
+        {
+          "text": "morning.",
+          "startMs": 33938,
+          "endMs": 34425
+        },
+        {
+          "text": "Can",
+          "startMs": 35288,
+          "endMs": 35450
+        },
+        {
+          "text": "you",
+          "startMs": 35463,
+          "endMs": 35550
+        },
+        {
+          "text": "describe",
+          "startMs": 35563,
+          "endMs": 35975
+        },
+        {
+          "text": "it,",
+          "startMs": 35988,
+          "endMs": 36175
+        },
+        {
+          "text": "just",
+          "startMs": 36288,
+          "endMs": 36563
+        },
+        {
+          "text": "in",
+          "startMs": 36575,
+          "endMs": 36675
+        },
+        {
+          "text": "case?",
+          "startMs": 36688,
+          "endMs": 37238
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "traveler",
+      "text": "It's a large black suitcase with a red ribbon on the handle.",
+      "startMs": 38750,
+      "endMs": 41700,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 38750,
+          "endMs": 38938
+        },
+        {
+          "text": "a",
+          "startMs": 38950,
+          "endMs": 39013
+        },
+        {
+          "text": "large",
+          "startMs": 39038,
+          "endMs": 39350
+        },
+        {
+          "text": "black",
+          "startMs": 39363,
+          "endMs": 39625
+        },
+        {
+          "text": "suitcase",
+          "startMs": 39650,
+          "endMs": 40163
+        },
+        {
+          "text": "with",
+          "startMs": 40188,
+          "endMs": 40338
+        },
+        {
+          "text": "a",
+          "startMs": 40363,
+          "endMs": 40413
+        },
+        {
+          "text": "red",
+          "startMs": 40438,
+          "endMs": 40675
+        },
+        {
+          "text": "ribbon",
+          "startMs": 40688,
+          "endMs": 40975
+        },
+        {
+          "text": "on",
+          "startMs": 41000,
+          "endMs": 41113
+        },
+        {
+          "text": "the",
+          "startMs": 41138,
+          "endMs": 41200
+        },
+        {
+          "text": "handle.",
+          "startMs": 41225,
+          "endMs": 41700
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "agent",
+      "text": "Got it. Where are you staying? We'll deliver it to you, free of charge.",
+      "startMs": 43213,
+      "endMs": 48850,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 43213,
+          "endMs": 43475
+        },
+        {
+          "text": "it.",
+          "startMs": 43488,
+          "endMs": 43775
+        },
+        {
+          "text": "Where",
+          "startMs": 44638,
+          "endMs": 44863
+        },
+        {
+          "text": "are",
+          "startMs": 44875,
+          "endMs": 44988
+        },
+        {
+          "text": "you",
+          "startMs": 45000,
+          "endMs": 45100
+        },
+        {
+          "text": "staying?",
+          "startMs": 45113,
+          "endMs": 45650
+        },
+        {
+          "text": "We'll",
+          "startMs": 46513,
+          "endMs": 46713
+        },
+        {
+          "text": "deliver",
+          "startMs": 46725,
+          "endMs": 47100
+        },
+        {
+          "text": "it",
+          "startMs": 47113,
+          "endMs": 47213
+        },
+        {
+          "text": "to",
+          "startMs": 47225,
+          "endMs": 47325
+        },
+        {
+          "text": "you,",
+          "startMs": 47338,
+          "endMs": 47650
+        },
+        {
+          "text": "free",
+          "startMs": 47863,
+          "endMs": 48075
+        },
+        {
+          "text": "of",
+          "startMs": 48088,
+          "endMs": 48188
+        },
+        {
+          "text": "charge.",
+          "startMs": 48200,
+          "endMs": 48850
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "traveler",
+      "text": "The Harbor Hotel downtown. Here's my phone number too.",
+      "key": true,
+      "startMs": 50363,
+      "endMs": 54438,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 50363,
+          "endMs": 50513
+        },
+        {
+          "text": "Harbor",
+          "startMs": 50538,
+          "endMs": 50913
+        },
+        {
+          "text": "Hotel",
+          "startMs": 50938,
+          "endMs": 51388
+        },
+        {
+          "text": "downtown.",
+          "startMs": 51413,
+          "endMs": 52075
+        },
+        {
+          "text": "Here's",
+          "startMs": 52950,
+          "endMs": 53238
+        },
+        {
+          "text": "my",
+          "startMs": 53263,
+          "endMs": 53413
+        },
+        {
+          "text": "phone",
+          "startMs": 53438,
+          "endMs": 53713
+        },
+        {
+          "text": "number",
+          "startMs": 53738,
+          "endMs": 54050
+        },
+        {
+          "text": "too.",
+          "startMs": 54075,
+          "endMs": 54438
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "agent",
+      "text": "Perfect. You'll get a text when it's on the way. Do you need anything for tonight?",
+      "startMs": 55963,
+      "endMs": 61738,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 55963,
+          "endMs": 56625
+        },
+        {
+          "text": "You'll",
+          "startMs": 57488,
+          "endMs": 57700
+        },
+        {
+          "text": "get",
+          "startMs": 57713,
+          "endMs": 57863
+        },
+        {
+          "text": "a",
+          "startMs": 57875,
+          "endMs": 57938
+        },
+        {
+          "text": "text",
+          "startMs": 57950,
+          "endMs": 58400
+        },
+        {
+          "text": "when",
+          "startMs": 58413,
+          "endMs": 58513
+        },
+        {
+          "text": "it's",
+          "startMs": 58525,
+          "endMs": 58675
+        },
+        {
+          "text": "on",
+          "startMs": 58688,
+          "endMs": 58825
+        },
+        {
+          "text": "the",
+          "startMs": 58838,
+          "endMs": 58913
+        },
+        {
+          "text": "way.",
+          "startMs": 58925,
+          "endMs": 59300
+        },
+        {
+          "text": "Do",
+          "startMs": 60163,
+          "endMs": 60275
+        },
+        {
+          "text": "you",
+          "startMs": 60288,
+          "endMs": 60375
+        },
+        {
+          "text": "need",
+          "startMs": 60388,
+          "endMs": 60563
+        },
+        {
+          "text": "anything",
+          "startMs": 60575,
+          "endMs": 61013
+        },
+        {
+          "text": "for",
+          "startMs": 61025,
+          "endMs": 61163
+        },
+        {
+          "text": "tonight?",
+          "startMs": 61175,
+          "endMs": 61738
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "traveler",
+      "text": "Actually, yes. All my things are in that bag.",
+      "startMs": 63250,
+      "endMs": 66975,
+      "words": [
+        {
+          "text": "Actually,",
+          "startMs": 63250,
+          "endMs": 63850
+        },
+        {
+          "text": "yes.",
+          "startMs": 64025,
+          "endMs": 64500
+        },
+        {
+          "text": "All",
+          "startMs": 65363,
+          "endMs": 65575
+        },
+        {
+          "text": "my",
+          "startMs": 65588,
+          "endMs": 65738
+        },
+        {
+          "text": "things",
+          "startMs": 65763,
+          "endMs": 66088
+        },
+        {
+          "text": "are",
+          "startMs": 66113,
+          "endMs": 66238
+        },
+        {
+          "text": "in",
+          "startMs": 66263,
+          "endMs": 66338
+        },
+        {
+          "text": "that",
+          "startMs": 66363,
+          "endMs": 66563
+        },
+        {
+          "text": "bag.",
+          "startMs": 66588,
+          "endMs": 66975
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "agent",
+      "text": "Here's an overnight kit with a toothbrush and toiletries. You can also buy basics and send us the receipts.",
+      "startMs": 68513,
+      "endMs": 74975,
+      "words": [
+        {
+          "text": "Here's",
+          "startMs": 68513,
+          "endMs": 68813
+        },
+        {
+          "text": "an",
+          "startMs": 68825,
+          "endMs": 68938
+        },
+        {
+          "text": "overnight",
+          "startMs": 68950,
+          "endMs": 69375
+        },
+        {
+          "text": "kit",
+          "startMs": 69388,
+          "endMs": 69725
+        },
+        {
+          "text": "with",
+          "startMs": 69738,
+          "endMs": 69850
+        },
+        {
+          "text": "a",
+          "startMs": 69863,
+          "endMs": 69925
+        },
+        {
+          "text": "toothbrush",
+          "startMs": 69938,
+          "endMs": 70463
+        },
+        {
+          "text": "and",
+          "startMs": 70475,
+          "endMs": 70563
+        },
+        {
+          "text": "toiletries.",
+          "startMs": 70575,
+          "endMs": 71413
+        },
+        {
+          "text": "You",
+          "startMs": 72275,
+          "endMs": 72438
+        },
+        {
+          "text": "can",
+          "startMs": 72450,
+          "endMs": 72588
+        },
+        {
+          "text": "also",
+          "startMs": 72600,
+          "endMs": 72875
+        },
+        {
+          "text": "buy",
+          "startMs": 72888,
+          "endMs": 73013
+        },
+        {
+          "text": "basics",
+          "startMs": 73025,
+          "endMs": 73575
+        },
+        {
+          "text": "and",
+          "startMs": 73588,
+          "endMs": 73813
+        },
+        {
+          "text": "send",
+          "startMs": 73825,
+          "endMs": 74050
+        },
+        {
+          "text": "us",
+          "startMs": 74063,
+          "endMs": 74175
+        },
+        {
+          "text": "the",
+          "startMs": 74188,
+          "endMs": 74275
+        },
+        {
+          "text": "receipts.",
+          "startMs": 74288,
+          "endMs": 74975
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "traveler",
+      "text": "That's a relief. Thanks for being so helpful.",
+      "key": true,
+      "startMs": 76488,
+      "endMs": 79975,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 76488,
+          "endMs": 76800
+        },
+        {
+          "text": "a",
+          "startMs": 76825,
+          "endMs": 76888
+        },
+        {
+          "text": "relief.",
+          "startMs": 76900,
+          "endMs": 77525
+        },
+        {
+          "text": "Thanks",
+          "startMs": 78388,
+          "endMs": 78700
+        },
+        {
+          "text": "for",
+          "startMs": 78725,
+          "endMs": 78863
+        },
+        {
+          "text": "being",
+          "startMs": 78888,
+          "endMs": 79150
+        },
+        {
+          "text": "so",
+          "startMs": 79175,
+          "endMs": 79413
+        },
+        {
+          "text": "helpful.",
+          "startMs": 79438,
+          "endMs": 79975
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Report a missing bag",
+    "Describe luggage clearly",
+    "Ask what happens next and what's covered"
+  ],
+  "preListening": [
+    "Has an airline ever lost your bag? What happened?",
+    "What would you need if your suitcase didn't arrive?"
+  ],
+  "opinions": [
+    "Airlines should always deliver delayed bags for free.",
+    "It's smart to pack a change of clothes in your carry-on.",
+    "Colorful tags help find luggage faster."
+  ],
+  "vocabulary": [
+    {
+      "term": "carousel",
+      "meaning": "The moving belt where bags come out.",
+      "example": "didn't come out on the carousel"
+    },
+    {
+      "term": "baggage claim tag",
+      "meaning": "The sticker that matches your bag.",
+      "example": "your baggage claim tag"
+    },
+    {
+      "term": "connection",
+      "meaning": "A flight you change to on the way.",
+      "example": "a connection in Dallas"
+    },
+    {
+      "term": "free of charge",
+      "meaning": "At no cost.",
+      "example": "free of charge"
+    },
+    {
+      "term": "overnight kit",
+      "meaning": "A small bag of things you need for one night.",
+      "example": "an overnight kit"
+    },
+    {
+      "term": "toiletries",
+      "meaning": "Things like soap, toothpaste and shampoo.",
+      "example": "a toothbrush and toiletries"
+    },
+    {
+      "term": "basics",
+      "meaning": "The most necessary things.",
+      "example": "buy basics"
+    },
+    {
+      "term": "just in case",
+      "meaning": "To be prepared if something happens.",
+      "example": "Can you describe it, just in case?",
+      "kind": "idiom"
+    },
+    {
+      "term": "That's a relief",
+      "meaning": "I feel better now.",
+      "example": "That's a relief.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where is Guy's suitcase?",
+      "choices": [
+        "Lost forever",
+        "Still in Dallas",
+        "In Atlanta",
+        "At his hotel"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What does the suitcase look like?",
+      "choices": [
+        "Small and blue",
+        "Large and black with a red ribbon",
+        "Gray with wheels",
+        "A green backpack"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What does the agent give him for tonight?",
+      "choices": [
+        "A hotel room",
+        "An overnight kit",
+        "A new suitcase",
+        "Cash"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "Someone solves your problem and you feel better. What can you say?",
+      "choices": [
+        "That's a relief. Thanks for being so helpful.",
+        "Just in case.",
+        "Free of charge."
+      ],
+      "answer": 0,
+      "lineId": "l13",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Keep your receipts",
+      "body": "If your bag is delayed, airlines often pay back reasonable costs for basics. Keep every receipt and ask what the limit is.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Describe your own suitcase in two details.",
+    "Practice asking \"When will it get here?\" and \"Is that free of charge?\""
+  ],
+  "retell": {
+    "prompt": "Tell your friend what happened with your suitcase.",
+    "keyPoints": [
+      "it missed the connection in Dallas",
+      "arrives tomorrow morning",
+      "delivered to the hotel for free",
+      "an overnight kit"
+    ]
+  },
+  "investigation": [
+    "Look up one airline's policy for delayed bags.",
+    "Make a list in English of what to pack in your carry-on just in case."
+  ],
+  "related": [
+    "airport-check-in",
+    "booking-a-tour"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 80788
+}

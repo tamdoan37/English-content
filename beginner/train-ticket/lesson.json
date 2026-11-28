@@ -4,12 +4,11 @@
   "level": "beginner",
   "topicId": "travel",
   "summary": "Buying a round-trip train ticket and finding the right platform.",
+  "sceneKey": "train_platform",
   "scene": {
-    "image": null,
     "description": "The ticket window at a city train station."
   },
   "audio": "audio.mp3",
-  "timestamps": "timestamps.json",
   "speakers": [
     {
       "id": "traveler",
@@ -28,67 +27,595 @@
     {
       "id": "l1",
       "speakerId": "agent",
-      "text": "Next, please. Where are you headed?"
+      "text": "Next, please. Where are you headed?",
+      "startMs": 50,
+      "endMs": 3050,
+      "words": [
+        {
+          "text": "Next,",
+          "startMs": 50,
+          "endMs": 525
+        },
+        {
+          "text": "please.",
+          "startMs": 725,
+          "endMs": 1300
+        },
+        {
+          "text": "Where",
+          "startMs": 2150,
+          "endMs": 2388
+        },
+        {
+          "text": "are",
+          "startMs": 2400,
+          "endMs": 2488
+        },
+        {
+          "text": "you",
+          "startMs": 2500,
+          "endMs": 2625
+        },
+        {
+          "text": "headed?",
+          "startMs": 2638,
+          "endMs": 3050
+        }
+      ]
     },
     {
       "id": "l2",
       "speakerId": "traveler",
       "text": "Hi. One ticket to Boston, please.",
-      "key": true
+      "key": true,
+      "startMs": 4575,
+      "endMs": 7825,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 4575,
+          "endMs": 5025
+        },
+        {
+          "text": "One",
+          "startMs": 5888,
+          "endMs": 6125
+        },
+        {
+          "text": "ticket",
+          "startMs": 6138,
+          "endMs": 6450
+        },
+        {
+          "text": "to",
+          "startMs": 6463,
+          "endMs": 6550
+        },
+        {
+          "text": "Boston,",
+          "startMs": 6563,
+          "endMs": 7125
+        },
+        {
+          "text": "please.",
+          "startMs": 7250,
+          "endMs": 7825
+        }
+      ]
     },
     {
       "id": "l3",
       "speakerId": "agent",
-      "text": "One way or round trip?"
+      "text": "One way or round trip?",
+      "startMs": 9338,
+      "endMs": 10825,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 9338,
+          "endMs": 9663
+        },
+        {
+          "text": "way",
+          "startMs": 9675,
+          "endMs": 9938
+        },
+        {
+          "text": "or",
+          "startMs": 9950,
+          "endMs": 10100
+        },
+        {
+          "text": "round",
+          "startMs": 10113,
+          "endMs": 10425
+        },
+        {
+          "text": "trip?",
+          "startMs": 10438,
+          "endMs": 10825
+        }
+      ]
     },
     {
       "id": "l4",
       "speakerId": "traveler",
       "text": "Round trip. I'm coming back on Sunday.",
-      "key": true
+      "key": true,
+      "startMs": 12338,
+      "endMs": 15438,
+      "words": [
+        {
+          "text": "Round",
+          "startMs": 12338,
+          "endMs": 12675
+        },
+        {
+          "text": "trip.",
+          "startMs": 12688,
+          "endMs": 13113
+        },
+        {
+          "text": "I'm",
+          "startMs": 13975,
+          "endMs": 14150
+        },
+        {
+          "text": "coming",
+          "startMs": 14163,
+          "endMs": 14438
+        },
+        {
+          "text": "back",
+          "startMs": 14450,
+          "endMs": 14700
+        },
+        {
+          "text": "on",
+          "startMs": 14713,
+          "endMs": 14875
+        },
+        {
+          "text": "Sunday.",
+          "startMs": 14888,
+          "endMs": 15438
+        }
+      ]
     },
     {
       "id": "l5",
       "speakerId": "agent",
-      "text": "Okay. The next train leaves at eleven forty. That's forty-eight dollars round trip."
+      "text": "Okay. The next train leaves at eleven forty. That's forty-eight dollars round trip.",
+      "startMs": 16950,
+      "endMs": 23175,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 16950,
+          "endMs": 17488
+        },
+        {
+          "text": "The",
+          "startMs": 18338,
+          "endMs": 18475
+        },
+        {
+          "text": "next",
+          "startMs": 18488,
+          "endMs": 18750
+        },
+        {
+          "text": "train",
+          "startMs": 18763,
+          "endMs": 19113
+        },
+        {
+          "text": "leaves",
+          "startMs": 19125,
+          "endMs": 19463
+        },
+        {
+          "text": "at",
+          "startMs": 19475,
+          "endMs": 19550
+        },
+        {
+          "text": "eleven",
+          "startMs": 19563,
+          "endMs": 19925
+        },
+        {
+          "text": "forty.",
+          "startMs": 19938,
+          "endMs": 20413
+        },
+        {
+          "text": "That's",
+          "startMs": 21288,
+          "endMs": 21588
+        },
+        {
+          "text": "forty-eight",
+          "startMs": 21600,
+          "endMs": 22075
+        },
+        {
+          "text": "dollars",
+          "startMs": 22088,
+          "endMs": 22475
+        },
+        {
+          "text": "round",
+          "startMs": 22488,
+          "endMs": 22800
+        },
+        {
+          "text": "trip.",
+          "startMs": 22813,
+          "endMs": 23175
+        }
+      ]
     },
     {
       "id": "l6",
       "speakerId": "traveler",
       "text": "Is there anything cheaper?",
-      "key": true
+      "key": true,
+      "startMs": 24688,
+      "endMs": 25975,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 24688,
+          "endMs": 24850
+        },
+        {
+          "text": "there",
+          "startMs": 24863,
+          "endMs": 25050
+        },
+        {
+          "text": "anything",
+          "startMs": 25063,
+          "endMs": 25463
+        },
+        {
+          "text": "cheaper?",
+          "startMs": 25475,
+          "endMs": 25975
+        }
+      ]
     },
     {
       "id": "l7",
       "speakerId": "agent",
-      "text": "The one at two fifteen is thirty-nine, but it makes more stops."
+      "text": "The one at two fifteen is thirty-nine, but it makes more stops.",
+      "startMs": 27488,
+      "endMs": 30863,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 27488,
+          "endMs": 27625
+        },
+        {
+          "text": "one",
+          "startMs": 27638,
+          "endMs": 27813
+        },
+        {
+          "text": "at",
+          "startMs": 27825,
+          "endMs": 27913
+        },
+        {
+          "text": "two",
+          "startMs": 27925,
+          "endMs": 28113
+        },
+        {
+          "text": "fifteen",
+          "startMs": 28125,
+          "endMs": 28613
+        },
+        {
+          "text": "is",
+          "startMs": 28625,
+          "endMs": 28725
+        },
+        {
+          "text": "thirty-nine,",
+          "startMs": 28738,
+          "endMs": 29350
+        },
+        {
+          "text": "but",
+          "startMs": 29550,
+          "endMs": 29675
+        },
+        {
+          "text": "it",
+          "startMs": 29688,
+          "endMs": 29775
+        },
+        {
+          "text": "makes",
+          "startMs": 29788,
+          "endMs": 30000
+        },
+        {
+          "text": "more",
+          "startMs": 30013,
+          "endMs": 30275
+        },
+        {
+          "text": "stops.",
+          "startMs": 30288,
+          "endMs": 30863
+        }
+      ]
     },
     {
       "id": "l8",
       "speakerId": "traveler",
       "text": "I'm in no rush. I'll take the two fifteen.",
-      "key": true
+      "key": true,
+      "startMs": 32375,
+      "endMs": 35638,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 32375,
+          "endMs": 32563
+        },
+        {
+          "text": "in",
+          "startMs": 32575,
+          "endMs": 32675
+        },
+        {
+          "text": "no",
+          "startMs": 32688,
+          "endMs": 32875
+        },
+        {
+          "text": "rush.",
+          "startMs": 32888,
+          "endMs": 33400
+        },
+        {
+          "text": "I'll",
+          "startMs": 34263,
+          "endMs": 34425
+        },
+        {
+          "text": "take",
+          "startMs": 34438,
+          "endMs": 34650
+        },
+        {
+          "text": "the",
+          "startMs": 34663,
+          "endMs": 34763
+        },
+        {
+          "text": "two",
+          "startMs": 34775,
+          "endMs": 34963
+        },
+        {
+          "text": "fifteen.",
+          "startMs": 34975,
+          "endMs": 35638
+        }
+      ]
     },
     {
       "id": "l9",
       "speakerId": "agent",
-      "text": "Sounds good. Here's your ticket. You'll leave from platform six."
+      "text": "Sounds good. Here's your ticket. You'll leave from platform six.",
+      "startMs": 37150,
+      "endMs": 42450,
+      "words": [
+        {
+          "text": "Sounds",
+          "startMs": 37150,
+          "endMs": 37625
+        },
+        {
+          "text": "good.",
+          "startMs": 37638,
+          "endMs": 38038
+        },
+        {
+          "text": "Here's",
+          "startMs": 38900,
+          "endMs": 39238
+        },
+        {
+          "text": "your",
+          "startMs": 39250,
+          "endMs": 39375
+        },
+        {
+          "text": "ticket.",
+          "startMs": 39388,
+          "endMs": 39788
+        },
+        {
+          "text": "You'll",
+          "startMs": 40650,
+          "endMs": 40925
+        },
+        {
+          "text": "leave",
+          "startMs": 40938,
+          "endMs": 41163
+        },
+        {
+          "text": "from",
+          "startMs": 41175,
+          "endMs": 41325
+        },
+        {
+          "text": "platform",
+          "startMs": 41338,
+          "endMs": 41888
+        },
+        {
+          "text": "six.",
+          "startMs": 41900,
+          "endMs": 42450
+        }
+      ]
     },
     {
       "id": "l10",
       "speakerId": "traveler",
       "text": "Platform six. Where is that?",
-      "key": true
+      "key": true,
+      "startMs": 43975,
+      "endMs": 46763,
+      "words": [
+        {
+          "text": "Platform",
+          "startMs": 43975,
+          "endMs": 44475
+        },
+        {
+          "text": "six.",
+          "startMs": 44488,
+          "endMs": 45088
+        },
+        {
+          "text": "Where",
+          "startMs": 45950,
+          "endMs": 46175
+        },
+        {
+          "text": "is",
+          "startMs": 46188,
+          "endMs": 46313
+        },
+        {
+          "text": "that?",
+          "startMs": 46325,
+          "endMs": 46763
+        }
+      ]
     },
     {
       "id": "l11",
       "speakerId": "agent",
-      "text": "Down the stairs and to the left. Boarding starts fifteen minutes before."
+      "text": "Down the stairs and to the left. Boarding starts fifteen minutes before.",
+      "startMs": 48275,
+      "endMs": 52938,
+      "words": [
+        {
+          "text": "Down",
+          "startMs": 48275,
+          "endMs": 48575
+        },
+        {
+          "text": "the",
+          "startMs": 48588,
+          "endMs": 48675
+        },
+        {
+          "text": "stairs",
+          "startMs": 48688,
+          "endMs": 49113
+        },
+        {
+          "text": "and",
+          "startMs": 49125,
+          "endMs": 49238
+        },
+        {
+          "text": "to",
+          "startMs": 49250,
+          "endMs": 49363
+        },
+        {
+          "text": "the",
+          "startMs": 49375,
+          "endMs": 49475
+        },
+        {
+          "text": "left.",
+          "startMs": 49488,
+          "endMs": 49925
+        },
+        {
+          "text": "Boarding",
+          "startMs": 50800,
+          "endMs": 51213
+        },
+        {
+          "text": "starts",
+          "startMs": 51225,
+          "endMs": 51588
+        },
+        {
+          "text": "fifteen",
+          "startMs": 51600,
+          "endMs": 52025
+        },
+        {
+          "text": "minutes",
+          "startMs": 52038,
+          "endMs": 52338
+        },
+        {
+          "text": "before.",
+          "startMs": 52350,
+          "endMs": 52938
+        }
+      ]
     },
     {
       "id": "l12",
       "speakerId": "traveler",
-      "text": "Thanks so much. Have a good one!"
+      "text": "Thanks so much. Have a good one!",
+      "startMs": 54450,
+      "endMs": 57263,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 54450,
+          "endMs": 54775
+        },
+        {
+          "text": "so",
+          "startMs": 54788,
+          "endMs": 54963
+        },
+        {
+          "text": "much.",
+          "startMs": 54975,
+          "endMs": 55500
+        },
+        {
+          "text": "Have",
+          "startMs": 56363,
+          "endMs": 56563
+        },
+        {
+          "text": "a",
+          "startMs": 56575,
+          "endMs": 56650
+        },
+        {
+          "text": "good",
+          "startMs": 56663,
+          "endMs": 56863
+        },
+        {
+          "text": "one!",
+          "startMs": 56875,
+          "endMs": 57263
+        }
+      ]
     }
   ],
   "goals": [

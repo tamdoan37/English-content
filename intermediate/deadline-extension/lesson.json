@@ -1,0 +1,1040 @@
+{
+  "id": "deadline-extension",
+  "title": "Asking for an Extension",
+  "level": "intermediate",
+  "topicId": "school-study",
+  "summary": "Explaining a problem honestly and proposing a new due date.",
+  "sceneKey": "classroom",
+  "scene": {
+    "description": "A teacher's desk right after an evening class."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "student",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Student"
+    },
+    {
+      "id": "teacher",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Teacher"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "student",
+      "text": "Ms. Rivera, could I talk to you for a second about the research paper?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 3638,
+      "words": [
+        {
+          "text": "Ms.",
+          "startMs": 50,
+          "endMs": 300
+        },
+        {
+          "text": "Rivera,",
+          "startMs": 313,
+          "endMs": 750
+        },
+        {
+          "text": "could",
+          "startMs": 975,
+          "endMs": 1125
+        },
+        {
+          "text": "I",
+          "startMs": 1150,
+          "endMs": 1213
+        },
+        {
+          "text": "talk",
+          "startMs": 1225,
+          "endMs": 1475
+        },
+        {
+          "text": "to",
+          "startMs": 1488,
+          "endMs": 1575
+        },
+        {
+          "text": "you",
+          "startMs": 1588,
+          "endMs": 1738
+        },
+        {
+          "text": "for",
+          "startMs": 1763,
+          "endMs": 1925
+        },
+        {
+          "text": "a",
+          "startMs": 1938,
+          "endMs": 2000
+        },
+        {
+          "text": "second",
+          "startMs": 2025,
+          "endMs": 2375
+        },
+        {
+          "text": "about",
+          "startMs": 2400,
+          "endMs": 2625
+        },
+        {
+          "text": "the",
+          "startMs": 2650,
+          "endMs": 2750
+        },
+        {
+          "text": "research",
+          "startMs": 2775,
+          "endMs": 3163
+        },
+        {
+          "text": "paper?",
+          "startMs": 3188,
+          "endMs": 3638
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "teacher",
+      "text": "Sure, Guy. What's going on?",
+      "startMs": 5163,
+      "endMs": 8075,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 5163,
+          "endMs": 5725
+        },
+        {
+          "text": "Guy.",
+          "startMs": 5863,
+          "endMs": 6263
+        },
+        {
+          "text": "What's",
+          "startMs": 7125,
+          "endMs": 7388
+        },
+        {
+          "text": "going",
+          "startMs": 7400,
+          "endMs": 7688
+        },
+        {
+          "text": "on?",
+          "startMs": 7700,
+          "endMs": 8075
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "student",
+      "text": "I've been working on it, but my daughter was sick all week and I fell behind.",
+      "key": true,
+      "direction": "sighing",
+      "startMs": 9588,
+      "endMs": 13900,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 9588,
+          "endMs": 9813
+        },
+        {
+          "text": "been",
+          "startMs": 9825,
+          "endMs": 10000
+        },
+        {
+          "text": "working",
+          "startMs": 10013,
+          "endMs": 10413
+        },
+        {
+          "text": "on",
+          "startMs": 10425,
+          "endMs": 10575
+        },
+        {
+          "text": "it,",
+          "startMs": 10588,
+          "endMs": 10675
+        },
+        {
+          "text": "but",
+          "startMs": 11038,
+          "endMs": 11150
+        },
+        {
+          "text": "my",
+          "startMs": 11163,
+          "endMs": 11288
+        },
+        {
+          "text": "daughter",
+          "startMs": 11300,
+          "endMs": 11700
+        },
+        {
+          "text": "was",
+          "startMs": 11713,
+          "endMs": 11863
+        },
+        {
+          "text": "sick",
+          "startMs": 11875,
+          "endMs": 12163
+        },
+        {
+          "text": "all",
+          "startMs": 12175,
+          "endMs": 12400
+        },
+        {
+          "text": "week",
+          "startMs": 12413,
+          "endMs": 12725
+        },
+        {
+          "text": "and",
+          "startMs": 12738,
+          "endMs": 12825
+        },
+        {
+          "text": "I",
+          "startMs": 12838,
+          "endMs": 12925
+        },
+        {
+          "text": "fell",
+          "startMs": 12938,
+          "endMs": 13275
+        },
+        {
+          "text": "behind.",
+          "startMs": 13288,
+          "endMs": 13900
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "teacher",
+      "text": "I'm sorry to hear that. Is she feeling better now?",
+      "startMs": 15425,
+      "endMs": 18850,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 15425,
+          "endMs": 15613
+        },
+        {
+          "text": "sorry",
+          "startMs": 15625,
+          "endMs": 15925
+        },
+        {
+          "text": "to",
+          "startMs": 15938,
+          "endMs": 16013
+        },
+        {
+          "text": "hear",
+          "startMs": 16025,
+          "endMs": 16250
+        },
+        {
+          "text": "that.",
+          "startMs": 16263,
+          "endMs": 16688
+        },
+        {
+          "text": "Is",
+          "startMs": 17550,
+          "endMs": 17713
+        },
+        {
+          "text": "she",
+          "startMs": 17725,
+          "endMs": 17863
+        },
+        {
+          "text": "feeling",
+          "startMs": 17875,
+          "endMs": 18213
+        },
+        {
+          "text": "better",
+          "startMs": 18225,
+          "endMs": 18488
+        },
+        {
+          "text": "now?",
+          "startMs": 18500,
+          "endMs": 18850
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "student",
+      "text": "Much better, thanks. But I don't think I can finish a good paper by Friday.",
+      "startMs": 20363,
+      "endMs": 25213,
+      "words": [
+        {
+          "text": "Much",
+          "startMs": 20363,
+          "endMs": 20650
+        },
+        {
+          "text": "better,",
+          "startMs": 20675,
+          "endMs": 21038
+        },
+        {
+          "text": "thanks.",
+          "startMs": 21225,
+          "endMs": 21775
+        },
+        {
+          "text": "But",
+          "startMs": 22638,
+          "endMs": 22775
+        },
+        {
+          "text": "I",
+          "startMs": 22800,
+          "endMs": 22850
+        },
+        {
+          "text": "don't",
+          "startMs": 22863,
+          "endMs": 23038
+        },
+        {
+          "text": "think",
+          "startMs": 23050,
+          "endMs": 23250
+        },
+        {
+          "text": "I",
+          "startMs": 23275,
+          "endMs": 23338
+        },
+        {
+          "text": "can",
+          "startMs": 23350,
+          "endMs": 23500
+        },
+        {
+          "text": "finish",
+          "startMs": 23525,
+          "endMs": 23888
+        },
+        {
+          "text": "a",
+          "startMs": 23900,
+          "endMs": 23963
+        },
+        {
+          "text": "good",
+          "startMs": 23975,
+          "endMs": 24163
+        },
+        {
+          "text": "paper",
+          "startMs": 24188,
+          "endMs": 24550
+        },
+        {
+          "text": "by",
+          "startMs": 24575,
+          "endMs": 24700
+        },
+        {
+          "text": "Friday.",
+          "startMs": 24725,
+          "endMs": 25213
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "teacher",
+      "text": "How much more time do you think you'd need?",
+      "startMs": 26750,
+      "endMs": 28638,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 26750,
+          "endMs": 26950
+        },
+        {
+          "text": "much",
+          "startMs": 26963,
+          "endMs": 27150
+        },
+        {
+          "text": "more",
+          "startMs": 27163,
+          "endMs": 27338
+        },
+        {
+          "text": "time",
+          "startMs": 27350,
+          "endMs": 27625
+        },
+        {
+          "text": "do",
+          "startMs": 27638,
+          "endMs": 27713
+        },
+        {
+          "text": "you",
+          "startMs": 27725,
+          "endMs": 27825
+        },
+        {
+          "text": "think",
+          "startMs": 27838,
+          "endMs": 28063
+        },
+        {
+          "text": "you'd",
+          "startMs": 28075,
+          "endMs": 28213
+        },
+        {
+          "text": "need?",
+          "startMs": 28225,
+          "endMs": 28638
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "student",
+      "text": "Would next Wednesday be possible? I've finished the research. I just need to write it up.",
+      "key": true,
+      "startMs": 30150,
+      "endMs": 36488,
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 30150,
+          "endMs": 30388
+        },
+        {
+          "text": "next",
+          "startMs": 30413,
+          "endMs": 30700
+        },
+        {
+          "text": "Wednesday",
+          "startMs": 30725,
+          "endMs": 31138
+        },
+        {
+          "text": "be",
+          "startMs": 31150,
+          "endMs": 31275
+        },
+        {
+          "text": "possible?",
+          "startMs": 31300,
+          "endMs": 31900
+        },
+        {
+          "text": "I've",
+          "startMs": 32775,
+          "endMs": 33025
+        },
+        {
+          "text": "finished",
+          "startMs": 33050,
+          "endMs": 33450
+        },
+        {
+          "text": "the",
+          "startMs": 33475,
+          "endMs": 33588
+        },
+        {
+          "text": "research.",
+          "startMs": 33600,
+          "endMs": 34225
+        },
+        {
+          "text": "I",
+          "startMs": 35088,
+          "endMs": 35263
+        },
+        {
+          "text": "just",
+          "startMs": 35275,
+          "endMs": 35513
+        },
+        {
+          "text": "need",
+          "startMs": 35525,
+          "endMs": 35713
+        },
+        {
+          "text": "to",
+          "startMs": 35725,
+          "endMs": 35825
+        },
+        {
+          "text": "write",
+          "startMs": 35850,
+          "endMs": 36088
+        },
+        {
+          "text": "it",
+          "startMs": 36113,
+          "endMs": 36200
+        },
+        {
+          "text": "up.",
+          "startMs": 36225,
+          "endMs": 36488
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "teacher",
+      "text": "That seems reasonable. Can you send me what you have so far by Friday, so I can see your progress?",
+      "startMs": 38013,
+      "endMs": 44025,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 38013,
+          "endMs": 38300
+        },
+        {
+          "text": "seems",
+          "startMs": 38313,
+          "endMs": 38625
+        },
+        {
+          "text": "reasonable.",
+          "startMs": 38638,
+          "endMs": 39325
+        },
+        {
+          "text": "Can",
+          "startMs": 40188,
+          "endMs": 40350
+        },
+        {
+          "text": "you",
+          "startMs": 40363,
+          "endMs": 40463
+        },
+        {
+          "text": "send",
+          "startMs": 40475,
+          "endMs": 40700
+        },
+        {
+          "text": "me",
+          "startMs": 40713,
+          "endMs": 40825
+        },
+        {
+          "text": "what",
+          "startMs": 40838,
+          "endMs": 41013
+        },
+        {
+          "text": "you",
+          "startMs": 41025,
+          "endMs": 41113
+        },
+        {
+          "text": "have",
+          "startMs": 41125,
+          "endMs": 41275
+        },
+        {
+          "text": "so",
+          "startMs": 41288,
+          "endMs": 41525
+        },
+        {
+          "text": "far",
+          "startMs": 41538,
+          "endMs": 41813
+        },
+        {
+          "text": "by",
+          "startMs": 41825,
+          "endMs": 41963
+        },
+        {
+          "text": "Friday,",
+          "startMs": 41975,
+          "endMs": 42450
+        },
+        {
+          "text": "so",
+          "startMs": 42613,
+          "endMs": 42763
+        },
+        {
+          "text": "I",
+          "startMs": 42775,
+          "endMs": 42850
+        },
+        {
+          "text": "can",
+          "startMs": 42863,
+          "endMs": 43038
+        },
+        {
+          "text": "see",
+          "startMs": 43050,
+          "endMs": 43175
+        },
+        {
+          "text": "your",
+          "startMs": 43188,
+          "endMs": 43313
+        },
+        {
+          "text": "progress?",
+          "startMs": 43325,
+          "endMs": 44025
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "student",
+      "text": "Absolutely. I'll send my notes and the first page.",
+      "key": true,
+      "startMs": 45538,
+      "endMs": 49338,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 45538,
+          "endMs": 46513
+        },
+        {
+          "text": "I'll",
+          "startMs": 47375,
+          "endMs": 47588
+        },
+        {
+          "text": "send",
+          "startMs": 47613,
+          "endMs": 47838
+        },
+        {
+          "text": "my",
+          "startMs": 47850,
+          "endMs": 47950
+        },
+        {
+          "text": "notes",
+          "startMs": 47975,
+          "endMs": 48325
+        },
+        {
+          "text": "and",
+          "startMs": 48338,
+          "endMs": 48425
+        },
+        {
+          "text": "the",
+          "startMs": 48450,
+          "endMs": 48550
+        },
+        {
+          "text": "first",
+          "startMs": 48563,
+          "endMs": 48850
+        },
+        {
+          "text": "page.",
+          "startMs": 48875,
+          "endMs": 49338
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "teacher",
+      "text": "Great. Then Wednesday is your new deadline. Just don't let it slide past that.",
+      "startMs": 50875,
+      "endMs": 56725,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 50875,
+          "endMs": 51438
+        },
+        {
+          "text": "Then",
+          "startMs": 52300,
+          "endMs": 52513
+        },
+        {
+          "text": "Wednesday",
+          "startMs": 52525,
+          "endMs": 52988
+        },
+        {
+          "text": "is",
+          "startMs": 53000,
+          "endMs": 53138
+        },
+        {
+          "text": "your",
+          "startMs": 53150,
+          "endMs": 53263
+        },
+        {
+          "text": "new",
+          "startMs": 53275,
+          "endMs": 53425
+        },
+        {
+          "text": "deadline.",
+          "startMs": 53438,
+          "endMs": 54063
+        },
+        {
+          "text": "Just",
+          "startMs": 54925,
+          "endMs": 55175
+        },
+        {
+          "text": "don't",
+          "startMs": 55188,
+          "endMs": 55375
+        },
+        {
+          "text": "let",
+          "startMs": 55388,
+          "endMs": 55525
+        },
+        {
+          "text": "it",
+          "startMs": 55538,
+          "endMs": 55638
+        },
+        {
+          "text": "slide",
+          "startMs": 55650,
+          "endMs": 55963
+        },
+        {
+          "text": "past",
+          "startMs": 55975,
+          "endMs": 56325
+        },
+        {
+          "text": "that.",
+          "startMs": 56338,
+          "endMs": 56725
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "student",
+      "text": "I won't. Thank you so much for being flexible.",
+      "key": true,
+      "startMs": 58238,
+      "endMs": 61938,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 58238,
+          "endMs": 58413
+        },
+        {
+          "text": "won't.",
+          "startMs": 58438,
+          "endMs": 58950
+        },
+        {
+          "text": "Thank",
+          "startMs": 59838,
+          "endMs": 60150
+        },
+        {
+          "text": "you",
+          "startMs": 60175,
+          "endMs": 60300
+        },
+        {
+          "text": "so",
+          "startMs": 60325,
+          "endMs": 60575
+        },
+        {
+          "text": "much",
+          "startMs": 60588,
+          "endMs": 60813
+        },
+        {
+          "text": "for",
+          "startMs": 60838,
+          "endMs": 60988
+        },
+        {
+          "text": "being",
+          "startMs": 61013,
+          "endMs": 61238
+        },
+        {
+          "text": "flexible.",
+          "startMs": 61263,
+          "endMs": 61938
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "teacher",
+      "text": "Of course. Family comes first. And thanks for telling me before the due date.",
+      "startMs": 63450,
+      "endMs": 69363,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 63450,
+          "endMs": 63613
+        },
+        {
+          "text": "course.",
+          "startMs": 63625,
+          "endMs": 64213
+        },
+        {
+          "text": "Family",
+          "startMs": 65075,
+          "endMs": 65500
+        },
+        {
+          "text": "comes",
+          "startMs": 65513,
+          "endMs": 65788
+        },
+        {
+          "text": "first.",
+          "startMs": 65800,
+          "endMs": 66338
+        },
+        {
+          "text": "And",
+          "startMs": 67200,
+          "endMs": 67375
+        },
+        {
+          "text": "thanks",
+          "startMs": 67388,
+          "endMs": 67650
+        },
+        {
+          "text": "for",
+          "startMs": 67663,
+          "endMs": 67788
+        },
+        {
+          "text": "telling",
+          "startMs": 67800,
+          "endMs": 68125
+        },
+        {
+          "text": "me",
+          "startMs": 68138,
+          "endMs": 68275
+        },
+        {
+          "text": "before",
+          "startMs": 68288,
+          "endMs": 68613
+        },
+        {
+          "text": "the",
+          "startMs": 68625,
+          "endMs": 68725
+        },
+        {
+          "text": "due",
+          "startMs": 68738,
+          "endMs": 68888
+        },
+        {
+          "text": "date.",
+          "startMs": 68900,
+          "endMs": 69363
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a problem honestly",
+    "Ask for more time with a specific date",
+    "Offer to show progress"
+  ],
+  "preListening": [
+    "Have you ever needed more time for work or school? What did you say?",
+    "Why is it better to ask before a deadline?"
+  ],
+  "opinions": [
+    "Teachers should give extensions for family reasons.",
+    "Asking for help early shows responsibility.",
+    "Deadlines should be strict for everyone."
+  ],
+  "vocabulary": [
+    {
+      "term": "research paper",
+      "meaning": "A long essay based on research.",
+      "example": "about the research paper"
+    },
+    {
+      "term": "fall behind",
+      "meaning": "Not keep up with work.",
+      "example": "I fell behind."
+    },
+    {
+      "term": "extension",
+      "meaning": "Extra time to finish something.",
+      "example": "Asking for an extension"
+    },
+    {
+      "term": "write (something) up",
+      "meaning": "Turn notes into finished writing.",
+      "example": "I just need to write it up."
+    },
+    {
+      "term": "reasonable",
+      "meaning": "Fair and sensible.",
+      "example": "That seems reasonable."
+    },
+    {
+      "term": "progress",
+      "meaning": "How much you've done so far.",
+      "example": "so I can see your progress"
+    },
+    {
+      "term": "flexible",
+      "meaning": "Willing to change plans.",
+      "example": "Thank you for being flexible."
+    },
+    {
+      "term": "let (something) slide",
+      "meaning": "Let something get later or worse without acting.",
+      "example": "Just don't let it slide past that.",
+      "kind": "idiom"
+    },
+    {
+      "term": "family comes first",
+      "meaning": "Family is the most important thing.",
+      "example": "Of course. Family comes first.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why did Guy fall behind?",
+      "choices": [
+        "He was traveling",
+        "His daughter was sick",
+        "He lost his laptop",
+        "He forgot"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What new date does he ask for?",
+      "choices": [
+        "Friday",
+        "Next Monday",
+        "Next Wednesday",
+        "In two weeks"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What will he send by Friday?",
+      "choices": [
+        "The whole paper",
+        "His notes and the first page",
+        "Nothing",
+        "A doctor's note"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You need more time. What's a clear, polite request?",
+      "choices": [
+        "Would next Wednesday be possible?",
+        "I can't do it.",
+        "Family comes first."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Ask before the deadline",
+      "body": "Asking for an extension before something is due, with a specific new date, is seen as responsible in US schools and workplaces.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Practice asking for more time with a reason and a date.",
+    "Offer to show progress: \"Can I send you what I have so far?\""
+  ],
+  "retell": {
+    "prompt": "Tell a classmate what happened with your paper deadline.",
+    "keyPoints": [
+      "daughter was sick",
+      "asked for next Wednesday",
+      "send notes by Friday",
+      "she was flexible"
+    ]
+  },
+  "investigation": [
+    "Write a short, polite email asking for an extension (don't send it).",
+    "Notice how people ask for more time at work."
+  ],
+  "related": [
+    "office-hours",
+    "academic-advisor"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 70175
+}

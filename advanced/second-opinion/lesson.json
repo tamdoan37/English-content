@@ -1,0 +1,1993 @@
+{
+  "id": "second-opinion",
+  "title": "Getting a Second Opinion",
+  "level": "advanced",
+  "topicId": "healthcare",
+  "summary": "Asking a specialist about options, risks and recovery before deciding on surgery.",
+  "sceneKey": "clinic_desk",
+  "scene": {
+    "description": "A specialist's consultation room."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "patient",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Patient"
+    },
+    {
+      "id": "doctor",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Orthopedic Specialist"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "doctor",
+      "text": "Hi, Mr. Brown. I've looked at your MRI and the notes from your other doctor. What made you decide to get a second opinion?",
+      "startMs": 50,
+      "endMs": 8050,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 400
+        },
+        {
+          "text": "Mr.",
+          "startMs": 625,
+          "endMs": 938
+        },
+        {
+          "text": "Brown.",
+          "startMs": 950,
+          "endMs": 1413
+        },
+        {
+          "text": "I've",
+          "startMs": 2275,
+          "endMs": 2463
+        },
+        {
+          "text": "looked",
+          "startMs": 2475,
+          "endMs": 2675
+        },
+        {
+          "text": "at",
+          "startMs": 2688,
+          "endMs": 2763
+        },
+        {
+          "text": "your",
+          "startMs": 2775,
+          "endMs": 2913
+        },
+        {
+          "text": "MRI",
+          "startMs": 2925,
+          "endMs": 3438
+        },
+        {
+          "text": "and",
+          "startMs": 3450,
+          "endMs": 3625
+        },
+        {
+          "text": "the",
+          "startMs": 3638,
+          "endMs": 3700
+        },
+        {
+          "text": "notes",
+          "startMs": 3713,
+          "endMs": 3988
+        },
+        {
+          "text": "from",
+          "startMs": 4000,
+          "endMs": 4125
+        },
+        {
+          "text": "your",
+          "startMs": 4138,
+          "endMs": 4275
+        },
+        {
+          "text": "other",
+          "startMs": 4288,
+          "endMs": 4488
+        },
+        {
+          "text": "doctor.",
+          "startMs": 4500,
+          "endMs": 5075
+        },
+        {
+          "text": "What",
+          "startMs": 5938,
+          "endMs": 6138
+        },
+        {
+          "text": "made",
+          "startMs": 6150,
+          "endMs": 6338
+        },
+        {
+          "text": "you",
+          "startMs": 6350,
+          "endMs": 6438
+        },
+        {
+          "text": "decide",
+          "startMs": 6450,
+          "endMs": 6825
+        },
+        {
+          "text": "to",
+          "startMs": 6838,
+          "endMs": 6913
+        },
+        {
+          "text": "get",
+          "startMs": 6925,
+          "endMs": 7063
+        },
+        {
+          "text": "a",
+          "startMs": 7075,
+          "endMs": 7125
+        },
+        {
+          "text": "second",
+          "startMs": 7138,
+          "endMs": 7475
+        },
+        {
+          "text": "opinion?",
+          "startMs": 7488,
+          "endMs": 8050
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "patient",
+      "text": "My first doctor recommended knee surgery, and it's a big decision. I wanted to make sure I understand all my options before I commit to anything.",
+      "key": true,
+      "startMs": 9563,
+      "endMs": 17975,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 9563,
+          "endMs": 9763
+        },
+        {
+          "text": "first",
+          "startMs": 9775,
+          "endMs": 10113
+        },
+        {
+          "text": "doctor",
+          "startMs": 10125,
+          "endMs": 10475
+        },
+        {
+          "text": "recommended",
+          "startMs": 10488,
+          "endMs": 11038
+        },
+        {
+          "text": "knee",
+          "startMs": 11050,
+          "endMs": 11200
+        },
+        {
+          "text": "surgery,",
+          "startMs": 11213,
+          "endMs": 11825
+        },
+        {
+          "text": "and",
+          "startMs": 12000,
+          "endMs": 12175
+        },
+        {
+          "text": "it's",
+          "startMs": 12188,
+          "endMs": 12313
+        },
+        {
+          "text": "a",
+          "startMs": 12325,
+          "endMs": 12400
+        },
+        {
+          "text": "big",
+          "startMs": 12413,
+          "endMs": 12638
+        },
+        {
+          "text": "decision.",
+          "startMs": 12650,
+          "endMs": 13238
+        },
+        {
+          "text": "I",
+          "startMs": 14100,
+          "endMs": 14225
+        },
+        {
+          "text": "wanted",
+          "startMs": 14238,
+          "endMs": 14500
+        },
+        {
+          "text": "to",
+          "startMs": 14513,
+          "endMs": 14588
+        },
+        {
+          "text": "make",
+          "startMs": 14600,
+          "endMs": 14775
+        },
+        {
+          "text": "sure",
+          "startMs": 14788,
+          "endMs": 15063
+        },
+        {
+          "text": "I",
+          "startMs": 15075,
+          "endMs": 15213
+        },
+        {
+          "text": "understand",
+          "startMs": 15225,
+          "endMs": 15700
+        },
+        {
+          "text": "all",
+          "startMs": 15713,
+          "endMs": 15888
+        },
+        {
+          "text": "my",
+          "startMs": 15900,
+          "endMs": 16075
+        },
+        {
+          "text": "options",
+          "startMs": 16088,
+          "endMs": 16475
+        },
+        {
+          "text": "before",
+          "startMs": 16488,
+          "endMs": 16850
+        },
+        {
+          "text": "I",
+          "startMs": 16863,
+          "endMs": 16950
+        },
+        {
+          "text": "commit",
+          "startMs": 16963,
+          "endMs": 17275
+        },
+        {
+          "text": "to",
+          "startMs": 17288,
+          "endMs": 17375
+        },
+        {
+          "text": "anything.",
+          "startMs": 17388,
+          "endMs": 17975
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "doctor",
+      "text": "That's completely reasonable. Many patients do. Let me tell you what I see, and then you can ask me anything.",
+      "startMs": 19500,
+      "endMs": 27125,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 19500,
+          "endMs": 19775
+        },
+        {
+          "text": "completely",
+          "startMs": 19788,
+          "endMs": 20338
+        },
+        {
+          "text": "reasonable.",
+          "startMs": 20350,
+          "endMs": 21013
+        },
+        {
+          "text": "Many",
+          "startMs": 21875,
+          "endMs": 22163
+        },
+        {
+          "text": "patients",
+          "startMs": 22175,
+          "endMs": 22663
+        },
+        {
+          "text": "do.",
+          "startMs": 22675,
+          "endMs": 23075
+        },
+        {
+          "text": "Let",
+          "startMs": 23938,
+          "endMs": 24125
+        },
+        {
+          "text": "me",
+          "startMs": 24138,
+          "endMs": 24250
+        },
+        {
+          "text": "tell",
+          "startMs": 24263,
+          "endMs": 24475
+        },
+        {
+          "text": "you",
+          "startMs": 24488,
+          "endMs": 24600
+        },
+        {
+          "text": "what",
+          "startMs": 24613,
+          "endMs": 24750
+        },
+        {
+          "text": "I",
+          "startMs": 24763,
+          "endMs": 24850
+        },
+        {
+          "text": "see,",
+          "startMs": 24863,
+          "endMs": 25288
+        },
+        {
+          "text": "and",
+          "startMs": 25500,
+          "endMs": 25625
+        },
+        {
+          "text": "then",
+          "startMs": 25638,
+          "endMs": 25788
+        },
+        {
+          "text": "you",
+          "startMs": 25800,
+          "endMs": 25900
+        },
+        {
+          "text": "can",
+          "startMs": 25913,
+          "endMs": 26075
+        },
+        {
+          "text": "ask",
+          "startMs": 26088,
+          "endMs": 26350
+        },
+        {
+          "text": "me",
+          "startMs": 26363,
+          "endMs": 26488
+        },
+        {
+          "text": "anything.",
+          "startMs": 26500,
+          "endMs": 27125
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "patient",
+      "text": "That would be great. I'm going to take some notes, if that's okay.",
+      "startMs": 28638,
+      "endMs": 32825,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 28638,
+          "endMs": 28938
+        },
+        {
+          "text": "would",
+          "startMs": 28950,
+          "endMs": 29050
+        },
+        {
+          "text": "be",
+          "startMs": 29063,
+          "endMs": 29200
+        },
+        {
+          "text": "great.",
+          "startMs": 29213,
+          "endMs": 29625
+        },
+        {
+          "text": "I'm",
+          "startMs": 30488,
+          "endMs": 30675
+        },
+        {
+          "text": "going",
+          "startMs": 30688,
+          "endMs": 30900
+        },
+        {
+          "text": "to",
+          "startMs": 30913,
+          "endMs": 30975
+        },
+        {
+          "text": "take",
+          "startMs": 30988,
+          "endMs": 31200
+        },
+        {
+          "text": "some",
+          "startMs": 31213,
+          "endMs": 31388
+        },
+        {
+          "text": "notes,",
+          "startMs": 31400,
+          "endMs": 31763
+        },
+        {
+          "text": "if",
+          "startMs": 31938,
+          "endMs": 32038
+        },
+        {
+          "text": "that's",
+          "startMs": 32050,
+          "endMs": 32325
+        },
+        {
+          "text": "okay.",
+          "startMs": 32338,
+          "endMs": 32825
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "doctor",
+      "text": "Of course. You have a small tear in the cartilage. Surgery is one option, but for a tear like this, physical therapy works for a lot of people, at least at first.",
+      "startMs": 34338,
+      "endMs": 45313,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 34338,
+          "endMs": 34500
+        },
+        {
+          "text": "course.",
+          "startMs": 34513,
+          "endMs": 35100
+        },
+        {
+          "text": "You",
+          "startMs": 35963,
+          "endMs": 36113
+        },
+        {
+          "text": "have",
+          "startMs": 36125,
+          "endMs": 36238
+        },
+        {
+          "text": "a",
+          "startMs": 36250,
+          "endMs": 36313
+        },
+        {
+          "text": "small",
+          "startMs": 36325,
+          "endMs": 36650
+        },
+        {
+          "text": "tear",
+          "startMs": 36663,
+          "endMs": 36900
+        },
+        {
+          "text": "in",
+          "startMs": 36913,
+          "endMs": 36988
+        },
+        {
+          "text": "the",
+          "startMs": 37000,
+          "endMs": 37100
+        },
+        {
+          "text": "cartilage.",
+          "startMs": 37113,
+          "endMs": 37850
+        },
+        {
+          "text": "Surgery",
+          "startMs": 38713,
+          "endMs": 39213
+        },
+        {
+          "text": "is",
+          "startMs": 39225,
+          "endMs": 39350
+        },
+        {
+          "text": "one",
+          "startMs": 39363,
+          "endMs": 39550
+        },
+        {
+          "text": "option,",
+          "startMs": 39563,
+          "endMs": 40063
+        },
+        {
+          "text": "but",
+          "startMs": 40263,
+          "endMs": 40413
+        },
+        {
+          "text": "for",
+          "startMs": 40425,
+          "endMs": 40575
+        },
+        {
+          "text": "a",
+          "startMs": 40588,
+          "endMs": 40650
+        },
+        {
+          "text": "tear",
+          "startMs": 40663,
+          "endMs": 40925
+        },
+        {
+          "text": "like",
+          "startMs": 40938,
+          "endMs": 41150
+        },
+        {
+          "text": "this,",
+          "startMs": 41163,
+          "endMs": 41613
+        },
+        {
+          "text": "physical",
+          "startMs": 41775,
+          "endMs": 42175
+        },
+        {
+          "text": "therapy",
+          "startMs": 42188,
+          "endMs": 42638
+        },
+        {
+          "text": "works",
+          "startMs": 42650,
+          "endMs": 43013
+        },
+        {
+          "text": "for",
+          "startMs": 43025,
+          "endMs": 43138
+        },
+        {
+          "text": "a",
+          "startMs": 43150,
+          "endMs": 43200
+        },
+        {
+          "text": "lot",
+          "startMs": 43213,
+          "endMs": 43450
+        },
+        {
+          "text": "of",
+          "startMs": 43463,
+          "endMs": 43538
+        },
+        {
+          "text": "people,",
+          "startMs": 43550,
+          "endMs": 44050
+        },
+        {
+          "text": "at",
+          "startMs": 44263,
+          "endMs": 44375
+        },
+        {
+          "text": "least",
+          "startMs": 44388,
+          "endMs": 44650
+        },
+        {
+          "text": "at",
+          "startMs": 44663,
+          "endMs": 44738
+        },
+        {
+          "text": "first.",
+          "startMs": 44750,
+          "endMs": 45313
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "patient",
+      "text": "That's interesting. Can I ask what the success rate is for physical therapy compared to surgery?",
+      "key": true,
+      "startMs": 46825,
+      "endMs": 52413,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 46825,
+          "endMs": 47200
+        },
+        {
+          "text": "interesting.",
+          "startMs": 47213,
+          "endMs": 47825
+        },
+        {
+          "text": "Can",
+          "startMs": 48688,
+          "endMs": 48863
+        },
+        {
+          "text": "I",
+          "startMs": 48875,
+          "endMs": 48988
+        },
+        {
+          "text": "ask",
+          "startMs": 49000,
+          "endMs": 49263
+        },
+        {
+          "text": "what",
+          "startMs": 49275,
+          "endMs": 49400
+        },
+        {
+          "text": "the",
+          "startMs": 49413,
+          "endMs": 49488
+        },
+        {
+          "text": "success",
+          "startMs": 49500,
+          "endMs": 49950
+        },
+        {
+          "text": "rate",
+          "startMs": 49963,
+          "endMs": 50175
+        },
+        {
+          "text": "is",
+          "startMs": 50188,
+          "endMs": 50288
+        },
+        {
+          "text": "for",
+          "startMs": 50300,
+          "endMs": 50413
+        },
+        {
+          "text": "physical",
+          "startMs": 50425,
+          "endMs": 50850
+        },
+        {
+          "text": "therapy",
+          "startMs": 50863,
+          "endMs": 51300
+        },
+        {
+          "text": "compared",
+          "startMs": 51313,
+          "endMs": 51725
+        },
+        {
+          "text": "to",
+          "startMs": 51738,
+          "endMs": 51800
+        },
+        {
+          "text": "surgery?",
+          "startMs": 51813,
+          "endMs": 52413
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "doctor",
+      "text": "For tears like yours, about six in ten people improve enough with therapy that they never need surgery. Surgery has a higher success rate, but it comes with more risk and a longer recovery.",
+      "startMs": 53925,
+      "endMs": 64838,
+      "words": [
+        {
+          "text": "For",
+          "startMs": 53925,
+          "endMs": 54138
+        },
+        {
+          "text": "tears",
+          "startMs": 54150,
+          "endMs": 54450
+        },
+        {
+          "text": "like",
+          "startMs": 54463,
+          "endMs": 54638
+        },
+        {
+          "text": "yours,",
+          "startMs": 54650,
+          "endMs": 55088
+        },
+        {
+          "text": "about",
+          "startMs": 55225,
+          "endMs": 55513
+        },
+        {
+          "text": "six",
+          "startMs": 55525,
+          "endMs": 55838
+        },
+        {
+          "text": "in",
+          "startMs": 55850,
+          "endMs": 55975
+        },
+        {
+          "text": "ten",
+          "startMs": 55988,
+          "endMs": 56238
+        },
+        {
+          "text": "people",
+          "startMs": 56250,
+          "endMs": 56575
+        },
+        {
+          "text": "improve",
+          "startMs": 56588,
+          "endMs": 56938
+        },
+        {
+          "text": "enough",
+          "startMs": 56950,
+          "endMs": 57238
+        },
+        {
+          "text": "with",
+          "startMs": 57250,
+          "endMs": 57363
+        },
+        {
+          "text": "therapy",
+          "startMs": 57375,
+          "endMs": 57838
+        },
+        {
+          "text": "that",
+          "startMs": 57850,
+          "endMs": 58013
+        },
+        {
+          "text": "they",
+          "startMs": 58025,
+          "endMs": 58113
+        },
+        {
+          "text": "never",
+          "startMs": 58125,
+          "endMs": 58413
+        },
+        {
+          "text": "need",
+          "startMs": 58425,
+          "endMs": 58638
+        },
+        {
+          "text": "surgery.",
+          "startMs": 58650,
+          "endMs": 59288
+        },
+        {
+          "text": "Surgery",
+          "startMs": 60150,
+          "endMs": 60613
+        },
+        {
+          "text": "has",
+          "startMs": 60625,
+          "endMs": 60800
+        },
+        {
+          "text": "a",
+          "startMs": 60813,
+          "endMs": 60863
+        },
+        {
+          "text": "higher",
+          "startMs": 60875,
+          "endMs": 61225
+        },
+        {
+          "text": "success",
+          "startMs": 61238,
+          "endMs": 61738
+        },
+        {
+          "text": "rate,",
+          "startMs": 61750,
+          "endMs": 62063
+        },
+        {
+          "text": "but",
+          "startMs": 62263,
+          "endMs": 62400
+        },
+        {
+          "text": "it",
+          "startMs": 62413,
+          "endMs": 62513
+        },
+        {
+          "text": "comes",
+          "startMs": 62525,
+          "endMs": 62775
+        },
+        {
+          "text": "with",
+          "startMs": 62788,
+          "endMs": 62925
+        },
+        {
+          "text": "more",
+          "startMs": 62938,
+          "endMs": 63200
+        },
+        {
+          "text": "risk",
+          "startMs": 63213,
+          "endMs": 63613
+        },
+        {
+          "text": "and",
+          "startMs": 63625,
+          "endMs": 63750
+        },
+        {
+          "text": "a",
+          "startMs": 63763,
+          "endMs": 63813
+        },
+        {
+          "text": "longer",
+          "startMs": 63825,
+          "endMs": 64163
+        },
+        {
+          "text": "recovery.",
+          "startMs": 64175,
+          "endMs": 64838
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "patient",
+      "text": "What kind of risks are we talking about? And how long would recovery take?",
+      "key": true,
+      "startMs": 66350,
+      "endMs": 70763,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 66350,
+          "endMs": 66538
+        },
+        {
+          "text": "kind",
+          "startMs": 66550,
+          "endMs": 66750
+        },
+        {
+          "text": "of",
+          "startMs": 66763,
+          "endMs": 66863
+        },
+        {
+          "text": "risks",
+          "startMs": 66875,
+          "endMs": 67188
+        },
+        {
+          "text": "are",
+          "startMs": 67200,
+          "endMs": 67275
+        },
+        {
+          "text": "we",
+          "startMs": 67288,
+          "endMs": 67400
+        },
+        {
+          "text": "talking",
+          "startMs": 67413,
+          "endMs": 67800
+        },
+        {
+          "text": "about?",
+          "startMs": 67813,
+          "endMs": 68175
+        },
+        {
+          "text": "And",
+          "startMs": 69038,
+          "endMs": 69188
+        },
+        {
+          "text": "how",
+          "startMs": 69200,
+          "endMs": 69400
+        },
+        {
+          "text": "long",
+          "startMs": 69413,
+          "endMs": 69725
+        },
+        {
+          "text": "would",
+          "startMs": 69738,
+          "endMs": 69863
+        },
+        {
+          "text": "recovery",
+          "startMs": 69875,
+          "endMs": 70350
+        },
+        {
+          "text": "take?",
+          "startMs": 70363,
+          "endMs": 70763
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "doctor",
+      "text": "The risks are small but real: infection, blood clots, and sometimes stiffness. Most people are walking normally in about six weeks, but it can take three months to get back to sports.",
+      "startMs": 72288,
+      "endMs": 83500,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 72288,
+          "endMs": 72438
+        },
+        {
+          "text": "risks",
+          "startMs": 72450,
+          "endMs": 72813
+        },
+        {
+          "text": "are",
+          "startMs": 72825,
+          "endMs": 72963
+        },
+        {
+          "text": "small",
+          "startMs": 72975,
+          "endMs": 73300
+        },
+        {
+          "text": "but",
+          "startMs": 73313,
+          "endMs": 73513
+        },
+        {
+          "text": "real:",
+          "startMs": 73525,
+          "endMs": 73888
+        },
+        {
+          "text": "infection,",
+          "startMs": 74063,
+          "endMs": 74750
+        },
+        {
+          "text": "blood",
+          "startMs": 74888,
+          "endMs": 75150
+        },
+        {
+          "text": "clots,",
+          "startMs": 75163,
+          "endMs": 75663
+        },
+        {
+          "text": "and",
+          "startMs": 75800,
+          "endMs": 75938
+        },
+        {
+          "text": "sometimes",
+          "startMs": 75950,
+          "endMs": 76413
+        },
+        {
+          "text": "stiffness.",
+          "startMs": 76425,
+          "endMs": 77138
+        },
+        {
+          "text": "Most",
+          "startMs": 78000,
+          "endMs": 78350
+        },
+        {
+          "text": "people",
+          "startMs": 78363,
+          "endMs": 78663
+        },
+        {
+          "text": "are",
+          "startMs": 78675,
+          "endMs": 78800
+        },
+        {
+          "text": "walking",
+          "startMs": 78813,
+          "endMs": 79188
+        },
+        {
+          "text": "normally",
+          "startMs": 79200,
+          "endMs": 79638
+        },
+        {
+          "text": "in",
+          "startMs": 79650,
+          "endMs": 79763
+        },
+        {
+          "text": "about",
+          "startMs": 79775,
+          "endMs": 80050
+        },
+        {
+          "text": "six",
+          "startMs": 80063,
+          "endMs": 80350
+        },
+        {
+          "text": "weeks,",
+          "startMs": 80363,
+          "endMs": 80788
+        },
+        {
+          "text": "but",
+          "startMs": 80963,
+          "endMs": 81100
+        },
+        {
+          "text": "it",
+          "startMs": 81113,
+          "endMs": 81200
+        },
+        {
+          "text": "can",
+          "startMs": 81213,
+          "endMs": 81350
+        },
+        {
+          "text": "take",
+          "startMs": 81363,
+          "endMs": 81588
+        },
+        {
+          "text": "three",
+          "startMs": 81600,
+          "endMs": 81838
+        },
+        {
+          "text": "months",
+          "startMs": 81850,
+          "endMs": 82250
+        },
+        {
+          "text": "to",
+          "startMs": 82263,
+          "endMs": 82350
+        },
+        {
+          "text": "get",
+          "startMs": 82363,
+          "endMs": 82525
+        },
+        {
+          "text": "back",
+          "startMs": 82538,
+          "endMs": 82763
+        },
+        {
+          "text": "to",
+          "startMs": 82775,
+          "endMs": 82850
+        },
+        {
+          "text": "sports.",
+          "startMs": 82863,
+          "endMs": 83500
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "patient",
+      "text": "And if I try therapy first and it doesn't work, would waiting make the surgery harder?",
+      "startMs": 85013,
+      "endMs": 89325,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 85013,
+          "endMs": 85175
+        },
+        {
+          "text": "if",
+          "startMs": 85188,
+          "endMs": 85313
+        },
+        {
+          "text": "I",
+          "startMs": 85325,
+          "endMs": 85425
+        },
+        {
+          "text": "try",
+          "startMs": 85438,
+          "endMs": 85688
+        },
+        {
+          "text": "therapy",
+          "startMs": 85700,
+          "endMs": 86150
+        },
+        {
+          "text": "first",
+          "startMs": 86163,
+          "endMs": 86588
+        },
+        {
+          "text": "and",
+          "startMs": 86600,
+          "endMs": 86713
+        },
+        {
+          "text": "it",
+          "startMs": 86725,
+          "endMs": 86838
+        },
+        {
+          "text": "doesn't",
+          "startMs": 86850,
+          "endMs": 87175
+        },
+        {
+          "text": "work,",
+          "startMs": 87188,
+          "endMs": 87463
+        },
+        {
+          "text": "would",
+          "startMs": 87688,
+          "endMs": 87825
+        },
+        {
+          "text": "waiting",
+          "startMs": 87838,
+          "endMs": 88150
+        },
+        {
+          "text": "make",
+          "startMs": 88163,
+          "endMs": 88325
+        },
+        {
+          "text": "the",
+          "startMs": 88338,
+          "endMs": 88425
+        },
+        {
+          "text": "surgery",
+          "startMs": 88438,
+          "endMs": 88875
+        },
+        {
+          "text": "harder?",
+          "startMs": 88888,
+          "endMs": 89325
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "doctor",
+      "text": "Not in your case. A few months of therapy won't make the tear worse, as long as you avoid running and jumping. If you're not better in three months, we can revisit surgery.",
+      "startMs": 90838,
+      "endMs": 101400,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 90838,
+          "endMs": 91125
+        },
+        {
+          "text": "in",
+          "startMs": 91138,
+          "endMs": 91225
+        },
+        {
+          "text": "your",
+          "startMs": 91238,
+          "endMs": 91375
+        },
+        {
+          "text": "case.",
+          "startMs": 91388,
+          "endMs": 91963
+        },
+        {
+          "text": "A",
+          "startMs": 92825,
+          "endMs": 92963
+        },
+        {
+          "text": "few",
+          "startMs": 92975,
+          "endMs": 93175
+        },
+        {
+          "text": "months",
+          "startMs": 93188,
+          "endMs": 93463
+        },
+        {
+          "text": "of",
+          "startMs": 93475,
+          "endMs": 93550
+        },
+        {
+          "text": "therapy",
+          "startMs": 93563,
+          "endMs": 94025
+        },
+        {
+          "text": "won't",
+          "startMs": 94038,
+          "endMs": 94263
+        },
+        {
+          "text": "make",
+          "startMs": 94275,
+          "endMs": 94450
+        },
+        {
+          "text": "the",
+          "startMs": 94463,
+          "endMs": 94550
+        },
+        {
+          "text": "tear",
+          "startMs": 94563,
+          "endMs": 94838
+        },
+        {
+          "text": "worse,",
+          "startMs": 94850,
+          "endMs": 95250
+        },
+        {
+          "text": "as",
+          "startMs": 95463,
+          "endMs": 95613
+        },
+        {
+          "text": "long",
+          "startMs": 95625,
+          "endMs": 95863
+        },
+        {
+          "text": "as",
+          "startMs": 95875,
+          "endMs": 95975
+        },
+        {
+          "text": "you",
+          "startMs": 95988,
+          "endMs": 96100
+        },
+        {
+          "text": "avoid",
+          "startMs": 96113,
+          "endMs": 96450
+        },
+        {
+          "text": "running",
+          "startMs": 96463,
+          "endMs": 96813
+        },
+        {
+          "text": "and",
+          "startMs": 96825,
+          "endMs": 96925
+        },
+        {
+          "text": "jumping.",
+          "startMs": 96938,
+          "endMs": 97463
+        },
+        {
+          "text": "If",
+          "startMs": 98325,
+          "endMs": 98475
+        },
+        {
+          "text": "you're",
+          "startMs": 98488,
+          "endMs": 98600
+        },
+        {
+          "text": "not",
+          "startMs": 98613,
+          "endMs": 98825
+        },
+        {
+          "text": "better",
+          "startMs": 98838,
+          "endMs": 99100
+        },
+        {
+          "text": "in",
+          "startMs": 99113,
+          "endMs": 99225
+        },
+        {
+          "text": "three",
+          "startMs": 99238,
+          "endMs": 99450
+        },
+        {
+          "text": "months,",
+          "startMs": 99463,
+          "endMs": 99963
+        },
+        {
+          "text": "we",
+          "startMs": 100075,
+          "endMs": 100200
+        },
+        {
+          "text": "can",
+          "startMs": 100213,
+          "endMs": 100375
+        },
+        {
+          "text": "revisit",
+          "startMs": 100388,
+          "endMs": 100775
+        },
+        {
+          "text": "surgery.",
+          "startMs": 100788,
+          "endMs": 101400
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "patient",
+      "text": "That's really helpful. To make sure I understood: therapy first for three months, no running, and then we decide together. Is that right?",
+      "key": true,
+      "startMs": 102913,
+      "endMs": 112325,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 102913,
+          "endMs": 103263
+        },
+        {
+          "text": "really",
+          "startMs": 103275,
+          "endMs": 103563
+        },
+        {
+          "text": "helpful.",
+          "startMs": 103575,
+          "endMs": 104100
+        },
+        {
+          "text": "To",
+          "startMs": 104963,
+          "endMs": 105075
+        },
+        {
+          "text": "make",
+          "startMs": 105088,
+          "endMs": 105275
+        },
+        {
+          "text": "sure",
+          "startMs": 105288,
+          "endMs": 105575
+        },
+        {
+          "text": "I",
+          "startMs": 105588,
+          "endMs": 105750
+        },
+        {
+          "text": "understood:",
+          "startMs": 105763,
+          "endMs": 106325
+        },
+        {
+          "text": "therapy",
+          "startMs": 106538,
+          "endMs": 106925
+        },
+        {
+          "text": "first",
+          "startMs": 106938,
+          "endMs": 107300
+        },
+        {
+          "text": "for",
+          "startMs": 107313,
+          "endMs": 107413
+        },
+        {
+          "text": "three",
+          "startMs": 107425,
+          "endMs": 107675
+        },
+        {
+          "text": "months,",
+          "startMs": 107688,
+          "endMs": 108125
+        },
+        {
+          "text": "no",
+          "startMs": 108300,
+          "endMs": 108563
+        },
+        {
+          "text": "running,",
+          "startMs": 108575,
+          "endMs": 108975
+        },
+        {
+          "text": "and",
+          "startMs": 109150,
+          "endMs": 109288
+        },
+        {
+          "text": "then",
+          "startMs": 109300,
+          "endMs": 109575
+        },
+        {
+          "text": "we",
+          "startMs": 109588,
+          "endMs": 109688
+        },
+        {
+          "text": "decide",
+          "startMs": 109700,
+          "endMs": 110125
+        },
+        {
+          "text": "together.",
+          "startMs": 110138,
+          "endMs": 110663
+        },
+        {
+          "text": "Is",
+          "startMs": 111525,
+          "endMs": 111738
+        },
+        {
+          "text": "that",
+          "startMs": 111750,
+          "endMs": 111988
+        },
+        {
+          "text": "right?",
+          "startMs": 112000,
+          "endMs": 112325
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "doctor",
+      "text": "Exactly. And for what it's worth, your first doctor isn't wrong. Surgery is a valid choice. It's really about how much risk you're comfortable with.",
+      "startMs": 113850,
+      "endMs": 124250,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 113850,
+          "endMs": 114650
+        },
+        {
+          "text": "And",
+          "startMs": 115513,
+          "endMs": 115675
+        },
+        {
+          "text": "for",
+          "startMs": 115688,
+          "endMs": 115850
+        },
+        {
+          "text": "what",
+          "startMs": 115863,
+          "endMs": 116013
+        },
+        {
+          "text": "it's",
+          "startMs": 116025,
+          "endMs": 116175
+        },
+        {
+          "text": "worth,",
+          "startMs": 116188,
+          "endMs": 116600
+        },
+        {
+          "text": "your",
+          "startMs": 116788,
+          "endMs": 116963
+        },
+        {
+          "text": "first",
+          "startMs": 116975,
+          "endMs": 117313
+        },
+        {
+          "text": "doctor",
+          "startMs": 117325,
+          "endMs": 117663
+        },
+        {
+          "text": "isn't",
+          "startMs": 117675,
+          "endMs": 117925
+        },
+        {
+          "text": "wrong.",
+          "startMs": 117938,
+          "endMs": 118363
+        },
+        {
+          "text": "Surgery",
+          "startMs": 119225,
+          "endMs": 119750
+        },
+        {
+          "text": "is",
+          "startMs": 119763,
+          "endMs": 119875
+        },
+        {
+          "text": "a",
+          "startMs": 119888,
+          "endMs": 119950
+        },
+        {
+          "text": "valid",
+          "startMs": 119963,
+          "endMs": 120300
+        },
+        {
+          "text": "choice.",
+          "startMs": 120313,
+          "endMs": 120900
+        },
+        {
+          "text": "It's",
+          "startMs": 121763,
+          "endMs": 121988
+        },
+        {
+          "text": "really",
+          "startMs": 122000,
+          "endMs": 122300
+        },
+        {
+          "text": "about",
+          "startMs": 122313,
+          "endMs": 122550
+        },
+        {
+          "text": "how",
+          "startMs": 122563,
+          "endMs": 122713
+        },
+        {
+          "text": "much",
+          "startMs": 122725,
+          "endMs": 122950
+        },
+        {
+          "text": "risk",
+          "startMs": 122963,
+          "endMs": 123225
+        },
+        {
+          "text": "you're",
+          "startMs": 123238,
+          "endMs": 123350
+        },
+        {
+          "text": "comfortable",
+          "startMs": 123363,
+          "endMs": 123863
+        },
+        {
+          "text": "with.",
+          "startMs": 123875,
+          "endMs": 124250
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "patient",
+      "text": "Thank you for being so clear. I think I'd like to try therapy first. I feel a lot better knowing I have a plan B.",
+      "key": true,
+      "startMs": 125763,
+      "endMs": 133263,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 125763,
+          "endMs": 125988
+        },
+        {
+          "text": "you",
+          "startMs": 126000,
+          "endMs": 126125
+        },
+        {
+          "text": "for",
+          "startMs": 126138,
+          "endMs": 126263
+        },
+        {
+          "text": "being",
+          "startMs": 126275,
+          "endMs": 126513
+        },
+        {
+          "text": "so",
+          "startMs": 126525,
+          "endMs": 126750
+        },
+        {
+          "text": "clear.",
+          "startMs": 126763,
+          "endMs": 127225
+        },
+        {
+          "text": "I",
+          "startMs": 128088,
+          "endMs": 128200
+        },
+        {
+          "text": "think",
+          "startMs": 128213,
+          "endMs": 128438
+        },
+        {
+          "text": "I'd",
+          "startMs": 128450,
+          "endMs": 128600
+        },
+        {
+          "text": "like",
+          "startMs": 128613,
+          "endMs": 128738
+        },
+        {
+          "text": "to",
+          "startMs": 128750,
+          "endMs": 128838
+        },
+        {
+          "text": "try",
+          "startMs": 128850,
+          "endMs": 129075
+        },
+        {
+          "text": "therapy",
+          "startMs": 129088,
+          "endMs": 129525
+        },
+        {
+          "text": "first.",
+          "startMs": 129538,
+          "endMs": 130063
+        },
+        {
+          "text": "I",
+          "startMs": 130938,
+          "endMs": 131075
+        },
+        {
+          "text": "feel",
+          "startMs": 131088,
+          "endMs": 131338
+        },
+        {
+          "text": "a",
+          "startMs": 131350,
+          "endMs": 131400
+        },
+        {
+          "text": "lot",
+          "startMs": 131413,
+          "endMs": 131638
+        },
+        {
+          "text": "better",
+          "startMs": 131650,
+          "endMs": 131825
+        },
+        {
+          "text": "knowing",
+          "startMs": 131838,
+          "endMs": 132163
+        },
+        {
+          "text": "I",
+          "startMs": 132175,
+          "endMs": 132250
+        },
+        {
+          "text": "have",
+          "startMs": 132263,
+          "endMs": 132413
+        },
+        {
+          "text": "a",
+          "startMs": 132425,
+          "endMs": 132500
+        },
+        {
+          "text": "plan",
+          "startMs": 132513,
+          "endMs": 132875
+        },
+        {
+          "text": "B.",
+          "startMs": 132888,
+          "endMs": 133263
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain why you want a second opinion",
+    "Ask about success rates, risks and recovery",
+    "Check that you understood the plan"
+  ],
+  "preListening": [
+    "Would you ever get a second opinion before a big medical decision? Why?",
+    "What questions would you ask a doctor before surgery?"
+  ],
+  "opinions": [
+    "Everyone should get a second opinion before surgery.",
+    "It's okay to take notes during a doctor's visit.",
+    "Trying the less risky option first is usually smarter."
+  ],
+  "vocabulary": [
+    {
+      "term": "second opinion",
+      "meaning": "Advice from another expert to check the first one.",
+      "example": "What made you decide to get a second opinion?"
+    },
+    {
+      "term": "MRI",
+      "meaning": "A detailed scan of the inside of the body.",
+      "example": "I've looked at your MRI."
+    },
+    {
+      "term": "commit to (something)",
+      "meaning": "Promise yourself to a choice.",
+      "example": "before I commit to anything"
+    },
+    {
+      "term": "tear",
+      "meaning": "A rip or split.",
+      "example": "a small tear in the cartilage"
+    },
+    {
+      "term": "physical therapy",
+      "meaning": "Exercises and treatment to help the body heal.",
+      "example": "physical therapy works for a lot of people"
+    },
+    {
+      "term": "success rate",
+      "meaning": "How often something works.",
+      "example": "the success rate for physical therapy"
+    },
+    {
+      "term": "recovery",
+      "meaning": "Time to get healthy again.",
+      "example": "a longer recovery"
+    },
+    {
+      "term": "stiffness",
+      "meaning": "Being hard to move or bend.",
+      "example": "sometimes stiffness"
+    },
+    {
+      "term": "revisit",
+      "meaning": "Think about again later.",
+      "example": "we can revisit surgery"
+    },
+    {
+      "term": "for what it's worth",
+      "meaning": "This may or may not help, but…",
+      "example": "For what it's worth, your first doctor isn't wrong.",
+      "kind": "idiom"
+    },
+    {
+      "term": "plan B",
+      "meaning": "A backup plan.",
+      "example": "knowing I have a plan B",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why did Davis want a second opinion?",
+      "choices": [
+        "He didn't like his doctor",
+        "Surgery is a big decision and he wanted to know his options",
+        "His insurance required it",
+        "He wanted a cheaper option"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How many people improve with therapy alone?",
+      "choices": [
+        "About two in ten",
+        "About six in ten",
+        "Almost everyone",
+        "Nobody"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "How long until most people walk normally after surgery?",
+      "choices": [
+        "One week",
+        "About six weeks",
+        "One year",
+        "Two days"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What must Davis avoid during therapy?",
+      "choices": [
+        "Walking",
+        "Running and jumping",
+        "Swimming",
+        "Stairs"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q5",
+      "question": "You want to check you understood a doctor's plan. What can you say?",
+      "choices": [
+        "To make sure I understood: … Is that right?",
+        "Okay, bye.",
+        "Whatever you think."
+      ],
+      "answer": 0,
+      "lineId": "l12",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Checking understanding",
+      "body": "\"To make sure I understood…\" and then repeating the plan back is one of the most useful phrases at a doctor's office. Doctors in the US expect and welcome it.",
+      "lineId": "l12"
+    },
+    {
+      "title": "Second opinions are normal",
+      "body": "In the US, asking for a second opinion before surgery is common and many insurance plans cover it. Doctors don't take it personally.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Practice asking \"What's the success rate?\" and \"How long would recovery take?\" about any decision.",
+    "Repeat a plan back with \"To make sure I understood…\""
+  ],
+  "retell": {
+    "prompt": "Tell a family member what the specialist said.",
+    "keyPoints": [
+      "a small tear in the cartilage",
+      "therapy works for about six in ten people",
+      "surgery has more risk and a longer recovery",
+      "three months of therapy first, then decide"
+    ]
+  },
+  "investigation": [
+    "Write five questions you'd ask before any medical procedure.",
+    "Find out if your insurance or health system covers second opinions."
+  ],
+  "related": [
+    "salary-negotiation",
+    "presentation-qa"
+  ],
+  "durationMs": 134088
+}

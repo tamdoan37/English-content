@@ -1,0 +1,782 @@
+{
+  "id": "first-day-of-class",
+  "title": "First Day of Class",
+  "level": "beginner",
+  "topicId": "school-study",
+  "summary": "Meeting a classmate and the teacher on the first day of an English class.",
+  "sceneKey": "classroom",
+  "scene": {
+    "description": "A community college classroom a few minutes before class starts."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "student",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "New Student"
+    },
+    {
+      "id": "classmate",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Classmate"
+    },
+    {
+      "id": "teacher",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Teacher"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "student",
+      "text": "Hi, is this seat taken?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 1700,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 438
+        },
+        {
+          "text": "is",
+          "startMs": 650,
+          "endMs": 813
+        },
+        {
+          "text": "this",
+          "startMs": 825,
+          "endMs": 1013
+        },
+        {
+          "text": "seat",
+          "startMs": 1025,
+          "endMs": 1238
+        },
+        {
+          "text": "taken?",
+          "startMs": 1250,
+          "endMs": 1700
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "classmate",
+      "text": "No, go ahead. I'm Guy, by the way.",
+      "startMs": 3213,
+      "endMs": 6713,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 3213,
+          "endMs": 3613
+        },
+        {
+          "text": "go",
+          "startMs": 3800,
+          "endMs": 4013
+        },
+        {
+          "text": "ahead.",
+          "startMs": 4025,
+          "endMs": 4450
+        },
+        {
+          "text": "I'm",
+          "startMs": 5338,
+          "endMs": 5575
+        },
+        {
+          "text": "Guy,",
+          "startMs": 5600,
+          "endMs": 5900
+        },
+        {
+          "text": "by",
+          "startMs": 6075,
+          "endMs": 6225
+        },
+        {
+          "text": "the",
+          "startMs": 6250,
+          "endMs": 6363
+        },
+        {
+          "text": "way.",
+          "startMs": 6375,
+          "endMs": 6713
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "student",
+      "text": "Nice to meet you. I'm Aria. Is this English 101?",
+      "key": true,
+      "startMs": 8250,
+      "endMs": 13400,
+      "words": [
+        {
+          "text": "Nice",
+          "startMs": 8250,
+          "endMs": 8625
+        },
+        {
+          "text": "to",
+          "startMs": 8638,
+          "endMs": 8738
+        },
+        {
+          "text": "meet",
+          "startMs": 8750,
+          "endMs": 8950
+        },
+        {
+          "text": "you.",
+          "startMs": 8963,
+          "endMs": 9263
+        },
+        {
+          "text": "I'm",
+          "startMs": 10138,
+          "endMs": 10363
+        },
+        {
+          "text": "Aria.",
+          "startMs": 10375,
+          "endMs": 10925
+        },
+        {
+          "text": "Is",
+          "startMs": 11800,
+          "endMs": 12000
+        },
+        {
+          "text": "this",
+          "startMs": 12013,
+          "endMs": 12213
+        },
+        {
+          "text": "English",
+          "startMs": 12225,
+          "endMs": 12588
+        },
+        {
+          "text": "101?",
+          "startMs": 12600,
+          "endMs": 13400
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "classmate",
+      "text": "Yep, you're in the right place. It's my first class here too.",
+      "startMs": 14913,
+      "endMs": 19125,
+      "words": [
+        {
+          "text": "Yep,",
+          "startMs": 14913,
+          "endMs": 15213
+        },
+        {
+          "text": "you're",
+          "startMs": 15488,
+          "endMs": 15663
+        },
+        {
+          "text": "in",
+          "startMs": 15688,
+          "endMs": 15763
+        },
+        {
+          "text": "the",
+          "startMs": 15788,
+          "endMs": 15875
+        },
+        {
+          "text": "right",
+          "startMs": 15900,
+          "endMs": 16113
+        },
+        {
+          "text": "place.",
+          "startMs": 16125,
+          "endMs": 16588
+        },
+        {
+          "text": "It's",
+          "startMs": 17450,
+          "endMs": 17663
+        },
+        {
+          "text": "my",
+          "startMs": 17688,
+          "endMs": 17838
+        },
+        {
+          "text": "first",
+          "startMs": 17863,
+          "endMs": 18213
+        },
+        {
+          "text": "class",
+          "startMs": 18238,
+          "endMs": 18538
+        },
+        {
+          "text": "here",
+          "startMs": 18550,
+          "endMs": 18725
+        },
+        {
+          "text": "too.",
+          "startMs": 18750,
+          "endMs": 19125
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "teacher",
+      "text": "Good morning, everyone! I'm Ms. Carter. Welcome to English 101.",
+      "direction": "friendly",
+      "startMs": 20650,
+      "endMs": 26700,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 20650,
+          "endMs": 20863
+        },
+        {
+          "text": "morning,",
+          "startMs": 20875,
+          "endMs": 21338
+        },
+        {
+          "text": "everyone!",
+          "startMs": 21538,
+          "endMs": 22163
+        },
+        {
+          "text": "I'm",
+          "startMs": 23038,
+          "endMs": 23288
+        },
+        {
+          "text": "Ms.",
+          "startMs": 23300,
+          "endMs": 23550
+        },
+        {
+          "text": "Carter.",
+          "startMs": 23563,
+          "endMs": 24175
+        },
+        {
+          "text": "Welcome",
+          "startMs": 25038,
+          "endMs": 25438
+        },
+        {
+          "text": "to",
+          "startMs": 25450,
+          "endMs": 25550
+        },
+        {
+          "text": "English",
+          "startMs": 25563,
+          "endMs": 25938
+        },
+        {
+          "text": "101.",
+          "startMs": 25950,
+          "endMs": 26700
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "teacher",
+      "text": "Please take a copy of the syllabus and pass the rest back.",
+      "startMs": 28225,
+      "endMs": 31325,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 28225,
+          "endMs": 28500
+        },
+        {
+          "text": "take",
+          "startMs": 28513,
+          "endMs": 28700
+        },
+        {
+          "text": "a",
+          "startMs": 28713,
+          "endMs": 28775
+        },
+        {
+          "text": "copy",
+          "startMs": 28788,
+          "endMs": 29163
+        },
+        {
+          "text": "of",
+          "startMs": 29175,
+          "endMs": 29238
+        },
+        {
+          "text": "the",
+          "startMs": 29250,
+          "endMs": 29350
+        },
+        {
+          "text": "syllabus",
+          "startMs": 29363,
+          "endMs": 29950
+        },
+        {
+          "text": "and",
+          "startMs": 29963,
+          "endMs": 30175
+        },
+        {
+          "text": "pass",
+          "startMs": 30188,
+          "endMs": 30488
+        },
+        {
+          "text": "the",
+          "startMs": 30500,
+          "endMs": 30588
+        },
+        {
+          "text": "rest",
+          "startMs": 30600,
+          "endMs": 30888
+        },
+        {
+          "text": "back.",
+          "startMs": 30900,
+          "endMs": 31325
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "student",
+      "text": "Excuse me, Ms. Carter. Do we need to buy the book this week?",
+      "key": true,
+      "startMs": 32838,
+      "endMs": 37125,
+      "words": [
+        {
+          "text": "Excuse",
+          "startMs": 32838,
+          "endMs": 33438
+        },
+        {
+          "text": "me,",
+          "startMs": 33450,
+          "endMs": 33638
+        },
+        {
+          "text": "Ms.",
+          "startMs": 33838,
+          "endMs": 34025
+        },
+        {
+          "text": "Carter.",
+          "startMs": 34038,
+          "endMs": 34525
+        },
+        {
+          "text": "Do",
+          "startMs": 35388,
+          "endMs": 35550
+        },
+        {
+          "text": "we",
+          "startMs": 35563,
+          "endMs": 35663
+        },
+        {
+          "text": "need",
+          "startMs": 35675,
+          "endMs": 35875
+        },
+        {
+          "text": "to",
+          "startMs": 35888,
+          "endMs": 35975
+        },
+        {
+          "text": "buy",
+          "startMs": 35988,
+          "endMs": 36175
+        },
+        {
+          "text": "the",
+          "startMs": 36188,
+          "endMs": 36300
+        },
+        {
+          "text": "book",
+          "startMs": 36313,
+          "endMs": 36513
+        },
+        {
+          "text": "this",
+          "startMs": 36525,
+          "endMs": 36700
+        },
+        {
+          "text": "week?",
+          "startMs": 36713,
+          "endMs": 37125
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "teacher",
+      "text": "Good question. Not yet. You'll need it by next Monday.",
+      "startMs": 38638,
+      "endMs": 43450,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 38638,
+          "endMs": 38838
+        },
+        {
+          "text": "question.",
+          "startMs": 38850,
+          "endMs": 39500
+        },
+        {
+          "text": "Not",
+          "startMs": 40363,
+          "endMs": 40663
+        },
+        {
+          "text": "yet.",
+          "startMs": 40675,
+          "endMs": 41125
+        },
+        {
+          "text": "You'll",
+          "startMs": 41988,
+          "endMs": 42200
+        },
+        {
+          "text": "need",
+          "startMs": 42213,
+          "endMs": 42363
+        },
+        {
+          "text": "it",
+          "startMs": 42375,
+          "endMs": 42463
+        },
+        {
+          "text": "by",
+          "startMs": 42475,
+          "endMs": 42575
+        },
+        {
+          "text": "next",
+          "startMs": 42588,
+          "endMs": 42950
+        },
+        {
+          "text": "Monday.",
+          "startMs": 42963,
+          "endMs": 43450
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "classmate",
+      "text": "Phew. I haven't even found the bookstore yet.",
+      "startMs": 44963,
+      "endMs": 48450,
+      "words": [
+        {
+          "text": "Phew.",
+          "startMs": 44963,
+          "endMs": 45563
+        },
+        {
+          "text": "I",
+          "startMs": 46425,
+          "endMs": 46588
+        },
+        {
+          "text": "haven't",
+          "startMs": 46613,
+          "endMs": 46925
+        },
+        {
+          "text": "even",
+          "startMs": 46950,
+          "endMs": 47200
+        },
+        {
+          "text": "found",
+          "startMs": 47225,
+          "endMs": 47538
+        },
+        {
+          "text": "the",
+          "startMs": 47550,
+          "endMs": 47638
+        },
+        {
+          "text": "bookstore",
+          "startMs": 47663,
+          "endMs": 48113
+        },
+        {
+          "text": "yet.",
+          "startMs": 48138,
+          "endMs": 48450
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "student",
+      "text": "Me neither. Want to look for it together after class?",
+      "key": true,
+      "startMs": 49988,
+      "endMs": 53775,
+      "words": [
+        {
+          "text": "Me",
+          "startMs": 49988,
+          "endMs": 50238
+        },
+        {
+          "text": "neither.",
+          "startMs": 50250,
+          "endMs": 50750
+        },
+        {
+          "text": "Want",
+          "startMs": 51613,
+          "endMs": 51900
+        },
+        {
+          "text": "to",
+          "startMs": 51913,
+          "endMs": 51988
+        },
+        {
+          "text": "look",
+          "startMs": 52000,
+          "endMs": 52238
+        },
+        {
+          "text": "for",
+          "startMs": 52250,
+          "endMs": 52388
+        },
+        {
+          "text": "it",
+          "startMs": 52400,
+          "endMs": 52475
+        },
+        {
+          "text": "together",
+          "startMs": 52488,
+          "endMs": 52950
+        },
+        {
+          "text": "after",
+          "startMs": 52963,
+          "endMs": 53225
+        },
+        {
+          "text": "class?",
+          "startMs": 53238,
+          "endMs": 53775
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "classmate",
+      "text": "Sure, that sounds great.",
+      "key": true,
+      "startMs": 55288,
+      "endMs": 56813,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 55288,
+          "endMs": 55675
+        },
+        {
+          "text": "that",
+          "startMs": 55913,
+          "endMs": 56075
+        },
+        {
+          "text": "sounds",
+          "startMs": 56088,
+          "endMs": 56375
+        },
+        {
+          "text": "great.",
+          "startMs": 56388,
+          "endMs": 56813
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Introduce yourself to a classmate",
+    "Ask the teacher a simple question",
+    "Make a small plan with someone new"
+  ],
+  "preListening": [
+    "How do you feel on the first day of a new class?",
+    "What do you usually ask a teacher on the first day?"
+  ],
+  "opinions": [
+    "The first day of class is exciting.",
+    "It's easy to talk to new classmates.",
+    "Teachers should give lots of information on the first day."
+  ],
+  "vocabulary": [
+    {
+      "term": "Is this seat taken?",
+      "meaning": "A polite way to ask if you can sit somewhere.",
+      "example": "Hi, is this seat taken?"
+    },
+    {
+      "term": "syllabus",
+      "meaning": "A paper that explains a class: topics, dates and rules.",
+      "example": "Please take a copy of the syllabus."
+    },
+    {
+      "term": "pass (something) back",
+      "meaning": "Give something to the people behind you.",
+      "example": "Pass the rest back."
+    },
+    {
+      "term": "bookstore",
+      "meaning": "A store where you buy books; colleges have one on campus.",
+      "example": "I haven't found the bookstore yet."
+    },
+    {
+      "term": "Me neither",
+      "meaning": "I also haven't (agreeing with a negative sentence).",
+      "example": "Me neither."
+    },
+    {
+      "term": "by the way",
+      "meaning": "Used to add something, often your name.",
+      "example": "I'm Guy, by the way.",
+      "kind": "idiom"
+    },
+    {
+      "term": "go ahead",
+      "meaning": "Yes, please do it.",
+      "example": "No, go ahead.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What class are they in?",
+      "choices": [
+        "Math 101",
+        "English 101",
+        "History 101",
+        "Art 101"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "When do they need the book?",
+      "choices": [
+        "Today",
+        "Tomorrow",
+        "By next Monday",
+        "At the end of the term"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What will Aria and Guy do after class?",
+      "choices": [
+        "Eat lunch",
+        "Look for the bookstore together",
+        "Meet the teacher",
+        "Go home"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "Someone asks, \"Is this seat taken?\" It's free. What do you say?",
+      "choices": [
+        "No, go ahead.",
+        "Me neither.",
+        "Good question."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Me neither\" vs. \"Me too\"",
+      "body": "Use \"me too\" to agree with a positive sentence and \"me neither\" to agree with a negative one: \"I haven't found it.\" → \"Me neither.\"",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Introduce yourself to someone new this week and ask one question.",
+    "Practice \"Is this seat taken?\" the next time you sit near someone."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your first day of class.",
+    "keyPoints": [
+      "met a classmate named Guy",
+      "English 101",
+      "need the book by next Monday",
+      "look for the bookstore together"
+    ]
+  },
+  "investigation": [
+    "Find a class schedule or syllabus online. Which words are new?",
+    "Notice how people start conversations in a waiting room or a class."
+  ],
+  "related": [
+    "library-card",
+    "nice-to-meet-you"
+  ],
+  "nextChallenge": "scheduling-a-meeting",
+  "durationMs": 57625
+}

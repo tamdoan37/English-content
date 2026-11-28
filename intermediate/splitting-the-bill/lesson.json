@@ -1,0 +1,1056 @@
+{
+  "id": "splitting-the-bill",
+  "title": "Splitting the Bill",
+  "level": "intermediate",
+  "topicId": "food-dining",
+  "summary": "Three friends work out who pays what, the tip, and paying by app.",
+  "sceneKey": "diner_booth",
+  "scene": {
+    "description": "Three friends at the end of dinner at a busy restaurant."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "jenny",
+      "text": "Okay, the check is here. Do you guys want to just split it three ways?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 4600,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 50,
+          "endMs": 525
+        },
+        {
+          "text": "the",
+          "startMs": 688,
+          "endMs": 788
+        },
+        {
+          "text": "check",
+          "startMs": 800,
+          "endMs": 1050
+        },
+        {
+          "text": "is",
+          "startMs": 1063,
+          "endMs": 1188
+        },
+        {
+          "text": "here.",
+          "startMs": 1200,
+          "endMs": 1625
+        },
+        {
+          "text": "Do",
+          "startMs": 2488,
+          "endMs": 2600
+        },
+        {
+          "text": "you",
+          "startMs": 2613,
+          "endMs": 2725
+        },
+        {
+          "text": "guys",
+          "startMs": 2738,
+          "endMs": 2963
+        },
+        {
+          "text": "want",
+          "startMs": 2975,
+          "endMs": 3113
+        },
+        {
+          "text": "to",
+          "startMs": 3125,
+          "endMs": 3200
+        },
+        {
+          "text": "just",
+          "startMs": 3213,
+          "endMs": 3438
+        },
+        {
+          "text": "split",
+          "startMs": 3450,
+          "endMs": 3713
+        },
+        {
+          "text": "it",
+          "startMs": 3725,
+          "endMs": 3825
+        },
+        {
+          "text": "three",
+          "startMs": 3838,
+          "endMs": 4038
+        },
+        {
+          "text": "ways?",
+          "startMs": 4050,
+          "endMs": 4600
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guy",
+      "text": "I'm fine with that, but Aria only had a salad. That doesn't seem fair to her.",
+      "startMs": 6113,
+      "endMs": 11213,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 6113,
+          "endMs": 6313
+        },
+        {
+          "text": "fine",
+          "startMs": 6338,
+          "endMs": 6588
+        },
+        {
+          "text": "with",
+          "startMs": 6600,
+          "endMs": 6750
+        },
+        {
+          "text": "that,",
+          "startMs": 6775,
+          "endMs": 6963
+        },
+        {
+          "text": "but",
+          "startMs": 7175,
+          "endMs": 7350
+        },
+        {
+          "text": "Aria",
+          "startMs": 7375,
+          "endMs": 7713
+        },
+        {
+          "text": "only",
+          "startMs": 7725,
+          "endMs": 7975
+        },
+        {
+          "text": "had",
+          "startMs": 7988,
+          "endMs": 8138
+        },
+        {
+          "text": "a",
+          "startMs": 8150,
+          "endMs": 8200
+        },
+        {
+          "text": "salad.",
+          "startMs": 8225,
+          "endMs": 8700
+        },
+        {
+          "text": "That",
+          "startMs": 9588,
+          "endMs": 9838
+        },
+        {
+          "text": "doesn't",
+          "startMs": 9863,
+          "endMs": 10188
+        },
+        {
+          "text": "seem",
+          "startMs": 10200,
+          "endMs": 10450
+        },
+        {
+          "text": "fair",
+          "startMs": 10475,
+          "endMs": 10750
+        },
+        {
+          "text": "to",
+          "startMs": 10775,
+          "endMs": 10875
+        },
+        {
+          "text": "her.",
+          "startMs": 10900,
+          "endMs": 11213
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "aria",
+      "text": "Aw, thanks, Guy. Honestly, I don't mind. It's easier.",
+      "startMs": 12750,
+      "endMs": 18425,
+      "words": [
+        {
+          "text": "Aw,",
+          "startMs": 12750,
+          "endMs": 13038
+        },
+        {
+          "text": "thanks,",
+          "startMs": 13175,
+          "endMs": 13600
+        },
+        {
+          "text": "Guy.",
+          "startMs": 13763,
+          "endMs": 14225
+        },
+        {
+          "text": "Honestly,",
+          "startMs": 15100,
+          "endMs": 15775
+        },
+        {
+          "text": "I",
+          "startMs": 15900,
+          "endMs": 16013
+        },
+        {
+          "text": "don't",
+          "startMs": 16025,
+          "endMs": 16250
+        },
+        {
+          "text": "mind.",
+          "startMs": 16263,
+          "endMs": 16763
+        },
+        {
+          "text": "It's",
+          "startMs": 17625,
+          "endMs": 17863
+        },
+        {
+          "text": "easier.",
+          "startMs": 17875,
+          "endMs": 18425
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "jenny",
+      "text": "No, you're right. Let's each pay for what we ordered. I'll read it out.",
+      "key": true,
+      "startMs": 19938,
+      "endMs": 25475,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 19938,
+          "endMs": 20400
+        },
+        {
+          "text": "you're",
+          "startMs": 20538,
+          "endMs": 20713
+        },
+        {
+          "text": "right.",
+          "startMs": 20725,
+          "endMs": 21188
+        },
+        {
+          "text": "Let's",
+          "startMs": 22050,
+          "endMs": 22350
+        },
+        {
+          "text": "each",
+          "startMs": 22363,
+          "endMs": 22550
+        },
+        {
+          "text": "pay",
+          "startMs": 22563,
+          "endMs": 22788
+        },
+        {
+          "text": "for",
+          "startMs": 22800,
+          "endMs": 22963
+        },
+        {
+          "text": "what",
+          "startMs": 22975,
+          "endMs": 23125
+        },
+        {
+          "text": "we",
+          "startMs": 23138,
+          "endMs": 23275
+        },
+        {
+          "text": "ordered.",
+          "startMs": 23288,
+          "endMs": 23738
+        },
+        {
+          "text": "I'll",
+          "startMs": 24600,
+          "endMs": 24788
+        },
+        {
+          "text": "read",
+          "startMs": 24800,
+          "endMs": 24975
+        },
+        {
+          "text": "it",
+          "startMs": 24988,
+          "endMs": 25075
+        },
+        {
+          "text": "out.",
+          "startMs": 25088,
+          "endMs": 25475
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "jenny",
+      "text": "I had the burger and a lemonade, so that's twenty-one. Guy, you had the steak and two beers. That's forty-two.",
+      "startMs": 26988,
+      "endMs": 34788,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 26988,
+          "endMs": 27125
+        },
+        {
+          "text": "had",
+          "startMs": 27138,
+          "endMs": 27313
+        },
+        {
+          "text": "the",
+          "startMs": 27325,
+          "endMs": 27413
+        },
+        {
+          "text": "burger",
+          "startMs": 27425,
+          "endMs": 27825
+        },
+        {
+          "text": "and",
+          "startMs": 27838,
+          "endMs": 27925
+        },
+        {
+          "text": "a",
+          "startMs": 27938,
+          "endMs": 27988
+        },
+        {
+          "text": "lemonade,",
+          "startMs": 28000,
+          "endMs": 28563
+        },
+        {
+          "text": "so",
+          "startMs": 28725,
+          "endMs": 28875
+        },
+        {
+          "text": "that's",
+          "startMs": 28888,
+          "endMs": 29125
+        },
+        {
+          "text": "twenty-one.",
+          "startMs": 29138,
+          "endMs": 29838
+        },
+        {
+          "text": "Guy,",
+          "startMs": 30700,
+          "endMs": 31113
+        },
+        {
+          "text": "you",
+          "startMs": 31288,
+          "endMs": 31388
+        },
+        {
+          "text": "had",
+          "startMs": 31400,
+          "endMs": 31550
+        },
+        {
+          "text": "the",
+          "startMs": 31563,
+          "endMs": 31650
+        },
+        {
+          "text": "steak",
+          "startMs": 31663,
+          "endMs": 31963
+        },
+        {
+          "text": "and",
+          "startMs": 31975,
+          "endMs": 32075
+        },
+        {
+          "text": "two",
+          "startMs": 32088,
+          "endMs": 32263
+        },
+        {
+          "text": "beers.",
+          "startMs": 32275,
+          "endMs": 32838
+        },
+        {
+          "text": "That's",
+          "startMs": 33700,
+          "endMs": 34000
+        },
+        {
+          "text": "forty-two.",
+          "startMs": 34013,
+          "endMs": 34788
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guy",
+      "text": "Ouch. Yeah, that sounds about right.",
+      "direction": "laughing",
+      "startMs": 36300,
+      "endMs": 39588,
+      "words": [
+        {
+          "text": "Ouch.",
+          "startMs": 36300,
+          "endMs": 36988
+        },
+        {
+          "text": "Yeah,",
+          "startMs": 37838,
+          "endMs": 38250
+        },
+        {
+          "text": "that",
+          "startMs": 38513,
+          "endMs": 38700
+        },
+        {
+          "text": "sounds",
+          "startMs": 38713,
+          "endMs": 38950
+        },
+        {
+          "text": "about",
+          "startMs": 38963,
+          "endMs": 39250
+        },
+        {
+          "text": "right.",
+          "startMs": 39263,
+          "endMs": 39588
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "aria",
+      "text": "And my salad and iced tea come to fifteen.",
+      "key": true,
+      "startMs": 41113,
+      "endMs": 43588,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 41113,
+          "endMs": 41300
+        },
+        {
+          "text": "my",
+          "startMs": 41313,
+          "endMs": 41463
+        },
+        {
+          "text": "salad",
+          "startMs": 41475,
+          "endMs": 41925
+        },
+        {
+          "text": "and",
+          "startMs": 41938,
+          "endMs": 42088
+        },
+        {
+          "text": "iced",
+          "startMs": 42100,
+          "endMs": 42413
+        },
+        {
+          "text": "tea",
+          "startMs": 42425,
+          "endMs": 42613
+        },
+        {
+          "text": "come",
+          "startMs": 42625,
+          "endMs": 42825
+        },
+        {
+          "text": "to",
+          "startMs": 42838,
+          "endMs": 42925
+        },
+        {
+          "text": "fifteen.",
+          "startMs": 42938,
+          "endMs": 43588
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "jenny",
+      "text": "Plus tax and tip. Should we do twenty percent?",
+      "startMs": 45100,
+      "endMs": 48600,
+      "words": [
+        {
+          "text": "Plus",
+          "startMs": 45100,
+          "endMs": 45388
+        },
+        {
+          "text": "tax",
+          "startMs": 45400,
+          "endMs": 45750
+        },
+        {
+          "text": "and",
+          "startMs": 45763,
+          "endMs": 45875
+        },
+        {
+          "text": "tip.",
+          "startMs": 45888,
+          "endMs": 46313
+        },
+        {
+          "text": "Should",
+          "startMs": 47175,
+          "endMs": 47375
+        },
+        {
+          "text": "we",
+          "startMs": 47388,
+          "endMs": 47488
+        },
+        {
+          "text": "do",
+          "startMs": 47500,
+          "endMs": 47638
+        },
+        {
+          "text": "twenty",
+          "startMs": 47650,
+          "endMs": 47950
+        },
+        {
+          "text": "percent?",
+          "startMs": 47963,
+          "endMs": 48600
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guy",
+      "text": "Twenty sounds good. The service was great tonight.",
+      "key": true,
+      "startMs": 50113,
+      "endMs": 53775,
+      "words": [
+        {
+          "text": "Twenty",
+          "startMs": 50113,
+          "endMs": 50538
+        },
+        {
+          "text": "sounds",
+          "startMs": 50563,
+          "endMs": 50963
+        },
+        {
+          "text": "good.",
+          "startMs": 50975,
+          "endMs": 51350
+        },
+        {
+          "text": "The",
+          "startMs": 52238,
+          "endMs": 52388
+        },
+        {
+          "text": "service",
+          "startMs": 52413,
+          "endMs": 52838
+        },
+        {
+          "text": "was",
+          "startMs": 52850,
+          "endMs": 53025
+        },
+        {
+          "text": "great",
+          "startMs": 53050,
+          "endMs": 53300
+        },
+        {
+          "text": "tonight.",
+          "startMs": 53325,
+          "endMs": 53775
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "jenny",
+      "text": "Okay, I'll put the whole thing on my card, and you two can just send me your share on the app.",
+      "startMs": 55288,
+      "endMs": 59800,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 55288,
+          "endMs": 55763
+        },
+        {
+          "text": "I'll",
+          "startMs": 55888,
+          "endMs": 56000
+        },
+        {
+          "text": "put",
+          "startMs": 56013,
+          "endMs": 56163
+        },
+        {
+          "text": "the",
+          "startMs": 56175,
+          "endMs": 56250
+        },
+        {
+          "text": "whole",
+          "startMs": 56263,
+          "endMs": 56488
+        },
+        {
+          "text": "thing",
+          "startMs": 56500,
+          "endMs": 56725
+        },
+        {
+          "text": "on",
+          "startMs": 56738,
+          "endMs": 56838
+        },
+        {
+          "text": "my",
+          "startMs": 56850,
+          "endMs": 56988
+        },
+        {
+          "text": "card,",
+          "startMs": 57000,
+          "endMs": 57438
+        },
+        {
+          "text": "and",
+          "startMs": 57675,
+          "endMs": 57800
+        },
+        {
+          "text": "you",
+          "startMs": 57813,
+          "endMs": 57913
+        },
+        {
+          "text": "two",
+          "startMs": 57925,
+          "endMs": 58100
+        },
+        {
+          "text": "can",
+          "startMs": 58113,
+          "endMs": 58263
+        },
+        {
+          "text": "just",
+          "startMs": 58275,
+          "endMs": 58488
+        },
+        {
+          "text": "send",
+          "startMs": 58500,
+          "endMs": 58688
+        },
+        {
+          "text": "me",
+          "startMs": 58700,
+          "endMs": 58788
+        },
+        {
+          "text": "your",
+          "startMs": 58800,
+          "endMs": 58925
+        },
+        {
+          "text": "share",
+          "startMs": 58938,
+          "endMs": 59188
+        },
+        {
+          "text": "on",
+          "startMs": 59200,
+          "endMs": 59300
+        },
+        {
+          "text": "the",
+          "startMs": 59313,
+          "endMs": 59413
+        },
+        {
+          "text": "app.",
+          "startMs": 59425,
+          "endMs": 59800
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "aria",
+      "text": "Perfect. I'll send it right now so I don't forget.",
+      "key": true,
+      "startMs": 61313,
+      "endMs": 64963,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 61313,
+          "endMs": 62013
+        },
+        {
+          "text": "I'll",
+          "startMs": 62863,
+          "endMs": 63050
+        },
+        {
+          "text": "send",
+          "startMs": 63063,
+          "endMs": 63313
+        },
+        {
+          "text": "it",
+          "startMs": 63325,
+          "endMs": 63400
+        },
+        {
+          "text": "right",
+          "startMs": 63413,
+          "endMs": 63613
+        },
+        {
+          "text": "now",
+          "startMs": 63625,
+          "endMs": 63888
+        },
+        {
+          "text": "so",
+          "startMs": 63900,
+          "endMs": 64088
+        },
+        {
+          "text": "I",
+          "startMs": 64100,
+          "endMs": 64163
+        },
+        {
+          "text": "don't",
+          "startMs": 64175,
+          "endMs": 64400
+        },
+        {
+          "text": "forget.",
+          "startMs": 64413,
+          "endMs": 64963
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "guy",
+      "text": "Same. Thanks for doing the math, Jenny. You're a lifesaver. I'll get the tip next time.",
+      "startMs": 66475,
+      "endMs": 74150,
+      "words": [
+        {
+          "text": "Same.",
+          "startMs": 66475,
+          "endMs": 67075
+        },
+        {
+          "text": "Thanks",
+          "startMs": 67925,
+          "endMs": 68275
+        },
+        {
+          "text": "for",
+          "startMs": 68300,
+          "endMs": 68450
+        },
+        {
+          "text": "doing",
+          "startMs": 68475,
+          "endMs": 68725
+        },
+        {
+          "text": "the",
+          "startMs": 68750,
+          "endMs": 68850
+        },
+        {
+          "text": "math,",
+          "startMs": 68863,
+          "endMs": 69213
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 69350,
+          "endMs": 69800
+        },
+        {
+          "text": "You're",
+          "startMs": 70675,
+          "endMs": 70925
+        },
+        {
+          "text": "a",
+          "startMs": 70938,
+          "endMs": 71000
+        },
+        {
+          "text": "lifesaver.",
+          "startMs": 71025,
+          "endMs": 71750
+        },
+        {
+          "text": "I'll",
+          "startMs": 72613,
+          "endMs": 72875
+        },
+        {
+          "text": "get",
+          "startMs": 72900,
+          "endMs": 73063
+        },
+        {
+          "text": "the",
+          "startMs": 73088,
+          "endMs": 73200
+        },
+        {
+          "text": "tip",
+          "startMs": 73225,
+          "endMs": 73475
+        },
+        {
+          "text": "next",
+          "startMs": 73500,
+          "endMs": 73763
+        },
+        {
+          "text": "time.",
+          "startMs": 73788,
+          "endMs": 74150
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Suggest ways to split a bill",
+    "Talk about the tip",
+    "Agree on how to pay"
+  ],
+  "preListening": [
+    "How do you usually pay when you eat out with friends?",
+    "Is tipping common in your country? How much?"
+  ],
+  "opinions": [
+    "Splitting the bill evenly is the simplest way.",
+    "Twenty percent is a fair tip.",
+    "Paying friends back by app is better than cash."
+  ],
+  "vocabulary": [
+    {
+      "term": "check",
+      "meaning": "The bill at a restaurant (American English).",
+      "example": "Okay, the check is here."
+    },
+    {
+      "term": "split (something) three ways",
+      "meaning": "Divide it equally among three people.",
+      "example": "split it three ways"
+    },
+    {
+      "term": "fair",
+      "meaning": "Equal and right for everyone.",
+      "example": "That doesn't seem fair to her."
+    },
+    {
+      "term": "come to (an amount)",
+      "meaning": "Add up to a total.",
+      "example": "My salad and iced tea come to fifteen."
+    },
+    {
+      "term": "tip",
+      "meaning": "Extra money for the server.",
+      "example": "Plus tax and tip."
+    },
+    {
+      "term": "share",
+      "meaning": "Your part of a total.",
+      "example": "send me your share on the app"
+    },
+    {
+      "term": "do the math",
+      "meaning": "Calculate.",
+      "example": "Thanks for doing the math."
+    },
+    {
+      "term": "I don't mind",
+      "meaning": "It's okay with me.",
+      "example": "Honestly, I don't mind.",
+      "kind": "idiom"
+    },
+    {
+      "term": "a lifesaver",
+      "meaning": "Someone who helps you a lot.",
+      "example": "You're a lifesaver.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why don't they split it evenly?",
+      "choices": [
+        "Jenny is paying",
+        "Aria only had a salad",
+        "Guy forgot his wallet",
+        "The bill is wrong"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How much did Guy's food and drinks cost?",
+      "choices": [
+        "Fifteen",
+        "Twenty-one",
+        "Forty-two",
+        "Fifty"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "How will Aria and Guy pay Jenny back?",
+      "choices": [
+        "With cash",
+        "They'll send it on an app",
+        "Next time",
+        "By check"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A friend suggests a plan that's easier for you. What's a relaxed reply?",
+      "choices": [
+        "Honestly, I don't mind.",
+        "Ouch.",
+        "Plus tax and tip."
+      ],
+      "answer": 0,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Tipping in the US",
+      "body": "At sit-down restaurants in the US, a tip of about 15–20% before tax is normal. Servers' pay depends on it.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Practice reading a bill out loud: items, tax and tip.",
+    "Suggest a way to split costs with friends next time you go out."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you paid after dinner.",
+    "keyPoints": [
+      "each paid for what they ordered",
+      "Guy's steak was forty-two",
+      "a twenty percent tip",
+      "send Jenny their share on the app"
+    ]
+  },
+  "investigation": [
+    "Find a tip calculator and work out 20% of fifty dollars.",
+    "Ask a friend how they usually split the bill."
+  ],
+  "related": [
+    "food-allergy",
+    "cooking-together"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 74988
+}

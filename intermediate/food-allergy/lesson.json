@@ -1,0 +1,1130 @@
+{
+  "id": "food-allergy",
+  "title": "Explaining a Food Allergy",
+  "level": "intermediate",
+  "topicId": "food-dining",
+  "summary": "Asking about ingredients and making sure the kitchen knows about a nut allergy.",
+  "sceneKey": "diner_booth",
+  "scene": {
+    "description": "A busy Thai restaurant at lunchtime."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "guest",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Diner"
+    },
+    {
+      "id": "server",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Server"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "server",
+      "text": "Hi there, are you ready to order, or do you need a few more minutes?",
+      "startMs": 50,
+      "endMs": 3563,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 50,
+          "endMs": 325
+        },
+        {
+          "text": "there,",
+          "startMs": 338,
+          "endMs": 650
+        },
+        {
+          "text": "are",
+          "startMs": 825,
+          "endMs": 913
+        },
+        {
+          "text": "you",
+          "startMs": 925,
+          "endMs": 1075
+        },
+        {
+          "text": "ready",
+          "startMs": 1088,
+          "endMs": 1300
+        },
+        {
+          "text": "to",
+          "startMs": 1313,
+          "endMs": 1400
+        },
+        {
+          "text": "order,",
+          "startMs": 1413,
+          "endMs": 1788
+        },
+        {
+          "text": "or",
+          "startMs": 1988,
+          "endMs": 2100
+        },
+        {
+          "text": "do",
+          "startMs": 2113,
+          "endMs": 2200
+        },
+        {
+          "text": "you",
+          "startMs": 2213,
+          "endMs": 2338
+        },
+        {
+          "text": "need",
+          "startMs": 2350,
+          "endMs": 2538
+        },
+        {
+          "text": "a",
+          "startMs": 2550,
+          "endMs": 2588
+        },
+        {
+          "text": "few",
+          "startMs": 2600,
+          "endMs": 2800
+        },
+        {
+          "text": "more",
+          "startMs": 2813,
+          "endMs": 3038
+        },
+        {
+          "text": "minutes?",
+          "startMs": 3050,
+          "endMs": 3563
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guest",
+      "text": "I think I'm ready, but I have a quick question first. I'm allergic to peanuts.",
+      "key": true,
+      "startMs": 5088,
+      "endMs": 10225,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 5088,
+          "endMs": 5250
+        },
+        {
+          "text": "think",
+          "startMs": 5263,
+          "endMs": 5525
+        },
+        {
+          "text": "I'm",
+          "startMs": 5538,
+          "endMs": 5688
+        },
+        {
+          "text": "ready,",
+          "startMs": 5700,
+          "endMs": 6000
+        },
+        {
+          "text": "but",
+          "startMs": 6163,
+          "endMs": 6313
+        },
+        {
+          "text": "I",
+          "startMs": 6325,
+          "endMs": 6388
+        },
+        {
+          "text": "have",
+          "startMs": 6400,
+          "endMs": 6575
+        },
+        {
+          "text": "a",
+          "startMs": 6588,
+          "endMs": 6663
+        },
+        {
+          "text": "quick",
+          "startMs": 6675,
+          "endMs": 6925
+        },
+        {
+          "text": "question",
+          "startMs": 6938,
+          "endMs": 7400
+        },
+        {
+          "text": "first.",
+          "startMs": 7413,
+          "endMs": 7925
+        },
+        {
+          "text": "I'm",
+          "startMs": 8788,
+          "endMs": 8975
+        },
+        {
+          "text": "allergic",
+          "startMs": 8988,
+          "endMs": 9463
+        },
+        {
+          "text": "to",
+          "startMs": 9475,
+          "endMs": 9575
+        },
+        {
+          "text": "peanuts.",
+          "startMs": 9588,
+          "endMs": 10225
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "server",
+      "text": "Thanks for letting me know. How serious is it?",
+      "startMs": 11738,
+      "endMs": 14950,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 11738,
+          "endMs": 12013
+        },
+        {
+          "text": "for",
+          "startMs": 12025,
+          "endMs": 12150
+        },
+        {
+          "text": "letting",
+          "startMs": 12163,
+          "endMs": 12438
+        },
+        {
+          "text": "me",
+          "startMs": 12450,
+          "endMs": 12563
+        },
+        {
+          "text": "know.",
+          "startMs": 12575,
+          "endMs": 12975
+        },
+        {
+          "text": "How",
+          "startMs": 13838,
+          "endMs": 14063
+        },
+        {
+          "text": "serious",
+          "startMs": 14075,
+          "endMs": 14588
+        },
+        {
+          "text": "is",
+          "startMs": 14600,
+          "endMs": 14775
+        },
+        {
+          "text": "it?",
+          "startMs": 14788,
+          "endMs": 14950
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guest",
+      "text": "Pretty serious. Even a little bit can make me sick, so I have to be really careful.",
+      "key": true,
+      "startMs": 16475,
+      "endMs": 21850,
+      "words": [
+        {
+          "text": "Pretty",
+          "startMs": 16475,
+          "endMs": 16775
+        },
+        {
+          "text": "serious.",
+          "startMs": 16788,
+          "endMs": 17500
+        },
+        {
+          "text": "Even",
+          "startMs": 18363,
+          "endMs": 18663
+        },
+        {
+          "text": "a",
+          "startMs": 18675,
+          "endMs": 18738
+        },
+        {
+          "text": "little",
+          "startMs": 18750,
+          "endMs": 18988
+        },
+        {
+          "text": "bit",
+          "startMs": 19000,
+          "endMs": 19225
+        },
+        {
+          "text": "can",
+          "startMs": 19238,
+          "endMs": 19375
+        },
+        {
+          "text": "make",
+          "startMs": 19388,
+          "endMs": 19588
+        },
+        {
+          "text": "me",
+          "startMs": 19600,
+          "endMs": 19725
+        },
+        {
+          "text": "sick,",
+          "startMs": 19738,
+          "endMs": 20088
+        },
+        {
+          "text": "so",
+          "startMs": 20275,
+          "endMs": 20425
+        },
+        {
+          "text": "I",
+          "startMs": 20438,
+          "endMs": 20500
+        },
+        {
+          "text": "have",
+          "startMs": 20513,
+          "endMs": 20738
+        },
+        {
+          "text": "to",
+          "startMs": 20750,
+          "endMs": 20838
+        },
+        {
+          "text": "be",
+          "startMs": 20850,
+          "endMs": 21013
+        },
+        {
+          "text": "really",
+          "startMs": 21025,
+          "endMs": 21275
+        },
+        {
+          "text": "careful.",
+          "startMs": 21288,
+          "endMs": 21850
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "server",
+      "text": "Got it. Our pad thai comes with peanuts on top, but we can leave them off.",
+      "startMs": 23363,
+      "endMs": 28113,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 23363,
+          "endMs": 23638
+        },
+        {
+          "text": "it.",
+          "startMs": 23650,
+          "endMs": 23838
+        },
+        {
+          "text": "Our",
+          "startMs": 24700,
+          "endMs": 24900
+        },
+        {
+          "text": "pad",
+          "startMs": 24913,
+          "endMs": 25200
+        },
+        {
+          "text": "thai",
+          "startMs": 25213,
+          "endMs": 25425
+        },
+        {
+          "text": "comes",
+          "startMs": 25438,
+          "endMs": 25700
+        },
+        {
+          "text": "with",
+          "startMs": 25713,
+          "endMs": 25863
+        },
+        {
+          "text": "peanuts",
+          "startMs": 25875,
+          "endMs": 26225
+        },
+        {
+          "text": "on",
+          "startMs": 26238,
+          "endMs": 26363
+        },
+        {
+          "text": "top,",
+          "startMs": 26375,
+          "endMs": 26700
+        },
+        {
+          "text": "but",
+          "startMs": 26863,
+          "endMs": 27013
+        },
+        {
+          "text": "we",
+          "startMs": 27025,
+          "endMs": 27138
+        },
+        {
+          "text": "can",
+          "startMs": 27150,
+          "endMs": 27288
+        },
+        {
+          "text": "leave",
+          "startMs": 27300,
+          "endMs": 27538
+        },
+        {
+          "text": "them",
+          "startMs": 27550,
+          "endMs": 27700
+        },
+        {
+          "text": "off.",
+          "startMs": 27713,
+          "endMs": 28113
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guest",
+      "text": "Is it cooked in peanut oil, though? Sometimes that's the hidden part.",
+      "key": true,
+      "startMs": 29625,
+      "endMs": 34063,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 29625,
+          "endMs": 29788
+        },
+        {
+          "text": "it",
+          "startMs": 29800,
+          "endMs": 29925
+        },
+        {
+          "text": "cooked",
+          "startMs": 29938,
+          "endMs": 30213
+        },
+        {
+          "text": "in",
+          "startMs": 30225,
+          "endMs": 30313
+        },
+        {
+          "text": "peanut",
+          "startMs": 30325,
+          "endMs": 30663
+        },
+        {
+          "text": "oil,",
+          "startMs": 30675,
+          "endMs": 31050
+        },
+        {
+          "text": "though?",
+          "startMs": 31150,
+          "endMs": 31500
+        },
+        {
+          "text": "Sometimes",
+          "startMs": 32375,
+          "endMs": 33025
+        },
+        {
+          "text": "that's",
+          "startMs": 33038,
+          "endMs": 33250
+        },
+        {
+          "text": "the",
+          "startMs": 33263,
+          "endMs": 33350
+        },
+        {
+          "text": "hidden",
+          "startMs": 33363,
+          "endMs": 33625
+        },
+        {
+          "text": "part.",
+          "startMs": 33638,
+          "endMs": 34063
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "server",
+      "text": "Good question. Let me double-check with the kitchen. I'd rather be sure.",
+      "direction": "pause",
+      "startMs": 36275,
+      "endMs": 41500,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 36275,
+          "endMs": 36550
+        },
+        {
+          "text": "question.",
+          "startMs": 36563,
+          "endMs": 37138
+        },
+        {
+          "text": "Let",
+          "startMs": 38000,
+          "endMs": 38188
+        },
+        {
+          "text": "me",
+          "startMs": 38200,
+          "endMs": 38313
+        },
+        {
+          "text": "double-check",
+          "startMs": 38325,
+          "endMs": 38863
+        },
+        {
+          "text": "with",
+          "startMs": 38875,
+          "endMs": 38988
+        },
+        {
+          "text": "the",
+          "startMs": 39000,
+          "endMs": 39075
+        },
+        {
+          "text": "kitchen.",
+          "startMs": 39088,
+          "endMs": 39575
+        },
+        {
+          "text": "I'd",
+          "startMs": 40438,
+          "endMs": 40663
+        },
+        {
+          "text": "rather",
+          "startMs": 40675,
+          "endMs": 40913
+        },
+        {
+          "text": "be",
+          "startMs": 40925,
+          "endMs": 41038
+        },
+        {
+          "text": "sure.",
+          "startMs": 41050,
+          "endMs": 41500
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "server",
+      "text": "Okay, the chef says the pad thai uses peanut oil, but the green curry doesn't. It's made in a separate pan.",
+      "startMs": 43013,
+      "endMs": 49875,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 43013,
+          "endMs": 43463
+        },
+        {
+          "text": "the",
+          "startMs": 43700,
+          "endMs": 43813
+        },
+        {
+          "text": "chef",
+          "startMs": 43825,
+          "endMs": 44125
+        },
+        {
+          "text": "says",
+          "startMs": 44138,
+          "endMs": 44388
+        },
+        {
+          "text": "the",
+          "startMs": 44400,
+          "endMs": 44500
+        },
+        {
+          "text": "pad",
+          "startMs": 44513,
+          "endMs": 44800
+        },
+        {
+          "text": "thai",
+          "startMs": 44813,
+          "endMs": 45013
+        },
+        {
+          "text": "uses",
+          "startMs": 45025,
+          "endMs": 45400
+        },
+        {
+          "text": "peanut",
+          "startMs": 45413,
+          "endMs": 45750
+        },
+        {
+          "text": "oil,",
+          "startMs": 45763,
+          "endMs": 46075
+        },
+        {
+          "text": "but",
+          "startMs": 46238,
+          "endMs": 46363
+        },
+        {
+          "text": "the",
+          "startMs": 46375,
+          "endMs": 46463
+        },
+        {
+          "text": "green",
+          "startMs": 46475,
+          "endMs": 46775
+        },
+        {
+          "text": "curry",
+          "startMs": 46788,
+          "endMs": 47100
+        },
+        {
+          "text": "doesn't.",
+          "startMs": 47113,
+          "endMs": 47500
+        },
+        {
+          "text": "It's",
+          "startMs": 48363,
+          "endMs": 48575
+        },
+        {
+          "text": "made",
+          "startMs": 48588,
+          "endMs": 48825
+        },
+        {
+          "text": "in",
+          "startMs": 48838,
+          "endMs": 48938
+        },
+        {
+          "text": "a",
+          "startMs": 48950,
+          "endMs": 49000
+        },
+        {
+          "text": "separate",
+          "startMs": 49013,
+          "endMs": 49413
+        },
+        {
+          "text": "pan.",
+          "startMs": 49425,
+          "endMs": 49875
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guest",
+      "text": "Then I'll go with the green curry, please. Medium spicy.",
+      "key": true,
+      "startMs": 51400,
+      "endMs": 55650,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 51400,
+          "endMs": 51650
+        },
+        {
+          "text": "I'll",
+          "startMs": 51663,
+          "endMs": 51800
+        },
+        {
+          "text": "go",
+          "startMs": 51813,
+          "endMs": 51988
+        },
+        {
+          "text": "with",
+          "startMs": 52000,
+          "endMs": 52125
+        },
+        {
+          "text": "the",
+          "startMs": 52138,
+          "endMs": 52225
+        },
+        {
+          "text": "green",
+          "startMs": 52238,
+          "endMs": 52513
+        },
+        {
+          "text": "curry,",
+          "startMs": 52525,
+          "endMs": 52875
+        },
+        {
+          "text": "please.",
+          "startMs": 53063,
+          "endMs": 53600
+        },
+        {
+          "text": "Medium",
+          "startMs": 54463,
+          "endMs": 54988
+        },
+        {
+          "text": "spicy.",
+          "startMs": 55000,
+          "endMs": 55650
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "server",
+      "text": "Perfect. I'll put a note on your order so the kitchen knows it's an allergy, not just a preference.",
+      "startMs": 57175,
+      "endMs": 63038,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 57175,
+          "endMs": 57825
+        },
+        {
+          "text": "I'll",
+          "startMs": 58675,
+          "endMs": 58900
+        },
+        {
+          "text": "put",
+          "startMs": 58913,
+          "endMs": 59050
+        },
+        {
+          "text": "a",
+          "startMs": 59063,
+          "endMs": 59088
+        },
+        {
+          "text": "note",
+          "startMs": 59100,
+          "endMs": 59338
+        },
+        {
+          "text": "on",
+          "startMs": 59350,
+          "endMs": 59475
+        },
+        {
+          "text": "your",
+          "startMs": 59488,
+          "endMs": 59638
+        },
+        {
+          "text": "order",
+          "startMs": 59650,
+          "endMs": 59950
+        },
+        {
+          "text": "so",
+          "startMs": 59963,
+          "endMs": 60113
+        },
+        {
+          "text": "the",
+          "startMs": 60125,
+          "endMs": 60238
+        },
+        {
+          "text": "kitchen",
+          "startMs": 60250,
+          "endMs": 60613
+        },
+        {
+          "text": "knows",
+          "startMs": 60625,
+          "endMs": 60913
+        },
+        {
+          "text": "it's",
+          "startMs": 60925,
+          "endMs": 61075
+        },
+        {
+          "text": "an",
+          "startMs": 61088,
+          "endMs": 61213
+        },
+        {
+          "text": "allergy,",
+          "startMs": 61225,
+          "endMs": 61700
+        },
+        {
+          "text": "not",
+          "startMs": 61913,
+          "endMs": 62138
+        },
+        {
+          "text": "just",
+          "startMs": 62150,
+          "endMs": 62350
+        },
+        {
+          "text": "a",
+          "startMs": 62363,
+          "endMs": 62413
+        },
+        {
+          "text": "preference.",
+          "startMs": 62425,
+          "endMs": 63038
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "guest",
+      "text": "I really appreciate that. A lot of places don't take it seriously.",
+      "startMs": 64550,
+      "endMs": 69350,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 64550,
+          "endMs": 64713
+        },
+        {
+          "text": "really",
+          "startMs": 64725,
+          "endMs": 65075
+        },
+        {
+          "text": "appreciate",
+          "startMs": 65088,
+          "endMs": 65700
+        },
+        {
+          "text": "that.",
+          "startMs": 65713,
+          "endMs": 66125
+        },
+        {
+          "text": "A",
+          "startMs": 67000,
+          "endMs": 67138
+        },
+        {
+          "text": "lot",
+          "startMs": 67150,
+          "endMs": 67388
+        },
+        {
+          "text": "of",
+          "startMs": 67400,
+          "endMs": 67488
+        },
+        {
+          "text": "places",
+          "startMs": 67500,
+          "endMs": 68000
+        },
+        {
+          "text": "don't",
+          "startMs": 68013,
+          "endMs": 68275
+        },
+        {
+          "text": "take",
+          "startMs": 68288,
+          "endMs": 68488
+        },
+        {
+          "text": "it",
+          "startMs": 68500,
+          "endMs": 68613
+        },
+        {
+          "text": "seriously.",
+          "startMs": 68625,
+          "endMs": 69350
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "server",
+      "text": "Of course. Better safe than sorry. I'll bring it right out.",
+      "key": true,
+      "startMs": 70875,
+      "endMs": 75763,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 70875,
+          "endMs": 71063
+        },
+        {
+          "text": "course.",
+          "startMs": 71075,
+          "endMs": 71625
+        },
+        {
+          "text": "Better",
+          "startMs": 72500,
+          "endMs": 72825
+        },
+        {
+          "text": "safe",
+          "startMs": 72838,
+          "endMs": 73125
+        },
+        {
+          "text": "than",
+          "startMs": 73138,
+          "endMs": 73288
+        },
+        {
+          "text": "sorry.",
+          "startMs": 73300,
+          "endMs": 73800
+        },
+        {
+          "text": "I'll",
+          "startMs": 74663,
+          "endMs": 74888
+        },
+        {
+          "text": "bring",
+          "startMs": 74900,
+          "endMs": 75138
+        },
+        {
+          "text": "it",
+          "startMs": 75150,
+          "endMs": 75250
+        },
+        {
+          "text": "right",
+          "startMs": 75263,
+          "endMs": 75463
+        },
+        {
+          "text": "out.",
+          "startMs": 75475,
+          "endMs": 75763
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a food allergy clearly",
+    "Ask about hidden ingredients",
+    "Thank someone for taking care"
+  ],
+  "preListening": [
+    "Do you have any food you can't eat? How do you explain it at a restaurant?",
+    "Why might a restaurant ask whether something is an allergy or a preference?"
+  ],
+  "opinions": [
+    "Restaurants should list every ingredient on the menu.",
+    "It's rude to ask a lot of questions about the food.",
+    "People with allergies should always tell the server."
+  ],
+  "vocabulary": [
+    {
+      "term": "allergic to (something)",
+      "meaning": "Your body reacts badly to it.",
+      "example": "I'm allergic to peanuts."
+    },
+    {
+      "term": "leave (something) off",
+      "meaning": "Don't include it.",
+      "example": "We can leave them off."
+    },
+    {
+      "term": "double-check",
+      "meaning": "Check again to be sure.",
+      "example": "Let me double-check with the kitchen."
+    },
+    {
+      "term": "separate",
+      "meaning": "Different, not shared.",
+      "example": "It's made in a separate pan."
+    },
+    {
+      "term": "preference",
+      "meaning": "Something you like more, not a medical need.",
+      "example": "an allergy, not just a preference"
+    },
+    {
+      "term": "go with (something)",
+      "meaning": "Choose something.",
+      "example": "I'll go with the green curry."
+    },
+    {
+      "term": "take (something) seriously",
+      "meaning": "Treat something as important.",
+      "example": "A lot of places don't take it seriously."
+    },
+    {
+      "term": "I'd rather be sure",
+      "meaning": "I prefer to check than to guess.",
+      "example": "Let me double-check. I'd rather be sure.",
+      "kind": "idiom"
+    },
+    {
+      "term": "better safe than sorry",
+      "meaning": "It's wise to be careful now to avoid problems later.",
+      "example": "Of course. Better safe than sorry.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Aria allergic to?",
+      "choices": [
+        "Shellfish",
+        "Milk",
+        "Peanuts",
+        "Gluten"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why can't she have the pad thai?",
+      "choices": [
+        "It's too spicy",
+        "It's cooked in peanut oil",
+        "It's sold out",
+        "It has shrimp"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What will the server do with her order?",
+      "choices": [
+        "Ask the manager",
+        "Add a note that it's an allergy",
+        "Make it at home",
+        "Give it for free"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "Someone checks something carefully for you. What can you say?",
+      "choices": [
+        "I really appreciate that.",
+        "Better safe than sorry.",
+        "Medium spicy."
+      ],
+      "answer": 0,
+      "lineId": "l11",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Allergy vs. preference",
+      "body": "US servers often ask if it's an allergy because the kitchen then uses clean tools and pans. Saying \"allergy\" clearly gets you that extra care.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Practice explaining one food you can't eat in two sentences.",
+    "Next time you order, ask one question about how a dish is made."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you ordered safely at the Thai restaurant.",
+    "keyPoints": [
+      "allergic to peanuts",
+      "the pad thai uses peanut oil",
+      "ordered the green curry",
+      "a note for the kitchen"
+    ]
+  },
+  "investigation": [
+    "Look at a restaurant menu online. Does it mark allergens? Which symbols does it use?",
+    "Learn how to say the foods you can't eat in English."
+  ],
+  "related": [
+    "splitting-the-bill",
+    "sending-food-back"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 76575
+}

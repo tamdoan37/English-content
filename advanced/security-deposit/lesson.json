@@ -1,0 +1,1972 @@
+{
+  "id": "security-deposit",
+  "title": "Getting Your Deposit Back",
+  "level": "advanced",
+  "topicId": "home-housing",
+  "summary": "Disputing deposit deductions with move-in photos and the lease.",
+  "sceneKey": "apartment_window",
+  "scene": {
+    "description": "A phone call with a property manager after moving out."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "tenant",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Former Tenant"
+    },
+    {
+      "id": "manager",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Property Manager"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "manager",
+      "text": "Riverside Properties, this is Mark. How can I help?",
+      "startMs": 50,
+      "endMs": 4088,
+      "words": [
+        {
+          "text": "Riverside",
+          "startMs": 50,
+          "endMs": 675
+        },
+        {
+          "text": "Properties,",
+          "startMs": 688,
+          "endMs": 1275
+        },
+        {
+          "text": "this",
+          "startMs": 1450,
+          "endMs": 1675
+        },
+        {
+          "text": "is",
+          "startMs": 1688,
+          "endMs": 1825
+        },
+        {
+          "text": "Mark.",
+          "startMs": 1838,
+          "endMs": 2313
+        },
+        {
+          "text": "How",
+          "startMs": 3188,
+          "endMs": 3400
+        },
+        {
+          "text": "can",
+          "startMs": 3413,
+          "endMs": 3575
+        },
+        {
+          "text": "I",
+          "startMs": 3588,
+          "endMs": 3688
+        },
+        {
+          "text": "help?",
+          "startMs": 3700,
+          "endMs": 4088
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "tenant",
+      "text": "Hi, Mark. This is Aria Lopez. I moved out of unit 4C last month, and I just got my deposit statement. I have some questions about the deductions.",
+      "key": true,
+      "startMs": 5600,
+      "endMs": 17475,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 5600,
+          "endMs": 5938
+        },
+        {
+          "text": "Mark.",
+          "startMs": 6238,
+          "endMs": 6700
+        },
+        {
+          "text": "This",
+          "startMs": 7563,
+          "endMs": 7825
+        },
+        {
+          "text": "is",
+          "startMs": 7838,
+          "endMs": 7963
+        },
+        {
+          "text": "Aria",
+          "startMs": 7975,
+          "endMs": 8350
+        },
+        {
+          "text": "Lopez.",
+          "startMs": 8363,
+          "endMs": 9050
+        },
+        {
+          "text": "I",
+          "startMs": 9913,
+          "endMs": 10050
+        },
+        {
+          "text": "moved",
+          "startMs": 10063,
+          "endMs": 10400
+        },
+        {
+          "text": "out",
+          "startMs": 10413,
+          "endMs": 10563
+        },
+        {
+          "text": "of",
+          "startMs": 10575,
+          "endMs": 10638
+        },
+        {
+          "text": "unit",
+          "startMs": 10650,
+          "endMs": 10963
+        },
+        {
+          "text": "4C",
+          "startMs": 10975,
+          "endMs": 11438
+        },
+        {
+          "text": "last",
+          "startMs": 11450,
+          "endMs": 11775
+        },
+        {
+          "text": "month,",
+          "startMs": 11788,
+          "endMs": 12100
+        },
+        {
+          "text": "and",
+          "startMs": 12350,
+          "endMs": 12500
+        },
+        {
+          "text": "I",
+          "startMs": 12513,
+          "endMs": 12588
+        },
+        {
+          "text": "just",
+          "startMs": 12600,
+          "endMs": 12888
+        },
+        {
+          "text": "got",
+          "startMs": 12900,
+          "endMs": 13088
+        },
+        {
+          "text": "my",
+          "startMs": 13100,
+          "endMs": 13213
+        },
+        {
+          "text": "deposit",
+          "startMs": 13225,
+          "endMs": 13725
+        },
+        {
+          "text": "statement.",
+          "startMs": 13738,
+          "endMs": 14350
+        },
+        {
+          "text": "I",
+          "startMs": 15225,
+          "endMs": 15363
+        },
+        {
+          "text": "have",
+          "startMs": 15375,
+          "endMs": 15588
+        },
+        {
+          "text": "some",
+          "startMs": 15600,
+          "endMs": 15775
+        },
+        {
+          "text": "questions",
+          "startMs": 15788,
+          "endMs": 16338
+        },
+        {
+          "text": "about",
+          "startMs": 16350,
+          "endMs": 16588
+        },
+        {
+          "text": "the",
+          "startMs": 16600,
+          "endMs": 16675
+        },
+        {
+          "text": "deductions.",
+          "startMs": 16688,
+          "endMs": 17475
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "manager",
+      "text": "Sure. Let me pull it up. Okay, we kept four hundred and fifty dollars: two hundred for carpet cleaning, a hundred and fifty for wall repairs, and a hundred for a broken blind.",
+      "startMs": 18988,
+      "endMs": 30463,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 18988,
+          "endMs": 19463
+        },
+        {
+          "text": "Let",
+          "startMs": 20313,
+          "endMs": 20488
+        },
+        {
+          "text": "me",
+          "startMs": 20500,
+          "endMs": 20600
+        },
+        {
+          "text": "pull",
+          "startMs": 20613,
+          "endMs": 20850
+        },
+        {
+          "text": "it",
+          "startMs": 20863,
+          "endMs": 20963
+        },
+        {
+          "text": "up.",
+          "startMs": 20975,
+          "endMs": 21213
+        },
+        {
+          "text": "Okay,",
+          "startMs": 22075,
+          "endMs": 22538
+        },
+        {
+          "text": "we",
+          "startMs": 22775,
+          "endMs": 22925
+        },
+        {
+          "text": "kept",
+          "startMs": 22938,
+          "endMs": 23188
+        },
+        {
+          "text": "four",
+          "startMs": 23200,
+          "endMs": 23438
+        },
+        {
+          "text": "hundred",
+          "startMs": 23450,
+          "endMs": 23750
+        },
+        {
+          "text": "and",
+          "startMs": 23763,
+          "endMs": 23813
+        },
+        {
+          "text": "fifty",
+          "startMs": 23825,
+          "endMs": 24150
+        },
+        {
+          "text": "dollars:",
+          "startMs": 24163,
+          "endMs": 24688
+        },
+        {
+          "text": "two",
+          "startMs": 24875,
+          "endMs": 25063
+        },
+        {
+          "text": "hundred",
+          "startMs": 25075,
+          "endMs": 25400
+        },
+        {
+          "text": "for",
+          "startMs": 25413,
+          "endMs": 25550
+        },
+        {
+          "text": "carpet",
+          "startMs": 25563,
+          "endMs": 25900
+        },
+        {
+          "text": "cleaning,",
+          "startMs": 25913,
+          "endMs": 26325
+        },
+        {
+          "text": "a",
+          "startMs": 26525,
+          "endMs": 26563
+        },
+        {
+          "text": "hundred",
+          "startMs": 26575,
+          "endMs": 26950
+        },
+        {
+          "text": "and",
+          "startMs": 26963,
+          "endMs": 27013
+        },
+        {
+          "text": "fifty",
+          "startMs": 27025,
+          "endMs": 27363
+        },
+        {
+          "text": "for",
+          "startMs": 27375,
+          "endMs": 27563
+        },
+        {
+          "text": "wall",
+          "startMs": 27575,
+          "endMs": 27838
+        },
+        {
+          "text": "repairs,",
+          "startMs": 27850,
+          "endMs": 28463
+        },
+        {
+          "text": "and",
+          "startMs": 28650,
+          "endMs": 28825
+        },
+        {
+          "text": "a",
+          "startMs": 28838,
+          "endMs": 28875
+        },
+        {
+          "text": "hundred",
+          "startMs": 28888,
+          "endMs": 29275
+        },
+        {
+          "text": "for",
+          "startMs": 29288,
+          "endMs": 29475
+        },
+        {
+          "text": "a",
+          "startMs": 29488,
+          "endMs": 29538
+        },
+        {
+          "text": "broken",
+          "startMs": 29550,
+          "endMs": 29900
+        },
+        {
+          "text": "blind.",
+          "startMs": 29913,
+          "endMs": 30463
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "tenant",
+      "text": "Thanks. Let me go through them one at a time. For the carpet, my lease says normal wear and tear isn't charged, and I had it professionally cleaned before I left. I have the receipt.",
+      "key": true,
+      "startMs": 31975,
+      "endMs": 44388,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 31975,
+          "endMs": 32588
+        },
+        {
+          "text": "Let",
+          "startMs": 33438,
+          "endMs": 33700
+        },
+        {
+          "text": "me",
+          "startMs": 33713,
+          "endMs": 33813
+        },
+        {
+          "text": "go",
+          "startMs": 33825,
+          "endMs": 33975
+        },
+        {
+          "text": "through",
+          "startMs": 33988,
+          "endMs": 34200
+        },
+        {
+          "text": "them",
+          "startMs": 34213,
+          "endMs": 34375
+        },
+        {
+          "text": "one",
+          "startMs": 34388,
+          "endMs": 34563
+        },
+        {
+          "text": "at",
+          "startMs": 34575,
+          "endMs": 34650
+        },
+        {
+          "text": "a",
+          "startMs": 34663,
+          "endMs": 34713
+        },
+        {
+          "text": "time.",
+          "startMs": 34725,
+          "endMs": 35213
+        },
+        {
+          "text": "For",
+          "startMs": 36075,
+          "endMs": 36288
+        },
+        {
+          "text": "the",
+          "startMs": 36300,
+          "endMs": 36388
+        },
+        {
+          "text": "carpet,",
+          "startMs": 36400,
+          "endMs": 36838
+        },
+        {
+          "text": "my",
+          "startMs": 37050,
+          "endMs": 37213
+        },
+        {
+          "text": "lease",
+          "startMs": 37225,
+          "endMs": 37500
+        },
+        {
+          "text": "says",
+          "startMs": 37513,
+          "endMs": 37750
+        },
+        {
+          "text": "normal",
+          "startMs": 37763,
+          "endMs": 38150
+        },
+        {
+          "text": "wear",
+          "startMs": 38163,
+          "endMs": 38388
+        },
+        {
+          "text": "and",
+          "startMs": 38400,
+          "endMs": 38525
+        },
+        {
+          "text": "tear",
+          "startMs": 38538,
+          "endMs": 38813
+        },
+        {
+          "text": "isn't",
+          "startMs": 38825,
+          "endMs": 39138
+        },
+        {
+          "text": "charged,",
+          "startMs": 39150,
+          "endMs": 39675
+        },
+        {
+          "text": "and",
+          "startMs": 39900,
+          "endMs": 40038
+        },
+        {
+          "text": "I",
+          "startMs": 40050,
+          "endMs": 40113
+        },
+        {
+          "text": "had",
+          "startMs": 40125,
+          "endMs": 40325
+        },
+        {
+          "text": "it",
+          "startMs": 40338,
+          "endMs": 40413
+        },
+        {
+          "text": "professionally",
+          "startMs": 40425,
+          "endMs": 41038
+        },
+        {
+          "text": "cleaned",
+          "startMs": 41050,
+          "endMs": 41438
+        },
+        {
+          "text": "before",
+          "startMs": 41450,
+          "endMs": 41750
+        },
+        {
+          "text": "I",
+          "startMs": 41763,
+          "endMs": 41838
+        },
+        {
+          "text": "left.",
+          "startMs": 41850,
+          "endMs": 42375
+        },
+        {
+          "text": "I",
+          "startMs": 43238,
+          "endMs": 43400
+        },
+        {
+          "text": "have",
+          "startMs": 43413,
+          "endMs": 43688
+        },
+        {
+          "text": "the",
+          "startMs": 43700,
+          "endMs": 43788
+        },
+        {
+          "text": "receipt.",
+          "startMs": 43800,
+          "endMs": 44388
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "manager",
+      "text": "Hmm. The inspection notes say there were stains in the bedroom.",
+      "startMs": 45900,
+      "endMs": 49850,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 45900,
+          "endMs": 46313
+        },
+        {
+          "text": "The",
+          "startMs": 47163,
+          "endMs": 47300
+        },
+        {
+          "text": "inspection",
+          "startMs": 47313,
+          "endMs": 47900
+        },
+        {
+          "text": "notes",
+          "startMs": 47913,
+          "endMs": 48163
+        },
+        {
+          "text": "say",
+          "startMs": 48175,
+          "endMs": 48400
+        },
+        {
+          "text": "there",
+          "startMs": 48413,
+          "endMs": 48550
+        },
+        {
+          "text": "were",
+          "startMs": 48563,
+          "endMs": 48675
+        },
+        {
+          "text": "stains",
+          "startMs": 48688,
+          "endMs": 49125
+        },
+        {
+          "text": "in",
+          "startMs": 49138,
+          "endMs": 49213
+        },
+        {
+          "text": "the",
+          "startMs": 49225,
+          "endMs": 49300
+        },
+        {
+          "text": "bedroom.",
+          "startMs": 49313,
+          "endMs": 49850
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "tenant",
+      "text": "Those stains were there when I moved in. I took photos on move-in day, and they're dated. I can email them to you right now.",
+      "key": true,
+      "startMs": 51375,
+      "endMs": 59513,
+      "words": [
+        {
+          "text": "Those",
+          "startMs": 51375,
+          "endMs": 51688
+        },
+        {
+          "text": "stains",
+          "startMs": 51700,
+          "endMs": 52075
+        },
+        {
+          "text": "were",
+          "startMs": 52088,
+          "endMs": 52213
+        },
+        {
+          "text": "there",
+          "startMs": 52225,
+          "endMs": 52450
+        },
+        {
+          "text": "when",
+          "startMs": 52463,
+          "endMs": 52588
+        },
+        {
+          "text": "I",
+          "startMs": 52600,
+          "endMs": 52675
+        },
+        {
+          "text": "moved",
+          "startMs": 52688,
+          "endMs": 53025
+        },
+        {
+          "text": "in.",
+          "startMs": 53038,
+          "endMs": 53338
+        },
+        {
+          "text": "I",
+          "startMs": 54213,
+          "endMs": 54338
+        },
+        {
+          "text": "took",
+          "startMs": 54350,
+          "endMs": 54625
+        },
+        {
+          "text": "photos",
+          "startMs": 54638,
+          "endMs": 55038
+        },
+        {
+          "text": "on",
+          "startMs": 55050,
+          "endMs": 55200
+        },
+        {
+          "text": "move-in",
+          "startMs": 55213,
+          "endMs": 55538
+        },
+        {
+          "text": "day,",
+          "startMs": 55550,
+          "endMs": 55850
+        },
+        {
+          "text": "and",
+          "startMs": 56025,
+          "endMs": 56163
+        },
+        {
+          "text": "they're",
+          "startMs": 56175,
+          "endMs": 56325
+        },
+        {
+          "text": "dated.",
+          "startMs": 56338,
+          "endMs": 56825
+        },
+        {
+          "text": "I",
+          "startMs": 57688,
+          "endMs": 57850
+        },
+        {
+          "text": "can",
+          "startMs": 57863,
+          "endMs": 58025
+        },
+        {
+          "text": "email",
+          "startMs": 58038,
+          "endMs": 58450
+        },
+        {
+          "text": "them",
+          "startMs": 58463,
+          "endMs": 58625
+        },
+        {
+          "text": "to",
+          "startMs": 58638,
+          "endMs": 58738
+        },
+        {
+          "text": "you",
+          "startMs": 58750,
+          "endMs": 58900
+        },
+        {
+          "text": "right",
+          "startMs": 58913,
+          "endMs": 59138
+        },
+        {
+          "text": "now.",
+          "startMs": 59150,
+          "endMs": 59513
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "manager",
+      "text": "Okay, if the photos show that, it would change things. What about the walls?",
+      "startMs": 61025,
+      "endMs": 66263,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 61025,
+          "endMs": 61500
+        },
+        {
+          "text": "if",
+          "startMs": 61700,
+          "endMs": 61850
+        },
+        {
+          "text": "the",
+          "startMs": 61863,
+          "endMs": 61950
+        },
+        {
+          "text": "photos",
+          "startMs": 61963,
+          "endMs": 62400
+        },
+        {
+          "text": "show",
+          "startMs": 62413,
+          "endMs": 62650
+        },
+        {
+          "text": "that,",
+          "startMs": 62663,
+          "endMs": 62938
+        },
+        {
+          "text": "it",
+          "startMs": 63125,
+          "endMs": 63213
+        },
+        {
+          "text": "would",
+          "startMs": 63225,
+          "endMs": 63375
+        },
+        {
+          "text": "change",
+          "startMs": 63388,
+          "endMs": 63775
+        },
+        {
+          "text": "things.",
+          "startMs": 63788,
+          "endMs": 64300
+        },
+        {
+          "text": "What",
+          "startMs": 65163,
+          "endMs": 65325
+        },
+        {
+          "text": "about",
+          "startMs": 65338,
+          "endMs": 65563
+        },
+        {
+          "text": "the",
+          "startMs": 65575,
+          "endMs": 65638
+        },
+        {
+          "text": "walls?",
+          "startMs": 65650,
+          "endMs": 66263
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "tenant",
+      "text": "I understand that one. I had some nail holes from pictures. But a hundred and fifty seems high for filling a few small holes. Could you send me an itemized invoice for that work?",
+      "startMs": 67788,
+      "endMs": 79850,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 67788,
+          "endMs": 67988
+        },
+        {
+          "text": "understand",
+          "startMs": 68000,
+          "endMs": 68600
+        },
+        {
+          "text": "that",
+          "startMs": 68613,
+          "endMs": 68788
+        },
+        {
+          "text": "one.",
+          "startMs": 68800,
+          "endMs": 69138
+        },
+        {
+          "text": "I",
+          "startMs": 70000,
+          "endMs": 70150
+        },
+        {
+          "text": "had",
+          "startMs": 70163,
+          "endMs": 70400
+        },
+        {
+          "text": "some",
+          "startMs": 70413,
+          "endMs": 70588
+        },
+        {
+          "text": "nail",
+          "startMs": 70600,
+          "endMs": 70875
+        },
+        {
+          "text": "holes",
+          "startMs": 70888,
+          "endMs": 71213
+        },
+        {
+          "text": "from",
+          "startMs": 71225,
+          "endMs": 71375
+        },
+        {
+          "text": "pictures.",
+          "startMs": 71388,
+          "endMs": 72038
+        },
+        {
+          "text": "But",
+          "startMs": 72913,
+          "endMs": 73075
+        },
+        {
+          "text": "a",
+          "startMs": 73088,
+          "endMs": 73125
+        },
+        {
+          "text": "hundred",
+          "startMs": 73138,
+          "endMs": 73463
+        },
+        {
+          "text": "and",
+          "startMs": 73475,
+          "endMs": 73563
+        },
+        {
+          "text": "fifty",
+          "startMs": 73575,
+          "endMs": 73950
+        },
+        {
+          "text": "seems",
+          "startMs": 73963,
+          "endMs": 74288
+        },
+        {
+          "text": "high",
+          "startMs": 74300,
+          "endMs": 74563
+        },
+        {
+          "text": "for",
+          "startMs": 74575,
+          "endMs": 74750
+        },
+        {
+          "text": "filling",
+          "startMs": 74763,
+          "endMs": 75075
+        },
+        {
+          "text": "a",
+          "startMs": 75088,
+          "endMs": 75150
+        },
+        {
+          "text": "few",
+          "startMs": 75163,
+          "endMs": 75388
+        },
+        {
+          "text": "small",
+          "startMs": 75400,
+          "endMs": 75738
+        },
+        {
+          "text": "holes.",
+          "startMs": 75750,
+          "endMs": 76263
+        },
+        {
+          "text": "Could",
+          "startMs": 77125,
+          "endMs": 77350
+        },
+        {
+          "text": "you",
+          "startMs": 77363,
+          "endMs": 77488
+        },
+        {
+          "text": "send",
+          "startMs": 77500,
+          "endMs": 77788
+        },
+        {
+          "text": "me",
+          "startMs": 77800,
+          "endMs": 77925
+        },
+        {
+          "text": "an",
+          "startMs": 77938,
+          "endMs": 78075
+        },
+        {
+          "text": "itemized",
+          "startMs": 78088,
+          "endMs": 78625
+        },
+        {
+          "text": "invoice",
+          "startMs": 78638,
+          "endMs": 79088
+        },
+        {
+          "text": "for",
+          "startMs": 79100,
+          "endMs": 79213
+        },
+        {
+          "text": "that",
+          "startMs": 79225,
+          "endMs": 79425
+        },
+        {
+          "text": "work?",
+          "startMs": 79438,
+          "endMs": 79850
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "manager",
+      "text": "That's a fair request. I'll ask our maintenance team for the details.",
+      "startMs": 81363,
+      "endMs": 85863,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 81363,
+          "endMs": 81663
+        },
+        {
+          "text": "a",
+          "startMs": 81675,
+          "endMs": 81738
+        },
+        {
+          "text": "fair",
+          "startMs": 81750,
+          "endMs": 82025
+        },
+        {
+          "text": "request.",
+          "startMs": 82038,
+          "endMs": 82613
+        },
+        {
+          "text": "I'll",
+          "startMs": 83488,
+          "endMs": 83738
+        },
+        {
+          "text": "ask",
+          "startMs": 83750,
+          "endMs": 84000
+        },
+        {
+          "text": "our",
+          "startMs": 84013,
+          "endMs": 84113
+        },
+        {
+          "text": "maintenance",
+          "startMs": 84125,
+          "endMs": 84550
+        },
+        {
+          "text": "team",
+          "startMs": 84563,
+          "endMs": 84813
+        },
+        {
+          "text": "for",
+          "startMs": 84825,
+          "endMs": 84938
+        },
+        {
+          "text": "the",
+          "startMs": 84950,
+          "endMs": 85063
+        },
+        {
+          "text": "details.",
+          "startMs": 85075,
+          "endMs": 85863
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "tenant",
+      "text": "And the blind was already broken. It's in the move-in photos too, and I reported it in my first week. I still have the email.",
+      "startMs": 87388,
+      "endMs": 95938,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 87388,
+          "endMs": 87563
+        },
+        {
+          "text": "the",
+          "startMs": 87575,
+          "endMs": 87663
+        },
+        {
+          "text": "blind",
+          "startMs": 87675,
+          "endMs": 88038
+        },
+        {
+          "text": "was",
+          "startMs": 88050,
+          "endMs": 88188
+        },
+        {
+          "text": "already",
+          "startMs": 88200,
+          "endMs": 88600
+        },
+        {
+          "text": "broken.",
+          "startMs": 88613,
+          "endMs": 89163
+        },
+        {
+          "text": "It's",
+          "startMs": 90038,
+          "endMs": 90238
+        },
+        {
+          "text": "in",
+          "startMs": 90250,
+          "endMs": 90350
+        },
+        {
+          "text": "the",
+          "startMs": 90363,
+          "endMs": 90425
+        },
+        {
+          "text": "move-in",
+          "startMs": 90438,
+          "endMs": 90800
+        },
+        {
+          "text": "photos",
+          "startMs": 90813,
+          "endMs": 91213
+        },
+        {
+          "text": "too,",
+          "startMs": 91225,
+          "endMs": 91563
+        },
+        {
+          "text": "and",
+          "startMs": 91813,
+          "endMs": 91963
+        },
+        {
+          "text": "I",
+          "startMs": 91975,
+          "endMs": 92038
+        },
+        {
+          "text": "reported",
+          "startMs": 92050,
+          "endMs": 92513
+        },
+        {
+          "text": "it",
+          "startMs": 92525,
+          "endMs": 92650
+        },
+        {
+          "text": "in",
+          "startMs": 92663,
+          "endMs": 92750
+        },
+        {
+          "text": "my",
+          "startMs": 92763,
+          "endMs": 92913
+        },
+        {
+          "text": "first",
+          "startMs": 92925,
+          "endMs": 93250
+        },
+        {
+          "text": "week.",
+          "startMs": 93263,
+          "endMs": 93675
+        },
+        {
+          "text": "I",
+          "startMs": 94538,
+          "endMs": 94688
+        },
+        {
+          "text": "still",
+          "startMs": 94700,
+          "endMs": 95038
+        },
+        {
+          "text": "have",
+          "startMs": 95050,
+          "endMs": 95275
+        },
+        {
+          "text": "the",
+          "startMs": 95288,
+          "endMs": 95375
+        },
+        {
+          "text": "email.",
+          "startMs": 95388,
+          "endMs": 95938
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "manager",
+      "text": "I'll be honest, our records from that time aren't great. We changed management companies last year.",
+      "startMs": 97450,
+      "endMs": 103163,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 97450,
+          "endMs": 97663
+        },
+        {
+          "text": "be",
+          "startMs": 97675,
+          "endMs": 97838
+        },
+        {
+          "text": "honest,",
+          "startMs": 97850,
+          "endMs": 98225
+        },
+        {
+          "text": "our",
+          "startMs": 98400,
+          "endMs": 98525
+        },
+        {
+          "text": "records",
+          "startMs": 98538,
+          "endMs": 98850
+        },
+        {
+          "text": "from",
+          "startMs": 98863,
+          "endMs": 99025
+        },
+        {
+          "text": "that",
+          "startMs": 99038,
+          "endMs": 99238
+        },
+        {
+          "text": "time",
+          "startMs": 99250,
+          "endMs": 99563
+        },
+        {
+          "text": "aren't",
+          "startMs": 99575,
+          "endMs": 99738
+        },
+        {
+          "text": "great.",
+          "startMs": 99750,
+          "endMs": 100125
+        },
+        {
+          "text": "We",
+          "startMs": 100988,
+          "endMs": 101163
+        },
+        {
+          "text": "changed",
+          "startMs": 101175,
+          "endMs": 101650
+        },
+        {
+          "text": "management",
+          "startMs": 101663,
+          "endMs": 102075
+        },
+        {
+          "text": "companies",
+          "startMs": 102088,
+          "endMs": 102538
+        },
+        {
+          "text": "last",
+          "startMs": 102550,
+          "endMs": 102850
+        },
+        {
+          "text": "year.",
+          "startMs": 102863,
+          "endMs": 103163
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "tenant",
+      "text": "I appreciate you being honest. Here's what I'd suggest: if the photos and email check out, I'd ask you to refund the carpet and the blind charges, and adjust the wall charge to match the invoice.",
+      "key": true,
+      "startMs": 104675,
+      "endMs": 116450,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 104675,
+          "endMs": 104850
+        },
+        {
+          "text": "appreciate",
+          "startMs": 104863,
+          "endMs": 105450
+        },
+        {
+          "text": "you",
+          "startMs": 105463,
+          "endMs": 105575
+        },
+        {
+          "text": "being",
+          "startMs": 105588,
+          "endMs": 105875
+        },
+        {
+          "text": "honest.",
+          "startMs": 105888,
+          "endMs": 106438
+        },
+        {
+          "text": "Here's",
+          "startMs": 107300,
+          "endMs": 107613
+        },
+        {
+          "text": "what",
+          "startMs": 107625,
+          "endMs": 107738
+        },
+        {
+          "text": "I'd",
+          "startMs": 107750,
+          "endMs": 107938
+        },
+        {
+          "text": "suggest:",
+          "startMs": 107950,
+          "endMs": 108563
+        },
+        {
+          "text": "if",
+          "startMs": 108850,
+          "endMs": 108950
+        },
+        {
+          "text": "the",
+          "startMs": 108963,
+          "endMs": 109075
+        },
+        {
+          "text": "photos",
+          "startMs": 109088,
+          "endMs": 109500
+        },
+        {
+          "text": "and",
+          "startMs": 109513,
+          "endMs": 109638
+        },
+        {
+          "text": "email",
+          "startMs": 109650,
+          "endMs": 110050
+        },
+        {
+          "text": "check",
+          "startMs": 110063,
+          "endMs": 110313
+        },
+        {
+          "text": "out,",
+          "startMs": 110325,
+          "endMs": 110575
+        },
+        {
+          "text": "I'd",
+          "startMs": 110850,
+          "endMs": 110988
+        },
+        {
+          "text": "ask",
+          "startMs": 111000,
+          "endMs": 111338
+        },
+        {
+          "text": "you",
+          "startMs": 111350,
+          "endMs": 111450
+        },
+        {
+          "text": "to",
+          "startMs": 111463,
+          "endMs": 111563
+        },
+        {
+          "text": "refund",
+          "startMs": 111575,
+          "endMs": 111988
+        },
+        {
+          "text": "the",
+          "startMs": 112000,
+          "endMs": 112075
+        },
+        {
+          "text": "carpet",
+          "startMs": 112088,
+          "endMs": 112525
+        },
+        {
+          "text": "and",
+          "startMs": 112538,
+          "endMs": 112650
+        },
+        {
+          "text": "the",
+          "startMs": 112663,
+          "endMs": 112738
+        },
+        {
+          "text": "blind",
+          "startMs": 112750,
+          "endMs": 113075
+        },
+        {
+          "text": "charges,",
+          "startMs": 113088,
+          "endMs": 113675
+        },
+        {
+          "text": "and",
+          "startMs": 113900,
+          "endMs": 114063
+        },
+        {
+          "text": "adjust",
+          "startMs": 114075,
+          "endMs": 114438
+        },
+        {
+          "text": "the",
+          "startMs": 114450,
+          "endMs": 114538
+        },
+        {
+          "text": "wall",
+          "startMs": 114550,
+          "endMs": 114788
+        },
+        {
+          "text": "charge",
+          "startMs": 114800,
+          "endMs": 115213
+        },
+        {
+          "text": "to",
+          "startMs": 115225,
+          "endMs": 115313
+        },
+        {
+          "text": "match",
+          "startMs": 115325,
+          "endMs": 115650
+        },
+        {
+          "text": "the",
+          "startMs": 115663,
+          "endMs": 115763
+        },
+        {
+          "text": "invoice.",
+          "startMs": 115775,
+          "endMs": 116450
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "manager",
+      "text": "That sounds reasonable. Send me everything today, and I'll review it by Friday.",
+      "startMs": 117963,
+      "endMs": 123200,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 117963,
+          "endMs": 118263
+        },
+        {
+          "text": "sounds",
+          "startMs": 118275,
+          "endMs": 118613
+        },
+        {
+          "text": "reasonable.",
+          "startMs": 118625,
+          "endMs": 119275
+        },
+        {
+          "text": "Send",
+          "startMs": 120138,
+          "endMs": 120488
+        },
+        {
+          "text": "me",
+          "startMs": 120500,
+          "endMs": 120650
+        },
+        {
+          "text": "everything",
+          "startMs": 120663,
+          "endMs": 121088
+        },
+        {
+          "text": "today,",
+          "startMs": 121100,
+          "endMs": 121500
+        },
+        {
+          "text": "and",
+          "startMs": 121725,
+          "endMs": 121863
+        },
+        {
+          "text": "I'll",
+          "startMs": 121875,
+          "endMs": 122013
+        },
+        {
+          "text": "review",
+          "startMs": 122025,
+          "endMs": 122350
+        },
+        {
+          "text": "it",
+          "startMs": 122363,
+          "endMs": 122475
+        },
+        {
+          "text": "by",
+          "startMs": 122488,
+          "endMs": 122638
+        },
+        {
+          "text": "Friday.",
+          "startMs": 122650,
+          "endMs": 123200
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "tenant",
+      "text": "Great. I'll send it within the hour. And just so we're on the same page, state law gives you thirty days to respond in writing, right?",
+      "key": true,
+      "startMs": 124713,
+      "endMs": 133788,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 124713,
+          "endMs": 125300
+        },
+        {
+          "text": "I'll",
+          "startMs": 126150,
+          "endMs": 126350
+        },
+        {
+          "text": "send",
+          "startMs": 126363,
+          "endMs": 126625
+        },
+        {
+          "text": "it",
+          "startMs": 126638,
+          "endMs": 126700
+        },
+        {
+          "text": "within",
+          "startMs": 126713,
+          "endMs": 126975
+        },
+        {
+          "text": "the",
+          "startMs": 126988,
+          "endMs": 127088
+        },
+        {
+          "text": "hour.",
+          "startMs": 127100,
+          "endMs": 127538
+        },
+        {
+          "text": "And",
+          "startMs": 128413,
+          "endMs": 128625
+        },
+        {
+          "text": "just",
+          "startMs": 128638,
+          "endMs": 128913
+        },
+        {
+          "text": "so",
+          "startMs": 128925,
+          "endMs": 129100
+        },
+        {
+          "text": "we're",
+          "startMs": 129113,
+          "endMs": 129238
+        },
+        {
+          "text": "on",
+          "startMs": 129250,
+          "endMs": 129375
+        },
+        {
+          "text": "the",
+          "startMs": 129388,
+          "endMs": 129463
+        },
+        {
+          "text": "same",
+          "startMs": 129475,
+          "endMs": 129775
+        },
+        {
+          "text": "page,",
+          "startMs": 129788,
+          "endMs": 130250
+        },
+        {
+          "text": "state",
+          "startMs": 130550,
+          "endMs": 130838
+        },
+        {
+          "text": "law",
+          "startMs": 130850,
+          "endMs": 131063
+        },
+        {
+          "text": "gives",
+          "startMs": 131075,
+          "endMs": 131350
+        },
+        {
+          "text": "you",
+          "startMs": 131363,
+          "endMs": 131463
+        },
+        {
+          "text": "thirty",
+          "startMs": 131475,
+          "endMs": 131788
+        },
+        {
+          "text": "days",
+          "startMs": 131800,
+          "endMs": 132088
+        },
+        {
+          "text": "to",
+          "startMs": 132100,
+          "endMs": 132200
+        },
+        {
+          "text": "respond",
+          "startMs": 132213,
+          "endMs": 132675
+        },
+        {
+          "text": "in",
+          "startMs": 132688,
+          "endMs": 132775
+        },
+        {
+          "text": "writing,",
+          "startMs": 132788,
+          "endMs": 133113
+        },
+        {
+          "text": "right?",
+          "startMs": 133363,
+          "endMs": 133788
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "manager",
+      "text": "That's right. You'll have a written answer well before then.",
+      "startMs": 135313,
+      "endMs": 139050,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 135313,
+          "endMs": 135688
+        },
+        {
+          "text": "right.",
+          "startMs": 135700,
+          "endMs": 136063
+        },
+        {
+          "text": "You'll",
+          "startMs": 136925,
+          "endMs": 137175
+        },
+        {
+          "text": "have",
+          "startMs": 137188,
+          "endMs": 137338
+        },
+        {
+          "text": "a",
+          "startMs": 137350,
+          "endMs": 137413
+        },
+        {
+          "text": "written",
+          "startMs": 137425,
+          "endMs": 137700
+        },
+        {
+          "text": "answer",
+          "startMs": 137713,
+          "endMs": 138050
+        },
+        {
+          "text": "well",
+          "startMs": 138063,
+          "endMs": 138313
+        },
+        {
+          "text": "before",
+          "startMs": 138325,
+          "endMs": 138713
+        },
+        {
+          "text": "then.",
+          "startMs": 138725,
+          "endMs": 139050
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Go through a list of charges calmly, one at a time",
+    "Use dated evidence",
+    "Propose a specific outcome"
+  ],
+  "preListening": [
+    "Have you ever lost part of a deposit? Was it fair?",
+    "What should you do on move-in day to protect your deposit?"
+  ],
+  "opinions": [
+    "Landlords keep deposits unfairly too often.",
+    "Everyone should take photos on move-in day.",
+    "Mentioning the law can make a conversation more tense."
+  ],
+  "vocabulary": [
+    {
+      "term": "deposit statement",
+      "meaning": "A list showing what was kept from your deposit and why.",
+      "example": "I just got my deposit statement."
+    },
+    {
+      "term": "deduction",
+      "meaning": "Money taken away from a total.",
+      "example": "questions about the deductions"
+    },
+    {
+      "term": "normal wear and tear",
+      "meaning": "Damage that happens from normal living.",
+      "example": "normal wear and tear isn't charged"
+    },
+    {
+      "term": "inspection",
+      "meaning": "A careful check.",
+      "example": "The inspection notes say…"
+    },
+    {
+      "term": "stain",
+      "meaning": "A mark that's hard to remove.",
+      "example": "stains in the bedroom"
+    },
+    {
+      "term": "itemized invoice",
+      "meaning": "A bill that lists each cost separately.",
+      "example": "an itemized invoice for that work"
+    },
+    {
+      "term": "check out",
+      "meaning": "Be shown to be true.",
+      "example": "if the photos and email check out"
+    },
+    {
+      "term": "adjust",
+      "meaning": "Change a little.",
+      "example": "adjust the wall charge"
+    },
+    {
+      "term": "in writing",
+      "meaning": "On paper or by email, not just spoken.",
+      "example": "respond in writing"
+    },
+    {
+      "term": "one at a time",
+      "meaning": "Separately, in order.",
+      "example": "Let me go through them one at a time.",
+      "kind": "idiom"
+    },
+    {
+      "term": "on the same page",
+      "meaning": "Agreeing about the facts.",
+      "example": "just so we're on the same page",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much of the deposit did they keep?",
+      "choices": [
+        "A hundred dollars",
+        "Two hundred dollars",
+        "Four hundred and fifty dollars",
+        "All of it"
+      ],
+      "answer": 2,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What proves the stains were already there?",
+      "choices": [
+        "A neighbor",
+        "Dated move-in photos",
+        "The lease",
+        "The manager's notes"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What does Aria accept partly?",
+      "choices": [
+        "The carpet charge",
+        "The wall charge, for nail holes",
+        "The blind charge",
+        "None of them"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "Why are the manager's old records poor?",
+      "choices": [
+        "A fire",
+        "They changed management companies",
+        "Aria never paid",
+        "Nobody inspected it"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q5",
+      "question": "You want to confirm an important fact politely. What can you say?",
+      "choices": [
+        "Just so we're on the same page, …, right?",
+        "You'd better follow the law.",
+        "I'm going to sue you."
+      ],
+      "answer": 0,
+      "lineId": "l14",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "One at a time",
+      "body": "Going through charges one by one keeps the conversation calm and makes it easy to agree on some and question others.",
+      "lineId": "l4"
+    },
+    {
+      "title": "Mentioning rules softly",
+      "body": "\"Just so we're on the same page, … right?\" mentions a rule or law as a shared fact, not a threat. It keeps things friendly.",
+      "lineId": "l14"
+    }
+  ],
+  "postListening": [
+    "Question a charge politely: what the rule says, your evidence, and what you'd suggest.",
+    "Practice \"Just so we're on the same page…\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how the deposit call went.",
+    "keyPoints": [
+      "four hundred and fifty kept for three charges",
+      "move-in photos showed old stains and a broken blind",
+      "asked for an itemized invoice for the walls",
+      "a written answer by Friday"
+    ]
+  },
+  "investigation": [
+    "Look up how many days a landlord has to return a deposit where you live.",
+    "Make a move-in checklist in English: rooms and things to photograph."
+  ],
+  "related": [
+    "roommate-conflict",
+    "parking-ticket-appeal"
+  ],
+  "durationMs": 139875
+}
