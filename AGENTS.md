@@ -1,4 +1,8 @@
-# CLAUDE.md — English-content (static backend)
+# AGENTS.md — English-content (static backend)
+
+Instructions for any coding agent or contributor. Also read the app repo's `AGENTS.md`
+(`tamdoan37/EnglishSpeakingApp`), especially §0 (ground rules) and §12 (branches and previews).
+Verify facts in the files before stating them; never invent video or channel IDs.
 
 Public content store for the GenAm Listen & Speak app (`tamdoan37/EnglishSpeakingApp`). No server,
 no database: just static files served by Cloudflare Pages (`https://english-content.pages.dev/`,
@@ -38,5 +42,13 @@ layout itself. Don't move folders by hand: apps read each lesson's `path` from t
    GitHub soft limit ~1 GB per repo, so add `English-content-vol2` and reference full URLs then.
 6. **After pushing** (while on jsDelivr), purge
    `https://purge.jsdelivr.net/gh/tamdoan37/English-content@main/manifest.json`.
-7. **Git:** push to `main`, commits authored by `tamdoan37`, no AI attribution anywhere, no
-   `claude/…` branches. Never commit the Azure key.
+7. **Git:** every change goes on its own branch (`content/<name>`, `fix/<name>`, `docs/<name>`)
+   with a PR to `main`; the `checks` workflow must pass and the developer reviews the Cloudflare Pages
+   branch preview (once the Pages project exists) before merging. Agents don't merge their own PRs.
+   Commits are authored by `tamdoan37` with plain messages: no AI or tool names anywhere (files,
+   branches, commits, PRs). Never commit the Azure key.
+8. **Exception:** the scheduled `pbs-daily` Action commits `pbs-daily.json` and
+   `pbs/candidates.json` to `main` itself. It only republishes clips already approved through a PR
+   to `pbs/curated.json`.
+9. **Current state (keep updated):** no generated lessons or `manifest.json` yet; `pbs/config.json`
+   `channelId` is empty; `pbs/curated.json` is empty; Cloudflare Pages project not created.
