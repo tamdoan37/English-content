@@ -1,0 +1,753 @@
+{
+  "id": "drive-thru",
+  "title": "At the Drive-Thru",
+  "level": "beginner",
+  "topicId": "food-dining",
+  "summary": "Ordering a combo, sizes and sauces, and checking the bag.",
+  "sceneKey": "diner_booth",
+  "scene": {
+    "description": "A fast food drive-thru at lunchtime."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "worker",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Drive-Thru Worker"
+    },
+    {
+      "id": "driver",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Driver"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "worker",
+      "text": "Welcome! What can I get for you today?",
+      "startMs": 50,
+      "endMs": 3025,
+      "words": [
+        {
+          "text": "Welcome!",
+          "startMs": 50,
+          "endMs": 700
+        },
+        {
+          "text": "What",
+          "startMs": 1550,
+          "endMs": 1800
+        },
+        {
+          "text": "can",
+          "startMs": 1813,
+          "endMs": 1950
+        },
+        {
+          "text": "I",
+          "startMs": 1963,
+          "endMs": 2050
+        },
+        {
+          "text": "get",
+          "startMs": 2063,
+          "endMs": 2275
+        },
+        {
+          "text": "for",
+          "startMs": 2288,
+          "endMs": 2413
+        },
+        {
+          "text": "you",
+          "startMs": 2425,
+          "endMs": 2538
+        },
+        {
+          "text": "today?",
+          "startMs": 2550,
+          "endMs": 3025
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "driver",
+      "text": "Hi. Can I get the number three combo, please?",
+      "key": true,
+      "startMs": 4550,
+      "endMs": 8225,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 4550,
+          "endMs": 5000
+        },
+        {
+          "text": "Can",
+          "startMs": 5850,
+          "endMs": 6025
+        },
+        {
+          "text": "I",
+          "startMs": 6038,
+          "endMs": 6138
+        },
+        {
+          "text": "get",
+          "startMs": 6150,
+          "endMs": 6300
+        },
+        {
+          "text": "the",
+          "startMs": 6313,
+          "endMs": 6400
+        },
+        {
+          "text": "number",
+          "startMs": 6413,
+          "endMs": 6663
+        },
+        {
+          "text": "three",
+          "startMs": 6675,
+          "endMs": 6938
+        },
+        {
+          "text": "combo,",
+          "startMs": 6950,
+          "endMs": 7463
+        },
+        {
+          "text": "please?",
+          "startMs": 7700,
+          "endMs": 8225
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "worker",
+      "text": "Sure. What size would you like, medium or large?",
+      "startMs": 9750,
+      "endMs": 13663,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 9750,
+          "endMs": 10363
+        },
+        {
+          "text": "What",
+          "startMs": 11225,
+          "endMs": 11500
+        },
+        {
+          "text": "size",
+          "startMs": 11513,
+          "endMs": 11825
+        },
+        {
+          "text": "would",
+          "startMs": 11838,
+          "endMs": 11963
+        },
+        {
+          "text": "you",
+          "startMs": 11975,
+          "endMs": 12063
+        },
+        {
+          "text": "like,",
+          "startMs": 12075,
+          "endMs": 12388
+        },
+        {
+          "text": "medium",
+          "startMs": 12563,
+          "endMs": 12988
+        },
+        {
+          "text": "or",
+          "startMs": 13000,
+          "endMs": 13113
+        },
+        {
+          "text": "large?",
+          "startMs": 13125,
+          "endMs": 13663
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "driver",
+      "text": "Medium, please. With a lemonade.",
+      "key": true,
+      "startMs": 15188,
+      "endMs": 18275,
+      "words": [
+        {
+          "text": "Medium,",
+          "startMs": 15188,
+          "endMs": 15738
+        },
+        {
+          "text": "please.",
+          "startMs": 15950,
+          "endMs": 16500
+        },
+        {
+          "text": "With",
+          "startMs": 17350,
+          "endMs": 17550
+        },
+        {
+          "text": "a",
+          "startMs": 17563,
+          "endMs": 17625
+        },
+        {
+          "text": "lemonade.",
+          "startMs": 17638,
+          "endMs": 18275
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "worker",
+      "text": "Any sauce for your fries?",
+      "startMs": 19788,
+      "endMs": 21225,
+      "words": [
+        {
+          "text": "Any",
+          "startMs": 19788,
+          "endMs": 20050
+        },
+        {
+          "text": "sauce",
+          "startMs": 20063,
+          "endMs": 20400
+        },
+        {
+          "text": "for",
+          "startMs": 20413,
+          "endMs": 20525
+        },
+        {
+          "text": "your",
+          "startMs": 20538,
+          "endMs": 20675
+        },
+        {
+          "text": "fries?",
+          "startMs": 20688,
+          "endMs": 21225
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "driver",
+      "text": "Can I get ketchup and one barbecue sauce?",
+      "startMs": 22738,
+      "endMs": 25050,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 22738,
+          "endMs": 22913
+        },
+        {
+          "text": "I",
+          "startMs": 22925,
+          "endMs": 23025
+        },
+        {
+          "text": "get",
+          "startMs": 23038,
+          "endMs": 23225
+        },
+        {
+          "text": "ketchup",
+          "startMs": 23238,
+          "endMs": 23625
+        },
+        {
+          "text": "and",
+          "startMs": 23638,
+          "endMs": 23800
+        },
+        {
+          "text": "one",
+          "startMs": 23813,
+          "endMs": 24050
+        },
+        {
+          "text": "barbecue",
+          "startMs": 24063,
+          "endMs": 24500
+        },
+        {
+          "text": "sauce?",
+          "startMs": 24513,
+          "endMs": 25050
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "worker",
+      "text": "You got it. Anything else?",
+      "startMs": 26575,
+      "endMs": 29088,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 26575,
+          "endMs": 26763
+        },
+        {
+          "text": "got",
+          "startMs": 26775,
+          "endMs": 27038
+        },
+        {
+          "text": "it.",
+          "startMs": 27050,
+          "endMs": 27325
+        },
+        {
+          "text": "Anything",
+          "startMs": 28200,
+          "endMs": 28638
+        },
+        {
+          "text": "else?",
+          "startMs": 28650,
+          "endMs": 29088
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "driver",
+      "text": "No, that's it. Thanks.",
+      "key": true,
+      "startMs": 30600,
+      "endMs": 33213,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 30600,
+          "endMs": 31038
+        },
+        {
+          "text": "that's",
+          "startMs": 31263,
+          "endMs": 31588
+        },
+        {
+          "text": "it.",
+          "startMs": 31600,
+          "endMs": 31800
+        },
+        {
+          "text": "Thanks.",
+          "startMs": 32663,
+          "endMs": 33213
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "worker",
+      "text": "Okay, one number three combo, medium, with a lemonade. Your total is nine forty-five. Please pull up to the second window.",
+      "startMs": 34713,
+      "endMs": 43750,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 34713,
+          "endMs": 35163
+        },
+        {
+          "text": "one",
+          "startMs": 35363,
+          "endMs": 35563
+        },
+        {
+          "text": "number",
+          "startMs": 35575,
+          "endMs": 35850
+        },
+        {
+          "text": "three",
+          "startMs": 35863,
+          "endMs": 36113
+        },
+        {
+          "text": "combo,",
+          "startMs": 36125,
+          "endMs": 36613
+        },
+        {
+          "text": "medium,",
+          "startMs": 36825,
+          "endMs": 37250
+        },
+        {
+          "text": "with",
+          "startMs": 37438,
+          "endMs": 37588
+        },
+        {
+          "text": "a",
+          "startMs": 37600,
+          "endMs": 37663
+        },
+        {
+          "text": "lemonade.",
+          "startMs": 37675,
+          "endMs": 38300
+        },
+        {
+          "text": "Your",
+          "startMs": 39163,
+          "endMs": 39363
+        },
+        {
+          "text": "total",
+          "startMs": 39375,
+          "endMs": 39763
+        },
+        {
+          "text": "is",
+          "startMs": 39775,
+          "endMs": 39900
+        },
+        {
+          "text": "nine",
+          "startMs": 39913,
+          "endMs": 40213
+        },
+        {
+          "text": "forty-five.",
+          "startMs": 40225,
+          "endMs": 41050
+        },
+        {
+          "text": "Please",
+          "startMs": 41913,
+          "endMs": 42250
+        },
+        {
+          "text": "pull",
+          "startMs": 42263,
+          "endMs": 42463
+        },
+        {
+          "text": "up",
+          "startMs": 42475,
+          "endMs": 42638
+        },
+        {
+          "text": "to",
+          "startMs": 42650,
+          "endMs": 42738
+        },
+        {
+          "text": "the",
+          "startMs": 42750,
+          "endMs": 42875
+        },
+        {
+          "text": "second",
+          "startMs": 42888,
+          "endMs": 43238
+        },
+        {
+          "text": "window.",
+          "startMs": 43250,
+          "endMs": 43750
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "worker",
+      "text": "Here's your food. Have a great day!",
+      "startMs": 45263,
+      "endMs": 48100,
+      "words": [
+        {
+          "text": "Here's",
+          "startMs": 45263,
+          "endMs": 45575
+        },
+        {
+          "text": "your",
+          "startMs": 45588,
+          "endMs": 45713
+        },
+        {
+          "text": "food.",
+          "startMs": 45725,
+          "endMs": 46163
+        },
+        {
+          "text": "Have",
+          "startMs": 47025,
+          "endMs": 47238
+        },
+        {
+          "text": "a",
+          "startMs": 47250,
+          "endMs": 47325
+        },
+        {
+          "text": "great",
+          "startMs": 47338,
+          "endMs": 47638
+        },
+        {
+          "text": "day!",
+          "startMs": 47650,
+          "endMs": 48100
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "driver",
+      "text": "Thanks. Sorry, can I get some extra napkins too?",
+      "key": true,
+      "startMs": 49625,
+      "endMs": 53563,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 49625,
+          "endMs": 50175
+        },
+        {
+          "text": "Sorry,",
+          "startMs": 51025,
+          "endMs": 51575
+        },
+        {
+          "text": "can",
+          "startMs": 51775,
+          "endMs": 51925
+        },
+        {
+          "text": "I",
+          "startMs": 51938,
+          "endMs": 52038
+        },
+        {
+          "text": "get",
+          "startMs": 52050,
+          "endMs": 52200
+        },
+        {
+          "text": "some",
+          "startMs": 52213,
+          "endMs": 52375
+        },
+        {
+          "text": "extra",
+          "startMs": 52388,
+          "endMs": 52688
+        },
+        {
+          "text": "napkins",
+          "startMs": 52700,
+          "endMs": 53200
+        },
+        {
+          "text": "too?",
+          "startMs": 53213,
+          "endMs": 53563
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "worker",
+      "text": "Of course. Here you go. Enjoy!",
+      "startMs": 55088,
+      "endMs": 59063,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 55088,
+          "endMs": 55275
+        },
+        {
+          "text": "course.",
+          "startMs": 55288,
+          "endMs": 55863
+        },
+        {
+          "text": "Here",
+          "startMs": 56725,
+          "endMs": 56988
+        },
+        {
+          "text": "you",
+          "startMs": 57000,
+          "endMs": 57113
+        },
+        {
+          "text": "go.",
+          "startMs": 57125,
+          "endMs": 57500
+        },
+        {
+          "text": "Enjoy!",
+          "startMs": 58375,
+          "endMs": 59063
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Order a combo meal",
+    "Choose a size and drink",
+    "Ask for something extra"
+  ],
+  "preListening": [
+    "Do you use drive-thrus? What do you usually order?",
+    "Why can it be hard to understand people at a drive-thru?"
+  ],
+  "opinions": [
+    "Drive-thrus are faster than going inside.",
+    "It's hard to hear orders at a drive-thru.",
+    "You should always check your bag before driving away."
+  ],
+  "vocabulary": [
+    {
+      "term": "combo",
+      "meaning": "A meal with a main item, a side and a drink.",
+      "example": "the number three combo"
+    },
+    {
+      "term": "fries",
+      "meaning": "Long, thin fried potatoes.",
+      "example": "sauce for your fries"
+    },
+    {
+      "term": "total",
+      "meaning": "The full amount to pay.",
+      "example": "Your total is nine forty-five."
+    },
+    {
+      "term": "pull up",
+      "meaning": "Drive forward and stop.",
+      "example": "pull up to the second window"
+    },
+    {
+      "term": "napkins",
+      "meaning": "Paper for cleaning your hands and mouth.",
+      "example": "extra napkins"
+    },
+    {
+      "term": "You got it",
+      "meaning": "Okay, I'll do that.",
+      "example": "You got it. Anything else?",
+      "kind": "idiom"
+    },
+    {
+      "term": "That's it",
+      "meaning": "That's everything.",
+      "example": "No, that's it.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Davis order?",
+      "choices": [
+        "The number one combo",
+        "The number three combo",
+        "A salad",
+        "A burger only"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What drink does he get?",
+      "choices": [
+        "Coffee",
+        "Water",
+        "Lemonade",
+        "Soda"
+      ],
+      "answer": 2,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What does he ask for at the end?",
+      "choices": [
+        "More fries",
+        "Extra napkins",
+        "A receipt",
+        "A straw"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "The worker asks \"Anything else?\" and you're finished. What do you say?",
+      "choices": [
+        "No, that's it. Thanks.",
+        "Yes, please.",
+        "Medium."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Combos by number",
+      "body": "Many US fast food places number their meals. \"The number three combo\" is quicker and clearer than saying every item.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Order a meal by number with a size and a drink.",
+    "Ask for something extra politely: \"Can I get some extra…?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend what you got for lunch.",
+    "keyPoints": [
+      "number three combo",
+      "medium with lemonade",
+      "ketchup and barbecue sauce",
+      "extra napkins"
+    ]
+  },
+  "investigation": [
+    "Look at a fast food menu online and choose a combo.",
+    "Learn the names of three sauces in English."
+  ],
+  "related": [
+    "coffee-order",
+    "table-for-two"
+  ],
+  "nextChallenge": "sending-food-back",
+  "durationMs": 59875
+}

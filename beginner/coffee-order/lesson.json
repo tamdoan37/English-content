@@ -1,0 +1,681 @@
+{
+  "id": "coffee-order",
+  "title": "Ordering Coffee",
+  "level": "beginner",
+  "topicId": "food-dining",
+  "summary": "Ordering a drink, making a small change, and paying at a café.",
+  "sceneKey": "coffee_counter",
+  "scene": {
+    "description": "A cozy neighborhood coffee shop with a short line."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "barista",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Barista"
+    },
+    {
+      "id": "guest",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "barista",
+      "text": "Good morning! What can I get started for you?",
+      "startMs": 50,
+      "endMs": 3075,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 50,
+          "endMs": 288
+        },
+        {
+          "text": "morning!",
+          "startMs": 300,
+          "endMs": 800
+        },
+        {
+          "text": "What",
+          "startMs": 1663,
+          "endMs": 1850
+        },
+        {
+          "text": "can",
+          "startMs": 1863,
+          "endMs": 1975
+        },
+        {
+          "text": "I",
+          "startMs": 1988,
+          "endMs": 2075
+        },
+        {
+          "text": "get",
+          "startMs": 2088,
+          "endMs": 2238
+        },
+        {
+          "text": "started",
+          "startMs": 2250,
+          "endMs": 2613
+        },
+        {
+          "text": "for",
+          "startMs": 2625,
+          "endMs": 2788
+        },
+        {
+          "text": "you?",
+          "startMs": 2800,
+          "endMs": 3075
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guest",
+      "text": "Can I get a medium latte, please?",
+      "key": true,
+      "startMs": 4600,
+      "endMs": 6713,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 4600,
+          "endMs": 4788
+        },
+        {
+          "text": "I",
+          "startMs": 4800,
+          "endMs": 4913
+        },
+        {
+          "text": "get",
+          "startMs": 4925,
+          "endMs": 5088
+        },
+        {
+          "text": "a",
+          "startMs": 5100,
+          "endMs": 5150
+        },
+        {
+          "text": "medium",
+          "startMs": 5163,
+          "endMs": 5538
+        },
+        {
+          "text": "latte,",
+          "startMs": 5550,
+          "endMs": 6000
+        },
+        {
+          "text": "please?",
+          "startMs": 6200,
+          "endMs": 6713
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "barista",
+      "text": "Sure. Hot or iced?",
+      "startMs": 8225,
+      "endMs": 10438,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 8225,
+          "endMs": 8700
+        },
+        {
+          "text": "Hot",
+          "startMs": 9550,
+          "endMs": 9863
+        },
+        {
+          "text": "or",
+          "startMs": 9875,
+          "endMs": 10000
+        },
+        {
+          "text": "iced?",
+          "startMs": 10013,
+          "endMs": 10438
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guest",
+      "text": "Iced, with oat milk if you have it.",
+      "key": true,
+      "startMs": 11963,
+      "endMs": 14038,
+      "words": [
+        {
+          "text": "Iced,",
+          "startMs": 11963,
+          "endMs": 12425
+        },
+        {
+          "text": "with",
+          "startMs": 12575,
+          "endMs": 12750
+        },
+        {
+          "text": "oat",
+          "startMs": 12763,
+          "endMs": 12963
+        },
+        {
+          "text": "milk",
+          "startMs": 12975,
+          "endMs": 13250
+        },
+        {
+          "text": "if",
+          "startMs": 13263,
+          "endMs": 13363
+        },
+        {
+          "text": "you",
+          "startMs": 13375,
+          "endMs": 13488
+        },
+        {
+          "text": "have",
+          "startMs": 13500,
+          "endMs": 13738
+        },
+        {
+          "text": "it.",
+          "startMs": 13750,
+          "endMs": 14038
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "barista",
+      "text": "We do. Any flavor? We've got vanilla and caramel.",
+      "startMs": 15563,
+      "endMs": 20625,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 15563,
+          "endMs": 15775
+        },
+        {
+          "text": "do.",
+          "startMs": 15788,
+          "endMs": 16200
+        },
+        {
+          "text": "Any",
+          "startMs": 17063,
+          "endMs": 17300
+        },
+        {
+          "text": "flavor?",
+          "startMs": 17313,
+          "endMs": 17875
+        },
+        {
+          "text": "We've",
+          "startMs": 18750,
+          "endMs": 19000
+        },
+        {
+          "text": "got",
+          "startMs": 19013,
+          "endMs": 19225
+        },
+        {
+          "text": "vanilla",
+          "startMs": 19238,
+          "endMs": 19750
+        },
+        {
+          "text": "and",
+          "startMs": 19763,
+          "endMs": 19925
+        },
+        {
+          "text": "caramel.",
+          "startMs": 19938,
+          "endMs": 20625
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guest",
+      "text": "Just a little vanilla. Not too sweet.",
+      "key": true,
+      "startMs": 22138,
+      "endMs": 25275,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 22138,
+          "endMs": 22463
+        },
+        {
+          "text": "a",
+          "startMs": 22475,
+          "endMs": 22525
+        },
+        {
+          "text": "little",
+          "startMs": 22538,
+          "endMs": 22775
+        },
+        {
+          "text": "vanilla.",
+          "startMs": 22788,
+          "endMs": 23325
+        },
+        {
+          "text": "Not",
+          "startMs": 24200,
+          "endMs": 24538
+        },
+        {
+          "text": "too",
+          "startMs": 24550,
+          "endMs": 24763
+        },
+        {
+          "text": "sweet.",
+          "startMs": 24775,
+          "endMs": 25275
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "barista",
+      "text": "You got it. Can I get a name for the order?",
+      "startMs": 26788,
+      "endMs": 29763,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 26788,
+          "endMs": 27013
+        },
+        {
+          "text": "got",
+          "startMs": 27025,
+          "endMs": 27275
+        },
+        {
+          "text": "it.",
+          "startMs": 27288,
+          "endMs": 27463
+        },
+        {
+          "text": "Can",
+          "startMs": 28325,
+          "endMs": 28500
+        },
+        {
+          "text": "I",
+          "startMs": 28513,
+          "endMs": 28613
+        },
+        {
+          "text": "get",
+          "startMs": 28625,
+          "endMs": 28750
+        },
+        {
+          "text": "a",
+          "startMs": 28763,
+          "endMs": 28800
+        },
+        {
+          "text": "name",
+          "startMs": 28813,
+          "endMs": 29088
+        },
+        {
+          "text": "for",
+          "startMs": 29100,
+          "endMs": 29213
+        },
+        {
+          "text": "the",
+          "startMs": 29225,
+          "endMs": 29313
+        },
+        {
+          "text": "order?",
+          "startMs": 29325,
+          "endMs": 29763
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guest",
+      "text": "It's Aria. A, R, I, A.",
+      "startMs": 31275,
+      "endMs": 34975,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 31275,
+          "endMs": 31500
+        },
+        {
+          "text": "Aria.",
+          "startMs": 31513,
+          "endMs": 32050
+        },
+        {
+          "text": "A,",
+          "startMs": 32913,
+          "endMs": 33250
+        },
+        {
+          "text": "R,",
+          "startMs": 33463,
+          "endMs": 33863
+        },
+        {
+          "text": "I,",
+          "startMs": 34050,
+          "endMs": 34300
+        },
+        {
+          "text": "A.",
+          "startMs": 34550,
+          "endMs": 34975
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "barista",
+      "text": "Perfect. That'll be five seventy-five.",
+      "startMs": 36488,
+      "endMs": 39763,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 36488,
+          "endMs": 37138
+        },
+        {
+          "text": "That'll",
+          "startMs": 37988,
+          "endMs": 38325
+        },
+        {
+          "text": "be",
+          "startMs": 38338,
+          "endMs": 38475
+        },
+        {
+          "text": "five",
+          "startMs": 38488,
+          "endMs": 38863
+        },
+        {
+          "text": "seventy-five.",
+          "startMs": 38875,
+          "endMs": 39763
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guest",
+      "text": "Here you go. Keep the change.",
+      "key": true,
+      "startMs": 41275,
+      "endMs": 43913,
+      "words": [
+        {
+          "text": "Here",
+          "startMs": 41275,
+          "endMs": 41538
+        },
+        {
+          "text": "you",
+          "startMs": 41550,
+          "endMs": 41663
+        },
+        {
+          "text": "go.",
+          "startMs": 41675,
+          "endMs": 42050
+        },
+        {
+          "text": "Keep",
+          "startMs": 42925,
+          "endMs": 43188
+        },
+        {
+          "text": "the",
+          "startMs": 43200,
+          "endMs": 43313
+        },
+        {
+          "text": "change.",
+          "startMs": 43325,
+          "endMs": 43913
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "barista",
+      "text": "Thank you! It'll be ready at the end of the counter.",
+      "direction": "cheerfully",
+      "startMs": 45425,
+      "endMs": 48888,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 45425,
+          "endMs": 45750
+        },
+        {
+          "text": "you!",
+          "startMs": 45763,
+          "endMs": 46100
+        },
+        {
+          "text": "It'll",
+          "startMs": 46975,
+          "endMs": 47200
+        },
+        {
+          "text": "be",
+          "startMs": 47213,
+          "endMs": 47363
+        },
+        {
+          "text": "ready",
+          "startMs": 47375,
+          "endMs": 47738
+        },
+        {
+          "text": "at",
+          "startMs": 47750,
+          "endMs": 47838
+        },
+        {
+          "text": "the",
+          "startMs": 47850,
+          "endMs": 47925
+        },
+        {
+          "text": "end",
+          "startMs": 47938,
+          "endMs": 48175
+        },
+        {
+          "text": "of",
+          "startMs": 48188,
+          "endMs": 48263
+        },
+        {
+          "text": "the",
+          "startMs": 48275,
+          "endMs": 48350
+        },
+        {
+          "text": "counter.",
+          "startMs": 48363,
+          "endMs": 48888
+        }
+      ]
+    }
+  ],
+  "preListening": [
+    "What do you usually order at a coffee shop?",
+    "How would you ask for a small change to your drink?"
+  ],
+  "vocabulary": [
+    {
+      "term": "What can I get started for you?",
+      "meaning": "A common way baristas ask for your order.",
+      "example": ""
+    },
+    {
+      "term": "Can I get…?",
+      "meaning": "The most common, polite way to order in the US.",
+      "example": "Can I get a medium latte, please?"
+    },
+    {
+      "term": "iced",
+      "meaning": "Served cold, with ice.",
+      "example": "Iced, with oat milk if you have it."
+    },
+    {
+      "term": "You got it.",
+      "meaning": "A friendly \"okay, I'll do that\".",
+      "example": "",
+      "kind": "idiom"
+    },
+    {
+      "term": "Keep the change.",
+      "meaning": "Telling the cashier they can keep the extra money as a tip.",
+      "example": "",
+      "kind": "idiom"
+    },
+    {
+      "term": "oat milk",
+      "meaning": "A plant milk made from oats; a common dairy-free choice.",
+      "example": "Can I get that with oat milk?"
+    },
+    {
+      "term": "Not too sweet",
+      "meaning": "A polite way to ask for less sugar or syrup.",
+      "example": "Just a little honey, not too sweet."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What size latte does Aria order?",
+      "choices": [
+        "Small",
+        "Medium",
+        "Large",
+        "Extra large"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What flavor does she choose?",
+      "choices": [
+        "Caramel",
+        "Chocolate",
+        "Vanilla",
+        "No flavor"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "Where will the drink be ready?",
+      "choices": [
+        "At her table",
+        "At the end of the counter",
+        "At the window",
+        "At the register"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "kind": "response",
+      "question": "The barista asks for a name. What's the most natural reply?",
+      "choices": [
+        "It's Sam. S, A, M.",
+        "Yes, I can.",
+        "A medium, please."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "explanation": "Give your name, then spell it if it might be misheard."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Spelling your name",
+      "body": "Baristas often write your name on the cup, so spelling it letter by letter is normal: \"A, R, I, A.\"",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Order a drink using \"Can I get…, please?\" and add one change, like \"with oat milk\".",
+    "Practice spelling your own name clearly, letter by letter."
+  ],
+  "goals": [
+    "Order a drink and say how you like it",
+    "Spell your name clearly",
+    "Pay and thank the barista"
+  ],
+  "opinions": [
+    "Ordering coffee in English is harder than ordering food.",
+    "It's fine to ask the barista to repeat a question.",
+    "Leaving a tip at a coffee shop is a nice habit."
+  ],
+  "retell": {
+    "prompt": "A friend asks what you ordered this morning. Tell them about your coffee run.",
+    "keyPoints": [
+      "medium iced latte",
+      "oat milk",
+      "a little vanilla",
+      "five seventy-five"
+    ]
+  },
+  "investigation": [
+    "Next time you're at a café, notice which sizes they use and how the barista asks for your name.",
+    "Get ready for \"For here or to go?\" and practice your answer."
+  ],
+  "related": [
+    "grocery-checkout"
+  ],
+  "nextChallenge": "neighbor-small-talk",
+  "featured": true,
+  "durationMs": 49700
+}

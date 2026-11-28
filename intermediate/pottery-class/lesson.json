@@ -1,0 +1,1138 @@
+{
+  "id": "pottery-class",
+  "title": "Signing Up for a Class",
+  "level": "intermediate",
+  "topicId": "leisure",
+  "summary": "Asking about levels, schedule, materials and cost for a pottery class.",
+  "sceneKey": "classroom",
+  "scene": {
+    "description": "The front desk of a community art studio."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "staff",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Studio Staff"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "staff",
+      "text": "Hi! Are you here to sign up for a class?",
+      "startMs": 50,
+      "endMs": 3350,
+      "words": [
+        {
+          "text": "Hi!",
+          "startMs": 50,
+          "endMs": 613
+        },
+        {
+          "text": "Are",
+          "startMs": 1475,
+          "endMs": 1650
+        },
+        {
+          "text": "you",
+          "startMs": 1663,
+          "endMs": 1775
+        },
+        {
+          "text": "here",
+          "startMs": 1788,
+          "endMs": 2013
+        },
+        {
+          "text": "to",
+          "startMs": 2025,
+          "endMs": 2100
+        },
+        {
+          "text": "sign",
+          "startMs": 2113,
+          "endMs": 2400
+        },
+        {
+          "text": "up",
+          "startMs": 2413,
+          "endMs": 2538
+        },
+        {
+          "text": "for",
+          "startMs": 2550,
+          "endMs": 2725
+        },
+        {
+          "text": "a",
+          "startMs": 2738,
+          "endMs": 2788
+        },
+        {
+          "text": "class?",
+          "startMs": 2800,
+          "endMs": 3350
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Yes, I'm interested in pottery, but I've never done it before. Is there a beginner class?",
+      "key": true,
+      "startMs": 4863,
+      "endMs": 10500,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 4863,
+          "endMs": 5300
+        },
+        {
+          "text": "I'm",
+          "startMs": 5500,
+          "endMs": 5638
+        },
+        {
+          "text": "interested",
+          "startMs": 5650,
+          "endMs": 6063
+        },
+        {
+          "text": "in",
+          "startMs": 6075,
+          "endMs": 6175
+        },
+        {
+          "text": "pottery,",
+          "startMs": 6188,
+          "endMs": 6613
+        },
+        {
+          "text": "but",
+          "startMs": 6825,
+          "endMs": 6938
+        },
+        {
+          "text": "I've",
+          "startMs": 6950,
+          "endMs": 7063
+        },
+        {
+          "text": "never",
+          "startMs": 7075,
+          "endMs": 7350
+        },
+        {
+          "text": "done",
+          "startMs": 7363,
+          "endMs": 7550
+        },
+        {
+          "text": "it",
+          "startMs": 7563,
+          "endMs": 7638
+        },
+        {
+          "text": "before.",
+          "startMs": 7650,
+          "endMs": 8213
+        },
+        {
+          "text": "Is",
+          "startMs": 9075,
+          "endMs": 9275
+        },
+        {
+          "text": "there",
+          "startMs": 9288,
+          "endMs": 9488
+        },
+        {
+          "text": "a",
+          "startMs": 9500,
+          "endMs": 9550
+        },
+        {
+          "text": "beginner",
+          "startMs": 9563,
+          "endMs": 9925
+        },
+        {
+          "text": "class?",
+          "startMs": 9938,
+          "endMs": 10500
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "staff",
+      "text": "Absolutely. Intro to the Wheel is perfect for total beginners. It's six weeks long.",
+      "startMs": 12025,
+      "endMs": 18638,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 12025,
+          "endMs": 12938
+        },
+        {
+          "text": "Intro",
+          "startMs": 13800,
+          "endMs": 14188
+        },
+        {
+          "text": "to",
+          "startMs": 14200,
+          "endMs": 14300
+        },
+        {
+          "text": "the",
+          "startMs": 14313,
+          "endMs": 14425
+        },
+        {
+          "text": "Wheel",
+          "startMs": 14438,
+          "endMs": 14738
+        },
+        {
+          "text": "is",
+          "startMs": 14750,
+          "endMs": 14900
+        },
+        {
+          "text": "perfect",
+          "startMs": 14913,
+          "endMs": 15375
+        },
+        {
+          "text": "for",
+          "startMs": 15388,
+          "endMs": 15500
+        },
+        {
+          "text": "total",
+          "startMs": 15513,
+          "endMs": 15800
+        },
+        {
+          "text": "beginners.",
+          "startMs": 15813,
+          "endMs": 16463
+        },
+        {
+          "text": "It's",
+          "startMs": 17325,
+          "endMs": 17588
+        },
+        {
+          "text": "six",
+          "startMs": 17600,
+          "endMs": 17863
+        },
+        {
+          "text": "weeks",
+          "startMs": 17875,
+          "endMs": 18163
+        },
+        {
+          "text": "long.",
+          "startMs": 18175,
+          "endMs": 18638
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Great. When does it meet?",
+      "key": true,
+      "startMs": 20163,
+      "endMs": 22350,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 20163,
+          "endMs": 20575
+        },
+        {
+          "text": "When",
+          "startMs": 21425,
+          "endMs": 21675
+        },
+        {
+          "text": "does",
+          "startMs": 21688,
+          "endMs": 21863
+        },
+        {
+          "text": "it",
+          "startMs": 21875,
+          "endMs": 21975
+        },
+        {
+          "text": "meet?",
+          "startMs": 21988,
+          "endMs": 22350
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "staff",
+      "text": "There are two options: Tuesday evenings from six to eight, or Saturday mornings from ten to noon.",
+      "startMs": 23875,
+      "endMs": 29650,
+      "words": [
+        {
+          "text": "There",
+          "startMs": 23875,
+          "endMs": 24113
+        },
+        {
+          "text": "are",
+          "startMs": 24125,
+          "endMs": 24238
+        },
+        {
+          "text": "two",
+          "startMs": 24250,
+          "endMs": 24525
+        },
+        {
+          "text": "options:",
+          "startMs": 24538,
+          "endMs": 25125
+        },
+        {
+          "text": "Tuesday",
+          "startMs": 25400,
+          "endMs": 25863
+        },
+        {
+          "text": "evenings",
+          "startMs": 25875,
+          "endMs": 26363
+        },
+        {
+          "text": "from",
+          "startMs": 26375,
+          "endMs": 26538
+        },
+        {
+          "text": "six",
+          "startMs": 26550,
+          "endMs": 26875
+        },
+        {
+          "text": "to",
+          "startMs": 26888,
+          "endMs": 26988
+        },
+        {
+          "text": "eight,",
+          "startMs": 27000,
+          "endMs": 27313
+        },
+        {
+          "text": "or",
+          "startMs": 27575,
+          "endMs": 27700
+        },
+        {
+          "text": "Saturday",
+          "startMs": 27713,
+          "endMs": 28175
+        },
+        {
+          "text": "mornings",
+          "startMs": 28188,
+          "endMs": 28663
+        },
+        {
+          "text": "from",
+          "startMs": 28675,
+          "endMs": 28825
+        },
+        {
+          "text": "ten",
+          "startMs": 28838,
+          "endMs": 29100
+        },
+        {
+          "text": "to",
+          "startMs": 29113,
+          "endMs": 29188
+        },
+        {
+          "text": "noon.",
+          "startMs": 29200,
+          "endMs": 29650
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "Saturday mornings would work better for me. How much is it?",
+      "key": true,
+      "startMs": 31175,
+      "endMs": 34988,
+      "words": [
+        {
+          "text": "Saturday",
+          "startMs": 31175,
+          "endMs": 31688
+        },
+        {
+          "text": "mornings",
+          "startMs": 31700,
+          "endMs": 32113
+        },
+        {
+          "text": "would",
+          "startMs": 32125,
+          "endMs": 32250
+        },
+        {
+          "text": "work",
+          "startMs": 32263,
+          "endMs": 32500
+        },
+        {
+          "text": "better",
+          "startMs": 32513,
+          "endMs": 32725
+        },
+        {
+          "text": "for",
+          "startMs": 32738,
+          "endMs": 32913
+        },
+        {
+          "text": "me.",
+          "startMs": 32925,
+          "endMs": 33275
+        },
+        {
+          "text": "How",
+          "startMs": 34150,
+          "endMs": 34363
+        },
+        {
+          "text": "much",
+          "startMs": 34375,
+          "endMs": 34613
+        },
+        {
+          "text": "is",
+          "startMs": 34625,
+          "endMs": 34788
+        },
+        {
+          "text": "it?",
+          "startMs": 34800,
+          "endMs": 34988
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "staff",
+      "text": "It's two hundred and forty dollars, which includes clay, glazes and firing for your pieces.",
+      "startMs": 36513,
+      "endMs": 41725,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 36513,
+          "endMs": 36775
+        },
+        {
+          "text": "two",
+          "startMs": 36788,
+          "endMs": 36975
+        },
+        {
+          "text": "hundred",
+          "startMs": 36988,
+          "endMs": 37288
+        },
+        {
+          "text": "and",
+          "startMs": 37300,
+          "endMs": 37375
+        },
+        {
+          "text": "forty",
+          "startMs": 37388,
+          "endMs": 37688
+        },
+        {
+          "text": "dollars,",
+          "startMs": 37700,
+          "endMs": 38200
+        },
+        {
+          "text": "which",
+          "startMs": 38413,
+          "endMs": 38575
+        },
+        {
+          "text": "includes",
+          "startMs": 38588,
+          "endMs": 39075
+        },
+        {
+          "text": "clay,",
+          "startMs": 39088,
+          "endMs": 39463
+        },
+        {
+          "text": "glazes",
+          "startMs": 39650,
+          "endMs": 40150
+        },
+        {
+          "text": "and",
+          "startMs": 40163,
+          "endMs": 40313
+        },
+        {
+          "text": "firing",
+          "startMs": 40325,
+          "endMs": 40813
+        },
+        {
+          "text": "for",
+          "startMs": 40825,
+          "endMs": 40963
+        },
+        {
+          "text": "your",
+          "startMs": 40975,
+          "endMs": 41113
+        },
+        {
+          "text": "pieces.",
+          "startMs": 41125,
+          "endMs": 41725
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "That's not bad. Do I need to bring anything?",
+      "startMs": 43238,
+      "endMs": 46563,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 43238,
+          "endMs": 43563
+        },
+        {
+          "text": "not",
+          "startMs": 43575,
+          "endMs": 43825
+        },
+        {
+          "text": "bad.",
+          "startMs": 43838,
+          "endMs": 44300
+        },
+        {
+          "text": "Do",
+          "startMs": 45163,
+          "endMs": 45363
+        },
+        {
+          "text": "I",
+          "startMs": 45375,
+          "endMs": 45438
+        },
+        {
+          "text": "need",
+          "startMs": 45450,
+          "endMs": 45663
+        },
+        {
+          "text": "to",
+          "startMs": 45675,
+          "endMs": 45763
+        },
+        {
+          "text": "bring",
+          "startMs": 45775,
+          "endMs": 46038
+        },
+        {
+          "text": "anything?",
+          "startMs": 46050,
+          "endMs": 46563
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "staff",
+      "text": "Just clothes you don't mind getting dirty. Trust me, you'll get messy.",
+      "direction": "laughing",
+      "startMs": 48088,
+      "endMs": 52775,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 48088,
+          "endMs": 48425
+        },
+        {
+          "text": "clothes",
+          "startMs": 48438,
+          "endMs": 48863
+        },
+        {
+          "text": "you",
+          "startMs": 48875,
+          "endMs": 48963
+        },
+        {
+          "text": "don't",
+          "startMs": 48975,
+          "endMs": 49175
+        },
+        {
+          "text": "mind",
+          "startMs": 49188,
+          "endMs": 49463
+        },
+        {
+          "text": "getting",
+          "startMs": 49475,
+          "endMs": 49738
+        },
+        {
+          "text": "dirty.",
+          "startMs": 49750,
+          "endMs": 50213
+        },
+        {
+          "text": "Trust",
+          "startMs": 51088,
+          "endMs": 51538
+        },
+        {
+          "text": "me,",
+          "startMs": 51550,
+          "endMs": 51750
+        },
+        {
+          "text": "you'll",
+          "startMs": 51900,
+          "endMs": 52050
+        },
+        {
+          "text": "get",
+          "startMs": 52063,
+          "endMs": 52250
+        },
+        {
+          "text": "messy.",
+          "startMs": 52263,
+          "endMs": 52775
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Ha, good to know. What if I miss a class?",
+      "key": true,
+      "startMs": 54300,
+      "endMs": 57625,
+      "words": [
+        {
+          "text": "Ha,",
+          "startMs": 54300,
+          "endMs": 54638
+        },
+        {
+          "text": "good",
+          "startMs": 54825,
+          "endMs": 55025
+        },
+        {
+          "text": "to",
+          "startMs": 55038,
+          "endMs": 55125
+        },
+        {
+          "text": "know.",
+          "startMs": 55138,
+          "endMs": 55500
+        },
+        {
+          "text": "What",
+          "startMs": 56363,
+          "endMs": 56513
+        },
+        {
+          "text": "if",
+          "startMs": 56525,
+          "endMs": 56625
+        },
+        {
+          "text": "I",
+          "startMs": 56638,
+          "endMs": 56725
+        },
+        {
+          "text": "miss",
+          "startMs": 56738,
+          "endMs": 56950
+        },
+        {
+          "text": "a",
+          "startMs": 56963,
+          "endMs": 57025
+        },
+        {
+          "text": "class?",
+          "startMs": 57038,
+          "endMs": 57625
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "staff",
+      "text": "You can make it up during open studio hours on Sunday afternoons.",
+      "startMs": 59150,
+      "endMs": 62838,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 59150,
+          "endMs": 59338
+        },
+        {
+          "text": "can",
+          "startMs": 59350,
+          "endMs": 59488
+        },
+        {
+          "text": "make",
+          "startMs": 59500,
+          "endMs": 59700
+        },
+        {
+          "text": "it",
+          "startMs": 59713,
+          "endMs": 59800
+        },
+        {
+          "text": "up",
+          "startMs": 59813,
+          "endMs": 60038
+        },
+        {
+          "text": "during",
+          "startMs": 60050,
+          "endMs": 60363
+        },
+        {
+          "text": "open",
+          "startMs": 60375,
+          "endMs": 60675
+        },
+        {
+          "text": "studio",
+          "startMs": 60688,
+          "endMs": 61125
+        },
+        {
+          "text": "hours",
+          "startMs": 61138,
+          "endMs": 61488
+        },
+        {
+          "text": "on",
+          "startMs": 61500,
+          "endMs": 61663
+        },
+        {
+          "text": "Sunday",
+          "startMs": 61675,
+          "endMs": 62000
+        },
+        {
+          "text": "afternoons.",
+          "startMs": 62013,
+          "endMs": 62838
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Perfect. Are there still spots left in the Saturday class?",
+      "startMs": 64350,
+      "endMs": 68325,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 64350,
+          "endMs": 65000
+        },
+        {
+          "text": "Are",
+          "startMs": 65850,
+          "endMs": 65975
+        },
+        {
+          "text": "there",
+          "startMs": 65988,
+          "endMs": 66150
+        },
+        {
+          "text": "still",
+          "startMs": 66163,
+          "endMs": 66450
+        },
+        {
+          "text": "spots",
+          "startMs": 66463,
+          "endMs": 66850
+        },
+        {
+          "text": "left",
+          "startMs": 66863,
+          "endMs": 67138
+        },
+        {
+          "text": "in",
+          "startMs": 67150,
+          "endMs": 67200
+        },
+        {
+          "text": "the",
+          "startMs": 67213,
+          "endMs": 67300
+        },
+        {
+          "text": "Saturday",
+          "startMs": 67313,
+          "endMs": 67738
+        },
+        {
+          "text": "class?",
+          "startMs": 67750,
+          "endMs": 68325
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "staff",
+      "text": "Let me check. You're in luck. There are two spots left. Want me to sign you up?",
+      "key": true,
+      "startMs": 69850,
+      "endMs": 76988,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 69850,
+          "endMs": 70113
+        },
+        {
+          "text": "me",
+          "startMs": 70125,
+          "endMs": 70250
+        },
+        {
+          "text": "check.",
+          "startMs": 70263,
+          "endMs": 70775
+        },
+        {
+          "text": "You're",
+          "startMs": 71638,
+          "endMs": 71900
+        },
+        {
+          "text": "in",
+          "startMs": 71913,
+          "endMs": 72075
+        },
+        {
+          "text": "luck.",
+          "startMs": 72088,
+          "endMs": 72500
+        },
+        {
+          "text": "There",
+          "startMs": 73363,
+          "endMs": 73600
+        },
+        {
+          "text": "are",
+          "startMs": 73613,
+          "endMs": 73725
+        },
+        {
+          "text": "two",
+          "startMs": 73738,
+          "endMs": 73975
+        },
+        {
+          "text": "spots",
+          "startMs": 73988,
+          "endMs": 74400
+        },
+        {
+          "text": "left.",
+          "startMs": 74413,
+          "endMs": 74913
+        },
+        {
+          "text": "Want",
+          "startMs": 75775,
+          "endMs": 76038
+        },
+        {
+          "text": "me",
+          "startMs": 76050,
+          "endMs": 76138
+        },
+        {
+          "text": "to",
+          "startMs": 76150,
+          "endMs": 76213
+        },
+        {
+          "text": "sign",
+          "startMs": 76225,
+          "endMs": 76500
+        },
+        {
+          "text": "you",
+          "startMs": 76513,
+          "endMs": 76625
+        },
+        {
+          "text": "up?",
+          "startMs": 76638,
+          "endMs": 76988
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "Yes, please. I'm excited to give it a shot.",
+      "startMs": 78500,
+      "endMs": 82063,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 78500,
+          "endMs": 79000
+        },
+        {
+          "text": "please.",
+          "startMs": 79213,
+          "endMs": 79788
+        },
+        {
+          "text": "I'm",
+          "startMs": 80638,
+          "endMs": 80813
+        },
+        {
+          "text": "excited",
+          "startMs": 80825,
+          "endMs": 81225
+        },
+        {
+          "text": "to",
+          "startMs": 81238,
+          "endMs": 81325
+        },
+        {
+          "text": "give",
+          "startMs": 81338,
+          "endMs": 81500
+        },
+        {
+          "text": "it",
+          "startMs": 81513,
+          "endMs": 81588
+        },
+        {
+          "text": "a",
+          "startMs": 81600,
+          "endMs": 81638
+        },
+        {
+          "text": "shot.",
+          "startMs": 81650,
+          "endMs": 82063
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask about a class's level and schedule",
+    "Ask what's included in the price",
+    "Ask what happens if you miss a session"
+  ],
+  "preListening": [
+    "Is there a hobby you've always wanted to try?",
+    "What do you want to know before you pay for a class?"
+  ],
+  "opinions": [
+    "Trying a new hobby as an adult is brave.",
+    "Weekend classes are easier to keep up with.",
+    "Making things with your hands is relaxing."
+  ],
+  "vocabulary": [
+    {
+      "term": "beginner",
+      "meaning": "Someone who is new to something.",
+      "example": "Is there a beginner class?"
+    },
+    {
+      "term": "wheel",
+      "meaning": "The spinning machine used to shape clay.",
+      "example": "Intro to the Wheel"
+    },
+    {
+      "term": "clay",
+      "meaning": "Soft earth you shape into pots.",
+      "example": "includes clay, glazes and firing"
+    },
+    {
+      "term": "glaze",
+      "meaning": "A coating that makes pottery shiny and colorful.",
+      "example": "clay, glazes and firing"
+    },
+    {
+      "term": "messy",
+      "meaning": "Dirty and untidy.",
+      "example": "You'll get messy."
+    },
+    {
+      "term": "spot",
+      "meaning": "A place in a class or group.",
+      "example": "two spots left"
+    },
+    {
+      "term": "make (something) up",
+      "meaning": "Do something later that you missed.",
+      "example": "You can make it up during open studio hours."
+    },
+    {
+      "term": "you're in luck",
+      "meaning": "Good news, it's possible.",
+      "example": "You're in luck. There are two spots left.",
+      "kind": "idiom"
+    },
+    {
+      "term": "give it a shot",
+      "meaning": "Try something.",
+      "example": "I'm excited to give it a shot.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How long is the beginner class?",
+      "choices": [
+        "Four weeks",
+        "Six weeks",
+        "Eight weeks",
+        "One day"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "When will Davis take the class?",
+      "choices": [
+        "Tuesday evenings",
+        "Saturday mornings",
+        "Sunday afternoons",
+        "Friday nights"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What's included in the price?",
+      "choices": [
+        "Only the classes",
+        "Clay, glazes and firing",
+        "An apron",
+        "A wheel to take home"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "Something is possible after all. What can the other person say?",
+      "choices": [
+        "You're in luck.",
+        "That's not bad.",
+        "Good to know."
+      ],
+      "answer": 0,
+      "lineId": "l13",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Intro to…\"",
+      "body": "Classes for beginners in the US are often called \"Intro to…\" or \"101,\" like \"Intro to the Wheel\" or \"Cooking 101.\"",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Ask about a class or course with \"Is there a beginner…?\" and \"What's included?\"",
+    "Say \"I'd like to give it a shot\" about something new you want to try."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the class you signed up for.",
+    "keyPoints": [
+      "a pottery class for beginners",
+      "Saturday mornings",
+      "two hundred and forty dollars",
+      "two spots left"
+    ]
+  },
+  "investigation": [
+    "Find a community class near you. How much does it cost and what's included?",
+    "Learn the English words for three art or craft materials."
+  ],
+  "related": [
+    "book-club",
+    "watching-the-game"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 82875
+}

@@ -1,0 +1,1748 @@
+{
+  "id": "customs-immigration",
+  "title": "At Customs and Immigration",
+  "level": "advanced",
+  "topicId": "travel",
+  "summary": "Purpose of the trip, declarations and follow-up questions at the border.",
+  "sceneKey": "airport_gate",
+  "scene": {
+    "description": "An immigration booth at an international airport."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Traveler"
+    },
+    {
+      "id": "officer",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Border Officer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "officer",
+      "text": "Next. Passport and declaration form, please. Where are you traveling from today?",
+      "startMs": 50,
+      "endMs": 6325,
+      "words": [
+        {
+          "text": "Next.",
+          "startMs": 50,
+          "endMs": 650
+        },
+        {
+          "text": "Passport",
+          "startMs": 1500,
+          "endMs": 2025
+        },
+        {
+          "text": "and",
+          "startMs": 2038,
+          "endMs": 2138
+        },
+        {
+          "text": "declaration",
+          "startMs": 2150,
+          "endMs": 2788
+        },
+        {
+          "text": "form,",
+          "startMs": 2800,
+          "endMs": 3188
+        },
+        {
+          "text": "please.",
+          "startMs": 3375,
+          "endMs": 3925
+        },
+        {
+          "text": "Where",
+          "startMs": 4800,
+          "endMs": 5013
+        },
+        {
+          "text": "are",
+          "startMs": 5025,
+          "endMs": 5100
+        },
+        {
+          "text": "you",
+          "startMs": 5113,
+          "endMs": 5238
+        },
+        {
+          "text": "traveling",
+          "startMs": 5250,
+          "endMs": 5675
+        },
+        {
+          "text": "from",
+          "startMs": 5688,
+          "endMs": 5850
+        },
+        {
+          "text": "today?",
+          "startMs": 5863,
+          "endMs": 6325
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "traveler",
+      "text": "Good afternoon. Here you go. I'm flying in from Lisbon, with a short stop in Newark.",
+      "key": true,
+      "startMs": 7850,
+      "endMs": 14413,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 7850,
+          "endMs": 8038
+        },
+        {
+          "text": "afternoon.",
+          "startMs": 8050,
+          "endMs": 8763
+        },
+        {
+          "text": "Here",
+          "startMs": 9625,
+          "endMs": 9888
+        },
+        {
+          "text": "you",
+          "startMs": 9900,
+          "endMs": 10013
+        },
+        {
+          "text": "go.",
+          "startMs": 10025,
+          "endMs": 10400
+        },
+        {
+          "text": "I'm",
+          "startMs": 11275,
+          "endMs": 11488
+        },
+        {
+          "text": "flying",
+          "startMs": 11500,
+          "endMs": 11888
+        },
+        {
+          "text": "in",
+          "startMs": 11900,
+          "endMs": 12050
+        },
+        {
+          "text": "from",
+          "startMs": 12063,
+          "endMs": 12238
+        },
+        {
+          "text": "Lisbon,",
+          "startMs": 12250,
+          "endMs": 12688
+        },
+        {
+          "text": "with",
+          "startMs": 12925,
+          "endMs": 13063
+        },
+        {
+          "text": "a",
+          "startMs": 13075,
+          "endMs": 13125
+        },
+        {
+          "text": "short",
+          "startMs": 13138,
+          "endMs": 13450
+        },
+        {
+          "text": "stop",
+          "startMs": 13463,
+          "endMs": 13775
+        },
+        {
+          "text": "in",
+          "startMs": 13788,
+          "endMs": 13888
+        },
+        {
+          "text": "Newark.",
+          "startMs": 13900,
+          "endMs": 14413
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "officer",
+      "text": "Okay. And what's the purpose of your visit this time?",
+      "startMs": 15925,
+      "endMs": 19463,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 15925,
+          "endMs": 16463
+        },
+        {
+          "text": "And",
+          "startMs": 17313,
+          "endMs": 17500
+        },
+        {
+          "text": "what's",
+          "startMs": 17513,
+          "endMs": 17738
+        },
+        {
+          "text": "the",
+          "startMs": 17750,
+          "endMs": 17850
+        },
+        {
+          "text": "purpose",
+          "startMs": 17863,
+          "endMs": 18238
+        },
+        {
+          "text": "of",
+          "startMs": 18250,
+          "endMs": 18313
+        },
+        {
+          "text": "your",
+          "startMs": 18325,
+          "endMs": 18463
+        },
+        {
+          "text": "visit",
+          "startMs": 18475,
+          "endMs": 18800
+        },
+        {
+          "text": "this",
+          "startMs": 18813,
+          "endMs": 19013
+        },
+        {
+          "text": "time?",
+          "startMs": 19025,
+          "endMs": 19463
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "traveler",
+      "text": "It's a combination. I'm attending a three-day medical conference in Chicago, and then I'm visiting my cousin in Denver for a week.",
+      "key": true,
+      "startMs": 20975,
+      "endMs": 28775,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 20975,
+          "endMs": 21175
+        },
+        {
+          "text": "a",
+          "startMs": 21188,
+          "endMs": 21250
+        },
+        {
+          "text": "combination.",
+          "startMs": 21263,
+          "endMs": 22100
+        },
+        {
+          "text": "I'm",
+          "startMs": 22975,
+          "endMs": 23150
+        },
+        {
+          "text": "attending",
+          "startMs": 23163,
+          "endMs": 23613
+        },
+        {
+          "text": "a",
+          "startMs": 23625,
+          "endMs": 23688
+        },
+        {
+          "text": "three-day",
+          "startMs": 23700,
+          "endMs": 24088
+        },
+        {
+          "text": "medical",
+          "startMs": 24100,
+          "endMs": 24488
+        },
+        {
+          "text": "conference",
+          "startMs": 24500,
+          "endMs": 24963
+        },
+        {
+          "text": "in",
+          "startMs": 24975,
+          "endMs": 25075
+        },
+        {
+          "text": "Chicago,",
+          "startMs": 25088,
+          "endMs": 25688
+        },
+        {
+          "text": "and",
+          "startMs": 26075,
+          "endMs": 26238
+        },
+        {
+          "text": "then",
+          "startMs": 26250,
+          "endMs": 26438
+        },
+        {
+          "text": "I'm",
+          "startMs": 26450,
+          "endMs": 26588
+        },
+        {
+          "text": "visiting",
+          "startMs": 26600,
+          "endMs": 27000
+        },
+        {
+          "text": "my",
+          "startMs": 27013,
+          "endMs": 27150
+        },
+        {
+          "text": "cousin",
+          "startMs": 27163,
+          "endMs": 27525
+        },
+        {
+          "text": "in",
+          "startMs": 27538,
+          "endMs": 27650
+        },
+        {
+          "text": "Denver",
+          "startMs": 27663,
+          "endMs": 28038
+        },
+        {
+          "text": "for",
+          "startMs": 28050,
+          "endMs": 28238
+        },
+        {
+          "text": "a",
+          "startMs": 28250,
+          "endMs": 28313
+        },
+        {
+          "text": "week.",
+          "startMs": 28325,
+          "endMs": 28775
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "officer",
+      "text": "How long will you be in the country in total?",
+      "startMs": 30288,
+      "endMs": 32350,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 30288,
+          "endMs": 30513
+        },
+        {
+          "text": "long",
+          "startMs": 30525,
+          "endMs": 30788
+        },
+        {
+          "text": "will",
+          "startMs": 30800,
+          "endMs": 30925
+        },
+        {
+          "text": "you",
+          "startMs": 30938,
+          "endMs": 31063
+        },
+        {
+          "text": "be",
+          "startMs": 31075,
+          "endMs": 31225
+        },
+        {
+          "text": "in",
+          "startMs": 31238,
+          "endMs": 31313
+        },
+        {
+          "text": "the",
+          "startMs": 31325,
+          "endMs": 31413
+        },
+        {
+          "text": "country",
+          "startMs": 31425,
+          "endMs": 31763
+        },
+        {
+          "text": "in",
+          "startMs": 31775,
+          "endMs": 31888
+        },
+        {
+          "text": "total?",
+          "startMs": 31900,
+          "endMs": 32350
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "traveler",
+      "text": "Twelve days. My return flight is on the twenty-third. I have the confirmation if you'd like to see it.",
+      "startMs": 33863,
+      "endMs": 41025,
+      "words": [
+        {
+          "text": "Twelve",
+          "startMs": 33863,
+          "endMs": 34263
+        },
+        {
+          "text": "days.",
+          "startMs": 34275,
+          "endMs": 34825
+        },
+        {
+          "text": "My",
+          "startMs": 35700,
+          "endMs": 35938
+        },
+        {
+          "text": "return",
+          "startMs": 35950,
+          "endMs": 36363
+        },
+        {
+          "text": "flight",
+          "startMs": 36375,
+          "endMs": 36713
+        },
+        {
+          "text": "is",
+          "startMs": 36725,
+          "endMs": 36825
+        },
+        {
+          "text": "on",
+          "startMs": 36838,
+          "endMs": 36950
+        },
+        {
+          "text": "the",
+          "startMs": 36963,
+          "endMs": 37038
+        },
+        {
+          "text": "twenty-third.",
+          "startMs": 37050,
+          "endMs": 37838
+        },
+        {
+          "text": "I",
+          "startMs": 38713,
+          "endMs": 38850
+        },
+        {
+          "text": "have",
+          "startMs": 38863,
+          "endMs": 39075
+        },
+        {
+          "text": "the",
+          "startMs": 39088,
+          "endMs": 39175
+        },
+        {
+          "text": "confirmation",
+          "startMs": 39188,
+          "endMs": 39938
+        },
+        {
+          "text": "if",
+          "startMs": 39950,
+          "endMs": 40050
+        },
+        {
+          "text": "you'd",
+          "startMs": 40063,
+          "endMs": 40213
+        },
+        {
+          "text": "like",
+          "startMs": 40225,
+          "endMs": 40413
+        },
+        {
+          "text": "to",
+          "startMs": 40425,
+          "endMs": 40500
+        },
+        {
+          "text": "see",
+          "startMs": 40513,
+          "endMs": 40713
+        },
+        {
+          "text": "it.",
+          "startMs": 40725,
+          "endMs": 41025
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "officer",
+      "text": "Yes, please. And where will you be staying in Chicago?",
+      "startMs": 42550,
+      "endMs": 46550,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 42550,
+          "endMs": 43050
+        },
+        {
+          "text": "please.",
+          "startMs": 43263,
+          "endMs": 43838
+        },
+        {
+          "text": "And",
+          "startMs": 44688,
+          "endMs": 44875
+        },
+        {
+          "text": "where",
+          "startMs": 44888,
+          "endMs": 45100
+        },
+        {
+          "text": "will",
+          "startMs": 45113,
+          "endMs": 45213
+        },
+        {
+          "text": "you",
+          "startMs": 45225,
+          "endMs": 45325
+        },
+        {
+          "text": "be",
+          "startMs": 45338,
+          "endMs": 45463
+        },
+        {
+          "text": "staying",
+          "startMs": 45475,
+          "endMs": 45825
+        },
+        {
+          "text": "in",
+          "startMs": 45838,
+          "endMs": 45925
+        },
+        {
+          "text": "Chicago?",
+          "startMs": 45938,
+          "endMs": 46550
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "traveler",
+      "text": "At the conference hotel, the Lakeshore Grand. Here's my registration letter for the conference, too.",
+      "key": true,
+      "startMs": 48075,
+      "endMs": 54363,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 48075,
+          "endMs": 48263
+        },
+        {
+          "text": "the",
+          "startMs": 48275,
+          "endMs": 48363
+        },
+        {
+          "text": "conference",
+          "startMs": 48375,
+          "endMs": 48850
+        },
+        {
+          "text": "hotel,",
+          "startMs": 48863,
+          "endMs": 49400
+        },
+        {
+          "text": "the",
+          "startMs": 49538,
+          "endMs": 49638
+        },
+        {
+          "text": "Lakeshore",
+          "startMs": 49650,
+          "endMs": 50100
+        },
+        {
+          "text": "Grand.",
+          "startMs": 50113,
+          "endMs": 50625
+        },
+        {
+          "text": "Here's",
+          "startMs": 51488,
+          "endMs": 51800
+        },
+        {
+          "text": "my",
+          "startMs": 51813,
+          "endMs": 51975
+        },
+        {
+          "text": "registration",
+          "startMs": 51988,
+          "endMs": 52725
+        },
+        {
+          "text": "letter",
+          "startMs": 52738,
+          "endMs": 53013
+        },
+        {
+          "text": "for",
+          "startMs": 53025,
+          "endMs": 53125
+        },
+        {
+          "text": "the",
+          "startMs": 53138,
+          "endMs": 53225
+        },
+        {
+          "text": "conference,",
+          "startMs": 53238,
+          "endMs": 53813
+        },
+        {
+          "text": "too.",
+          "startMs": 53950,
+          "endMs": 54363
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "officer",
+      "text": "Thank you. Have you visited the United States before? And what do you do for work?",
+      "startMs": 55875,
+      "endMs": 61738,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 55875,
+          "endMs": 56150
+        },
+        {
+          "text": "you.",
+          "startMs": 56163,
+          "endMs": 56475
+        },
+        {
+          "text": "Have",
+          "startMs": 57338,
+          "endMs": 57513
+        },
+        {
+          "text": "you",
+          "startMs": 57525,
+          "endMs": 57625
+        },
+        {
+          "text": "visited",
+          "startMs": 57638,
+          "endMs": 58025
+        },
+        {
+          "text": "the",
+          "startMs": 58038,
+          "endMs": 58088
+        },
+        {
+          "text": "United",
+          "startMs": 58100,
+          "endMs": 58550
+        },
+        {
+          "text": "States",
+          "startMs": 58563,
+          "endMs": 58900
+        },
+        {
+          "text": "before?",
+          "startMs": 58913,
+          "endMs": 59488
+        },
+        {
+          "text": "And",
+          "startMs": 60363,
+          "endMs": 60550
+        },
+        {
+          "text": "what",
+          "startMs": 60563,
+          "endMs": 60713
+        },
+        {
+          "text": "do",
+          "startMs": 60725,
+          "endMs": 60800
+        },
+        {
+          "text": "you",
+          "startMs": 60813,
+          "endMs": 60938
+        },
+        {
+          "text": "do",
+          "startMs": 60950,
+          "endMs": 61125
+        },
+        {
+          "text": "for",
+          "startMs": 61138,
+          "endMs": 61313
+        },
+        {
+          "text": "work?",
+          "startMs": 61325,
+          "endMs": 61738
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "traveler",
+      "text": "Yes, twice, both times for vacation, about four years ago. I'm a pediatric nurse at a children's hospital in Lisbon, and I'm presenting a poster on patient safety at the conference. My hospital is paying for the trip.",
+      "startMs": 63263,
+      "endMs": 77613,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 63263,
+          "endMs": 63738
+        },
+        {
+          "text": "twice,",
+          "startMs": 63925,
+          "endMs": 64425
+        },
+        {
+          "text": "both",
+          "startMs": 64588,
+          "endMs": 64825
+        },
+        {
+          "text": "times",
+          "startMs": 64838,
+          "endMs": 65225
+        },
+        {
+          "text": "for",
+          "startMs": 65238,
+          "endMs": 65350
+        },
+        {
+          "text": "vacation,",
+          "startMs": 65363,
+          "endMs": 65938
+        },
+        {
+          "text": "about",
+          "startMs": 66125,
+          "endMs": 66388
+        },
+        {
+          "text": "four",
+          "startMs": 66400,
+          "endMs": 66650
+        },
+        {
+          "text": "years",
+          "startMs": 66663,
+          "endMs": 66913
+        },
+        {
+          "text": "ago.",
+          "startMs": 66925,
+          "endMs": 67338
+        },
+        {
+          "text": "I'm",
+          "startMs": 68200,
+          "endMs": 68400
+        },
+        {
+          "text": "a",
+          "startMs": 68413,
+          "endMs": 68475
+        },
+        {
+          "text": "pediatric",
+          "startMs": 68488,
+          "endMs": 69200
+        },
+        {
+          "text": "nurse",
+          "startMs": 69213,
+          "endMs": 69525
+        },
+        {
+          "text": "at",
+          "startMs": 69538,
+          "endMs": 69625
+        },
+        {
+          "text": "a",
+          "startMs": 69638,
+          "endMs": 69688
+        },
+        {
+          "text": "children's",
+          "startMs": 69700,
+          "endMs": 70150
+        },
+        {
+          "text": "hospital",
+          "startMs": 70163,
+          "endMs": 70638
+        },
+        {
+          "text": "in",
+          "startMs": 70650,
+          "endMs": 70763
+        },
+        {
+          "text": "Lisbon,",
+          "startMs": 70775,
+          "endMs": 71238
+        },
+        {
+          "text": "and",
+          "startMs": 71613,
+          "endMs": 71738
+        },
+        {
+          "text": "I'm",
+          "startMs": 71750,
+          "endMs": 71863
+        },
+        {
+          "text": "presenting",
+          "startMs": 71875,
+          "endMs": 72338
+        },
+        {
+          "text": "a",
+          "startMs": 72350,
+          "endMs": 72413
+        },
+        {
+          "text": "poster",
+          "startMs": 72425,
+          "endMs": 72925
+        },
+        {
+          "text": "on",
+          "startMs": 72938,
+          "endMs": 73075
+        },
+        {
+          "text": "patient",
+          "startMs": 73088,
+          "endMs": 73500
+        },
+        {
+          "text": "safety",
+          "startMs": 73513,
+          "endMs": 73925
+        },
+        {
+          "text": "at",
+          "startMs": 73938,
+          "endMs": 74000
+        },
+        {
+          "text": "the",
+          "startMs": 74013,
+          "endMs": 74088
+        },
+        {
+          "text": "conference.",
+          "startMs": 74100,
+          "endMs": 74775
+        },
+        {
+          "text": "My",
+          "startMs": 75650,
+          "endMs": 75888
+        },
+        {
+          "text": "hospital",
+          "startMs": 75900,
+          "endMs": 76425
+        },
+        {
+          "text": "is",
+          "startMs": 76438,
+          "endMs": 76575
+        },
+        {
+          "text": "paying",
+          "startMs": 76588,
+          "endMs": 76913
+        },
+        {
+          "text": "for",
+          "startMs": 76925,
+          "endMs": 77050
+        },
+        {
+          "text": "the",
+          "startMs": 77063,
+          "endMs": 77150
+        },
+        {
+          "text": "trip.",
+          "startMs": 77163,
+          "endMs": 77613
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "officer",
+      "text": "Okay. On your form, you checked yes for food items. What are you bringing?",
+      "startMs": 79125,
+      "endMs": 84838,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 79125,
+          "endMs": 79663
+        },
+        {
+          "text": "On",
+          "startMs": 80513,
+          "endMs": 80688
+        },
+        {
+          "text": "your",
+          "startMs": 80700,
+          "endMs": 80813
+        },
+        {
+          "text": "form,",
+          "startMs": 80825,
+          "endMs": 81225
+        },
+        {
+          "text": "you",
+          "startMs": 81425,
+          "endMs": 81538
+        },
+        {
+          "text": "checked",
+          "startMs": 81550,
+          "endMs": 81825
+        },
+        {
+          "text": "yes",
+          "startMs": 81838,
+          "endMs": 82050
+        },
+        {
+          "text": "for",
+          "startMs": 82063,
+          "endMs": 82175
+        },
+        {
+          "text": "food",
+          "startMs": 82188,
+          "endMs": 82450
+        },
+        {
+          "text": "items.",
+          "startMs": 82463,
+          "endMs": 82975
+        },
+        {
+          "text": "What",
+          "startMs": 83850,
+          "endMs": 84025
+        },
+        {
+          "text": "are",
+          "startMs": 84038,
+          "endMs": 84100
+        },
+        {
+          "text": "you",
+          "startMs": 84113,
+          "endMs": 84250
+        },
+        {
+          "text": "bringing?",
+          "startMs": 84263,
+          "endMs": 84838
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "traveler",
+      "text": "Some cheese and two boxes of Portuguese pastries for my cousin. The cheese is hard cheese, and everything is sealed in its original packaging.",
+      "key": true,
+      "startMs": 86363,
+      "endMs": 95113,
+      "words": [
+        {
+          "text": "Some",
+          "startMs": 86363,
+          "endMs": 86713
+        },
+        {
+          "text": "cheese",
+          "startMs": 86725,
+          "endMs": 87088
+        },
+        {
+          "text": "and",
+          "startMs": 87100,
+          "endMs": 87225
+        },
+        {
+          "text": "two",
+          "startMs": 87238,
+          "endMs": 87438
+        },
+        {
+          "text": "boxes",
+          "startMs": 87450,
+          "endMs": 87900
+        },
+        {
+          "text": "of",
+          "startMs": 87913,
+          "endMs": 88013
+        },
+        {
+          "text": "Portuguese",
+          "startMs": 88025,
+          "endMs": 88625
+        },
+        {
+          "text": "pastries",
+          "startMs": 88638,
+          "endMs": 89200
+        },
+        {
+          "text": "for",
+          "startMs": 89213,
+          "endMs": 89338
+        },
+        {
+          "text": "my",
+          "startMs": 89350,
+          "endMs": 89500
+        },
+        {
+          "text": "cousin.",
+          "startMs": 89513,
+          "endMs": 90000
+        },
+        {
+          "text": "The",
+          "startMs": 90875,
+          "endMs": 91038
+        },
+        {
+          "text": "cheese",
+          "startMs": 91050,
+          "endMs": 91425
+        },
+        {
+          "text": "is",
+          "startMs": 91438,
+          "endMs": 91550
+        },
+        {
+          "text": "hard",
+          "startMs": 91563,
+          "endMs": 91850
+        },
+        {
+          "text": "cheese,",
+          "startMs": 91863,
+          "endMs": 92325
+        },
+        {
+          "text": "and",
+          "startMs": 92588,
+          "endMs": 92763
+        },
+        {
+          "text": "everything",
+          "startMs": 92775,
+          "endMs": 93238
+        },
+        {
+          "text": "is",
+          "startMs": 93250,
+          "endMs": 93375
+        },
+        {
+          "text": "sealed",
+          "startMs": 93388,
+          "endMs": 93763
+        },
+        {
+          "text": "in",
+          "startMs": 93775,
+          "endMs": 93850
+        },
+        {
+          "text": "its",
+          "startMs": 93863,
+          "endMs": 93988
+        },
+        {
+          "text": "original",
+          "startMs": 94000,
+          "endMs": 94450
+        },
+        {
+          "text": "packaging.",
+          "startMs": 94463,
+          "endMs": 95113
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "officer",
+      "text": "Hard cheese and packaged baked goods are usually fine. Any fresh fruit, meat or plants?",
+      "startMs": 96638,
+      "endMs": 102813,
+      "words": [
+        {
+          "text": "Hard",
+          "startMs": 96638,
+          "endMs": 96975
+        },
+        {
+          "text": "cheese",
+          "startMs": 96988,
+          "endMs": 97388
+        },
+        {
+          "text": "and",
+          "startMs": 97400,
+          "endMs": 97500
+        },
+        {
+          "text": "packaged",
+          "startMs": 97513,
+          "endMs": 97988
+        },
+        {
+          "text": "baked",
+          "startMs": 98000,
+          "endMs": 98238
+        },
+        {
+          "text": "goods",
+          "startMs": 98250,
+          "endMs": 98650
+        },
+        {
+          "text": "are",
+          "startMs": 98663,
+          "endMs": 98750
+        },
+        {
+          "text": "usually",
+          "startMs": 98763,
+          "endMs": 99163
+        },
+        {
+          "text": "fine.",
+          "startMs": 99175,
+          "endMs": 99663
+        },
+        {
+          "text": "Any",
+          "startMs": 100538,
+          "endMs": 100788
+        },
+        {
+          "text": "fresh",
+          "startMs": 100800,
+          "endMs": 101088
+        },
+        {
+          "text": "fruit,",
+          "startMs": 101100,
+          "endMs": 101463
+        },
+        {
+          "text": "meat",
+          "startMs": 101675,
+          "endMs": 101975
+        },
+        {
+          "text": "or",
+          "startMs": 102063,
+          "endMs": 102225
+        },
+        {
+          "text": "plants?",
+          "startMs": 102238,
+          "endMs": 102813
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "traveler",
+      "text": "No, nothing like that. I wanted to be careful, so I checked the rules on the government website before I packed. I left the sausages my aunt wanted to send at home.",
+      "direction": "laughing",
+      "startMs": 104338,
+      "endMs": 115250,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 104338,
+          "endMs": 104738
+        },
+        {
+          "text": "nothing",
+          "startMs": 104925,
+          "endMs": 105275
+        },
+        {
+          "text": "like",
+          "startMs": 105288,
+          "endMs": 105500
+        },
+        {
+          "text": "that.",
+          "startMs": 105513,
+          "endMs": 105925
+        },
+        {
+          "text": "I",
+          "startMs": 106788,
+          "endMs": 106925
+        },
+        {
+          "text": "wanted",
+          "startMs": 106938,
+          "endMs": 107275
+        },
+        {
+          "text": "to",
+          "startMs": 107288,
+          "endMs": 107363
+        },
+        {
+          "text": "be",
+          "startMs": 107375,
+          "endMs": 107500
+        },
+        {
+          "text": "careful,",
+          "startMs": 107513,
+          "endMs": 108050
+        },
+        {
+          "text": "so",
+          "startMs": 108288,
+          "endMs": 108438
+        },
+        {
+          "text": "I",
+          "startMs": 108450,
+          "endMs": 108550
+        },
+        {
+          "text": "checked",
+          "startMs": 108563,
+          "endMs": 108838
+        },
+        {
+          "text": "the",
+          "startMs": 108850,
+          "endMs": 108950
+        },
+        {
+          "text": "rules",
+          "startMs": 108963,
+          "endMs": 109313
+        },
+        {
+          "text": "on",
+          "startMs": 109325,
+          "endMs": 109425
+        },
+        {
+          "text": "the",
+          "startMs": 109438,
+          "endMs": 109525
+        },
+        {
+          "text": "government",
+          "startMs": 109538,
+          "endMs": 109963
+        },
+        {
+          "text": "website",
+          "startMs": 109975,
+          "endMs": 110525
+        },
+        {
+          "text": "before",
+          "startMs": 110538,
+          "endMs": 110850
+        },
+        {
+          "text": "I",
+          "startMs": 110863,
+          "endMs": 110938
+        },
+        {
+          "text": "packed.",
+          "startMs": 110950,
+          "endMs": 111475
+        },
+        {
+          "text": "I",
+          "startMs": 112350,
+          "endMs": 112488
+        },
+        {
+          "text": "left",
+          "startMs": 112500,
+          "endMs": 112875
+        },
+        {
+          "text": "the",
+          "startMs": 112888,
+          "endMs": 112988
+        },
+        {
+          "text": "sausages",
+          "startMs": 113000,
+          "endMs": 113588
+        },
+        {
+          "text": "my",
+          "startMs": 113600,
+          "endMs": 113750
+        },
+        {
+          "text": "aunt",
+          "startMs": 113763,
+          "endMs": 114038
+        },
+        {
+          "text": "wanted",
+          "startMs": 114050,
+          "endMs": 114375
+        },
+        {
+          "text": "to",
+          "startMs": 114388,
+          "endMs": 114450
+        },
+        {
+          "text": "send",
+          "startMs": 114463,
+          "endMs": 114750
+        },
+        {
+          "text": "at",
+          "startMs": 114763,
+          "endMs": 114825
+        },
+        {
+          "text": "home.",
+          "startMs": 114838,
+          "endMs": 115250
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "officer",
+      "text": "Smart move. Those would have been taken. I appreciate your honesty. You're all set. Baggage claim is down the stairs on your left. Enjoy the conference and your visit.",
+      "key": true,
+      "startMs": 116775,
+      "endMs": 129763,
+      "words": [
+        {
+          "text": "Smart",
+          "startMs": 116775,
+          "endMs": 117213
+        },
+        {
+          "text": "move.",
+          "startMs": 117225,
+          "endMs": 117675
+        },
+        {
+          "text": "Those",
+          "startMs": 118550,
+          "endMs": 118925
+        },
+        {
+          "text": "would",
+          "startMs": 118938,
+          "endMs": 119038
+        },
+        {
+          "text": "have",
+          "startMs": 119050,
+          "endMs": 119163
+        },
+        {
+          "text": "been",
+          "startMs": 119175,
+          "endMs": 119338
+        },
+        {
+          "text": "taken.",
+          "startMs": 119350,
+          "endMs": 119825
+        },
+        {
+          "text": "I",
+          "startMs": 120700,
+          "endMs": 120863
+        },
+        {
+          "text": "appreciate",
+          "startMs": 120875,
+          "endMs": 121388
+        },
+        {
+          "text": "your",
+          "startMs": 121400,
+          "endMs": 121550
+        },
+        {
+          "text": "honesty.",
+          "startMs": 121563,
+          "endMs": 122113
+        },
+        {
+          "text": "You're",
+          "startMs": 122975,
+          "endMs": 123213
+        },
+        {
+          "text": "all",
+          "startMs": 123225,
+          "endMs": 123450
+        },
+        {
+          "text": "set.",
+          "startMs": 123463,
+          "endMs": 123875
+        },
+        {
+          "text": "Baggage",
+          "startMs": 124738,
+          "endMs": 125200
+        },
+        {
+          "text": "claim",
+          "startMs": 125213,
+          "endMs": 125500
+        },
+        {
+          "text": "is",
+          "startMs": 125513,
+          "endMs": 125625
+        },
+        {
+          "text": "down",
+          "startMs": 125638,
+          "endMs": 125863
+        },
+        {
+          "text": "the",
+          "startMs": 125875,
+          "endMs": 125938
+        },
+        {
+          "text": "stairs",
+          "startMs": 125950,
+          "endMs": 126350
+        },
+        {
+          "text": "on",
+          "startMs": 126363,
+          "endMs": 126475
+        },
+        {
+          "text": "your",
+          "startMs": 126488,
+          "endMs": 126588
+        },
+        {
+          "text": "left.",
+          "startMs": 126600,
+          "endMs": 127025
+        },
+        {
+          "text": "Enjoy",
+          "startMs": 127900,
+          "endMs": 128325
+        },
+        {
+          "text": "the",
+          "startMs": 128338,
+          "endMs": 128463
+        },
+        {
+          "text": "conference",
+          "startMs": 128475,
+          "endMs": 128975
+        },
+        {
+          "text": "and",
+          "startMs": 128988,
+          "endMs": 129188
+        },
+        {
+          "text": "your",
+          "startMs": 129200,
+          "endMs": 129338
+        },
+        {
+          "text": "visit.",
+          "startMs": 129350,
+          "endMs": 129763
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Answer border questions clearly and briefly",
+    "Give documents before you're asked",
+    "Declare items honestly"
+  ],
+  "preListening": [
+    "What questions do border officers usually ask?",
+    "Why is it important to declare food when you travel?"
+  ],
+  "opinions": [
+    "Short, clear answers are best at the border.",
+    "It's better to declare something than risk a fine.",
+    "Bringing food gifts across borders isn't worth the trouble."
+  ],
+  "vocabulary": [
+    {
+      "term": "purpose",
+      "meaning": "The reason for something.",
+      "example": "What's the purpose of your visit?"
+    },
+    {
+      "term": "a combination",
+      "meaning": "A mix of two or more things.",
+      "example": "It's a combination."
+    },
+    {
+      "term": "in total",
+      "meaning": "All together.",
+      "example": "How long will you be in the country in total?"
+    },
+    {
+      "term": "registration letter",
+      "meaning": "A document showing you signed up for an event.",
+      "example": "my registration letter for the conference"
+    },
+    {
+      "term": "pediatric",
+      "meaning": "Related to children's medicine.",
+      "example": "a pediatric nurse"
+    },
+    {
+      "term": "poster",
+      "meaning": "A large printed summary of research shown at a conference.",
+      "example": "presenting a poster"
+    },
+    {
+      "term": "declare",
+      "meaning": "Officially tell customs what you're bringing.",
+      "example": "declare items honestly"
+    },
+    {
+      "term": "sealed",
+      "meaning": "Closed so nothing can get in or out.",
+      "example": "sealed in its original packaging"
+    },
+    {
+      "term": "baked goods",
+      "meaning": "Breads, cakes and pastries.",
+      "example": "packaged baked goods are usually fine"
+    },
+    {
+      "term": "You're all set",
+      "meaning": "Everything is finished; you can go.",
+      "example": "You're all set.",
+      "kind": "idiom"
+    },
+    {
+      "term": "nothing like that",
+      "meaning": "None of those things.",
+      "example": "No, nothing like that.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where is Aria flying from?",
+      "choices": [
+        "Madrid",
+        "Lisbon",
+        "Paris",
+        "Chicago"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What are the two purposes of her trip?",
+      "choices": [
+        "Work and shopping",
+        "A medical conference and visiting her cousin",
+        "A vacation only",
+        "A job interview"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "How long will she stay?",
+      "choices": [
+        "Three days",
+        "A week",
+        "Twelve days",
+        "A month"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q4",
+      "question": "What food is she bringing?",
+      "choices": [
+        "Fresh fruit",
+        "Hard cheese and packaged pastries",
+        "Meat",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "An officer asks the purpose of your trip and you have two reasons. How can you answer?",
+      "choices": [
+        "It's a combination. I'm attending… and then I'm visiting…",
+        "Just stuff.",
+        "Why do you need to know?"
+      ],
+      "answer": 0,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Short and complete",
+      "body": "At the border, answer exactly what's asked, add the key detail (dates, place), and offer documents. Long stories can cause more questions.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Declaring food",
+      "body": "Many countries allow hard cheese and packaged baked goods but not fresh fruit, meat or plants. Declaring is always safer than not.",
+      "lineId": "l13"
+    }
+  ],
+  "postListening": [
+    "Practice answering \"What's the purpose of your visit?\" and \"How long will you stay?\" in one sentence each.",
+    "Describe something you'd bring as a gift and how it's packed."
+  ],
+  "retell": {
+    "prompt": "Tell your cousin how the border went.",
+    "keyPoints": [
+      "a conference in Chicago, then a week in Denver",
+      "twelve days in total",
+      "showed the return flight and registration letter",
+      "declared cheese and pastries"
+    ]
+  },
+  "investigation": [
+    "Look up what food you can bring into one country you'd like to visit.",
+    "Write your own answers to five common border questions."
+  ],
+  "related": [
+    "missed-connection",
+    "hotel-checkin"
+  ],
+  "durationMs": 130575
+}

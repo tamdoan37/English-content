@@ -1,0 +1,864 @@
+{
+  "id": "library-card",
+  "title": "Getting a Library Card",
+  "level": "beginner",
+  "topicId": "school-study",
+  "summary": "Signing up for a library card and borrowing your first books.",
+  "sceneKey": "library_stacks",
+  "scene": {
+    "description": "The front desk of a quiet public library."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "visitor",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Visitor"
+    },
+    {
+      "id": "librarian",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Librarian"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "visitor",
+      "text": "Hi. I'd like to get a library card, please.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 3625,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 50,
+          "endMs": 500
+        },
+        {
+          "text": "I'd",
+          "startMs": 1350,
+          "endMs": 1550
+        },
+        {
+          "text": "like",
+          "startMs": 1563,
+          "endMs": 1700
+        },
+        {
+          "text": "to",
+          "startMs": 1713,
+          "endMs": 1813
+        },
+        {
+          "text": "get",
+          "startMs": 1825,
+          "endMs": 1950
+        },
+        {
+          "text": "a",
+          "startMs": 1963,
+          "endMs": 2025
+        },
+        {
+          "text": "library",
+          "startMs": 2038,
+          "endMs": 2513
+        },
+        {
+          "text": "card,",
+          "startMs": 2525,
+          "endMs": 2900
+        },
+        {
+          "text": "please.",
+          "startMs": 3100,
+          "endMs": 3625
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "librarian",
+      "text": "Of course! Do you live in the city?",
+      "startMs": 5138,
+      "endMs": 7788,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 5138,
+          "endMs": 5325
+        },
+        {
+          "text": "course!",
+          "startMs": 5338,
+          "endMs": 5863
+        },
+        {
+          "text": "Do",
+          "startMs": 6725,
+          "endMs": 6863
+        },
+        {
+          "text": "you",
+          "startMs": 6875,
+          "endMs": 6988
+        },
+        {
+          "text": "live",
+          "startMs": 7000,
+          "endMs": 7188
+        },
+        {
+          "text": "in",
+          "startMs": 7200,
+          "endMs": 7288
+        },
+        {
+          "text": "the",
+          "startMs": 7300,
+          "endMs": 7388
+        },
+        {
+          "text": "city?",
+          "startMs": 7400,
+          "endMs": 7788
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "visitor",
+      "text": "Yes, I just moved here. Here's my ID and a letter with my address.",
+      "key": true,
+      "startMs": 9300,
+      "endMs": 14200,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 9300,
+          "endMs": 9763
+        },
+        {
+          "text": "I",
+          "startMs": 9938,
+          "endMs": 10013
+        },
+        {
+          "text": "just",
+          "startMs": 10025,
+          "endMs": 10250
+        },
+        {
+          "text": "moved",
+          "startMs": 10263,
+          "endMs": 10575
+        },
+        {
+          "text": "here.",
+          "startMs": 10588,
+          "endMs": 10888
+        },
+        {
+          "text": "Here's",
+          "startMs": 11750,
+          "endMs": 12075
+        },
+        {
+          "text": "my",
+          "startMs": 12088,
+          "endMs": 12288
+        },
+        {
+          "text": "ID",
+          "startMs": 12300,
+          "endMs": 12800
+        },
+        {
+          "text": "and",
+          "startMs": 12813,
+          "endMs": 12950
+        },
+        {
+          "text": "a",
+          "startMs": 12963,
+          "endMs": 13013
+        },
+        {
+          "text": "letter",
+          "startMs": 13025,
+          "endMs": 13288
+        },
+        {
+          "text": "with",
+          "startMs": 13300,
+          "endMs": 13413
+        },
+        {
+          "text": "my",
+          "startMs": 13425,
+          "endMs": 13613
+        },
+        {
+          "text": "address.",
+          "startMs": 13625,
+          "endMs": 14200
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "librarian",
+      "text": "Perfect. Just fill out this short form, and I'll make your card.",
+      "startMs": 15713,
+      "endMs": 19975,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 15713,
+          "endMs": 16413
+        },
+        {
+          "text": "Just",
+          "startMs": 17263,
+          "endMs": 17613
+        },
+        {
+          "text": "fill",
+          "startMs": 17625,
+          "endMs": 17813
+        },
+        {
+          "text": "out",
+          "startMs": 17825,
+          "endMs": 17988
+        },
+        {
+          "text": "this",
+          "startMs": 18000,
+          "endMs": 18125
+        },
+        {
+          "text": "short",
+          "startMs": 18138,
+          "endMs": 18413
+        },
+        {
+          "text": "form,",
+          "startMs": 18425,
+          "endMs": 18750
+        },
+        {
+          "text": "and",
+          "startMs": 18938,
+          "endMs": 19025
+        },
+        {
+          "text": "I'll",
+          "startMs": 19038,
+          "endMs": 19138
+        },
+        {
+          "text": "make",
+          "startMs": 19150,
+          "endMs": 19363
+        },
+        {
+          "text": "your",
+          "startMs": 19375,
+          "endMs": 19475
+        },
+        {
+          "text": "card.",
+          "startMs": 19488,
+          "endMs": 19975
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "visitor",
+      "text": "Is there a fee?",
+      "startMs": 21488,
+      "endMs": 22400,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 21488,
+          "endMs": 21700
+        },
+        {
+          "text": "there",
+          "startMs": 21713,
+          "endMs": 21913
+        },
+        {
+          "text": "a",
+          "startMs": 21925,
+          "endMs": 21975
+        },
+        {
+          "text": "fee?",
+          "startMs": 21988,
+          "endMs": 22400
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "librarian",
+      "text": "Nope, it's free for anyone who lives in the city.",
+      "direction": "cheerful",
+      "startMs": 23925,
+      "endMs": 26725,
+      "words": [
+        {
+          "text": "Nope,",
+          "startMs": 23925,
+          "endMs": 24363
+        },
+        {
+          "text": "it's",
+          "startMs": 24525,
+          "endMs": 24763
+        },
+        {
+          "text": "free",
+          "startMs": 24775,
+          "endMs": 25025
+        },
+        {
+          "text": "for",
+          "startMs": 25038,
+          "endMs": 25225
+        },
+        {
+          "text": "anyone",
+          "startMs": 25238,
+          "endMs": 25650
+        },
+        {
+          "text": "who",
+          "startMs": 25663,
+          "endMs": 25775
+        },
+        {
+          "text": "lives",
+          "startMs": 25788,
+          "endMs": 26050
+        },
+        {
+          "text": "in",
+          "startMs": 26063,
+          "endMs": 26163
+        },
+        {
+          "text": "the",
+          "startMs": 26175,
+          "endMs": 26263
+        },
+        {
+          "text": "city.",
+          "startMs": 26275,
+          "endMs": 26725
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "visitor",
+      "text": "Great. How many books can I borrow?",
+      "key": true,
+      "startMs": 28238,
+      "endMs": 30950,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 28238,
+          "endMs": 28650
+        },
+        {
+          "text": "How",
+          "startMs": 29500,
+          "endMs": 29700
+        },
+        {
+          "text": "many",
+          "startMs": 29713,
+          "endMs": 29913
+        },
+        {
+          "text": "books",
+          "startMs": 29925,
+          "endMs": 30188
+        },
+        {
+          "text": "can",
+          "startMs": 30200,
+          "endMs": 30338
+        },
+        {
+          "text": "I",
+          "startMs": 30350,
+          "endMs": 30425
+        },
+        {
+          "text": "borrow?",
+          "startMs": 30438,
+          "endMs": 30950
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "librarian",
+      "text": "Up to ten at a time. You can keep them for three weeks.",
+      "startMs": 32475,
+      "endMs": 36400,
+      "words": [
+        {
+          "text": "Up",
+          "startMs": 32475,
+          "endMs": 32675
+        },
+        {
+          "text": "to",
+          "startMs": 32688,
+          "endMs": 32788
+        },
+        {
+          "text": "ten",
+          "startMs": 32800,
+          "endMs": 33125
+        },
+        {
+          "text": "at",
+          "startMs": 33138,
+          "endMs": 33225
+        },
+        {
+          "text": "a",
+          "startMs": 33238,
+          "endMs": 33300
+        },
+        {
+          "text": "time.",
+          "startMs": 33313,
+          "endMs": 33813
+        },
+        {
+          "text": "You",
+          "startMs": 34675,
+          "endMs": 34838
+        },
+        {
+          "text": "can",
+          "startMs": 34850,
+          "endMs": 35013
+        },
+        {
+          "text": "keep",
+          "startMs": 35025,
+          "endMs": 35250
+        },
+        {
+          "text": "them",
+          "startMs": 35263,
+          "endMs": 35450
+        },
+        {
+          "text": "for",
+          "startMs": 35463,
+          "endMs": 35613
+        },
+        {
+          "text": "three",
+          "startMs": 35625,
+          "endMs": 35863
+        },
+        {
+          "text": "weeks.",
+          "startMs": 35875,
+          "endMs": 36400
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "visitor",
+      "text": "And what if I need more time?",
+      "startMs": 37913,
+      "endMs": 39425,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 37913,
+          "endMs": 38100
+        },
+        {
+          "text": "what",
+          "startMs": 38113,
+          "endMs": 38250
+        },
+        {
+          "text": "if",
+          "startMs": 38263,
+          "endMs": 38363
+        },
+        {
+          "text": "I",
+          "startMs": 38375,
+          "endMs": 38450
+        },
+        {
+          "text": "need",
+          "startMs": 38463,
+          "endMs": 38713
+        },
+        {
+          "text": "more",
+          "startMs": 38725,
+          "endMs": 38938
+        },
+        {
+          "text": "time?",
+          "startMs": 38950,
+          "endMs": 39425
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "librarian",
+      "text": "You can renew them online, as long as nobody else is waiting for them.",
+      "startMs": 40950,
+      "endMs": 44613,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 40950,
+          "endMs": 41138
+        },
+        {
+          "text": "can",
+          "startMs": 41150,
+          "endMs": 41300
+        },
+        {
+          "text": "renew",
+          "startMs": 41313,
+          "endMs": 41575
+        },
+        {
+          "text": "them",
+          "startMs": 41588,
+          "endMs": 41750
+        },
+        {
+          "text": "online,",
+          "startMs": 41763,
+          "endMs": 42275
+        },
+        {
+          "text": "as",
+          "startMs": 42563,
+          "endMs": 42688
+        },
+        {
+          "text": "long",
+          "startMs": 42700,
+          "endMs": 42950
+        },
+        {
+          "text": "as",
+          "startMs": 42963,
+          "endMs": 43075
+        },
+        {
+          "text": "nobody",
+          "startMs": 43088,
+          "endMs": 43463
+        },
+        {
+          "text": "else",
+          "startMs": 43475,
+          "endMs": 43725
+        },
+        {
+          "text": "is",
+          "startMs": 43738,
+          "endMs": 43850
+        },
+        {
+          "text": "waiting",
+          "startMs": 43863,
+          "endMs": 44163
+        },
+        {
+          "text": "for",
+          "startMs": 44175,
+          "endMs": 44300
+        },
+        {
+          "text": "them.",
+          "startMs": 44313,
+          "endMs": 44613
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "visitor",
+      "text": "That's easy. Where can I find books for learning English?",
+      "key": true,
+      "startMs": 46125,
+      "endMs": 49913,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 46125,
+          "endMs": 46488
+        },
+        {
+          "text": "easy.",
+          "startMs": 46500,
+          "endMs": 46938
+        },
+        {
+          "text": "Where",
+          "startMs": 47800,
+          "endMs": 48038
+        },
+        {
+          "text": "can",
+          "startMs": 48050,
+          "endMs": 48175
+        },
+        {
+          "text": "I",
+          "startMs": 48188,
+          "endMs": 48275
+        },
+        {
+          "text": "find",
+          "startMs": 48288,
+          "endMs": 48638
+        },
+        {
+          "text": "books",
+          "startMs": 48650,
+          "endMs": 48900
+        },
+        {
+          "text": "for",
+          "startMs": 48913,
+          "endMs": 49038
+        },
+        {
+          "text": "learning",
+          "startMs": 49050,
+          "endMs": 49363
+        },
+        {
+          "text": "English?",
+          "startMs": 49375,
+          "endMs": 49913
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "librarian",
+      "text": "Second floor, near the windows. Here's your card. Happy reading!",
+      "startMs": 51425,
+      "endMs": 57063,
+      "words": [
+        {
+          "text": "Second",
+          "startMs": 51425,
+          "endMs": 51913
+        },
+        {
+          "text": "floor,",
+          "startMs": 51925,
+          "endMs": 52275
+        },
+        {
+          "text": "near",
+          "startMs": 52488,
+          "endMs": 52663
+        },
+        {
+          "text": "the",
+          "startMs": 52675,
+          "endMs": 52775
+        },
+        {
+          "text": "windows.",
+          "startMs": 52788,
+          "endMs": 53463
+        },
+        {
+          "text": "Here's",
+          "startMs": 54338,
+          "endMs": 54675
+        },
+        {
+          "text": "your",
+          "startMs": 54688,
+          "endMs": 54825
+        },
+        {
+          "text": "card.",
+          "startMs": 54838,
+          "endMs": 55325
+        },
+        {
+          "text": "Happy",
+          "startMs": 56188,
+          "endMs": 56575
+        },
+        {
+          "text": "reading!",
+          "startMs": 56588,
+          "endMs": 57063
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for a library card",
+    "Ask how long you can keep something",
+    "Ask where to find a section"
+  ],
+  "preListening": [
+    "Do you use a library? What do you borrow?",
+    "What do you need to sign up for something in a new city?"
+  ],
+  "opinions": [
+    "Libraries are still useful today.",
+    "Reading books is a good way to learn English.",
+    "Three weeks is enough time to read a book."
+  ],
+  "vocabulary": [
+    {
+      "term": "library card",
+      "meaning": "A card that lets you borrow books.",
+      "example": "I'd like to get a library card."
+    },
+    {
+      "term": "borrow",
+      "meaning": "Take something and give it back later.",
+      "example": "How many books can I borrow?"
+    },
+    {
+      "term": "at a time",
+      "meaning": "Together, at the same moment.",
+      "example": "Up to ten at a time."
+    },
+    {
+      "term": "renew",
+      "meaning": "Get more time to keep something.",
+      "example": "You can renew them online."
+    },
+    {
+      "term": "second floor",
+      "meaning": "The floor above the ground floor (US counting).",
+      "example": "Second floor, near the windows."
+    },
+    {
+      "term": "fill out",
+      "meaning": "Write answers on a form.",
+      "example": "Just fill out this short form.",
+      "kind": "idiom"
+    },
+    {
+      "term": "as long as",
+      "meaning": "Only if.",
+      "example": "as long as nobody else is waiting for them",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much does the card cost?",
+      "choices": [
+        "Five dollars",
+        "Ten dollars",
+        "It's free",
+        "Twenty dollars"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q2",
+      "question": "How long can Davis keep the books?",
+      "choices": [
+        "One week",
+        "Two weeks",
+        "Three weeks",
+        "A month"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "Where are the books for learning English?",
+      "choices": [
+        "First floor",
+        "Second floor, near the windows",
+        "In the basement",
+        "Next to the front desk"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "You want something at a library or office. How can you start?",
+      "choices": [
+        "I'd like to get a library card, please.",
+        "Happy reading!",
+        "Nope."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Floors in the US",
+      "body": "In the US, the ground floor is the \"first floor,\" so the \"second floor\" is one level up.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Visit a library website and find out what you need to get a card.",
+    "Practice asking \"How many can I…?\" and \"What if I need more time?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you got your library card.",
+    "keyPoints": [
+      "it was free",
+      "up to ten books",
+      "three weeks",
+      "second floor near the windows"
+    ]
+  },
+  "investigation": [
+    "Look up your nearest public library. Which days is it open?",
+    "Find one English book or audiobook you'd like to borrow."
+  ],
+  "related": [
+    "first-day-of-class",
+    "asking-the-teacher"
+  ],
+  "nextChallenge": "bank-account",
+  "durationMs": 57875
+}

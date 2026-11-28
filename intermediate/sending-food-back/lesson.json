@@ -1,0 +1,1035 @@
+{
+  "id": "sending-food-back",
+  "title": "Sending a Dish Back",
+  "level": "intermediate",
+  "topicId": "food-dining",
+  "summary": "Politely telling a server that an order isn't right.",
+  "sceneKey": "diner_booth",
+  "scene": {
+    "description": "A family restaurant on a weeknight."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "diner",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Diner"
+    },
+    {
+      "id": "server",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Server"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "server",
+      "text": "Hi, how is everything tasting so far? Can I get you anything else?",
+      "startMs": 50,
+      "endMs": 4875,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 450
+        },
+        {
+          "text": "how",
+          "startMs": 750,
+          "endMs": 913
+        },
+        {
+          "text": "is",
+          "startMs": 925,
+          "endMs": 1050
+        },
+        {
+          "text": "everything",
+          "startMs": 1063,
+          "endMs": 1463
+        },
+        {
+          "text": "tasting",
+          "startMs": 1475,
+          "endMs": 1925
+        },
+        {
+          "text": "so",
+          "startMs": 1938,
+          "endMs": 2125
+        },
+        {
+          "text": "far?",
+          "startMs": 2138,
+          "endMs": 2563
+        },
+        {
+          "text": "Can",
+          "startMs": 3438,
+          "endMs": 3638
+        },
+        {
+          "text": "I",
+          "startMs": 3650,
+          "endMs": 3738
+        },
+        {
+          "text": "get",
+          "startMs": 3750,
+          "endMs": 3938
+        },
+        {
+          "text": "you",
+          "startMs": 3950,
+          "endMs": 4088
+        },
+        {
+          "text": "anything",
+          "startMs": 4100,
+          "endMs": 4450
+        },
+        {
+          "text": "else?",
+          "startMs": 4463,
+          "endMs": 4875
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "diner",
+      "text": "The fries are great, but I'm afraid my burger isn't quite right.",
+      "key": true,
+      "startMs": 6388,
+      "endMs": 9600,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 6388,
+          "endMs": 6513
+        },
+        {
+          "text": "fries",
+          "startMs": 6538,
+          "endMs": 6825
+        },
+        {
+          "text": "are",
+          "startMs": 6850,
+          "endMs": 6950
+        },
+        {
+          "text": "great,",
+          "startMs": 6975,
+          "endMs": 7275
+        },
+        {
+          "text": "but",
+          "startMs": 7525,
+          "endMs": 7663
+        },
+        {
+          "text": "I'm",
+          "startMs": 7688,
+          "endMs": 7788
+        },
+        {
+          "text": "afraid",
+          "startMs": 7813,
+          "endMs": 8125
+        },
+        {
+          "text": "my",
+          "startMs": 8150,
+          "endMs": 8275
+        },
+        {
+          "text": "burger",
+          "startMs": 8300,
+          "endMs": 8688
+        },
+        {
+          "text": "isn't",
+          "startMs": 8713,
+          "endMs": 8963
+        },
+        {
+          "text": "quite",
+          "startMs": 8975,
+          "endMs": 9238
+        },
+        {
+          "text": "right.",
+          "startMs": 9250,
+          "endMs": 9600
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "server",
+      "text": "Oh no. What's wrong with it?",
+      "startMs": 11113,
+      "endMs": 13725,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 11113,
+          "endMs": 11338
+        },
+        {
+          "text": "no.",
+          "startMs": 11350,
+          "endMs": 11800
+        },
+        {
+          "text": "What's",
+          "startMs": 12675,
+          "endMs": 12988
+        },
+        {
+          "text": "wrong",
+          "startMs": 13000,
+          "endMs": 13238
+        },
+        {
+          "text": "with",
+          "startMs": 13250,
+          "endMs": 13413
+        },
+        {
+          "text": "it?",
+          "startMs": 13425,
+          "endMs": 13725
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "diner",
+      "text": "I ordered it medium, but it's pretty much raw in the middle. See?",
+      "key": true,
+      "startMs": 15250,
+      "endMs": 19775,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 15250,
+          "endMs": 15425
+        },
+        {
+          "text": "ordered",
+          "startMs": 15438,
+          "endMs": 15775
+        },
+        {
+          "text": "it",
+          "startMs": 15800,
+          "endMs": 15913
+        },
+        {
+          "text": "medium,",
+          "startMs": 15938,
+          "endMs": 16363
+        },
+        {
+          "text": "but",
+          "startMs": 16650,
+          "endMs": 16775
+        },
+        {
+          "text": "it's",
+          "startMs": 16800,
+          "endMs": 16925
+        },
+        {
+          "text": "pretty",
+          "startMs": 16938,
+          "endMs": 17213
+        },
+        {
+          "text": "much",
+          "startMs": 17238,
+          "endMs": 17450
+        },
+        {
+          "text": "raw",
+          "startMs": 17475,
+          "endMs": 17713
+        },
+        {
+          "text": "in",
+          "startMs": 17725,
+          "endMs": 17813
+        },
+        {
+          "text": "the",
+          "startMs": 17838,
+          "endMs": 17925
+        },
+        {
+          "text": "middle.",
+          "startMs": 17950,
+          "endMs": 18363
+        },
+        {
+          "text": "See?",
+          "startMs": 19238,
+          "endMs": 19775
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "server",
+      "text": "You're right, that's definitely not medium. I'm so sorry about that.",
+      "startMs": 21300,
+      "endMs": 26050,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 21300,
+          "endMs": 21550
+        },
+        {
+          "text": "right,",
+          "startMs": 21563,
+          "endMs": 21875
+        },
+        {
+          "text": "that's",
+          "startMs": 22063,
+          "endMs": 22288
+        },
+        {
+          "text": "definitely",
+          "startMs": 22300,
+          "endMs": 22850
+        },
+        {
+          "text": "not",
+          "startMs": 22863,
+          "endMs": 23125
+        },
+        {
+          "text": "medium.",
+          "startMs": 23138,
+          "endMs": 23663
+        },
+        {
+          "text": "I'm",
+          "startMs": 24538,
+          "endMs": 24738
+        },
+        {
+          "text": "so",
+          "startMs": 24750,
+          "endMs": 24988
+        },
+        {
+          "text": "sorry",
+          "startMs": 25000,
+          "endMs": 25363
+        },
+        {
+          "text": "about",
+          "startMs": 25375,
+          "endMs": 25625
+        },
+        {
+          "text": "that.",
+          "startMs": 25638,
+          "endMs": 26050
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "diner",
+      "text": "No worries. It happens. Could you have them put it back on the grill for a few minutes?",
+      "key": true,
+      "startMs": 27575,
+      "endMs": 33888,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 27575,
+          "endMs": 27913
+        },
+        {
+          "text": "worries.",
+          "startMs": 27925,
+          "endMs": 28500
+        },
+        {
+          "text": "It",
+          "startMs": 29375,
+          "endMs": 29575
+        },
+        {
+          "text": "happens.",
+          "startMs": 29600,
+          "endMs": 30200
+        },
+        {
+          "text": "Could",
+          "startMs": 31075,
+          "endMs": 31288
+        },
+        {
+          "text": "you",
+          "startMs": 31300,
+          "endMs": 31413
+        },
+        {
+          "text": "have",
+          "startMs": 31438,
+          "endMs": 31600
+        },
+        {
+          "text": "them",
+          "startMs": 31625,
+          "endMs": 31775
+        },
+        {
+          "text": "put",
+          "startMs": 31800,
+          "endMs": 31950
+        },
+        {
+          "text": "it",
+          "startMs": 31975,
+          "endMs": 32088
+        },
+        {
+          "text": "back",
+          "startMs": 32100,
+          "endMs": 32375
+        },
+        {
+          "text": "on",
+          "startMs": 32400,
+          "endMs": 32500
+        },
+        {
+          "text": "the",
+          "startMs": 32525,
+          "endMs": 32625
+        },
+        {
+          "text": "grill",
+          "startMs": 32638,
+          "endMs": 32950
+        },
+        {
+          "text": "for",
+          "startMs": 32975,
+          "endMs": 33138
+        },
+        {
+          "text": "a",
+          "startMs": 33150,
+          "endMs": 33200
+        },
+        {
+          "text": "few",
+          "startMs": 33225,
+          "endMs": 33388
+        },
+        {
+          "text": "minutes?",
+          "startMs": 33400,
+          "endMs": 33888
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "server",
+      "text": "Actually, I'd rather have them make you a fresh one. It'll only take about ten minutes.",
+      "startMs": 35400,
+      "endMs": 40888,
+      "words": [
+        {
+          "text": "Actually,",
+          "startMs": 35400,
+          "endMs": 36000
+        },
+        {
+          "text": "I'd",
+          "startMs": 36163,
+          "endMs": 36338
+        },
+        {
+          "text": "rather",
+          "startMs": 36350,
+          "endMs": 36700
+        },
+        {
+          "text": "have",
+          "startMs": 36713,
+          "endMs": 36913
+        },
+        {
+          "text": "them",
+          "startMs": 36925,
+          "endMs": 37038
+        },
+        {
+          "text": "make",
+          "startMs": 37050,
+          "endMs": 37250
+        },
+        {
+          "text": "you",
+          "startMs": 37263,
+          "endMs": 37388
+        },
+        {
+          "text": "a",
+          "startMs": 37400,
+          "endMs": 37463
+        },
+        {
+          "text": "fresh",
+          "startMs": 37475,
+          "endMs": 37788
+        },
+        {
+          "text": "one.",
+          "startMs": 37800,
+          "endMs": 38150
+        },
+        {
+          "text": "It'll",
+          "startMs": 39013,
+          "endMs": 39288
+        },
+        {
+          "text": "only",
+          "startMs": 39300,
+          "endMs": 39538
+        },
+        {
+          "text": "take",
+          "startMs": 39550,
+          "endMs": 39813
+        },
+        {
+          "text": "about",
+          "startMs": 39825,
+          "endMs": 40113
+        },
+        {
+          "text": "ten",
+          "startMs": 40125,
+          "endMs": 40338
+        },
+        {
+          "text": "minutes.",
+          "startMs": 40350,
+          "endMs": 40888
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "diner",
+      "text": "That works. Can I keep the fries while I wait? They're too good to give up.",
+      "startMs": 42400,
+      "endMs": 48138,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 42400,
+          "endMs": 42713
+        },
+        {
+          "text": "works.",
+          "startMs": 42725,
+          "endMs": 43263
+        },
+        {
+          "text": "Can",
+          "startMs": 44138,
+          "endMs": 44313
+        },
+        {
+          "text": "I",
+          "startMs": 44338,
+          "endMs": 44413
+        },
+        {
+          "text": "keep",
+          "startMs": 44438,
+          "endMs": 44663
+        },
+        {
+          "text": "the",
+          "startMs": 44675,
+          "endMs": 44763
+        },
+        {
+          "text": "fries",
+          "startMs": 44775,
+          "endMs": 45138
+        },
+        {
+          "text": "while",
+          "startMs": 45163,
+          "endMs": 45338
+        },
+        {
+          "text": "I",
+          "startMs": 45363,
+          "endMs": 45425
+        },
+        {
+          "text": "wait?",
+          "startMs": 45450,
+          "endMs": 45863
+        },
+        {
+          "text": "They're",
+          "startMs": 46738,
+          "endMs": 46950
+        },
+        {
+          "text": "too",
+          "startMs": 46963,
+          "endMs": 47238
+        },
+        {
+          "text": "good",
+          "startMs": 47263,
+          "endMs": 47475
+        },
+        {
+          "text": "to",
+          "startMs": 47500,
+          "endMs": 47600
+        },
+        {
+          "text": "give",
+          "startMs": 47625,
+          "endMs": 47825
+        },
+        {
+          "text": "up.",
+          "startMs": 47850,
+          "endMs": 48138
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "server",
+      "text": "Of course. And I'll bring you a fresh side of fries with the new burger too.",
+      "startMs": 49663,
+      "endMs": 54350,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 49663,
+          "endMs": 49850
+        },
+        {
+          "text": "course.",
+          "startMs": 49863,
+          "endMs": 50438
+        },
+        {
+          "text": "And",
+          "startMs": 51300,
+          "endMs": 51488
+        },
+        {
+          "text": "I'll",
+          "startMs": 51500,
+          "endMs": 51600
+        },
+        {
+          "text": "bring",
+          "startMs": 51613,
+          "endMs": 51825
+        },
+        {
+          "text": "you",
+          "startMs": 51838,
+          "endMs": 51963
+        },
+        {
+          "text": "a",
+          "startMs": 51975,
+          "endMs": 52050
+        },
+        {
+          "text": "fresh",
+          "startMs": 52063,
+          "endMs": 52363
+        },
+        {
+          "text": "side",
+          "startMs": 52375,
+          "endMs": 52638
+        },
+        {
+          "text": "of",
+          "startMs": 52650,
+          "endMs": 52725
+        },
+        {
+          "text": "fries",
+          "startMs": 52738,
+          "endMs": 53150
+        },
+        {
+          "text": "with",
+          "startMs": 53163,
+          "endMs": 53288
+        },
+        {
+          "text": "the",
+          "startMs": 53300,
+          "endMs": 53375
+        },
+        {
+          "text": "new",
+          "startMs": 53388,
+          "endMs": 53563
+        },
+        {
+          "text": "burger",
+          "startMs": 53575,
+          "endMs": 53925
+        },
+        {
+          "text": "too.",
+          "startMs": 53938,
+          "endMs": 54350
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "diner",
+      "text": "That's really nice of you. Thanks for being so understanding.",
+      "key": true,
+      "startMs": 55863,
+      "endMs": 59988,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 55863,
+          "endMs": 56150
+        },
+        {
+          "text": "really",
+          "startMs": 56163,
+          "endMs": 56500
+        },
+        {
+          "text": "nice",
+          "startMs": 56525,
+          "endMs": 56813
+        },
+        {
+          "text": "of",
+          "startMs": 56825,
+          "endMs": 56925
+        },
+        {
+          "text": "you.",
+          "startMs": 56950,
+          "endMs": 57188
+        },
+        {
+          "text": "Thanks",
+          "startMs": 58050,
+          "endMs": 58413
+        },
+        {
+          "text": "for",
+          "startMs": 58438,
+          "endMs": 58575
+        },
+        {
+          "text": "being",
+          "startMs": 58600,
+          "endMs": 58875
+        },
+        {
+          "text": "so",
+          "startMs": 58900,
+          "endMs": 59188
+        },
+        {
+          "text": "understanding.",
+          "startMs": 59200,
+          "endMs": 59988
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "server",
+      "text": "Not at all. And dessert's on us tonight, for the trouble.",
+      "direction": "friendly",
+      "startMs": 61513,
+      "endMs": 65250,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 61513,
+          "endMs": 61813
+        },
+        {
+          "text": "at",
+          "startMs": 61825,
+          "endMs": 61900
+        },
+        {
+          "text": "all.",
+          "startMs": 61913,
+          "endMs": 62275
+        },
+        {
+          "text": "And",
+          "startMs": 63150,
+          "endMs": 63300
+        },
+        {
+          "text": "dessert's",
+          "startMs": 63313,
+          "endMs": 63688
+        },
+        {
+          "text": "on",
+          "startMs": 63700,
+          "endMs": 63813
+        },
+        {
+          "text": "us",
+          "startMs": 63825,
+          "endMs": 63950
+        },
+        {
+          "text": "tonight,",
+          "startMs": 63963,
+          "endMs": 64375
+        },
+        {
+          "text": "for",
+          "startMs": 64588,
+          "endMs": 64700
+        },
+        {
+          "text": "the",
+          "startMs": 64713,
+          "endMs": 64788
+        },
+        {
+          "text": "trouble.",
+          "startMs": 64800,
+          "endMs": 65250
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "diner",
+      "text": "Wow, you didn't have to do that. Thank you!",
+      "key": true,
+      "startMs": 66763,
+      "endMs": 70163,
+      "words": [
+        {
+          "text": "Wow,",
+          "startMs": 66763,
+          "endMs": 67125
+        },
+        {
+          "text": "you",
+          "startMs": 67413,
+          "endMs": 67513
+        },
+        {
+          "text": "didn't",
+          "startMs": 67538,
+          "endMs": 67813
+        },
+        {
+          "text": "have",
+          "startMs": 67825,
+          "endMs": 68000
+        },
+        {
+          "text": "to",
+          "startMs": 68013,
+          "endMs": 68100
+        },
+        {
+          "text": "do",
+          "startMs": 68113,
+          "endMs": 68263
+        },
+        {
+          "text": "that.",
+          "startMs": 68275,
+          "endMs": 68625
+        },
+        {
+          "text": "Thank",
+          "startMs": 69500,
+          "endMs": 69838
+        },
+        {
+          "text": "you!",
+          "startMs": 69863,
+          "endMs": 70163
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Politely say something is wrong",
+    "Suggest a solution",
+    "Accept an offer graciously"
+  ],
+  "preListening": [
+    "Have you ever sent food back at a restaurant? How did you say it?",
+    "Is it rude to complain about food in your culture?"
+  ],
+  "opinions": [
+    "Sending food back is rude.",
+    "Restaurants should offer something free when they make a mistake.",
+    "Staying polite gets better results when you complain."
+  ],
+  "vocabulary": [
+    {
+      "term": "medium",
+      "meaning": "Cooked so the inside is warm and slightly pink.",
+      "example": "I ordered it medium."
+    },
+    {
+      "term": "raw",
+      "meaning": "Not cooked.",
+      "example": "It's pretty much raw in the middle."
+    },
+    {
+      "term": "grill",
+      "meaning": "A hot surface for cooking meat.",
+      "example": "put it back on the grill"
+    },
+    {
+      "term": "fresh",
+      "meaning": "Newly made.",
+      "example": "make you a fresh one"
+    },
+    {
+      "term": "understanding",
+      "meaning": "Kind and patient about a problem.",
+      "example": "Thanks for being so understanding."
+    },
+    {
+      "term": "on us",
+      "meaning": "Free; we will pay.",
+      "example": "Dessert's on us tonight."
+    },
+    {
+      "term": "I'm afraid…",
+      "meaning": "A soft, polite way to say something negative.",
+      "example": "I'm afraid my burger isn't quite right.",
+      "kind": "idiom"
+    },
+    {
+      "term": "it happens",
+      "meaning": "Mistakes are normal; no problem.",
+      "example": "No worries. It happens.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What's wrong with the burger?",
+      "choices": [
+        "It's cold",
+        "It's raw in the middle",
+        "It's too salty",
+        "It's the wrong burger"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What does the server decide to do?",
+      "choices": [
+        "Put it back on the grill",
+        "Make a fresh one",
+        "Give a refund",
+        "Bring a salad"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What is free tonight?",
+      "choices": [
+        "The burger",
+        "The drinks",
+        "Dessert",
+        "The fries"
+      ],
+      "answer": 2,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "You need to complain politely. How can you start?",
+      "choices": [
+        "I'm afraid my burger isn't quite right.",
+        "This is terrible.",
+        "It happens."
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Soft complaints",
+      "body": "Americans often soften complaints with \"I'm afraid…\", \"isn't quite right\" or \"Could you…?\" It keeps things friendly and usually gets a better result.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Practice a polite complaint: \"I'm afraid this isn't quite right. Could you…?\"",
+    "Practice accepting a gift or apology: \"You didn't have to do that. Thank you!\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend what happened with your burger.",
+    "keyPoints": [
+      "ordered it medium",
+      "raw in the middle",
+      "they made a fresh one",
+      "dessert was free"
+    ]
+  },
+  "investigation": [
+    "Learn the words for how meat is cooked: rare, medium, well-done.",
+    "Notice how people complain politely in English shows or videos."
+  ],
+  "related": [
+    "food-allergy",
+    "splitting-the-bill"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 70988
+}

@@ -1,0 +1,1788 @@
+{
+  "id": "first-home",
+  "title": "Buying a First Home",
+  "level": "advanced",
+  "topicId": "home-housing",
+  "summary": "A couple and a real estate agent weigh an offer on a house.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "A couple meeting their real estate agent at a coffee shop after a showing."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "agent",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Real Estate Agent"
+    },
+    {
+      "id": "partner1",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Buyer"
+    },
+    {
+      "id": "partner2",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Buyer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "So, you've seen the house on Maple Street twice now. How are you both feeling about it?",
+      "startMs": 50,
+      "endMs": 5475,
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 50,
+          "endMs": 488
+        },
+        {
+          "text": "you've",
+          "startMs": 613,
+          "endMs": 763
+        },
+        {
+          "text": "seen",
+          "startMs": 775,
+          "endMs": 963
+        },
+        {
+          "text": "the",
+          "startMs": 975,
+          "endMs": 1038
+        },
+        {
+          "text": "house",
+          "startMs": 1050,
+          "endMs": 1338
+        },
+        {
+          "text": "on",
+          "startMs": 1350,
+          "endMs": 1450
+        },
+        {
+          "text": "Maple",
+          "startMs": 1463,
+          "endMs": 2063
+        },
+        {
+          "text": "Street",
+          "startMs": 2075,
+          "endMs": 2400
+        },
+        {
+          "text": "twice",
+          "startMs": 2413,
+          "endMs": 2763
+        },
+        {
+          "text": "now.",
+          "startMs": 3625,
+          "endMs": 3825
+        },
+        {
+          "text": "How",
+          "startMs": 3838,
+          "endMs": 3938
+        },
+        {
+          "text": "are",
+          "startMs": 3950,
+          "endMs": 4050
+        },
+        {
+          "text": "you",
+          "startMs": 4063,
+          "endMs": 4288
+        },
+        {
+          "text": "both",
+          "startMs": 4300,
+          "endMs": 4638
+        },
+        {
+          "text": "feeling",
+          "startMs": 4650,
+          "endMs": 4900
+        },
+        {
+          "text": "about",
+          "startMs": 4913,
+          "endMs": 5175
+        },
+        {
+          "text": "it?",
+          "startMs": 5175,
+          "endMs": 5475
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "partner2",
+      "text": "I love it. The kitchen, the backyard, the school down the street. It feels like a place we could stay for a long time.",
+      "key": true,
+      "startMs": 6688,
+      "endMs": 14763,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 6688,
+          "endMs": 6825
+        },
+        {
+          "text": "love",
+          "startMs": 6838,
+          "endMs": 7113
+        },
+        {
+          "text": "it.",
+          "startMs": 7125,
+          "endMs": 7438
+        },
+        {
+          "text": "The",
+          "startMs": 8300,
+          "endMs": 8463
+        },
+        {
+          "text": "kitchen,",
+          "startMs": 8475,
+          "endMs": 8888
+        },
+        {
+          "text": "the",
+          "startMs": 9050,
+          "endMs": 9138
+        },
+        {
+          "text": "backyard,",
+          "startMs": 9150,
+          "endMs": 9713
+        },
+        {
+          "text": "the",
+          "startMs": 9888,
+          "endMs": 9988
+        },
+        {
+          "text": "school",
+          "startMs": 10000,
+          "endMs": 10338
+        },
+        {
+          "text": "down",
+          "startMs": 10350,
+          "endMs": 10588
+        },
+        {
+          "text": "the",
+          "startMs": 10600,
+          "endMs": 10675
+        },
+        {
+          "text": "street.",
+          "startMs": 10688,
+          "endMs": 11200
+        },
+        {
+          "text": "It",
+          "startMs": 12063,
+          "endMs": 12263
+        },
+        {
+          "text": "feels",
+          "startMs": 12275,
+          "endMs": 12600
+        },
+        {
+          "text": "like",
+          "startMs": 12613,
+          "endMs": 12750
+        },
+        {
+          "text": "a",
+          "startMs": 12763,
+          "endMs": 12825
+        },
+        {
+          "text": "place",
+          "startMs": 12838,
+          "endMs": 13200
+        },
+        {
+          "text": "we",
+          "startMs": 13213,
+          "endMs": 13313
+        },
+        {
+          "text": "could",
+          "startMs": 13325,
+          "endMs": 13488
+        },
+        {
+          "text": "stay",
+          "startMs": 13500,
+          "endMs": 13775
+        },
+        {
+          "text": "for",
+          "startMs": 13788,
+          "endMs": 13938
+        },
+        {
+          "text": "a",
+          "startMs": 13950,
+          "endMs": 14013
+        },
+        {
+          "text": "long",
+          "startMs": 14025,
+          "endMs": 14300
+        },
+        {
+          "text": "time.",
+          "startMs": 14313,
+          "endMs": 14763
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "partner1",
+      "text": "I like it too, but I'm a little nervous. It's listed at four hundred and twenty thousand, which is the very top of our budget.",
+      "key": true,
+      "startMs": 16275,
+      "endMs": 23288,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 16275,
+          "endMs": 16400
+        },
+        {
+          "text": "like",
+          "startMs": 16413,
+          "endMs": 16625
+        },
+        {
+          "text": "it",
+          "startMs": 16638,
+          "endMs": 16763
+        },
+        {
+          "text": "too,",
+          "startMs": 16775,
+          "endMs": 17013
+        },
+        {
+          "text": "but",
+          "startMs": 17250,
+          "endMs": 17363
+        },
+        {
+          "text": "I'm",
+          "startMs": 17375,
+          "endMs": 17488
+        },
+        {
+          "text": "a",
+          "startMs": 17500,
+          "endMs": 17550
+        },
+        {
+          "text": "little",
+          "startMs": 17563,
+          "endMs": 17800
+        },
+        {
+          "text": "nervous.",
+          "startMs": 17813,
+          "endMs": 18325
+        },
+        {
+          "text": "It's",
+          "startMs": 19188,
+          "endMs": 19400
+        },
+        {
+          "text": "listed",
+          "startMs": 19413,
+          "endMs": 19775
+        },
+        {
+          "text": "at",
+          "startMs": 19788,
+          "endMs": 19900
+        },
+        {
+          "text": "four",
+          "startMs": 19913,
+          "endMs": 20163
+        },
+        {
+          "text": "hundred",
+          "startMs": 20175,
+          "endMs": 20475
+        },
+        {
+          "text": "and",
+          "startMs": 20488,
+          "endMs": 20538
+        },
+        {
+          "text": "twenty",
+          "startMs": 20550,
+          "endMs": 20825
+        },
+        {
+          "text": "thousand,",
+          "startMs": 20838,
+          "endMs": 21363
+        },
+        {
+          "text": "which",
+          "startMs": 21550,
+          "endMs": 21738
+        },
+        {
+          "text": "is",
+          "startMs": 21750,
+          "endMs": 21838
+        },
+        {
+          "text": "the",
+          "startMs": 21850,
+          "endMs": 21938
+        },
+        {
+          "text": "very",
+          "startMs": 21950,
+          "endMs": 22300
+        },
+        {
+          "text": "top",
+          "startMs": 22313,
+          "endMs": 22563
+        },
+        {
+          "text": "of",
+          "startMs": 22575,
+          "endMs": 22675
+        },
+        {
+          "text": "our",
+          "startMs": 22688,
+          "endMs": 22850
+        },
+        {
+          "text": "budget.",
+          "startMs": 22863,
+          "endMs": 23288
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "agent",
+      "text": "That's a really normal feeling. Let's look at the numbers. Homes on that street have been selling for between three ninety and four ten.",
+      "startMs": 24813,
+      "endMs": 33213,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 24813,
+          "endMs": 25088
+        },
+        {
+          "text": "a",
+          "startMs": 25100,
+          "endMs": 25150
+        },
+        {
+          "text": "really",
+          "startMs": 25163,
+          "endMs": 25475
+        },
+        {
+          "text": "normal",
+          "startMs": 25488,
+          "endMs": 25813
+        },
+        {
+          "text": "feeling.",
+          "startMs": 25825,
+          "endMs": 26388
+        },
+        {
+          "text": "Let's",
+          "startMs": 27250,
+          "endMs": 27538
+        },
+        {
+          "text": "look",
+          "startMs": 27550,
+          "endMs": 27700
+        },
+        {
+          "text": "at",
+          "startMs": 27713,
+          "endMs": 27800
+        },
+        {
+          "text": "the",
+          "startMs": 27813,
+          "endMs": 27888
+        },
+        {
+          "text": "numbers.",
+          "startMs": 27900,
+          "endMs": 28525
+        },
+        {
+          "text": "Homes",
+          "startMs": 29388,
+          "endMs": 29700
+        },
+        {
+          "text": "on",
+          "startMs": 29713,
+          "endMs": 29838
+        },
+        {
+          "text": "that",
+          "startMs": 29850,
+          "endMs": 30075
+        },
+        {
+          "text": "street",
+          "startMs": 30088,
+          "endMs": 30400
+        },
+        {
+          "text": "have",
+          "startMs": 30413,
+          "endMs": 30538
+        },
+        {
+          "text": "been",
+          "startMs": 30550,
+          "endMs": 30738
+        },
+        {
+          "text": "selling",
+          "startMs": 30750,
+          "endMs": 31113
+        },
+        {
+          "text": "for",
+          "startMs": 31125,
+          "endMs": 31288
+        },
+        {
+          "text": "between",
+          "startMs": 31300,
+          "endMs": 31638
+        },
+        {
+          "text": "three",
+          "startMs": 31650,
+          "endMs": 31888
+        },
+        {
+          "text": "ninety",
+          "startMs": 31900,
+          "endMs": 32350
+        },
+        {
+          "text": "and",
+          "startMs": 32363,
+          "endMs": 32475
+        },
+        {
+          "text": "four",
+          "startMs": 32488,
+          "endMs": 32738
+        },
+        {
+          "text": "ten.",
+          "startMs": 32750,
+          "endMs": 33213
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "partner2",
+      "text": "So it might be a little overpriced?",
+      "startMs": 34725,
+      "endMs": 36563,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 34725,
+          "endMs": 34975
+        },
+        {
+          "text": "it",
+          "startMs": 34988,
+          "endMs": 35063
+        },
+        {
+          "text": "might",
+          "startMs": 35075,
+          "endMs": 35325
+        },
+        {
+          "text": "be",
+          "startMs": 35338,
+          "endMs": 35438
+        },
+        {
+          "text": "a",
+          "startMs": 35450,
+          "endMs": 35525
+        },
+        {
+          "text": "little",
+          "startMs": 35538,
+          "endMs": 35775
+        },
+        {
+          "text": "overpriced?",
+          "startMs": 35788,
+          "endMs": 36563
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "agent",
+      "text": "Possibly. It's also been on the market for forty-five days, which is longer than average. That gives you some room to negotiate.",
+      "startMs": 38075,
+      "endMs": 46600,
+      "words": [
+        {
+          "text": "Possibly.",
+          "startMs": 38075,
+          "endMs": 38825
+        },
+        {
+          "text": "It's",
+          "startMs": 39688,
+          "endMs": 39875
+        },
+        {
+          "text": "also",
+          "startMs": 39888,
+          "endMs": 40188
+        },
+        {
+          "text": "been",
+          "startMs": 40200,
+          "endMs": 40375
+        },
+        {
+          "text": "on",
+          "startMs": 40388,
+          "endMs": 40488
+        },
+        {
+          "text": "the",
+          "startMs": 40500,
+          "endMs": 40575
+        },
+        {
+          "text": "market",
+          "startMs": 40588,
+          "endMs": 41013
+        },
+        {
+          "text": "for",
+          "startMs": 41025,
+          "endMs": 41175
+        },
+        {
+          "text": "forty-five",
+          "startMs": 41188,
+          "endMs": 41788
+        },
+        {
+          "text": "days,",
+          "startMs": 41800,
+          "endMs": 42275
+        },
+        {
+          "text": "which",
+          "startMs": 42425,
+          "endMs": 42575
+        },
+        {
+          "text": "is",
+          "startMs": 42588,
+          "endMs": 42725
+        },
+        {
+          "text": "longer",
+          "startMs": 42738,
+          "endMs": 43063
+        },
+        {
+          "text": "than",
+          "startMs": 43075,
+          "endMs": 43238
+        },
+        {
+          "text": "average.",
+          "startMs": 43250,
+          "endMs": 43838
+        },
+        {
+          "text": "That",
+          "startMs": 44700,
+          "endMs": 44950
+        },
+        {
+          "text": "gives",
+          "startMs": 44963,
+          "endMs": 45150
+        },
+        {
+          "text": "you",
+          "startMs": 45163,
+          "endMs": 45263
+        },
+        {
+          "text": "some",
+          "startMs": 45275,
+          "endMs": 45463
+        },
+        {
+          "text": "room",
+          "startMs": 45475,
+          "endMs": 45650
+        },
+        {
+          "text": "to",
+          "startMs": 45663,
+          "endMs": 45763
+        },
+        {
+          "text": "negotiate.",
+          "startMs": 45775,
+          "endMs": 46600
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "partner1",
+      "text": "What would you suggest we offer?",
+      "key": true,
+      "startMs": 48113,
+      "endMs": 49625,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 48113,
+          "endMs": 48313
+        },
+        {
+          "text": "would",
+          "startMs": 48325,
+          "endMs": 48463
+        },
+        {
+          "text": "you",
+          "startMs": 48475,
+          "endMs": 48575
+        },
+        {
+          "text": "suggest",
+          "startMs": 48588,
+          "endMs": 49025
+        },
+        {
+          "text": "we",
+          "startMs": 49038,
+          "endMs": 49175
+        },
+        {
+          "text": "offer?",
+          "startMs": 49188,
+          "endMs": 49625
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "agent",
+      "text": "I'd start at four hundred even, with an inspection contingency. If the inspection finds major problems, you can renegotiate or walk away without losing your deposit.",
+      "startMs": 51138,
+      "endMs": 60863,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 51138,
+          "endMs": 51350
+        },
+        {
+          "text": "start",
+          "startMs": 51363,
+          "endMs": 51650
+        },
+        {
+          "text": "at",
+          "startMs": 51663,
+          "endMs": 51763
+        },
+        {
+          "text": "four",
+          "startMs": 51775,
+          "endMs": 52000
+        },
+        {
+          "text": "hundred",
+          "startMs": 52013,
+          "endMs": 52288
+        },
+        {
+          "text": "even,",
+          "startMs": 52300,
+          "endMs": 52650
+        },
+        {
+          "text": "with",
+          "startMs": 52813,
+          "endMs": 52950
+        },
+        {
+          "text": "an",
+          "startMs": 52963,
+          "endMs": 53063
+        },
+        {
+          "text": "inspection",
+          "startMs": 53075,
+          "endMs": 53650
+        },
+        {
+          "text": "contingency.",
+          "startMs": 53663,
+          "endMs": 54550
+        },
+        {
+          "text": "If",
+          "startMs": 55413,
+          "endMs": 55563
+        },
+        {
+          "text": "the",
+          "startMs": 55575,
+          "endMs": 55650
+        },
+        {
+          "text": "inspection",
+          "startMs": 55663,
+          "endMs": 56238
+        },
+        {
+          "text": "finds",
+          "startMs": 56250,
+          "endMs": 56550
+        },
+        {
+          "text": "major",
+          "startMs": 56563,
+          "endMs": 56875
+        },
+        {
+          "text": "problems,",
+          "startMs": 56888,
+          "endMs": 57475
+        },
+        {
+          "text": "you",
+          "startMs": 57613,
+          "endMs": 57725
+        },
+        {
+          "text": "can",
+          "startMs": 57738,
+          "endMs": 57900
+        },
+        {
+          "text": "renegotiate",
+          "startMs": 57913,
+          "endMs": 58650
+        },
+        {
+          "text": "or",
+          "startMs": 58663,
+          "endMs": 58800
+        },
+        {
+          "text": "walk",
+          "startMs": 58813,
+          "endMs": 59063
+        },
+        {
+          "text": "away",
+          "startMs": 59075,
+          "endMs": 59363
+        },
+        {
+          "text": "without",
+          "startMs": 59375,
+          "endMs": 59763
+        },
+        {
+          "text": "losing",
+          "startMs": 59775,
+          "endMs": 60075
+        },
+        {
+          "text": "your",
+          "startMs": 60088,
+          "endMs": 60188
+        },
+        {
+          "text": "deposit.",
+          "startMs": 60200,
+          "endMs": 60863
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "partner2",
+      "text": "What if they say no, or someone else makes a higher offer?",
+      "startMs": 62375,
+      "endMs": 65463,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 62375,
+          "endMs": 62625
+        },
+        {
+          "text": "if",
+          "startMs": 62638,
+          "endMs": 62738
+        },
+        {
+          "text": "they",
+          "startMs": 62750,
+          "endMs": 62875
+        },
+        {
+          "text": "say",
+          "startMs": 62888,
+          "endMs": 63113
+        },
+        {
+          "text": "no,",
+          "startMs": 63125,
+          "endMs": 63450
+        },
+        {
+          "text": "or",
+          "startMs": 63613,
+          "endMs": 63750
+        },
+        {
+          "text": "someone",
+          "startMs": 63763,
+          "endMs": 64075
+        },
+        {
+          "text": "else",
+          "startMs": 64088,
+          "endMs": 64338
+        },
+        {
+          "text": "makes",
+          "startMs": 64350,
+          "endMs": 64575
+        },
+        {
+          "text": "a",
+          "startMs": 64588,
+          "endMs": 64638
+        },
+        {
+          "text": "higher",
+          "startMs": 64650,
+          "endMs": 65000
+        },
+        {
+          "text": "offer?",
+          "startMs": 65013,
+          "endMs": 65463
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "agent",
+      "text": "Then we'll decide together whether to go up. I'd recommend setting your walk-away number now, while you're calm, so you don't get carried away later.",
+      "key": true,
+      "startMs": 66975,
+      "endMs": 75213,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 66975,
+          "endMs": 67200
+        },
+        {
+          "text": "we'll",
+          "startMs": 67213,
+          "endMs": 67350
+        },
+        {
+          "text": "decide",
+          "startMs": 67363,
+          "endMs": 67738
+        },
+        {
+          "text": "together",
+          "startMs": 67750,
+          "endMs": 68175
+        },
+        {
+          "text": "whether",
+          "startMs": 68188,
+          "endMs": 68463
+        },
+        {
+          "text": "to",
+          "startMs": 68475,
+          "endMs": 68575
+        },
+        {
+          "text": "go",
+          "startMs": 68588,
+          "endMs": 68788
+        },
+        {
+          "text": "up.",
+          "startMs": 68800,
+          "endMs": 69138
+        },
+        {
+          "text": "I'd",
+          "startMs": 70000,
+          "endMs": 70200
+        },
+        {
+          "text": "recommend",
+          "startMs": 70213,
+          "endMs": 70713
+        },
+        {
+          "text": "setting",
+          "startMs": 70725,
+          "endMs": 71013
+        },
+        {
+          "text": "your",
+          "startMs": 71025,
+          "endMs": 71163
+        },
+        {
+          "text": "walk-away",
+          "startMs": 71175,
+          "endMs": 71625
+        },
+        {
+          "text": "number",
+          "startMs": 71638,
+          "endMs": 71963
+        },
+        {
+          "text": "now,",
+          "startMs": 71975,
+          "endMs": 72325
+        },
+        {
+          "text": "while",
+          "startMs": 72550,
+          "endMs": 72700
+        },
+        {
+          "text": "you're",
+          "startMs": 72713,
+          "endMs": 72863
+        },
+        {
+          "text": "calm,",
+          "startMs": 72875,
+          "endMs": 73325
+        },
+        {
+          "text": "so",
+          "startMs": 73500,
+          "endMs": 73638
+        },
+        {
+          "text": "you",
+          "startMs": 73650,
+          "endMs": 73763
+        },
+        {
+          "text": "don't",
+          "startMs": 73775,
+          "endMs": 73975
+        },
+        {
+          "text": "get",
+          "startMs": 73988,
+          "endMs": 74150
+        },
+        {
+          "text": "carried",
+          "startMs": 74163,
+          "endMs": 74475
+        },
+        {
+          "text": "away",
+          "startMs": 74488,
+          "endMs": 74700
+        },
+        {
+          "text": "later.",
+          "startMs": 74713,
+          "endMs": 75213
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "partner1",
+      "text": "That's smart. For me, four fifteen is the absolute maximum. Above that, the monthly payment would make me lose sleep.",
+      "startMs": 76725,
+      "endMs": 85175,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 76725,
+          "endMs": 77088
+        },
+        {
+          "text": "smart.",
+          "startMs": 77100,
+          "endMs": 77575
+        },
+        {
+          "text": "For",
+          "startMs": 78438,
+          "endMs": 78700
+        },
+        {
+          "text": "me,",
+          "startMs": 78713,
+          "endMs": 79063
+        },
+        {
+          "text": "four",
+          "startMs": 79288,
+          "endMs": 79450
+        },
+        {
+          "text": "fifteen",
+          "startMs": 79463,
+          "endMs": 80038
+        },
+        {
+          "text": "is",
+          "startMs": 80050,
+          "endMs": 80163
+        },
+        {
+          "text": "the",
+          "startMs": 80175,
+          "endMs": 80288
+        },
+        {
+          "text": "absolute",
+          "startMs": 80300,
+          "endMs": 80763
+        },
+        {
+          "text": "maximum.",
+          "startMs": 80775,
+          "endMs": 81363
+        },
+        {
+          "text": "Above",
+          "startMs": 82225,
+          "endMs": 82650
+        },
+        {
+          "text": "that,",
+          "startMs": 82663,
+          "endMs": 82938
+        },
+        {
+          "text": "the",
+          "startMs": 83125,
+          "endMs": 83213
+        },
+        {
+          "text": "monthly",
+          "startMs": 83225,
+          "endMs": 83575
+        },
+        {
+          "text": "payment",
+          "startMs": 83588,
+          "endMs": 83925
+        },
+        {
+          "text": "would",
+          "startMs": 83938,
+          "endMs": 84075
+        },
+        {
+          "text": "make",
+          "startMs": 84088,
+          "endMs": 84250
+        },
+        {
+          "text": "me",
+          "startMs": 84263,
+          "endMs": 84413
+        },
+        {
+          "text": "lose",
+          "startMs": 84425,
+          "endMs": 84725
+        },
+        {
+          "text": "sleep.",
+          "startMs": 84738,
+          "endMs": 85175
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "partner2",
+      "text": "I can live with that. I'd rather miss this house than be stressed about money for thirty years.",
+      "key": true,
+      "startMs": 86688,
+      "endMs": 92250,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 86688,
+          "endMs": 86850
+        },
+        {
+          "text": "can",
+          "startMs": 86863,
+          "endMs": 87050
+        },
+        {
+          "text": "live",
+          "startMs": 87063,
+          "endMs": 87238
+        },
+        {
+          "text": "with",
+          "startMs": 87250,
+          "endMs": 87375
+        },
+        {
+          "text": "that.",
+          "startMs": 87388,
+          "endMs": 87813
+        },
+        {
+          "text": "I'd",
+          "startMs": 88675,
+          "endMs": 88888
+        },
+        {
+          "text": "rather",
+          "startMs": 88900,
+          "endMs": 89225
+        },
+        {
+          "text": "miss",
+          "startMs": 89238,
+          "endMs": 89463
+        },
+        {
+          "text": "this",
+          "startMs": 89475,
+          "endMs": 89650
+        },
+        {
+          "text": "house",
+          "startMs": 89663,
+          "endMs": 89988
+        },
+        {
+          "text": "than",
+          "startMs": 90000,
+          "endMs": 90138
+        },
+        {
+          "text": "be",
+          "startMs": 90150,
+          "endMs": 90263
+        },
+        {
+          "text": "stressed",
+          "startMs": 90275,
+          "endMs": 90688
+        },
+        {
+          "text": "about",
+          "startMs": 90700,
+          "endMs": 90938
+        },
+        {
+          "text": "money",
+          "startMs": 90950,
+          "endMs": 91238
+        },
+        {
+          "text": "for",
+          "startMs": 91250,
+          "endMs": 91400
+        },
+        {
+          "text": "thirty",
+          "startMs": 91413,
+          "endMs": 91700
+        },
+        {
+          "text": "years.",
+          "startMs": 91713,
+          "endMs": 92250
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "I think that's a very healthy way to look at it. I'll write up the offer at four hundred tonight, and we'll give them until Sunday evening to respond.",
+      "startMs": 93763,
+      "endMs": 101625,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 93763,
+          "endMs": 93913
+        },
+        {
+          "text": "think",
+          "startMs": 93925,
+          "endMs": 94150
+        },
+        {
+          "text": "that's",
+          "startMs": 94163,
+          "endMs": 94363
+        },
+        {
+          "text": "a",
+          "startMs": 94375,
+          "endMs": 94438
+        },
+        {
+          "text": "very",
+          "startMs": 94450,
+          "endMs": 94725
+        },
+        {
+          "text": "healthy",
+          "startMs": 94738,
+          "endMs": 95063
+        },
+        {
+          "text": "way",
+          "startMs": 95075,
+          "endMs": 95238
+        },
+        {
+          "text": "to",
+          "startMs": 95250,
+          "endMs": 95375
+        },
+        {
+          "text": "look",
+          "startMs": 95388,
+          "endMs": 95600
+        },
+        {
+          "text": "at",
+          "startMs": 95613,
+          "endMs": 95738
+        },
+        {
+          "text": "it.",
+          "startMs": 95750,
+          "endMs": 96013
+        },
+        {
+          "text": "I'll",
+          "startMs": 96875,
+          "endMs": 97050
+        },
+        {
+          "text": "write",
+          "startMs": 97063,
+          "endMs": 97250
+        },
+        {
+          "text": "up",
+          "startMs": 97263,
+          "endMs": 97363
+        },
+        {
+          "text": "the",
+          "startMs": 97375,
+          "endMs": 97475
+        },
+        {
+          "text": "offer",
+          "startMs": 97488,
+          "endMs": 97850
+        },
+        {
+          "text": "at",
+          "startMs": 97863,
+          "endMs": 97963
+        },
+        {
+          "text": "four",
+          "startMs": 97975,
+          "endMs": 98200
+        },
+        {
+          "text": "hundred",
+          "startMs": 98213,
+          "endMs": 98488
+        },
+        {
+          "text": "tonight,",
+          "startMs": 98500,
+          "endMs": 98950
+        },
+        {
+          "text": "and",
+          "startMs": 99188,
+          "endMs": 99275
+        },
+        {
+          "text": "we'll",
+          "startMs": 99288,
+          "endMs": 99438
+        },
+        {
+          "text": "give",
+          "startMs": 99450,
+          "endMs": 99613
+        },
+        {
+          "text": "them",
+          "startMs": 99625,
+          "endMs": 99800
+        },
+        {
+          "text": "until",
+          "startMs": 99813,
+          "endMs": 100075
+        },
+        {
+          "text": "Sunday",
+          "startMs": 100088,
+          "endMs": 100463
+        },
+        {
+          "text": "evening",
+          "startMs": 100475,
+          "endMs": 100825
+        },
+        {
+          "text": "to",
+          "startMs": 100838,
+          "endMs": 100938
+        },
+        {
+          "text": "respond.",
+          "startMs": 100950,
+          "endMs": 101625
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "partner1",
+      "text": "Sounds good. And can we ask them to leave the washer and dryer? They looked fairly new.",
+      "startMs": 103138,
+      "endMs": 109313,
+      "words": [
+        {
+          "text": "Sounds",
+          "startMs": 103138,
+          "endMs": 103613
+        },
+        {
+          "text": "good.",
+          "startMs": 103625,
+          "endMs": 104025
+        },
+        {
+          "text": "And",
+          "startMs": 104888,
+          "endMs": 105038
+        },
+        {
+          "text": "can",
+          "startMs": 105050,
+          "endMs": 105225
+        },
+        {
+          "text": "we",
+          "startMs": 105238,
+          "endMs": 105375
+        },
+        {
+          "text": "ask",
+          "startMs": 105388,
+          "endMs": 105638
+        },
+        {
+          "text": "them",
+          "startMs": 105650,
+          "endMs": 105775
+        },
+        {
+          "text": "to",
+          "startMs": 105788,
+          "endMs": 105875
+        },
+        {
+          "text": "leave",
+          "startMs": 105888,
+          "endMs": 106163
+        },
+        {
+          "text": "the",
+          "startMs": 106175,
+          "endMs": 106263
+        },
+        {
+          "text": "washer",
+          "startMs": 106275,
+          "endMs": 106688
+        },
+        {
+          "text": "and",
+          "startMs": 106700,
+          "endMs": 106800
+        },
+        {
+          "text": "dryer?",
+          "startMs": 106813,
+          "endMs": 107325
+        },
+        {
+          "text": "They",
+          "startMs": 108188,
+          "endMs": 108363
+        },
+        {
+          "text": "looked",
+          "startMs": 108375,
+          "endMs": 108588
+        },
+        {
+          "text": "fairly",
+          "startMs": 108600,
+          "endMs": 108925
+        },
+        {
+          "text": "new.",
+          "startMs": 108938,
+          "endMs": 109313
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "agent",
+      "text": "Great idea. I'll include it. It costs them very little, and it saves you around a thousand dollars.",
+      "startMs": 110825,
+      "endMs": 117950,
+      "words": [
+        {
+          "text": "Great",
+          "startMs": 110825,
+          "endMs": 111088
+        },
+        {
+          "text": "idea.",
+          "startMs": 111100,
+          "endMs": 111638
+        },
+        {
+          "text": "I'll",
+          "startMs": 112500,
+          "endMs": 112700
+        },
+        {
+          "text": "include",
+          "startMs": 112713,
+          "endMs": 113088
+        },
+        {
+          "text": "it.",
+          "startMs": 113100,
+          "endMs": 113388
+        },
+        {
+          "text": "It",
+          "startMs": 114250,
+          "endMs": 114413
+        },
+        {
+          "text": "costs",
+          "startMs": 114425,
+          "endMs": 114775
+        },
+        {
+          "text": "them",
+          "startMs": 114788,
+          "endMs": 114950
+        },
+        {
+          "text": "very",
+          "startMs": 114963,
+          "endMs": 115238
+        },
+        {
+          "text": "little,",
+          "startMs": 115250,
+          "endMs": 115663
+        },
+        {
+          "text": "and",
+          "startMs": 115900,
+          "endMs": 115988
+        },
+        {
+          "text": "it",
+          "startMs": 116000,
+          "endMs": 116100
+        },
+        {
+          "text": "saves",
+          "startMs": 116113,
+          "endMs": 116400
+        },
+        {
+          "text": "you",
+          "startMs": 116413,
+          "endMs": 116513
+        },
+        {
+          "text": "around",
+          "startMs": 116525,
+          "endMs": 116838
+        },
+        {
+          "text": "a",
+          "startMs": 116850,
+          "endMs": 116888
+        },
+        {
+          "text": "thousand",
+          "startMs": 116900,
+          "endMs": 117325
+        },
+        {
+          "text": "dollars.",
+          "startMs": 117338,
+          "endMs": 117950
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Share feelings and worries about a big decision",
+    "Use market facts to plan an offer",
+    "Agree on a limit before negotiating"
+  ],
+  "preListening": [
+    "What would matter most to you when choosing a home?",
+    "Why might it be smart to decide your limit before you negotiate?"
+  ],
+  "opinions": [
+    "It's better to miss a house than to be stressed about money.",
+    "A real estate agent is necessary for first-time buyers.",
+    "People should buy a home in a good school district even without kids."
+  ],
+  "vocabulary": [
+    {
+      "term": "listed at",
+      "meaning": "The price the seller is asking.",
+      "example": "It's listed at four hundred and twenty thousand."
+    },
+    {
+      "term": "overpriced",
+      "meaning": "More expensive than it should be.",
+      "example": "it might be a little overpriced"
+    },
+    {
+      "term": "on the market",
+      "meaning": "For sale.",
+      "example": "on the market for forty-five days"
+    },
+    {
+      "term": "inspection contingency",
+      "meaning": "A condition that lets you cancel if an inspection finds problems.",
+      "example": "with an inspection contingency"
+    },
+    {
+      "term": "renegotiate",
+      "meaning": "Discuss the terms again.",
+      "example": "you can renegotiate or walk away"
+    },
+    {
+      "term": "walk-away number",
+      "meaning": "The highest price you'll pay before leaving the deal.",
+      "example": "setting your walk-away number now"
+    },
+    {
+      "term": "monthly payment",
+      "meaning": "The amount you pay each month on a loan.",
+      "example": "the monthly payment would make me lose sleep"
+    },
+    {
+      "term": "respond",
+      "meaning": "Answer.",
+      "example": "until Sunday evening to respond"
+    },
+    {
+      "term": "get carried away",
+      "meaning": "Become too excited and lose control.",
+      "example": "so you don't get carried away later",
+      "kind": "idiom"
+    },
+    {
+      "term": "lose sleep",
+      "meaning": "Worry a lot.",
+      "example": "would make me lose sleep",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Aria love about the house?",
+      "choices": [
+        "The price",
+        "The kitchen, backyard and nearby school",
+        "The garage",
+        "The neighbors"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why does the agent think they can negotiate?",
+      "choices": [
+        "The sellers are moving abroad",
+        "It's been on the market forty-five days and may be overpriced",
+        "Prices are falling everywhere",
+        "The house needs repairs"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What is Davis's maximum?",
+      "choices": [
+        "Four hundred",
+        "Four ten",
+        "Four fifteen",
+        "Four twenty"
+      ],
+      "answer": 2,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "What extra do they ask the sellers to leave?",
+      "choices": [
+        "The furniture",
+        "The washer and dryer",
+        "The TV",
+        "The car"
+      ],
+      "answer": 1,
+      "lineId": "l14"
+    },
+    {
+      "id": "q5",
+      "question": "You're worried about a big decision. How can you say it honestly?",
+      "choices": [
+        "I like it too, but I'm a little nervous. It's the very top of our budget.",
+        "Just buy it.",
+        "Whatever you want."
+      ],
+      "answer": 0,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Decide calmly, before",
+      "body": "Setting a \"walk-away number\" before negotiating protects you from emotional decisions. It works for houses, cars, salaries and more.",
+      "lineId": "l10"
+    },
+    {
+      "title": "\"I can live with that\"",
+      "body": "This means \"I accept it, even if it's not perfect.\" It's a common way to agree to a compromise.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Describe your dream home in four details.",
+    "Set a walk-away number for something you want to buy and explain why, out loud."
+  ],
+  "retell": {
+    "prompt": "Tell your parents about the house.",
+    "keyPoints": [
+      "listed at four twenty, top of the budget",
+      "on the market forty-five days",
+      "an offer at four hundred with an inspection",
+      "maximum four fifteen; ask for the washer and dryer"
+    ]
+  },
+  "investigation": [
+    "Look up home prices on one street in a city you like.",
+    "Find out what an inspection contingency is in one US state."
+  ],
+  "related": [
+    "security-deposit",
+    "roommate-conflict"
+  ],
+  "durationMs": 118763
+}

@@ -1,0 +1,1104 @@
+{
+  "id": "office-hours",
+  "title": "Going to Office Hours",
+  "level": "intermediate",
+  "topicId": "school-study",
+  "summary": "Asking a professor about a grade and how to improve.",
+  "sceneKey": "classroom",
+  "scene": {
+    "description": "A professor's office during weekly office hours."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "student",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Student"
+    },
+    {
+      "id": "professor",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Professor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "student",
+      "text": "Hi, Professor Lee. Is now a good time? I had a question about my essay.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 6300,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 438
+        },
+        {
+          "text": "Professor",
+          "startMs": 638,
+          "endMs": 1163
+        },
+        {
+          "text": "Lee.",
+          "startMs": 1175,
+          "endMs": 1538
+        },
+        {
+          "text": "Is",
+          "startMs": 2413,
+          "endMs": 2600
+        },
+        {
+          "text": "now",
+          "startMs": 2613,
+          "endMs": 2863
+        },
+        {
+          "text": "a",
+          "startMs": 2875,
+          "endMs": 2925
+        },
+        {
+          "text": "good",
+          "startMs": 2938,
+          "endMs": 3138
+        },
+        {
+          "text": "time?",
+          "startMs": 3150,
+          "endMs": 3588
+        },
+        {
+          "text": "I",
+          "startMs": 4450,
+          "endMs": 4600
+        },
+        {
+          "text": "had",
+          "startMs": 4613,
+          "endMs": 4788
+        },
+        {
+          "text": "a",
+          "startMs": 4800,
+          "endMs": 4863
+        },
+        {
+          "text": "question",
+          "startMs": 4875,
+          "endMs": 5338
+        },
+        {
+          "text": "about",
+          "startMs": 5350,
+          "endMs": 5600
+        },
+        {
+          "text": "my",
+          "startMs": 5613,
+          "endMs": 5788
+        },
+        {
+          "text": "essay.",
+          "startMs": 5800,
+          "endMs": 6300
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "professor",
+      "text": "Of course, come in. That's what office hours are for. Which essay?",
+      "startMs": 7825,
+      "endMs": 13350,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 7825,
+          "endMs": 8025
+        },
+        {
+          "text": "course,",
+          "startMs": 8050,
+          "endMs": 8450
+        },
+        {
+          "text": "come",
+          "startMs": 8588,
+          "endMs": 8788
+        },
+        {
+          "text": "in.",
+          "startMs": 8800,
+          "endMs": 9088
+        },
+        {
+          "text": "That's",
+          "startMs": 9963,
+          "endMs": 10238
+        },
+        {
+          "text": "what",
+          "startMs": 10250,
+          "endMs": 10425
+        },
+        {
+          "text": "office",
+          "startMs": 10450,
+          "endMs": 10775
+        },
+        {
+          "text": "hours",
+          "startMs": 10800,
+          "endMs": 11113
+        },
+        {
+          "text": "are",
+          "startMs": 11138,
+          "endMs": 11238
+        },
+        {
+          "text": "for.",
+          "startMs": 11250,
+          "endMs": 11688
+        },
+        {
+          "text": "Which",
+          "startMs": 12575,
+          "endMs": 12838
+        },
+        {
+          "text": "essay?",
+          "startMs": 12863,
+          "endMs": 13350
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "student",
+      "text": "The one on climate policy. I got a C, and I'm not sure what I did wrong.",
+      "key": true,
+      "startMs": 14863,
+      "endMs": 20113,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 14863,
+          "endMs": 15050
+        },
+        {
+          "text": "one",
+          "startMs": 15063,
+          "endMs": 15288
+        },
+        {
+          "text": "on",
+          "startMs": 15300,
+          "endMs": 15438
+        },
+        {
+          "text": "climate",
+          "startMs": 15450,
+          "endMs": 15863
+        },
+        {
+          "text": "policy.",
+          "startMs": 15875,
+          "endMs": 16488
+        },
+        {
+          "text": "I",
+          "startMs": 17363,
+          "endMs": 17525
+        },
+        {
+          "text": "got",
+          "startMs": 17538,
+          "endMs": 17763
+        },
+        {
+          "text": "a",
+          "startMs": 17775,
+          "endMs": 17825
+        },
+        {
+          "text": "C,",
+          "startMs": 17838,
+          "endMs": 18225
+        },
+        {
+          "text": "and",
+          "startMs": 18413,
+          "endMs": 18563
+        },
+        {
+          "text": "I'm",
+          "startMs": 18575,
+          "endMs": 18700
+        },
+        {
+          "text": "not",
+          "startMs": 18713,
+          "endMs": 18938
+        },
+        {
+          "text": "sure",
+          "startMs": 18950,
+          "endMs": 19213
+        },
+        {
+          "text": "what",
+          "startMs": 19225,
+          "endMs": 19388
+        },
+        {
+          "text": "I",
+          "startMs": 19400,
+          "endMs": 19463
+        },
+        {
+          "text": "did",
+          "startMs": 19475,
+          "endMs": 19650
+        },
+        {
+          "text": "wrong.",
+          "startMs": 19663,
+          "endMs": 20113
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "professor",
+      "text": "Let's take a look. Your ideas were actually strong. The main issue was organization.",
+      "startMs": 21638,
+      "endMs": 28075,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 21638,
+          "endMs": 21950
+        },
+        {
+          "text": "take",
+          "startMs": 21963,
+          "endMs": 22175
+        },
+        {
+          "text": "a",
+          "startMs": 22200,
+          "endMs": 22263
+        },
+        {
+          "text": "look.",
+          "startMs": 22275,
+          "endMs": 22638
+        },
+        {
+          "text": "Your",
+          "startMs": 23500,
+          "endMs": 23763
+        },
+        {
+          "text": "ideas",
+          "startMs": 23775,
+          "endMs": 24238
+        },
+        {
+          "text": "were",
+          "startMs": 24263,
+          "endMs": 24438
+        },
+        {
+          "text": "actually",
+          "startMs": 24450,
+          "endMs": 24863
+        },
+        {
+          "text": "strong.",
+          "startMs": 24888,
+          "endMs": 25388
+        },
+        {
+          "text": "The",
+          "startMs": 26275,
+          "endMs": 26425
+        },
+        {
+          "text": "main",
+          "startMs": 26438,
+          "endMs": 26688
+        },
+        {
+          "text": "issue",
+          "startMs": 26713,
+          "endMs": 26988
+        },
+        {
+          "text": "was",
+          "startMs": 27013,
+          "endMs": 27200
+        },
+        {
+          "text": "organization.",
+          "startMs": 27225,
+          "endMs": 28075
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "student",
+      "text": "Organization? What do you mean exactly?",
+      "key": true,
+      "startMs": 29600,
+      "endMs": 32825,
+      "words": [
+        {
+          "text": "Organization?",
+          "startMs": 29600,
+          "endMs": 30588
+        },
+        {
+          "text": "What",
+          "startMs": 31450,
+          "endMs": 31713
+        },
+        {
+          "text": "do",
+          "startMs": 31725,
+          "endMs": 31800
+        },
+        {
+          "text": "you",
+          "startMs": 31813,
+          "endMs": 31913
+        },
+        {
+          "text": "mean",
+          "startMs": 31925,
+          "endMs": 32125
+        },
+        {
+          "text": "exactly?",
+          "startMs": 32138,
+          "endMs": 32825
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "professor",
+      "text": "Each paragraph had two or three ideas mixed together, so your argument was hard to follow.",
+      "startMs": 34338,
+      "endMs": 39025,
+      "words": [
+        {
+          "text": "Each",
+          "startMs": 34338,
+          "endMs": 34588
+        },
+        {
+          "text": "paragraph",
+          "startMs": 34613,
+          "endMs": 35163
+        },
+        {
+          "text": "had",
+          "startMs": 35188,
+          "endMs": 35375
+        },
+        {
+          "text": "two",
+          "startMs": 35400,
+          "endMs": 35538
+        },
+        {
+          "text": "or",
+          "startMs": 35563,
+          "endMs": 35688
+        },
+        {
+          "text": "three",
+          "startMs": 35700,
+          "endMs": 35950
+        },
+        {
+          "text": "ideas",
+          "startMs": 35975,
+          "endMs": 36388
+        },
+        {
+          "text": "mixed",
+          "startMs": 36400,
+          "endMs": 36650
+        },
+        {
+          "text": "together,",
+          "startMs": 36663,
+          "endMs": 37050
+        },
+        {
+          "text": "so",
+          "startMs": 37300,
+          "endMs": 37400
+        },
+        {
+          "text": "your",
+          "startMs": 37425,
+          "endMs": 37600
+        },
+        {
+          "text": "argument",
+          "startMs": 37625,
+          "endMs": 38088
+        },
+        {
+          "text": "was",
+          "startMs": 38113,
+          "endMs": 38263
+        },
+        {
+          "text": "hard",
+          "startMs": 38288,
+          "endMs": 38500
+        },
+        {
+          "text": "to",
+          "startMs": 38513,
+          "endMs": 38588
+        },
+        {
+          "text": "follow.",
+          "startMs": 38600,
+          "endMs": 39025
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "student",
+      "text": "Oh, I see. So, one main idea per paragraph?",
+      "startMs": 40563,
+      "endMs": 44913,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 40563,
+          "endMs": 40913
+        },
+        {
+          "text": "I",
+          "startMs": 41038,
+          "endMs": 41213
+        },
+        {
+          "text": "see.",
+          "startMs": 41225,
+          "endMs": 41675
+        },
+        {
+          "text": "So,",
+          "startMs": 42550,
+          "endMs": 42988
+        },
+        {
+          "text": "one",
+          "startMs": 43188,
+          "endMs": 43400
+        },
+        {
+          "text": "main",
+          "startMs": 43413,
+          "endMs": 43638
+        },
+        {
+          "text": "idea",
+          "startMs": 43650,
+          "endMs": 44038
+        },
+        {
+          "text": "per",
+          "startMs": 44050,
+          "endMs": 44188
+        },
+        {
+          "text": "paragraph?",
+          "startMs": 44200,
+          "endMs": 44913
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "professor",
+      "text": "Exactly. And start each one with a sentence that tells the reader what it's about.",
+      "startMs": 46425,
+      "endMs": 51463,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 46425,
+          "endMs": 47288
+        },
+        {
+          "text": "And",
+          "startMs": 48150,
+          "endMs": 48325
+        },
+        {
+          "text": "start",
+          "startMs": 48350,
+          "endMs": 48638
+        },
+        {
+          "text": "each",
+          "startMs": 48663,
+          "endMs": 48825
+        },
+        {
+          "text": "one",
+          "startMs": 48850,
+          "endMs": 49075
+        },
+        {
+          "text": "with",
+          "startMs": 49100,
+          "endMs": 49238
+        },
+        {
+          "text": "a",
+          "startMs": 49263,
+          "endMs": 49325
+        },
+        {
+          "text": "sentence",
+          "startMs": 49338,
+          "endMs": 49800
+        },
+        {
+          "text": "that",
+          "startMs": 49813,
+          "endMs": 49938
+        },
+        {
+          "text": "tells",
+          "startMs": 49963,
+          "endMs": 50225
+        },
+        {
+          "text": "the",
+          "startMs": 50238,
+          "endMs": 50350
+        },
+        {
+          "text": "reader",
+          "startMs": 50375,
+          "endMs": 50700
+        },
+        {
+          "text": "what",
+          "startMs": 50725,
+          "endMs": 50875
+        },
+        {
+          "text": "it's",
+          "startMs": 50888,
+          "endMs": 51013
+        },
+        {
+          "text": "about.",
+          "startMs": 51025,
+          "endMs": 51463
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "student",
+      "text": "That's really helpful. Is there any chance I could revise it for a better grade?",
+      "key": true,
+      "startMs": 52975,
+      "endMs": 57838,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 52975,
+          "endMs": 53300
+        },
+        {
+          "text": "really",
+          "startMs": 53313,
+          "endMs": 53613
+        },
+        {
+          "text": "helpful.",
+          "startMs": 53625,
+          "endMs": 54200
+        },
+        {
+          "text": "Is",
+          "startMs": 55075,
+          "endMs": 55263
+        },
+        {
+          "text": "there",
+          "startMs": 55275,
+          "endMs": 55438
+        },
+        {
+          "text": "any",
+          "startMs": 55450,
+          "endMs": 55638
+        },
+        {
+          "text": "chance",
+          "startMs": 55650,
+          "endMs": 56050
+        },
+        {
+          "text": "I",
+          "startMs": 56063,
+          "endMs": 56138
+        },
+        {
+          "text": "could",
+          "startMs": 56150,
+          "endMs": 56300
+        },
+        {
+          "text": "revise",
+          "startMs": 56313,
+          "endMs": 56713
+        },
+        {
+          "text": "it",
+          "startMs": 56725,
+          "endMs": 56838
+        },
+        {
+          "text": "for",
+          "startMs": 56850,
+          "endMs": 57025
+        },
+        {
+          "text": "a",
+          "startMs": 57038,
+          "endMs": 57088
+        },
+        {
+          "text": "better",
+          "startMs": 57100,
+          "endMs": 57375
+        },
+        {
+          "text": "grade?",
+          "startMs": 57388,
+          "endMs": 57838
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "professor",
+      "text": "I don't usually allow rewrites, but you can apply this to the next essay, which is worth more.",
+      "startMs": 59350,
+      "endMs": 64188,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 59350,
+          "endMs": 59513
+        },
+        {
+          "text": "don't",
+          "startMs": 59525,
+          "endMs": 59700
+        },
+        {
+          "text": "usually",
+          "startMs": 59713,
+          "endMs": 60113
+        },
+        {
+          "text": "allow",
+          "startMs": 60138,
+          "endMs": 60388
+        },
+        {
+          "text": "rewrites,",
+          "startMs": 60413,
+          "endMs": 60900
+        },
+        {
+          "text": "but",
+          "startMs": 61138,
+          "endMs": 61275
+        },
+        {
+          "text": "you",
+          "startMs": 61300,
+          "endMs": 61425
+        },
+        {
+          "text": "can",
+          "startMs": 61438,
+          "endMs": 61563
+        },
+        {
+          "text": "apply",
+          "startMs": 61588,
+          "endMs": 61863
+        },
+        {
+          "text": "this",
+          "startMs": 61888,
+          "endMs": 62063
+        },
+        {
+          "text": "to",
+          "startMs": 62088,
+          "endMs": 62175
+        },
+        {
+          "text": "the",
+          "startMs": 62200,
+          "endMs": 62288
+        },
+        {
+          "text": "next",
+          "startMs": 62300,
+          "endMs": 62600
+        },
+        {
+          "text": "essay,",
+          "startMs": 62625,
+          "endMs": 62938
+        },
+        {
+          "text": "which",
+          "startMs": 63213,
+          "endMs": 63388
+        },
+        {
+          "text": "is",
+          "startMs": 63413,
+          "endMs": 63525
+        },
+        {
+          "text": "worth",
+          "startMs": 63550,
+          "endMs": 63788
+        },
+        {
+          "text": "more.",
+          "startMs": 63813,
+          "endMs": 64188
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "student",
+      "text": "Fair enough. Could I send you an outline next week to make sure I'm on the right track?",
+      "key": true,
+      "startMs": 65725,
+      "endMs": 70950,
+      "words": [
+        {
+          "text": "Fair",
+          "startMs": 65725,
+          "endMs": 66063
+        },
+        {
+          "text": "enough.",
+          "startMs": 66075,
+          "endMs": 66563
+        },
+        {
+          "text": "Could",
+          "startMs": 67425,
+          "endMs": 67600
+        },
+        {
+          "text": "I",
+          "startMs": 67613,
+          "endMs": 67688
+        },
+        {
+          "text": "send",
+          "startMs": 67700,
+          "endMs": 67975
+        },
+        {
+          "text": "you",
+          "startMs": 67988,
+          "endMs": 68088
+        },
+        {
+          "text": "an",
+          "startMs": 68100,
+          "endMs": 68250
+        },
+        {
+          "text": "outline",
+          "startMs": 68263,
+          "endMs": 68700
+        },
+        {
+          "text": "next",
+          "startMs": 68713,
+          "endMs": 69025
+        },
+        {
+          "text": "week",
+          "startMs": 69038,
+          "endMs": 69275
+        },
+        {
+          "text": "to",
+          "startMs": 69288,
+          "endMs": 69375
+        },
+        {
+          "text": "make",
+          "startMs": 69388,
+          "endMs": 69575
+        },
+        {
+          "text": "sure",
+          "startMs": 69588,
+          "endMs": 69838
+        },
+        {
+          "text": "I'm",
+          "startMs": 69850,
+          "endMs": 69975
+        },
+        {
+          "text": "on",
+          "startMs": 69988,
+          "endMs": 70100
+        },
+        {
+          "text": "the",
+          "startMs": 70113,
+          "endMs": 70188
+        },
+        {
+          "text": "right",
+          "startMs": 70200,
+          "endMs": 70438
+        },
+        {
+          "text": "track?",
+          "startMs": 70450,
+          "endMs": 70950
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "professor",
+      "text": "Sure. I'm glad you came in. Most students never do.",
+      "startMs": 72463,
+      "endMs": 77475,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 72463,
+          "endMs": 73050
+        },
+        {
+          "text": "I'm",
+          "startMs": 73900,
+          "endMs": 74100
+        },
+        {
+          "text": "glad",
+          "startMs": 74125,
+          "endMs": 74425
+        },
+        {
+          "text": "you",
+          "startMs": 74450,
+          "endMs": 74563
+        },
+        {
+          "text": "came",
+          "startMs": 74588,
+          "endMs": 74838
+        },
+        {
+          "text": "in.",
+          "startMs": 74863,
+          "endMs": 75125
+        },
+        {
+          "text": "Most",
+          "startMs": 76000,
+          "endMs": 76338
+        },
+        {
+          "text": "students",
+          "startMs": 76350,
+          "endMs": 76813
+        },
+        {
+          "text": "never",
+          "startMs": 76825,
+          "endMs": 77138
+        },
+        {
+          "text": "do.",
+          "startMs": 77163,
+          "endMs": 77475
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask a teacher about a grade politely",
+    "Ask for a clearer explanation",
+    "Ask for a chance to improve"
+  ],
+  "preListening": [
+    "Have you ever asked a teacher about a grade? How did it go?",
+    "What does \"office hours\" mean at a university?"
+  ],
+  "opinions": [
+    "Students should always ask about a bad grade.",
+    "Teachers should let students rewrite their work.",
+    "Feedback is more useful than the grade."
+  ],
+  "vocabulary": [
+    {
+      "term": "office hours",
+      "meaning": "Times when a professor meets students in their office.",
+      "example": "That's what office hours are for."
+    },
+    {
+      "term": "essay",
+      "meaning": "A short piece of writing about one topic.",
+      "example": "I had a question about my essay."
+    },
+    {
+      "term": "organization",
+      "meaning": "How ideas are arranged.",
+      "example": "The main issue was organization."
+    },
+    {
+      "term": "argument",
+      "meaning": "The main point you try to prove.",
+      "example": "your argument was hard to follow"
+    },
+    {
+      "term": "revise",
+      "meaning": "Change and improve your work.",
+      "example": "Could I revise it?"
+    },
+    {
+      "term": "outline",
+      "meaning": "A short plan of the main points.",
+      "example": "Could I send you an outline?"
+    },
+    {
+      "term": "fair enough",
+      "meaning": "That's reasonable; I accept that.",
+      "example": "Fair enough.",
+      "kind": "idiom"
+    },
+    {
+      "term": "on the right track",
+      "meaning": "Doing things in the right way.",
+      "example": "to make sure I'm on the right track",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What grade did Aria get?",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 2,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What was the main problem?",
+      "choices": [
+        "Her ideas",
+        "Organization",
+        "Spelling",
+        "It was too short"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What will Aria send next week?",
+      "choices": [
+        "A new essay",
+        "An outline",
+        "An email to the dean",
+        "A complaint"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "You don't understand an explanation. What's a polite question?",
+      "choices": [
+        "What do you mean exactly?",
+        "Fair enough.",
+        "Most students never do."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Office hours",
+      "body": "US professors set weekly office hours for students to drop in. Going shows effort, and professors usually appreciate it.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Practice asking for clarification: \"What do you mean exactly?\"",
+    "Ask someone for feedback on something you made this week."
+  ],
+  "retell": {
+    "prompt": "Tell a classmate what the professor said about your essay.",
+    "keyPoints": [
+      "got a C",
+      "the ideas were strong",
+      "one main idea per paragraph",
+      "send an outline next week"
+    ]
+  },
+  "investigation": [
+    "Look up how a paragraph is structured in English writing (topic sentence, details).",
+    "Write one paragraph with a clear first sentence and read it out loud."
+  ],
+  "related": [
+    "academic-advisor",
+    "deadline-extension"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 78300
+}

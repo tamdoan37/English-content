@@ -1,0 +1,1253 @@
+{
+  "id": "price-match",
+  "title": "Asking for a Price Match",
+  "level": "intermediate",
+  "topicId": "grocery-retail",
+  "summary": "Getting an electronics store to match a lower price you found online.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "The checkout counter of a big electronics store on a Saturday."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "associate",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Sales Associate"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "associate",
+      "text": "Hey there, are you all set, or can I help you with anything?",
+      "startMs": 50,
+      "endMs": 3025,
+      "words": [
+        {
+          "text": "Hey",
+          "startMs": 50,
+          "endMs": 238
+        },
+        {
+          "text": "there,",
+          "startMs": 250,
+          "endMs": 525
+        },
+        {
+          "text": "are",
+          "startMs": 700,
+          "endMs": 838
+        },
+        {
+          "text": "you",
+          "startMs": 863,
+          "endMs": 963
+        },
+        {
+          "text": "all",
+          "startMs": 988,
+          "endMs": 1113
+        },
+        {
+          "text": "set,",
+          "startMs": 1138,
+          "endMs": 1463
+        },
+        {
+          "text": "or",
+          "startMs": 1688,
+          "endMs": 1813
+        },
+        {
+          "text": "can",
+          "startMs": 1838,
+          "endMs": 1975
+        },
+        {
+          "text": "I",
+          "startMs": 1988,
+          "endMs": 2050
+        },
+        {
+          "text": "help",
+          "startMs": 2075,
+          "endMs": 2275
+        },
+        {
+          "text": "you",
+          "startMs": 2288,
+          "endMs": 2400
+        },
+        {
+          "text": "with",
+          "startMs": 2425,
+          "endMs": 2575
+        },
+        {
+          "text": "anything?",
+          "startMs": 2600,
+          "endMs": 3025
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Actually, yes. I want to get these headphones, but I saw them for forty dollars less online.",
+      "key": true,
+      "startMs": 4550,
+      "endMs": 10675,
+      "words": [
+        {
+          "text": "Actually,",
+          "startMs": 4550,
+          "endMs": 5163
+        },
+        {
+          "text": "yes.",
+          "startMs": 5275,
+          "endMs": 5813
+        },
+        {
+          "text": "I",
+          "startMs": 6675,
+          "endMs": 6788
+        },
+        {
+          "text": "want",
+          "startMs": 6800,
+          "endMs": 6988
+        },
+        {
+          "text": "to",
+          "startMs": 7000,
+          "endMs": 7088
+        },
+        {
+          "text": "get",
+          "startMs": 7100,
+          "endMs": 7275
+        },
+        {
+          "text": "these",
+          "startMs": 7288,
+          "endMs": 7475
+        },
+        {
+          "text": "headphones,",
+          "startMs": 7488,
+          "endMs": 8175
+        },
+        {
+          "text": "but",
+          "startMs": 8300,
+          "endMs": 8438
+        },
+        {
+          "text": "I",
+          "startMs": 8450,
+          "endMs": 8525
+        },
+        {
+          "text": "saw",
+          "startMs": 8538,
+          "endMs": 8750
+        },
+        {
+          "text": "them",
+          "startMs": 8763,
+          "endMs": 8925
+        },
+        {
+          "text": "for",
+          "startMs": 8938,
+          "endMs": 9088
+        },
+        {
+          "text": "forty",
+          "startMs": 9100,
+          "endMs": 9425
+        },
+        {
+          "text": "dollars",
+          "startMs": 9438,
+          "endMs": 9850
+        },
+        {
+          "text": "less",
+          "startMs": 9863,
+          "endMs": 10075
+        },
+        {
+          "text": "online.",
+          "startMs": 10088,
+          "endMs": 10675
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "associate",
+      "text": "Gotcha. Do you remember which store it was?",
+      "startMs": 12188,
+      "endMs": 15525,
+      "words": [
+        {
+          "text": "Gotcha.",
+          "startMs": 12188,
+          "endMs": 12788
+        },
+        {
+          "text": "Do",
+          "startMs": 13650,
+          "endMs": 13763
+        },
+        {
+          "text": "you",
+          "startMs": 13788,
+          "endMs": 13950
+        },
+        {
+          "text": "remember",
+          "startMs": 13963,
+          "endMs": 14400
+        },
+        {
+          "text": "which",
+          "startMs": 14425,
+          "endMs": 14638
+        },
+        {
+          "text": "store",
+          "startMs": 14663,
+          "endMs": 14938
+        },
+        {
+          "text": "it",
+          "startMs": 14963,
+          "endMs": 15063
+        },
+        {
+          "text": "was?",
+          "startMs": 15088,
+          "endMs": 15525
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "It was TechWorld. Here, I pulled it up on my phone.",
+      "key": true,
+      "startMs": 17063,
+      "endMs": 20800,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 17063,
+          "endMs": 17200
+        },
+        {
+          "text": "was",
+          "startMs": 17213,
+          "endMs": 17375
+        },
+        {
+          "text": "TechWorld.",
+          "startMs": 17388,
+          "endMs": 18038
+        },
+        {
+          "text": "Here,",
+          "startMs": 18900,
+          "endMs": 19325
+        },
+        {
+          "text": "I",
+          "startMs": 19463,
+          "endMs": 19525
+        },
+        {
+          "text": "pulled",
+          "startMs": 19538,
+          "endMs": 19775
+        },
+        {
+          "text": "it",
+          "startMs": 19788,
+          "endMs": 19875
+        },
+        {
+          "text": "up",
+          "startMs": 19888,
+          "endMs": 20013
+        },
+        {
+          "text": "on",
+          "startMs": 20025,
+          "endMs": 20150
+        },
+        {
+          "text": "my",
+          "startMs": 20163,
+          "endMs": 20288
+        },
+        {
+          "text": "phone.",
+          "startMs": 20300,
+          "endMs": 20800
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "associate",
+      "text": "Okay, let me take a look. Same model, same color, and it says it's in stock. That's good.",
+      "startMs": 22313,
+      "endMs": 29388,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 22313,
+          "endMs": 22700
+        },
+        {
+          "text": "let",
+          "startMs": 22975,
+          "endMs": 23125
+        },
+        {
+          "text": "me",
+          "startMs": 23138,
+          "endMs": 23263
+        },
+        {
+          "text": "take",
+          "startMs": 23288,
+          "endMs": 23513
+        },
+        {
+          "text": "a",
+          "startMs": 23538,
+          "endMs": 23600
+        },
+        {
+          "text": "look.",
+          "startMs": 23613,
+          "endMs": 23950
+        },
+        {
+          "text": "Same",
+          "startMs": 24813,
+          "endMs": 25138
+        },
+        {
+          "text": "model,",
+          "startMs": 25163,
+          "endMs": 25513
+        },
+        {
+          "text": "same",
+          "startMs": 25688,
+          "endMs": 25950
+        },
+        {
+          "text": "color,",
+          "startMs": 25975,
+          "endMs": 26325
+        },
+        {
+          "text": "and",
+          "startMs": 26500,
+          "endMs": 26575
+        },
+        {
+          "text": "it",
+          "startMs": 26600,
+          "endMs": 26688
+        },
+        {
+          "text": "says",
+          "startMs": 26713,
+          "endMs": 26963
+        },
+        {
+          "text": "it's",
+          "startMs": 26988,
+          "endMs": 27125
+        },
+        {
+          "text": "in",
+          "startMs": 27138,
+          "endMs": 27263
+        },
+        {
+          "text": "stock.",
+          "startMs": 27288,
+          "endMs": 27750
+        },
+        {
+          "text": "That's",
+          "startMs": 28625,
+          "endMs": 28988
+        },
+        {
+          "text": "good.",
+          "startMs": 29000,
+          "endMs": 29388
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "So does that mean you'll match it?",
+      "startMs": 30913,
+      "endMs": 32413,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 30913,
+          "endMs": 31113
+        },
+        {
+          "text": "does",
+          "startMs": 31125,
+          "endMs": 31275
+        },
+        {
+          "text": "that",
+          "startMs": 31288,
+          "endMs": 31475
+        },
+        {
+          "text": "mean",
+          "startMs": 31488,
+          "endMs": 31650
+        },
+        {
+          "text": "you'll",
+          "startMs": 31663,
+          "endMs": 31800
+        },
+        {
+          "text": "match",
+          "startMs": 31813,
+          "endMs": 32100
+        },
+        {
+          "text": "it?",
+          "startMs": 32113,
+          "endMs": 32413
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "associate",
+      "text": "We do match prices from most big retailers, as long as it's the exact same item. I just need my manager to sign off on it.",
+      "startMs": 33925,
+      "endMs": 41525,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 33925,
+          "endMs": 34100
+        },
+        {
+          "text": "do",
+          "startMs": 34125,
+          "endMs": 34250
+        },
+        {
+          "text": "match",
+          "startMs": 34263,
+          "endMs": 34513
+        },
+        {
+          "text": "prices",
+          "startMs": 34525,
+          "endMs": 34950
+        },
+        {
+          "text": "from",
+          "startMs": 34975,
+          "endMs": 35125
+        },
+        {
+          "text": "most",
+          "startMs": 35150,
+          "endMs": 35425
+        },
+        {
+          "text": "big",
+          "startMs": 35438,
+          "endMs": 35625
+        },
+        {
+          "text": "retailers,",
+          "startMs": 35638,
+          "endMs": 36238
+        },
+        {
+          "text": "as",
+          "startMs": 36463,
+          "endMs": 36613
+        },
+        {
+          "text": "long",
+          "startMs": 36638,
+          "endMs": 36838
+        },
+        {
+          "text": "as",
+          "startMs": 36850,
+          "endMs": 36963
+        },
+        {
+          "text": "it's",
+          "startMs": 36988,
+          "endMs": 37150
+        },
+        {
+          "text": "the",
+          "startMs": 37163,
+          "endMs": 37238
+        },
+        {
+          "text": "exact",
+          "startMs": 37263,
+          "endMs": 37688
+        },
+        {
+          "text": "same",
+          "startMs": 37700,
+          "endMs": 37938
+        },
+        {
+          "text": "item.",
+          "startMs": 37963,
+          "endMs": 38313
+        },
+        {
+          "text": "I",
+          "startMs": 39200,
+          "endMs": 39363
+        },
+        {
+          "text": "just",
+          "startMs": 39388,
+          "endMs": 39638
+        },
+        {
+          "text": "need",
+          "startMs": 39650,
+          "endMs": 39825
+        },
+        {
+          "text": "my",
+          "startMs": 39850,
+          "endMs": 39963
+        },
+        {
+          "text": "manager",
+          "startMs": 39988,
+          "endMs": 40488
+        },
+        {
+          "text": "to",
+          "startMs": 40513,
+          "endMs": 40600
+        },
+        {
+          "text": "sign",
+          "startMs": 40613,
+          "endMs": 40913
+        },
+        {
+          "text": "off",
+          "startMs": 40938,
+          "endMs": 41138
+        },
+        {
+          "text": "on",
+          "startMs": 41150,
+          "endMs": 41325
+        },
+        {
+          "text": "it.",
+          "startMs": 41338,
+          "endMs": 41525
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Sure, no problem. I'm not in a rush.",
+      "key": true,
+      "startMs": 43038,
+      "endMs": 46400,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 43038,
+          "endMs": 43575
+        },
+        {
+          "text": "no",
+          "startMs": 43688,
+          "endMs": 43825
+        },
+        {
+          "text": "problem.",
+          "startMs": 43838,
+          "endMs": 44438
+        },
+        {
+          "text": "I'm",
+          "startMs": 45300,
+          "endMs": 45488
+        },
+        {
+          "text": "not",
+          "startMs": 45500,
+          "endMs": 45713
+        },
+        {
+          "text": "in",
+          "startMs": 45725,
+          "endMs": 45813
+        },
+        {
+          "text": "a",
+          "startMs": 45825,
+          "endMs": 45875
+        },
+        {
+          "text": "rush.",
+          "startMs": 45888,
+          "endMs": 46400
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "associate",
+      "text": "Alright, she approved it. So instead of two forty-nine, it comes to two oh nine before tax.",
+      "startMs": 47913,
+      "endMs": 53738,
+      "words": [
+        {
+          "text": "Alright,",
+          "startMs": 47913,
+          "endMs": 48363
+        },
+        {
+          "text": "she",
+          "startMs": 48563,
+          "endMs": 48713
+        },
+        {
+          "text": "approved",
+          "startMs": 48738,
+          "endMs": 49113
+        },
+        {
+          "text": "it.",
+          "startMs": 49125,
+          "endMs": 49300
+        },
+        {
+          "text": "So",
+          "startMs": 50163,
+          "endMs": 50388
+        },
+        {
+          "text": "instead",
+          "startMs": 50400,
+          "endMs": 50700
+        },
+        {
+          "text": "of",
+          "startMs": 50713,
+          "endMs": 50788
+        },
+        {
+          "text": "two",
+          "startMs": 50813,
+          "endMs": 50988
+        },
+        {
+          "text": "forty-nine,",
+          "startMs": 51013,
+          "endMs": 51600
+        },
+        {
+          "text": "it",
+          "startMs": 51825,
+          "endMs": 51900
+        },
+        {
+          "text": "comes",
+          "startMs": 51925,
+          "endMs": 52175
+        },
+        {
+          "text": "to",
+          "startMs": 52188,
+          "endMs": 52275
+        },
+        {
+          "text": "two",
+          "startMs": 52300,
+          "endMs": 52550
+        },
+        {
+          "text": "oh",
+          "startMs": 52575,
+          "endMs": 52638
+        },
+        {
+          "text": "nine",
+          "startMs": 52663,
+          "endMs": 52938
+        },
+        {
+          "text": "before",
+          "startMs": 52950,
+          "endMs": 53250
+        },
+        {
+          "text": "tax.",
+          "startMs": 53263,
+          "endMs": 53738
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Perfect. That's a lot better.",
+      "direction": "happy",
+      "startMs": 55263,
+      "endMs": 58075,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 55263,
+          "endMs": 56013
+        },
+        {
+          "text": "That's",
+          "startMs": 56850,
+          "endMs": 57200
+        },
+        {
+          "text": "a",
+          "startMs": 57213,
+          "endMs": 57288
+        },
+        {
+          "text": "lot",
+          "startMs": 57300,
+          "endMs": 57600
+        },
+        {
+          "text": "better.",
+          "startMs": 57613,
+          "endMs": 58075
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "associate",
+      "text": "While I've got you, would you be interested in our two-year protection plan? It's thirty-nine ninety-nine.",
+      "startMs": 59575,
+      "endMs": 65488,
+      "words": [
+        {
+          "text": "While",
+          "startMs": 59575,
+          "endMs": 59788
+        },
+        {
+          "text": "I've",
+          "startMs": 59813,
+          "endMs": 59925
+        },
+        {
+          "text": "got",
+          "startMs": 59950,
+          "endMs": 60175
+        },
+        {
+          "text": "you,",
+          "startMs": 60200,
+          "endMs": 60388
+        },
+        {
+          "text": "would",
+          "startMs": 60575,
+          "endMs": 60738
+        },
+        {
+          "text": "you",
+          "startMs": 60750,
+          "endMs": 60850
+        },
+        {
+          "text": "be",
+          "startMs": 60863,
+          "endMs": 61000
+        },
+        {
+          "text": "interested",
+          "startMs": 61025,
+          "endMs": 61513
+        },
+        {
+          "text": "in",
+          "startMs": 61538,
+          "endMs": 61638
+        },
+        {
+          "text": "our",
+          "startMs": 61663,
+          "endMs": 61788
+        },
+        {
+          "text": "two-year",
+          "startMs": 61800,
+          "endMs": 62175
+        },
+        {
+          "text": "protection",
+          "startMs": 62188,
+          "endMs": 62700
+        },
+        {
+          "text": "plan?",
+          "startMs": 62725,
+          "endMs": 63088
+        },
+        {
+          "text": "It's",
+          "startMs": 63963,
+          "endMs": 64213
+        },
+        {
+          "text": "thirty-nine",
+          "startMs": 64238,
+          "endMs": 64775
+        },
+        {
+          "text": "ninety-nine.",
+          "startMs": 64800,
+          "endMs": 65488
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "I think I'll pass on that, but thanks for asking.",
+      "key": true,
+      "startMs": 67025,
+      "endMs": 69675,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 67025,
+          "endMs": 67163
+        },
+        {
+          "text": "think",
+          "startMs": 67175,
+          "endMs": 67400
+        },
+        {
+          "text": "I'll",
+          "startMs": 67413,
+          "endMs": 67525
+        },
+        {
+          "text": "pass",
+          "startMs": 67538,
+          "endMs": 67850
+        },
+        {
+          "text": "on",
+          "startMs": 67863,
+          "endMs": 68013
+        },
+        {
+          "text": "that,",
+          "startMs": 68025,
+          "endMs": 68313
+        },
+        {
+          "text": "but",
+          "startMs": 68463,
+          "endMs": 68613
+        },
+        {
+          "text": "thanks",
+          "startMs": 68625,
+          "endMs": 68888
+        },
+        {
+          "text": "for",
+          "startMs": 68900,
+          "endMs": 69063
+        },
+        {
+          "text": "asking.",
+          "startMs": 69075,
+          "endMs": 69675
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "associate",
+      "text": "No worries. And just so you know, if the price drops again in the next fourteen days, come back and we'll refund the difference.",
+      "startMs": 71188,
+      "endMs": 78213,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 71188,
+          "endMs": 71525
+        },
+        {
+          "text": "worries.",
+          "startMs": 71538,
+          "endMs": 72113
+        },
+        {
+          "text": "And",
+          "startMs": 72988,
+          "endMs": 73125
+        },
+        {
+          "text": "just",
+          "startMs": 73150,
+          "endMs": 73313
+        },
+        {
+          "text": "so",
+          "startMs": 73325,
+          "endMs": 73425
+        },
+        {
+          "text": "you",
+          "startMs": 73450,
+          "endMs": 73563
+        },
+        {
+          "text": "know,",
+          "startMs": 73588,
+          "endMs": 73838
+        },
+        {
+          "text": "if",
+          "startMs": 74000,
+          "endMs": 74088
+        },
+        {
+          "text": "the",
+          "startMs": 74113,
+          "endMs": 74200
+        },
+        {
+          "text": "price",
+          "startMs": 74225,
+          "endMs": 74488
+        },
+        {
+          "text": "drops",
+          "startMs": 74500,
+          "endMs": 74788
+        },
+        {
+          "text": "again",
+          "startMs": 74800,
+          "endMs": 75050
+        },
+        {
+          "text": "in",
+          "startMs": 75075,
+          "endMs": 75138
+        },
+        {
+          "text": "the",
+          "startMs": 75150,
+          "endMs": 75225
+        },
+        {
+          "text": "next",
+          "startMs": 75238,
+          "endMs": 75475
+        },
+        {
+          "text": "fourteen",
+          "startMs": 75500,
+          "endMs": 75863
+        },
+        {
+          "text": "days,",
+          "startMs": 75888,
+          "endMs": 76225
+        },
+        {
+          "text": "come",
+          "startMs": 76450,
+          "endMs": 76625
+        },
+        {
+          "text": "back",
+          "startMs": 76638,
+          "endMs": 76900
+        },
+        {
+          "text": "and",
+          "startMs": 76913,
+          "endMs": 77013
+        },
+        {
+          "text": "we'll",
+          "startMs": 77038,
+          "endMs": 77188
+        },
+        {
+          "text": "refund",
+          "startMs": 77200,
+          "endMs": 77563
+        },
+        {
+          "text": "the",
+          "startMs": 77575,
+          "endMs": 77663
+        },
+        {
+          "text": "difference.",
+          "startMs": 77688,
+          "endMs": 78213
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "Oh, that's good to know. Thanks for all your help!",
+      "key": true,
+      "startMs": 79738,
+      "endMs": 83288,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 79738,
+          "endMs": 80088
+        },
+        {
+          "text": "that's",
+          "startMs": 80263,
+          "endMs": 80513
+        },
+        {
+          "text": "good",
+          "startMs": 80525,
+          "endMs": 80675
+        },
+        {
+          "text": "to",
+          "startMs": 80688,
+          "endMs": 80775
+        },
+        {
+          "text": "know.",
+          "startMs": 80788,
+          "endMs": 81225
+        },
+        {
+          "text": "Thanks",
+          "startMs": 82088,
+          "endMs": 82400
+        },
+        {
+          "text": "for",
+          "startMs": 82413,
+          "endMs": 82575
+        },
+        {
+          "text": "all",
+          "startMs": 82588,
+          "endMs": 82738
+        },
+        {
+          "text": "your",
+          "startMs": 82750,
+          "endMs": 82888
+        },
+        {
+          "text": "help!",
+          "startMs": 82900,
+          "endMs": 83288
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask a store to match a lower price",
+    "Understand a store's conditions",
+    "Turn down an extra offer politely"
+  ],
+  "preListening": [
+    "Have you ever asked a store to give you a better price?",
+    "Do you usually compare prices online before you buy something?"
+  ],
+  "opinions": [
+    "It's fine to ask a store to match a lower price.",
+    "Extended warranties are usually a waste of money.",
+    "Shopping in a store is worth paying a little more."
+  ],
+  "vocabulary": [
+    {
+      "term": "price match",
+      "meaning": "When a store lowers its price to match a competitor's.",
+      "example": "We do match prices from most big retailers."
+    },
+    {
+      "term": "pull (something) up",
+      "meaning": "Open something on a screen.",
+      "example": "I pulled it up on my phone."
+    },
+    {
+      "term": "in stock",
+      "meaning": "Available to buy right now.",
+      "example": "It says it's in stock."
+    },
+    {
+      "term": "retailer",
+      "meaning": "A company that sells things to customers.",
+      "example": "most big retailers"
+    },
+    {
+      "term": "before tax",
+      "meaning": "The price without sales tax added.",
+      "example": "It comes to two oh nine before tax."
+    },
+    {
+      "term": "protection plan",
+      "meaning": "An extra warranty you pay for.",
+      "example": "our two-year protection plan"
+    },
+    {
+      "term": "refund the difference",
+      "meaning": "Give back the money between the old and new price.",
+      "example": "We'll refund the difference."
+    },
+    {
+      "term": "sign off on (something)",
+      "meaning": "Give official approval.",
+      "example": "I need my manager to sign off on it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "pass on (something)",
+      "meaning": "Say no to an offer.",
+      "example": "I think I'll pass on that.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much cheaper were the headphones online?",
+      "choices": [
+        "Ten dollars",
+        "Twenty dollars",
+        "Forty dollars",
+        "Fifty dollars"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What does the store need for a price match?",
+      "choices": [
+        "A coupon",
+        "The exact same item in stock",
+        "A membership card",
+        "A receipt from the other store"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What happens if the price drops again within fourteen days?",
+      "choices": [
+        "Nothing",
+        "They refund the difference",
+        "She gets a gift card",
+        "She can return it for free"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q4",
+      "question": "A clerk offers an extra warranty you don't want. What's a polite reply?",
+      "choices": [
+        "I think I'll pass on that, but thanks.",
+        "That's on me.",
+        "Sign off on it."
+      ],
+      "answer": 0,
+      "lineId": "l11",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Prices without tax",
+      "body": "US price tags usually don't include sales tax. It's added at the register, and the rate depends on the state and city.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Next time you shop, ask: \"Do you price match?\" even if you don't need it.",
+    "Practice saying no politely: \"I think I'll pass, but thanks for asking.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you saved money on your headphones.",
+    "keyPoints": [
+      "forty dollars less online",
+      "the manager approved it",
+      "two oh nine before tax",
+      "passed on the protection plan"
+    ]
+  },
+  "investigation": [
+    "Look up the price-match policy of a big store in your area.",
+    "Compare the price of one item at two different stores."
+  ],
+  "related": [
+    "phone-plan-upgrade",
+    "farmers-market"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 84100
+}

@@ -1,0 +1,1778 @@
+{
+  "id": "buying-a-used-car",
+  "title": "Negotiating for a Used Car",
+  "level": "advanced",
+  "topicId": "grocery-retail",
+  "summary": "A test drive, a history report and haggling on price at a used car lot.",
+  "sceneKey": "auto_garage",
+  "scene": {
+    "description": "A used car dealership on a sunny Saturday."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "buyer",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Buyer"
+    },
+    {
+      "id": "seller",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Salesperson"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "seller",
+      "text": "So, what did you think of the drive? She handles pretty nicely, right?",
+      "startMs": 50,
+      "endMs": 4938,
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 50,
+          "endMs": 400
+        },
+        {
+          "text": "what",
+          "startMs": 600,
+          "endMs": 750
+        },
+        {
+          "text": "did",
+          "startMs": 775,
+          "endMs": 925
+        },
+        {
+          "text": "you",
+          "startMs": 950,
+          "endMs": 1050
+        },
+        {
+          "text": "think",
+          "startMs": 1075,
+          "endMs": 1300
+        },
+        {
+          "text": "of",
+          "startMs": 1325,
+          "endMs": 1413
+        },
+        {
+          "text": "the",
+          "startMs": 1438,
+          "endMs": 1525
+        },
+        {
+          "text": "drive?",
+          "startMs": 1550,
+          "endMs": 2063
+        },
+        {
+          "text": "She",
+          "startMs": 2925,
+          "endMs": 3150
+        },
+        {
+          "text": "handles",
+          "startMs": 3175,
+          "endMs": 3600
+        },
+        {
+          "text": "pretty",
+          "startMs": 3613,
+          "endMs": 3888
+        },
+        {
+          "text": "nicely,",
+          "startMs": 3913,
+          "endMs": 4350
+        },
+        {
+          "text": "right?",
+          "startMs": 4563,
+          "endMs": 4938
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "buyer",
+      "text": "It drove well overall. I did notice a squeak from the brakes when we stopped at the light, and the check engine light flickered once.",
+      "key": true,
+      "startMs": 6463,
+      "endMs": 13775,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 6463,
+          "endMs": 6625
+        },
+        {
+          "text": "drove",
+          "startMs": 6638,
+          "endMs": 6900
+        },
+        {
+          "text": "well",
+          "startMs": 6913,
+          "endMs": 7125
+        },
+        {
+          "text": "overall.",
+          "startMs": 7138,
+          "endMs": 7725
+        },
+        {
+          "text": "I",
+          "startMs": 8588,
+          "endMs": 8713
+        },
+        {
+          "text": "did",
+          "startMs": 8725,
+          "endMs": 8875
+        },
+        {
+          "text": "notice",
+          "startMs": 8888,
+          "endMs": 9225
+        },
+        {
+          "text": "a",
+          "startMs": 9238,
+          "endMs": 9300
+        },
+        {
+          "text": "squeak",
+          "startMs": 9313,
+          "endMs": 9650
+        },
+        {
+          "text": "from",
+          "startMs": 9663,
+          "endMs": 9813
+        },
+        {
+          "text": "the",
+          "startMs": 9825,
+          "endMs": 9925
+        },
+        {
+          "text": "brakes",
+          "startMs": 9938,
+          "endMs": 10338
+        },
+        {
+          "text": "when",
+          "startMs": 10350,
+          "endMs": 10475
+        },
+        {
+          "text": "we",
+          "startMs": 10488,
+          "endMs": 10600
+        },
+        {
+          "text": "stopped",
+          "startMs": 10613,
+          "endMs": 10975
+        },
+        {
+          "text": "at",
+          "startMs": 10988,
+          "endMs": 11075
+        },
+        {
+          "text": "the",
+          "startMs": 11088,
+          "endMs": 11175
+        },
+        {
+          "text": "light,",
+          "startMs": 11188,
+          "endMs": 11600
+        },
+        {
+          "text": "and",
+          "startMs": 11813,
+          "endMs": 11913
+        },
+        {
+          "text": "the",
+          "startMs": 11925,
+          "endMs": 12000
+        },
+        {
+          "text": "check",
+          "startMs": 12013,
+          "endMs": 12288
+        },
+        {
+          "text": "engine",
+          "startMs": 12300,
+          "endMs": 12600
+        },
+        {
+          "text": "light",
+          "startMs": 12613,
+          "endMs": 12850
+        },
+        {
+          "text": "flickered",
+          "startMs": 12863,
+          "endMs": 13250
+        },
+        {
+          "text": "once.",
+          "startMs": 13263,
+          "endMs": 13775
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "seller",
+      "text": "Good eye. The brakes are probably just a little dusty from sitting on the lot. Older cars do that.",
+      "startMs": 15288,
+      "endMs": 22250,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 15288,
+          "endMs": 15550
+        },
+        {
+          "text": "eye.",
+          "startMs": 15575,
+          "endMs": 15925
+        },
+        {
+          "text": "The",
+          "startMs": 16788,
+          "endMs": 16925
+        },
+        {
+          "text": "brakes",
+          "startMs": 16938,
+          "endMs": 17225
+        },
+        {
+          "text": "are",
+          "startMs": 17250,
+          "endMs": 17375
+        },
+        {
+          "text": "probably",
+          "startMs": 17400,
+          "endMs": 17838
+        },
+        {
+          "text": "just",
+          "startMs": 17863,
+          "endMs": 18138
+        },
+        {
+          "text": "a",
+          "startMs": 18163,
+          "endMs": 18225
+        },
+        {
+          "text": "little",
+          "startMs": 18250,
+          "endMs": 18500
+        },
+        {
+          "text": "dusty",
+          "startMs": 18513,
+          "endMs": 18888
+        },
+        {
+          "text": "from",
+          "startMs": 18913,
+          "endMs": 19113
+        },
+        {
+          "text": "sitting",
+          "startMs": 19138,
+          "endMs": 19463
+        },
+        {
+          "text": "on",
+          "startMs": 19488,
+          "endMs": 19588
+        },
+        {
+          "text": "the",
+          "startMs": 19613,
+          "endMs": 19688
+        },
+        {
+          "text": "lot.",
+          "startMs": 19713,
+          "endMs": 20063
+        },
+        {
+          "text": "Older",
+          "startMs": 20938,
+          "endMs": 21338
+        },
+        {
+          "text": "cars",
+          "startMs": 21363,
+          "endMs": 21713
+        },
+        {
+          "text": "do",
+          "startMs": 21738,
+          "endMs": 21888
+        },
+        {
+          "text": "that.",
+          "startMs": 21900,
+          "endMs": 22250
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "buyer",
+      "text": "Maybe. Before we talk numbers, could I see the vehicle history report?",
+      "key": true,
+      "startMs": 23775,
+      "endMs": 28488,
+      "words": [
+        {
+          "text": "Maybe.",
+          "startMs": 23775,
+          "endMs": 24313
+        },
+        {
+          "text": "Before",
+          "startMs": 25175,
+          "endMs": 25550
+        },
+        {
+          "text": "we",
+          "startMs": 25563,
+          "endMs": 25675
+        },
+        {
+          "text": "talk",
+          "startMs": 25688,
+          "endMs": 25975
+        },
+        {
+          "text": "numbers,",
+          "startMs": 25988,
+          "endMs": 26513
+        },
+        {
+          "text": "could",
+          "startMs": 26638,
+          "endMs": 26775
+        },
+        {
+          "text": "I",
+          "startMs": 26788,
+          "endMs": 26863
+        },
+        {
+          "text": "see",
+          "startMs": 26875,
+          "endMs": 27050
+        },
+        {
+          "text": "the",
+          "startMs": 27063,
+          "endMs": 27163
+        },
+        {
+          "text": "vehicle",
+          "startMs": 27175,
+          "endMs": 27538
+        },
+        {
+          "text": "history",
+          "startMs": 27550,
+          "endMs": 27900
+        },
+        {
+          "text": "report?",
+          "startMs": 27913,
+          "endMs": 28488
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "seller",
+      "text": "Sure. Here it is. One owner, no major accidents, regular oil changes. There was a small fender bender four years ago, but it was all repaired.",
+      "startMs": 30000,
+      "endMs": 41000,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 30000,
+          "endMs": 30588
+        },
+        {
+          "text": "Here",
+          "startMs": 31438,
+          "endMs": 31700
+        },
+        {
+          "text": "it",
+          "startMs": 31725,
+          "endMs": 31813
+        },
+        {
+          "text": "is.",
+          "startMs": 31838,
+          "endMs": 32225
+        },
+        {
+          "text": "One",
+          "startMs": 33113,
+          "endMs": 33388
+        },
+        {
+          "text": "owner,",
+          "startMs": 33413,
+          "endMs": 33713
+        },
+        {
+          "text": "no",
+          "startMs": 33875,
+          "endMs": 34025
+        },
+        {
+          "text": "major",
+          "startMs": 34038,
+          "endMs": 34375
+        },
+        {
+          "text": "accidents,",
+          "startMs": 34388,
+          "endMs": 34913
+        },
+        {
+          "text": "regular",
+          "startMs": 35100,
+          "endMs": 35550
+        },
+        {
+          "text": "oil",
+          "startMs": 35575,
+          "endMs": 35788
+        },
+        {
+          "text": "changes.",
+          "startMs": 35800,
+          "endMs": 36363
+        },
+        {
+          "text": "There",
+          "startMs": 37250,
+          "endMs": 37413
+        },
+        {
+          "text": "was",
+          "startMs": 37425,
+          "endMs": 37563
+        },
+        {
+          "text": "a",
+          "startMs": 37588,
+          "endMs": 37650
+        },
+        {
+          "text": "small",
+          "startMs": 37675,
+          "endMs": 37988
+        },
+        {
+          "text": "fender",
+          "startMs": 38013,
+          "endMs": 38388
+        },
+        {
+          "text": "bender",
+          "startMs": 38400,
+          "endMs": 38713
+        },
+        {
+          "text": "four",
+          "startMs": 38725,
+          "endMs": 38963
+        },
+        {
+          "text": "years",
+          "startMs": 38988,
+          "endMs": 39225
+        },
+        {
+          "text": "ago,",
+          "startMs": 39250,
+          "endMs": 39538
+        },
+        {
+          "text": "but",
+          "startMs": 39813,
+          "endMs": 39950
+        },
+        {
+          "text": "it",
+          "startMs": 39975,
+          "endMs": 40050
+        },
+        {
+          "text": "was",
+          "startMs": 40075,
+          "endMs": 40250
+        },
+        {
+          "text": "all",
+          "startMs": 40275,
+          "endMs": 40425
+        },
+        {
+          "text": "repaired.",
+          "startMs": 40450,
+          "endMs": 41000
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "buyer",
+      "text": "Thanks. That looks pretty clean. The tires look newer too. So you're asking fourteen thousand five hundred?",
+      "startMs": 42525,
+      "endMs": 50913,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 42525,
+          "endMs": 43125
+        },
+        {
+          "text": "That",
+          "startMs": 43988,
+          "endMs": 44225
+        },
+        {
+          "text": "looks",
+          "startMs": 44238,
+          "endMs": 44438
+        },
+        {
+          "text": "pretty",
+          "startMs": 44450,
+          "endMs": 44725
+        },
+        {
+          "text": "clean.",
+          "startMs": 44738,
+          "endMs": 45250
+        },
+        {
+          "text": "The",
+          "startMs": 46113,
+          "endMs": 46250
+        },
+        {
+          "text": "tires",
+          "startMs": 46263,
+          "endMs": 46675
+        },
+        {
+          "text": "look",
+          "startMs": 46688,
+          "endMs": 46863
+        },
+        {
+          "text": "newer",
+          "startMs": 46875,
+          "endMs": 47150
+        },
+        {
+          "text": "too.",
+          "startMs": 47163,
+          "endMs": 47613
+        },
+        {
+          "text": "So",
+          "startMs": 48475,
+          "endMs": 48663
+        },
+        {
+          "text": "you're",
+          "startMs": 48675,
+          "endMs": 48863
+        },
+        {
+          "text": "asking",
+          "startMs": 48875,
+          "endMs": 49263
+        },
+        {
+          "text": "fourteen",
+          "startMs": 49275,
+          "endMs": 49775
+        },
+        {
+          "text": "thousand",
+          "startMs": 49788,
+          "endMs": 50200
+        },
+        {
+          "text": "five",
+          "startMs": 50213,
+          "endMs": 50438
+        },
+        {
+          "text": "hundred?",
+          "startMs": 50450,
+          "endMs": 50913
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "seller",
+      "text": "That's right. And honestly, that's a fair price for this mileage.",
+      "startMs": 52425,
+      "endMs": 56700,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 52425,
+          "endMs": 52775
+        },
+        {
+          "text": "right.",
+          "startMs": 52788,
+          "endMs": 53238
+        },
+        {
+          "text": "And",
+          "startMs": 54100,
+          "endMs": 54275
+        },
+        {
+          "text": "honestly,",
+          "startMs": 54300,
+          "endMs": 54788
+        },
+        {
+          "text": "that's",
+          "startMs": 54988,
+          "endMs": 55188
+        },
+        {
+          "text": "a",
+          "startMs": 55200,
+          "endMs": 55263
+        },
+        {
+          "text": "fair",
+          "startMs": 55288,
+          "endMs": 55538
+        },
+        {
+          "text": "price",
+          "startMs": 55550,
+          "endMs": 55863
+        },
+        {
+          "text": "for",
+          "startMs": 55875,
+          "endMs": 55975
+        },
+        {
+          "text": "this",
+          "startMs": 55988,
+          "endMs": 56163
+        },
+        {
+          "text": "mileage.",
+          "startMs": 56188,
+          "endMs": 56700
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "buyer",
+      "text": "I've done some research. Similar cars with this mileage are going for around thirteen thousand in this area. And with the brakes and the engine light, I'd need to budget for repairs.",
+      "key": true,
+      "startMs": 58225,
+      "endMs": 69025,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 58225,
+          "endMs": 58413
+        },
+        {
+          "text": "done",
+          "startMs": 58425,
+          "endMs": 58638
+        },
+        {
+          "text": "some",
+          "startMs": 58650,
+          "endMs": 58838
+        },
+        {
+          "text": "research.",
+          "startMs": 58850,
+          "endMs": 59500
+        },
+        {
+          "text": "Similar",
+          "startMs": 60363,
+          "endMs": 60850
+        },
+        {
+          "text": "cars",
+          "startMs": 60863,
+          "endMs": 61175
+        },
+        {
+          "text": "with",
+          "startMs": 61188,
+          "endMs": 61288
+        },
+        {
+          "text": "this",
+          "startMs": 61300,
+          "endMs": 61500
+        },
+        {
+          "text": "mileage",
+          "startMs": 61513,
+          "endMs": 61950
+        },
+        {
+          "text": "are",
+          "startMs": 61963,
+          "endMs": 62088
+        },
+        {
+          "text": "going",
+          "startMs": 62100,
+          "endMs": 62338
+        },
+        {
+          "text": "for",
+          "startMs": 62350,
+          "endMs": 62500
+        },
+        {
+          "text": "around",
+          "startMs": 62513,
+          "endMs": 62838
+        },
+        {
+          "text": "thirteen",
+          "startMs": 62850,
+          "endMs": 63338
+        },
+        {
+          "text": "thousand",
+          "startMs": 63350,
+          "endMs": 63775
+        },
+        {
+          "text": "in",
+          "startMs": 63788,
+          "endMs": 63875
+        },
+        {
+          "text": "this",
+          "startMs": 63888,
+          "endMs": 64075
+        },
+        {
+          "text": "area.",
+          "startMs": 64088,
+          "endMs": 64550
+        },
+        {
+          "text": "And",
+          "startMs": 65413,
+          "endMs": 65588
+        },
+        {
+          "text": "with",
+          "startMs": 65600,
+          "endMs": 65713
+        },
+        {
+          "text": "the",
+          "startMs": 65725,
+          "endMs": 65813
+        },
+        {
+          "text": "brakes",
+          "startMs": 65825,
+          "endMs": 66200
+        },
+        {
+          "text": "and",
+          "startMs": 66213,
+          "endMs": 66350
+        },
+        {
+          "text": "the",
+          "startMs": 66363,
+          "endMs": 66450
+        },
+        {
+          "text": "engine",
+          "startMs": 66463,
+          "endMs": 66800
+        },
+        {
+          "text": "light,",
+          "startMs": 66813,
+          "endMs": 67175
+        },
+        {
+          "text": "I'd",
+          "startMs": 67350,
+          "endMs": 67488
+        },
+        {
+          "text": "need",
+          "startMs": 67500,
+          "endMs": 67663
+        },
+        {
+          "text": "to",
+          "startMs": 67675,
+          "endMs": 67750
+        },
+        {
+          "text": "budget",
+          "startMs": 67763,
+          "endMs": 68150
+        },
+        {
+          "text": "for",
+          "startMs": 68163,
+          "endMs": 68313
+        },
+        {
+          "text": "repairs.",
+          "startMs": 68325,
+          "endMs": 69025
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "seller",
+      "text": "I hear you. Tell you what, I can come down to fourteen thousand. That's already a good deal.",
+      "startMs": 70538,
+      "endMs": 77313,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 70538,
+          "endMs": 70713
+        },
+        {
+          "text": "hear",
+          "startMs": 70725,
+          "endMs": 71038
+        },
+        {
+          "text": "you.",
+          "startMs": 71050,
+          "endMs": 71300
+        },
+        {
+          "text": "Tell",
+          "startMs": 72175,
+          "endMs": 72400
+        },
+        {
+          "text": "you",
+          "startMs": 72413,
+          "endMs": 72525
+        },
+        {
+          "text": "what,",
+          "startMs": 72550,
+          "endMs": 72825
+        },
+        {
+          "text": "I",
+          "startMs": 73075,
+          "endMs": 73138
+        },
+        {
+          "text": "can",
+          "startMs": 73163,
+          "endMs": 73313
+        },
+        {
+          "text": "come",
+          "startMs": 73338,
+          "endMs": 73538
+        },
+        {
+          "text": "down",
+          "startMs": 73563,
+          "endMs": 73800
+        },
+        {
+          "text": "to",
+          "startMs": 73825,
+          "endMs": 73913
+        },
+        {
+          "text": "fourteen",
+          "startMs": 73938,
+          "endMs": 74400
+        },
+        {
+          "text": "thousand.",
+          "startMs": 74425,
+          "endMs": 74950
+        },
+        {
+          "text": "That's",
+          "startMs": 75838,
+          "endMs": 76125
+        },
+        {
+          "text": "already",
+          "startMs": 76138,
+          "endMs": 76563
+        },
+        {
+          "text": "a",
+          "startMs": 76588,
+          "endMs": 76663
+        },
+        {
+          "text": "good",
+          "startMs": 76688,
+          "endMs": 76888
+        },
+        {
+          "text": "deal.",
+          "startMs": 76913,
+          "endMs": 77313
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "buyer",
+      "text": "I appreciate that. Here's what I'd be comfortable with: twelve thousand eight hundred, if you let my mechanic inspect it first.",
+      "key": true,
+      "startMs": 78825,
+      "endMs": 86300,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 78825,
+          "endMs": 78975
+        },
+        {
+          "text": "appreciate",
+          "startMs": 78988,
+          "endMs": 79563
+        },
+        {
+          "text": "that.",
+          "startMs": 79575,
+          "endMs": 79988
+        },
+        {
+          "text": "Here's",
+          "startMs": 80850,
+          "endMs": 81150
+        },
+        {
+          "text": "what",
+          "startMs": 81163,
+          "endMs": 81288
+        },
+        {
+          "text": "I'd",
+          "startMs": 81300,
+          "endMs": 81400
+        },
+        {
+          "text": "be",
+          "startMs": 81413,
+          "endMs": 81538
+        },
+        {
+          "text": "comfortable",
+          "startMs": 81550,
+          "endMs": 82100
+        },
+        {
+          "text": "with:",
+          "startMs": 82113,
+          "endMs": 82400
+        },
+        {
+          "text": "twelve",
+          "startMs": 82588,
+          "endMs": 82863
+        },
+        {
+          "text": "thousand",
+          "startMs": 82875,
+          "endMs": 83288
+        },
+        {
+          "text": "eight",
+          "startMs": 83300,
+          "endMs": 83438
+        },
+        {
+          "text": "hundred,",
+          "startMs": 83450,
+          "endMs": 83913
+        },
+        {
+          "text": "if",
+          "startMs": 84113,
+          "endMs": 84213
+        },
+        {
+          "text": "you",
+          "startMs": 84225,
+          "endMs": 84350
+        },
+        {
+          "text": "let",
+          "startMs": 84363,
+          "endMs": 84525
+        },
+        {
+          "text": "my",
+          "startMs": 84538,
+          "endMs": 84638
+        },
+        {
+          "text": "mechanic",
+          "startMs": 84650,
+          "endMs": 85175
+        },
+        {
+          "text": "inspect",
+          "startMs": 85188,
+          "endMs": 85625
+        },
+        {
+          "text": "it",
+          "startMs": 85638,
+          "endMs": 85725
+        },
+        {
+          "text": "first.",
+          "startMs": 85738,
+          "endMs": 86300
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "seller",
+      "text": "Twelve eight is a big jump. Let me talk to my manager.",
+      "direction": "sighing",
+      "startMs": 87813,
+      "endMs": 91988,
+      "words": [
+        {
+          "text": "Twelve",
+          "startMs": 87813,
+          "endMs": 88250
+        },
+        {
+          "text": "eight",
+          "startMs": 88263,
+          "endMs": 88450
+        },
+        {
+          "text": "is",
+          "startMs": 88463,
+          "endMs": 88600
+        },
+        {
+          "text": "a",
+          "startMs": 88613,
+          "endMs": 88688
+        },
+        {
+          "text": "big",
+          "startMs": 88700,
+          "endMs": 89013
+        },
+        {
+          "text": "jump.",
+          "startMs": 89025,
+          "endMs": 89500
+        },
+        {
+          "text": "Let",
+          "startMs": 90375,
+          "endMs": 90563
+        },
+        {
+          "text": "me",
+          "startMs": 90575,
+          "endMs": 90700
+        },
+        {
+          "text": "talk",
+          "startMs": 90713,
+          "endMs": 91038
+        },
+        {
+          "text": "to",
+          "startMs": 91050,
+          "endMs": 91138
+        },
+        {
+          "text": "my",
+          "startMs": 91150,
+          "endMs": 91300
+        },
+        {
+          "text": "manager.",
+          "startMs": 91313,
+          "endMs": 91988
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "seller",
+      "text": "Okay. My manager says we can meet you at thirteen three, and we'll replace the brake pads before you pick it up. Mechanic inspection is fine.",
+      "startMs": 93513,
+      "endMs": 102550,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 93513,
+          "endMs": 94200
+        },
+        {
+          "text": "My",
+          "startMs": 95063,
+          "endMs": 95225
+        },
+        {
+          "text": "manager",
+          "startMs": 95250,
+          "endMs": 95688
+        },
+        {
+          "text": "says",
+          "startMs": 95713,
+          "endMs": 95900
+        },
+        {
+          "text": "we",
+          "startMs": 95925,
+          "endMs": 96038
+        },
+        {
+          "text": "can",
+          "startMs": 96063,
+          "endMs": 96213
+        },
+        {
+          "text": "meet",
+          "startMs": 96238,
+          "endMs": 96413
+        },
+        {
+          "text": "you",
+          "startMs": 96438,
+          "endMs": 96563
+        },
+        {
+          "text": "at",
+          "startMs": 96588,
+          "endMs": 96675
+        },
+        {
+          "text": "thirteen",
+          "startMs": 96700,
+          "endMs": 97088
+        },
+        {
+          "text": "three,",
+          "startMs": 97113,
+          "endMs": 97438
+        },
+        {
+          "text": "and",
+          "startMs": 97675,
+          "endMs": 97788
+        },
+        {
+          "text": "we'll",
+          "startMs": 97813,
+          "endMs": 97950
+        },
+        {
+          "text": "replace",
+          "startMs": 97963,
+          "endMs": 98338
+        },
+        {
+          "text": "the",
+          "startMs": 98363,
+          "endMs": 98463
+        },
+        {
+          "text": "brake",
+          "startMs": 98475,
+          "endMs": 98713
+        },
+        {
+          "text": "pads",
+          "startMs": 98725,
+          "endMs": 99025
+        },
+        {
+          "text": "before",
+          "startMs": 99038,
+          "endMs": 99338
+        },
+        {
+          "text": "you",
+          "startMs": 99363,
+          "endMs": 99450
+        },
+        {
+          "text": "pick",
+          "startMs": 99475,
+          "endMs": 99663
+        },
+        {
+          "text": "it",
+          "startMs": 99675,
+          "endMs": 99763
+        },
+        {
+          "text": "up.",
+          "startMs": 99788,
+          "endMs": 100013
+        },
+        {
+          "text": "Mechanic",
+          "startMs": 100900,
+          "endMs": 101400
+        },
+        {
+          "text": "inspection",
+          "startMs": 101413,
+          "endMs": 101963
+        },
+        {
+          "text": "is",
+          "startMs": 101988,
+          "endMs": 102113
+        },
+        {
+          "text": "fine.",
+          "startMs": 102138,
+          "endMs": 102550
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "buyer",
+      "text": "If the inspection comes back clean, thirteen three with new brake pads works for me. Can we put all of that in writing?",
+      "key": true,
+      "startMs": 104088,
+      "endMs": 110963,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 104088,
+          "endMs": 104238
+        },
+        {
+          "text": "the",
+          "startMs": 104250,
+          "endMs": 104325
+        },
+        {
+          "text": "inspection",
+          "startMs": 104338,
+          "endMs": 104925
+        },
+        {
+          "text": "comes",
+          "startMs": 104938,
+          "endMs": 105200
+        },
+        {
+          "text": "back",
+          "startMs": 105213,
+          "endMs": 105475
+        },
+        {
+          "text": "clean,",
+          "startMs": 105488,
+          "endMs": 105913
+        },
+        {
+          "text": "thirteen",
+          "startMs": 106075,
+          "endMs": 106550
+        },
+        {
+          "text": "three",
+          "startMs": 106563,
+          "endMs": 106850
+        },
+        {
+          "text": "with",
+          "startMs": 106863,
+          "endMs": 107038
+        },
+        {
+          "text": "new",
+          "startMs": 107050,
+          "endMs": 107213
+        },
+        {
+          "text": "brake",
+          "startMs": 107225,
+          "endMs": 107500
+        },
+        {
+          "text": "pads",
+          "startMs": 107513,
+          "endMs": 107875
+        },
+        {
+          "text": "works",
+          "startMs": 107888,
+          "endMs": 108163
+        },
+        {
+          "text": "for",
+          "startMs": 108175,
+          "endMs": 108300
+        },
+        {
+          "text": "me.",
+          "startMs": 108313,
+          "endMs": 108625
+        },
+        {
+          "text": "Can",
+          "startMs": 109488,
+          "endMs": 109650
+        },
+        {
+          "text": "we",
+          "startMs": 109663,
+          "endMs": 109750
+        },
+        {
+          "text": "put",
+          "startMs": 109763,
+          "endMs": 109938
+        },
+        {
+          "text": "all",
+          "startMs": 109950,
+          "endMs": 110125
+        },
+        {
+          "text": "of",
+          "startMs": 110138,
+          "endMs": 110200
+        },
+        {
+          "text": "that",
+          "startMs": 110213,
+          "endMs": 110400
+        },
+        {
+          "text": "in",
+          "startMs": 110413,
+          "endMs": 110525
+        },
+        {
+          "text": "writing?",
+          "startMs": 110538,
+          "endMs": 110963
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "seller",
+      "text": "Absolutely. I'll write up the offer with the inspection and the brakes listed as conditions.",
+      "startMs": 112475,
+      "endMs": 117938,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 112475,
+          "endMs": 113450
+        },
+        {
+          "text": "I'll",
+          "startMs": 114313,
+          "endMs": 114550
+        },
+        {
+          "text": "write",
+          "startMs": 114575,
+          "endMs": 114763
+        },
+        {
+          "text": "up",
+          "startMs": 114788,
+          "endMs": 114900
+        },
+        {
+          "text": "the",
+          "startMs": 114925,
+          "endMs": 115038
+        },
+        {
+          "text": "offer",
+          "startMs": 115050,
+          "endMs": 115375
+        },
+        {
+          "text": "with",
+          "startMs": 115400,
+          "endMs": 115525
+        },
+        {
+          "text": "the",
+          "startMs": 115550,
+          "endMs": 115625
+        },
+        {
+          "text": "inspection",
+          "startMs": 115638,
+          "endMs": 116200
+        },
+        {
+          "text": "and",
+          "startMs": 116225,
+          "endMs": 116300
+        },
+        {
+          "text": "the",
+          "startMs": 116313,
+          "endMs": 116413
+        },
+        {
+          "text": "brakes",
+          "startMs": 116425,
+          "endMs": 116725
+        },
+        {
+          "text": "listed",
+          "startMs": 116750,
+          "endMs": 117125
+        },
+        {
+          "text": "as",
+          "startMs": 117150,
+          "endMs": 117275
+        },
+        {
+          "text": "conditions.",
+          "startMs": 117288,
+          "endMs": 117938
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "buyer",
+      "text": "Great. I'll take it to my mechanic on Monday, and if everything checks out, we have a deal.",
+      "startMs": 119463,
+      "endMs": 125275,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 119463,
+          "endMs": 120025
+        },
+        {
+          "text": "I'll",
+          "startMs": 120888,
+          "endMs": 121050
+        },
+        {
+          "text": "take",
+          "startMs": 121063,
+          "endMs": 121288
+        },
+        {
+          "text": "it",
+          "startMs": 121300,
+          "endMs": 121375
+        },
+        {
+          "text": "to",
+          "startMs": 121388,
+          "endMs": 121475
+        },
+        {
+          "text": "my",
+          "startMs": 121488,
+          "endMs": 121613
+        },
+        {
+          "text": "mechanic",
+          "startMs": 121625,
+          "endMs": 122125
+        },
+        {
+          "text": "on",
+          "startMs": 122138,
+          "endMs": 122275
+        },
+        {
+          "text": "Monday,",
+          "startMs": 122288,
+          "endMs": 122750
+        },
+        {
+          "text": "and",
+          "startMs": 122963,
+          "endMs": 123100
+        },
+        {
+          "text": "if",
+          "startMs": 123113,
+          "endMs": 123213
+        },
+        {
+          "text": "everything",
+          "startMs": 123225,
+          "endMs": 123625
+        },
+        {
+          "text": "checks",
+          "startMs": 123638,
+          "endMs": 123963
+        },
+        {
+          "text": "out,",
+          "startMs": 123975,
+          "endMs": 124288
+        },
+        {
+          "text": "we",
+          "startMs": 124463,
+          "endMs": 124575
+        },
+        {
+          "text": "have",
+          "startMs": 124588,
+          "endMs": 124738
+        },
+        {
+          "text": "a",
+          "startMs": 124750,
+          "endMs": 124825
+        },
+        {
+          "text": "deal.",
+          "startMs": 124838,
+          "endMs": 125275
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Point out problems calmly",
+    "Use research to justify a lower price",
+    "Make an offer with conditions"
+  ],
+  "preListening": [
+    "Have you ever bought a used car or something expensive secondhand?",
+    "How do you feel about negotiating prices?"
+  ],
+  "opinions": [
+    "You should always have a mechanic check a used car.",
+    "Negotiating is expected when buying a car.",
+    "Online research gives buyers more power."
+  ],
+  "vocabulary": [
+    {
+      "term": "test drive",
+      "meaning": "Driving a car before buying it.",
+      "example": "What did you think of the drive?"
+    },
+    {
+      "term": "squeak",
+      "meaning": "A short, high sound.",
+      "example": "a squeak from the brakes"
+    },
+    {
+      "term": "vehicle history report",
+      "meaning": "A record of a car's owners, accidents and repairs.",
+      "example": "could I see the vehicle history report?"
+    },
+    {
+      "term": "fender bender",
+      "meaning": "A small car accident.",
+      "example": "a small fender bender four years ago"
+    },
+    {
+      "term": "mileage",
+      "meaning": "How many miles a car has been driven.",
+      "example": "a fair price for this mileage"
+    },
+    {
+      "term": "budget for",
+      "meaning": "Plan money for.",
+      "example": "I'd need to budget for repairs"
+    },
+    {
+      "term": "inspect",
+      "meaning": "Look at carefully to check for problems.",
+      "example": "let my mechanic inspect it first"
+    },
+    {
+      "term": "brake pads",
+      "meaning": "The parts that press on the wheels to stop a car.",
+      "example": "we'll replace the brake pads"
+    },
+    {
+      "term": "conditions",
+      "meaning": "Things that must happen for an agreement to be valid.",
+      "example": "listed as conditions"
+    },
+    {
+      "term": "talk numbers",
+      "meaning": "Discuss the price.",
+      "example": "Before we talk numbers…",
+      "kind": "idiom"
+    },
+    {
+      "term": "meet (someone) at",
+      "meaning": "Agree on a price between two offers.",
+      "example": "we can meet you at thirteen three",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What problems did Jenny notice on the drive?",
+      "choices": [
+        "A flat tire",
+        "A brake squeak and a flickering engine light",
+        "Broken air conditioning",
+        "A cracked window"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What does the history report show?",
+      "choices": [
+        "Three owners",
+        "One owner and a small repaired fender bender",
+        "A major accident",
+        "No oil changes"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What did her research show?",
+      "choices": [
+        "Similar cars sell for around thirteen thousand",
+        "The car is underpriced",
+        "Prices are rising",
+        "Nothing useful"
+      ],
+      "answer": 0,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "What's the final deal?",
+      "choices": [
+        "Fourteen thousand",
+        "Thirteen three with new brake pads, after an inspection",
+        "Twelve eight",
+        "Fourteen five"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "You want to make an offer that protects you. What can you say?",
+      "choices": [
+        "Here's what I'd be comfortable with: …, if you let my mechanic inspect it first.",
+        "I'll pay whatever.",
+        "That's too much. Bye."
+      ],
+      "answer": 0,
+      "lineId": "l10",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Facts lower prices",
+      "body": "\"Similar cars are going for around…\" plus a real problem (brakes, engine light) gives the seller a reason to come down. It's stronger than \"That's too expensive.\"",
+      "lineId": "l8"
+    },
+    {
+      "title": "Get it in writing",
+      "body": "When a deal includes promises (repairs, inspections), ask to \"put all of that in writing\" before you sign or pay.",
+      "lineId": "l13"
+    }
+  ],
+  "postListening": [
+    "Practice making an offer with a condition: \"I'd be comfortable with… if…\"",
+    "Explain why a price is too high using one fact and one problem."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you bought the car.",
+    "keyPoints": [
+      "brake squeak and engine light",
+      "one owner, small repaired accident",
+      "research showed thirteen thousand",
+      "thirteen three with new brakes after an inspection"
+    ]
+  },
+  "investigation": [
+    "Look up the price of one used car model in your area on two websites.",
+    "Find out what a vehicle history report includes."
+  ],
+  "related": [
+    "warranty-claim",
+    "billing-dispute"
+  ],
+  "durationMs": 126088
+}

@@ -1,0 +1,1804 @@
+{
+  "id": "lent-money",
+  "title": "When a Friend Owes You Money",
+  "level": "advanced",
+  "topicId": "relationships",
+  "summary": "Bringing up a loan without ruining the friendship.",
+  "sceneKey": "coffee_counter",
+  "scene": {
+    "description": "Two old friends at a quiet coffee shop."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "guy",
+      "text": "This is nice. It feels like forever since we've just hung out. How've you been?",
+      "startMs": 50,
+      "endMs": 5950,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 50,
+          "endMs": 325
+        },
+        {
+          "text": "is",
+          "startMs": 338,
+          "endMs": 475
+        },
+        {
+          "text": "nice.",
+          "startMs": 488,
+          "endMs": 975
+        },
+        {
+          "text": "It",
+          "startMs": 1838,
+          "endMs": 2013
+        },
+        {
+          "text": "feels",
+          "startMs": 2038,
+          "endMs": 2325
+        },
+        {
+          "text": "like",
+          "startMs": 2350,
+          "endMs": 2525
+        },
+        {
+          "text": "forever",
+          "startMs": 2538,
+          "endMs": 2963
+        },
+        {
+          "text": "since",
+          "startMs": 2988,
+          "endMs": 3250
+        },
+        {
+          "text": "we've",
+          "startMs": 3263,
+          "endMs": 3438
+        },
+        {
+          "text": "just",
+          "startMs": 3463,
+          "endMs": 3713
+        },
+        {
+          "text": "hung",
+          "startMs": 3738,
+          "endMs": 3913
+        },
+        {
+          "text": "out.",
+          "startMs": 3938,
+          "endMs": 4250
+        },
+        {
+          "text": "How've",
+          "startMs": 5113,
+          "endMs": 5338
+        },
+        {
+          "text": "you",
+          "startMs": 5363,
+          "endMs": 5488
+        },
+        {
+          "text": "been?",
+          "startMs": 5500,
+          "endMs": 5950
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "aria",
+      "text": "Pretty good, thanks. Busy, but good. Actually, there's something I wanted to bring up, and it's a little awkward, so bear with me.",
+      "key": true,
+      "startMs": 7463,
+      "endMs": 16488,
+      "words": [
+        {
+          "text": "Pretty",
+          "startMs": 7463,
+          "endMs": 7750
+        },
+        {
+          "text": "good,",
+          "startMs": 7763,
+          "endMs": 8088
+        },
+        {
+          "text": "thanks.",
+          "startMs": 8238,
+          "endMs": 8775
+        },
+        {
+          "text": "Busy,",
+          "startMs": 9638,
+          "endMs": 10088
+        },
+        {
+          "text": "but",
+          "startMs": 10288,
+          "endMs": 10463
+        },
+        {
+          "text": "good.",
+          "startMs": 10475,
+          "endMs": 10900
+        },
+        {
+          "text": "Actually,",
+          "startMs": 11775,
+          "endMs": 12350
+        },
+        {
+          "text": "there's",
+          "startMs": 12475,
+          "endMs": 12688
+        },
+        {
+          "text": "something",
+          "startMs": 12700,
+          "endMs": 13075
+        },
+        {
+          "text": "I",
+          "startMs": 13088,
+          "endMs": 13150
+        },
+        {
+          "text": "wanted",
+          "startMs": 13163,
+          "endMs": 13500
+        },
+        {
+          "text": "to",
+          "startMs": 13513,
+          "endMs": 13600
+        },
+        {
+          "text": "bring",
+          "startMs": 13613,
+          "endMs": 13838
+        },
+        {
+          "text": "up,",
+          "startMs": 13850,
+          "endMs": 14088
+        },
+        {
+          "text": "and",
+          "startMs": 14263,
+          "endMs": 14350
+        },
+        {
+          "text": "it's",
+          "startMs": 14363,
+          "endMs": 14500
+        },
+        {
+          "text": "a",
+          "startMs": 14513,
+          "endMs": 14588
+        },
+        {
+          "text": "little",
+          "startMs": 14600,
+          "endMs": 14888
+        },
+        {
+          "text": "awkward,",
+          "startMs": 14900,
+          "endMs": 15325
+        },
+        {
+          "text": "so",
+          "startMs": 15525,
+          "endMs": 15763
+        },
+        {
+          "text": "bear",
+          "startMs": 15775,
+          "endMs": 16025
+        },
+        {
+          "text": "with",
+          "startMs": 16038,
+          "endMs": 16188
+        },
+        {
+          "text": "me.",
+          "startMs": 16200,
+          "endMs": 16488
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "guy",
+      "text": "Uh oh. Okay, what's up?",
+      "startMs": 18013,
+      "endMs": 20750,
+      "words": [
+        {
+          "text": "Uh",
+          "startMs": 18013,
+          "endMs": 18325
+        },
+        {
+          "text": "oh.",
+          "startMs": 18338,
+          "endMs": 18700
+        },
+        {
+          "text": "Okay,",
+          "startMs": 19575,
+          "endMs": 20025
+        },
+        {
+          "text": "what's",
+          "startMs": 20238,
+          "endMs": 20475
+        },
+        {
+          "text": "up?",
+          "startMs": 20488,
+          "endMs": 20750
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "aria",
+      "text": "Remember in the spring, when I lent you eight hundred dollars for your car repair? You said you'd pay me back by the end of the summer.",
+      "key": true,
+      "startMs": 22275,
+      "endMs": 29425,
+      "words": [
+        {
+          "text": "Remember",
+          "startMs": 22275,
+          "endMs": 22763
+        },
+        {
+          "text": "in",
+          "startMs": 22775,
+          "endMs": 22850
+        },
+        {
+          "text": "the",
+          "startMs": 22863,
+          "endMs": 22938
+        },
+        {
+          "text": "spring,",
+          "startMs": 22950,
+          "endMs": 23350
+        },
+        {
+          "text": "when",
+          "startMs": 23650,
+          "endMs": 23800
+        },
+        {
+          "text": "I",
+          "startMs": 23813,
+          "endMs": 23875
+        },
+        {
+          "text": "lent",
+          "startMs": 23888,
+          "endMs": 24113
+        },
+        {
+          "text": "you",
+          "startMs": 24125,
+          "endMs": 24238
+        },
+        {
+          "text": "eight",
+          "startMs": 24250,
+          "endMs": 24400
+        },
+        {
+          "text": "hundred",
+          "startMs": 24413,
+          "endMs": 24713
+        },
+        {
+          "text": "dollars",
+          "startMs": 24725,
+          "endMs": 25125
+        },
+        {
+          "text": "for",
+          "startMs": 25138,
+          "endMs": 25263
+        },
+        {
+          "text": "your",
+          "startMs": 25275,
+          "endMs": 25400
+        },
+        {
+          "text": "car",
+          "startMs": 25413,
+          "endMs": 25650
+        },
+        {
+          "text": "repair?",
+          "startMs": 25663,
+          "endMs": 26150
+        },
+        {
+          "text": "You",
+          "startMs": 27025,
+          "endMs": 27213
+        },
+        {
+          "text": "said",
+          "startMs": 27225,
+          "endMs": 27463
+        },
+        {
+          "text": "you'd",
+          "startMs": 27475,
+          "endMs": 27625
+        },
+        {
+          "text": "pay",
+          "startMs": 27638,
+          "endMs": 27838
+        },
+        {
+          "text": "me",
+          "startMs": 27850,
+          "endMs": 27988
+        },
+        {
+          "text": "back",
+          "startMs": 28000,
+          "endMs": 28300
+        },
+        {
+          "text": "by",
+          "startMs": 28313,
+          "endMs": 28438
+        },
+        {
+          "text": "the",
+          "startMs": 28450,
+          "endMs": 28538
+        },
+        {
+          "text": "end",
+          "startMs": 28550,
+          "endMs": 28788
+        },
+        {
+          "text": "of",
+          "startMs": 28800,
+          "endMs": 28863
+        },
+        {
+          "text": "the",
+          "startMs": 28875,
+          "endMs": 28963
+        },
+        {
+          "text": "summer.",
+          "startMs": 28975,
+          "endMs": 29425
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guy",
+      "text": "Oh, wow. Yeah. I'm so sorry. Honestly, I've been meaning to talk to you about it, and I kept putting it off because I was embarrassed.",
+      "direction": "sighing",
+      "startMs": 30938,
+      "endMs": 42000,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 30938,
+          "endMs": 31213
+        },
+        {
+          "text": "wow.",
+          "startMs": 31488,
+          "endMs": 31988
+        },
+        {
+          "text": "Yeah.",
+          "startMs": 32863,
+          "endMs": 33363
+        },
+        {
+          "text": "I'm",
+          "startMs": 34250,
+          "endMs": 34450
+        },
+        {
+          "text": "so",
+          "startMs": 34463,
+          "endMs": 34800
+        },
+        {
+          "text": "sorry.",
+          "startMs": 34813,
+          "endMs": 35450
+        },
+        {
+          "text": "Honestly,",
+          "startMs": 36325,
+          "endMs": 36975
+        },
+        {
+          "text": "I've",
+          "startMs": 37275,
+          "endMs": 37450
+        },
+        {
+          "text": "been",
+          "startMs": 37463,
+          "endMs": 37625
+        },
+        {
+          "text": "meaning",
+          "startMs": 37638,
+          "endMs": 37938
+        },
+        {
+          "text": "to",
+          "startMs": 37950,
+          "endMs": 38013
+        },
+        {
+          "text": "talk",
+          "startMs": 38025,
+          "endMs": 38350
+        },
+        {
+          "text": "to",
+          "startMs": 38363,
+          "endMs": 38450
+        },
+        {
+          "text": "you",
+          "startMs": 38463,
+          "endMs": 38575
+        },
+        {
+          "text": "about",
+          "startMs": 38588,
+          "endMs": 38925
+        },
+        {
+          "text": "it,",
+          "startMs": 38938,
+          "endMs": 39063
+        },
+        {
+          "text": "and",
+          "startMs": 39388,
+          "endMs": 39463
+        },
+        {
+          "text": "I",
+          "startMs": 39475,
+          "endMs": 39563
+        },
+        {
+          "text": "kept",
+          "startMs": 39575,
+          "endMs": 39900
+        },
+        {
+          "text": "putting",
+          "startMs": 39913,
+          "endMs": 40200
+        },
+        {
+          "text": "it",
+          "startMs": 40213,
+          "endMs": 40300
+        },
+        {
+          "text": "off",
+          "startMs": 40313,
+          "endMs": 40625
+        },
+        {
+          "text": "because",
+          "startMs": 40638,
+          "endMs": 40975
+        },
+        {
+          "text": "I",
+          "startMs": 40988,
+          "endMs": 41075
+        },
+        {
+          "text": "was",
+          "startMs": 41088,
+          "endMs": 41275
+        },
+        {
+          "text": "embarrassed.",
+          "startMs": 41288,
+          "endMs": 42000
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "aria",
+      "text": "I figured it might be something like that. I'm not angry. I just started to feel weird about it, and I'd rather say something than let it come between us.",
+      "key": true,
+      "startMs": 43525,
+      "endMs": 53188,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 43525,
+          "endMs": 43688
+        },
+        {
+          "text": "figured",
+          "startMs": 43700,
+          "endMs": 44088
+        },
+        {
+          "text": "it",
+          "startMs": 44100,
+          "endMs": 44175
+        },
+        {
+          "text": "might",
+          "startMs": 44188,
+          "endMs": 44413
+        },
+        {
+          "text": "be",
+          "startMs": 44425,
+          "endMs": 44525
+        },
+        {
+          "text": "something",
+          "startMs": 44538,
+          "endMs": 44888
+        },
+        {
+          "text": "like",
+          "startMs": 44900,
+          "endMs": 45113
+        },
+        {
+          "text": "that.",
+          "startMs": 45125,
+          "endMs": 45538
+        },
+        {
+          "text": "I'm",
+          "startMs": 46413,
+          "endMs": 46625
+        },
+        {
+          "text": "not",
+          "startMs": 46638,
+          "endMs": 46913
+        },
+        {
+          "text": "angry.",
+          "startMs": 46925,
+          "endMs": 47438
+        },
+        {
+          "text": "I",
+          "startMs": 48300,
+          "endMs": 48463
+        },
+        {
+          "text": "just",
+          "startMs": 48475,
+          "endMs": 48763
+        },
+        {
+          "text": "started",
+          "startMs": 48775,
+          "endMs": 49150
+        },
+        {
+          "text": "to",
+          "startMs": 49163,
+          "endMs": 49238
+        },
+        {
+          "text": "feel",
+          "startMs": 49250,
+          "endMs": 49525
+        },
+        {
+          "text": "weird",
+          "startMs": 49538,
+          "endMs": 49788
+        },
+        {
+          "text": "about",
+          "startMs": 49800,
+          "endMs": 50050
+        },
+        {
+          "text": "it,",
+          "startMs": 50063,
+          "endMs": 50213
+        },
+        {
+          "text": "and",
+          "startMs": 50563,
+          "endMs": 50663
+        },
+        {
+          "text": "I'd",
+          "startMs": 50675,
+          "endMs": 50788
+        },
+        {
+          "text": "rather",
+          "startMs": 50800,
+          "endMs": 51138
+        },
+        {
+          "text": "say",
+          "startMs": 51150,
+          "endMs": 51363
+        },
+        {
+          "text": "something",
+          "startMs": 51375,
+          "endMs": 51825
+        },
+        {
+          "text": "than",
+          "startMs": 51838,
+          "endMs": 51988
+        },
+        {
+          "text": "let",
+          "startMs": 52000,
+          "endMs": 52138
+        },
+        {
+          "text": "it",
+          "startMs": 52150,
+          "endMs": 52238
+        },
+        {
+          "text": "come",
+          "startMs": 52250,
+          "endMs": 52450
+        },
+        {
+          "text": "between",
+          "startMs": 52463,
+          "endMs": 52800
+        },
+        {
+          "text": "us.",
+          "startMs": 52813,
+          "endMs": 53188
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guy",
+      "text": "I really appreciate that. The truth is, I got hit with a big medical bill in July, and things have been tight since then.",
+      "startMs": 54713,
+      "endMs": 61950,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 54713,
+          "endMs": 54875
+        },
+        {
+          "text": "really",
+          "startMs": 54900,
+          "endMs": 55250
+        },
+        {
+          "text": "appreciate",
+          "startMs": 55275,
+          "endMs": 55913
+        },
+        {
+          "text": "that.",
+          "startMs": 55925,
+          "endMs": 56250
+        },
+        {
+          "text": "The",
+          "startMs": 57113,
+          "endMs": 57250
+        },
+        {
+          "text": "truth",
+          "startMs": 57275,
+          "endMs": 57575
+        },
+        {
+          "text": "is,",
+          "startMs": 57588,
+          "endMs": 57863
+        },
+        {
+          "text": "I",
+          "startMs": 58063,
+          "endMs": 58138
+        },
+        {
+          "text": "got",
+          "startMs": 58163,
+          "endMs": 58338
+        },
+        {
+          "text": "hit",
+          "startMs": 58363,
+          "endMs": 58525
+        },
+        {
+          "text": "with",
+          "startMs": 58550,
+          "endMs": 58688
+        },
+        {
+          "text": "a",
+          "startMs": 58713,
+          "endMs": 58775
+        },
+        {
+          "text": "big",
+          "startMs": 58800,
+          "endMs": 59025
+        },
+        {
+          "text": "medical",
+          "startMs": 59038,
+          "endMs": 59425
+        },
+        {
+          "text": "bill",
+          "startMs": 59450,
+          "endMs": 59625
+        },
+        {
+          "text": "in",
+          "startMs": 59638,
+          "endMs": 59725
+        },
+        {
+          "text": "July,",
+          "startMs": 59738,
+          "endMs": 60138
+        },
+        {
+          "text": "and",
+          "startMs": 60363,
+          "endMs": 60488
+        },
+        {
+          "text": "things",
+          "startMs": 60513,
+          "endMs": 60750
+        },
+        {
+          "text": "have",
+          "startMs": 60775,
+          "endMs": 60888
+        },
+        {
+          "text": "been",
+          "startMs": 60913,
+          "endMs": 61063
+        },
+        {
+          "text": "tight",
+          "startMs": 61088,
+          "endMs": 61350
+        },
+        {
+          "text": "since",
+          "startMs": 61363,
+          "endMs": 61638
+        },
+        {
+          "text": "then.",
+          "startMs": 61663,
+          "endMs": 61950
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "aria",
+      "text": "I'm sorry, I didn't know that. Is everything okay now?",
+      "startMs": 63488,
+      "endMs": 67550,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 63488,
+          "endMs": 63700
+        },
+        {
+          "text": "sorry,",
+          "startMs": 63713,
+          "endMs": 64188
+        },
+        {
+          "text": "I",
+          "startMs": 64325,
+          "endMs": 64438
+        },
+        {
+          "text": "didn't",
+          "startMs": 64450,
+          "endMs": 64713
+        },
+        {
+          "text": "know",
+          "startMs": 64725,
+          "endMs": 64888
+        },
+        {
+          "text": "that.",
+          "startMs": 64900,
+          "endMs": 65325
+        },
+        {
+          "text": "Is",
+          "startMs": 66200,
+          "endMs": 66438
+        },
+        {
+          "text": "everything",
+          "startMs": 66450,
+          "endMs": 66888
+        },
+        {
+          "text": "okay",
+          "startMs": 66900,
+          "endMs": 67200
+        },
+        {
+          "text": "now?",
+          "startMs": 67213,
+          "endMs": 67550
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guy",
+      "text": "Yeah, I'm fine. But I can't pay the whole thing at once right now. Would it work if I paid you two hundred a month, starting on the first?",
+      "key": true,
+      "startMs": 69075,
+      "endMs": 77838,
+      "words": [
+        {
+          "text": "Yeah,",
+          "startMs": 69075,
+          "endMs": 69375
+        },
+        {
+          "text": "I'm",
+          "startMs": 69600,
+          "endMs": 69825
+        },
+        {
+          "text": "fine.",
+          "startMs": 69850,
+          "endMs": 70275
+        },
+        {
+          "text": "But",
+          "startMs": 71150,
+          "endMs": 71313
+        },
+        {
+          "text": "I",
+          "startMs": 71338,
+          "endMs": 71400
+        },
+        {
+          "text": "can't",
+          "startMs": 71425,
+          "endMs": 71713
+        },
+        {
+          "text": "pay",
+          "startMs": 71738,
+          "endMs": 71900
+        },
+        {
+          "text": "the",
+          "startMs": 71925,
+          "endMs": 72038
+        },
+        {
+          "text": "whole",
+          "startMs": 72050,
+          "endMs": 72288
+        },
+        {
+          "text": "thing",
+          "startMs": 72313,
+          "endMs": 72563
+        },
+        {
+          "text": "at",
+          "startMs": 72588,
+          "endMs": 72675
+        },
+        {
+          "text": "once",
+          "startMs": 72700,
+          "endMs": 72950
+        },
+        {
+          "text": "right",
+          "startMs": 72963,
+          "endMs": 73150
+        },
+        {
+          "text": "now.",
+          "startMs": 73175,
+          "endMs": 73500
+        },
+        {
+          "text": "Would",
+          "startMs": 74388,
+          "endMs": 74563
+        },
+        {
+          "text": "it",
+          "startMs": 74588,
+          "endMs": 74688
+        },
+        {
+          "text": "work",
+          "startMs": 74713,
+          "endMs": 74938
+        },
+        {
+          "text": "if",
+          "startMs": 74950,
+          "endMs": 75063
+        },
+        {
+          "text": "I",
+          "startMs": 75088,
+          "endMs": 75175
+        },
+        {
+          "text": "paid",
+          "startMs": 75200,
+          "endMs": 75463
+        },
+        {
+          "text": "you",
+          "startMs": 75488,
+          "endMs": 75600
+        },
+        {
+          "text": "two",
+          "startMs": 75625,
+          "endMs": 75800
+        },
+        {
+          "text": "hundred",
+          "startMs": 75825,
+          "endMs": 76150
+        },
+        {
+          "text": "a",
+          "startMs": 76175,
+          "endMs": 76225
+        },
+        {
+          "text": "month,",
+          "startMs": 76250,
+          "endMs": 76563
+        },
+        {
+          "text": "starting",
+          "startMs": 76750,
+          "endMs": 77138
+        },
+        {
+          "text": "on",
+          "startMs": 77163,
+          "endMs": 77250
+        },
+        {
+          "text": "the",
+          "startMs": 77275,
+          "endMs": 77363
+        },
+        {
+          "text": "first?",
+          "startMs": 77375,
+          "endMs": 77838
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "aria",
+      "text": "That would work for me. It's not about the exact date. I just need to know there's a plan, because I'm saving for a trip in the spring.",
+      "startMs": 79363,
+      "endMs": 87925,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 79363,
+          "endMs": 79650
+        },
+        {
+          "text": "would",
+          "startMs": 79663,
+          "endMs": 79800
+        },
+        {
+          "text": "work",
+          "startMs": 79813,
+          "endMs": 80063
+        },
+        {
+          "text": "for",
+          "startMs": 80075,
+          "endMs": 80200
+        },
+        {
+          "text": "me.",
+          "startMs": 80213,
+          "endMs": 80500
+        },
+        {
+          "text": "It's",
+          "startMs": 81375,
+          "endMs": 81588
+        },
+        {
+          "text": "not",
+          "startMs": 81600,
+          "endMs": 81825
+        },
+        {
+          "text": "about",
+          "startMs": 81838,
+          "endMs": 82088
+        },
+        {
+          "text": "the",
+          "startMs": 82100,
+          "endMs": 82163
+        },
+        {
+          "text": "exact",
+          "startMs": 82175,
+          "endMs": 82638
+        },
+        {
+          "text": "date.",
+          "startMs": 82650,
+          "endMs": 83075
+        },
+        {
+          "text": "I",
+          "startMs": 83938,
+          "endMs": 84100
+        },
+        {
+          "text": "just",
+          "startMs": 84113,
+          "endMs": 84400
+        },
+        {
+          "text": "need",
+          "startMs": 84413,
+          "endMs": 84613
+        },
+        {
+          "text": "to",
+          "startMs": 84625,
+          "endMs": 84700
+        },
+        {
+          "text": "know",
+          "startMs": 84713,
+          "endMs": 84913
+        },
+        {
+          "text": "there's",
+          "startMs": 84925,
+          "endMs": 85125
+        },
+        {
+          "text": "a",
+          "startMs": 85138,
+          "endMs": 85200
+        },
+        {
+          "text": "plan,",
+          "startMs": 85213,
+          "endMs": 85600
+        },
+        {
+          "text": "because",
+          "startMs": 85838,
+          "endMs": 86113
+        },
+        {
+          "text": "I'm",
+          "startMs": 86125,
+          "endMs": 86275
+        },
+        {
+          "text": "saving",
+          "startMs": 86288,
+          "endMs": 86688
+        },
+        {
+          "text": "for",
+          "startMs": 86700,
+          "endMs": 86900
+        },
+        {
+          "text": "a",
+          "startMs": 86913,
+          "endMs": 86963
+        },
+        {
+          "text": "trip",
+          "startMs": 86975,
+          "endMs": 87238
+        },
+        {
+          "text": "in",
+          "startMs": 87250,
+          "endMs": 87325
+        },
+        {
+          "text": "the",
+          "startMs": 87338,
+          "endMs": 87413
+        },
+        {
+          "text": "spring.",
+          "startMs": 87425,
+          "endMs": 87925
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "guy",
+      "text": "That's totally fair. I'll set up an automatic transfer today so I can't forget. And if I can pay more some months, I will.",
+      "startMs": 89438,
+      "endMs": 97963,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 89438,
+          "endMs": 89750
+        },
+        {
+          "text": "totally",
+          "startMs": 89775,
+          "endMs": 90225
+        },
+        {
+          "text": "fair.",
+          "startMs": 90250,
+          "endMs": 90750
+        },
+        {
+          "text": "I'll",
+          "startMs": 91613,
+          "endMs": 91825
+        },
+        {
+          "text": "set",
+          "startMs": 91850,
+          "endMs": 92063
+        },
+        {
+          "text": "up",
+          "startMs": 92088,
+          "endMs": 92188
+        },
+        {
+          "text": "an",
+          "startMs": 92200,
+          "endMs": 92325
+        },
+        {
+          "text": "automatic",
+          "startMs": 92350,
+          "endMs": 92875
+        },
+        {
+          "text": "transfer",
+          "startMs": 92888,
+          "endMs": 93325
+        },
+        {
+          "text": "today",
+          "startMs": 93350,
+          "endMs": 93663
+        },
+        {
+          "text": "so",
+          "startMs": 93688,
+          "endMs": 93888
+        },
+        {
+          "text": "I",
+          "startMs": 93913,
+          "endMs": 93988
+        },
+        {
+          "text": "can't",
+          "startMs": 94013,
+          "endMs": 94275
+        },
+        {
+          "text": "forget.",
+          "startMs": 94300,
+          "endMs": 94838
+        },
+        {
+          "text": "And",
+          "startMs": 95713,
+          "endMs": 95875
+        },
+        {
+          "text": "if",
+          "startMs": 95900,
+          "endMs": 96013
+        },
+        {
+          "text": "I",
+          "startMs": 96025,
+          "endMs": 96138
+        },
+        {
+          "text": "can",
+          "startMs": 96163,
+          "endMs": 96325
+        },
+        {
+          "text": "pay",
+          "startMs": 96350,
+          "endMs": 96500
+        },
+        {
+          "text": "more",
+          "startMs": 96513,
+          "endMs": 96725
+        },
+        {
+          "text": "some",
+          "startMs": 96750,
+          "endMs": 96925
+        },
+        {
+          "text": "months,",
+          "startMs": 96938,
+          "endMs": 97250
+        },
+        {
+          "text": "I",
+          "startMs": 97438,
+          "endMs": 97513
+        },
+        {
+          "text": "will.",
+          "startMs": 97538,
+          "endMs": 97963
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "aria",
+      "text": "Thank you. That honestly takes a weight off my shoulders. I was so nervous about bringing this up.",
+      "key": true,
+      "startMs": 99488,
+      "endMs": 106475,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 99488,
+          "endMs": 99800
+        },
+        {
+          "text": "you.",
+          "startMs": 99813,
+          "endMs": 100150
+        },
+        {
+          "text": "That",
+          "startMs": 101025,
+          "endMs": 101338
+        },
+        {
+          "text": "honestly",
+          "startMs": 101350,
+          "endMs": 101875
+        },
+        {
+          "text": "takes",
+          "startMs": 101888,
+          "endMs": 102188
+        },
+        {
+          "text": "a",
+          "startMs": 102200,
+          "endMs": 102275
+        },
+        {
+          "text": "weight",
+          "startMs": 102288,
+          "endMs": 102500
+        },
+        {
+          "text": "off",
+          "startMs": 102513,
+          "endMs": 102675
+        },
+        {
+          "text": "my",
+          "startMs": 102688,
+          "endMs": 102825
+        },
+        {
+          "text": "shoulders.",
+          "startMs": 102838,
+          "endMs": 103513
+        },
+        {
+          "text": "I",
+          "startMs": 104375,
+          "endMs": 104513
+        },
+        {
+          "text": "was",
+          "startMs": 104525,
+          "endMs": 104688
+        },
+        {
+          "text": "so",
+          "startMs": 104700,
+          "endMs": 104888
+        },
+        {
+          "text": "nervous",
+          "startMs": 104900,
+          "endMs": 105338
+        },
+        {
+          "text": "about",
+          "startMs": 105350,
+          "endMs": 105625
+        },
+        {
+          "text": "bringing",
+          "startMs": 105638,
+          "endMs": 105925
+        },
+        {
+          "text": "this",
+          "startMs": 105938,
+          "endMs": 106113
+        },
+        {
+          "text": "up.",
+          "startMs": 106125,
+          "endMs": 106475
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "guy",
+      "text": "You shouldn't have had to. I should have come to you first. Thanks for being so understanding about it.",
+      "startMs": 107988,
+      "endMs": 114938,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 107988,
+          "endMs": 108188
+        },
+        {
+          "text": "shouldn't",
+          "startMs": 108213,
+          "endMs": 108600
+        },
+        {
+          "text": "have",
+          "startMs": 108625,
+          "endMs": 108800
+        },
+        {
+          "text": "had",
+          "startMs": 108825,
+          "endMs": 109075
+        },
+        {
+          "text": "to.",
+          "startMs": 109100,
+          "endMs": 109338
+        },
+        {
+          "text": "I",
+          "startMs": 110213,
+          "endMs": 110363
+        },
+        {
+          "text": "should",
+          "startMs": 110388,
+          "endMs": 110588
+        },
+        {
+          "text": "have",
+          "startMs": 110600,
+          "endMs": 110725
+        },
+        {
+          "text": "come",
+          "startMs": 110750,
+          "endMs": 110975
+        },
+        {
+          "text": "to",
+          "startMs": 111000,
+          "endMs": 111088
+        },
+        {
+          "text": "you",
+          "startMs": 111100,
+          "endMs": 111238
+        },
+        {
+          "text": "first.",
+          "startMs": 111263,
+          "endMs": 111763
+        },
+        {
+          "text": "Thanks",
+          "startMs": 112638,
+          "endMs": 112988
+        },
+        {
+          "text": "for",
+          "startMs": 113013,
+          "endMs": 113150
+        },
+        {
+          "text": "being",
+          "startMs": 113175,
+          "endMs": 113425
+        },
+        {
+          "text": "so",
+          "startMs": 113450,
+          "endMs": 113738
+        },
+        {
+          "text": "understanding",
+          "startMs": 113763,
+          "endMs": 114438
+        },
+        {
+          "text": "about",
+          "startMs": 114450,
+          "endMs": 114738
+        },
+        {
+          "text": "it.",
+          "startMs": 114750,
+          "endMs": 114938
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "aria",
+      "text": "Of course. You're one of my oldest friends. Now, let's talk about something fun. How's the new job?",
+      "startMs": 116475,
+      "endMs": 124688,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 116475,
+          "endMs": 116663
+        },
+        {
+          "text": "course.",
+          "startMs": 116675,
+          "endMs": 117250
+        },
+        {
+          "text": "You're",
+          "startMs": 118113,
+          "endMs": 118338
+        },
+        {
+          "text": "one",
+          "startMs": 118350,
+          "endMs": 118513
+        },
+        {
+          "text": "of",
+          "startMs": 118525,
+          "endMs": 118613
+        },
+        {
+          "text": "my",
+          "startMs": 118625,
+          "endMs": 118800
+        },
+        {
+          "text": "oldest",
+          "startMs": 118813,
+          "endMs": 119200
+        },
+        {
+          "text": "friends.",
+          "startMs": 119213,
+          "endMs": 119750
+        },
+        {
+          "text": "Now,",
+          "startMs": 120613,
+          "endMs": 121025
+        },
+        {
+          "text": "let's",
+          "startMs": 121175,
+          "endMs": 121413
+        },
+        {
+          "text": "talk",
+          "startMs": 121425,
+          "endMs": 121650
+        },
+        {
+          "text": "about",
+          "startMs": 121663,
+          "endMs": 121913
+        },
+        {
+          "text": "something",
+          "startMs": 121925,
+          "endMs": 122275
+        },
+        {
+          "text": "fun.",
+          "startMs": 122288,
+          "endMs": 122750
+        },
+        {
+          "text": "How's",
+          "startMs": 123613,
+          "endMs": 123925
+        },
+        {
+          "text": "the",
+          "startMs": 123938,
+          "endMs": 124025
+        },
+        {
+          "text": "new",
+          "startMs": 124038,
+          "endMs": 124188
+        },
+        {
+          "text": "job?",
+          "startMs": 124200,
+          "endMs": 124688
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Bring up an uncomfortable topic gently",
+    "Explain what you need without blaming",
+    "Agree on a clear plan and move on"
+  ],
+  "preListening": [
+    "Have you ever lent money to a friend? How did it go?",
+    "Why is talking about money with friends so uncomfortable?"
+  ],
+  "opinions": [
+    "You should never lend money to friends.",
+    "It's better to bring up money problems early.",
+    "A payment plan is a fair solution when someone can't pay all at once."
+  ],
+  "vocabulary": [
+    {
+      "term": "bring up",
+      "meaning": "Start talking about a topic.",
+      "example": "there's something I wanted to bring up"
+    },
+    {
+      "term": "awkward",
+      "meaning": "Uncomfortable or embarrassing.",
+      "example": "it's a little awkward"
+    },
+    {
+      "term": "lend / pay back",
+      "meaning": "Give money for a time / return it.",
+      "example": "I lent you eight hundred dollars."
+    },
+    {
+      "term": "put (something) off",
+      "meaning": "Delay doing something.",
+      "example": "I kept putting it off"
+    },
+    {
+      "term": "embarrassed",
+      "meaning": "Feeling ashamed or uncomfortable.",
+      "example": "because I was embarrassed"
+    },
+    {
+      "term": "tight",
+      "meaning": "Without much extra money.",
+      "example": "things have been tight"
+    },
+    {
+      "term": "automatic transfer",
+      "meaning": "Money moved between accounts on a schedule.",
+      "example": "I'll set up an automatic transfer."
+    },
+    {
+      "term": "come between (people)",
+      "meaning": "Damage a relationship.",
+      "example": "let it come between us"
+    },
+    {
+      "term": "bear with me",
+      "meaning": "Please be patient with me.",
+      "example": "it's a little awkward, so bear with me",
+      "kind": "idiom"
+    },
+    {
+      "term": "take a weight off (my) shoulders",
+      "meaning": "Remove a worry.",
+      "example": "That honestly takes a weight off my shoulders.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much did Aria lend Guy?",
+      "choices": [
+        "Two hundred dollars",
+        "Five hundred dollars",
+        "Eight hundred dollars",
+        "A thousand dollars"
+      ],
+      "answer": 2,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Why hasn't Guy paid her back?",
+      "choices": [
+        "He forgot",
+        "A big medical bill and he was embarrassed",
+        "He lost his job",
+        "He thought it was a gift"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What plan do they agree on?",
+      "choices": [
+        "He pays it all tomorrow",
+        "Two hundred a month",
+        "She forgets about it",
+        "He pays half"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Why does Aria need a plan?",
+      "choices": [
+        "She's angry",
+        "She's saving for a trip",
+        "She needs a new car",
+        "She's moving"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q5",
+      "question": "You need to bring up something uncomfortable with a friend. How can you start?",
+      "choices": [
+        "There's something I wanted to bring up, and it's a little awkward, so bear with me.",
+        "You owe me money.",
+        "Why haven't you paid me?"
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Softening an awkward topic",
+      "body": "Warning the other person (\"it's a little awkward, so bear with me\") prepares them and shows you care about the relationship, not just the money.",
+      "lineId": "l2"
+    },
+    {
+      "title": "Moving on",
+      "body": "Changing to a happy topic at the end (\"Now, let's talk about something fun\") shows the problem is settled and the friendship is fine.",
+      "lineId": "l14"
+    }
+  ],
+  "postListening": [
+    "Practice starting a hard conversation with \"There's something I wanted to bring up…\"",
+    "Suggest a plan with \"Would it work if…?\""
+  ],
+  "retell": {
+    "prompt": "Tell another friend how the money talk went.",
+    "keyPoints": [
+      "eight hundred dollars for a car repair",
+      "a medical bill made things tight",
+      "two hundred a month with automatic transfers",
+      "still good friends"
+    ]
+  },
+  "investigation": [
+    "Find two ways to send money to a friend with an app. What are the fees?",
+    "Write a kind text message reminding someone about something they owe you (just for practice)."
+  ],
+  "related": [
+    "roommate-conflict",
+    "salary-negotiation"
+  ],
+  "durationMs": 125500
+}

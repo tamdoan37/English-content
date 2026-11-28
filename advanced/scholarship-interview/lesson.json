@@ -1,0 +1,2028 @@
+{
+  "id": "scholarship-interview",
+  "title": "A Scholarship Interview",
+  "level": "advanced",
+  "topicId": "school-study",
+  "summary": "Talking about goals, challenges and community with a scholarship panel.",
+  "sceneKey": "classroom",
+  "scene": {
+    "description": "A small interview room at a community foundation."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "student",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Applicant"
+    },
+    {
+      "id": "panel1",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Panel Member"
+    },
+    {
+      "id": "panel2",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Panel Member"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "panel1",
+      "text": "Welcome, Jenny. We've read your application. To start, why do you want to study nursing?",
+      "startMs": 50,
+      "endMs": 6563,
+      "words": [
+        {
+          "text": "Welcome,",
+          "startMs": 50,
+          "endMs": 613
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 813,
+          "endMs": 1225
+        },
+        {
+          "text": "We've",
+          "startMs": 2075,
+          "endMs": 2350
+        },
+        {
+          "text": "read",
+          "startMs": 2363,
+          "endMs": 2550
+        },
+        {
+          "text": "your",
+          "startMs": 2563,
+          "endMs": 2700
+        },
+        {
+          "text": "application.",
+          "startMs": 2713,
+          "endMs": 3475
+        },
+        {
+          "text": "To",
+          "startMs": 4338,
+          "endMs": 4463
+        },
+        {
+          "text": "start,",
+          "startMs": 4475,
+          "endMs": 4863
+        },
+        {
+          "text": "why",
+          "startMs": 5088,
+          "endMs": 5288
+        },
+        {
+          "text": "do",
+          "startMs": 5300,
+          "endMs": 5388
+        },
+        {
+          "text": "you",
+          "startMs": 5400,
+          "endMs": 5513
+        },
+        {
+          "text": "want",
+          "startMs": 5525,
+          "endMs": 5700
+        },
+        {
+          "text": "to",
+          "startMs": 5713,
+          "endMs": 5763
+        },
+        {
+          "text": "study",
+          "startMs": 5775,
+          "endMs": 6050
+        },
+        {
+          "text": "nursing?",
+          "startMs": 6063,
+          "endMs": 6563
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "student",
+      "text": "When I was fifteen, my grandmother spent two months in the hospital. I was there almost every day, and I saw how much the nurses changed her experience. They made her feel like a person, not a patient.",
+      "key": true,
+      "startMs": 8088,
+      "endMs": 20200,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 8088,
+          "endMs": 8263
+        },
+        {
+          "text": "I",
+          "startMs": 8275,
+          "endMs": 8363
+        },
+        {
+          "text": "was",
+          "startMs": 8375,
+          "endMs": 8550
+        },
+        {
+          "text": "fifteen,",
+          "startMs": 8563,
+          "endMs": 9113
+        },
+        {
+          "text": "my",
+          "startMs": 9275,
+          "endMs": 9400
+        },
+        {
+          "text": "grandmother",
+          "startMs": 9413,
+          "endMs": 9963
+        },
+        {
+          "text": "spent",
+          "startMs": 9975,
+          "endMs": 10238
+        },
+        {
+          "text": "two",
+          "startMs": 10250,
+          "endMs": 10413
+        },
+        {
+          "text": "months",
+          "startMs": 10425,
+          "endMs": 10750
+        },
+        {
+          "text": "in",
+          "startMs": 10763,
+          "endMs": 10850
+        },
+        {
+          "text": "the",
+          "startMs": 10863,
+          "endMs": 10925
+        },
+        {
+          "text": "hospital.",
+          "startMs": 10938,
+          "endMs": 11600
+        },
+        {
+          "text": "I",
+          "startMs": 12463,
+          "endMs": 12600
+        },
+        {
+          "text": "was",
+          "startMs": 12613,
+          "endMs": 12750
+        },
+        {
+          "text": "there",
+          "startMs": 12763,
+          "endMs": 12925
+        },
+        {
+          "text": "almost",
+          "startMs": 12938,
+          "endMs": 13263
+        },
+        {
+          "text": "every",
+          "startMs": 13275,
+          "endMs": 13488
+        },
+        {
+          "text": "day,",
+          "startMs": 13500,
+          "endMs": 13875
+        },
+        {
+          "text": "and",
+          "startMs": 14100,
+          "endMs": 14225
+        },
+        {
+          "text": "I",
+          "startMs": 14238,
+          "endMs": 14313
+        },
+        {
+          "text": "saw",
+          "startMs": 14325,
+          "endMs": 14513
+        },
+        {
+          "text": "how",
+          "startMs": 14525,
+          "endMs": 14675
+        },
+        {
+          "text": "much",
+          "startMs": 14688,
+          "endMs": 14888
+        },
+        {
+          "text": "the",
+          "startMs": 14900,
+          "endMs": 14975
+        },
+        {
+          "text": "nurses",
+          "startMs": 14988,
+          "endMs": 15363
+        },
+        {
+          "text": "changed",
+          "startMs": 15375,
+          "endMs": 15713
+        },
+        {
+          "text": "her",
+          "startMs": 15725,
+          "endMs": 15825
+        },
+        {
+          "text": "experience.",
+          "startMs": 15838,
+          "endMs": 16675
+        },
+        {
+          "text": "They",
+          "startMs": 17538,
+          "endMs": 17688
+        },
+        {
+          "text": "made",
+          "startMs": 17700,
+          "endMs": 17900
+        },
+        {
+          "text": "her",
+          "startMs": 17913,
+          "endMs": 18063
+        },
+        {
+          "text": "feel",
+          "startMs": 18075,
+          "endMs": 18313
+        },
+        {
+          "text": "like",
+          "startMs": 18325,
+          "endMs": 18500
+        },
+        {
+          "text": "a",
+          "startMs": 18513,
+          "endMs": 18563
+        },
+        {
+          "text": "person,",
+          "startMs": 18575,
+          "endMs": 19100
+        },
+        {
+          "text": "not",
+          "startMs": 19300,
+          "endMs": 19488
+        },
+        {
+          "text": "a",
+          "startMs": 19500,
+          "endMs": 19550
+        },
+        {
+          "text": "patient.",
+          "startMs": 19563,
+          "endMs": 20200
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "panel1",
+      "text": "That's a powerful reason. What kind of nurse do you hope to become?",
+      "startMs": 21713,
+      "endMs": 25775,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 21713,
+          "endMs": 22013
+        },
+        {
+          "text": "a",
+          "startMs": 22025,
+          "endMs": 22088
+        },
+        {
+          "text": "powerful",
+          "startMs": 22100,
+          "endMs": 22563
+        },
+        {
+          "text": "reason.",
+          "startMs": 22575,
+          "endMs": 23038
+        },
+        {
+          "text": "What",
+          "startMs": 23900,
+          "endMs": 24088
+        },
+        {
+          "text": "kind",
+          "startMs": 24100,
+          "endMs": 24300
+        },
+        {
+          "text": "of",
+          "startMs": 24313,
+          "endMs": 24388
+        },
+        {
+          "text": "nurse",
+          "startMs": 24400,
+          "endMs": 24675
+        },
+        {
+          "text": "do",
+          "startMs": 24688,
+          "endMs": 24775
+        },
+        {
+          "text": "you",
+          "startMs": 24788,
+          "endMs": 24913
+        },
+        {
+          "text": "hope",
+          "startMs": 24925,
+          "endMs": 25138
+        },
+        {
+          "text": "to",
+          "startMs": 25150,
+          "endMs": 25225
+        },
+        {
+          "text": "become?",
+          "startMs": 25238,
+          "endMs": 25775
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "student",
+      "text": "I'd like to work in geriatric care, with older patients. Many of them don't speak English as a first language, like my grandmother. I speak Spanish and Vietnamese, so I think I could really help.",
+      "key": true,
+      "startMs": 27300,
+      "endMs": 39588,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 27300,
+          "endMs": 27513
+        },
+        {
+          "text": "like",
+          "startMs": 27525,
+          "endMs": 27713
+        },
+        {
+          "text": "to",
+          "startMs": 27725,
+          "endMs": 27813
+        },
+        {
+          "text": "work",
+          "startMs": 27825,
+          "endMs": 28088
+        },
+        {
+          "text": "in",
+          "startMs": 28100,
+          "endMs": 28213
+        },
+        {
+          "text": "geriatric",
+          "startMs": 28225,
+          "endMs": 28863
+        },
+        {
+          "text": "care,",
+          "startMs": 28875,
+          "endMs": 29300
+        },
+        {
+          "text": "with",
+          "startMs": 29463,
+          "endMs": 29613
+        },
+        {
+          "text": "older",
+          "startMs": 29625,
+          "endMs": 29888
+        },
+        {
+          "text": "patients.",
+          "startMs": 29900,
+          "endMs": 30613
+        },
+        {
+          "text": "Many",
+          "startMs": 31475,
+          "endMs": 31788
+        },
+        {
+          "text": "of",
+          "startMs": 31800,
+          "endMs": 31863
+        },
+        {
+          "text": "them",
+          "startMs": 31875,
+          "endMs": 32063
+        },
+        {
+          "text": "don't",
+          "startMs": 32075,
+          "endMs": 32300
+        },
+        {
+          "text": "speak",
+          "startMs": 32313,
+          "endMs": 32575
+        },
+        {
+          "text": "English",
+          "startMs": 32588,
+          "endMs": 33000
+        },
+        {
+          "text": "as",
+          "startMs": 33013,
+          "endMs": 33113
+        },
+        {
+          "text": "a",
+          "startMs": 33125,
+          "endMs": 33175
+        },
+        {
+          "text": "first",
+          "startMs": 33188,
+          "endMs": 33538
+        },
+        {
+          "text": "language,",
+          "startMs": 33550,
+          "endMs": 34125
+        },
+        {
+          "text": "like",
+          "startMs": 34250,
+          "endMs": 34450
+        },
+        {
+          "text": "my",
+          "startMs": 34463,
+          "endMs": 34588
+        },
+        {
+          "text": "grandmother.",
+          "startMs": 34600,
+          "endMs": 35300
+        },
+        {
+          "text": "I",
+          "startMs": 36163,
+          "endMs": 36300
+        },
+        {
+          "text": "speak",
+          "startMs": 36313,
+          "endMs": 36600
+        },
+        {
+          "text": "Spanish",
+          "startMs": 36613,
+          "endMs": 37063
+        },
+        {
+          "text": "and",
+          "startMs": 37075,
+          "endMs": 37175
+        },
+        {
+          "text": "Vietnamese,",
+          "startMs": 37188,
+          "endMs": 37925
+        },
+        {
+          "text": "so",
+          "startMs": 38125,
+          "endMs": 38288
+        },
+        {
+          "text": "I",
+          "startMs": 38300,
+          "endMs": 38375
+        },
+        {
+          "text": "think",
+          "startMs": 38388,
+          "endMs": 38613
+        },
+        {
+          "text": "I",
+          "startMs": 38625,
+          "endMs": 38688
+        },
+        {
+          "text": "could",
+          "startMs": 38700,
+          "endMs": 38863
+        },
+        {
+          "text": "really",
+          "startMs": 38875,
+          "endMs": 39150
+        },
+        {
+          "text": "help.",
+          "startMs": 39163,
+          "endMs": 39588
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "panel2",
+      "text": "Your application mentions you work twenty hours a week. Tell us about a challenge you've faced balancing that with school.",
+      "startMs": 41100,
+      "endMs": 48000,
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 41100,
+          "endMs": 41375
+        },
+        {
+          "text": "application",
+          "startMs": 41388,
+          "endMs": 42038
+        },
+        {
+          "text": "mentions",
+          "startMs": 42050,
+          "endMs": 42488
+        },
+        {
+          "text": "you",
+          "startMs": 42500,
+          "endMs": 42613
+        },
+        {
+          "text": "work",
+          "startMs": 42625,
+          "endMs": 42875
+        },
+        {
+          "text": "twenty",
+          "startMs": 42888,
+          "endMs": 43250
+        },
+        {
+          "text": "hours",
+          "startMs": 43263,
+          "endMs": 43563
+        },
+        {
+          "text": "a",
+          "startMs": 43575,
+          "endMs": 43650
+        },
+        {
+          "text": "week.",
+          "startMs": 43663,
+          "endMs": 44088
+        },
+        {
+          "text": "Tell",
+          "startMs": 44950,
+          "endMs": 45200
+        },
+        {
+          "text": "us",
+          "startMs": 45213,
+          "endMs": 45363
+        },
+        {
+          "text": "about",
+          "startMs": 45375,
+          "endMs": 45625
+        },
+        {
+          "text": "a",
+          "startMs": 45638,
+          "endMs": 45688
+        },
+        {
+          "text": "challenge",
+          "startMs": 45700,
+          "endMs": 46188
+        },
+        {
+          "text": "you've",
+          "startMs": 46200,
+          "endMs": 46350
+        },
+        {
+          "text": "faced",
+          "startMs": 46363,
+          "endMs": 46700
+        },
+        {
+          "text": "balancing",
+          "startMs": 46713,
+          "endMs": 47213
+        },
+        {
+          "text": "that",
+          "startMs": 47225,
+          "endMs": 47400
+        },
+        {
+          "text": "with",
+          "startMs": 47413,
+          "endMs": 47538
+        },
+        {
+          "text": "school.",
+          "startMs": 47550,
+          "endMs": 48000
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "student",
+      "text": "Last spring, my hours went up when a coworker left, and my chemistry grade dropped to a C. I was honestly embarrassed.",
+      "key": true,
+      "startMs": 49525,
+      "endMs": 57363,
+      "words": [
+        {
+          "text": "Last",
+          "startMs": 49525,
+          "endMs": 49888
+        },
+        {
+          "text": "spring,",
+          "startMs": 49900,
+          "endMs": 50338
+        },
+        {
+          "text": "my",
+          "startMs": 50538,
+          "endMs": 50700
+        },
+        {
+          "text": "hours",
+          "startMs": 50713,
+          "endMs": 51038
+        },
+        {
+          "text": "went",
+          "startMs": 51050,
+          "endMs": 51238
+        },
+        {
+          "text": "up",
+          "startMs": 51250,
+          "endMs": 51413
+        },
+        {
+          "text": "when",
+          "startMs": 51425,
+          "endMs": 51538
+        },
+        {
+          "text": "a",
+          "startMs": 51550,
+          "endMs": 51600
+        },
+        {
+          "text": "coworker",
+          "startMs": 51613,
+          "endMs": 52150
+        },
+        {
+          "text": "left,",
+          "startMs": 52163,
+          "endMs": 52613
+        },
+        {
+          "text": "and",
+          "startMs": 52825,
+          "endMs": 52925
+        },
+        {
+          "text": "my",
+          "startMs": 52938,
+          "endMs": 53063
+        },
+        {
+          "text": "chemistry",
+          "startMs": 53075,
+          "endMs": 53575
+        },
+        {
+          "text": "grade",
+          "startMs": 53588,
+          "endMs": 53850
+        },
+        {
+          "text": "dropped",
+          "startMs": 53863,
+          "endMs": 54238
+        },
+        {
+          "text": "to",
+          "startMs": 54250,
+          "endMs": 54363
+        },
+        {
+          "text": "a",
+          "startMs": 54375,
+          "endMs": 54488
+        },
+        {
+          "text": "C.",
+          "startMs": 54500,
+          "endMs": 54975
+        },
+        {
+          "text": "I",
+          "startMs": 55838,
+          "endMs": 55963
+        },
+        {
+          "text": "was",
+          "startMs": 55975,
+          "endMs": 56138
+        },
+        {
+          "text": "honestly",
+          "startMs": 56150,
+          "endMs": 56638
+        },
+        {
+          "text": "embarrassed.",
+          "startMs": 56650,
+          "endMs": 57363
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "panel2",
+      "text": "What did you do about it?",
+      "startMs": 58875,
+      "endMs": 60138,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 58875,
+          "endMs": 59113
+        },
+        {
+          "text": "did",
+          "startMs": 59125,
+          "endMs": 59263
+        },
+        {
+          "text": "you",
+          "startMs": 59275,
+          "endMs": 59375
+        },
+        {
+          "text": "do",
+          "startMs": 59388,
+          "endMs": 59563
+        },
+        {
+          "text": "about",
+          "startMs": 59575,
+          "endMs": 59838
+        },
+        {
+          "text": "it?",
+          "startMs": 59850,
+          "endMs": 60138
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "student",
+      "text": "I talked to my manager about moving my shifts to weekends, and I started going to tutoring twice a week. By the final, I brought it up to a B plus. I learned that asking for help early is a strength, not a weakness.",
+      "key": true,
+      "startMs": 61663,
+      "endMs": 74975,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 61663,
+          "endMs": 61788
+        },
+        {
+          "text": "talked",
+          "startMs": 61800,
+          "endMs": 62125
+        },
+        {
+          "text": "to",
+          "startMs": 62138,
+          "endMs": 62213
+        },
+        {
+          "text": "my",
+          "startMs": 62225,
+          "endMs": 62350
+        },
+        {
+          "text": "manager",
+          "startMs": 62363,
+          "endMs": 62888
+        },
+        {
+          "text": "about",
+          "startMs": 62900,
+          "endMs": 63150
+        },
+        {
+          "text": "moving",
+          "startMs": 63163,
+          "endMs": 63438
+        },
+        {
+          "text": "my",
+          "startMs": 63450,
+          "endMs": 63588
+        },
+        {
+          "text": "shifts",
+          "startMs": 63600,
+          "endMs": 64013
+        },
+        {
+          "text": "to",
+          "startMs": 64025,
+          "endMs": 64125
+        },
+        {
+          "text": "weekends,",
+          "startMs": 64138,
+          "endMs": 64788
+        },
+        {
+          "text": "and",
+          "startMs": 64988,
+          "endMs": 65125
+        },
+        {
+          "text": "I",
+          "startMs": 65138,
+          "endMs": 65200
+        },
+        {
+          "text": "started",
+          "startMs": 65213,
+          "endMs": 65575
+        },
+        {
+          "text": "going",
+          "startMs": 65588,
+          "endMs": 65800
+        },
+        {
+          "text": "to",
+          "startMs": 65813,
+          "endMs": 65888
+        },
+        {
+          "text": "tutoring",
+          "startMs": 65900,
+          "endMs": 66313
+        },
+        {
+          "text": "twice",
+          "startMs": 66325,
+          "endMs": 66638
+        },
+        {
+          "text": "a",
+          "startMs": 66650,
+          "endMs": 66713
+        },
+        {
+          "text": "week.",
+          "startMs": 66725,
+          "endMs": 67175
+        },
+        {
+          "text": "By",
+          "startMs": 68038,
+          "endMs": 68188
+        },
+        {
+          "text": "the",
+          "startMs": 68200,
+          "endMs": 68313
+        },
+        {
+          "text": "final,",
+          "startMs": 68325,
+          "endMs": 68863
+        },
+        {
+          "text": "I",
+          "startMs": 69050,
+          "endMs": 69100
+        },
+        {
+          "text": "brought",
+          "startMs": 69113,
+          "endMs": 69338
+        },
+        {
+          "text": "it",
+          "startMs": 69350,
+          "endMs": 69438
+        },
+        {
+          "text": "up",
+          "startMs": 69450,
+          "endMs": 69588
+        },
+        {
+          "text": "to",
+          "startMs": 69600,
+          "endMs": 69713
+        },
+        {
+          "text": "a",
+          "startMs": 69725,
+          "endMs": 69825
+        },
+        {
+          "text": "B",
+          "startMs": 69838,
+          "endMs": 69963
+        },
+        {
+          "text": "plus.",
+          "startMs": 69975,
+          "endMs": 70563
+        },
+        {
+          "text": "I",
+          "startMs": 71425,
+          "endMs": 71563
+        },
+        {
+          "text": "learned",
+          "startMs": 71575,
+          "endMs": 71838
+        },
+        {
+          "text": "that",
+          "startMs": 71850,
+          "endMs": 72013
+        },
+        {
+          "text": "asking",
+          "startMs": 72025,
+          "endMs": 72413
+        },
+        {
+          "text": "for",
+          "startMs": 72425,
+          "endMs": 72563
+        },
+        {
+          "text": "help",
+          "startMs": 72575,
+          "endMs": 72800
+        },
+        {
+          "text": "early",
+          "startMs": 72813,
+          "endMs": 73113
+        },
+        {
+          "text": "is",
+          "startMs": 73125,
+          "endMs": 73238
+        },
+        {
+          "text": "a",
+          "startMs": 73250,
+          "endMs": 73313
+        },
+        {
+          "text": "strength,",
+          "startMs": 73325,
+          "endMs": 73863
+        },
+        {
+          "text": "not",
+          "startMs": 73975,
+          "endMs": 74188
+        },
+        {
+          "text": "a",
+          "startMs": 74200,
+          "endMs": 74250
+        },
+        {
+          "text": "weakness.",
+          "startMs": 74263,
+          "endMs": 74975
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "panel1",
+      "text": "Good. The scholarship also values community involvement. What does that look like for you?",
+      "startMs": 76488,
+      "endMs": 82838,
+      "words": [
+        {
+          "text": "Good.",
+          "startMs": 76488,
+          "endMs": 76913
+        },
+        {
+          "text": "The",
+          "startMs": 77763,
+          "endMs": 77925
+        },
+        {
+          "text": "scholarship",
+          "startMs": 77938,
+          "endMs": 78563
+        },
+        {
+          "text": "also",
+          "startMs": 78575,
+          "endMs": 78925
+        },
+        {
+          "text": "values",
+          "startMs": 78938,
+          "endMs": 79425
+        },
+        {
+          "text": "community",
+          "startMs": 79438,
+          "endMs": 79925
+        },
+        {
+          "text": "involvement.",
+          "startMs": 79938,
+          "endMs": 80563
+        },
+        {
+          "text": "What",
+          "startMs": 81438,
+          "endMs": 81638
+        },
+        {
+          "text": "does",
+          "startMs": 81650,
+          "endMs": 81800
+        },
+        {
+          "text": "that",
+          "startMs": 81813,
+          "endMs": 82038
+        },
+        {
+          "text": "look",
+          "startMs": 82050,
+          "endMs": 82188
+        },
+        {
+          "text": "like",
+          "startMs": 82200,
+          "endMs": 82400
+        },
+        {
+          "text": "for",
+          "startMs": 82413,
+          "endMs": 82550
+        },
+        {
+          "text": "you?",
+          "startMs": 82563,
+          "endMs": 82838
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "student",
+      "text": "I volunteer at a senior center every other Saturday. I help with a computer class, mostly teaching people to video call their families.",
+      "startMs": 84363,
+      "endMs": 92500,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 84363,
+          "endMs": 84500
+        },
+        {
+          "text": "volunteer",
+          "startMs": 84513,
+          "endMs": 85150
+        },
+        {
+          "text": "at",
+          "startMs": 85163,
+          "endMs": 85250
+        },
+        {
+          "text": "a",
+          "startMs": 85263,
+          "endMs": 85313
+        },
+        {
+          "text": "senior",
+          "startMs": 85325,
+          "endMs": 85700
+        },
+        {
+          "text": "center",
+          "startMs": 85713,
+          "endMs": 86163
+        },
+        {
+          "text": "every",
+          "startMs": 86175,
+          "endMs": 86388
+        },
+        {
+          "text": "other",
+          "startMs": 86400,
+          "endMs": 86600
+        },
+        {
+          "text": "Saturday.",
+          "startMs": 86613,
+          "endMs": 87250
+        },
+        {
+          "text": "I",
+          "startMs": 88113,
+          "endMs": 88263
+        },
+        {
+          "text": "help",
+          "startMs": 88275,
+          "endMs": 88475
+        },
+        {
+          "text": "with",
+          "startMs": 88488,
+          "endMs": 88600
+        },
+        {
+          "text": "a",
+          "startMs": 88613,
+          "endMs": 88663
+        },
+        {
+          "text": "computer",
+          "startMs": 88675,
+          "endMs": 89150
+        },
+        {
+          "text": "class,",
+          "startMs": 89163,
+          "endMs": 89650
+        },
+        {
+          "text": "mostly",
+          "startMs": 89763,
+          "endMs": 90175
+        },
+        {
+          "text": "teaching",
+          "startMs": 90188,
+          "endMs": 90563
+        },
+        {
+          "text": "people",
+          "startMs": 90575,
+          "endMs": 90875
+        },
+        {
+          "text": "to",
+          "startMs": 90888,
+          "endMs": 90988
+        },
+        {
+          "text": "video",
+          "startMs": 91000,
+          "endMs": 91375
+        },
+        {
+          "text": "call",
+          "startMs": 91388,
+          "endMs": 91613
+        },
+        {
+          "text": "their",
+          "startMs": 91625,
+          "endMs": 91775
+        },
+        {
+          "text": "families.",
+          "startMs": 91788,
+          "endMs": 92500
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "panel2",
+      "text": "If you receive this scholarship, how would it change things for you?",
+      "startMs": 94013,
+      "endMs": 97200,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 94013,
+          "endMs": 94188
+        },
+        {
+          "text": "you",
+          "startMs": 94200,
+          "endMs": 94338
+        },
+        {
+          "text": "receive",
+          "startMs": 94350,
+          "endMs": 94713
+        },
+        {
+          "text": "this",
+          "startMs": 94725,
+          "endMs": 94875
+        },
+        {
+          "text": "scholarship,",
+          "startMs": 94888,
+          "endMs": 95538
+        },
+        {
+          "text": "how",
+          "startMs": 95750,
+          "endMs": 95900
+        },
+        {
+          "text": "would",
+          "startMs": 95913,
+          "endMs": 96038
+        },
+        {
+          "text": "it",
+          "startMs": 96050,
+          "endMs": 96150
+        },
+        {
+          "text": "change",
+          "startMs": 96163,
+          "endMs": 96488
+        },
+        {
+          "text": "things",
+          "startMs": 96500,
+          "endMs": 96763
+        },
+        {
+          "text": "for",
+          "startMs": 96775,
+          "endMs": 96913
+        },
+        {
+          "text": "you?",
+          "startMs": 96925,
+          "endMs": 97200
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "student",
+      "text": "It would let me cut my work hours in half. That means more time to study, and more time at the senior center, which is where I feel I learn the most about the kind of nurse I want to be.",
+      "key": true,
+      "startMs": 98725,
+      "endMs": 108800,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 98725,
+          "endMs": 98863
+        },
+        {
+          "text": "would",
+          "startMs": 98875,
+          "endMs": 99013
+        },
+        {
+          "text": "let",
+          "startMs": 99025,
+          "endMs": 99163
+        },
+        {
+          "text": "me",
+          "startMs": 99175,
+          "endMs": 99288
+        },
+        {
+          "text": "cut",
+          "startMs": 99300,
+          "endMs": 99513
+        },
+        {
+          "text": "my",
+          "startMs": 99525,
+          "endMs": 99663
+        },
+        {
+          "text": "work",
+          "startMs": 99675,
+          "endMs": 99925
+        },
+        {
+          "text": "hours",
+          "startMs": 99938,
+          "endMs": 100238
+        },
+        {
+          "text": "in",
+          "startMs": 100250,
+          "endMs": 100338
+        },
+        {
+          "text": "half.",
+          "startMs": 100350,
+          "endMs": 100863
+        },
+        {
+          "text": "That",
+          "startMs": 101725,
+          "endMs": 101975
+        },
+        {
+          "text": "means",
+          "startMs": 101988,
+          "endMs": 102225
+        },
+        {
+          "text": "more",
+          "startMs": 102238,
+          "endMs": 102438
+        },
+        {
+          "text": "time",
+          "startMs": 102450,
+          "endMs": 102713
+        },
+        {
+          "text": "to",
+          "startMs": 102725,
+          "endMs": 102813
+        },
+        {
+          "text": "study,",
+          "startMs": 102825,
+          "endMs": 103275
+        },
+        {
+          "text": "and",
+          "startMs": 103513,
+          "endMs": 103650
+        },
+        {
+          "text": "more",
+          "startMs": 103663,
+          "endMs": 103888
+        },
+        {
+          "text": "time",
+          "startMs": 103900,
+          "endMs": 104163
+        },
+        {
+          "text": "at",
+          "startMs": 104175,
+          "endMs": 104250
+        },
+        {
+          "text": "the",
+          "startMs": 104263,
+          "endMs": 104338
+        },
+        {
+          "text": "senior",
+          "startMs": 104350,
+          "endMs": 104725
+        },
+        {
+          "text": "center,",
+          "startMs": 104738,
+          "endMs": 105213
+        },
+        {
+          "text": "which",
+          "startMs": 105475,
+          "endMs": 105638
+        },
+        {
+          "text": "is",
+          "startMs": 105650,
+          "endMs": 105750
+        },
+        {
+          "text": "where",
+          "startMs": 105763,
+          "endMs": 105900
+        },
+        {
+          "text": "I",
+          "startMs": 105913,
+          "endMs": 106000
+        },
+        {
+          "text": "feel",
+          "startMs": 106013,
+          "endMs": 106300
+        },
+        {
+          "text": "I",
+          "startMs": 106313,
+          "endMs": 106388
+        },
+        {
+          "text": "learn",
+          "startMs": 106400,
+          "endMs": 106638
+        },
+        {
+          "text": "the",
+          "startMs": 106650,
+          "endMs": 106725
+        },
+        {
+          "text": "most",
+          "startMs": 106738,
+          "endMs": 107063
+        },
+        {
+          "text": "about",
+          "startMs": 107075,
+          "endMs": 107300
+        },
+        {
+          "text": "the",
+          "startMs": 107313,
+          "endMs": 107388
+        },
+        {
+          "text": "kind",
+          "startMs": 107400,
+          "endMs": 107663
+        },
+        {
+          "text": "of",
+          "startMs": 107675,
+          "endMs": 107750
+        },
+        {
+          "text": "nurse",
+          "startMs": 107763,
+          "endMs": 108038
+        },
+        {
+          "text": "I",
+          "startMs": 108050,
+          "endMs": 108113
+        },
+        {
+          "text": "want",
+          "startMs": 108125,
+          "endMs": 108338
+        },
+        {
+          "text": "to",
+          "startMs": 108350,
+          "endMs": 108425
+        },
+        {
+          "text": "be.",
+          "startMs": 108438,
+          "endMs": 108800
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "panel1",
+      "text": "Thank you, Jenny. Do you have any questions for us?",
+      "startMs": 110313,
+      "endMs": 114063,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 110313,
+          "endMs": 110588
+        },
+        {
+          "text": "you,",
+          "startMs": 110600,
+          "endMs": 110838
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 111075,
+          "endMs": 111513
+        },
+        {
+          "text": "Do",
+          "startMs": 112375,
+          "endMs": 112500
+        },
+        {
+          "text": "you",
+          "startMs": 112513,
+          "endMs": 112650
+        },
+        {
+          "text": "have",
+          "startMs": 112663,
+          "endMs": 112913
+        },
+        {
+          "text": "any",
+          "startMs": 112925,
+          "endMs": 113075
+        },
+        {
+          "text": "questions",
+          "startMs": 113088,
+          "endMs": 113575
+        },
+        {
+          "text": "for",
+          "startMs": 113588,
+          "endMs": 113738
+        },
+        {
+          "text": "us?",
+          "startMs": 113750,
+          "endMs": 114063
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "student",
+      "text": "Yes. What do past scholarship winners say was the most valuable part of the program, besides the money?",
+      "startMs": 115588,
+      "endMs": 122038,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 115588,
+          "endMs": 116188
+        },
+        {
+          "text": "What",
+          "startMs": 117050,
+          "endMs": 117275
+        },
+        {
+          "text": "do",
+          "startMs": 117288,
+          "endMs": 117400
+        },
+        {
+          "text": "past",
+          "startMs": 117413,
+          "endMs": 117763
+        },
+        {
+          "text": "scholarship",
+          "startMs": 117775,
+          "endMs": 118363
+        },
+        {
+          "text": "winners",
+          "startMs": 118375,
+          "endMs": 118688
+        },
+        {
+          "text": "say",
+          "startMs": 118700,
+          "endMs": 118925
+        },
+        {
+          "text": "was",
+          "startMs": 118938,
+          "endMs": 119100
+        },
+        {
+          "text": "the",
+          "startMs": 119113,
+          "endMs": 119200
+        },
+        {
+          "text": "most",
+          "startMs": 119213,
+          "endMs": 119513
+        },
+        {
+          "text": "valuable",
+          "startMs": 119525,
+          "endMs": 119963
+        },
+        {
+          "text": "part",
+          "startMs": 119975,
+          "endMs": 120213
+        },
+        {
+          "text": "of",
+          "startMs": 120225,
+          "endMs": 120288
+        },
+        {
+          "text": "the",
+          "startMs": 120300,
+          "endMs": 120375
+        },
+        {
+          "text": "program,",
+          "startMs": 120388,
+          "endMs": 120913
+        },
+        {
+          "text": "besides",
+          "startMs": 121050,
+          "endMs": 121475
+        },
+        {
+          "text": "the",
+          "startMs": 121488,
+          "endMs": 121575
+        },
+        {
+          "text": "money?",
+          "startMs": 121588,
+          "endMs": 122038
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "panel2",
+      "text": "Great question. Most of them say it's the mentorship. Each student is paired with a professional in their field. We'll be in touch within two weeks.",
+      "startMs": 123550,
+      "endMs": 133750,
+      "words": [
+        {
+          "text": "Great",
+          "startMs": 123550,
+          "endMs": 123863
+        },
+        {
+          "text": "question.",
+          "startMs": 123875,
+          "endMs": 124513
+        },
+        {
+          "text": "Most",
+          "startMs": 125388,
+          "endMs": 125788
+        },
+        {
+          "text": "of",
+          "startMs": 125800,
+          "endMs": 125863
+        },
+        {
+          "text": "them",
+          "startMs": 125875,
+          "endMs": 126050
+        },
+        {
+          "text": "say",
+          "startMs": 126063,
+          "endMs": 126313
+        },
+        {
+          "text": "it's",
+          "startMs": 126325,
+          "endMs": 126500
+        },
+        {
+          "text": "the",
+          "startMs": 126513,
+          "endMs": 126600
+        },
+        {
+          "text": "mentorship.",
+          "startMs": 126613,
+          "endMs": 127350
+        },
+        {
+          "text": "Each",
+          "startMs": 128213,
+          "endMs": 128513
+        },
+        {
+          "text": "student",
+          "startMs": 128525,
+          "endMs": 128975
+        },
+        {
+          "text": "is",
+          "startMs": 128988,
+          "endMs": 129100
+        },
+        {
+          "text": "paired",
+          "startMs": 129113,
+          "endMs": 129425
+        },
+        {
+          "text": "with",
+          "startMs": 129438,
+          "endMs": 129563
+        },
+        {
+          "text": "a",
+          "startMs": 129575,
+          "endMs": 129638
+        },
+        {
+          "text": "professional",
+          "startMs": 129650,
+          "endMs": 130263
+        },
+        {
+          "text": "in",
+          "startMs": 130275,
+          "endMs": 130363
+        },
+        {
+          "text": "their",
+          "startMs": 130375,
+          "endMs": 130525
+        },
+        {
+          "text": "field.",
+          "startMs": 130538,
+          "endMs": 131063
+        },
+        {
+          "text": "We'll",
+          "startMs": 131925,
+          "endMs": 132125
+        },
+        {
+          "text": "be",
+          "startMs": 132138,
+          "endMs": 132250
+        },
+        {
+          "text": "in",
+          "startMs": 132263,
+          "endMs": 132375
+        },
+        {
+          "text": "touch",
+          "startMs": 132388,
+          "endMs": 132700
+        },
+        {
+          "text": "within",
+          "startMs": 132713,
+          "endMs": 133000
+        },
+        {
+          "text": "two",
+          "startMs": 133013,
+          "endMs": 133213
+        },
+        {
+          "text": "weeks.",
+          "startMs": 133225,
+          "endMs": 133750
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Tell a short personal story that explains your goal",
+    "Describe a challenge and how you solved it",
+    "Connect your answers to what the panel values"
+  ],
+  "preListening": [
+    "What would you say if someone asked about your goals?",
+    "How do you talk about a time you struggled?"
+  ],
+  "opinions": [
+    "Personal stories are the most memorable part of an interview.",
+    "Talking about a weakness can make you look stronger.",
+    "Scholarships should value community work as much as grades."
+  ],
+  "vocabulary": [
+    {
+      "term": "application",
+      "meaning": "A formal written request, like for a job or school.",
+      "example": "We've read your application."
+    },
+    {
+      "term": "powerful",
+      "meaning": "Having a strong effect.",
+      "example": "That's a powerful reason."
+    },
+    {
+      "term": "geriatric",
+      "meaning": "Related to the medical care of older people.",
+      "example": "geriatric care"
+    },
+    {
+      "term": "balance",
+      "meaning": "Give the right amount of time to different things.",
+      "example": "balancing that with school"
+    },
+    {
+      "term": "tutoring",
+      "meaning": "Extra lessons with a teacher or helper.",
+      "example": "I started going to tutoring"
+    },
+    {
+      "term": "community involvement",
+      "meaning": "Taking part in activities that help your area.",
+      "example": "community involvement"
+    },
+    {
+      "term": "senior center",
+      "meaning": "A place with activities for older people.",
+      "example": "I volunteer at a senior center."
+    },
+    {
+      "term": "mentorship",
+      "meaning": "Guidance from someone with more experience.",
+      "example": "it's the mentorship"
+    },
+    {
+      "term": "paired with",
+      "meaning": "Matched with.",
+      "example": "paired with a professional in their field"
+    },
+    {
+      "term": "every other (day/week)",
+      "meaning": "Every second one; skipping one each time.",
+      "example": "every other Saturday",
+      "kind": "idiom"
+    },
+    {
+      "term": "bring (a grade) up",
+      "meaning": "Improve a grade.",
+      "example": "I brought it up to a B plus.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why does Jenny want to study nursing?",
+      "choices": [
+        "Her parents are nurses",
+        "Her grandmother's nurses inspired her",
+        "It pays well",
+        "A teacher suggested it"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What kind of nurse does she want to be?",
+      "choices": [
+        "Pediatric",
+        "Geriatric, with older patients",
+        "Emergency",
+        "School nurse"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "How did she fix her chemistry grade?",
+      "choices": [
+        "Quit her job",
+        "Moved shifts to weekends and went to tutoring",
+        "Dropped the class",
+        "Asked for extra credit"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "What do past winners value most?",
+      "choices": [
+        "The money",
+        "The mentorship",
+        "The trip",
+        "The certificate"
+      ],
+      "answer": 1,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "An interviewer asks how you dealt with a challenge. What's a strong way to finish your answer?",
+      "choices": [
+        "I learned that asking for help early is a strength, not a weakness.",
+        "It wasn't my fault.",
+        "I don't really have challenges."
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Story, then point",
+      "body": "Jenny answers \"why\" with a short, specific story, then a clear point. Specific details (fifteen, two months, every day) make stories memorable.",
+      "lineId": "l2"
+    },
+    {
+      "title": "Problem, action, result, lesson",
+      "body": "Her challenge answer has four parts: the problem (C grade), the action (weekends, tutoring), the result (B plus) and the lesson. It's a common US interview structure.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Tell a two-sentence story about why you chose your job or studies.",
+    "Answer \"Tell us about a challenge\" with problem, action, result and lesson."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your scholarship interview.",
+    "keyPoints": [
+      "inspired by her grandmother's nurses",
+      "wants geriatric care; speaks Spanish and Vietnamese",
+      "fixed a C in chemistry with tutoring",
+      "volunteers at a senior center"
+    ]
+  },
+  "investigation": [
+    "Find one scholarship you could apply for and list what it values.",
+    "Write your own answer to \"Why do you want to study this?\""
+  ],
+  "related": [
+    "thesis-feedback",
+    "presentation-qa"
+  ],
+  "durationMs": 134563
+}

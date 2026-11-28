@@ -1,0 +1,1149 @@
+{
+  "id": "urgent-care",
+  "title": "At Urgent Care",
+  "level": "intermediate",
+  "topicId": "healthcare",
+  "summary": "Describing symptoms, how long they've lasted, and pain on a scale.",
+  "sceneKey": "clinic_desk",
+  "scene": {
+    "description": "An exam room at an urgent care clinic on a Sunday."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "patient",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Patient"
+    },
+    {
+      "id": "doctor",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Doctor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "doctor",
+      "text": "Hi, I'm Dr. Patel. What brings you in today?",
+      "startMs": 50,
+      "endMs": 3938,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 438
+        },
+        {
+          "text": "I'm",
+          "startMs": 700,
+          "endMs": 888
+        },
+        {
+          "text": "Dr.",
+          "startMs": 900,
+          "endMs": 1225
+        },
+        {
+          "text": "Patel.",
+          "startMs": 1238,
+          "endMs": 1825
+        },
+        {
+          "text": "What",
+          "startMs": 2688,
+          "endMs": 2913
+        },
+        {
+          "text": "brings",
+          "startMs": 2925,
+          "endMs": 3213
+        },
+        {
+          "text": "you",
+          "startMs": 3225,
+          "endMs": 3338
+        },
+        {
+          "text": "in",
+          "startMs": 3350,
+          "endMs": 3463
+        },
+        {
+          "text": "today?",
+          "startMs": 3475,
+          "endMs": 3938
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "patient",
+      "text": "I twisted my ankle playing basketball yesterday, and it's really swollen this morning.",
+      "key": true,
+      "startMs": 5450,
+      "endMs": 10025,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 5450,
+          "endMs": 5588
+        },
+        {
+          "text": "twisted",
+          "startMs": 5600,
+          "endMs": 6013
+        },
+        {
+          "text": "my",
+          "startMs": 6025,
+          "endMs": 6163
+        },
+        {
+          "text": "ankle",
+          "startMs": 6175,
+          "endMs": 6525
+        },
+        {
+          "text": "playing",
+          "startMs": 6538,
+          "endMs": 6875
+        },
+        {
+          "text": "basketball",
+          "startMs": 6888,
+          "endMs": 7500
+        },
+        {
+          "text": "yesterday,",
+          "startMs": 7513,
+          "endMs": 8100
+        },
+        {
+          "text": "and",
+          "startMs": 8300,
+          "endMs": 8438
+        },
+        {
+          "text": "it's",
+          "startMs": 8450,
+          "endMs": 8613
+        },
+        {
+          "text": "really",
+          "startMs": 8625,
+          "endMs": 8900
+        },
+        {
+          "text": "swollen",
+          "startMs": 8913,
+          "endMs": 9325
+        },
+        {
+          "text": "this",
+          "startMs": 9338,
+          "endMs": 9525
+        },
+        {
+          "text": "morning.",
+          "startMs": 9538,
+          "endMs": 10025
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "doctor",
+      "text": "I'm sorry to hear that. On a scale of one to ten, how bad is the pain?",
+      "key": true,
+      "startMs": 11538,
+      "endMs": 16238,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 11538,
+          "endMs": 11738
+        },
+        {
+          "text": "sorry",
+          "startMs": 11750,
+          "endMs": 12075
+        },
+        {
+          "text": "to",
+          "startMs": 12088,
+          "endMs": 12163
+        },
+        {
+          "text": "hear",
+          "startMs": 12175,
+          "endMs": 12400
+        },
+        {
+          "text": "that.",
+          "startMs": 12413,
+          "endMs": 12700
+        },
+        {
+          "text": "On",
+          "startMs": 13563,
+          "endMs": 13713
+        },
+        {
+          "text": "a",
+          "startMs": 13725,
+          "endMs": 13763
+        },
+        {
+          "text": "scale",
+          "startMs": 13775,
+          "endMs": 14100
+        },
+        {
+          "text": "of",
+          "startMs": 14113,
+          "endMs": 14200
+        },
+        {
+          "text": "one",
+          "startMs": 14213,
+          "endMs": 14400
+        },
+        {
+          "text": "to",
+          "startMs": 14413,
+          "endMs": 14475
+        },
+        {
+          "text": "ten,",
+          "startMs": 14488,
+          "endMs": 14900
+        },
+        {
+          "text": "how",
+          "startMs": 15100,
+          "endMs": 15263
+        },
+        {
+          "text": "bad",
+          "startMs": 15275,
+          "endMs": 15550
+        },
+        {
+          "text": "is",
+          "startMs": 15563,
+          "endMs": 15663
+        },
+        {
+          "text": "the",
+          "startMs": 15675,
+          "endMs": 15775
+        },
+        {
+          "text": "pain?",
+          "startMs": 15788,
+          "endMs": 16238
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "patient",
+      "text": "When I'm resting, maybe a four. When I try to walk on it, more like a seven.",
+      "key": true,
+      "startMs": 17763,
+      "endMs": 22938,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 17763,
+          "endMs": 17938
+        },
+        {
+          "text": "I'm",
+          "startMs": 17950,
+          "endMs": 18100
+        },
+        {
+          "text": "resting,",
+          "startMs": 18113,
+          "endMs": 18588
+        },
+        {
+          "text": "maybe",
+          "startMs": 18750,
+          "endMs": 19025
+        },
+        {
+          "text": "a",
+          "startMs": 19038,
+          "endMs": 19088
+        },
+        {
+          "text": "four.",
+          "startMs": 19100,
+          "endMs": 19650
+        },
+        {
+          "text": "When",
+          "startMs": 20513,
+          "endMs": 20688
+        },
+        {
+          "text": "I",
+          "startMs": 20700,
+          "endMs": 20775
+        },
+        {
+          "text": "try",
+          "startMs": 20788,
+          "endMs": 21025
+        },
+        {
+          "text": "to",
+          "startMs": 21038,
+          "endMs": 21138
+        },
+        {
+          "text": "walk",
+          "startMs": 21150,
+          "endMs": 21425
+        },
+        {
+          "text": "on",
+          "startMs": 21438,
+          "endMs": 21588
+        },
+        {
+          "text": "it,",
+          "startMs": 21600,
+          "endMs": 21788
+        },
+        {
+          "text": "more",
+          "startMs": 21950,
+          "endMs": 22163
+        },
+        {
+          "text": "like",
+          "startMs": 22175,
+          "endMs": 22363
+        },
+        {
+          "text": "a",
+          "startMs": 22375,
+          "endMs": 22425
+        },
+        {
+          "text": "seven.",
+          "startMs": 22438,
+          "endMs": 22938
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "doctor",
+      "text": "Okay. Did you hear a pop or a crack when it happened?",
+      "startMs": 24450,
+      "endMs": 27925,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 24450,
+          "endMs": 24988
+        },
+        {
+          "text": "Did",
+          "startMs": 25838,
+          "endMs": 26038
+        },
+        {
+          "text": "you",
+          "startMs": 26050,
+          "endMs": 26150
+        },
+        {
+          "text": "hear",
+          "startMs": 26163,
+          "endMs": 26375
+        },
+        {
+          "text": "a",
+          "startMs": 26388,
+          "endMs": 26450
+        },
+        {
+          "text": "pop",
+          "startMs": 26463,
+          "endMs": 26750
+        },
+        {
+          "text": "or",
+          "startMs": 26763,
+          "endMs": 26850
+        },
+        {
+          "text": "a",
+          "startMs": 26863,
+          "endMs": 26913
+        },
+        {
+          "text": "crack",
+          "startMs": 26925,
+          "endMs": 27225
+        },
+        {
+          "text": "when",
+          "startMs": 27238,
+          "endMs": 27363
+        },
+        {
+          "text": "it",
+          "startMs": 27375,
+          "endMs": 27450
+        },
+        {
+          "text": "happened?",
+          "startMs": 27463,
+          "endMs": 27925
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "patient",
+      "text": "No, nothing like that. It just rolled when I landed on someone's foot.",
+      "startMs": 29438,
+      "endMs": 34250,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 29438,
+          "endMs": 29825
+        },
+        {
+          "text": "nothing",
+          "startMs": 29988,
+          "endMs": 30313
+        },
+        {
+          "text": "like",
+          "startMs": 30325,
+          "endMs": 30538
+        },
+        {
+          "text": "that.",
+          "startMs": 30550,
+          "endMs": 31013
+        },
+        {
+          "text": "It",
+          "startMs": 31875,
+          "endMs": 32038
+        },
+        {
+          "text": "just",
+          "startMs": 32050,
+          "endMs": 32313
+        },
+        {
+          "text": "rolled",
+          "startMs": 32325,
+          "endMs": 32625
+        },
+        {
+          "text": "when",
+          "startMs": 32638,
+          "endMs": 32763
+        },
+        {
+          "text": "I",
+          "startMs": 32775,
+          "endMs": 32850
+        },
+        {
+          "text": "landed",
+          "startMs": 32863,
+          "endMs": 33238
+        },
+        {
+          "text": "on",
+          "startMs": 33250,
+          "endMs": 33388
+        },
+        {
+          "text": "someone's",
+          "startMs": 33400,
+          "endMs": 33825
+        },
+        {
+          "text": "foot.",
+          "startMs": 33838,
+          "endMs": 34250
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "doctor",
+      "text": "Let me take a look. Does it hurt when I press here?",
+      "startMs": 35763,
+      "endMs": 38975,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 35763,
+          "endMs": 35938
+        },
+        {
+          "text": "me",
+          "startMs": 35950,
+          "endMs": 36063
+        },
+        {
+          "text": "take",
+          "startMs": 36075,
+          "endMs": 36263
+        },
+        {
+          "text": "a",
+          "startMs": 36275,
+          "endMs": 36350
+        },
+        {
+          "text": "look.",
+          "startMs": 36363,
+          "endMs": 36725
+        },
+        {
+          "text": "Does",
+          "startMs": 37588,
+          "endMs": 37800
+        },
+        {
+          "text": "it",
+          "startMs": 37813,
+          "endMs": 37888
+        },
+        {
+          "text": "hurt",
+          "startMs": 37900,
+          "endMs": 38100
+        },
+        {
+          "text": "when",
+          "startMs": 38113,
+          "endMs": 38250
+        },
+        {
+          "text": "I",
+          "startMs": 38263,
+          "endMs": 38325
+        },
+        {
+          "text": "press",
+          "startMs": 38338,
+          "endMs": 38625
+        },
+        {
+          "text": "here?",
+          "startMs": 38638,
+          "endMs": 38975
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "patient",
+      "text": "Ow, yes, right there.",
+      "direction": "frustrated",
+      "startMs": 40488,
+      "endMs": 42475,
+      "words": [
+        {
+          "text": "Ow,",
+          "startMs": 40488,
+          "endMs": 40838
+        },
+        {
+          "text": "yes,",
+          "startMs": 41138,
+          "endMs": 41625
+        },
+        {
+          "text": "right",
+          "startMs": 41888,
+          "endMs": 42125
+        },
+        {
+          "text": "there.",
+          "startMs": 42138,
+          "endMs": 42475
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "doctor",
+      "text": "It looks like a sprain, but I'd like to do an X-ray just to rule out a fracture.",
+      "startMs": 43988,
+      "endMs": 47925,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 43988,
+          "endMs": 44163
+        },
+        {
+          "text": "looks",
+          "startMs": 44175,
+          "endMs": 44350
+        },
+        {
+          "text": "like",
+          "startMs": 44363,
+          "endMs": 44525
+        },
+        {
+          "text": "a",
+          "startMs": 44538,
+          "endMs": 44600
+        },
+        {
+          "text": "sprain,",
+          "startMs": 44613,
+          "endMs": 45100
+        },
+        {
+          "text": "but",
+          "startMs": 45313,
+          "endMs": 45438
+        },
+        {
+          "text": "I'd",
+          "startMs": 45450,
+          "endMs": 45588
+        },
+        {
+          "text": "like",
+          "startMs": 45600,
+          "endMs": 45750
+        },
+        {
+          "text": "to",
+          "startMs": 45763,
+          "endMs": 45850
+        },
+        {
+          "text": "do",
+          "startMs": 45863,
+          "endMs": 46025
+        },
+        {
+          "text": "an",
+          "startMs": 46038,
+          "endMs": 46175
+        },
+        {
+          "text": "X-ray",
+          "startMs": 46188,
+          "endMs": 46588
+        },
+        {
+          "text": "just",
+          "startMs": 46600,
+          "endMs": 46813
+        },
+        {
+          "text": "to",
+          "startMs": 46825,
+          "endMs": 46888
+        },
+        {
+          "text": "rule",
+          "startMs": 46900,
+          "endMs": 47150
+        },
+        {
+          "text": "out",
+          "startMs": 47163,
+          "endMs": 47300
+        },
+        {
+          "text": "a",
+          "startMs": 47313,
+          "endMs": 47350
+        },
+        {
+          "text": "fracture.",
+          "startMs": 47363,
+          "endMs": 47925
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "patient",
+      "text": "Okay. How long does that take?",
+      "key": true,
+      "startMs": 49438,
+      "endMs": 52125,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 49438,
+          "endMs": 49988
+        },
+        {
+          "text": "How",
+          "startMs": 50850,
+          "endMs": 51038
+        },
+        {
+          "text": "long",
+          "startMs": 51050,
+          "endMs": 51288
+        },
+        {
+          "text": "does",
+          "startMs": 51300,
+          "endMs": 51438
+        },
+        {
+          "text": "that",
+          "startMs": 51450,
+          "endMs": 51650
+        },
+        {
+          "text": "take?",
+          "startMs": 51663,
+          "endMs": 52125
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "doctor",
+      "text": "About twenty minutes. If it's a sprain, you'll need ice, rest and to keep it raised for a few days.",
+      "startMs": 53638,
+      "endMs": 60100,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 53638,
+          "endMs": 53963
+        },
+        {
+          "text": "twenty",
+          "startMs": 53975,
+          "endMs": 54250
+        },
+        {
+          "text": "minutes.",
+          "startMs": 54263,
+          "endMs": 54788
+        },
+        {
+          "text": "If",
+          "startMs": 55650,
+          "endMs": 55825
+        },
+        {
+          "text": "it's",
+          "startMs": 55838,
+          "endMs": 55975
+        },
+        {
+          "text": "a",
+          "startMs": 55988,
+          "endMs": 56050
+        },
+        {
+          "text": "sprain,",
+          "startMs": 56063,
+          "endMs": 56550
+        },
+        {
+          "text": "you'll",
+          "startMs": 56738,
+          "endMs": 56950
+        },
+        {
+          "text": "need",
+          "startMs": 56963,
+          "endMs": 57200
+        },
+        {
+          "text": "ice,",
+          "startMs": 57213,
+          "endMs": 57538
+        },
+        {
+          "text": "rest",
+          "startMs": 57725,
+          "endMs": 58063
+        },
+        {
+          "text": "and",
+          "startMs": 58163,
+          "endMs": 58275
+        },
+        {
+          "text": "to",
+          "startMs": 58288,
+          "endMs": 58388
+        },
+        {
+          "text": "keep",
+          "startMs": 58400,
+          "endMs": 58600
+        },
+        {
+          "text": "it",
+          "startMs": 58613,
+          "endMs": 58738
+        },
+        {
+          "text": "raised",
+          "startMs": 58750,
+          "endMs": 59088
+        },
+        {
+          "text": "for",
+          "startMs": 59100,
+          "endMs": 59300
+        },
+        {
+          "text": "a",
+          "startMs": 59313,
+          "endMs": 59350
+        },
+        {
+          "text": "few",
+          "startMs": 59363,
+          "endMs": 59563
+        },
+        {
+          "text": "days.",
+          "startMs": 59575,
+          "endMs": 60100
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "patient",
+      "text": "Can I still go to work tomorrow? I'm on my feet all day.",
+      "key": true,
+      "startMs": 61613,
+      "endMs": 65313,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 61613,
+          "endMs": 61775
+        },
+        {
+          "text": "I",
+          "startMs": 61788,
+          "endMs": 61863
+        },
+        {
+          "text": "still",
+          "startMs": 61875,
+          "endMs": 62113
+        },
+        {
+          "text": "go",
+          "startMs": 62125,
+          "endMs": 62250
+        },
+        {
+          "text": "to",
+          "startMs": 62263,
+          "endMs": 62363
+        },
+        {
+          "text": "work",
+          "startMs": 62375,
+          "endMs": 62600
+        },
+        {
+          "text": "tomorrow?",
+          "startMs": 62613,
+          "endMs": 63125
+        },
+        {
+          "text": "I'm",
+          "startMs": 63988,
+          "endMs": 64163
+        },
+        {
+          "text": "on",
+          "startMs": 64175,
+          "endMs": 64288
+        },
+        {
+          "text": "my",
+          "startMs": 64300,
+          "endMs": 64425
+        },
+        {
+          "text": "feet",
+          "startMs": 64438,
+          "endMs": 64688
+        },
+        {
+          "text": "all",
+          "startMs": 64700,
+          "endMs": 64888
+        },
+        {
+          "text": "day.",
+          "startMs": 64900,
+          "endMs": 65313
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "doctor",
+      "text": "Let's see the X-ray first. I might write you a note for a couple of days off.",
+      "startMs": 66825,
+      "endMs": 71350,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 66825,
+          "endMs": 67088
+        },
+        {
+          "text": "see",
+          "startMs": 67100,
+          "endMs": 67238
+        },
+        {
+          "text": "the",
+          "startMs": 67250,
+          "endMs": 67350
+        },
+        {
+          "text": "X-ray",
+          "startMs": 67363,
+          "endMs": 67713
+        },
+        {
+          "text": "first.",
+          "startMs": 67725,
+          "endMs": 68238
+        },
+        {
+          "text": "I",
+          "startMs": 69100,
+          "endMs": 69213
+        },
+        {
+          "text": "might",
+          "startMs": 69225,
+          "endMs": 69425
+        },
+        {
+          "text": "write",
+          "startMs": 69438,
+          "endMs": 69638
+        },
+        {
+          "text": "you",
+          "startMs": 69650,
+          "endMs": 69775
+        },
+        {
+          "text": "a",
+          "startMs": 69788,
+          "endMs": 69838
+        },
+        {
+          "text": "note",
+          "startMs": 69850,
+          "endMs": 70075
+        },
+        {
+          "text": "for",
+          "startMs": 70088,
+          "endMs": 70263
+        },
+        {
+          "text": "a",
+          "startMs": 70275,
+          "endMs": 70313
+        },
+        {
+          "text": "couple",
+          "startMs": 70325,
+          "endMs": 70600
+        },
+        {
+          "text": "of",
+          "startMs": 70613,
+          "endMs": 70700
+        },
+        {
+          "text": "days",
+          "startMs": 70713,
+          "endMs": 70988
+        },
+        {
+          "text": "off.",
+          "startMs": 71000,
+          "endMs": 71350
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe an injury and when it happened",
+    "Rate pain on a scale",
+    "Ask about recovery and work"
+  ],
+  "preListening": [
+    "Have you ever hurt yourself playing sports? What happened?",
+    "How do you describe pain in English?"
+  ],
+  "opinions": [
+    "Urgent care is better than the emergency room for small injuries.",
+    "People go back to work too soon after an injury.",
+    "Rating pain from one to ten is hard."
+  ],
+  "vocabulary": [
+    {
+      "term": "twist",
+      "meaning": "Turn a body part the wrong way.",
+      "example": "I twisted my ankle."
+    },
+    {
+      "term": "swollen",
+      "meaning": "Bigger than normal because of injury.",
+      "example": "it's really swollen"
+    },
+    {
+      "term": "on a scale of one to ten",
+      "meaning": "A way to rate something.",
+      "example": "On a scale of one to ten, how bad is the pain?"
+    },
+    {
+      "term": "sprain",
+      "meaning": "An injury to the tissue around a joint.",
+      "example": "It looks like a sprain."
+    },
+    {
+      "term": "fracture",
+      "meaning": "A broken bone.",
+      "example": "to rule out a fracture"
+    },
+    {
+      "term": "X-ray",
+      "meaning": "A picture of the inside of your body.",
+      "example": "I'd like to do an X-ray."
+    },
+    {
+      "term": "keep it raised",
+      "meaning": "Hold it higher than your heart.",
+      "example": "keep it raised for a few days"
+    },
+    {
+      "term": "rule out",
+      "meaning": "Show that something is not the cause.",
+      "example": "just to rule out a fracture",
+      "kind": "idiom"
+    },
+    {
+      "term": "on my feet all day",
+      "meaning": "Standing or walking all day.",
+      "example": "I'm on my feet all day.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How did Jenny hurt her ankle?",
+      "choices": [
+        "Running",
+        "Playing basketball",
+        "Falling down stairs",
+        "Hiking"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How bad is the pain when she walks?",
+      "choices": [
+        "Two",
+        "Four",
+        "Seven",
+        "Ten"
+      ],
+      "answer": 2,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "Why does the doctor want an X-ray?",
+      "choices": [
+        "To rule out a fracture",
+        "For insurance",
+        "It's required",
+        "She asked for one"
+      ],
+      "answer": 0,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "A doctor asks how bad the pain is. What's a clear answer?",
+      "choices": [
+        "When I'm resting, a four. When I walk, a seven.",
+        "It hurts.",
+        "Ow."
+      ],
+      "answer": 0,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Urgent care vs. ER",
+      "body": "In the US, urgent care clinics treat non-life-threatening problems like sprains and fevers without an appointment. They're usually faster and cheaper than the emergency room.",
+      "lineId": "l1"
+    }
+  ],
+  "postListening": [
+    "Describe a past injury or illness: what happened, when, and how it felt.",
+    "Practice rating something on a scale of one to ten in English."
+  ],
+  "retell": {
+    "prompt": "Tell your manager why you might miss work.",
+    "keyPoints": [
+      "twisted my ankle playing basketball",
+      "pain is a seven when walking",
+      "an X-ray to rule out a fracture",
+      "ice, rest and keep it raised"
+    ]
+  },
+  "investigation": [
+    "Find the nearest urgent care clinic and its hours.",
+    "Learn five body-part words in English you might need at a doctor."
+  ],
+  "related": [
+    "pharmacy-pickup",
+    "shipping-a-package"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 72163
+}

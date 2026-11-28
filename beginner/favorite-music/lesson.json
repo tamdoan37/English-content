@@ -1,0 +1,821 @@
+{
+  "id": "favorite-music",
+  "title": "Talking About Music",
+  "level": "beginner",
+  "topicId": "leisure",
+  "summary": "Two coworkers talk about the music they like and plan a concert.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "Two coworkers walking out of the office at the end of the day."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Coworker"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Coworker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "guy",
+      "text": "What are you listening to? You're always wearing headphones.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 3863,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 50,
+          "endMs": 288
+        },
+        {
+          "text": "are",
+          "startMs": 313,
+          "endMs": 438
+        },
+        {
+          "text": "you",
+          "startMs": 463,
+          "endMs": 588
+        },
+        {
+          "text": "listening",
+          "startMs": 613,
+          "endMs": 1075
+        },
+        {
+          "text": "to?",
+          "startMs": 1088,
+          "endMs": 1375
+        },
+        {
+          "text": "You're",
+          "startMs": 2263,
+          "endMs": 2538
+        },
+        {
+          "text": "always",
+          "startMs": 2563,
+          "endMs": 2888
+        },
+        {
+          "text": "wearing",
+          "startMs": 2913,
+          "endMs": 3213
+        },
+        {
+          "text": "headphones.",
+          "startMs": 3238,
+          "endMs": 3863
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "aria",
+      "text": "Ha, true! Right now it's an old country album. I love it.",
+      "startMs": 5400,
+      "endMs": 10850,
+      "words": [
+        {
+          "text": "Ha,",
+          "startMs": 5400,
+          "endMs": 5788
+        },
+        {
+          "text": "true!",
+          "startMs": 5888,
+          "endMs": 6413
+        },
+        {
+          "text": "Right",
+          "startMs": 7275,
+          "endMs": 7588
+        },
+        {
+          "text": "now",
+          "startMs": 7600,
+          "endMs": 7888
+        },
+        {
+          "text": "it's",
+          "startMs": 7900,
+          "endMs": 8013
+        },
+        {
+          "text": "an",
+          "startMs": 8025,
+          "endMs": 8163
+        },
+        {
+          "text": "old",
+          "startMs": 8175,
+          "endMs": 8413
+        },
+        {
+          "text": "country",
+          "startMs": 8425,
+          "endMs": 8800
+        },
+        {
+          "text": "album.",
+          "startMs": 8813,
+          "endMs": 9238
+        },
+        {
+          "text": "I",
+          "startMs": 10100,
+          "endMs": 10238
+        },
+        {
+          "text": "love",
+          "startMs": 10250,
+          "endMs": 10525
+        },
+        {
+          "text": "it.",
+          "startMs": 10538,
+          "endMs": 10850
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "guy",
+      "text": "Country? I didn't expect that. What kind of music do you usually like?",
+      "key": true,
+      "startMs": 12363,
+      "endMs": 18050,
+      "words": [
+        {
+          "text": "Country?",
+          "startMs": 12363,
+          "endMs": 12938
+        },
+        {
+          "text": "I",
+          "startMs": 13800,
+          "endMs": 13975
+        },
+        {
+          "text": "didn't",
+          "startMs": 13988,
+          "endMs": 14288
+        },
+        {
+          "text": "expect",
+          "startMs": 14300,
+          "endMs": 14738
+        },
+        {
+          "text": "that.",
+          "startMs": 14763,
+          "endMs": 15100
+        },
+        {
+          "text": "What",
+          "startMs": 15975,
+          "endMs": 16163
+        },
+        {
+          "text": "kind",
+          "startMs": 16188,
+          "endMs": 16375
+        },
+        {
+          "text": "of",
+          "startMs": 16400,
+          "endMs": 16488
+        },
+        {
+          "text": "music",
+          "startMs": 16513,
+          "endMs": 16913
+        },
+        {
+          "text": "do",
+          "startMs": 16938,
+          "endMs": 17025
+        },
+        {
+          "text": "you",
+          "startMs": 17038,
+          "endMs": 17150
+        },
+        {
+          "text": "usually",
+          "startMs": 17163,
+          "endMs": 17613
+        },
+        {
+          "text": "like?",
+          "startMs": 17638,
+          "endMs": 18050
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "aria",
+      "text": "A little bit of everything. Country, pop, some jazz. What about you?",
+      "startMs": 19563,
+      "endMs": 25450,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 19563,
+          "endMs": 19700
+        },
+        {
+          "text": "little",
+          "startMs": 19713,
+          "endMs": 19963
+        },
+        {
+          "text": "bit",
+          "startMs": 19975,
+          "endMs": 20125
+        },
+        {
+          "text": "of",
+          "startMs": 20138,
+          "endMs": 20225
+        },
+        {
+          "text": "everything.",
+          "startMs": 20238,
+          "endMs": 20838
+        },
+        {
+          "text": "Country,",
+          "startMs": 21713,
+          "endMs": 22238
+        },
+        {
+          "text": "pop,",
+          "startMs": 22400,
+          "endMs": 22738
+        },
+        {
+          "text": "some",
+          "startMs": 22913,
+          "endMs": 23150
+        },
+        {
+          "text": "jazz.",
+          "startMs": 23163,
+          "endMs": 23700
+        },
+        {
+          "text": "What",
+          "startMs": 24563,
+          "endMs": 24800
+        },
+        {
+          "text": "about",
+          "startMs": 24813,
+          "endMs": 25075
+        },
+        {
+          "text": "you?",
+          "startMs": 25088,
+          "endMs": 25450
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guy",
+      "text": "I'm more into rock. I play the guitar a little, too.",
+      "key": true,
+      "startMs": 26963,
+      "endMs": 31038,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 26963,
+          "endMs": 27225
+        },
+        {
+          "text": "more",
+          "startMs": 27250,
+          "endMs": 27475
+        },
+        {
+          "text": "into",
+          "startMs": 27500,
+          "endMs": 27725
+        },
+        {
+          "text": "rock.",
+          "startMs": 27750,
+          "endMs": 28175
+        },
+        {
+          "text": "I",
+          "startMs": 29050,
+          "endMs": 29238
+        },
+        {
+          "text": "play",
+          "startMs": 29250,
+          "endMs": 29475
+        },
+        {
+          "text": "the",
+          "startMs": 29500,
+          "endMs": 29613
+        },
+        {
+          "text": "guitar",
+          "startMs": 29638,
+          "endMs": 30063
+        },
+        {
+          "text": "a",
+          "startMs": 30088,
+          "endMs": 30150
+        },
+        {
+          "text": "little,",
+          "startMs": 30175,
+          "endMs": 30463
+        },
+        {
+          "text": "too.",
+          "startMs": 30650,
+          "endMs": 31038
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "aria",
+      "text": "No way! How long have you played?",
+      "startMs": 32575,
+      "endMs": 35363,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 32575,
+          "endMs": 32875
+        },
+        {
+          "text": "way!",
+          "startMs": 32888,
+          "endMs": 33325
+        },
+        {
+          "text": "How",
+          "startMs": 34200,
+          "endMs": 34388
+        },
+        {
+          "text": "long",
+          "startMs": 34400,
+          "endMs": 34638
+        },
+        {
+          "text": "have",
+          "startMs": 34650,
+          "endMs": 34725
+        },
+        {
+          "text": "you",
+          "startMs": 34738,
+          "endMs": 34850
+        },
+        {
+          "text": "played?",
+          "startMs": 34863,
+          "endMs": 35363
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guy",
+      "text": "About five years. I'm not great, but it's fun.",
+      "direction": "laughing",
+      "startMs": 36875,
+      "endMs": 40775,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 36875,
+          "endMs": 37225
+        },
+        {
+          "text": "five",
+          "startMs": 37238,
+          "endMs": 37563
+        },
+        {
+          "text": "years.",
+          "startMs": 37575,
+          "endMs": 38138
+        },
+        {
+          "text": "I'm",
+          "startMs": 39000,
+          "endMs": 39213
+        },
+        {
+          "text": "not",
+          "startMs": 39225,
+          "endMs": 39425
+        },
+        {
+          "text": "great,",
+          "startMs": 39438,
+          "endMs": 39763
+        },
+        {
+          "text": "but",
+          "startMs": 40025,
+          "endMs": 40150
+        },
+        {
+          "text": "it's",
+          "startMs": 40163,
+          "endMs": 40313
+        },
+        {
+          "text": "fun.",
+          "startMs": 40325,
+          "endMs": 40775
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "aria",
+      "text": "That's so cool. Hey, there's a free concert in the park on Saturday. Want to go?",
+      "key": true,
+      "startMs": 42300,
+      "endMs": 48888,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 42300,
+          "endMs": 42650
+        },
+        {
+          "text": "so",
+          "startMs": 42663,
+          "endMs": 42888
+        },
+        {
+          "text": "cool.",
+          "startMs": 42900,
+          "endMs": 43363
+        },
+        {
+          "text": "Hey,",
+          "startMs": 44238,
+          "endMs": 44625
+        },
+        {
+          "text": "there's",
+          "startMs": 44975,
+          "endMs": 45175
+        },
+        {
+          "text": "a",
+          "startMs": 45188,
+          "endMs": 45250
+        },
+        {
+          "text": "free",
+          "startMs": 45263,
+          "endMs": 45488
+        },
+        {
+          "text": "concert",
+          "startMs": 45500,
+          "endMs": 45925
+        },
+        {
+          "text": "in",
+          "startMs": 45938,
+          "endMs": 45988
+        },
+        {
+          "text": "the",
+          "startMs": 46000,
+          "endMs": 46075
+        },
+        {
+          "text": "park",
+          "startMs": 46088,
+          "endMs": 46413
+        },
+        {
+          "text": "on",
+          "startMs": 46425,
+          "endMs": 46588
+        },
+        {
+          "text": "Saturday.",
+          "startMs": 46600,
+          "endMs": 47250
+        },
+        {
+          "text": "Want",
+          "startMs": 48125,
+          "endMs": 48413
+        },
+        {
+          "text": "to",
+          "startMs": 48425,
+          "endMs": 48513
+        },
+        {
+          "text": "go?",
+          "startMs": 48525,
+          "endMs": 48888
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guy",
+      "text": "What kind of music?",
+      "startMs": 50400,
+      "endMs": 51538,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 50400,
+          "endMs": 50613
+        },
+        {
+          "text": "kind",
+          "startMs": 50638,
+          "endMs": 50875
+        },
+        {
+          "text": "of",
+          "startMs": 50900,
+          "endMs": 51000
+        },
+        {
+          "text": "music?",
+          "startMs": 51013,
+          "endMs": 51538
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "aria",
+      "text": "A local rock band, I think. You'll love it.",
+      "startMs": 53063,
+      "endMs": 56688,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 53063,
+          "endMs": 53200
+        },
+        {
+          "text": "local",
+          "startMs": 53213,
+          "endMs": 53588
+        },
+        {
+          "text": "rock",
+          "startMs": 53600,
+          "endMs": 53850
+        },
+        {
+          "text": "band,",
+          "startMs": 53863,
+          "endMs": 54225
+        },
+        {
+          "text": "I",
+          "startMs": 54400,
+          "endMs": 54513
+        },
+        {
+          "text": "think.",
+          "startMs": 54525,
+          "endMs": 54988
+        },
+        {
+          "text": "You'll",
+          "startMs": 55850,
+          "endMs": 56125
+        },
+        {
+          "text": "love",
+          "startMs": 56138,
+          "endMs": 56363
+        },
+        {
+          "text": "it.",
+          "startMs": 56375,
+          "endMs": 56688
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "guy",
+      "text": "I'm in! Let's meet at the entrance around six.",
+      "key": true,
+      "startMs": 58213,
+      "endMs": 61738,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 58213,
+          "endMs": 58513
+        },
+        {
+          "text": "in!",
+          "startMs": 58525,
+          "endMs": 58900
+        },
+        {
+          "text": "Let's",
+          "startMs": 59763,
+          "endMs": 60050
+        },
+        {
+          "text": "meet",
+          "startMs": 60063,
+          "endMs": 60238
+        },
+        {
+          "text": "at",
+          "startMs": 60263,
+          "endMs": 60350
+        },
+        {
+          "text": "the",
+          "startMs": 60375,
+          "endMs": 60475
+        },
+        {
+          "text": "entrance",
+          "startMs": 60500,
+          "endMs": 60913
+        },
+        {
+          "text": "around",
+          "startMs": 60938,
+          "endMs": 61225
+        },
+        {
+          "text": "six.",
+          "startMs": 61250,
+          "endMs": 61738
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Talk about the music you like",
+    "Ask about someone's hobbies",
+    "Invite someone to an event"
+  ],
+  "preListening": [
+    "What kind of music do you like?",
+    "Do you play an instrument?"
+  ],
+  "opinions": [
+    "Music is a great way to learn English.",
+    "Free concerts are the best concerts.",
+    "Everyone should learn an instrument."
+  ],
+  "vocabulary": [
+    {
+      "term": "headphones",
+      "meaning": "Something you wear on your ears to listen to music.",
+      "example": "You're always wearing headphones."
+    },
+    {
+      "term": "album",
+      "meaning": "A collection of songs released together.",
+      "example": "an old country album"
+    },
+    {
+      "term": "What kind of…?",
+      "meaning": "A question about type or style.",
+      "example": "What kind of music do you usually like?"
+    },
+    {
+      "term": "play the guitar",
+      "meaning": "Make music with a guitar.",
+      "example": "I play the guitar a little."
+    },
+    {
+      "term": "local",
+      "meaning": "From your area.",
+      "example": "a local rock band"
+    },
+    {
+      "term": "be into (something)",
+      "meaning": "Like something a lot.",
+      "example": "I'm more into rock.",
+      "kind": "idiom"
+    },
+    {
+      "term": "I'm in!",
+      "meaning": "Yes, I'll join.",
+      "example": "I'm in! Let's meet at six.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Aria listening to now?",
+      "choices": [
+        "Rock",
+        "Jazz",
+        "An old country album",
+        "Pop"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How long has Guy played the guitar?",
+      "choices": [
+        "One year",
+        "About five years",
+        "Ten years",
+        "He doesn't play"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "Where is the free concert?",
+      "choices": [
+        "In a club",
+        "In the park",
+        "At work",
+        "In a stadium"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "A friend invites you to something fun. You want to go. What's a casual reply?",
+      "choices": [
+        "I'm in!",
+        "What kind of music?",
+        "No way!"
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"No way!\"",
+      "body": "\"No way!\" here doesn't mean no. It means \"Really? That's surprising!\" — a friendly reaction to good news.",
+      "lineId": "l6"
+    }
+  ],
+  "postListening": [
+    "Tell someone what kind of music you like and ask \"What about you?\"",
+    "Listen to one English song this week and repeat one line out loud."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your plans for Saturday.",
+    "keyPoints": [
+      "Aria likes country",
+      "Guy plays the guitar",
+      "a free concert in the park",
+      "meet at six"
+    ]
+  },
+  "investigation": [
+    "Find a free event near you this month. What kind of event is it?",
+    "Look up the lyrics of a song you like and read them out loud."
+  ],
+  "related": [
+    "movie-tickets",
+    "dog-park"
+  ],
+  "nextChallenge": "weekend-plans",
+  "durationMs": 62550
+}

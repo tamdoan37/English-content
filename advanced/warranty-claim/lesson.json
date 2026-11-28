@@ -1,0 +1,1868 @@
+{
+  "id": "warranty-claim",
+  "title": "Pushing for a Warranty Repair",
+  "level": "advanced",
+  "topicId": "grocery-retail",
+  "summary": "A laptop fails a week after the warranty ends; asking for a goodwill repair.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "The repair counter at an electronics store."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "tech",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Repair Technician"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "tech",
+      "text": "Hi, welcome to the repair desk. What's going on with your laptop?",
+      "startMs": 50,
+      "endMs": 4713,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 438
+        },
+        {
+          "text": "welcome",
+          "startMs": 700,
+          "endMs": 1050
+        },
+        {
+          "text": "to",
+          "startMs": 1063,
+          "endMs": 1138
+        },
+        {
+          "text": "the",
+          "startMs": 1150,
+          "endMs": 1250
+        },
+        {
+          "text": "repair",
+          "startMs": 1263,
+          "endMs": 1613
+        },
+        {
+          "text": "desk.",
+          "startMs": 1625,
+          "endMs": 2125
+        },
+        {
+          "text": "What's",
+          "startMs": 2988,
+          "endMs": 3300
+        },
+        {
+          "text": "going",
+          "startMs": 3313,
+          "endMs": 3588
+        },
+        {
+          "text": "on",
+          "startMs": 3600,
+          "endMs": 3763
+        },
+        {
+          "text": "with",
+          "startMs": 3775,
+          "endMs": 3900
+        },
+        {
+          "text": "your",
+          "startMs": 3913,
+          "endMs": 4025
+        },
+        {
+          "text": "laptop?",
+          "startMs": 4038,
+          "endMs": 4713
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "It won't turn on at all. No lights, no sound. It just died on Tuesday, in the middle of a work call.",
+      "key": true,
+      "startMs": 6225,
+      "endMs": 13863,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 6225,
+          "endMs": 6388
+        },
+        {
+          "text": "won't",
+          "startMs": 6400,
+          "endMs": 6600
+        },
+        {
+          "text": "turn",
+          "startMs": 6613,
+          "endMs": 6850
+        },
+        {
+          "text": "on",
+          "startMs": 6863,
+          "endMs": 7000
+        },
+        {
+          "text": "at",
+          "startMs": 7013,
+          "endMs": 7100
+        },
+        {
+          "text": "all.",
+          "startMs": 7113,
+          "endMs": 7563
+        },
+        {
+          "text": "No",
+          "startMs": 8425,
+          "endMs": 8700
+        },
+        {
+          "text": "lights,",
+          "startMs": 8713,
+          "endMs": 9138
+        },
+        {
+          "text": "no",
+          "startMs": 9313,
+          "endMs": 9525
+        },
+        {
+          "text": "sound.",
+          "startMs": 9538,
+          "endMs": 10113
+        },
+        {
+          "text": "It",
+          "startMs": 10975,
+          "endMs": 11138
+        },
+        {
+          "text": "just",
+          "startMs": 11150,
+          "endMs": 11363
+        },
+        {
+          "text": "died",
+          "startMs": 11375,
+          "endMs": 11613
+        },
+        {
+          "text": "on",
+          "startMs": 11625,
+          "endMs": 11738
+        },
+        {
+          "text": "Tuesday,",
+          "startMs": 11750,
+          "endMs": 12263
+        },
+        {
+          "text": "in",
+          "startMs": 12450,
+          "endMs": 12563
+        },
+        {
+          "text": "the",
+          "startMs": 12575,
+          "endMs": 12650
+        },
+        {
+          "text": "middle",
+          "startMs": 12663,
+          "endMs": 12938
+        },
+        {
+          "text": "of",
+          "startMs": 12950,
+          "endMs": 13013
+        },
+        {
+          "text": "a",
+          "startMs": 13025,
+          "endMs": 13100
+        },
+        {
+          "text": "work",
+          "startMs": 13113,
+          "endMs": 13400
+        },
+        {
+          "text": "call.",
+          "startMs": 13413,
+          "endMs": 13863
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "tech",
+      "text": "I'm sorry, that's frustrating. Let me look it up. Okay, it looks like the warranty ended on the first of the month, so about a week and a half ago.",
+      "startMs": 15375,
+      "endMs": 25113,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 15375,
+          "endMs": 15600
+        },
+        {
+          "text": "sorry,",
+          "startMs": 15613,
+          "endMs": 16050
+        },
+        {
+          "text": "that's",
+          "startMs": 16238,
+          "endMs": 16488
+        },
+        {
+          "text": "frustrating.",
+          "startMs": 16500,
+          "endMs": 17188
+        },
+        {
+          "text": "Let",
+          "startMs": 18050,
+          "endMs": 18313
+        },
+        {
+          "text": "me",
+          "startMs": 18325,
+          "endMs": 18438
+        },
+        {
+          "text": "look",
+          "startMs": 18450,
+          "endMs": 18650
+        },
+        {
+          "text": "it",
+          "startMs": 18663,
+          "endMs": 18750
+        },
+        {
+          "text": "up.",
+          "startMs": 18763,
+          "endMs": 19125
+        },
+        {
+          "text": "Okay,",
+          "startMs": 20000,
+          "endMs": 20500
+        },
+        {
+          "text": "it",
+          "startMs": 20788,
+          "endMs": 20950
+        },
+        {
+          "text": "looks",
+          "startMs": 20963,
+          "endMs": 21213
+        },
+        {
+          "text": "like",
+          "startMs": 21225,
+          "endMs": 21413
+        },
+        {
+          "text": "the",
+          "startMs": 21425,
+          "endMs": 21525
+        },
+        {
+          "text": "warranty",
+          "startMs": 21538,
+          "endMs": 21950
+        },
+        {
+          "text": "ended",
+          "startMs": 21963,
+          "endMs": 22263
+        },
+        {
+          "text": "on",
+          "startMs": 22275,
+          "endMs": 22388
+        },
+        {
+          "text": "the",
+          "startMs": 22400,
+          "endMs": 22475
+        },
+        {
+          "text": "first",
+          "startMs": 22488,
+          "endMs": 22800
+        },
+        {
+          "text": "of",
+          "startMs": 22813,
+          "endMs": 22863
+        },
+        {
+          "text": "the",
+          "startMs": 22875,
+          "endMs": 22950
+        },
+        {
+          "text": "month,",
+          "startMs": 22963,
+          "endMs": 23313
+        },
+        {
+          "text": "so",
+          "startMs": 23525,
+          "endMs": 23688
+        },
+        {
+          "text": "about",
+          "startMs": 23700,
+          "endMs": 23925
+        },
+        {
+          "text": "a",
+          "startMs": 23938,
+          "endMs": 24000
+        },
+        {
+          "text": "week",
+          "startMs": 24013,
+          "endMs": 24275
+        },
+        {
+          "text": "and",
+          "startMs": 24288,
+          "endMs": 24375
+        },
+        {
+          "text": "a",
+          "startMs": 24388,
+          "endMs": 24413
+        },
+        {
+          "text": "half",
+          "startMs": 24425,
+          "endMs": 24688
+        },
+        {
+          "text": "ago.",
+          "startMs": 24700,
+          "endMs": 25113
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "I know. That's honestly the hardest part. If it had died two weeks earlier, it would be covered.",
+      "startMs": 26638,
+      "endMs": 33213,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 26638,
+          "endMs": 26775
+        },
+        {
+          "text": "know.",
+          "startMs": 26788,
+          "endMs": 27175
+        },
+        {
+          "text": "That's",
+          "startMs": 28038,
+          "endMs": 28338
+        },
+        {
+          "text": "honestly",
+          "startMs": 28350,
+          "endMs": 28750
+        },
+        {
+          "text": "the",
+          "startMs": 28763,
+          "endMs": 28863
+        },
+        {
+          "text": "hardest",
+          "startMs": 28875,
+          "endMs": 29300
+        },
+        {
+          "text": "part.",
+          "startMs": 29313,
+          "endMs": 29675
+        },
+        {
+          "text": "If",
+          "startMs": 30538,
+          "endMs": 30713
+        },
+        {
+          "text": "it",
+          "startMs": 30725,
+          "endMs": 30788
+        },
+        {
+          "text": "had",
+          "startMs": 30800,
+          "endMs": 30988
+        },
+        {
+          "text": "died",
+          "startMs": 31000,
+          "endMs": 31275
+        },
+        {
+          "text": "two",
+          "startMs": 31288,
+          "endMs": 31438
+        },
+        {
+          "text": "weeks",
+          "startMs": 31450,
+          "endMs": 31738
+        },
+        {
+          "text": "earlier,",
+          "startMs": 31750,
+          "endMs": 32213
+        },
+        {
+          "text": "it",
+          "startMs": 32400,
+          "endMs": 32488
+        },
+        {
+          "text": "would",
+          "startMs": 32500,
+          "endMs": 32625
+        },
+        {
+          "text": "be",
+          "startMs": 32638,
+          "endMs": 32763
+        },
+        {
+          "text": "covered.",
+          "startMs": 32775,
+          "endMs": 33213
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "tech",
+      "text": "I understand. Without the warranty, the diagnosis is seventy-nine dollars, and if it's the motherboard, the repair could be around four hundred.",
+      "startMs": 34738,
+      "endMs": 43625,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 34738,
+          "endMs": 34938
+        },
+        {
+          "text": "understand.",
+          "startMs": 34950,
+          "endMs": 35763
+        },
+        {
+          "text": "Without",
+          "startMs": 36625,
+          "endMs": 37038
+        },
+        {
+          "text": "the",
+          "startMs": 37050,
+          "endMs": 37138
+        },
+        {
+          "text": "warranty,",
+          "startMs": 37150,
+          "endMs": 37688
+        },
+        {
+          "text": "the",
+          "startMs": 37900,
+          "endMs": 37988
+        },
+        {
+          "text": "diagnosis",
+          "startMs": 38000,
+          "endMs": 38688
+        },
+        {
+          "text": "is",
+          "startMs": 38700,
+          "endMs": 38825
+        },
+        {
+          "text": "seventy-nine",
+          "startMs": 38838,
+          "endMs": 39463
+        },
+        {
+          "text": "dollars,",
+          "startMs": 39475,
+          "endMs": 39975
+        },
+        {
+          "text": "and",
+          "startMs": 40250,
+          "endMs": 40388
+        },
+        {
+          "text": "if",
+          "startMs": 40400,
+          "endMs": 40500
+        },
+        {
+          "text": "it's",
+          "startMs": 40513,
+          "endMs": 40688
+        },
+        {
+          "text": "the",
+          "startMs": 40700,
+          "endMs": 40788
+        },
+        {
+          "text": "motherboard,",
+          "startMs": 40800,
+          "endMs": 41363
+        },
+        {
+          "text": "the",
+          "startMs": 41650,
+          "endMs": 41750
+        },
+        {
+          "text": "repair",
+          "startMs": 41763,
+          "endMs": 42200
+        },
+        {
+          "text": "could",
+          "startMs": 42213,
+          "endMs": 42363
+        },
+        {
+          "text": "be",
+          "startMs": 42375,
+          "endMs": 42475
+        },
+        {
+          "text": "around",
+          "startMs": 42488,
+          "endMs": 42875
+        },
+        {
+          "text": "four",
+          "startMs": 42888,
+          "endMs": 43113
+        },
+        {
+          "text": "hundred.",
+          "startMs": 43125,
+          "endMs": 43625
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "Four hundred is almost half of what I paid for it. Before we go that route, can I explain why I think this might deserve some flexibility?",
+      "key": true,
+      "startMs": 45138,
+      "endMs": 53038,
+      "words": [
+        {
+          "text": "Four",
+          "startMs": 45138,
+          "endMs": 45413
+        },
+        {
+          "text": "hundred",
+          "startMs": 45425,
+          "endMs": 45738
+        },
+        {
+          "text": "is",
+          "startMs": 45750,
+          "endMs": 45863
+        },
+        {
+          "text": "almost",
+          "startMs": 45875,
+          "endMs": 46250
+        },
+        {
+          "text": "half",
+          "startMs": 46263,
+          "endMs": 46563
+        },
+        {
+          "text": "of",
+          "startMs": 46575,
+          "endMs": 46663
+        },
+        {
+          "text": "what",
+          "startMs": 46675,
+          "endMs": 46788
+        },
+        {
+          "text": "I",
+          "startMs": 46800,
+          "endMs": 46875
+        },
+        {
+          "text": "paid",
+          "startMs": 46888,
+          "endMs": 47175
+        },
+        {
+          "text": "for",
+          "startMs": 47188,
+          "endMs": 47400
+        },
+        {
+          "text": "it.",
+          "startMs": 47413,
+          "endMs": 47525
+        },
+        {
+          "text": "Before",
+          "startMs": 48388,
+          "endMs": 48788
+        },
+        {
+          "text": "we",
+          "startMs": 48800,
+          "endMs": 48913
+        },
+        {
+          "text": "go",
+          "startMs": 48925,
+          "endMs": 49088
+        },
+        {
+          "text": "that",
+          "startMs": 49100,
+          "endMs": 49313
+        },
+        {
+          "text": "route,",
+          "startMs": 49325,
+          "endMs": 49650
+        },
+        {
+          "text": "can",
+          "startMs": 49850,
+          "endMs": 50000
+        },
+        {
+          "text": "I",
+          "startMs": 50013,
+          "endMs": 50100
+        },
+        {
+          "text": "explain",
+          "startMs": 50113,
+          "endMs": 50638
+        },
+        {
+          "text": "why",
+          "startMs": 50650,
+          "endMs": 50900
+        },
+        {
+          "text": "I",
+          "startMs": 50913,
+          "endMs": 51000
+        },
+        {
+          "text": "think",
+          "startMs": 51013,
+          "endMs": 51250
+        },
+        {
+          "text": "this",
+          "startMs": 51263,
+          "endMs": 51438
+        },
+        {
+          "text": "might",
+          "startMs": 51450,
+          "endMs": 51650
+        },
+        {
+          "text": "deserve",
+          "startMs": 51663,
+          "endMs": 52050
+        },
+        {
+          "text": "some",
+          "startMs": 52063,
+          "endMs": 52225
+        },
+        {
+          "text": "flexibility?",
+          "startMs": 52238,
+          "endMs": 53038
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "tech",
+      "text": "Sure, go ahead.",
+      "startMs": 54550,
+      "endMs": 55900,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 54550,
+          "endMs": 55088
+        },
+        {
+          "text": "go",
+          "startMs": 55225,
+          "endMs": 55425
+        },
+        {
+          "text": "ahead.",
+          "startMs": 55438,
+          "endMs": 55900
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "First, I've taken good care of it. There's no damage, no spills, nothing. Second, I read online that this model has a known problem with the power chip, and a lot of people are seeing the same thing right around one year.",
+      "key": true,
+      "startMs": 57425,
+      "endMs": 71213,
+      "words": [
+        {
+          "text": "First,",
+          "startMs": 57425,
+          "endMs": 57875
+        },
+        {
+          "text": "I've",
+          "startMs": 58038,
+          "endMs": 58188
+        },
+        {
+          "text": "taken",
+          "startMs": 58200,
+          "endMs": 58513
+        },
+        {
+          "text": "good",
+          "startMs": 58525,
+          "endMs": 58725
+        },
+        {
+          "text": "care",
+          "startMs": 58738,
+          "endMs": 58975
+        },
+        {
+          "text": "of",
+          "startMs": 58988,
+          "endMs": 59088
+        },
+        {
+          "text": "it.",
+          "startMs": 59100,
+          "endMs": 59238
+        },
+        {
+          "text": "There's",
+          "startMs": 60100,
+          "endMs": 60363
+        },
+        {
+          "text": "no",
+          "startMs": 60375,
+          "endMs": 60563
+        },
+        {
+          "text": "damage,",
+          "startMs": 60575,
+          "endMs": 61063
+        },
+        {
+          "text": "no",
+          "startMs": 61225,
+          "endMs": 61438
+        },
+        {
+          "text": "spills,",
+          "startMs": 61450,
+          "endMs": 62088
+        },
+        {
+          "text": "nothing.",
+          "startMs": 62250,
+          "endMs": 62763
+        },
+        {
+          "text": "Second,",
+          "startMs": 63638,
+          "endMs": 64200
+        },
+        {
+          "text": "I",
+          "startMs": 64400,
+          "endMs": 64488
+        },
+        {
+          "text": "read",
+          "startMs": 64500,
+          "endMs": 64738
+        },
+        {
+          "text": "online",
+          "startMs": 64750,
+          "endMs": 65213
+        },
+        {
+          "text": "that",
+          "startMs": 65225,
+          "endMs": 65375
+        },
+        {
+          "text": "this",
+          "startMs": 65388,
+          "endMs": 65563
+        },
+        {
+          "text": "model",
+          "startMs": 65575,
+          "endMs": 65888
+        },
+        {
+          "text": "has",
+          "startMs": 65900,
+          "endMs": 66088
+        },
+        {
+          "text": "a",
+          "startMs": 66100,
+          "endMs": 66150
+        },
+        {
+          "text": "known",
+          "startMs": 66163,
+          "endMs": 66488
+        },
+        {
+          "text": "problem",
+          "startMs": 66500,
+          "endMs": 66888
+        },
+        {
+          "text": "with",
+          "startMs": 66900,
+          "endMs": 67000
+        },
+        {
+          "text": "the",
+          "startMs": 67013,
+          "endMs": 67088
+        },
+        {
+          "text": "power",
+          "startMs": 67100,
+          "endMs": 67425
+        },
+        {
+          "text": "chip,",
+          "startMs": 67438,
+          "endMs": 67725
+        },
+        {
+          "text": "and",
+          "startMs": 67963,
+          "endMs": 68100
+        },
+        {
+          "text": "a",
+          "startMs": 68113,
+          "endMs": 68163
+        },
+        {
+          "text": "lot",
+          "startMs": 68175,
+          "endMs": 68363
+        },
+        {
+          "text": "of",
+          "startMs": 68375,
+          "endMs": 68463
+        },
+        {
+          "text": "people",
+          "startMs": 68475,
+          "endMs": 68800
+        },
+        {
+          "text": "are",
+          "startMs": 68813,
+          "endMs": 68900
+        },
+        {
+          "text": "seeing",
+          "startMs": 68913,
+          "endMs": 69200
+        },
+        {
+          "text": "the",
+          "startMs": 69213,
+          "endMs": 69325
+        },
+        {
+          "text": "same",
+          "startMs": 69338,
+          "endMs": 69675
+        },
+        {
+          "text": "thing",
+          "startMs": 69688,
+          "endMs": 69975
+        },
+        {
+          "text": "right",
+          "startMs": 69988,
+          "endMs": 70163
+        },
+        {
+          "text": "around",
+          "startMs": 70175,
+          "endMs": 70550
+        },
+        {
+          "text": "one",
+          "startMs": 70563,
+          "endMs": 70800
+        },
+        {
+          "text": "year.",
+          "startMs": 70813,
+          "endMs": 71213
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "tech",
+      "text": "I have heard about that issue. I can't promise anything, but I can ask my manager about a goodwill repair. It's case by case.",
+      "startMs": 72738,
+      "endMs": 81625,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 72738,
+          "endMs": 72875
+        },
+        {
+          "text": "have",
+          "startMs": 72888,
+          "endMs": 73013
+        },
+        {
+          "text": "heard",
+          "startMs": 73025,
+          "endMs": 73238
+        },
+        {
+          "text": "about",
+          "startMs": 73250,
+          "endMs": 73500
+        },
+        {
+          "text": "that",
+          "startMs": 73513,
+          "endMs": 73725
+        },
+        {
+          "text": "issue.",
+          "startMs": 73738,
+          "endMs": 74200
+        },
+        {
+          "text": "I",
+          "startMs": 75075,
+          "endMs": 75225
+        },
+        {
+          "text": "can't",
+          "startMs": 75238,
+          "endMs": 75550
+        },
+        {
+          "text": "promise",
+          "startMs": 75563,
+          "endMs": 75950
+        },
+        {
+          "text": "anything,",
+          "startMs": 75963,
+          "endMs": 76425
+        },
+        {
+          "text": "but",
+          "startMs": 76700,
+          "endMs": 76850
+        },
+        {
+          "text": "I",
+          "startMs": 76863,
+          "endMs": 76938
+        },
+        {
+          "text": "can",
+          "startMs": 76950,
+          "endMs": 77125
+        },
+        {
+          "text": "ask",
+          "startMs": 77138,
+          "endMs": 77438
+        },
+        {
+          "text": "my",
+          "startMs": 77450,
+          "endMs": 77588
+        },
+        {
+          "text": "manager",
+          "startMs": 77600,
+          "endMs": 78163
+        },
+        {
+          "text": "about",
+          "startMs": 78175,
+          "endMs": 78413
+        },
+        {
+          "text": "a",
+          "startMs": 78425,
+          "endMs": 78488
+        },
+        {
+          "text": "goodwill",
+          "startMs": 78500,
+          "endMs": 78888
+        },
+        {
+          "text": "repair.",
+          "startMs": 78900,
+          "endMs": 79438
+        },
+        {
+          "text": "It's",
+          "startMs": 80313,
+          "endMs": 80563
+        },
+        {
+          "text": "case",
+          "startMs": 80575,
+          "endMs": 80888
+        },
+        {
+          "text": "by",
+          "startMs": 80900,
+          "endMs": 81063
+        },
+        {
+          "text": "case.",
+          "startMs": 81075,
+          "endMs": 81625
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "I'd really appreciate that. Would it help if I showed you the receipt and the case number from when I registered the laptop?",
+      "key": true,
+      "startMs": 83138,
+      "endMs": 89375,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 83138,
+          "endMs": 83363
+        },
+        {
+          "text": "really",
+          "startMs": 83375,
+          "endMs": 83625
+        },
+        {
+          "text": "appreciate",
+          "startMs": 83638,
+          "endMs": 84200
+        },
+        {
+          "text": "that.",
+          "startMs": 84213,
+          "endMs": 84488
+        },
+        {
+          "text": "Would",
+          "startMs": 85350,
+          "endMs": 85513
+        },
+        {
+          "text": "it",
+          "startMs": 85525,
+          "endMs": 85600
+        },
+        {
+          "text": "help",
+          "startMs": 85613,
+          "endMs": 85813
+        },
+        {
+          "text": "if",
+          "startMs": 85825,
+          "endMs": 85950
+        },
+        {
+          "text": "I",
+          "startMs": 85963,
+          "endMs": 86063
+        },
+        {
+          "text": "showed",
+          "startMs": 86075,
+          "endMs": 86388
+        },
+        {
+          "text": "you",
+          "startMs": 86400,
+          "endMs": 86488
+        },
+        {
+          "text": "the",
+          "startMs": 86500,
+          "endMs": 86600
+        },
+        {
+          "text": "receipt",
+          "startMs": 86613,
+          "endMs": 87050
+        },
+        {
+          "text": "and",
+          "startMs": 87063,
+          "endMs": 87163
+        },
+        {
+          "text": "the",
+          "startMs": 87175,
+          "endMs": 87275
+        },
+        {
+          "text": "case",
+          "startMs": 87288,
+          "endMs": 87538
+        },
+        {
+          "text": "number",
+          "startMs": 87550,
+          "endMs": 87813
+        },
+        {
+          "text": "from",
+          "startMs": 87825,
+          "endMs": 88013
+        },
+        {
+          "text": "when",
+          "startMs": 88025,
+          "endMs": 88138
+        },
+        {
+          "text": "I",
+          "startMs": 88150,
+          "endMs": 88225
+        },
+        {
+          "text": "registered",
+          "startMs": 88238,
+          "endMs": 88700
+        },
+        {
+          "text": "the",
+          "startMs": 88713,
+          "endMs": 88800
+        },
+        {
+          "text": "laptop?",
+          "startMs": 88813,
+          "endMs": 89375
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "tech",
+      "text": "Yes, that helps a lot. And because you're within thirty days of the warranty ending, that's usually in your favor.",
+      "startMs": 90888,
+      "endMs": 97713,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 90888,
+          "endMs": 91388
+        },
+        {
+          "text": "that",
+          "startMs": 91538,
+          "endMs": 91688
+        },
+        {
+          "text": "helps",
+          "startMs": 91700,
+          "endMs": 91963
+        },
+        {
+          "text": "a",
+          "startMs": 91975,
+          "endMs": 92038
+        },
+        {
+          "text": "lot.",
+          "startMs": 92050,
+          "endMs": 92513
+        },
+        {
+          "text": "And",
+          "startMs": 93375,
+          "endMs": 93575
+        },
+        {
+          "text": "because",
+          "startMs": 93588,
+          "endMs": 93963
+        },
+        {
+          "text": "you're",
+          "startMs": 93975,
+          "endMs": 94088
+        },
+        {
+          "text": "within",
+          "startMs": 94100,
+          "endMs": 94425
+        },
+        {
+          "text": "thirty",
+          "startMs": 94438,
+          "endMs": 94750
+        },
+        {
+          "text": "days",
+          "startMs": 94763,
+          "endMs": 95063
+        },
+        {
+          "text": "of",
+          "startMs": 95075,
+          "endMs": 95150
+        },
+        {
+          "text": "the",
+          "startMs": 95163,
+          "endMs": 95250
+        },
+        {
+          "text": "warranty",
+          "startMs": 95263,
+          "endMs": 95650
+        },
+        {
+          "text": "ending,",
+          "startMs": 95663,
+          "endMs": 96050
+        },
+        {
+          "text": "that's",
+          "startMs": 96300,
+          "endMs": 96525
+        },
+        {
+          "text": "usually",
+          "startMs": 96538,
+          "endMs": 96950
+        },
+        {
+          "text": "in",
+          "startMs": 96963,
+          "endMs": 97075
+        },
+        {
+          "text": "your",
+          "startMs": 97088,
+          "endMs": 97200
+        },
+        {
+          "text": "favor.",
+          "startMs": 97213,
+          "endMs": 97713
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "tech",
+      "text": "Okay, good news. My manager says we'll waive the diagnosis fee, and if it's the power chip, the repair is covered. If it's something else, you'll get a quote before we do any work.",
+      "startMs": 99225,
+      "endMs": 110825,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 99225,
+          "endMs": 99700
+        },
+        {
+          "text": "good",
+          "startMs": 99863,
+          "endMs": 100050
+        },
+        {
+          "text": "news.",
+          "startMs": 100063,
+          "endMs": 100600
+        },
+        {
+          "text": "My",
+          "startMs": 101463,
+          "endMs": 101663
+        },
+        {
+          "text": "manager",
+          "startMs": 101675,
+          "endMs": 102188
+        },
+        {
+          "text": "says",
+          "startMs": 102200,
+          "endMs": 102463
+        },
+        {
+          "text": "we'll",
+          "startMs": 102475,
+          "endMs": 102625
+        },
+        {
+          "text": "waive",
+          "startMs": 102638,
+          "endMs": 102888
+        },
+        {
+          "text": "the",
+          "startMs": 102900,
+          "endMs": 102975
+        },
+        {
+          "text": "diagnosis",
+          "startMs": 102988,
+          "endMs": 103675
+        },
+        {
+          "text": "fee,",
+          "startMs": 103688,
+          "endMs": 103975
+        },
+        {
+          "text": "and",
+          "startMs": 104188,
+          "endMs": 104338
+        },
+        {
+          "text": "if",
+          "startMs": 104350,
+          "endMs": 104450
+        },
+        {
+          "text": "it's",
+          "startMs": 104463,
+          "endMs": 104650
+        },
+        {
+          "text": "the",
+          "startMs": 104663,
+          "endMs": 104763
+        },
+        {
+          "text": "power",
+          "startMs": 104775,
+          "endMs": 105125
+        },
+        {
+          "text": "chip,",
+          "startMs": 105138,
+          "endMs": 105438
+        },
+        {
+          "text": "the",
+          "startMs": 105600,
+          "endMs": 105700
+        },
+        {
+          "text": "repair",
+          "startMs": 105713,
+          "endMs": 106088
+        },
+        {
+          "text": "is",
+          "startMs": 106100,
+          "endMs": 106200
+        },
+        {
+          "text": "covered.",
+          "startMs": 106213,
+          "endMs": 106700
+        },
+        {
+          "text": "If",
+          "startMs": 107563,
+          "endMs": 107738
+        },
+        {
+          "text": "it's",
+          "startMs": 107750,
+          "endMs": 107938
+        },
+        {
+          "text": "something",
+          "startMs": 107950,
+          "endMs": 108313
+        },
+        {
+          "text": "else,",
+          "startMs": 108325,
+          "endMs": 108650
+        },
+        {
+          "text": "you'll",
+          "startMs": 108813,
+          "endMs": 108963
+        },
+        {
+          "text": "get",
+          "startMs": 108975,
+          "endMs": 109125
+        },
+        {
+          "text": "a",
+          "startMs": 109138,
+          "endMs": 109188
+        },
+        {
+          "text": "quote",
+          "startMs": 109200,
+          "endMs": 109538
+        },
+        {
+          "text": "before",
+          "startMs": 109550,
+          "endMs": 109875
+        },
+        {
+          "text": "we",
+          "startMs": 109888,
+          "endMs": 109988
+        },
+        {
+          "text": "do",
+          "startMs": 110000,
+          "endMs": 110150
+        },
+        {
+          "text": "any",
+          "startMs": 110163,
+          "endMs": 110363
+        },
+        {
+          "text": "work.",
+          "startMs": 110375,
+          "endMs": 110825
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "customer",
+      "text": "That's more than fair. Thank you for going to bat for me. How long will it take?",
+      "key": true,
+      "startMs": 112338,
+      "endMs": 118113,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 112338,
+          "endMs": 112638
+        },
+        {
+          "text": "more",
+          "startMs": 112650,
+          "endMs": 112888
+        },
+        {
+          "text": "than",
+          "startMs": 112900,
+          "endMs": 113050
+        },
+        {
+          "text": "fair.",
+          "startMs": 113063,
+          "endMs": 113550
+        },
+        {
+          "text": "Thank",
+          "startMs": 114413,
+          "endMs": 114638
+        },
+        {
+          "text": "you",
+          "startMs": 114650,
+          "endMs": 114775
+        },
+        {
+          "text": "for",
+          "startMs": 114788,
+          "endMs": 114900
+        },
+        {
+          "text": "going",
+          "startMs": 114913,
+          "endMs": 115163
+        },
+        {
+          "text": "to",
+          "startMs": 115175,
+          "endMs": 115263
+        },
+        {
+          "text": "bat",
+          "startMs": 115275,
+          "endMs": 115513
+        },
+        {
+          "text": "for",
+          "startMs": 115525,
+          "endMs": 115675
+        },
+        {
+          "text": "me.",
+          "startMs": 115688,
+          "endMs": 116038
+        },
+        {
+          "text": "How",
+          "startMs": 116900,
+          "endMs": 117138
+        },
+        {
+          "text": "long",
+          "startMs": 117150,
+          "endMs": 117425
+        },
+        {
+          "text": "will",
+          "startMs": 117438,
+          "endMs": 117575
+        },
+        {
+          "text": "it",
+          "startMs": 117588,
+          "endMs": 117688
+        },
+        {
+          "text": "take?",
+          "startMs": 117700,
+          "endMs": 118113
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "tech",
+      "text": "About five business days. We'll text you as soon as we know what's wrong.",
+      "startMs": 119638,
+      "endMs": 124300,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 119638,
+          "endMs": 119988
+        },
+        {
+          "text": "five",
+          "startMs": 120000,
+          "endMs": 120350
+        },
+        {
+          "text": "business",
+          "startMs": 120363,
+          "endMs": 120763
+        },
+        {
+          "text": "days.",
+          "startMs": 120775,
+          "endMs": 121263
+        },
+        {
+          "text": "We'll",
+          "startMs": 122138,
+          "endMs": 122325
+        },
+        {
+          "text": "text",
+          "startMs": 122338,
+          "endMs": 122675
+        },
+        {
+          "text": "you",
+          "startMs": 122688,
+          "endMs": 122813
+        },
+        {
+          "text": "as",
+          "startMs": 122825,
+          "endMs": 122938
+        },
+        {
+          "text": "soon",
+          "startMs": 122950,
+          "endMs": 123188
+        },
+        {
+          "text": "as",
+          "startMs": 123200,
+          "endMs": 123300
+        },
+        {
+          "text": "we",
+          "startMs": 123313,
+          "endMs": 123413
+        },
+        {
+          "text": "know",
+          "startMs": 123425,
+          "endMs": 123613
+        },
+        {
+          "text": "what's",
+          "startMs": 123625,
+          "endMs": 123850
+        },
+        {
+          "text": "wrong.",
+          "startMs": 123863,
+          "endMs": 124300
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain the problem and admit the facts",
+    "Give reasons for an exception",
+    "Ask for flexibility without demanding it"
+  ],
+  "preListening": [
+    "Has something you bought ever broken right after the warranty ended?",
+    "Do you think companies should make exceptions to their rules?"
+  ],
+  "opinions": [
+    "Companies should cover known problems even after the warranty ends.",
+    "Extended warranties are worth buying.",
+    "Asking politely for an exception usually works."
+  ],
+  "vocabulary": [
+    {
+      "term": "warranty",
+      "meaning": "A promise to repair a product for free for a period of time.",
+      "example": "the warranty ended on the first of the month"
+    },
+    {
+      "term": "covered",
+      "meaning": "Paid for by insurance or a warranty.",
+      "example": "it would be covered"
+    },
+    {
+      "term": "diagnosis",
+      "meaning": "Finding out what's wrong.",
+      "example": "the diagnosis is seventy-nine dollars"
+    },
+    {
+      "term": "motherboard",
+      "meaning": "The main circuit board in a computer.",
+      "example": "if it's the motherboard"
+    },
+    {
+      "term": "known problem",
+      "meaning": "An issue many people have reported.",
+      "example": "a known problem with the power chip"
+    },
+    {
+      "term": "goodwill repair",
+      "meaning": "A free repair a company does to keep a customer happy.",
+      "example": "a goodwill repair"
+    },
+    {
+      "term": "case by case",
+      "meaning": "Decided separately for each situation.",
+      "example": "It's case by case."
+    },
+    {
+      "term": "waive",
+      "meaning": "Not charge; cancel a fee or rule.",
+      "example": "we'll waive the diagnosis fee"
+    },
+    {
+      "term": "in your favor",
+      "meaning": "Helping you.",
+      "example": "that's usually in your favor"
+    },
+    {
+      "term": "go that route",
+      "meaning": "Choose that option.",
+      "example": "Before we go that route…",
+      "kind": "idiom"
+    },
+    {
+      "term": "go to bat for (someone)",
+      "meaning": "Support or defend someone.",
+      "example": "Thank you for going to bat for me.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When did the warranty end?",
+      "choices": [
+        "Yesterday",
+        "About a week and a half ago",
+        "Last year",
+        "It hasn't ended"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "How much could the repair cost without help?",
+      "choices": [
+        "Seventy-nine dollars",
+        "Around four hundred",
+        "Free",
+        "A thousand"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What reasons does Davis give?",
+      "choices": [
+        "He's a loyal customer",
+        "No damage, and a known problem with the power chip",
+        "He needs it for school",
+        "He bought two laptops"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "What does the manager agree to?",
+      "choices": [
+        "A new laptop",
+        "Waive the fee and cover the repair if it's the power chip",
+        "A refund",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "You want to ask for an exception without sounding demanding. What can you say?",
+      "choices": [
+        "Can I explain why I think this might deserve some flexibility?",
+        "You have to fix it for free.",
+        "That's ridiculous."
+      ],
+      "answer": 0,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Building a case",
+      "body": "\"First… Second…\" organizes your reasons so they're easy to pass on to a manager. Facts (no damage, a known problem) work better than feelings.",
+      "lineId": "l8"
+    },
+    {
+      "title": "Goodwill",
+      "body": "Many US companies can make a \"goodwill\" exception for loyal or reasonable customers, but staff often need a manager's approval. Making it easy for them to ask helps.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Give two reasons for an exception using \"First… Second…\"",
+    "Practice \"Before we go that route, can I…?\""
+  ],
+  "retell": {
+    "prompt": "Tell a coworker how you got your laptop fixed.",
+    "keyPoints": [
+      "died just after the warranty ended",
+      "no damage and a known power chip problem",
+      "asked for a goodwill repair",
+      "fee waived and repair covered"
+    ]
+  },
+  "investigation": [
+    "Read the warranty for something you own. How long does it last and what does it cover?",
+    "Search for \"known issues\" with one device you use."
+  ],
+  "related": [
+    "billing-dispute",
+    "concert-ticket-problem"
+  ],
+  "durationMs": 125125
+}

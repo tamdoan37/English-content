@@ -1,0 +1,1094 @@
+{
+  "id": "shipping-a-package",
+  "title": "Shipping a Package Abroad",
+  "level": "intermediate",
+  "topicId": "healthcare",
+  "summary": "Customs forms, value, tracking and insurance at a shipping store.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "The counter at a neighborhood shipping store."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "clerk",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Shipping Clerk"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "clerk",
+      "text": "Hi there. What are we sending today?",
+      "startMs": 50,
+      "endMs": 3025,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 50,
+          "endMs": 313
+        },
+        {
+          "text": "there.",
+          "startMs": 325,
+          "endMs": 763
+        },
+        {
+          "text": "What",
+          "startMs": 1638,
+          "endMs": 1863
+        },
+        {
+          "text": "are",
+          "startMs": 1888,
+          "endMs": 2000
+        },
+        {
+          "text": "we",
+          "startMs": 2013,
+          "endMs": 2138
+        },
+        {
+          "text": "sending",
+          "startMs": 2163,
+          "endMs": 2563
+        },
+        {
+          "text": "today?",
+          "startMs": 2588,
+          "endMs": 3025
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "A birthday package for my mom in Mexico City. It's mostly clothes and a few books.",
+      "key": true,
+      "startMs": 4563,
+      "endMs": 10150,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 4563,
+          "endMs": 4700
+        },
+        {
+          "text": "birthday",
+          "startMs": 4713,
+          "endMs": 5113
+        },
+        {
+          "text": "package",
+          "startMs": 5125,
+          "endMs": 5575
+        },
+        {
+          "text": "for",
+          "startMs": 5588,
+          "endMs": 5700
+        },
+        {
+          "text": "my",
+          "startMs": 5713,
+          "endMs": 5850
+        },
+        {
+          "text": "mom",
+          "startMs": 5863,
+          "endMs": 6188
+        },
+        {
+          "text": "in",
+          "startMs": 6200,
+          "endMs": 6300
+        },
+        {
+          "text": "Mexico",
+          "startMs": 6313,
+          "endMs": 6763
+        },
+        {
+          "text": "City.",
+          "startMs": 6775,
+          "endMs": 7225
+        },
+        {
+          "text": "It's",
+          "startMs": 8100,
+          "endMs": 8325
+        },
+        {
+          "text": "mostly",
+          "startMs": 8338,
+          "endMs": 8750
+        },
+        {
+          "text": "clothes",
+          "startMs": 8763,
+          "endMs": 9213
+        },
+        {
+          "text": "and",
+          "startMs": 9225,
+          "endMs": 9388
+        },
+        {
+          "text": "a",
+          "startMs": 9400,
+          "endMs": 9450
+        },
+        {
+          "text": "few",
+          "startMs": 9463,
+          "endMs": 9625
+        },
+        {
+          "text": "books.",
+          "startMs": 9638,
+          "endMs": 10150
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "clerk",
+      "text": "Nice. Since it's international, you'll need to fill out a customs form. What's the total value?",
+      "startMs": 11663,
+      "endMs": 18663,
+      "words": [
+        {
+          "text": "Nice.",
+          "startMs": 11663,
+          "endMs": 12288
+        },
+        {
+          "text": "Since",
+          "startMs": 13150,
+          "endMs": 13500
+        },
+        {
+          "text": "it's",
+          "startMs": 13513,
+          "endMs": 13675
+        },
+        {
+          "text": "international,",
+          "startMs": 13688,
+          "endMs": 14375
+        },
+        {
+          "text": "you'll",
+          "startMs": 14613,
+          "endMs": 14763
+        },
+        {
+          "text": "need",
+          "startMs": 14788,
+          "endMs": 14938
+        },
+        {
+          "text": "to",
+          "startMs": 14950,
+          "endMs": 15038
+        },
+        {
+          "text": "fill",
+          "startMs": 15050,
+          "endMs": 15275
+        },
+        {
+          "text": "out",
+          "startMs": 15300,
+          "endMs": 15413
+        },
+        {
+          "text": "a",
+          "startMs": 15438,
+          "endMs": 15500
+        },
+        {
+          "text": "customs",
+          "startMs": 15525,
+          "endMs": 16000
+        },
+        {
+          "text": "form.",
+          "startMs": 16025,
+          "endMs": 16413
+        },
+        {
+          "text": "What's",
+          "startMs": 17300,
+          "endMs": 17600
+        },
+        {
+          "text": "the",
+          "startMs": 17613,
+          "endMs": 17738
+        },
+        {
+          "text": "total",
+          "startMs": 17750,
+          "endMs": 18125
+        },
+        {
+          "text": "value?",
+          "startMs": 18150,
+          "endMs": 18663
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Around a hundred and twenty dollars.",
+      "key": true,
+      "startMs": 20188,
+      "endMs": 22025,
+      "words": [
+        {
+          "text": "Around",
+          "startMs": 20188,
+          "endMs": 20563
+        },
+        {
+          "text": "a",
+          "startMs": 20575,
+          "endMs": 20613
+        },
+        {
+          "text": "hundred",
+          "startMs": 20625,
+          "endMs": 20975
+        },
+        {
+          "text": "and",
+          "startMs": 20988,
+          "endMs": 21063
+        },
+        {
+          "text": "twenty",
+          "startMs": 21075,
+          "endMs": 21388
+        },
+        {
+          "text": "dollars.",
+          "startMs": 21400,
+          "endMs": 22025
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "clerk",
+      "text": "Great. List each item and its value here. Do you want standard or express?",
+      "startMs": 23550,
+      "endMs": 29775,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 23550,
+          "endMs": 24113
+        },
+        {
+          "text": "List",
+          "startMs": 24975,
+          "endMs": 25300
+        },
+        {
+          "text": "each",
+          "startMs": 25325,
+          "endMs": 25513
+        },
+        {
+          "text": "item",
+          "startMs": 25538,
+          "endMs": 25850
+        },
+        {
+          "text": "and",
+          "startMs": 25875,
+          "endMs": 25988
+        },
+        {
+          "text": "its",
+          "startMs": 26013,
+          "endMs": 26175
+        },
+        {
+          "text": "value",
+          "startMs": 26188,
+          "endMs": 26563
+        },
+        {
+          "text": "here.",
+          "startMs": 26588,
+          "endMs": 26988
+        },
+        {
+          "text": "Do",
+          "startMs": 27863,
+          "endMs": 27975
+        },
+        {
+          "text": "you",
+          "startMs": 27988,
+          "endMs": 28113
+        },
+        {
+          "text": "want",
+          "startMs": 28138,
+          "endMs": 28363
+        },
+        {
+          "text": "standard",
+          "startMs": 28388,
+          "endMs": 28900
+        },
+        {
+          "text": "or",
+          "startMs": 28925,
+          "endMs": 29100
+        },
+        {
+          "text": "express?",
+          "startMs": 29113,
+          "endMs": 29775
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "What's the difference in price and time?",
+      "key": true,
+      "startMs": 31288,
+      "endMs": 33150,
+      "words": [
+        {
+          "text": "What's",
+          "startMs": 31288,
+          "endMs": 31600
+        },
+        {
+          "text": "the",
+          "startMs": 31613,
+          "endMs": 31725
+        },
+        {
+          "text": "difference",
+          "startMs": 31738,
+          "endMs": 32150
+        },
+        {
+          "text": "in",
+          "startMs": 32163,
+          "endMs": 32263
+        },
+        {
+          "text": "price",
+          "startMs": 32275,
+          "endMs": 32588
+        },
+        {
+          "text": "and",
+          "startMs": 32600,
+          "endMs": 32700
+        },
+        {
+          "text": "time?",
+          "startMs": 32713,
+          "endMs": 33150
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "clerk",
+      "text": "Standard is forty-five dollars and takes two to three weeks. Express is ninety and takes about five days.",
+      "startMs": 34663,
+      "endMs": 41013,
+      "words": [
+        {
+          "text": "Standard",
+          "startMs": 34663,
+          "endMs": 35150
+        },
+        {
+          "text": "is",
+          "startMs": 35175,
+          "endMs": 35288
+        },
+        {
+          "text": "forty-five",
+          "startMs": 35300,
+          "endMs": 35838
+        },
+        {
+          "text": "dollars",
+          "startMs": 35863,
+          "endMs": 36263
+        },
+        {
+          "text": "and",
+          "startMs": 36288,
+          "endMs": 36375
+        },
+        {
+          "text": "takes",
+          "startMs": 36400,
+          "endMs": 36638
+        },
+        {
+          "text": "two",
+          "startMs": 36650,
+          "endMs": 36788
+        },
+        {
+          "text": "to",
+          "startMs": 36813,
+          "endMs": 36888
+        },
+        {
+          "text": "three",
+          "startMs": 36913,
+          "endMs": 37138
+        },
+        {
+          "text": "weeks.",
+          "startMs": 37163,
+          "endMs": 37600
+        },
+        {
+          "text": "Express",
+          "startMs": 38488,
+          "endMs": 39025
+        },
+        {
+          "text": "is",
+          "startMs": 39038,
+          "endMs": 39175
+        },
+        {
+          "text": "ninety",
+          "startMs": 39200,
+          "endMs": 39575
+        },
+        {
+          "text": "and",
+          "startMs": 39600,
+          "endMs": 39700
+        },
+        {
+          "text": "takes",
+          "startMs": 39725,
+          "endMs": 39963
+        },
+        {
+          "text": "about",
+          "startMs": 39988,
+          "endMs": 40250
+        },
+        {
+          "text": "five",
+          "startMs": 40275,
+          "endMs": 40550
+        },
+        {
+          "text": "days.",
+          "startMs": 40563,
+          "endMs": 41013
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Her birthday is in ten days, so I'd better go with express.",
+      "direction": "sighing",
+      "startMs": 42550,
+      "endMs": 46450,
+      "words": [
+        {
+          "text": "Her",
+          "startMs": 42550,
+          "endMs": 42763
+        },
+        {
+          "text": "birthday",
+          "startMs": 42775,
+          "endMs": 43263
+        },
+        {
+          "text": "is",
+          "startMs": 43275,
+          "endMs": 43413
+        },
+        {
+          "text": "in",
+          "startMs": 43425,
+          "endMs": 43550
+        },
+        {
+          "text": "ten",
+          "startMs": 43563,
+          "endMs": 43863
+        },
+        {
+          "text": "days,",
+          "startMs": 43875,
+          "endMs": 44388
+        },
+        {
+          "text": "so",
+          "startMs": 44675,
+          "endMs": 44825
+        },
+        {
+          "text": "I'd",
+          "startMs": 44838,
+          "endMs": 44988
+        },
+        {
+          "text": "better",
+          "startMs": 45000,
+          "endMs": 45313
+        },
+        {
+          "text": "go",
+          "startMs": 45325,
+          "endMs": 45500
+        },
+        {
+          "text": "with",
+          "startMs": 45513,
+          "endMs": 45663
+        },
+        {
+          "text": "express.",
+          "startMs": 45675,
+          "endMs": 46450
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "clerk",
+      "text": "Smart choice. Would you like to add insurance? It's eight dollars for up to two hundred.",
+      "startMs": 47963,
+      "endMs": 54413,
+      "words": [
+        {
+          "text": "Smart",
+          "startMs": 47963,
+          "endMs": 48425
+        },
+        {
+          "text": "choice.",
+          "startMs": 48450,
+          "endMs": 48988
+        },
+        {
+          "text": "Would",
+          "startMs": 49850,
+          "endMs": 50075
+        },
+        {
+          "text": "you",
+          "startMs": 50088,
+          "endMs": 50200
+        },
+        {
+          "text": "like",
+          "startMs": 50225,
+          "endMs": 50438
+        },
+        {
+          "text": "to",
+          "startMs": 50450,
+          "endMs": 50588
+        },
+        {
+          "text": "add",
+          "startMs": 50613,
+          "endMs": 50825
+        },
+        {
+          "text": "insurance?",
+          "startMs": 50838,
+          "endMs": 51500
+        },
+        {
+          "text": "It's",
+          "startMs": 52388,
+          "endMs": 52638
+        },
+        {
+          "text": "eight",
+          "startMs": 52663,
+          "endMs": 52838
+        },
+        {
+          "text": "dollars",
+          "startMs": 52863,
+          "endMs": 53288
+        },
+        {
+          "text": "for",
+          "startMs": 53313,
+          "endMs": 53488
+        },
+        {
+          "text": "up",
+          "startMs": 53513,
+          "endMs": 53625
+        },
+        {
+          "text": "to",
+          "startMs": 53638,
+          "endMs": 53738
+        },
+        {
+          "text": "two",
+          "startMs": 53763,
+          "endMs": 53950
+        },
+        {
+          "text": "hundred.",
+          "startMs": 53963,
+          "endMs": 54413
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Yes, please. Better safe than sorry.",
+      "key": true,
+      "startMs": 55950,
+      "endMs": 59325,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 55950,
+          "endMs": 56413
+        },
+        {
+          "text": "please.",
+          "startMs": 56550,
+          "endMs": 57113
+        },
+        {
+          "text": "Better",
+          "startMs": 57975,
+          "endMs": 58300
+        },
+        {
+          "text": "safe",
+          "startMs": 58313,
+          "endMs": 58638
+        },
+        {
+          "text": "than",
+          "startMs": 58650,
+          "endMs": 58838
+        },
+        {
+          "text": "sorry.",
+          "startMs": 58850,
+          "endMs": 59325
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "clerk",
+      "text": "Okay, here's your receipt. The tracking number is at the top, so you can follow it online.",
+      "startMs": 60838,
+      "endMs": 66550,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 60838,
+          "endMs": 61250
+        },
+        {
+          "text": "here's",
+          "startMs": 61475,
+          "endMs": 61688
+        },
+        {
+          "text": "your",
+          "startMs": 61713,
+          "endMs": 61838
+        },
+        {
+          "text": "receipt.",
+          "startMs": 61850,
+          "endMs": 62400
+        },
+        {
+          "text": "The",
+          "startMs": 63275,
+          "endMs": 63400
+        },
+        {
+          "text": "tracking",
+          "startMs": 63425,
+          "endMs": 63800
+        },
+        {
+          "text": "number",
+          "startMs": 63825,
+          "endMs": 64150
+        },
+        {
+          "text": "is",
+          "startMs": 64175,
+          "endMs": 64300
+        },
+        {
+          "text": "at",
+          "startMs": 64325,
+          "endMs": 64400
+        },
+        {
+          "text": "the",
+          "startMs": 64413,
+          "endMs": 64500
+        },
+        {
+          "text": "top,",
+          "startMs": 64525,
+          "endMs": 64838
+        },
+        {
+          "text": "so",
+          "startMs": 65125,
+          "endMs": 65238
+        },
+        {
+          "text": "you",
+          "startMs": 65263,
+          "endMs": 65388
+        },
+        {
+          "text": "can",
+          "startMs": 65400,
+          "endMs": 65550
+        },
+        {
+          "text": "follow",
+          "startMs": 65575,
+          "endMs": 65900
+        },
+        {
+          "text": "it",
+          "startMs": 65925,
+          "endMs": 66000
+        },
+        {
+          "text": "online.",
+          "startMs": 66025,
+          "endMs": 66550
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Perfect. Will she have to pay anything when it arrives?",
+      "key": true,
+      "startMs": 68088,
+      "endMs": 71838,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 68088,
+          "endMs": 68788
+        },
+        {
+          "text": "Will",
+          "startMs": 69638,
+          "endMs": 69825
+        },
+        {
+          "text": "she",
+          "startMs": 69838,
+          "endMs": 69988
+        },
+        {
+          "text": "have",
+          "startMs": 70000,
+          "endMs": 70200
+        },
+        {
+          "text": "to",
+          "startMs": 70213,
+          "endMs": 70313
+        },
+        {
+          "text": "pay",
+          "startMs": 70325,
+          "endMs": 70538
+        },
+        {
+          "text": "anything",
+          "startMs": 70550,
+          "endMs": 70963
+        },
+        {
+          "text": "when",
+          "startMs": 70975,
+          "endMs": 71100
+        },
+        {
+          "text": "it",
+          "startMs": 71113,
+          "endMs": 71175
+        },
+        {
+          "text": "arrives?",
+          "startMs": 71188,
+          "endMs": 71838
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "clerk",
+      "text": "Sometimes the country charges import taxes, but for gifts under that value, it's usually nothing.",
+      "startMs": 73350,
+      "endMs": 78663,
+      "words": [
+        {
+          "text": "Sometimes",
+          "startMs": 73350,
+          "endMs": 73925
+        },
+        {
+          "text": "the",
+          "startMs": 73950,
+          "endMs": 74063
+        },
+        {
+          "text": "country",
+          "startMs": 74088,
+          "endMs": 74425
+        },
+        {
+          "text": "charges",
+          "startMs": 74450,
+          "endMs": 74863
+        },
+        {
+          "text": "import",
+          "startMs": 74888,
+          "endMs": 75238
+        },
+        {
+          "text": "taxes,",
+          "startMs": 75263,
+          "endMs": 75713
+        },
+        {
+          "text": "but",
+          "startMs": 76000,
+          "endMs": 76163
+        },
+        {
+          "text": "for",
+          "startMs": 76188,
+          "endMs": 76338
+        },
+        {
+          "text": "gifts",
+          "startMs": 76363,
+          "endMs": 76638
+        },
+        {
+          "text": "under",
+          "startMs": 76663,
+          "endMs": 76888
+        },
+        {
+          "text": "that",
+          "startMs": 76900,
+          "endMs": 77075
+        },
+        {
+          "text": "value,",
+          "startMs": 77088,
+          "endMs": 77475
+        },
+        {
+          "text": "it's",
+          "startMs": 77638,
+          "endMs": 77813
+        },
+        {
+          "text": "usually",
+          "startMs": 77838,
+          "endMs": 78238
+        },
+        {
+          "text": "nothing.",
+          "startMs": 78263,
+          "endMs": 78663
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Send a package and choose a shipping speed",
+    "Fill in customs information",
+    "Ask about tracking and extra costs"
+  ],
+  "preListening": [
+    "Have you ever sent a package to another country?",
+    "What can make international shipping expensive?"
+  ],
+  "opinions": [
+    "Express shipping is worth the extra cost for gifts.",
+    "Shipping insurance is a waste of money.",
+    "Customs forms are confusing."
+  ],
+  "vocabulary": [
+    {
+      "term": "international",
+      "meaning": "Between different countries.",
+      "example": "Since it's international…"
+    },
+    {
+      "term": "customs form",
+      "meaning": "A document listing what's inside a package for another country.",
+      "example": "fill out a customs form"
+    },
+    {
+      "term": "value",
+      "meaning": "How much something is worth.",
+      "example": "What's the total value?"
+    },
+    {
+      "term": "standard / express",
+      "meaning": "Normal speed / fast speed.",
+      "example": "standard or express"
+    },
+    {
+      "term": "insurance",
+      "meaning": "Protection that pays if something is lost or damaged.",
+      "example": "add insurance"
+    },
+    {
+      "term": "tracking number",
+      "meaning": "A code to follow a package online.",
+      "example": "The tracking number is at the top."
+    },
+    {
+      "term": "import taxes",
+      "meaning": "Money a country charges on things coming in.",
+      "example": "import taxes"
+    },
+    {
+      "term": "I'd better…",
+      "meaning": "I should (to avoid a problem).",
+      "example": "I'd better go with express.",
+      "kind": "idiom"
+    },
+    {
+      "term": "better safe than sorry",
+      "meaning": "It's wise to be careful.",
+      "example": "Yes, please. Better safe than sorry.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Who is the package for?",
+      "choices": [
+        "Her sister",
+        "Her mom",
+        "A friend",
+        "Her boss"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why does Aria choose express?",
+      "choices": [
+        "It's cheaper",
+        "Her mom's birthday is in ten days",
+        "It's safer",
+        "The clerk insists"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "How much is insurance?",
+      "choices": [
+        "Two dollars",
+        "Eight dollars",
+        "Forty-five dollars",
+        "Ninety dollars"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You need to choose between two options. What's a good question?",
+      "choices": [
+        "What's the difference in price and time?",
+        "Smart choice.",
+        "Here you go."
+      ],
+      "answer": 0,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Customs forms",
+      "body": "For international packages, you list each item and its value. Gifts often have lower import taxes, but rules depend on the destination country.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Practice comparing two options: \"What's the difference in…?\"",
+    "Describe a package you'd send: what's inside and its value."
+  ],
+  "retell": {
+    "prompt": "Tell your mom how you sent her package.",
+    "keyPoints": [
+      "clothes and a few books",
+      "a customs form",
+      "express so it arrives before her birthday",
+      "insurance and a tracking number"
+    ]
+  },
+  "investigation": [
+    "Look up the price to send a small package from your city to another country.",
+    "Find a customs form online and read what it asks for."
+  ],
+  "related": [
+    "urgent-care",
+    "bank-account"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 79500
+}

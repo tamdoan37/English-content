@@ -1,0 +1,1958 @@
+{
+  "id": "podcast-interview",
+  "title": "Being Interviewed on a Local Podcast",
+  "level": "advanced",
+  "topicId": "leisure",
+  "summary": "Telling your story clearly and handling follow-up questions on a podcast.",
+  "sceneKey": "soundwave",
+  "scene": {
+    "description": "A small recording studio with two microphones."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "host",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Podcast Host"
+    },
+    {
+      "id": "guest",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Guest"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "host",
+      "text": "Welcome back to Neighbors, the show about people making our city better. Today I'm here with Aria, who started a free bike repair program. Aria, welcome.",
+      "key": true,
+      "startMs": 50,
+      "endMs": 10238,
+      "words": [
+        {
+          "text": "Welcome",
+          "startMs": 50,
+          "endMs": 425
+        },
+        {
+          "text": "back",
+          "startMs": 438,
+          "endMs": 650
+        },
+        {
+          "text": "to",
+          "startMs": 663,
+          "endMs": 763
+        },
+        {
+          "text": "Neighbors,",
+          "startMs": 775,
+          "endMs": 1263
+        },
+        {
+          "text": "the",
+          "startMs": 1450,
+          "endMs": 1563
+        },
+        {
+          "text": "show",
+          "startMs": 1575,
+          "endMs": 1850
+        },
+        {
+          "text": "about",
+          "startMs": 1863,
+          "endMs": 2125
+        },
+        {
+          "text": "people",
+          "startMs": 2138,
+          "endMs": 2400
+        },
+        {
+          "text": "making",
+          "startMs": 2413,
+          "endMs": 2750
+        },
+        {
+          "text": "our",
+          "startMs": 2763,
+          "endMs": 2875
+        },
+        {
+          "text": "city",
+          "startMs": 2888,
+          "endMs": 3163
+        },
+        {
+          "text": "better.",
+          "startMs": 3175,
+          "endMs": 3588
+        },
+        {
+          "text": "Today",
+          "startMs": 4463,
+          "endMs": 4850
+        },
+        {
+          "text": "I'm",
+          "startMs": 4863,
+          "endMs": 5013
+        },
+        {
+          "text": "here",
+          "startMs": 5025,
+          "endMs": 5250
+        },
+        {
+          "text": "with",
+          "startMs": 5263,
+          "endMs": 5413
+        },
+        {
+          "text": "Aria,",
+          "startMs": 5425,
+          "endMs": 5863
+        },
+        {
+          "text": "who",
+          "startMs": 6075,
+          "endMs": 6200
+        },
+        {
+          "text": "started",
+          "startMs": 6213,
+          "endMs": 6575
+        },
+        {
+          "text": "a",
+          "startMs": 6588,
+          "endMs": 6638
+        },
+        {
+          "text": "free",
+          "startMs": 6650,
+          "endMs": 6913
+        },
+        {
+          "text": "bike",
+          "startMs": 6925,
+          "endMs": 7188
+        },
+        {
+          "text": "repair",
+          "startMs": 7200,
+          "endMs": 7525
+        },
+        {
+          "text": "program.",
+          "startMs": 7538,
+          "endMs": 8088
+        },
+        {
+          "text": "Aria,",
+          "startMs": 8963,
+          "endMs": 9425
+        },
+        {
+          "text": "welcome.",
+          "startMs": 9675,
+          "endMs": 10238
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guest",
+      "text": "Thanks for having me. I'm a longtime listener, so this is a little surreal.",
+      "key": true,
+      "direction": "laughing",
+      "startMs": 11738,
+      "endMs": 16625,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 11738,
+          "endMs": 12075
+        },
+        {
+          "text": "for",
+          "startMs": 12088,
+          "endMs": 12213
+        },
+        {
+          "text": "having",
+          "startMs": 12225,
+          "endMs": 12563
+        },
+        {
+          "text": "me.",
+          "startMs": 12575,
+          "endMs": 12850
+        },
+        {
+          "text": "I'm",
+          "startMs": 13713,
+          "endMs": 13913
+        },
+        {
+          "text": "a",
+          "startMs": 13925,
+          "endMs": 13988
+        },
+        {
+          "text": "longtime",
+          "startMs": 14000,
+          "endMs": 14575
+        },
+        {
+          "text": "listener,",
+          "startMs": 14588,
+          "endMs": 15050
+        },
+        {
+          "text": "so",
+          "startMs": 15213,
+          "endMs": 15325
+        },
+        {
+          "text": "this",
+          "startMs": 15338,
+          "endMs": 15550
+        },
+        {
+          "text": "is",
+          "startMs": 15563,
+          "endMs": 15675
+        },
+        {
+          "text": "a",
+          "startMs": 15688,
+          "endMs": 15763
+        },
+        {
+          "text": "little",
+          "startMs": 15775,
+          "endMs": 16063
+        },
+        {
+          "text": "surreal.",
+          "startMs": 16075,
+          "endMs": 16625
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "host",
+      "text": "Let's start at the beginning. How did the bike program get started?",
+      "startMs": 18138,
+      "endMs": 22100,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 18138,
+          "endMs": 18400
+        },
+        {
+          "text": "start",
+          "startMs": 18413,
+          "endMs": 18700
+        },
+        {
+          "text": "at",
+          "startMs": 18713,
+          "endMs": 18775
+        },
+        {
+          "text": "the",
+          "startMs": 18788,
+          "endMs": 18863
+        },
+        {
+          "text": "beginning.",
+          "startMs": 18875,
+          "endMs": 19413
+        },
+        {
+          "text": "How",
+          "startMs": 20275,
+          "endMs": 20475
+        },
+        {
+          "text": "did",
+          "startMs": 20488,
+          "endMs": 20625
+        },
+        {
+          "text": "the",
+          "startMs": 20638,
+          "endMs": 20725
+        },
+        {
+          "text": "bike",
+          "startMs": 20738,
+          "endMs": 21013
+        },
+        {
+          "text": "program",
+          "startMs": 21025,
+          "endMs": 21413
+        },
+        {
+          "text": "get",
+          "startMs": 21425,
+          "endMs": 21588
+        },
+        {
+          "text": "started?",
+          "startMs": 21600,
+          "endMs": 22100
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guest",
+      "text": "About three years ago, I noticed a lot of kids in my neighborhood had bikes, but most of them were broken. Flat tires, loose chains. Nobody could afford to fix them, so the bikes just sat there.",
+      "startMs": 23625,
+      "endMs": 36388,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 23625,
+          "endMs": 23988
+        },
+        {
+          "text": "three",
+          "startMs": 24000,
+          "endMs": 24225
+        },
+        {
+          "text": "years",
+          "startMs": 24238,
+          "endMs": 24500
+        },
+        {
+          "text": "ago,",
+          "startMs": 24513,
+          "endMs": 24863
+        },
+        {
+          "text": "I",
+          "startMs": 25050,
+          "endMs": 25138
+        },
+        {
+          "text": "noticed",
+          "startMs": 25150,
+          "endMs": 25588
+        },
+        {
+          "text": "a",
+          "startMs": 25600,
+          "endMs": 25663
+        },
+        {
+          "text": "lot",
+          "startMs": 25675,
+          "endMs": 25913
+        },
+        {
+          "text": "of",
+          "startMs": 25925,
+          "endMs": 26025
+        },
+        {
+          "text": "kids",
+          "startMs": 26038,
+          "endMs": 26363
+        },
+        {
+          "text": "in",
+          "startMs": 26375,
+          "endMs": 26438
+        },
+        {
+          "text": "my",
+          "startMs": 26450,
+          "endMs": 26550
+        },
+        {
+          "text": "neighborhood",
+          "startMs": 26563,
+          "endMs": 27050
+        },
+        {
+          "text": "had",
+          "startMs": 27063,
+          "endMs": 27300
+        },
+        {
+          "text": "bikes,",
+          "startMs": 27313,
+          "endMs": 27800
+        },
+        {
+          "text": "but",
+          "startMs": 28000,
+          "endMs": 28138
+        },
+        {
+          "text": "most",
+          "startMs": 28150,
+          "endMs": 28450
+        },
+        {
+          "text": "of",
+          "startMs": 28463,
+          "endMs": 28525
+        },
+        {
+          "text": "them",
+          "startMs": 28538,
+          "endMs": 28675
+        },
+        {
+          "text": "were",
+          "startMs": 28688,
+          "endMs": 28800
+        },
+        {
+          "text": "broken.",
+          "startMs": 28813,
+          "endMs": 29325
+        },
+        {
+          "text": "Flat",
+          "startMs": 30200,
+          "endMs": 30588
+        },
+        {
+          "text": "tires,",
+          "startMs": 30600,
+          "endMs": 31100
+        },
+        {
+          "text": "loose",
+          "startMs": 31288,
+          "endMs": 31575
+        },
+        {
+          "text": "chains.",
+          "startMs": 31588,
+          "endMs": 32213
+        },
+        {
+          "text": "Nobody",
+          "startMs": 33075,
+          "endMs": 33538
+        },
+        {
+          "text": "could",
+          "startMs": 33550,
+          "endMs": 33700
+        },
+        {
+          "text": "afford",
+          "startMs": 33713,
+          "endMs": 34038
+        },
+        {
+          "text": "to",
+          "startMs": 34050,
+          "endMs": 34125
+        },
+        {
+          "text": "fix",
+          "startMs": 34138,
+          "endMs": 34438
+        },
+        {
+          "text": "them,",
+          "startMs": 34450,
+          "endMs": 34688
+        },
+        {
+          "text": "so",
+          "startMs": 34850,
+          "endMs": 34988
+        },
+        {
+          "text": "the",
+          "startMs": 35000,
+          "endMs": 35100
+        },
+        {
+          "text": "bikes",
+          "startMs": 35113,
+          "endMs": 35450
+        },
+        {
+          "text": "just",
+          "startMs": 35463,
+          "endMs": 35700
+        },
+        {
+          "text": "sat",
+          "startMs": 35713,
+          "endMs": 36013
+        },
+        {
+          "text": "there.",
+          "startMs": 36025,
+          "endMs": 36388
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guest",
+      "text": "I'd fixed bikes in college, so one Saturday, I set up a table in the park with my tools. I thought maybe five kids would come. Thirty showed up.",
+      "key": true,
+      "startMs": 37913,
+      "endMs": 47975,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 37913,
+          "endMs": 38150
+        },
+        {
+          "text": "fixed",
+          "startMs": 38163,
+          "endMs": 38525
+        },
+        {
+          "text": "bikes",
+          "startMs": 38538,
+          "endMs": 38850
+        },
+        {
+          "text": "in",
+          "startMs": 38863,
+          "endMs": 38975
+        },
+        {
+          "text": "college,",
+          "startMs": 38988,
+          "endMs": 39450
+        },
+        {
+          "text": "so",
+          "startMs": 39613,
+          "endMs": 39788
+        },
+        {
+          "text": "one",
+          "startMs": 39800,
+          "endMs": 40050
+        },
+        {
+          "text": "Saturday,",
+          "startMs": 40063,
+          "endMs": 40625
+        },
+        {
+          "text": "I",
+          "startMs": 40950,
+          "endMs": 41075
+        },
+        {
+          "text": "set",
+          "startMs": 41088,
+          "endMs": 41338
+        },
+        {
+          "text": "up",
+          "startMs": 41350,
+          "endMs": 41450
+        },
+        {
+          "text": "a",
+          "startMs": 41463,
+          "endMs": 41538
+        },
+        {
+          "text": "table",
+          "startMs": 41550,
+          "endMs": 41888
+        },
+        {
+          "text": "in",
+          "startMs": 41900,
+          "endMs": 41963
+        },
+        {
+          "text": "the",
+          "startMs": 41975,
+          "endMs": 42050
+        },
+        {
+          "text": "park",
+          "startMs": 42063,
+          "endMs": 42338
+        },
+        {
+          "text": "with",
+          "startMs": 42350,
+          "endMs": 42475
+        },
+        {
+          "text": "my",
+          "startMs": 42488,
+          "endMs": 42625
+        },
+        {
+          "text": "tools.",
+          "startMs": 42638,
+          "endMs": 43225
+        },
+        {
+          "text": "I",
+          "startMs": 44100,
+          "endMs": 44263
+        },
+        {
+          "text": "thought",
+          "startMs": 44275,
+          "endMs": 44538
+        },
+        {
+          "text": "maybe",
+          "startMs": 44550,
+          "endMs": 44850
+        },
+        {
+          "text": "five",
+          "startMs": 44863,
+          "endMs": 45200
+        },
+        {
+          "text": "kids",
+          "startMs": 45213,
+          "endMs": 45525
+        },
+        {
+          "text": "would",
+          "startMs": 45538,
+          "endMs": 45675
+        },
+        {
+          "text": "come.",
+          "startMs": 45688,
+          "endMs": 46075
+        },
+        {
+          "text": "Thirty",
+          "startMs": 46950,
+          "endMs": 47313
+        },
+        {
+          "text": "showed",
+          "startMs": 47325,
+          "endMs": 47600
+        },
+        {
+          "text": "up.",
+          "startMs": 47613,
+          "endMs": 47975
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "host",
+      "text": "Thirty! That must've been a surprise. What happened next?",
+      "startMs": 49488,
+      "endMs": 54300,
+      "words": [
+        {
+          "text": "Thirty!",
+          "startMs": 49488,
+          "endMs": 49963
+        },
+        {
+          "text": "That",
+          "startMs": 50813,
+          "endMs": 51088
+        },
+        {
+          "text": "must've",
+          "startMs": 51100,
+          "endMs": 51450
+        },
+        {
+          "text": "been",
+          "startMs": 51463,
+          "endMs": 51600
+        },
+        {
+          "text": "a",
+          "startMs": 51613,
+          "endMs": 51650
+        },
+        {
+          "text": "surprise.",
+          "startMs": 51663,
+          "endMs": 52413
+        },
+        {
+          "text": "What",
+          "startMs": 53275,
+          "endMs": 53450
+        },
+        {
+          "text": "happened",
+          "startMs": 53463,
+          "endMs": 53825
+        },
+        {
+          "text": "next?",
+          "startMs": 53838,
+          "endMs": 54300
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guest",
+      "text": "I realized I couldn't do it alone, so I posted online asking for volunteers. Now we have twelve regular volunteers, and we've fixed over two thousand bikes.",
+      "key": true,
+      "startMs": 55825,
+      "endMs": 66263,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 55825,
+          "endMs": 55963
+        },
+        {
+          "text": "realized",
+          "startMs": 55975,
+          "endMs": 56525
+        },
+        {
+          "text": "I",
+          "startMs": 56538,
+          "endMs": 56625
+        },
+        {
+          "text": "couldn't",
+          "startMs": 56638,
+          "endMs": 56963
+        },
+        {
+          "text": "do",
+          "startMs": 56975,
+          "endMs": 57113
+        },
+        {
+          "text": "it",
+          "startMs": 57125,
+          "endMs": 57213
+        },
+        {
+          "text": "alone,",
+          "startMs": 57225,
+          "endMs": 57700
+        },
+        {
+          "text": "so",
+          "startMs": 58063,
+          "endMs": 58225
+        },
+        {
+          "text": "I",
+          "startMs": 58238,
+          "endMs": 58300
+        },
+        {
+          "text": "posted",
+          "startMs": 58313,
+          "endMs": 58788
+        },
+        {
+          "text": "online",
+          "startMs": 58800,
+          "endMs": 59250
+        },
+        {
+          "text": "asking",
+          "startMs": 59263,
+          "endMs": 59675
+        },
+        {
+          "text": "for",
+          "startMs": 59688,
+          "endMs": 59825
+        },
+        {
+          "text": "volunteers.",
+          "startMs": 59838,
+          "endMs": 60700
+        },
+        {
+          "text": "Now",
+          "startMs": 61563,
+          "endMs": 61863
+        },
+        {
+          "text": "we",
+          "startMs": 61875,
+          "endMs": 62000
+        },
+        {
+          "text": "have",
+          "startMs": 62013,
+          "endMs": 62238
+        },
+        {
+          "text": "twelve",
+          "startMs": 62250,
+          "endMs": 62638
+        },
+        {
+          "text": "regular",
+          "startMs": 62650,
+          "endMs": 63063
+        },
+        {
+          "text": "volunteers,",
+          "startMs": 63075,
+          "endMs": 63850
+        },
+        {
+          "text": "and",
+          "startMs": 64100,
+          "endMs": 64250
+        },
+        {
+          "text": "we've",
+          "startMs": 64263,
+          "endMs": 64438
+        },
+        {
+          "text": "fixed",
+          "startMs": 64450,
+          "endMs": 64875
+        },
+        {
+          "text": "over",
+          "startMs": 64888,
+          "endMs": 65075
+        },
+        {
+          "text": "two",
+          "startMs": 65088,
+          "endMs": 65275
+        },
+        {
+          "text": "thousand",
+          "startMs": 65288,
+          "endMs": 65700
+        },
+        {
+          "text": "bikes.",
+          "startMs": 65713,
+          "endMs": 66263
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "host",
+      "text": "That's amazing. Let me push a little, though. Some people would say teaching kids to fix bikes is nice, but it doesn't solve bigger problems. How would you respond to that?",
+      "startMs": 67775,
+      "endMs": 79213,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 67775,
+          "endMs": 68138
+        },
+        {
+          "text": "amazing.",
+          "startMs": 68150,
+          "endMs": 68788
+        },
+        {
+          "text": "Let",
+          "startMs": 69650,
+          "endMs": 69825
+        },
+        {
+          "text": "me",
+          "startMs": 69838,
+          "endMs": 69925
+        },
+        {
+          "text": "push",
+          "startMs": 69938,
+          "endMs": 70175
+        },
+        {
+          "text": "a",
+          "startMs": 70188,
+          "endMs": 70250
+        },
+        {
+          "text": "little,",
+          "startMs": 70263,
+          "endMs": 70550
+        },
+        {
+          "text": "though.",
+          "startMs": 70713,
+          "endMs": 71038
+        },
+        {
+          "text": "Some",
+          "startMs": 71900,
+          "endMs": 72225
+        },
+        {
+          "text": "people",
+          "startMs": 72238,
+          "endMs": 72513
+        },
+        {
+          "text": "would",
+          "startMs": 72525,
+          "endMs": 72663
+        },
+        {
+          "text": "say",
+          "startMs": 72675,
+          "endMs": 72863
+        },
+        {
+          "text": "teaching",
+          "startMs": 72875,
+          "endMs": 73275
+        },
+        {
+          "text": "kids",
+          "startMs": 73288,
+          "endMs": 73575
+        },
+        {
+          "text": "to",
+          "startMs": 73588,
+          "endMs": 73675
+        },
+        {
+          "text": "fix",
+          "startMs": 73688,
+          "endMs": 73963
+        },
+        {
+          "text": "bikes",
+          "startMs": 73975,
+          "endMs": 74313
+        },
+        {
+          "text": "is",
+          "startMs": 74325,
+          "endMs": 74463
+        },
+        {
+          "text": "nice,",
+          "startMs": 74475,
+          "endMs": 74913
+        },
+        {
+          "text": "but",
+          "startMs": 75113,
+          "endMs": 75225
+        },
+        {
+          "text": "it",
+          "startMs": 75238,
+          "endMs": 75338
+        },
+        {
+          "text": "doesn't",
+          "startMs": 75350,
+          "endMs": 75663
+        },
+        {
+          "text": "solve",
+          "startMs": 75675,
+          "endMs": 76038
+        },
+        {
+          "text": "bigger",
+          "startMs": 76050,
+          "endMs": 76313
+        },
+        {
+          "text": "problems.",
+          "startMs": 76325,
+          "endMs": 76975
+        },
+        {
+          "text": "How",
+          "startMs": 77850,
+          "endMs": 78050
+        },
+        {
+          "text": "would",
+          "startMs": 78063,
+          "endMs": 78200
+        },
+        {
+          "text": "you",
+          "startMs": 78213,
+          "endMs": 78313
+        },
+        {
+          "text": "respond",
+          "startMs": 78325,
+          "endMs": 78775
+        },
+        {
+          "text": "to",
+          "startMs": 78788,
+          "endMs": 78875
+        },
+        {
+          "text": "that?",
+          "startMs": 78888,
+          "endMs": 79213
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guest",
+      "text": "That's a fair question. I don't think we're solving everything. But for a lot of these kids, a working bike means they can get to school, to a job, or to practice on their own. It's a small thing that opens doors.",
+      "key": true,
+      "startMs": 80725,
+      "endMs": 94425,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 80725,
+          "endMs": 81038
+        },
+        {
+          "text": "a",
+          "startMs": 81050,
+          "endMs": 81125
+        },
+        {
+          "text": "fair",
+          "startMs": 81138,
+          "endMs": 81413
+        },
+        {
+          "text": "question.",
+          "startMs": 81425,
+          "endMs": 82025
+        },
+        {
+          "text": "I",
+          "startMs": 82888,
+          "endMs": 83013
+        },
+        {
+          "text": "don't",
+          "startMs": 83025,
+          "endMs": 83300
+        },
+        {
+          "text": "think",
+          "startMs": 83313,
+          "endMs": 83513
+        },
+        {
+          "text": "we're",
+          "startMs": 83525,
+          "endMs": 83638
+        },
+        {
+          "text": "solving",
+          "startMs": 83650,
+          "endMs": 84075
+        },
+        {
+          "text": "everything.",
+          "startMs": 84088,
+          "endMs": 84688
+        },
+        {
+          "text": "But",
+          "startMs": 85563,
+          "endMs": 85775
+        },
+        {
+          "text": "for",
+          "startMs": 85788,
+          "endMs": 85963
+        },
+        {
+          "text": "a",
+          "startMs": 85975,
+          "endMs": 86038
+        },
+        {
+          "text": "lot",
+          "startMs": 86050,
+          "endMs": 86288
+        },
+        {
+          "text": "of",
+          "startMs": 86300,
+          "endMs": 86375
+        },
+        {
+          "text": "these",
+          "startMs": 86388,
+          "endMs": 86588
+        },
+        {
+          "text": "kids,",
+          "startMs": 86600,
+          "endMs": 87025
+        },
+        {
+          "text": "a",
+          "startMs": 87238,
+          "endMs": 87275
+        },
+        {
+          "text": "working",
+          "startMs": 87288,
+          "endMs": 87663
+        },
+        {
+          "text": "bike",
+          "startMs": 87675,
+          "endMs": 87963
+        },
+        {
+          "text": "means",
+          "startMs": 87975,
+          "endMs": 88263
+        },
+        {
+          "text": "they",
+          "startMs": 88275,
+          "endMs": 88388
+        },
+        {
+          "text": "can",
+          "startMs": 88400,
+          "endMs": 88550
+        },
+        {
+          "text": "get",
+          "startMs": 88563,
+          "endMs": 88725
+        },
+        {
+          "text": "to",
+          "startMs": 88738,
+          "endMs": 88825
+        },
+        {
+          "text": "school,",
+          "startMs": 88838,
+          "endMs": 89275
+        },
+        {
+          "text": "to",
+          "startMs": 89388,
+          "endMs": 89500
+        },
+        {
+          "text": "a",
+          "startMs": 89513,
+          "endMs": 89588
+        },
+        {
+          "text": "job,",
+          "startMs": 89600,
+          "endMs": 89988
+        },
+        {
+          "text": "or",
+          "startMs": 90200,
+          "endMs": 90288
+        },
+        {
+          "text": "to",
+          "startMs": 90300,
+          "endMs": 90400
+        },
+        {
+          "text": "practice",
+          "startMs": 90413,
+          "endMs": 90863
+        },
+        {
+          "text": "on",
+          "startMs": 90875,
+          "endMs": 91000
+        },
+        {
+          "text": "their",
+          "startMs": 91013,
+          "endMs": 91175
+        },
+        {
+          "text": "own.",
+          "startMs": 91188,
+          "endMs": 91538
+        },
+        {
+          "text": "It's",
+          "startMs": 92400,
+          "endMs": 92600
+        },
+        {
+          "text": "a",
+          "startMs": 92613,
+          "endMs": 92688
+        },
+        {
+          "text": "small",
+          "startMs": 92700,
+          "endMs": 93025
+        },
+        {
+          "text": "thing",
+          "startMs": 93038,
+          "endMs": 93300
+        },
+        {
+          "text": "that",
+          "startMs": 93313,
+          "endMs": 93463
+        },
+        {
+          "text": "opens",
+          "startMs": 93475,
+          "endMs": 93850
+        },
+        {
+          "text": "doors.",
+          "startMs": 93863,
+          "endMs": 94425
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "host",
+      "text": "I like that. What's been the hardest part?",
+      "startMs": 95938,
+      "endMs": 98913,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 95938,
+          "endMs": 96075
+        },
+        {
+          "text": "like",
+          "startMs": 96088,
+          "endMs": 96350
+        },
+        {
+          "text": "that.",
+          "startMs": 96363,
+          "endMs": 96713
+        },
+        {
+          "text": "What's",
+          "startMs": 97575,
+          "endMs": 97838
+        },
+        {
+          "text": "been",
+          "startMs": 97850,
+          "endMs": 98025
+        },
+        {
+          "text": "the",
+          "startMs": 98038,
+          "endMs": 98100
+        },
+        {
+          "text": "hardest",
+          "startMs": 98113,
+          "endMs": 98525
+        },
+        {
+          "text": "part?",
+          "startMs": 98538,
+          "endMs": 98913
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "guest",
+      "text": "Honestly, funding. Tools and parts aren't cheap. For a while, I was paying for most of it myself, which wasn't sustainable.",
+      "startMs": 100438,
+      "endMs": 109288,
+      "words": [
+        {
+          "text": "Honestly,",
+          "startMs": 100438,
+          "endMs": 101125
+        },
+        {
+          "text": "funding.",
+          "startMs": 101288,
+          "endMs": 101825
+        },
+        {
+          "text": "Tools",
+          "startMs": 102700,
+          "endMs": 103138
+        },
+        {
+          "text": "and",
+          "startMs": 103150,
+          "endMs": 103263
+        },
+        {
+          "text": "parts",
+          "startMs": 103275,
+          "endMs": 103600
+        },
+        {
+          "text": "aren't",
+          "startMs": 103613,
+          "endMs": 103850
+        },
+        {
+          "text": "cheap.",
+          "startMs": 103863,
+          "endMs": 104350
+        },
+        {
+          "text": "For",
+          "startMs": 105213,
+          "endMs": 105463
+        },
+        {
+          "text": "a",
+          "startMs": 105475,
+          "endMs": 105550
+        },
+        {
+          "text": "while,",
+          "startMs": 105563,
+          "endMs": 105963
+        },
+        {
+          "text": "I",
+          "startMs": 106150,
+          "endMs": 106188
+        },
+        {
+          "text": "was",
+          "startMs": 106200,
+          "endMs": 106363
+        },
+        {
+          "text": "paying",
+          "startMs": 106375,
+          "endMs": 106663
+        },
+        {
+          "text": "for",
+          "startMs": 106675,
+          "endMs": 106800
+        },
+        {
+          "text": "most",
+          "startMs": 106813,
+          "endMs": 107113
+        },
+        {
+          "text": "of",
+          "startMs": 107125,
+          "endMs": 107188
+        },
+        {
+          "text": "it",
+          "startMs": 107200,
+          "endMs": 107300
+        },
+        {
+          "text": "myself,",
+          "startMs": 107313,
+          "endMs": 107850
+        },
+        {
+          "text": "which",
+          "startMs": 108013,
+          "endMs": 108200
+        },
+        {
+          "text": "wasn't",
+          "startMs": 108213,
+          "endMs": 108538
+        },
+        {
+          "text": "sustainable.",
+          "startMs": 108550,
+          "endMs": 109288
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "host",
+      "text": "How did you fix that?",
+      "startMs": 110800,
+      "endMs": 111938,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 110800,
+          "endMs": 111000
+        },
+        {
+          "text": "did",
+          "startMs": 111013,
+          "endMs": 111175
+        },
+        {
+          "text": "you",
+          "startMs": 111188,
+          "endMs": 111300
+        },
+        {
+          "text": "fix",
+          "startMs": 111313,
+          "endMs": 111600
+        },
+        {
+          "text": "that?",
+          "startMs": 111613,
+          "endMs": 111938
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "guest",
+      "text": "A local bike shop offered us parts at cost, and we started a small monthly donation program. It's not glamorous, but it keeps us going.",
+      "startMs": 113450,
+      "endMs": 122050,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 113450,
+          "endMs": 113588
+        },
+        {
+          "text": "local",
+          "startMs": 113600,
+          "endMs": 113963
+        },
+        {
+          "text": "bike",
+          "startMs": 113975,
+          "endMs": 114238
+        },
+        {
+          "text": "shop",
+          "startMs": 114250,
+          "endMs": 114575
+        },
+        {
+          "text": "offered",
+          "startMs": 114588,
+          "endMs": 114888
+        },
+        {
+          "text": "us",
+          "startMs": 114900,
+          "endMs": 115050
+        },
+        {
+          "text": "parts",
+          "startMs": 115063,
+          "endMs": 115400
+        },
+        {
+          "text": "at",
+          "startMs": 115413,
+          "endMs": 115500
+        },
+        {
+          "text": "cost,",
+          "startMs": 115513,
+          "endMs": 115950
+        },
+        {
+          "text": "and",
+          "startMs": 116225,
+          "endMs": 116325
+        },
+        {
+          "text": "we",
+          "startMs": 116338,
+          "endMs": 116438
+        },
+        {
+          "text": "started",
+          "startMs": 116450,
+          "endMs": 116825
+        },
+        {
+          "text": "a",
+          "startMs": 116838,
+          "endMs": 116900
+        },
+        {
+          "text": "small",
+          "startMs": 116913,
+          "endMs": 117263
+        },
+        {
+          "text": "monthly",
+          "startMs": 117275,
+          "endMs": 117625
+        },
+        {
+          "text": "donation",
+          "startMs": 117638,
+          "endMs": 118125
+        },
+        {
+          "text": "program.",
+          "startMs": 118138,
+          "endMs": 118725
+        },
+        {
+          "text": "It's",
+          "startMs": 119588,
+          "endMs": 119813
+        },
+        {
+          "text": "not",
+          "startMs": 119825,
+          "endMs": 120063
+        },
+        {
+          "text": "glamorous,",
+          "startMs": 120075,
+          "endMs": 120725
+        },
+        {
+          "text": "but",
+          "startMs": 120888,
+          "endMs": 121025
+        },
+        {
+          "text": "it",
+          "startMs": 121038,
+          "endMs": 121138
+        },
+        {
+          "text": "keeps",
+          "startMs": 121150,
+          "endMs": 121425
+        },
+        {
+          "text": "us",
+          "startMs": 121438,
+          "endMs": 121588
+        },
+        {
+          "text": "going.",
+          "startMs": 121600,
+          "endMs": 122050
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "host",
+      "text": "Before we wrap up, how can listeners help?",
+      "startMs": 123575,
+      "endMs": 125925,
+      "words": [
+        {
+          "text": "Before",
+          "startMs": 123575,
+          "endMs": 123975
+        },
+        {
+          "text": "we",
+          "startMs": 123988,
+          "endMs": 124125
+        },
+        {
+          "text": "wrap",
+          "startMs": 124138,
+          "endMs": 124413
+        },
+        {
+          "text": "up,",
+          "startMs": 124425,
+          "endMs": 124650
+        },
+        {
+          "text": "how",
+          "startMs": 124850,
+          "endMs": 125000
+        },
+        {
+          "text": "can",
+          "startMs": 125013,
+          "endMs": 125175
+        },
+        {
+          "text": "listeners",
+          "startMs": 125188,
+          "endMs": 125588
+        },
+        {
+          "text": "help?",
+          "startMs": 125600,
+          "endMs": 125925
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "guest",
+      "text": "Come volunteer, even once. You don't need to know anything about bikes. We'll teach you. And if you have an old bike in your garage, we'll give it a second life.",
+      "startMs": 127438,
+      "endMs": 138663,
+      "words": [
+        {
+          "text": "Come",
+          "startMs": 127438,
+          "endMs": 127688
+        },
+        {
+          "text": "volunteer,",
+          "startMs": 127700,
+          "endMs": 128375
+        },
+        {
+          "text": "even",
+          "startMs": 128575,
+          "endMs": 128825
+        },
+        {
+          "text": "once.",
+          "startMs": 128838,
+          "endMs": 129363
+        },
+        {
+          "text": "You",
+          "startMs": 130238,
+          "endMs": 130400
+        },
+        {
+          "text": "don't",
+          "startMs": 130413,
+          "endMs": 130613
+        },
+        {
+          "text": "need",
+          "startMs": 130625,
+          "endMs": 130813
+        },
+        {
+          "text": "to",
+          "startMs": 130825,
+          "endMs": 130913
+        },
+        {
+          "text": "know",
+          "startMs": 130925,
+          "endMs": 131125
+        },
+        {
+          "text": "anything",
+          "startMs": 131138,
+          "endMs": 131563
+        },
+        {
+          "text": "about",
+          "startMs": 131575,
+          "endMs": 131850
+        },
+        {
+          "text": "bikes.",
+          "startMs": 131863,
+          "endMs": 132425
+        },
+        {
+          "text": "We'll",
+          "startMs": 133300,
+          "endMs": 133563
+        },
+        {
+          "text": "teach",
+          "startMs": 133575,
+          "endMs": 133863
+        },
+        {
+          "text": "you.",
+          "startMs": 133875,
+          "endMs": 134175
+        },
+        {
+          "text": "And",
+          "startMs": 135038,
+          "endMs": 135238
+        },
+        {
+          "text": "if",
+          "startMs": 135250,
+          "endMs": 135375
+        },
+        {
+          "text": "you",
+          "startMs": 135388,
+          "endMs": 135488
+        },
+        {
+          "text": "have",
+          "startMs": 135500,
+          "endMs": 135688
+        },
+        {
+          "text": "an",
+          "startMs": 135700,
+          "endMs": 135800
+        },
+        {
+          "text": "old",
+          "startMs": 135813,
+          "endMs": 136075
+        },
+        {
+          "text": "bike",
+          "startMs": 136088,
+          "endMs": 136363
+        },
+        {
+          "text": "in",
+          "startMs": 136375,
+          "endMs": 136463
+        },
+        {
+          "text": "your",
+          "startMs": 136475,
+          "endMs": 136588
+        },
+        {
+          "text": "garage,",
+          "startMs": 136600,
+          "endMs": 137138
+        },
+        {
+          "text": "we'll",
+          "startMs": 137363,
+          "endMs": 137513
+        },
+        {
+          "text": "give",
+          "startMs": 137525,
+          "endMs": 137700
+        },
+        {
+          "text": "it",
+          "startMs": 137713,
+          "endMs": 137788
+        },
+        {
+          "text": "a",
+          "startMs": 137800,
+          "endMs": 137850
+        },
+        {
+          "text": "second",
+          "startMs": 137863,
+          "endMs": 138200
+        },
+        {
+          "text": "life.",
+          "startMs": 138213,
+          "endMs": 138663
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Tell your story with a clear beginning, middle and turning point",
+    "Answer a challenging question calmly",
+    "End with a clear call to action"
+  ],
+  "preListening": [
+    "If someone interviewed you, what story would you tell?",
+    "How do you answer someone who doubts your idea?"
+  ],
+  "opinions": [
+    "Small projects can make a big difference.",
+    "Podcasts are a great way to learn English.",
+    "Everyone should volunteer at least once a year."
+  ],
+  "vocabulary": [
+    {
+      "term": "longtime",
+      "meaning": "For a long time.",
+      "example": "I'm a longtime listener."
+    },
+    {
+      "term": "surreal",
+      "meaning": "Strange, like a dream.",
+      "example": "this is a little surreal"
+    },
+    {
+      "term": "afford",
+      "meaning": "Have enough money for.",
+      "example": "Nobody could afford to fix them."
+    },
+    {
+      "term": "volunteers",
+      "meaning": "People who work for free to help.",
+      "example": "twelve regular volunteers"
+    },
+    {
+      "term": "push",
+      "meaning": "Ask harder questions.",
+      "example": "Let me push a little, though."
+    },
+    {
+      "term": "funding",
+      "meaning": "Money for a project.",
+      "example": "Honestly, funding."
+    },
+    {
+      "term": "sustainable",
+      "meaning": "Able to continue for a long time.",
+      "example": "which wasn't sustainable"
+    },
+    {
+      "term": "at cost",
+      "meaning": "For the price the seller paid, without profit.",
+      "example": "parts at cost"
+    },
+    {
+      "term": "open doors",
+      "meaning": "Create new opportunities.",
+      "example": "It's a small thing that opens doors.",
+      "kind": "idiom"
+    },
+    {
+      "term": "give (something) a second life",
+      "meaning": "Make something useful again.",
+      "example": "we'll give it a second life",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What did Aria start?",
+      "choices": [
+        "A bike shop",
+        "A free bike repair program",
+        "A cycling team",
+        "A podcast"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "How many kids came the first day?",
+      "choices": [
+        "Five",
+        "Twelve",
+        "Thirty",
+        "Two thousand"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "How does she answer the doubt about \"bigger problems\"?",
+      "choices": [
+        "She agrees it's useless",
+        "A working bike helps kids reach school, jobs and practice",
+        "She gets upset",
+        "She changes the topic"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What was the hardest part?",
+      "choices": [
+        "Finding kids",
+        "Funding",
+        "Finding a place",
+        "Weather"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q5",
+      "question": "An interviewer challenges your idea. What's a strong start to your answer?",
+      "choices": [
+        "That's a fair question. I don't think we're solving everything. But…",
+        "You're wrong.",
+        "No comment."
+      ],
+      "answer": 0,
+      "lineId": "l9",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "A turning point",
+      "body": "\"I thought maybe five kids would come. Thirty showed up\" is the story's turning point. Good stories have a moment where something unexpected happens.",
+      "lineId": "l5"
+    },
+    {
+      "title": "Call to action",
+      "body": "Ending with simple, specific ways to help (\"Come volunteer, even once\") is how US interviews and talks often finish.",
+      "lineId": "l15"
+    }
+  ],
+  "postListening": [
+    "Tell the story of something you started, with a turning point, in one minute.",
+    "End a short talk with a clear call to action."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the podcast episode you heard.",
+    "keyPoints": [
+      "kids had broken bikes",
+      "thirty kids came the first day",
+      "twelve volunteers and two thousand bikes fixed",
+      "funding from a bike shop and monthly donations"
+    ]
+  },
+  "investigation": [
+    "Find a local podcast and listen to five minutes. Write down two questions the host asks.",
+    "Record yourself telling a one-minute story about something you're proud of."
+  ],
+  "related": [
+    "community-theater",
+    "concert-ticket-problem"
+  ],
+  "durationMs": 139475
+}

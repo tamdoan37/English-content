@@ -1,0 +1,795 @@
+{
+  "id": "table-for-two",
+  "title": "Getting a Table",
+  "level": "beginner",
+  "topicId": "food-dining",
+  "summary": "Waiting for a table, ordering drinks and food, and asking for the check.",
+  "sceneKey": "diner_booth",
+  "scene": {
+    "description": "A friendly neighborhood restaurant on a Friday night."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "host",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Host and Server"
+    },
+    {
+      "id": "guest",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Guest"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "host",
+      "text": "Good evening! How many in your party?",
+      "startMs": 50,
+      "endMs": 2725,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 50,
+          "endMs": 238
+        },
+        {
+          "text": "evening!",
+          "startMs": 250,
+          "endMs": 713
+        },
+        {
+          "text": "How",
+          "startMs": 1575,
+          "endMs": 1750
+        },
+        {
+          "text": "many",
+          "startMs": 1763,
+          "endMs": 2000
+        },
+        {
+          "text": "in",
+          "startMs": 2013,
+          "endMs": 2100
+        },
+        {
+          "text": "your",
+          "startMs": 2113,
+          "endMs": 2225
+        },
+        {
+          "text": "party?",
+          "startMs": 2238,
+          "endMs": 2725
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guest",
+      "text": "Just two, please. Do you have a table?",
+      "key": true,
+      "startMs": 4238,
+      "endMs": 7475,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 4238,
+          "endMs": 4500
+        },
+        {
+          "text": "two,",
+          "startMs": 4525,
+          "endMs": 4750
+        },
+        {
+          "text": "please.",
+          "startMs": 4963,
+          "endMs": 5500
+        },
+        {
+          "text": "Do",
+          "startMs": 6388,
+          "endMs": 6525
+        },
+        {
+          "text": "you",
+          "startMs": 6538,
+          "endMs": 6675
+        },
+        {
+          "text": "have",
+          "startMs": 6688,
+          "endMs": 6863
+        },
+        {
+          "text": "a",
+          "startMs": 6875,
+          "endMs": 6950
+        },
+        {
+          "text": "table?",
+          "startMs": 6975,
+          "endMs": 7475
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "host",
+      "text": "There's a short wait, about ten minutes. Is that okay?",
+      "startMs": 9000,
+      "endMs": 12988,
+      "words": [
+        {
+          "text": "There's",
+          "startMs": 9000,
+          "endMs": 9238
+        },
+        {
+          "text": "a",
+          "startMs": 9250,
+          "endMs": 9300
+        },
+        {
+          "text": "short",
+          "startMs": 9313,
+          "endMs": 9625
+        },
+        {
+          "text": "wait,",
+          "startMs": 9638,
+          "endMs": 10000
+        },
+        {
+          "text": "about",
+          "startMs": 10188,
+          "endMs": 10450
+        },
+        {
+          "text": "ten",
+          "startMs": 10463,
+          "endMs": 10675
+        },
+        {
+          "text": "minutes.",
+          "startMs": 10688,
+          "endMs": 11238
+        },
+        {
+          "text": "Is",
+          "startMs": 12100,
+          "endMs": 12288
+        },
+        {
+          "text": "that",
+          "startMs": 12300,
+          "endMs": 12488
+        },
+        {
+          "text": "okay?",
+          "startMs": 12500,
+          "endMs": 12988
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guest",
+      "text": "That's fine. We'll wait at the bar.",
+      "key": true,
+      "startMs": 14500,
+      "endMs": 17450,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 14500,
+          "endMs": 14838
+        },
+        {
+          "text": "fine.",
+          "startMs": 14850,
+          "endMs": 15275
+        },
+        {
+          "text": "We'll",
+          "startMs": 16138,
+          "endMs": 16488
+        },
+        {
+          "text": "wait",
+          "startMs": 16513,
+          "endMs": 16725
+        },
+        {
+          "text": "at",
+          "startMs": 16750,
+          "endMs": 16838
+        },
+        {
+          "text": "the",
+          "startMs": 16863,
+          "endMs": 16975
+        },
+        {
+          "text": "bar.",
+          "startMs": 16988,
+          "endMs": 17450
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "host",
+      "text": "Your table is ready. Follow me. Can I start you off with something to drink?",
+      "startMs": 18988,
+      "endMs": 24513,
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 18988,
+          "endMs": 19200
+        },
+        {
+          "text": "table",
+          "startMs": 19213,
+          "endMs": 19588
+        },
+        {
+          "text": "is",
+          "startMs": 19600,
+          "endMs": 19738
+        },
+        {
+          "text": "ready.",
+          "startMs": 19750,
+          "endMs": 20175
+        },
+        {
+          "text": "Follow",
+          "startMs": 21038,
+          "endMs": 21425
+        },
+        {
+          "text": "me.",
+          "startMs": 21438,
+          "endMs": 21775
+        },
+        {
+          "text": "Can",
+          "startMs": 22638,
+          "endMs": 22800
+        },
+        {
+          "text": "I",
+          "startMs": 22813,
+          "endMs": 22875
+        },
+        {
+          "text": "start",
+          "startMs": 22888,
+          "endMs": 23188
+        },
+        {
+          "text": "you",
+          "startMs": 23200,
+          "endMs": 23313
+        },
+        {
+          "text": "off",
+          "startMs": 23325,
+          "endMs": 23488
+        },
+        {
+          "text": "with",
+          "startMs": 23500,
+          "endMs": 23600
+        },
+        {
+          "text": "something",
+          "startMs": 23613,
+          "endMs": 23925
+        },
+        {
+          "text": "to",
+          "startMs": 23938,
+          "endMs": 24025
+        },
+        {
+          "text": "drink?",
+          "startMs": 24038,
+          "endMs": 24513
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guest",
+      "text": "Two iced teas, please. And could we get the chicken pasta and a large salad to share?",
+      "key": true,
+      "startMs": 26025,
+      "endMs": 31600,
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 26025,
+          "endMs": 26238
+        },
+        {
+          "text": "iced",
+          "startMs": 26263,
+          "endMs": 26475
+        },
+        {
+          "text": "teas,",
+          "startMs": 26500,
+          "endMs": 26900
+        },
+        {
+          "text": "please.",
+          "startMs": 27075,
+          "endMs": 27575
+        },
+        {
+          "text": "And",
+          "startMs": 28463,
+          "endMs": 28638
+        },
+        {
+          "text": "could",
+          "startMs": 28663,
+          "endMs": 28838
+        },
+        {
+          "text": "we",
+          "startMs": 28863,
+          "endMs": 28975
+        },
+        {
+          "text": "get",
+          "startMs": 29000,
+          "endMs": 29150
+        },
+        {
+          "text": "the",
+          "startMs": 29175,
+          "endMs": 29275
+        },
+        {
+          "text": "chicken",
+          "startMs": 29288,
+          "endMs": 29650
+        },
+        {
+          "text": "pasta",
+          "startMs": 29675,
+          "endMs": 30100
+        },
+        {
+          "text": "and",
+          "startMs": 30125,
+          "endMs": 30250
+        },
+        {
+          "text": "a",
+          "startMs": 30275,
+          "endMs": 30325
+        },
+        {
+          "text": "large",
+          "startMs": 30338,
+          "endMs": 30650
+        },
+        {
+          "text": "salad",
+          "startMs": 30675,
+          "endMs": 31025
+        },
+        {
+          "text": "to",
+          "startMs": 31050,
+          "endMs": 31125
+        },
+        {
+          "text": "share?",
+          "startMs": 31138,
+          "endMs": 31600
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "host",
+      "text": "Great choices. I'll put that in for you.",
+      "startMs": 33125,
+      "endMs": 36225,
+      "words": [
+        {
+          "text": "Great",
+          "startMs": 33125,
+          "endMs": 33413
+        },
+        {
+          "text": "choices.",
+          "startMs": 33425,
+          "endMs": 34138
+        },
+        {
+          "text": "I'll",
+          "startMs": 35000,
+          "endMs": 35150
+        },
+        {
+          "text": "put",
+          "startMs": 35163,
+          "endMs": 35363
+        },
+        {
+          "text": "that",
+          "startMs": 35375,
+          "endMs": 35563
+        },
+        {
+          "text": "in",
+          "startMs": 35575,
+          "endMs": 35700
+        },
+        {
+          "text": "for",
+          "startMs": 35713,
+          "endMs": 35875
+        },
+        {
+          "text": "you.",
+          "startMs": 35888,
+          "endMs": 36225
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guest",
+      "text": "Everything was delicious. Could we get the check, please?",
+      "key": true,
+      "startMs": 37738,
+      "endMs": 41713,
+      "words": [
+        {
+          "text": "Everything",
+          "startMs": 37738,
+          "endMs": 38288
+        },
+        {
+          "text": "was",
+          "startMs": 38313,
+          "endMs": 38500
+        },
+        {
+          "text": "delicious.",
+          "startMs": 38525,
+          "endMs": 39188
+        },
+        {
+          "text": "Could",
+          "startMs": 40050,
+          "endMs": 40238
+        },
+        {
+          "text": "we",
+          "startMs": 40263,
+          "endMs": 40375
+        },
+        {
+          "text": "get",
+          "startMs": 40400,
+          "endMs": 40575
+        },
+        {
+          "text": "the",
+          "startMs": 40600,
+          "endMs": 40700
+        },
+        {
+          "text": "check,",
+          "startMs": 40713,
+          "endMs": 41075
+        },
+        {
+          "text": "please?",
+          "startMs": 41238,
+          "endMs": 41713
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "host",
+      "text": "Of course. Would you like it together or separate?",
+      "startMs": 43250,
+      "endMs": 46625,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 43250,
+          "endMs": 43413
+        },
+        {
+          "text": "course.",
+          "startMs": 43425,
+          "endMs": 44013
+        },
+        {
+          "text": "Would",
+          "startMs": 44875,
+          "endMs": 45038
+        },
+        {
+          "text": "you",
+          "startMs": 45050,
+          "endMs": 45163
+        },
+        {
+          "text": "like",
+          "startMs": 45175,
+          "endMs": 45375
+        },
+        {
+          "text": "it",
+          "startMs": 45388,
+          "endMs": 45475
+        },
+        {
+          "text": "together",
+          "startMs": 45488,
+          "endMs": 45925
+        },
+        {
+          "text": "or",
+          "startMs": 45938,
+          "endMs": 46050
+        },
+        {
+          "text": "separate?",
+          "startMs": 46063,
+          "endMs": 46625
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guest",
+      "text": "Together is fine. I'll pay by card.",
+      "key": true,
+      "startMs": 48138,
+      "endMs": 51275,
+      "words": [
+        {
+          "text": "Together",
+          "startMs": 48138,
+          "endMs": 48638
+        },
+        {
+          "text": "is",
+          "startMs": 48663,
+          "endMs": 48775
+        },
+        {
+          "text": "fine.",
+          "startMs": 48800,
+          "endMs": 49200
+        },
+        {
+          "text": "I'll",
+          "startMs": 50088,
+          "endMs": 50363
+        },
+        {
+          "text": "pay",
+          "startMs": 50375,
+          "endMs": 50575
+        },
+        {
+          "text": "by",
+          "startMs": 50588,
+          "endMs": 50763
+        },
+        {
+          "text": "card.",
+          "startMs": 50788,
+          "endMs": 51275
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "host",
+      "text": "Perfect. Thanks for coming in. Have a good night!",
+      "startMs": 52813,
+      "endMs": 57213,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 52813,
+          "endMs": 53475
+        },
+        {
+          "text": "Thanks",
+          "startMs": 54338,
+          "endMs": 54650
+        },
+        {
+          "text": "for",
+          "startMs": 54663,
+          "endMs": 54800
+        },
+        {
+          "text": "coming",
+          "startMs": 54813,
+          "endMs": 55150
+        },
+        {
+          "text": "in.",
+          "startMs": 55163,
+          "endMs": 55450
+        },
+        {
+          "text": "Have",
+          "startMs": 56313,
+          "endMs": 56488
+        },
+        {
+          "text": "a",
+          "startMs": 56500,
+          "endMs": 56563
+        },
+        {
+          "text": "good",
+          "startMs": 56575,
+          "endMs": 56750
+        },
+        {
+          "text": "night!",
+          "startMs": 56763,
+          "endMs": 57213
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for a table",
+    "Order drinks and food",
+    "Ask for the check and pay"
+  ],
+  "preListening": [
+    "What do you say when you arrive at a restaurant?",
+    "How do you ask for the bill in your language?"
+  ],
+  "opinions": [
+    "Waiting for a table is worth it for good food.",
+    "Sharing dishes is more fun than ordering alone.",
+    "Paying together is easier than paying separately."
+  ],
+  "vocabulary": [
+    {
+      "term": "party",
+      "meaning": "A group of people eating together.",
+      "example": "How many in your party?"
+    },
+    {
+      "term": "a short wait",
+      "meaning": "A little time before you can sit.",
+      "example": "There's a short wait."
+    },
+    {
+      "term": "share",
+      "meaning": "Eat or use together.",
+      "example": "a large salad to share"
+    },
+    {
+      "term": "check",
+      "meaning": "The bill at a restaurant.",
+      "example": "Could we get the check, please?"
+    },
+    {
+      "term": "separate",
+      "meaning": "Not together; each person pays alone.",
+      "example": "together or separate?"
+    },
+    {
+      "term": "start (someone) off",
+      "meaning": "Begin with something.",
+      "example": "Can I start you off with something to drink?",
+      "kind": "idiom"
+    },
+    {
+      "term": "put that in",
+      "meaning": "Send the order to the kitchen.",
+      "example": "I'll put that in for you.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How long is the wait?",
+      "choices": [
+        "No wait",
+        "About ten minutes",
+        "About an hour",
+        "Thirty minutes"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What do they drink?",
+      "choices": [
+        "Coffee",
+        "Two iced teas",
+        "Water",
+        "Lemonade"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "How does Guy pay?",
+      "choices": [
+        "Cash",
+        "By card",
+        "Separate",
+        "By app"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "You've finished eating and want to pay. What do you say?",
+      "choices": [
+        "Could we get the check, please?",
+        "How many in your party?",
+        "Follow me."
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"The check\"",
+      "body": "In the US, people usually say \"the check\" at restaurants. \"The bill\" is understood too. Servers usually wait for you to ask.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Ask for a table for your group.",
+    "Ask for the check and say how you'll pay."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about dinner.",
+    "keyPoints": [
+      "a table for two",
+      "a ten-minute wait",
+      "chicken pasta and a salad",
+      "paid together by card"
+    ]
+  },
+  "investigation": [
+    "Look at a restaurant menu online and choose what you'd order.",
+    "Find out how much people usually tip at US restaurants."
+  ],
+  "related": [
+    "drive-thru",
+    "pizza-by-phone"
+  ],
+  "nextChallenge": "splitting-the-bill",
+  "durationMs": 58025
+}

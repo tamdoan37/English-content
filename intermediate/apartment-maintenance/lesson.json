@@ -1,0 +1,1243 @@
+{
+  "id": "apartment-maintenance",
+  "title": "Reporting a Problem to the Landlord",
+  "level": "intermediate",
+  "topicId": "home-housing",
+  "summary": "Calling the building manager about a leak and setting up a repair.",
+  "sceneKey": "apartment_window",
+  "scene": {
+    "description": "A small apartment kitchen with a bucket under the sink."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "tenant",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Tenant"
+    },
+    {
+      "id": "manager",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Property Manager"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "manager",
+      "text": "Maple Court Apartments, this is Jenny.",
+      "startMs": 50,
+      "endMs": 2525,
+      "words": [
+        {
+          "text": "Maple",
+          "startMs": 50,
+          "endMs": 650
+        },
+        {
+          "text": "Court",
+          "startMs": 663,
+          "endMs": 1263
+        },
+        {
+          "text": "Apartments,",
+          "startMs": 1375,
+          "endMs": 1563
+        },
+        {
+          "text": "this",
+          "startMs": 1575,
+          "endMs": 1713
+        },
+        {
+          "text": "is",
+          "startMs": 1725,
+          "endMs": 2225
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 2225,
+          "endMs": 2525
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "tenant",
+      "text": "Hi Jenny, it's Guy in unit 3C. I think there's a leak under my kitchen sink.",
+      "key": true,
+      "startMs": 3738,
+      "endMs": 9188,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 3738,
+          "endMs": 3975
+        },
+        {
+          "text": "Jenny,",
+          "startMs": 4000,
+          "endMs": 4338
+        },
+        {
+          "text": "it's",
+          "startMs": 4575,
+          "endMs": 4738
+        },
+        {
+          "text": "Guy",
+          "startMs": 4750,
+          "endMs": 4963
+        },
+        {
+          "text": "in",
+          "startMs": 4975,
+          "endMs": 5100
+        },
+        {
+          "text": "unit",
+          "startMs": 5125,
+          "endMs": 5425
+        },
+        {
+          "text": "3C.",
+          "startMs": 5450,
+          "endMs": 6125
+        },
+        {
+          "text": "I",
+          "startMs": 7013,
+          "endMs": 7138
+        },
+        {
+          "text": "think",
+          "startMs": 7150,
+          "endMs": 7363
+        },
+        {
+          "text": "there's",
+          "startMs": 7388,
+          "endMs": 7588
+        },
+        {
+          "text": "a",
+          "startMs": 7613,
+          "endMs": 7675
+        },
+        {
+          "text": "leak",
+          "startMs": 7700,
+          "endMs": 7963
+        },
+        {
+          "text": "under",
+          "startMs": 7975,
+          "endMs": 8188
+        },
+        {
+          "text": "my",
+          "startMs": 8213,
+          "endMs": 8350
+        },
+        {
+          "text": "kitchen",
+          "startMs": 8375,
+          "endMs": 8750
+        },
+        {
+          "text": "sink.",
+          "startMs": 8775,
+          "endMs": 9188
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "manager",
+      "text": "Oh no. How bad is it?",
+      "startMs": 10713,
+      "endMs": 13138,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 10713,
+          "endMs": 10875
+        },
+        {
+          "text": "no.",
+          "startMs": 10888,
+          "endMs": 11363
+        },
+        {
+          "text": "How",
+          "startMs": 12225,
+          "endMs": 12413
+        },
+        {
+          "text": "bad",
+          "startMs": 12425,
+          "endMs": 12675
+        },
+        {
+          "text": "is",
+          "startMs": 12688,
+          "endMs": 12825
+        },
+        {
+          "text": "it?",
+          "startMs": 12838,
+          "endMs": 13138
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "tenant",
+      "text": "It's not flooding or anything, but it's dripping pretty steadily. I put a bucket under it for now.",
+      "key": true,
+      "startMs": 14650,
+      "endMs": 20763,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 14650,
+          "endMs": 14875
+        },
+        {
+          "text": "not",
+          "startMs": 14888,
+          "endMs": 15075
+        },
+        {
+          "text": "flooding",
+          "startMs": 15100,
+          "endMs": 15513
+        },
+        {
+          "text": "or",
+          "startMs": 15538,
+          "endMs": 15663
+        },
+        {
+          "text": "anything,",
+          "startMs": 15688,
+          "endMs": 16138
+        },
+        {
+          "text": "but",
+          "startMs": 16413,
+          "endMs": 16538
+        },
+        {
+          "text": "it's",
+          "startMs": 16550,
+          "endMs": 16700
+        },
+        {
+          "text": "dripping",
+          "startMs": 16713,
+          "endMs": 17113
+        },
+        {
+          "text": "pretty",
+          "startMs": 17138,
+          "endMs": 17425
+        },
+        {
+          "text": "steadily.",
+          "startMs": 17450,
+          "endMs": 18038
+        },
+        {
+          "text": "I",
+          "startMs": 18913,
+          "endMs": 19088
+        },
+        {
+          "text": "put",
+          "startMs": 19100,
+          "endMs": 19275
+        },
+        {
+          "text": "a",
+          "startMs": 19300,
+          "endMs": 19363
+        },
+        {
+          "text": "bucket",
+          "startMs": 19388,
+          "endMs": 19738
+        },
+        {
+          "text": "under",
+          "startMs": 19763,
+          "endMs": 20063
+        },
+        {
+          "text": "it",
+          "startMs": 20088,
+          "endMs": 20163
+        },
+        {
+          "text": "for",
+          "startMs": 20188,
+          "endMs": 20375
+        },
+        {
+          "text": "now.",
+          "startMs": 20388,
+          "endMs": 20763
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "manager",
+      "text": "Good call. Can you turn off the water valve under the sink? It should be a little handle on the pipe.",
+      "startMs": 22300,
+      "endMs": 28750,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 22300,
+          "endMs": 22513
+        },
+        {
+          "text": "call.",
+          "startMs": 22525,
+          "endMs": 22988
+        },
+        {
+          "text": "Can",
+          "startMs": 23850,
+          "endMs": 24025
+        },
+        {
+          "text": "you",
+          "startMs": 24038,
+          "endMs": 24138
+        },
+        {
+          "text": "turn",
+          "startMs": 24150,
+          "endMs": 24363
+        },
+        {
+          "text": "off",
+          "startMs": 24375,
+          "endMs": 24500
+        },
+        {
+          "text": "the",
+          "startMs": 24513,
+          "endMs": 24613
+        },
+        {
+          "text": "water",
+          "startMs": 24625,
+          "endMs": 24913
+        },
+        {
+          "text": "valve",
+          "startMs": 24925,
+          "endMs": 25188
+        },
+        {
+          "text": "under",
+          "startMs": 25200,
+          "endMs": 25375
+        },
+        {
+          "text": "the",
+          "startMs": 25388,
+          "endMs": 25488
+        },
+        {
+          "text": "sink?",
+          "startMs": 25500,
+          "endMs": 26000
+        },
+        {
+          "text": "It",
+          "startMs": 26863,
+          "endMs": 27013
+        },
+        {
+          "text": "should",
+          "startMs": 27025,
+          "endMs": 27188
+        },
+        {
+          "text": "be",
+          "startMs": 27200,
+          "endMs": 27325
+        },
+        {
+          "text": "a",
+          "startMs": 27338,
+          "endMs": 27400
+        },
+        {
+          "text": "little",
+          "startMs": 27413,
+          "endMs": 27675
+        },
+        {
+          "text": "handle",
+          "startMs": 27688,
+          "endMs": 28038
+        },
+        {
+          "text": "on",
+          "startMs": 28050,
+          "endMs": 28163
+        },
+        {
+          "text": "the",
+          "startMs": 28175,
+          "endMs": 28250
+        },
+        {
+          "text": "pipe.",
+          "startMs": 28263,
+          "endMs": 28750
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "tenant",
+      "text": "Hang on, let me check.",
+      "direction": "pause",
+      "startMs": 30963,
+      "endMs": 32513,
+      "words": [
+        {
+          "text": "Hang",
+          "startMs": 30963,
+          "endMs": 31263
+        },
+        {
+          "text": "on,",
+          "startMs": 31288,
+          "endMs": 31488
+        },
+        {
+          "text": "let",
+          "startMs": 31725,
+          "endMs": 31900
+        },
+        {
+          "text": "me",
+          "startMs": 31913,
+          "endMs": 32025
+        },
+        {
+          "text": "check.",
+          "startMs": 32050,
+          "endMs": 32513
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "tenant",
+      "text": "Okay, I turned it. The dripping slowed way down.",
+      "startMs": 34038,
+      "endMs": 37775,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 34038,
+          "endMs": 34488
+        },
+        {
+          "text": "I",
+          "startMs": 34675,
+          "endMs": 34813
+        },
+        {
+          "text": "turned",
+          "startMs": 34838,
+          "endMs": 35163
+        },
+        {
+          "text": "it.",
+          "startMs": 35175,
+          "endMs": 35363
+        },
+        {
+          "text": "The",
+          "startMs": 36225,
+          "endMs": 36375
+        },
+        {
+          "text": "dripping",
+          "startMs": 36400,
+          "endMs": 36788
+        },
+        {
+          "text": "slowed",
+          "startMs": 36800,
+          "endMs": 37138
+        },
+        {
+          "text": "way",
+          "startMs": 37150,
+          "endMs": 37325
+        },
+        {
+          "text": "down.",
+          "startMs": 37350,
+          "endMs": 37775
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "manager",
+      "text": "Perfect. I'll put in a work order. Our maintenance guy can come by tomorrow between nine and noon. Does that work?",
+      "startMs": 39300,
+      "endMs": 47663,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 39300,
+          "endMs": 39963
+        },
+        {
+          "text": "I'll",
+          "startMs": 40825,
+          "endMs": 40988
+        },
+        {
+          "text": "put",
+          "startMs": 41000,
+          "endMs": 41188
+        },
+        {
+          "text": "in",
+          "startMs": 41200,
+          "endMs": 41288
+        },
+        {
+          "text": "a",
+          "startMs": 41300,
+          "endMs": 41350
+        },
+        {
+          "text": "work",
+          "startMs": 41363,
+          "endMs": 41625
+        },
+        {
+          "text": "order.",
+          "startMs": 41638,
+          "endMs": 42063
+        },
+        {
+          "text": "Our",
+          "startMs": 42925,
+          "endMs": 43088
+        },
+        {
+          "text": "maintenance",
+          "startMs": 43100,
+          "endMs": 43563
+        },
+        {
+          "text": "guy",
+          "startMs": 43575,
+          "endMs": 43763
+        },
+        {
+          "text": "can",
+          "startMs": 43775,
+          "endMs": 43950
+        },
+        {
+          "text": "come",
+          "startMs": 43963,
+          "endMs": 44150
+        },
+        {
+          "text": "by",
+          "startMs": 44163,
+          "endMs": 44275
+        },
+        {
+          "text": "tomorrow",
+          "startMs": 44288,
+          "endMs": 44775
+        },
+        {
+          "text": "between",
+          "startMs": 44788,
+          "endMs": 45138
+        },
+        {
+          "text": "nine",
+          "startMs": 45150,
+          "endMs": 45425
+        },
+        {
+          "text": "and",
+          "startMs": 45438,
+          "endMs": 45550
+        },
+        {
+          "text": "noon.",
+          "startMs": 45563,
+          "endMs": 45988
+        },
+        {
+          "text": "Does",
+          "startMs": 46850,
+          "endMs": 47025
+        },
+        {
+          "text": "that",
+          "startMs": 47038,
+          "endMs": 47225
+        },
+        {
+          "text": "work?",
+          "startMs": 47238,
+          "endMs": 47663
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "tenant",
+      "text": "I have to be at work by nine. Is it okay if he lets himself in?",
+      "key": true,
+      "startMs": 49175,
+      "endMs": 53600,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 49175,
+          "endMs": 49350
+        },
+        {
+          "text": "have",
+          "startMs": 49375,
+          "endMs": 49550
+        },
+        {
+          "text": "to",
+          "startMs": 49563,
+          "endMs": 49650
+        },
+        {
+          "text": "be",
+          "startMs": 49663,
+          "endMs": 49800
+        },
+        {
+          "text": "at",
+          "startMs": 49825,
+          "endMs": 49925
+        },
+        {
+          "text": "work",
+          "startMs": 49950,
+          "endMs": 50175
+        },
+        {
+          "text": "by",
+          "startMs": 50188,
+          "endMs": 50300
+        },
+        {
+          "text": "nine.",
+          "startMs": 50325,
+          "endMs": 50763
+        },
+        {
+          "text": "Is",
+          "startMs": 51638,
+          "endMs": 51813
+        },
+        {
+          "text": "it",
+          "startMs": 51838,
+          "endMs": 51950
+        },
+        {
+          "text": "okay",
+          "startMs": 51975,
+          "endMs": 52300
+        },
+        {
+          "text": "if",
+          "startMs": 52325,
+          "endMs": 52438
+        },
+        {
+          "text": "he",
+          "startMs": 52463,
+          "endMs": 52563
+        },
+        {
+          "text": "lets",
+          "startMs": 52588,
+          "endMs": 52825
+        },
+        {
+          "text": "himself",
+          "startMs": 52838,
+          "endMs": 53275
+        },
+        {
+          "text": "in?",
+          "startMs": 53288,
+          "endMs": 53600
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "manager",
+      "text": "Sure, as long as you give permission. He'll leave a note when he's done.",
+      "startMs": 55138,
+      "endMs": 59688,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 55138,
+          "endMs": 55688
+        },
+        {
+          "text": "as",
+          "startMs": 55838,
+          "endMs": 55975
+        },
+        {
+          "text": "long",
+          "startMs": 55988,
+          "endMs": 56213
+        },
+        {
+          "text": "as",
+          "startMs": 56225,
+          "endMs": 56325
+        },
+        {
+          "text": "you",
+          "startMs": 56338,
+          "endMs": 56425
+        },
+        {
+          "text": "give",
+          "startMs": 56438,
+          "endMs": 56600
+        },
+        {
+          "text": "permission.",
+          "startMs": 56613,
+          "endMs": 57275
+        },
+        {
+          "text": "He'll",
+          "startMs": 58138,
+          "endMs": 58375
+        },
+        {
+          "text": "leave",
+          "startMs": 58388,
+          "endMs": 58538
+        },
+        {
+          "text": "a",
+          "startMs": 58550,
+          "endMs": 58600
+        },
+        {
+          "text": "note",
+          "startMs": 58613,
+          "endMs": 58913
+        },
+        {
+          "text": "when",
+          "startMs": 58925,
+          "endMs": 59038
+        },
+        {
+          "text": "he's",
+          "startMs": 59050,
+          "endMs": 59225
+        },
+        {
+          "text": "done.",
+          "startMs": 59238,
+          "endMs": 59688
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "tenant",
+      "text": "That's fine. Oh, and while I've got you, the heater in the bedroom has been making a weird clicking noise.",
+      "startMs": 61200,
+      "endMs": 67350,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 61200,
+          "endMs": 61538
+        },
+        {
+          "text": "fine.",
+          "startMs": 61550,
+          "endMs": 61975
+        },
+        {
+          "text": "Oh,",
+          "startMs": 62838,
+          "endMs": 63125
+        },
+        {
+          "text": "and",
+          "startMs": 63400,
+          "endMs": 63550
+        },
+        {
+          "text": "while",
+          "startMs": 63575,
+          "endMs": 63763
+        },
+        {
+          "text": "I've",
+          "startMs": 63775,
+          "endMs": 63875
+        },
+        {
+          "text": "got",
+          "startMs": 63900,
+          "endMs": 64125
+        },
+        {
+          "text": "you,",
+          "startMs": 64150,
+          "endMs": 64300
+        },
+        {
+          "text": "the",
+          "startMs": 64425,
+          "endMs": 64525
+        },
+        {
+          "text": "heater",
+          "startMs": 64538,
+          "endMs": 64850
+        },
+        {
+          "text": "in",
+          "startMs": 64875,
+          "endMs": 64938
+        },
+        {
+          "text": "the",
+          "startMs": 64963,
+          "endMs": 65063
+        },
+        {
+          "text": "bedroom",
+          "startMs": 65088,
+          "endMs": 65450
+        },
+        {
+          "text": "has",
+          "startMs": 65475,
+          "endMs": 65638
+        },
+        {
+          "text": "been",
+          "startMs": 65663,
+          "endMs": 65825
+        },
+        {
+          "text": "making",
+          "startMs": 65850,
+          "endMs": 66163
+        },
+        {
+          "text": "a",
+          "startMs": 66175,
+          "endMs": 66238
+        },
+        {
+          "text": "weird",
+          "startMs": 66250,
+          "endMs": 66513
+        },
+        {
+          "text": "clicking",
+          "startMs": 66538,
+          "endMs": 66913
+        },
+        {
+          "text": "noise.",
+          "startMs": 66938,
+          "endMs": 67350
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "manager",
+      "text": "I'll add that to the order so he can take a look at both.",
+      "startMs": 68888,
+      "endMs": 71525,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 68888,
+          "endMs": 69075
+        },
+        {
+          "text": "add",
+          "startMs": 69088,
+          "endMs": 69225
+        },
+        {
+          "text": "that",
+          "startMs": 69238,
+          "endMs": 69413
+        },
+        {
+          "text": "to",
+          "startMs": 69425,
+          "endMs": 69500
+        },
+        {
+          "text": "the",
+          "startMs": 69513,
+          "endMs": 69625
+        },
+        {
+          "text": "order",
+          "startMs": 69638,
+          "endMs": 69988
+        },
+        {
+          "text": "so",
+          "startMs": 70000,
+          "endMs": 70138
+        },
+        {
+          "text": "he",
+          "startMs": 70150,
+          "endMs": 70275
+        },
+        {
+          "text": "can",
+          "startMs": 70288,
+          "endMs": 70425
+        },
+        {
+          "text": "take",
+          "startMs": 70438,
+          "endMs": 70638
+        },
+        {
+          "text": "a",
+          "startMs": 70650,
+          "endMs": 70700
+        },
+        {
+          "text": "look",
+          "startMs": 70713,
+          "endMs": 70925
+        },
+        {
+          "text": "at",
+          "startMs": 70938,
+          "endMs": 71038
+        },
+        {
+          "text": "both.",
+          "startMs": 71050,
+          "endMs": 71525
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "tenant",
+      "text": "Thanks. I really appreciate you getting on this so quickly.",
+      "key": true,
+      "startMs": 73038,
+      "endMs": 77138,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 73038,
+          "endMs": 73650
+        },
+        {
+          "text": "I",
+          "startMs": 74500,
+          "endMs": 74675
+        },
+        {
+          "text": "really",
+          "startMs": 74700,
+          "endMs": 75000
+        },
+        {
+          "text": "appreciate",
+          "startMs": 75025,
+          "endMs": 75613
+        },
+        {
+          "text": "you",
+          "startMs": 75638,
+          "endMs": 75750
+        },
+        {
+          "text": "getting",
+          "startMs": 75775,
+          "endMs": 76088
+        },
+        {
+          "text": "on",
+          "startMs": 76113,
+          "endMs": 76225
+        },
+        {
+          "text": "this",
+          "startMs": 76250,
+          "endMs": 76413
+        },
+        {
+          "text": "so",
+          "startMs": 76438,
+          "endMs": 76625
+        },
+        {
+          "text": "quickly.",
+          "startMs": 76638,
+          "endMs": 77138
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "manager",
+      "text": "Of course. Just give me a call if it gets any worse overnight.",
+      "key": true,
+      "startMs": 78675,
+      "endMs": 82763,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 78675,
+          "endMs": 78838
+        },
+        {
+          "text": "course.",
+          "startMs": 78850,
+          "endMs": 79438
+        },
+        {
+          "text": "Just",
+          "startMs": 80300,
+          "endMs": 80563
+        },
+        {
+          "text": "give",
+          "startMs": 80575,
+          "endMs": 80700
+        },
+        {
+          "text": "me",
+          "startMs": 80713,
+          "endMs": 80838
+        },
+        {
+          "text": "a",
+          "startMs": 80850,
+          "endMs": 80913
+        },
+        {
+          "text": "call",
+          "startMs": 80925,
+          "endMs": 81250
+        },
+        {
+          "text": "if",
+          "startMs": 81263,
+          "endMs": 81363
+        },
+        {
+          "text": "it",
+          "startMs": 81375,
+          "endMs": 81463
+        },
+        {
+          "text": "gets",
+          "startMs": 81475,
+          "endMs": 81675
+        },
+        {
+          "text": "any",
+          "startMs": 81688,
+          "endMs": 81875
+        },
+        {
+          "text": "worse",
+          "startMs": 81888,
+          "endMs": 82138
+        },
+        {
+          "text": "overnight.",
+          "startMs": 82150,
+          "endMs": 82763
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe a problem in your home",
+    "Follow simple instructions on the phone",
+    "Set up a time for a repair"
+  ],
+  "preListening": [
+    "What problems can happen in an apartment?",
+    "Who do you call when something breaks where you live?"
+  ],
+  "opinions": [
+    "Landlords usually fix problems quickly.",
+    "It's okay to let a repair person in when you're not home.",
+    "Renting is better than owning a home."
+  ],
+  "vocabulary": [
+    {
+      "term": "leak",
+      "meaning": "Water coming out where it shouldn't.",
+      "example": "There's a leak under my kitchen sink."
+    },
+    {
+      "term": "drip",
+      "meaning": "Fall in small drops.",
+      "example": "It's dripping pretty steadily."
+    },
+    {
+      "term": "valve",
+      "meaning": "A part that opens or closes the flow of water.",
+      "example": "turn off the water valve"
+    },
+    {
+      "term": "work order",
+      "meaning": "An official request for a repair.",
+      "example": "I'll put in a work order."
+    },
+    {
+      "term": "maintenance",
+      "meaning": "The work of keeping a building in good condition.",
+      "example": "our maintenance guy"
+    },
+    {
+      "term": "let (yourself) in",
+      "meaning": "Open the door and go inside.",
+      "example": "Is it okay if he lets himself in?"
+    },
+    {
+      "term": "Good call",
+      "meaning": "That was a good decision.",
+      "example": "Good call. Can you turn off the water valve?",
+      "kind": "idiom"
+    },
+    {
+      "term": "get on (something)",
+      "meaning": "Start dealing with a problem.",
+      "example": "Thanks for getting on this so quickly.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where is the leak?",
+      "choices": [
+        "In the bathroom",
+        "Under the kitchen sink",
+        "In the ceiling",
+        "Next to the heater"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What did Guy do to slow the dripping?",
+      "choices": [
+        "He called a plumber",
+        "He turned off the water valve",
+        "He fixed the pipe",
+        "He moved the bucket"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "Why can't Guy be home for the repair?",
+      "choices": [
+        "He's on vacation",
+        "He has to be at work by nine",
+        "He's sick",
+        "He's moving out"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Someone fixes a problem for you quickly. What's a warm way to thank them?",
+      "choices": [
+        "I really appreciate you getting on this so quickly.",
+        "Hang on, let me check.",
+        "How bad is it?"
+      ],
+      "answer": 0,
+      "lineId": "l12",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Entering your apartment",
+      "body": "In most US states, a landlord must give notice or get permission before entering your apartment, except in an emergency.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Describe one thing in your home that needs fixing, as if you're calling a manager.",
+    "Practice \"Hang on, let me check\" and \"Good call\" in a conversation this week."
+  ],
+  "retell": {
+    "prompt": "Tell your roommate what's happening with the leak.",
+    "keyPoints": [
+      "leak under the kitchen sink",
+      "turned off the valve",
+      "maintenance is coming tomorrow",
+      "they'll check the heater too"
+    ]
+  },
+  "investigation": [
+    "Find out who you would call for repairs where you live, and save the number.",
+    "Find the water shut-off valve in your kitchen or bathroom."
+  ],
+  "related": [
+    "neighbor-small-talk",
+    "weekend-plans"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 83575
+}

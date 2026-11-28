@@ -1,0 +1,1895 @@
+{
+  "id": "reservation-mixup",
+  "title": "A Reservation Mix-Up",
+  "level": "advanced",
+  "topicId": "food-dining",
+  "summary": "A booked table is gone on a special night; negotiating a solution with the manager.",
+  "sceneKey": "diner_booth",
+  "scene": {
+    "description": "The host stand of a busy restaurant on a Saturday night."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "diner",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Guest"
+    },
+    {
+      "id": "host",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Host"
+    },
+    {
+      "id": "manager",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Manager"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "host",
+      "text": "Good evening! Do you have a reservation with us tonight?",
+      "startMs": 50,
+      "endMs": 3700,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 50,
+          "endMs": 275
+        },
+        {
+          "text": "evening!",
+          "startMs": 288,
+          "endMs": 788
+        },
+        {
+          "text": "Do",
+          "startMs": 1650,
+          "endMs": 1800
+        },
+        {
+          "text": "you",
+          "startMs": 1813,
+          "endMs": 1913
+        },
+        {
+          "text": "have",
+          "startMs": 1925,
+          "endMs": 2113
+        },
+        {
+          "text": "a",
+          "startMs": 2125,
+          "endMs": 2163
+        },
+        {
+          "text": "reservation",
+          "startMs": 2175,
+          "endMs": 2825
+        },
+        {
+          "text": "with",
+          "startMs": 2838,
+          "endMs": 3000
+        },
+        {
+          "text": "us",
+          "startMs": 3013,
+          "endMs": 3188
+        },
+        {
+          "text": "tonight?",
+          "startMs": 3200,
+          "endMs": 3700
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "diner",
+      "text": "We do. It should be under Brown, for two, at seven thirty. It's our tenth anniversary, so I booked it about a month ago.",
+      "key": true,
+      "startMs": 5225,
+      "endMs": 13850,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 5225,
+          "endMs": 5438
+        },
+        {
+          "text": "do.",
+          "startMs": 5450,
+          "endMs": 5863
+        },
+        {
+          "text": "It",
+          "startMs": 6725,
+          "endMs": 6900
+        },
+        {
+          "text": "should",
+          "startMs": 6913,
+          "endMs": 7050
+        },
+        {
+          "text": "be",
+          "startMs": 7063,
+          "endMs": 7213
+        },
+        {
+          "text": "under",
+          "startMs": 7225,
+          "endMs": 7438
+        },
+        {
+          "text": "Brown,",
+          "startMs": 7450,
+          "endMs": 7900
+        },
+        {
+          "text": "for",
+          "startMs": 8100,
+          "endMs": 8350
+        },
+        {
+          "text": "two,",
+          "startMs": 8363,
+          "endMs": 8713
+        },
+        {
+          "text": "at",
+          "startMs": 8925,
+          "endMs": 9100
+        },
+        {
+          "text": "seven",
+          "startMs": 9113,
+          "endMs": 9463
+        },
+        {
+          "text": "thirty.",
+          "startMs": 9475,
+          "endMs": 9875
+        },
+        {
+          "text": "It's",
+          "startMs": 10738,
+          "endMs": 10963
+        },
+        {
+          "text": "our",
+          "startMs": 10975,
+          "endMs": 11100
+        },
+        {
+          "text": "tenth",
+          "startMs": 11113,
+          "endMs": 11375
+        },
+        {
+          "text": "anniversary,",
+          "startMs": 11388,
+          "endMs": 12100
+        },
+        {
+          "text": "so",
+          "startMs": 12300,
+          "endMs": 12500
+        },
+        {
+          "text": "I",
+          "startMs": 12513,
+          "endMs": 12588
+        },
+        {
+          "text": "booked",
+          "startMs": 12600,
+          "endMs": 12838
+        },
+        {
+          "text": "it",
+          "startMs": 12850,
+          "endMs": 12913
+        },
+        {
+          "text": "about",
+          "startMs": 12925,
+          "endMs": 13163
+        },
+        {
+          "text": "a",
+          "startMs": 13175,
+          "endMs": 13213
+        },
+        {
+          "text": "month",
+          "startMs": 13225,
+          "endMs": 13475
+        },
+        {
+          "text": "ago.",
+          "startMs": 13488,
+          "endMs": 13850
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "host",
+      "text": "Let me look. Hmm, I'm not seeing Brown at seven thirty. Is it possible it was for a different night?",
+      "startMs": 15363,
+      "endMs": 22400,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 15363,
+          "endMs": 15625
+        },
+        {
+          "text": "me",
+          "startMs": 15638,
+          "endMs": 15750
+        },
+        {
+          "text": "look.",
+          "startMs": 15763,
+          "endMs": 16238
+        },
+        {
+          "text": "Hmm,",
+          "startMs": 17100,
+          "endMs": 17463
+        },
+        {
+          "text": "I'm",
+          "startMs": 17638,
+          "endMs": 17738
+        },
+        {
+          "text": "not",
+          "startMs": 17750,
+          "endMs": 17975
+        },
+        {
+          "text": "seeing",
+          "startMs": 17988,
+          "endMs": 18275
+        },
+        {
+          "text": "Brown",
+          "startMs": 18288,
+          "endMs": 18588
+        },
+        {
+          "text": "at",
+          "startMs": 18600,
+          "endMs": 18700
+        },
+        {
+          "text": "seven",
+          "startMs": 18713,
+          "endMs": 19025
+        },
+        {
+          "text": "thirty.",
+          "startMs": 19038,
+          "endMs": 19463
+        },
+        {
+          "text": "Is",
+          "startMs": 20338,
+          "endMs": 20500
+        },
+        {
+          "text": "it",
+          "startMs": 20513,
+          "endMs": 20625
+        },
+        {
+          "text": "possible",
+          "startMs": 20638,
+          "endMs": 21113
+        },
+        {
+          "text": "it",
+          "startMs": 21125,
+          "endMs": 21213
+        },
+        {
+          "text": "was",
+          "startMs": 21225,
+          "endMs": 21388
+        },
+        {
+          "text": "for",
+          "startMs": 21400,
+          "endMs": 21563
+        },
+        {
+          "text": "a",
+          "startMs": 21575,
+          "endMs": 21625
+        },
+        {
+          "text": "different",
+          "startMs": 21638,
+          "endMs": 21975
+        },
+        {
+          "text": "night?",
+          "startMs": 21988,
+          "endMs": 22400
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "diner",
+      "text": "I don't think so. I have the confirmation email right here. See? Saturday the twelfth, seven thirty, a table by the window.",
+      "startMs": 23925,
+      "endMs": 33238,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 23925,
+          "endMs": 24050
+        },
+        {
+          "text": "don't",
+          "startMs": 24063,
+          "endMs": 24238
+        },
+        {
+          "text": "think",
+          "startMs": 24250,
+          "endMs": 24438
+        },
+        {
+          "text": "so.",
+          "startMs": 24450,
+          "endMs": 24838
+        },
+        {
+          "text": "I",
+          "startMs": 25700,
+          "endMs": 25850
+        },
+        {
+          "text": "have",
+          "startMs": 25863,
+          "endMs": 26038
+        },
+        {
+          "text": "the",
+          "startMs": 26050,
+          "endMs": 26125
+        },
+        {
+          "text": "confirmation",
+          "startMs": 26138,
+          "endMs": 26788
+        },
+        {
+          "text": "email",
+          "startMs": 26800,
+          "endMs": 27175
+        },
+        {
+          "text": "right",
+          "startMs": 27188,
+          "endMs": 27363
+        },
+        {
+          "text": "here.",
+          "startMs": 27375,
+          "endMs": 27725
+        },
+        {
+          "text": "See?",
+          "startMs": 28588,
+          "endMs": 29050
+        },
+        {
+          "text": "Saturday",
+          "startMs": 29913,
+          "endMs": 30450
+        },
+        {
+          "text": "the",
+          "startMs": 30463,
+          "endMs": 30575
+        },
+        {
+          "text": "twelfth,",
+          "startMs": 30588,
+          "endMs": 30988
+        },
+        {
+          "text": "seven",
+          "startMs": 31163,
+          "endMs": 31525
+        },
+        {
+          "text": "thirty,",
+          "startMs": 31538,
+          "endMs": 31913
+        },
+        {
+          "text": "a",
+          "startMs": 32088,
+          "endMs": 32150
+        },
+        {
+          "text": "table",
+          "startMs": 32163,
+          "endMs": 32488
+        },
+        {
+          "text": "by",
+          "startMs": 32500,
+          "endMs": 32638
+        },
+        {
+          "text": "the",
+          "startMs": 32650,
+          "endMs": 32763
+        },
+        {
+          "text": "window.",
+          "startMs": 32775,
+          "endMs": 33238
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "host",
+      "text": "You're absolutely right. I'm so sorry. It looks like it didn't transfer when we switched booking systems last week. Let me get my manager.",
+      "key": true,
+      "startMs": 34750,
+      "endMs": 44950,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 34750,
+          "endMs": 35050
+        },
+        {
+          "text": "absolutely",
+          "startMs": 35063,
+          "endMs": 35688
+        },
+        {
+          "text": "right.",
+          "startMs": 35700,
+          "endMs": 36138
+        },
+        {
+          "text": "I'm",
+          "startMs": 37013,
+          "endMs": 37225
+        },
+        {
+          "text": "so",
+          "startMs": 37238,
+          "endMs": 37500
+        },
+        {
+          "text": "sorry.",
+          "startMs": 37513,
+          "endMs": 38038
+        },
+        {
+          "text": "It",
+          "startMs": 38913,
+          "endMs": 39113
+        },
+        {
+          "text": "looks",
+          "startMs": 39125,
+          "endMs": 39375
+        },
+        {
+          "text": "like",
+          "startMs": 39388,
+          "endMs": 39563
+        },
+        {
+          "text": "it",
+          "startMs": 39575,
+          "endMs": 39675
+        },
+        {
+          "text": "didn't",
+          "startMs": 39688,
+          "endMs": 39950
+        },
+        {
+          "text": "transfer",
+          "startMs": 39963,
+          "endMs": 40500
+        },
+        {
+          "text": "when",
+          "startMs": 40513,
+          "endMs": 40625
+        },
+        {
+          "text": "we",
+          "startMs": 40638,
+          "endMs": 40738
+        },
+        {
+          "text": "switched",
+          "startMs": 40750,
+          "endMs": 41163
+        },
+        {
+          "text": "booking",
+          "startMs": 41175,
+          "endMs": 41500
+        },
+        {
+          "text": "systems",
+          "startMs": 41513,
+          "endMs": 41963
+        },
+        {
+          "text": "last",
+          "startMs": 41975,
+          "endMs": 42288
+        },
+        {
+          "text": "week.",
+          "startMs": 42300,
+          "endMs": 42688
+        },
+        {
+          "text": "Let",
+          "startMs": 43550,
+          "endMs": 43800
+        },
+        {
+          "text": "me",
+          "startMs": 43813,
+          "endMs": 43938
+        },
+        {
+          "text": "get",
+          "startMs": 43950,
+          "endMs": 44138
+        },
+        {
+          "text": "my",
+          "startMs": 44150,
+          "endMs": 44275
+        },
+        {
+          "text": "manager.",
+          "startMs": 44288,
+          "endMs": 44950
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "manager",
+      "text": "Hi there, I'm Guy, the manager. First of all, I owe you an apology. This is our mistake, and on your anniversary, no less.",
+      "startMs": 46463,
+      "endMs": 55500,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 46463,
+          "endMs": 46675
+        },
+        {
+          "text": "there,",
+          "startMs": 46688,
+          "endMs": 46938
+        },
+        {
+          "text": "I'm",
+          "startMs": 47175,
+          "endMs": 47288
+        },
+        {
+          "text": "Guy,",
+          "startMs": 47313,
+          "endMs": 47575
+        },
+        {
+          "text": "the",
+          "startMs": 47750,
+          "endMs": 47838
+        },
+        {
+          "text": "manager.",
+          "startMs": 47850,
+          "endMs": 48400
+        },
+        {
+          "text": "First",
+          "startMs": 49288,
+          "endMs": 49638
+        },
+        {
+          "text": "of",
+          "startMs": 49663,
+          "endMs": 49750
+        },
+        {
+          "text": "all,",
+          "startMs": 49775,
+          "endMs": 50013
+        },
+        {
+          "text": "I",
+          "startMs": 50250,
+          "endMs": 50350
+        },
+        {
+          "text": "owe",
+          "startMs": 50375,
+          "endMs": 50513
+        },
+        {
+          "text": "you",
+          "startMs": 50538,
+          "endMs": 50675
+        },
+        {
+          "text": "an",
+          "startMs": 50688,
+          "endMs": 50775
+        },
+        {
+          "text": "apology.",
+          "startMs": 50800,
+          "endMs": 51450
+        },
+        {
+          "text": "This",
+          "startMs": 52338,
+          "endMs": 52563
+        },
+        {
+          "text": "is",
+          "startMs": 52588,
+          "endMs": 52713
+        },
+        {
+          "text": "our",
+          "startMs": 52738,
+          "endMs": 52850
+        },
+        {
+          "text": "mistake,",
+          "startMs": 52863,
+          "endMs": 53338
+        },
+        {
+          "text": "and",
+          "startMs": 53525,
+          "endMs": 53638
+        },
+        {
+          "text": "on",
+          "startMs": 53663,
+          "endMs": 53775
+        },
+        {
+          "text": "your",
+          "startMs": 53800,
+          "endMs": 53950
+        },
+        {
+          "text": "anniversary,",
+          "startMs": 53975,
+          "endMs": 54663
+        },
+        {
+          "text": "no",
+          "startMs": 54863,
+          "endMs": 55013
+        },
+        {
+          "text": "less.",
+          "startMs": 55038,
+          "endMs": 55500
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "diner",
+      "text": "I appreciate that. We're not upset with anyone personally. We'd just really like to have dinner here tonight, if there's any way to make it work.",
+      "key": true,
+      "startMs": 57013,
+      "endMs": 65688,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 57013,
+          "endMs": 57175
+        },
+        {
+          "text": "appreciate",
+          "startMs": 57188,
+          "endMs": 57725
+        },
+        {
+          "text": "that.",
+          "startMs": 57738,
+          "endMs": 58038
+        },
+        {
+          "text": "We're",
+          "startMs": 58900,
+          "endMs": 59050
+        },
+        {
+          "text": "not",
+          "startMs": 59063,
+          "endMs": 59250
+        },
+        {
+          "text": "upset",
+          "startMs": 59263,
+          "endMs": 59638
+        },
+        {
+          "text": "with",
+          "startMs": 59650,
+          "endMs": 59825
+        },
+        {
+          "text": "anyone",
+          "startMs": 59838,
+          "endMs": 60163
+        },
+        {
+          "text": "personally.",
+          "startMs": 60175,
+          "endMs": 60825
+        },
+        {
+          "text": "We'd",
+          "startMs": 61688,
+          "endMs": 61925
+        },
+        {
+          "text": "just",
+          "startMs": 61938,
+          "endMs": 62163
+        },
+        {
+          "text": "really",
+          "startMs": 62175,
+          "endMs": 62413
+        },
+        {
+          "text": "like",
+          "startMs": 62425,
+          "endMs": 62638
+        },
+        {
+          "text": "to",
+          "startMs": 62650,
+          "endMs": 62738
+        },
+        {
+          "text": "have",
+          "startMs": 62750,
+          "endMs": 62938
+        },
+        {
+          "text": "dinner",
+          "startMs": 62950,
+          "endMs": 63188
+        },
+        {
+          "text": "here",
+          "startMs": 63200,
+          "endMs": 63400
+        },
+        {
+          "text": "tonight,",
+          "startMs": 63413,
+          "endMs": 63800
+        },
+        {
+          "text": "if",
+          "startMs": 64050,
+          "endMs": 64150
+        },
+        {
+          "text": "there's",
+          "startMs": 64163,
+          "endMs": 64463
+        },
+        {
+          "text": "any",
+          "startMs": 64475,
+          "endMs": 64650
+        },
+        {
+          "text": "way",
+          "startMs": 64663,
+          "endMs": 64850
+        },
+        {
+          "text": "to",
+          "startMs": 64863,
+          "endMs": 64938
+        },
+        {
+          "text": "make",
+          "startMs": 64950,
+          "endMs": 65138
+        },
+        {
+          "text": "it",
+          "startMs": 65150,
+          "endMs": 65263
+        },
+        {
+          "text": "work.",
+          "startMs": 65275,
+          "endMs": 65688
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "manager",
+      "text": "I completely understand. Right now, every table is full. The soonest I can guarantee is about forty minutes. Would you be willing to wait at the bar?",
+      "startMs": 67213,
+      "endMs": 77950,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 67213,
+          "endMs": 67375
+        },
+        {
+          "text": "completely",
+          "startMs": 67400,
+          "endMs": 68013
+        },
+        {
+          "text": "understand.",
+          "startMs": 68038,
+          "endMs": 68763
+        },
+        {
+          "text": "Right",
+          "startMs": 69625,
+          "endMs": 69900
+        },
+        {
+          "text": "now,",
+          "startMs": 69925,
+          "endMs": 70213
+        },
+        {
+          "text": "every",
+          "startMs": 70425,
+          "endMs": 70688
+        },
+        {
+          "text": "table",
+          "startMs": 70700,
+          "endMs": 71088
+        },
+        {
+          "text": "is",
+          "startMs": 71113,
+          "endMs": 71225
+        },
+        {
+          "text": "full.",
+          "startMs": 71250,
+          "endMs": 71625
+        },
+        {
+          "text": "The",
+          "startMs": 72500,
+          "endMs": 72638
+        },
+        {
+          "text": "soonest",
+          "startMs": 72650,
+          "endMs": 73088
+        },
+        {
+          "text": "I",
+          "startMs": 73113,
+          "endMs": 73188
+        },
+        {
+          "text": "can",
+          "startMs": 73200,
+          "endMs": 73350
+        },
+        {
+          "text": "guarantee",
+          "startMs": 73375,
+          "endMs": 73938
+        },
+        {
+          "text": "is",
+          "startMs": 73950,
+          "endMs": 74075
+        },
+        {
+          "text": "about",
+          "startMs": 74100,
+          "endMs": 74338
+        },
+        {
+          "text": "forty",
+          "startMs": 74350,
+          "endMs": 74663
+        },
+        {
+          "text": "minutes.",
+          "startMs": 74688,
+          "endMs": 75163
+        },
+        {
+          "text": "Would",
+          "startMs": 76025,
+          "endMs": 76238
+        },
+        {
+          "text": "you",
+          "startMs": 76250,
+          "endMs": 76375
+        },
+        {
+          "text": "be",
+          "startMs": 76400,
+          "endMs": 76513
+        },
+        {
+          "text": "willing",
+          "startMs": 76538,
+          "endMs": 76875
+        },
+        {
+          "text": "to",
+          "startMs": 76900,
+          "endMs": 77000
+        },
+        {
+          "text": "wait",
+          "startMs": 77025,
+          "endMs": 77263
+        },
+        {
+          "text": "at",
+          "startMs": 77288,
+          "endMs": 77363
+        },
+        {
+          "text": "the",
+          "startMs": 77388,
+          "endMs": 77500
+        },
+        {
+          "text": "bar?",
+          "startMs": 77513,
+          "endMs": 77950
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "diner",
+      "text": "Forty minutes is a long time on a night like this. Is there anything else you could offer? Maybe the patio, or a seat at the chef's counter?",
+      "key": true,
+      "startMs": 79488,
+      "endMs": 88413,
+      "words": [
+        {
+          "text": "Forty",
+          "startMs": 79488,
+          "endMs": 79875
+        },
+        {
+          "text": "minutes",
+          "startMs": 79888,
+          "endMs": 80225
+        },
+        {
+          "text": "is",
+          "startMs": 80238,
+          "endMs": 80350
+        },
+        {
+          "text": "a",
+          "startMs": 80363,
+          "endMs": 80425
+        },
+        {
+          "text": "long",
+          "startMs": 80438,
+          "endMs": 80738
+        },
+        {
+          "text": "time",
+          "startMs": 80750,
+          "endMs": 81050
+        },
+        {
+          "text": "on",
+          "startMs": 81063,
+          "endMs": 81163
+        },
+        {
+          "text": "a",
+          "startMs": 81175,
+          "endMs": 81200
+        },
+        {
+          "text": "night",
+          "startMs": 81213,
+          "endMs": 81500
+        },
+        {
+          "text": "like",
+          "startMs": 81513,
+          "endMs": 81725
+        },
+        {
+          "text": "this.",
+          "startMs": 81738,
+          "endMs": 82138
+        },
+        {
+          "text": "Is",
+          "startMs": 83000,
+          "endMs": 83188
+        },
+        {
+          "text": "there",
+          "startMs": 83200,
+          "endMs": 83388
+        },
+        {
+          "text": "anything",
+          "startMs": 83400,
+          "endMs": 83775
+        },
+        {
+          "text": "else",
+          "startMs": 83788,
+          "endMs": 84000
+        },
+        {
+          "text": "you",
+          "startMs": 84013,
+          "endMs": 84125
+        },
+        {
+          "text": "could",
+          "startMs": 84138,
+          "endMs": 84263
+        },
+        {
+          "text": "offer?",
+          "startMs": 84275,
+          "endMs": 84725
+        },
+        {
+          "text": "Maybe",
+          "startMs": 85588,
+          "endMs": 85913
+        },
+        {
+          "text": "the",
+          "startMs": 85925,
+          "endMs": 86038
+        },
+        {
+          "text": "patio,",
+          "startMs": 86050,
+          "endMs": 86625
+        },
+        {
+          "text": "or",
+          "startMs": 86850,
+          "endMs": 87013
+        },
+        {
+          "text": "a",
+          "startMs": 87025,
+          "endMs": 87075
+        },
+        {
+          "text": "seat",
+          "startMs": 87088,
+          "endMs": 87363
+        },
+        {
+          "text": "at",
+          "startMs": 87375,
+          "endMs": 87463
+        },
+        {
+          "text": "the",
+          "startMs": 87475,
+          "endMs": 87550
+        },
+        {
+          "text": "chef's",
+          "startMs": 87563,
+          "endMs": 87900
+        },
+        {
+          "text": "counter?",
+          "startMs": 87913,
+          "endMs": 88413
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "manager",
+      "text": "The patio's a bit cold tonight, but the chef's counter actually has two seats opening up in about ten minutes. You'd see the kitchen up close, and some people say it's the best seat in the house.",
+      "startMs": 89925,
+      "endMs": 100088,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 89925,
+          "endMs": 90063
+        },
+        {
+          "text": "patio's",
+          "startMs": 90088,
+          "endMs": 90525
+        },
+        {
+          "text": "a",
+          "startMs": 90550,
+          "endMs": 90613
+        },
+        {
+          "text": "bit",
+          "startMs": 90638,
+          "endMs": 90825
+        },
+        {
+          "text": "cold",
+          "startMs": 90850,
+          "endMs": 91100
+        },
+        {
+          "text": "tonight,",
+          "startMs": 91125,
+          "endMs": 91463
+        },
+        {
+          "text": "but",
+          "startMs": 91700,
+          "endMs": 91838
+        },
+        {
+          "text": "the",
+          "startMs": 91863,
+          "endMs": 91950
+        },
+        {
+          "text": "chef's",
+          "startMs": 91963,
+          "endMs": 92275
+        },
+        {
+          "text": "counter",
+          "startMs": 92288,
+          "endMs": 92638
+        },
+        {
+          "text": "actually",
+          "startMs": 92663,
+          "endMs": 93013
+        },
+        {
+          "text": "has",
+          "startMs": 93038,
+          "endMs": 93200
+        },
+        {
+          "text": "two",
+          "startMs": 93225,
+          "endMs": 93400
+        },
+        {
+          "text": "seats",
+          "startMs": 93425,
+          "endMs": 93750
+        },
+        {
+          "text": "opening",
+          "startMs": 93775,
+          "endMs": 94138
+        },
+        {
+          "text": "up",
+          "startMs": 94163,
+          "endMs": 94288
+        },
+        {
+          "text": "in",
+          "startMs": 94300,
+          "endMs": 94388
+        },
+        {
+          "text": "about",
+          "startMs": 94413,
+          "endMs": 94663
+        },
+        {
+          "text": "ten",
+          "startMs": 94688,
+          "endMs": 94875
+        },
+        {
+          "text": "minutes.",
+          "startMs": 94888,
+          "endMs": 95350
+        },
+        {
+          "text": "You'd",
+          "startMs": 96213,
+          "endMs": 96425
+        },
+        {
+          "text": "see",
+          "startMs": 96450,
+          "endMs": 96600
+        },
+        {
+          "text": "the",
+          "startMs": 96625,
+          "endMs": 96750
+        },
+        {
+          "text": "kitchen",
+          "startMs": 96775,
+          "endMs": 97125
+        },
+        {
+          "text": "up",
+          "startMs": 97150,
+          "endMs": 97250
+        },
+        {
+          "text": "close,",
+          "startMs": 97263,
+          "endMs": 97625
+        },
+        {
+          "text": "and",
+          "startMs": 97863,
+          "endMs": 97988
+        },
+        {
+          "text": "some",
+          "startMs": 98013,
+          "endMs": 98238
+        },
+        {
+          "text": "people",
+          "startMs": 98250,
+          "endMs": 98513
+        },
+        {
+          "text": "say",
+          "startMs": 98538,
+          "endMs": 98688
+        },
+        {
+          "text": "it's",
+          "startMs": 98713,
+          "endMs": 98863
+        },
+        {
+          "text": "the",
+          "startMs": 98888,
+          "endMs": 99000
+        },
+        {
+          "text": "best",
+          "startMs": 99013,
+          "endMs": 99238
+        },
+        {
+          "text": "seat",
+          "startMs": 99263,
+          "endMs": 99463
+        },
+        {
+          "text": "in",
+          "startMs": 99488,
+          "endMs": 99550
+        },
+        {
+          "text": "the",
+          "startMs": 99563,
+          "endMs": 99638
+        },
+        {
+          "text": "house.",
+          "startMs": 99650,
+          "endMs": 100088
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "diner",
+      "text": "That sounds fun. My wife loves watching people cook. Let's do that.",
+      "startMs": 101613,
+      "endMs": 107175,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 101613,
+          "endMs": 101913
+        },
+        {
+          "text": "sounds",
+          "startMs": 101925,
+          "endMs": 102250
+        },
+        {
+          "text": "fun.",
+          "startMs": 102263,
+          "endMs": 102675
+        },
+        {
+          "text": "My",
+          "startMs": 103538,
+          "endMs": 103738
+        },
+        {
+          "text": "wife",
+          "startMs": 103750,
+          "endMs": 104063
+        },
+        {
+          "text": "loves",
+          "startMs": 104075,
+          "endMs": 104425
+        },
+        {
+          "text": "watching",
+          "startMs": 104438,
+          "endMs": 104788
+        },
+        {
+          "text": "people",
+          "startMs": 104800,
+          "endMs": 105113
+        },
+        {
+          "text": "cook.",
+          "startMs": 105125,
+          "endMs": 105488
+        },
+        {
+          "text": "Let's",
+          "startMs": 106363,
+          "endMs": 106663
+        },
+        {
+          "text": "do",
+          "startMs": 106675,
+          "endMs": 106850
+        },
+        {
+          "text": "that.",
+          "startMs": 106863,
+          "endMs": 107175
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "manager",
+      "text": "Wonderful. And since we let you down, your first round of drinks and dessert are on us tonight.",
+      "direction": "warm",
+      "startMs": 108688,
+      "endMs": 114363,
+      "words": [
+        {
+          "text": "Wonderful.",
+          "startMs": 108688,
+          "endMs": 109625
+        },
+        {
+          "text": "And",
+          "startMs": 110500,
+          "endMs": 110663
+        },
+        {
+          "text": "since",
+          "startMs": 110675,
+          "endMs": 110875
+        },
+        {
+          "text": "we",
+          "startMs": 110888,
+          "endMs": 110988
+        },
+        {
+          "text": "let",
+          "startMs": 111000,
+          "endMs": 111163
+        },
+        {
+          "text": "you",
+          "startMs": 111175,
+          "endMs": 111250
+        },
+        {
+          "text": "down,",
+          "startMs": 111263,
+          "endMs": 111650
+        },
+        {
+          "text": "your",
+          "startMs": 111963,
+          "endMs": 112088
+        },
+        {
+          "text": "first",
+          "startMs": 112100,
+          "endMs": 112388
+        },
+        {
+          "text": "round",
+          "startMs": 112400,
+          "endMs": 112613
+        },
+        {
+          "text": "of",
+          "startMs": 112625,
+          "endMs": 112688
+        },
+        {
+          "text": "drinks",
+          "startMs": 112700,
+          "endMs": 113075
+        },
+        {
+          "text": "and",
+          "startMs": 113088,
+          "endMs": 113150
+        },
+        {
+          "text": "dessert",
+          "startMs": 113163,
+          "endMs": 113538
+        },
+        {
+          "text": "are",
+          "startMs": 113550,
+          "endMs": 113700
+        },
+        {
+          "text": "on",
+          "startMs": 113713,
+          "endMs": 113800
+        },
+        {
+          "text": "us",
+          "startMs": 113813,
+          "endMs": 113900
+        },
+        {
+          "text": "tonight.",
+          "startMs": 113913,
+          "endMs": 114363
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "diner",
+      "text": "That's very generous. You didn't have to do that, but thank you. It actually turned out better than we planned.",
+      "key": true,
+      "startMs": 115900,
+      "endMs": 123100,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 115900,
+          "endMs": 116200
+        },
+        {
+          "text": "very",
+          "startMs": 116213,
+          "endMs": 116513
+        },
+        {
+          "text": "generous.",
+          "startMs": 116525,
+          "endMs": 117150
+        },
+        {
+          "text": "You",
+          "startMs": 118025,
+          "endMs": 118213
+        },
+        {
+          "text": "didn't",
+          "startMs": 118225,
+          "endMs": 118438
+        },
+        {
+          "text": "have",
+          "startMs": 118450,
+          "endMs": 118638
+        },
+        {
+          "text": "to",
+          "startMs": 118650,
+          "endMs": 118738
+        },
+        {
+          "text": "do",
+          "startMs": 118750,
+          "endMs": 118913
+        },
+        {
+          "text": "that,",
+          "startMs": 118925,
+          "endMs": 119200
+        },
+        {
+          "text": "but",
+          "startMs": 119388,
+          "endMs": 119563
+        },
+        {
+          "text": "thank",
+          "startMs": 119575,
+          "endMs": 119813
+        },
+        {
+          "text": "you.",
+          "startMs": 119825,
+          "endMs": 120113
+        },
+        {
+          "text": "It",
+          "startMs": 120975,
+          "endMs": 121113
+        },
+        {
+          "text": "actually",
+          "startMs": 121125,
+          "endMs": 121525
+        },
+        {
+          "text": "turned",
+          "startMs": 121538,
+          "endMs": 121813
+        },
+        {
+          "text": "out",
+          "startMs": 121825,
+          "endMs": 122000
+        },
+        {
+          "text": "better",
+          "startMs": 122013,
+          "endMs": 122238
+        },
+        {
+          "text": "than",
+          "startMs": 122250,
+          "endMs": 122375
+        },
+        {
+          "text": "we",
+          "startMs": 122388,
+          "endMs": 122488
+        },
+        {
+          "text": "planned.",
+          "startMs": 122500,
+          "endMs": 123100
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "manager",
+      "text": "I'm glad to hear it. Happy anniversary to you both. I'll make sure the chef knows it's a special night.",
+      "startMs": 124613,
+      "endMs": 131588,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 124613,
+          "endMs": 124838
+        },
+        {
+          "text": "glad",
+          "startMs": 124863,
+          "endMs": 125125
+        },
+        {
+          "text": "to",
+          "startMs": 125138,
+          "endMs": 125200
+        },
+        {
+          "text": "hear",
+          "startMs": 125225,
+          "endMs": 125475
+        },
+        {
+          "text": "it.",
+          "startMs": 125488,
+          "endMs": 125675
+        },
+        {
+          "text": "Happy",
+          "startMs": 126563,
+          "endMs": 126938
+        },
+        {
+          "text": "anniversary",
+          "startMs": 126963,
+          "endMs": 127613
+        },
+        {
+          "text": "to",
+          "startMs": 127638,
+          "endMs": 127738
+        },
+        {
+          "text": "you",
+          "startMs": 127750,
+          "endMs": 127875
+        },
+        {
+          "text": "both.",
+          "startMs": 127888,
+          "endMs": 128338
+        },
+        {
+          "text": "I'll",
+          "startMs": 129225,
+          "endMs": 129425
+        },
+        {
+          "text": "make",
+          "startMs": 129438,
+          "endMs": 129600
+        },
+        {
+          "text": "sure",
+          "startMs": 129625,
+          "endMs": 129813
+        },
+        {
+          "text": "the",
+          "startMs": 129838,
+          "endMs": 129925
+        },
+        {
+          "text": "chef",
+          "startMs": 129938,
+          "endMs": 130250
+        },
+        {
+          "text": "knows",
+          "startMs": 130275,
+          "endMs": 130588
+        },
+        {
+          "text": "it's",
+          "startMs": 130613,
+          "endMs": 130738
+        },
+        {
+          "text": "a",
+          "startMs": 130763,
+          "endMs": 130825
+        },
+        {
+          "text": "special",
+          "startMs": 130850,
+          "endMs": 131225
+        },
+        {
+          "text": "night.",
+          "startMs": 131250,
+          "endMs": 131588
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Show proof calmly when something goes wrong",
+    "Ask for alternatives instead of complaining",
+    "Accept a solution graciously"
+  ],
+  "preListening": [
+    "What would you do if a restaurant lost your reservation on a special night?",
+    "Is it better to get angry or stay calm when a business makes a mistake?"
+  ],
+  "opinions": [
+    "Restaurants should always give something free after a mistake.",
+    "Asking for alternatives works better than complaining.",
+    "The chef's counter is the best seat in a restaurant."
+  ],
+  "vocabulary": [
+    {
+      "term": "reservation",
+      "meaning": "A booked table, room or seat.",
+      "example": "Do you have a reservation?"
+    },
+    {
+      "term": "confirmation email",
+      "meaning": "An email that proves your booking.",
+      "example": "I have the confirmation email right here."
+    },
+    {
+      "term": "transfer",
+      "meaning": "Move from one place or system to another.",
+      "example": "It didn't transfer when we switched systems."
+    },
+    {
+      "term": "anniversary",
+      "meaning": "The same date as an important past event, like a wedding.",
+      "example": "our tenth anniversary"
+    },
+    {
+      "term": "guarantee",
+      "meaning": "Promise for certain.",
+      "example": "The soonest I can guarantee is forty minutes."
+    },
+    {
+      "term": "patio",
+      "meaning": "An outdoor seating area.",
+      "example": "Maybe the patio?"
+    },
+    {
+      "term": "chef's counter",
+      "meaning": "Seats facing the open kitchen.",
+      "example": "a seat at the chef's counter"
+    },
+    {
+      "term": "generous",
+      "meaning": "Giving more than expected.",
+      "example": "That's very generous."
+    },
+    {
+      "term": "let (someone) down",
+      "meaning": "Disappoint someone.",
+      "example": "since we let you down"
+    },
+    {
+      "term": "no less",
+      "meaning": "Used to show something makes it even more surprising.",
+      "example": "on your anniversary, no less",
+      "kind": "idiom"
+    },
+    {
+      "term": "the best seat in the house",
+      "meaning": "The best place to sit and watch.",
+      "example": "the best seat in the house",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is this dinner special?",
+      "choices": [
+        "A birthday",
+        "Their tenth anniversary",
+        "A promotion",
+        "A first date"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why was the reservation missing?",
+      "choices": [
+        "Davis booked the wrong night",
+        "It didn't transfer to a new booking system",
+        "The host deleted it",
+        "They were late"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Why doesn't Davis want to wait at the bar?",
+      "choices": [
+        "Forty minutes is too long tonight",
+        "He doesn't drink",
+        "The bar is closed",
+        "His wife is tired"
+      ],
+      "answer": 0,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What does the manager offer for free?",
+      "choices": [
+        "The whole dinner",
+        "The first round of drinks and dessert",
+        "A gift card",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "A business offers a long wait. How can you ask for something better politely?",
+      "choices": [
+        "Is there anything else you could offer?",
+        "That's unacceptable.",
+        "Fine, whatever."
+      ],
+      "answer": 0,
+      "lineId": "l9",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Not personal",
+      "body": "\"We're not upset with anyone personally\" tells staff you're on their side. People work harder to help you when they don't feel attacked.",
+      "lineId": "l7"
+    },
+    {
+      "title": "\"On us\"",
+      "body": "\"It's on us\" or \"It's on the house\" means the business is paying. It's a common way US restaurants apologize.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Practice asking for alternatives: \"Is there anything else you could offer? Maybe…?\"",
+    "Accept a kind offer with \"You didn't have to do that, but thank you.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your anniversary dinner.",
+    "keyPoints": [
+      "the reservation was lost in a system switch",
+      "the manager apologized",
+      "seats at the chef's counter",
+      "drinks and dessert on the house"
+    ]
+  },
+  "investigation": [
+    "Look at a restaurant's booking page. What does it say about changes or cancellations?",
+    "Find two ways to say \"free\" in a restaurant (on us, on the house, complimentary)."
+  ],
+  "related": [
+    "billing-dispute",
+    "hotel-checkin"
+  ],
+  "durationMs": 132413
+}

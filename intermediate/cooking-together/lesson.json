@@ -1,0 +1,1065 @@
+{
+  "id": "cooking-together",
+  "title": "Cooking with a Friend",
+  "level": "intermediate",
+  "topicId": "food-dining",
+  "summary": "Two friends follow a recipe together, with measuring, timing and a small mistake.",
+  "sceneKey": "apartment_window",
+  "scene": {
+    "description": "A small apartment kitchen on a Sunday afternoon."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "jenny",
+      "text": "Okay, chef, what's first?",
+      "key": true,
+      "direction": "laughing",
+      "startMs": 50,
+      "endMs": 2200,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 50,
+          "endMs": 575
+        },
+        {
+          "text": "chef,",
+          "startMs": 800,
+          "endMs": 1238
+        },
+        {
+          "text": "what's",
+          "startMs": 1438,
+          "endMs": 1663
+        },
+        {
+          "text": "first?",
+          "startMs": 1675,
+          "endMs": 2200
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "davis",
+      "text": "First we need to chop the onions and garlic. Can you handle the onions?",
+      "startMs": 3700,
+      "endMs": 8175,
+      "words": [
+        {
+          "text": "First",
+          "startMs": 3700,
+          "endMs": 4063
+        },
+        {
+          "text": "we",
+          "startMs": 4075,
+          "endMs": 4175
+        },
+        {
+          "text": "need",
+          "startMs": 4188,
+          "endMs": 4375
+        },
+        {
+          "text": "to",
+          "startMs": 4388,
+          "endMs": 4463
+        },
+        {
+          "text": "chop",
+          "startMs": 4475,
+          "endMs": 4738
+        },
+        {
+          "text": "the",
+          "startMs": 4750,
+          "endMs": 4850
+        },
+        {
+          "text": "onions",
+          "startMs": 4863,
+          "endMs": 5275
+        },
+        {
+          "text": "and",
+          "startMs": 5288,
+          "endMs": 5388
+        },
+        {
+          "text": "garlic.",
+          "startMs": 5400,
+          "endMs": 5925
+        },
+        {
+          "text": "Can",
+          "startMs": 6788,
+          "endMs": 6975
+        },
+        {
+          "text": "you",
+          "startMs": 6988,
+          "endMs": 7100
+        },
+        {
+          "text": "handle",
+          "startMs": 7113,
+          "endMs": 7413
+        },
+        {
+          "text": "the",
+          "startMs": 7425,
+          "endMs": 7550
+        },
+        {
+          "text": "onions?",
+          "startMs": 7563,
+          "endMs": 8175
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "jenny",
+      "text": "Sure, but I'm going to cry. How small should I cut them?",
+      "key": true,
+      "startMs": 9700,
+      "endMs": 13663,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 9700,
+          "endMs": 10238
+        },
+        {
+          "text": "but",
+          "startMs": 10400,
+          "endMs": 10538
+        },
+        {
+          "text": "I'm",
+          "startMs": 10550,
+          "endMs": 10663
+        },
+        {
+          "text": "going",
+          "startMs": 10675,
+          "endMs": 10875
+        },
+        {
+          "text": "to",
+          "startMs": 10888,
+          "endMs": 10988
+        },
+        {
+          "text": "cry.",
+          "startMs": 11000,
+          "endMs": 11463
+        },
+        {
+          "text": "How",
+          "startMs": 12325,
+          "endMs": 12525
+        },
+        {
+          "text": "small",
+          "startMs": 12538,
+          "endMs": 12813
+        },
+        {
+          "text": "should",
+          "startMs": 12825,
+          "endMs": 12988
+        },
+        {
+          "text": "I",
+          "startMs": 13000,
+          "endMs": 13075
+        },
+        {
+          "text": "cut",
+          "startMs": 13088,
+          "endMs": 13325
+        },
+        {
+          "text": "them?",
+          "startMs": 13338,
+          "endMs": 13663
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "davis",
+      "text": "Pretty small, about the size of a pea. I'll melt the butter in the pan.",
+      "startMs": 15175,
+      "endMs": 19588,
+      "words": [
+        {
+          "text": "Pretty",
+          "startMs": 15175,
+          "endMs": 15413
+        },
+        {
+          "text": "small,",
+          "startMs": 15425,
+          "endMs": 15913
+        },
+        {
+          "text": "about",
+          "startMs": 16088,
+          "endMs": 16288
+        },
+        {
+          "text": "the",
+          "startMs": 16300,
+          "endMs": 16375
+        },
+        {
+          "text": "size",
+          "startMs": 16388,
+          "endMs": 16738
+        },
+        {
+          "text": "of",
+          "startMs": 16750,
+          "endMs": 16788
+        },
+        {
+          "text": "a",
+          "startMs": 16800,
+          "endMs": 16888
+        },
+        {
+          "text": "pea.",
+          "startMs": 16900,
+          "endMs": 17325
+        },
+        {
+          "text": "I'll",
+          "startMs": 18188,
+          "endMs": 18388
+        },
+        {
+          "text": "melt",
+          "startMs": 18400,
+          "endMs": 18613
+        },
+        {
+          "text": "the",
+          "startMs": 18625,
+          "endMs": 18700
+        },
+        {
+          "text": "butter",
+          "startMs": 18713,
+          "endMs": 18975
+        },
+        {
+          "text": "in",
+          "startMs": 18988,
+          "endMs": 19050
+        },
+        {
+          "text": "the",
+          "startMs": 19063,
+          "endMs": 19138
+        },
+        {
+          "text": "pan.",
+          "startMs": 19150,
+          "endMs": 19588
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "jenny",
+      "text": "Done. My eyes are watering, but they're done. Now what?",
+      "startMs": 21113,
+      "endMs": 26138,
+      "words": [
+        {
+          "text": "Done.",
+          "startMs": 21113,
+          "endMs": 21575
+        },
+        {
+          "text": "My",
+          "startMs": 22438,
+          "endMs": 22688
+        },
+        {
+          "text": "eyes",
+          "startMs": 22700,
+          "endMs": 22925
+        },
+        {
+          "text": "are",
+          "startMs": 22938,
+          "endMs": 23050
+        },
+        {
+          "text": "watering,",
+          "startMs": 23063,
+          "endMs": 23600
+        },
+        {
+          "text": "but",
+          "startMs": 23750,
+          "endMs": 23913
+        },
+        {
+          "text": "they're",
+          "startMs": 23925,
+          "endMs": 24088
+        },
+        {
+          "text": "done.",
+          "startMs": 24100,
+          "endMs": 24550
+        },
+        {
+          "text": "Now",
+          "startMs": 25413,
+          "endMs": 25638
+        },
+        {
+          "text": "what?",
+          "startMs": 25650,
+          "endMs": 26138
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "davis",
+      "text": "Toss them in and stir until they're soft. It takes about five minutes on medium heat.",
+      "key": true,
+      "startMs": 27650,
+      "endMs": 32863,
+      "words": [
+        {
+          "text": "Toss",
+          "startMs": 27650,
+          "endMs": 27925
+        },
+        {
+          "text": "them",
+          "startMs": 27938,
+          "endMs": 28100
+        },
+        {
+          "text": "in",
+          "startMs": 28113,
+          "endMs": 28300
+        },
+        {
+          "text": "and",
+          "startMs": 28313,
+          "endMs": 28413
+        },
+        {
+          "text": "stir",
+          "startMs": 28425,
+          "endMs": 28763
+        },
+        {
+          "text": "until",
+          "startMs": 28775,
+          "endMs": 29063
+        },
+        {
+          "text": "they're",
+          "startMs": 29075,
+          "endMs": 29238
+        },
+        {
+          "text": "soft.",
+          "startMs": 29250,
+          "endMs": 29750
+        },
+        {
+          "text": "It",
+          "startMs": 30625,
+          "endMs": 30788
+        },
+        {
+          "text": "takes",
+          "startMs": 30800,
+          "endMs": 31025
+        },
+        {
+          "text": "about",
+          "startMs": 31038,
+          "endMs": 31313
+        },
+        {
+          "text": "five",
+          "startMs": 31325,
+          "endMs": 31638
+        },
+        {
+          "text": "minutes",
+          "startMs": 31650,
+          "endMs": 31975
+        },
+        {
+          "text": "on",
+          "startMs": 31988,
+          "endMs": 32100
+        },
+        {
+          "text": "medium",
+          "startMs": 32113,
+          "endMs": 32488
+        },
+        {
+          "text": "heat.",
+          "startMs": 32500,
+          "endMs": 32863
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "jenny",
+      "text": "The recipe says two cups of rice. Is that the measuring cup or a regular cup?",
+      "startMs": 34388,
+      "endMs": 39475,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 34388,
+          "endMs": 34513
+        },
+        {
+          "text": "recipe",
+          "startMs": 34525,
+          "endMs": 34988
+        },
+        {
+          "text": "says",
+          "startMs": 35000,
+          "endMs": 35238
+        },
+        {
+          "text": "two",
+          "startMs": 35250,
+          "endMs": 35425
+        },
+        {
+          "text": "cups",
+          "startMs": 35438,
+          "endMs": 35688
+        },
+        {
+          "text": "of",
+          "startMs": 35700,
+          "endMs": 35800
+        },
+        {
+          "text": "rice.",
+          "startMs": 35813,
+          "endMs": 36375
+        },
+        {
+          "text": "Is",
+          "startMs": 37238,
+          "endMs": 37400
+        },
+        {
+          "text": "that",
+          "startMs": 37413,
+          "endMs": 37575
+        },
+        {
+          "text": "the",
+          "startMs": 37588,
+          "endMs": 37663
+        },
+        {
+          "text": "measuring",
+          "startMs": 37675,
+          "endMs": 38100
+        },
+        {
+          "text": "cup",
+          "startMs": 38113,
+          "endMs": 38413
+        },
+        {
+          "text": "or",
+          "startMs": 38425,
+          "endMs": 38550
+        },
+        {
+          "text": "a",
+          "startMs": 38563,
+          "endMs": 38625
+        },
+        {
+          "text": "regular",
+          "startMs": 38638,
+          "endMs": 39050
+        },
+        {
+          "text": "cup?",
+          "startMs": 39063,
+          "endMs": 39475
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "davis",
+      "text": "The measuring cup. Regular cups are too big.",
+      "key": true,
+      "startMs": 40988,
+      "endMs": 44313,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40988,
+          "endMs": 41125
+        },
+        {
+          "text": "measuring",
+          "startMs": 41138,
+          "endMs": 41613
+        },
+        {
+          "text": "cup.",
+          "startMs": 41625,
+          "endMs": 41938
+        },
+        {
+          "text": "Regular",
+          "startMs": 42800,
+          "endMs": 43263
+        },
+        {
+          "text": "cups",
+          "startMs": 43275,
+          "endMs": 43550
+        },
+        {
+          "text": "are",
+          "startMs": 43563,
+          "endMs": 43638
+        },
+        {
+          "text": "too",
+          "startMs": 43650,
+          "endMs": 43850
+        },
+        {
+          "text": "big.",
+          "startMs": 43863,
+          "endMs": 44313
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "jenny",
+      "text": "Oops. I think I already used a regular one.",
+      "direction": "sighing",
+      "startMs": 45825,
+      "endMs": 50275,
+      "words": [
+        {
+          "text": "Oops.",
+          "startMs": 45825,
+          "endMs": 46625
+        },
+        {
+          "text": "I",
+          "startMs": 47488,
+          "endMs": 47688
+        },
+        {
+          "text": "think",
+          "startMs": 47700,
+          "endMs": 48038
+        },
+        {
+          "text": "I",
+          "startMs": 48050,
+          "endMs": 48175
+        },
+        {
+          "text": "already",
+          "startMs": 48188,
+          "endMs": 48725
+        },
+        {
+          "text": "used",
+          "startMs": 48738,
+          "endMs": 49138
+        },
+        {
+          "text": "a",
+          "startMs": 49150,
+          "endMs": 49188
+        },
+        {
+          "text": "regular",
+          "startMs": 49200,
+          "endMs": 49850
+        },
+        {
+          "text": "one.",
+          "startMs": 49863,
+          "endMs": 50275
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "davis",
+      "text": "No big deal. We'll just add a little more broth. Cooking isn't an exact science.",
+      "startMs": 51800,
+      "endMs": 57838,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 51800,
+          "endMs": 52088
+        },
+        {
+          "text": "big",
+          "startMs": 52100,
+          "endMs": 52338
+        },
+        {
+          "text": "deal.",
+          "startMs": 52350,
+          "endMs": 52788
+        },
+        {
+          "text": "We'll",
+          "startMs": 53650,
+          "endMs": 53863
+        },
+        {
+          "text": "just",
+          "startMs": 53875,
+          "endMs": 54100
+        },
+        {
+          "text": "add",
+          "startMs": 54113,
+          "endMs": 54225
+        },
+        {
+          "text": "a",
+          "startMs": 54238,
+          "endMs": 54288
+        },
+        {
+          "text": "little",
+          "startMs": 54300,
+          "endMs": 54538
+        },
+        {
+          "text": "more",
+          "startMs": 54550,
+          "endMs": 54775
+        },
+        {
+          "text": "broth.",
+          "startMs": 54788,
+          "endMs": 55225
+        },
+        {
+          "text": "Cooking",
+          "startMs": 56088,
+          "endMs": 56450
+        },
+        {
+          "text": "isn't",
+          "startMs": 56463,
+          "endMs": 56663
+        },
+        {
+          "text": "an",
+          "startMs": 56675,
+          "endMs": 56763
+        },
+        {
+          "text": "exact",
+          "startMs": 56775,
+          "endMs": 57213
+        },
+        {
+          "text": "science.",
+          "startMs": 57225,
+          "endMs": 57838
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "jenny",
+      "text": "Ha, good. How long until it's ready? I'm starving.",
+      "startMs": 59363,
+      "endMs": 64188,
+      "words": [
+        {
+          "text": "Ha,",
+          "startMs": 59363,
+          "endMs": 59738
+        },
+        {
+          "text": "good.",
+          "startMs": 59875,
+          "endMs": 60275
+        },
+        {
+          "text": "How",
+          "startMs": 61138,
+          "endMs": 61338
+        },
+        {
+          "text": "long",
+          "startMs": 61350,
+          "endMs": 61600
+        },
+        {
+          "text": "until",
+          "startMs": 61613,
+          "endMs": 61875
+        },
+        {
+          "text": "it's",
+          "startMs": 61888,
+          "endMs": 62050
+        },
+        {
+          "text": "ready?",
+          "startMs": 62063,
+          "endMs": 62500
+        },
+        {
+          "text": "I'm",
+          "startMs": 63363,
+          "endMs": 63550
+        },
+        {
+          "text": "starving.",
+          "startMs": 63563,
+          "endMs": 64188
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "davis",
+      "text": "About twenty minutes. Let's set a timer and keep an eye on it.",
+      "key": true,
+      "startMs": 65700,
+      "endMs": 69563,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 65700,
+          "endMs": 66025
+        },
+        {
+          "text": "twenty",
+          "startMs": 66038,
+          "endMs": 66313
+        },
+        {
+          "text": "minutes.",
+          "startMs": 66325,
+          "endMs": 66850
+        },
+        {
+          "text": "Let's",
+          "startMs": 67713,
+          "endMs": 67975
+        },
+        {
+          "text": "set",
+          "startMs": 67988,
+          "endMs": 68150
+        },
+        {
+          "text": "a",
+          "startMs": 68163,
+          "endMs": 68225
+        },
+        {
+          "text": "timer",
+          "startMs": 68238,
+          "endMs": 68638
+        },
+        {
+          "text": "and",
+          "startMs": 68650,
+          "endMs": 68738
+        },
+        {
+          "text": "keep",
+          "startMs": 68750,
+          "endMs": 68925
+        },
+        {
+          "text": "an",
+          "startMs": 68938,
+          "endMs": 69050
+        },
+        {
+          "text": "eye",
+          "startMs": 69063,
+          "endMs": 69250
+        },
+        {
+          "text": "on",
+          "startMs": 69263,
+          "endMs": 69450
+        },
+        {
+          "text": "it.",
+          "startMs": 69463,
+          "endMs": 69563
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "jenny",
+      "text": "Deal. It already smells amazing in here. I'll set the table while we wait.",
+      "startMs": 71075,
+      "endMs": 76775,
+      "words": [
+        {
+          "text": "Deal.",
+          "startMs": 71075,
+          "endMs": 71563
+        },
+        {
+          "text": "It",
+          "startMs": 72425,
+          "endMs": 72575
+        },
+        {
+          "text": "already",
+          "startMs": 72588,
+          "endMs": 72938
+        },
+        {
+          "text": "smells",
+          "startMs": 72950,
+          "endMs": 73338
+        },
+        {
+          "text": "amazing",
+          "startMs": 73350,
+          "endMs": 73788
+        },
+        {
+          "text": "in",
+          "startMs": 73800,
+          "endMs": 73900
+        },
+        {
+          "text": "here.",
+          "startMs": 73913,
+          "endMs": 74275
+        },
+        {
+          "text": "I'll",
+          "startMs": 75138,
+          "endMs": 75288
+        },
+        {
+          "text": "set",
+          "startMs": 75300,
+          "endMs": 75513
+        },
+        {
+          "text": "the",
+          "startMs": 75525,
+          "endMs": 75613
+        },
+        {
+          "text": "table",
+          "startMs": 75625,
+          "endMs": 76000
+        },
+        {
+          "text": "while",
+          "startMs": 76013,
+          "endMs": 76175
+        },
+        {
+          "text": "we",
+          "startMs": 76188,
+          "endMs": 76300
+        },
+        {
+          "text": "wait.",
+          "startMs": 76313,
+          "endMs": 76775
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Follow and give simple cooking instructions",
+    "Ask about amounts and times",
+    "Fix a small mistake calmly"
+  ],
+  "preListening": [
+    "Do you like cooking with other people?",
+    "What cooking words do you know in English?"
+  ],
+  "opinions": [
+    "Cooking with a friend is more fun than cooking alone.",
+    "Recipes should be followed exactly.",
+    "Small mistakes in cooking usually don't matter."
+  ],
+  "vocabulary": [
+    {
+      "term": "chop",
+      "meaning": "Cut into small pieces.",
+      "example": "We need to chop the onions."
+    },
+    {
+      "term": "melt",
+      "meaning": "Turn something solid into liquid with heat.",
+      "example": "I'll melt the butter in the pan."
+    },
+    {
+      "term": "stir",
+      "meaning": "Mix with a spoon in circles.",
+      "example": "Stir until they're soft."
+    },
+    {
+      "term": "measuring cup",
+      "meaning": "A cup with marks for exact amounts.",
+      "example": "the measuring cup"
+    },
+    {
+      "term": "broth",
+      "meaning": "A thin soup used for cooking.",
+      "example": "add a little more broth"
+    },
+    {
+      "term": "timer",
+      "meaning": "A clock that counts down.",
+      "example": "Let's set a timer."
+    },
+    {
+      "term": "no big deal",
+      "meaning": "It's not a problem.",
+      "example": "No big deal. We'll add more broth.",
+      "kind": "idiom"
+    },
+    {
+      "term": "keep an eye on (something)",
+      "meaning": "Watch something carefully.",
+      "example": "Let's keep an eye on it.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How small should the onions be?",
+      "choices": [
+        "Like a coin",
+        "About the size of a pea",
+        "As big as a hand",
+        "Not cut at all"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What mistake did Jenny make?",
+      "choices": [
+        "She burned the onions",
+        "She used a regular cup for the rice",
+        "She forgot the garlic",
+        "She added too much salt"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "How do they fix it?",
+      "choices": [
+        "Start again",
+        "Add more broth",
+        "Throw it away",
+        "Add more butter"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A friend apologizes for a small mistake. What's a kind reply?",
+      "choices": [
+        "No big deal.",
+        "Toss them in.",
+        "Done."
+      ],
+      "answer": 0,
+      "lineId": "l9",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "US cups",
+      "body": "American recipes measure with cups and spoons, not grams. One US cup is about 240 ml, so use a measuring cup, not a coffee mug.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Explain how to make one simple dish in five steps using chop, stir and add.",
+    "Cook something this week and say each step out loud in English."
+  ],
+  "retell": {
+    "prompt": "Tell your roommate what happened while cooking.",
+    "keyPoints": [
+      "chopped the onions and garlic",
+      "melted the butter",
+      "used the wrong cup",
+      "added more broth"
+    ]
+  },
+  "investigation": [
+    "Find an English recipe online and list the verbs it uses.",
+    "Convert one recipe from grams to cups."
+  ],
+  "related": [
+    "splitting-the-bill",
+    "food-allergy"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 77588
+}

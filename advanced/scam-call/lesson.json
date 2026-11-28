@@ -1,0 +1,1874 @@
+{
+  "id": "scam-call",
+  "title": "Handling a Suspicious Call",
+  "level": "advanced",
+  "topicId": "daily-life",
+  "summary": "A caller claims to be the bank; asking the right questions and hanging up safely.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "A phone call at home on a weekday evening."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "caller",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Caller"
+    },
+    {
+      "id": "resident",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Resident"
+    },
+    {
+      "id": "bank",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Real Bank Representative"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "caller",
+      "text": "Hello, this is Mike from the fraud department at First National Bank. We've noticed some suspicious activity on your account.",
+      "startMs": 50,
+      "endMs": 7100,
+      "words": [
+        {
+          "text": "Hello,",
+          "startMs": 50,
+          "endMs": 525
+        },
+        {
+          "text": "this",
+          "startMs": 738,
+          "endMs": 938
+        },
+        {
+          "text": "is",
+          "startMs": 950,
+          "endMs": 1063
+        },
+        {
+          "text": "Mike",
+          "startMs": 1075,
+          "endMs": 1300
+        },
+        {
+          "text": "from",
+          "startMs": 1313,
+          "endMs": 1438
+        },
+        {
+          "text": "the",
+          "startMs": 1450,
+          "endMs": 1513
+        },
+        {
+          "text": "fraud",
+          "startMs": 1525,
+          "endMs": 1850
+        },
+        {
+          "text": "department",
+          "startMs": 1863,
+          "endMs": 2325
+        },
+        {
+          "text": "at",
+          "startMs": 2338,
+          "endMs": 2438
+        },
+        {
+          "text": "First",
+          "startMs": 2450,
+          "endMs": 2775
+        },
+        {
+          "text": "National",
+          "startMs": 2788,
+          "endMs": 3188
+        },
+        {
+          "text": "Bank.",
+          "startMs": 3200,
+          "endMs": 3613
+        },
+        {
+          "text": "We've",
+          "startMs": 4475,
+          "endMs": 4725
+        },
+        {
+          "text": "noticed",
+          "startMs": 4738,
+          "endMs": 5063
+        },
+        {
+          "text": "some",
+          "startMs": 5075,
+          "endMs": 5263
+        },
+        {
+          "text": "suspicious",
+          "startMs": 5275,
+          "endMs": 5825
+        },
+        {
+          "text": "activity",
+          "startMs": 5838,
+          "endMs": 6375
+        },
+        {
+          "text": "on",
+          "startMs": 6388,
+          "endMs": 6500
+        },
+        {
+          "text": "your",
+          "startMs": 6513,
+          "endMs": 6663
+        },
+        {
+          "text": "account.",
+          "startMs": 6675,
+          "endMs": 7100
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "resident",
+      "text": "Oh. What kind of activity?",
+      "startMs": 8613,
+      "endMs": 11163,
+      "words": [
+        {
+          "text": "Oh.",
+          "startMs": 8613,
+          "endMs": 9013
+        },
+        {
+          "text": "What",
+          "startMs": 9875,
+          "endMs": 10163
+        },
+        {
+          "text": "kind",
+          "startMs": 10175,
+          "endMs": 10413
+        },
+        {
+          "text": "of",
+          "startMs": 10425,
+          "endMs": 10488
+        },
+        {
+          "text": "activity?",
+          "startMs": 10500,
+          "endMs": 11163
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "caller",
+      "text": "Someone tried to make a two-thousand-dollar purchase in another state. To protect your account, I need to verify your identity. Can you read me the code we just texted you?",
+      "startMs": 12675,
+      "endMs": 22825,
+      "words": [
+        {
+          "text": "Someone",
+          "startMs": 12675,
+          "endMs": 13088
+        },
+        {
+          "text": "tried",
+          "startMs": 13100,
+          "endMs": 13375
+        },
+        {
+          "text": "to",
+          "startMs": 13388,
+          "endMs": 13450
+        },
+        {
+          "text": "make",
+          "startMs": 13463,
+          "endMs": 13625
+        },
+        {
+          "text": "a",
+          "startMs": 13638,
+          "endMs": 13700
+        },
+        {
+          "text": "two-thousand-dollar",
+          "startMs": 13713,
+          "endMs": 14625
+        },
+        {
+          "text": "purchase",
+          "startMs": 14638,
+          "endMs": 15075
+        },
+        {
+          "text": "in",
+          "startMs": 15088,
+          "endMs": 15225
+        },
+        {
+          "text": "another",
+          "startMs": 15238,
+          "endMs": 15563
+        },
+        {
+          "text": "state.",
+          "startMs": 15575,
+          "endMs": 15900
+        },
+        {
+          "text": "To",
+          "startMs": 16763,
+          "endMs": 16875
+        },
+        {
+          "text": "protect",
+          "startMs": 16888,
+          "endMs": 17250
+        },
+        {
+          "text": "your",
+          "startMs": 17263,
+          "endMs": 17425
+        },
+        {
+          "text": "account,",
+          "startMs": 17438,
+          "endMs": 17863
+        },
+        {
+          "text": "I",
+          "startMs": 18075,
+          "endMs": 18113
+        },
+        {
+          "text": "need",
+          "startMs": 18125,
+          "endMs": 18363
+        },
+        {
+          "text": "to",
+          "startMs": 18375,
+          "endMs": 18450
+        },
+        {
+          "text": "verify",
+          "startMs": 18463,
+          "endMs": 18950
+        },
+        {
+          "text": "your",
+          "startMs": 18963,
+          "endMs": 19125
+        },
+        {
+          "text": "identity.",
+          "startMs": 19138,
+          "endMs": 19788
+        },
+        {
+          "text": "Can",
+          "startMs": 20663,
+          "endMs": 20838
+        },
+        {
+          "text": "you",
+          "startMs": 20850,
+          "endMs": 20988
+        },
+        {
+          "text": "read",
+          "startMs": 21000,
+          "endMs": 21213
+        },
+        {
+          "text": "me",
+          "startMs": 21225,
+          "endMs": 21325
+        },
+        {
+          "text": "the",
+          "startMs": 21338,
+          "endMs": 21450
+        },
+        {
+          "text": "code",
+          "startMs": 21463,
+          "endMs": 21738
+        },
+        {
+          "text": "we",
+          "startMs": 21750,
+          "endMs": 21888
+        },
+        {
+          "text": "just",
+          "startMs": 21900,
+          "endMs": 22138
+        },
+        {
+          "text": "texted",
+          "startMs": 22150,
+          "endMs": 22525
+        },
+        {
+          "text": "you?",
+          "startMs": 22538,
+          "endMs": 22825
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "resident",
+      "text": "Hold on. Before I give you anything, can you tell me the last four digits of the account you're calling about?",
+      "key": true,
+      "startMs": 24338,
+      "endMs": 30813,
+      "words": [
+        {
+          "text": "Hold",
+          "startMs": 24338,
+          "endMs": 24663
+        },
+        {
+          "text": "on.",
+          "startMs": 24675,
+          "endMs": 25038
+        },
+        {
+          "text": "Before",
+          "startMs": 25913,
+          "endMs": 26313
+        },
+        {
+          "text": "I",
+          "startMs": 26325,
+          "endMs": 26413
+        },
+        {
+          "text": "give",
+          "startMs": 26425,
+          "endMs": 26613
+        },
+        {
+          "text": "you",
+          "startMs": 26625,
+          "endMs": 26763
+        },
+        {
+          "text": "anything,",
+          "startMs": 26775,
+          "endMs": 27325
+        },
+        {
+          "text": "can",
+          "startMs": 27563,
+          "endMs": 27725
+        },
+        {
+          "text": "you",
+          "startMs": 27738,
+          "endMs": 27850
+        },
+        {
+          "text": "tell",
+          "startMs": 27863,
+          "endMs": 28075
+        },
+        {
+          "text": "me",
+          "startMs": 28088,
+          "endMs": 28175
+        },
+        {
+          "text": "the",
+          "startMs": 28188,
+          "endMs": 28300
+        },
+        {
+          "text": "last",
+          "startMs": 28313,
+          "endMs": 28650
+        },
+        {
+          "text": "four",
+          "startMs": 28663,
+          "endMs": 28888
+        },
+        {
+          "text": "digits",
+          "startMs": 28900,
+          "endMs": 29288
+        },
+        {
+          "text": "of",
+          "startMs": 29300,
+          "endMs": 29375
+        },
+        {
+          "text": "the",
+          "startMs": 29388,
+          "endMs": 29463
+        },
+        {
+          "text": "account",
+          "startMs": 29475,
+          "endMs": 29863
+        },
+        {
+          "text": "you're",
+          "startMs": 29875,
+          "endMs": 29988
+        },
+        {
+          "text": "calling",
+          "startMs": 30000,
+          "endMs": 30338
+        },
+        {
+          "text": "about?",
+          "startMs": 30350,
+          "endMs": 30813
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "caller",
+      "text": "For security reasons, I can't share that. But we need to act quickly, or the money will be gone.",
+      "startMs": 32338,
+      "endMs": 38525,
+      "words": [
+        {
+          "text": "For",
+          "startMs": 32338,
+          "endMs": 32550
+        },
+        {
+          "text": "security",
+          "startMs": 32563,
+          "endMs": 33088
+        },
+        {
+          "text": "reasons,",
+          "startMs": 33100,
+          "endMs": 33625
+        },
+        {
+          "text": "I",
+          "startMs": 33788,
+          "endMs": 33913
+        },
+        {
+          "text": "can't",
+          "startMs": 33925,
+          "endMs": 34188
+        },
+        {
+          "text": "share",
+          "startMs": 34200,
+          "endMs": 34488
+        },
+        {
+          "text": "that.",
+          "startMs": 34500,
+          "endMs": 34763
+        },
+        {
+          "text": "But",
+          "startMs": 35638,
+          "endMs": 35825
+        },
+        {
+          "text": "we",
+          "startMs": 35838,
+          "endMs": 35938
+        },
+        {
+          "text": "need",
+          "startMs": 35950,
+          "endMs": 36150
+        },
+        {
+          "text": "to",
+          "startMs": 36163,
+          "endMs": 36238
+        },
+        {
+          "text": "act",
+          "startMs": 36250,
+          "endMs": 36488
+        },
+        {
+          "text": "quickly,",
+          "startMs": 36500,
+          "endMs": 37025
+        },
+        {
+          "text": "or",
+          "startMs": 37188,
+          "endMs": 37363
+        },
+        {
+          "text": "the",
+          "startMs": 37375,
+          "endMs": 37463
+        },
+        {
+          "text": "money",
+          "startMs": 37475,
+          "endMs": 37738
+        },
+        {
+          "text": "will",
+          "startMs": 37750,
+          "endMs": 37875
+        },
+        {
+          "text": "be",
+          "startMs": 37888,
+          "endMs": 38025
+        },
+        {
+          "text": "gone.",
+          "startMs": 38038,
+          "endMs": 38525
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "resident",
+      "text": "That's strange. My bank already knows my account number. And my bank has told me they'll never ask for a text code over the phone.",
+      "key": true,
+      "startMs": 40038,
+      "endMs": 48550,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 40038,
+          "endMs": 40388
+        },
+        {
+          "text": "strange.",
+          "startMs": 40400,
+          "endMs": 41038
+        },
+        {
+          "text": "My",
+          "startMs": 41900,
+          "endMs": 42113
+        },
+        {
+          "text": "bank",
+          "startMs": 42125,
+          "endMs": 42463
+        },
+        {
+          "text": "already",
+          "startMs": 42475,
+          "endMs": 42813
+        },
+        {
+          "text": "knows",
+          "startMs": 42825,
+          "endMs": 43113
+        },
+        {
+          "text": "my",
+          "startMs": 43125,
+          "endMs": 43288
+        },
+        {
+          "text": "account",
+          "startMs": 43300,
+          "endMs": 43638
+        },
+        {
+          "text": "number.",
+          "startMs": 43650,
+          "endMs": 44063
+        },
+        {
+          "text": "And",
+          "startMs": 44925,
+          "endMs": 45113
+        },
+        {
+          "text": "my",
+          "startMs": 45125,
+          "endMs": 45275
+        },
+        {
+          "text": "bank",
+          "startMs": 45288,
+          "endMs": 45563
+        },
+        {
+          "text": "has",
+          "startMs": 45575,
+          "endMs": 45725
+        },
+        {
+          "text": "told",
+          "startMs": 45738,
+          "endMs": 45988
+        },
+        {
+          "text": "me",
+          "startMs": 46000,
+          "endMs": 46138
+        },
+        {
+          "text": "they'll",
+          "startMs": 46150,
+          "endMs": 46325
+        },
+        {
+          "text": "never",
+          "startMs": 46338,
+          "endMs": 46650
+        },
+        {
+          "text": "ask",
+          "startMs": 46663,
+          "endMs": 46963
+        },
+        {
+          "text": "for",
+          "startMs": 46975,
+          "endMs": 47125
+        },
+        {
+          "text": "a",
+          "startMs": 47138,
+          "endMs": 47188
+        },
+        {
+          "text": "text",
+          "startMs": 47200,
+          "endMs": 47550
+        },
+        {
+          "text": "code",
+          "startMs": 47563,
+          "endMs": 47813
+        },
+        {
+          "text": "over",
+          "startMs": 47825,
+          "endMs": 47988
+        },
+        {
+          "text": "the",
+          "startMs": 48000,
+          "endMs": 48088
+        },
+        {
+          "text": "phone.",
+          "startMs": 48100,
+          "endMs": 48550
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "caller",
+      "text": "This is a special case, ma'am. If you hang up, I can't stop the charge.",
+      "startMs": 50063,
+      "endMs": 55200,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 50063,
+          "endMs": 50338
+        },
+        {
+          "text": "is",
+          "startMs": 50350,
+          "endMs": 50475
+        },
+        {
+          "text": "a",
+          "startMs": 50488,
+          "endMs": 50550
+        },
+        {
+          "text": "special",
+          "startMs": 50563,
+          "endMs": 50963
+        },
+        {
+          "text": "case,",
+          "startMs": 50975,
+          "endMs": 51363
+        },
+        {
+          "text": "ma'am.",
+          "startMs": 51550,
+          "endMs": 52013
+        },
+        {
+          "text": "If",
+          "startMs": 52875,
+          "endMs": 53050
+        },
+        {
+          "text": "you",
+          "startMs": 53063,
+          "endMs": 53188
+        },
+        {
+          "text": "hang",
+          "startMs": 53200,
+          "endMs": 53450
+        },
+        {
+          "text": "up,",
+          "startMs": 53463,
+          "endMs": 53663
+        },
+        {
+          "text": "I",
+          "startMs": 53863,
+          "endMs": 53963
+        },
+        {
+          "text": "can't",
+          "startMs": 53975,
+          "endMs": 54225
+        },
+        {
+          "text": "stop",
+          "startMs": 54238,
+          "endMs": 54513
+        },
+        {
+          "text": "the",
+          "startMs": 54525,
+          "endMs": 54600
+        },
+        {
+          "text": "charge.",
+          "startMs": 54613,
+          "endMs": 55200
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "resident",
+      "text": "I understand, but I'm not comfortable with this. I'm going to hang up and call the number on the back of my card.",
+      "key": true,
+      "direction": "frustrated",
+      "startMs": 56725,
+      "endMs": 63075,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 56725,
+          "endMs": 56925
+        },
+        {
+          "text": "understand,",
+          "startMs": 56938,
+          "endMs": 57663
+        },
+        {
+          "text": "but",
+          "startMs": 57888,
+          "endMs": 58013
+        },
+        {
+          "text": "I'm",
+          "startMs": 58025,
+          "endMs": 58100
+        },
+        {
+          "text": "not",
+          "startMs": 58113,
+          "endMs": 58325
+        },
+        {
+          "text": "comfortable",
+          "startMs": 58338,
+          "endMs": 58813
+        },
+        {
+          "text": "with",
+          "startMs": 58825,
+          "endMs": 58963
+        },
+        {
+          "text": "this.",
+          "startMs": 58975,
+          "endMs": 59438
+        },
+        {
+          "text": "I'm",
+          "startMs": 60313,
+          "endMs": 60475
+        },
+        {
+          "text": "going",
+          "startMs": 60488,
+          "endMs": 60675
+        },
+        {
+          "text": "to",
+          "startMs": 60688,
+          "endMs": 60738
+        },
+        {
+          "text": "hang",
+          "startMs": 60750,
+          "endMs": 60963
+        },
+        {
+          "text": "up",
+          "startMs": 60975,
+          "endMs": 61125
+        },
+        {
+          "text": "and",
+          "startMs": 61138,
+          "endMs": 61225
+        },
+        {
+          "text": "call",
+          "startMs": 61238,
+          "endMs": 61463
+        },
+        {
+          "text": "the",
+          "startMs": 61475,
+          "endMs": 61563
+        },
+        {
+          "text": "number",
+          "startMs": 61575,
+          "endMs": 61863
+        },
+        {
+          "text": "on",
+          "startMs": 61875,
+          "endMs": 61950
+        },
+        {
+          "text": "the",
+          "startMs": 61963,
+          "endMs": 62038
+        },
+        {
+          "text": "back",
+          "startMs": 62050,
+          "endMs": 62325
+        },
+        {
+          "text": "of",
+          "startMs": 62338,
+          "endMs": 62388
+        },
+        {
+          "text": "my",
+          "startMs": 62400,
+          "endMs": 62550
+        },
+        {
+          "text": "card.",
+          "startMs": 62563,
+          "endMs": 63075
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "bank",
+      "text": "Thank you for calling First National. This is Jenny. How can I help?",
+      "startMs": 64600,
+      "endMs": 69900,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 64600,
+          "endMs": 64863
+        },
+        {
+          "text": "you",
+          "startMs": 64875,
+          "endMs": 64963
+        },
+        {
+          "text": "for",
+          "startMs": 64975,
+          "endMs": 65113
+        },
+        {
+          "text": "calling",
+          "startMs": 65125,
+          "endMs": 65463
+        },
+        {
+          "text": "First",
+          "startMs": 65475,
+          "endMs": 65800
+        },
+        {
+          "text": "National.",
+          "startMs": 65813,
+          "endMs": 66413
+        },
+        {
+          "text": "This",
+          "startMs": 67275,
+          "endMs": 67525
+        },
+        {
+          "text": "is",
+          "startMs": 67538,
+          "endMs": 67675
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 67688,
+          "endMs": 68188
+        },
+        {
+          "text": "How",
+          "startMs": 69050,
+          "endMs": 69250
+        },
+        {
+          "text": "can",
+          "startMs": 69263,
+          "endMs": 69413
+        },
+        {
+          "text": "I",
+          "startMs": 69425,
+          "endMs": 69488
+        },
+        {
+          "text": "help?",
+          "startMs": 69500,
+          "endMs": 69900
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "resident",
+      "text": "Hi. I just got a call from someone saying they were from your fraud department. They asked me to read them a code you'd texted me. I didn't give it to them.",
+      "key": true,
+      "startMs": 71413,
+      "endMs": 81775,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 71413,
+          "endMs": 71988
+        },
+        {
+          "text": "I",
+          "startMs": 72850,
+          "endMs": 73013
+        },
+        {
+          "text": "just",
+          "startMs": 73025,
+          "endMs": 73325
+        },
+        {
+          "text": "got",
+          "startMs": 73338,
+          "endMs": 73513
+        },
+        {
+          "text": "a",
+          "startMs": 73525,
+          "endMs": 73575
+        },
+        {
+          "text": "call",
+          "startMs": 73588,
+          "endMs": 73863
+        },
+        {
+          "text": "from",
+          "startMs": 73875,
+          "endMs": 74038
+        },
+        {
+          "text": "someone",
+          "startMs": 74050,
+          "endMs": 74438
+        },
+        {
+          "text": "saying",
+          "startMs": 74450,
+          "endMs": 74800
+        },
+        {
+          "text": "they",
+          "startMs": 74813,
+          "endMs": 74925
+        },
+        {
+          "text": "were",
+          "startMs": 74938,
+          "endMs": 75075
+        },
+        {
+          "text": "from",
+          "startMs": 75088,
+          "endMs": 75250
+        },
+        {
+          "text": "your",
+          "startMs": 75263,
+          "endMs": 75388
+        },
+        {
+          "text": "fraud",
+          "startMs": 75400,
+          "endMs": 75688
+        },
+        {
+          "text": "department.",
+          "startMs": 75700,
+          "endMs": 76375
+        },
+        {
+          "text": "They",
+          "startMs": 77238,
+          "endMs": 77450
+        },
+        {
+          "text": "asked",
+          "startMs": 77463,
+          "endMs": 77800
+        },
+        {
+          "text": "me",
+          "startMs": 77813,
+          "endMs": 77938
+        },
+        {
+          "text": "to",
+          "startMs": 77950,
+          "endMs": 78063
+        },
+        {
+          "text": "read",
+          "startMs": 78075,
+          "endMs": 78300
+        },
+        {
+          "text": "them",
+          "startMs": 78313,
+          "endMs": 78438
+        },
+        {
+          "text": "a",
+          "startMs": 78450,
+          "endMs": 78513
+        },
+        {
+          "text": "code",
+          "startMs": 78525,
+          "endMs": 78838
+        },
+        {
+          "text": "you'd",
+          "startMs": 78850,
+          "endMs": 79000
+        },
+        {
+          "text": "texted",
+          "startMs": 79013,
+          "endMs": 79438
+        },
+        {
+          "text": "me.",
+          "startMs": 79450,
+          "endMs": 79725
+        },
+        {
+          "text": "I",
+          "startMs": 80600,
+          "endMs": 80725
+        },
+        {
+          "text": "didn't",
+          "startMs": 80738,
+          "endMs": 81038
+        },
+        {
+          "text": "give",
+          "startMs": 81050,
+          "endMs": 81225
+        },
+        {
+          "text": "it",
+          "startMs": 81238,
+          "endMs": 81325
+        },
+        {
+          "text": "to",
+          "startMs": 81338,
+          "endMs": 81438
+        },
+        {
+          "text": "them.",
+          "startMs": 81450,
+          "endMs": 81775
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "bank",
+      "text": "You did exactly the right thing. That was a scam. We never call and ask for those codes. Let me check your account. There's no two-thousand-dollar charge, and everything looks normal.",
+      "startMs": 83300,
+      "endMs": 96050,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 83300,
+          "endMs": 83450
+        },
+        {
+          "text": "did",
+          "startMs": 83463,
+          "endMs": 83613
+        },
+        {
+          "text": "exactly",
+          "startMs": 83625,
+          "endMs": 84138
+        },
+        {
+          "text": "the",
+          "startMs": 84150,
+          "endMs": 84250
+        },
+        {
+          "text": "right",
+          "startMs": 84263,
+          "endMs": 84525
+        },
+        {
+          "text": "thing.",
+          "startMs": 84538,
+          "endMs": 84925
+        },
+        {
+          "text": "That",
+          "startMs": 85788,
+          "endMs": 86013
+        },
+        {
+          "text": "was",
+          "startMs": 86025,
+          "endMs": 86163
+        },
+        {
+          "text": "a",
+          "startMs": 86175,
+          "endMs": 86238
+        },
+        {
+          "text": "scam.",
+          "startMs": 86250,
+          "endMs": 86825
+        },
+        {
+          "text": "We",
+          "startMs": 87688,
+          "endMs": 87838
+        },
+        {
+          "text": "never",
+          "startMs": 87850,
+          "endMs": 88138
+        },
+        {
+          "text": "call",
+          "startMs": 88150,
+          "endMs": 88463
+        },
+        {
+          "text": "and",
+          "startMs": 88475,
+          "endMs": 88588
+        },
+        {
+          "text": "ask",
+          "startMs": 88600,
+          "endMs": 88850
+        },
+        {
+          "text": "for",
+          "startMs": 88863,
+          "endMs": 88975
+        },
+        {
+          "text": "those",
+          "startMs": 88988,
+          "endMs": 89200
+        },
+        {
+          "text": "codes.",
+          "startMs": 89213,
+          "endMs": 89775
+        },
+        {
+          "text": "Let",
+          "startMs": 90638,
+          "endMs": 90813
+        },
+        {
+          "text": "me",
+          "startMs": 90825,
+          "endMs": 90938
+        },
+        {
+          "text": "check",
+          "startMs": 90950,
+          "endMs": 91200
+        },
+        {
+          "text": "your",
+          "startMs": 91213,
+          "endMs": 91338
+        },
+        {
+          "text": "account.",
+          "startMs": 91350,
+          "endMs": 91913
+        },
+        {
+          "text": "There's",
+          "startMs": 92775,
+          "endMs": 93000
+        },
+        {
+          "text": "no",
+          "startMs": 93013,
+          "endMs": 93163
+        },
+        {
+          "text": "two-thousand-dollar",
+          "startMs": 93175,
+          "endMs": 94013
+        },
+        {
+          "text": "charge,",
+          "startMs": 94025,
+          "endMs": 94538
+        },
+        {
+          "text": "and",
+          "startMs": 94738,
+          "endMs": 94875
+        },
+        {
+          "text": "everything",
+          "startMs": 94888,
+          "endMs": 95300
+        },
+        {
+          "text": "looks",
+          "startMs": 95313,
+          "endMs": 95550
+        },
+        {
+          "text": "normal.",
+          "startMs": 95563,
+          "endMs": 96050
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "resident",
+      "text": "That's a relief. Should I do anything else?",
+      "startMs": 97563,
+      "endMs": 100738,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 97563,
+          "endMs": 97875
+        },
+        {
+          "text": "a",
+          "startMs": 97888,
+          "endMs": 97950
+        },
+        {
+          "text": "relief.",
+          "startMs": 97963,
+          "endMs": 98525
+        },
+        {
+          "text": "Should",
+          "startMs": 99388,
+          "endMs": 99638
+        },
+        {
+          "text": "I",
+          "startMs": 99650,
+          "endMs": 99713
+        },
+        {
+          "text": "do",
+          "startMs": 99725,
+          "endMs": 99925
+        },
+        {
+          "text": "anything",
+          "startMs": 99938,
+          "endMs": 100300
+        },
+        {
+          "text": "else?",
+          "startMs": 100313,
+          "endMs": 100738
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "bank",
+      "text": "I'd recommend changing your online banking password tonight, just to be safe. I've also added a note to your account. If anyone calls again, hang up and call us directly.",
+      "startMs": 102250,
+      "endMs": 112963,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 102250,
+          "endMs": 102450
+        },
+        {
+          "text": "recommend",
+          "startMs": 102463,
+          "endMs": 102938
+        },
+        {
+          "text": "changing",
+          "startMs": 102950,
+          "endMs": 103325
+        },
+        {
+          "text": "your",
+          "startMs": 103338,
+          "endMs": 103525
+        },
+        {
+          "text": "online",
+          "startMs": 103538,
+          "endMs": 103938
+        },
+        {
+          "text": "banking",
+          "startMs": 103950,
+          "endMs": 104338
+        },
+        {
+          "text": "password",
+          "startMs": 104350,
+          "endMs": 104825
+        },
+        {
+          "text": "tonight,",
+          "startMs": 104838,
+          "endMs": 105275
+        },
+        {
+          "text": "just",
+          "startMs": 105438,
+          "endMs": 105688
+        },
+        {
+          "text": "to",
+          "startMs": 105700,
+          "endMs": 105763
+        },
+        {
+          "text": "be",
+          "startMs": 105775,
+          "endMs": 105900
+        },
+        {
+          "text": "safe.",
+          "startMs": 105913,
+          "endMs": 106463
+        },
+        {
+          "text": "I've",
+          "startMs": 107325,
+          "endMs": 107500
+        },
+        {
+          "text": "also",
+          "startMs": 107513,
+          "endMs": 107813
+        },
+        {
+          "text": "added",
+          "startMs": 107825,
+          "endMs": 108063
+        },
+        {
+          "text": "a",
+          "startMs": 108075,
+          "endMs": 108113
+        },
+        {
+          "text": "note",
+          "startMs": 108125,
+          "endMs": 108375
+        },
+        {
+          "text": "to",
+          "startMs": 108388,
+          "endMs": 108488
+        },
+        {
+          "text": "your",
+          "startMs": 108500,
+          "endMs": 108625
+        },
+        {
+          "text": "account.",
+          "startMs": 108638,
+          "endMs": 109213
+        },
+        {
+          "text": "If",
+          "startMs": 110075,
+          "endMs": 110250
+        },
+        {
+          "text": "anyone",
+          "startMs": 110263,
+          "endMs": 110613
+        },
+        {
+          "text": "calls",
+          "startMs": 110625,
+          "endMs": 110888
+        },
+        {
+          "text": "again,",
+          "startMs": 110900,
+          "endMs": 111325
+        },
+        {
+          "text": "hang",
+          "startMs": 111488,
+          "endMs": 111663
+        },
+        {
+          "text": "up",
+          "startMs": 111675,
+          "endMs": 111813
+        },
+        {
+          "text": "and",
+          "startMs": 111825,
+          "endMs": 111938
+        },
+        {
+          "text": "call",
+          "startMs": 111950,
+          "endMs": 112188
+        },
+        {
+          "text": "us",
+          "startMs": 112200,
+          "endMs": 112325
+        },
+        {
+          "text": "directly.",
+          "startMs": 112338,
+          "endMs": 112963
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "resident",
+      "text": "I will. Thank you. I almost fell for it, honestly. He sounded so professional.",
+      "key": true,
+      "startMs": 114475,
+      "endMs": 121988,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 114475,
+          "endMs": 114650
+        },
+        {
+          "text": "will.",
+          "startMs": 114663,
+          "endMs": 115125
+        },
+        {
+          "text": "Thank",
+          "startMs": 116000,
+          "endMs": 116313
+        },
+        {
+          "text": "you.",
+          "startMs": 116325,
+          "endMs": 116663
+        },
+        {
+          "text": "I",
+          "startMs": 117538,
+          "endMs": 117725
+        },
+        {
+          "text": "almost",
+          "startMs": 117738,
+          "endMs": 118150
+        },
+        {
+          "text": "fell",
+          "startMs": 118163,
+          "endMs": 118388
+        },
+        {
+          "text": "for",
+          "startMs": 118400,
+          "endMs": 118600
+        },
+        {
+          "text": "it,",
+          "startMs": 118613,
+          "endMs": 118775
+        },
+        {
+          "text": "honestly.",
+          "startMs": 118925,
+          "endMs": 119550
+        },
+        {
+          "text": "He",
+          "startMs": 120425,
+          "endMs": 120588
+        },
+        {
+          "text": "sounded",
+          "startMs": 120600,
+          "endMs": 121025
+        },
+        {
+          "text": "so",
+          "startMs": 121038,
+          "endMs": 121250
+        },
+        {
+          "text": "professional.",
+          "startMs": 121263,
+          "endMs": 121988
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "bank",
+      "text": "That's how they work. They create pressure so people don't stop and think. You stopped and thought, and that's what matters.",
+      "startMs": 123513,
+      "endMs": 131313,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 123513,
+          "endMs": 123800
+        },
+        {
+          "text": "how",
+          "startMs": 123813,
+          "endMs": 123925
+        },
+        {
+          "text": "they",
+          "startMs": 123938,
+          "endMs": 124075
+        },
+        {
+          "text": "work.",
+          "startMs": 124088,
+          "endMs": 124575
+        },
+        {
+          "text": "They",
+          "startMs": 125438,
+          "endMs": 125600
+        },
+        {
+          "text": "create",
+          "startMs": 125613,
+          "endMs": 125938
+        },
+        {
+          "text": "pressure",
+          "startMs": 125950,
+          "endMs": 126388
+        },
+        {
+          "text": "so",
+          "startMs": 126400,
+          "endMs": 126563
+        },
+        {
+          "text": "people",
+          "startMs": 126575,
+          "endMs": 126875
+        },
+        {
+          "text": "don't",
+          "startMs": 126888,
+          "endMs": 127125
+        },
+        {
+          "text": "stop",
+          "startMs": 127138,
+          "endMs": 127425
+        },
+        {
+          "text": "and",
+          "startMs": 127438,
+          "endMs": 127550
+        },
+        {
+          "text": "think.",
+          "startMs": 127563,
+          "endMs": 128025
+        },
+        {
+          "text": "You",
+          "startMs": 128888,
+          "endMs": 129075
+        },
+        {
+          "text": "stopped",
+          "startMs": 129088,
+          "endMs": 129438
+        },
+        {
+          "text": "and",
+          "startMs": 129450,
+          "endMs": 129563
+        },
+        {
+          "text": "thought,",
+          "startMs": 129575,
+          "endMs": 129988
+        },
+        {
+          "text": "and",
+          "startMs": 130175,
+          "endMs": 130263
+        },
+        {
+          "text": "that's",
+          "startMs": 130275,
+          "endMs": 130525
+        },
+        {
+          "text": "what",
+          "startMs": 130538,
+          "endMs": 130675
+        },
+        {
+          "text": "matters.",
+          "startMs": 130688,
+          "endMs": 131313
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask a question that tests a caller",
+    "Refuse to share information firmly",
+    "Hang up and confirm with the real company"
+  ],
+  "preListening": [
+    "Have you ever gotten a call or message that seemed like a scam?",
+    "What should you never share on the phone?"
+  ],
+  "opinions": [
+    "It's okay to hang up on someone who makes you feel pressured.",
+    "Banks should do more to warn people about scams.",
+    "Older people are not the only ones who fall for scams."
+  ],
+  "vocabulary": [
+    {
+      "term": "fraud",
+      "meaning": "Using lies to steal money.",
+      "example": "the fraud department"
+    },
+    {
+      "term": "suspicious",
+      "meaning": "Seeming wrong or dishonest.",
+      "example": "suspicious activity on your account"
+    },
+    {
+      "term": "verify your identity",
+      "meaning": "Prove who you are.",
+      "example": "I need to verify your identity."
+    },
+    {
+      "term": "for security reasons",
+      "meaning": "To keep things safe (often used as an excuse).",
+      "example": "For security reasons, I can't share that."
+    },
+    {
+      "term": "hang up",
+      "meaning": "End a phone call.",
+      "example": "I'm going to hang up."
+    },
+    {
+      "term": "scam",
+      "meaning": "A trick to steal money or information.",
+      "example": "That was a scam."
+    },
+    {
+      "term": "pressure",
+      "meaning": "Making someone feel they must act quickly.",
+      "example": "They create pressure."
+    },
+    {
+      "term": "just to be safe",
+      "meaning": "As a careful extra step.",
+      "example": "changing your password tonight, just to be safe"
+    },
+    {
+      "term": "fall for (something)",
+      "meaning": "Be tricked by it.",
+      "example": "I almost fell for it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Hold on",
+      "meaning": "Wait a moment.",
+      "example": "Hold on. Before I give you anything…",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does the caller want?",
+      "choices": [
+        "Her address",
+        "The code that was texted to her",
+        "Her birthday",
+        "Her mother's name"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What question does Aria ask to test him?",
+      "choices": [
+        "His full name",
+        "The last four digits of the account",
+        "His office address",
+        "His manager's name"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What does she do instead of giving the code?",
+      "choices": [
+        "Gives a fake code",
+        "Hangs up and calls the number on her card",
+        "Calls the police",
+        "Texts the bank"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "What does the real bank recommend?",
+      "choices": [
+        "Closing the account",
+        "Changing her online banking password",
+        "A new phone number",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "A caller pressures you to share something private. What's a safe reply?",
+      "choices": [
+        "I'm not comfortable with this. I'm going to hang up and call the number on my card.",
+        "Okay, here's the code.",
+        "Please don't be mad."
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Test the caller",
+      "body": "Asking a question the real company would know (\"the last four digits of the account\") is a quick, polite way to check a caller. Scammers avoid it.",
+      "lineId": "l4"
+    },
+    {
+      "title": "Pressure is a warning sign",
+      "body": "\"We need to act quickly\" and \"if you hang up, I can't stop it\" are classic scam lines. Real banks are fine with you hanging up and calling back.",
+      "lineId": "l7"
+    }
+  ],
+  "postListening": [
+    "Practice saying no to pressure: \"I'm not comfortable with this. I'm going to…\"",
+    "Make a list of three things you'll never share on the phone, and say them in English."
+  ],
+  "retell": {
+    "prompt": "Warn a friend about the call you got.",
+    "keyPoints": [
+      "a caller said he was from the bank's fraud department",
+      "asked for a text code",
+      "she hung up and called the number on her card",
+      "it was a scam; change your password"
+    ]
+  },
+  "investigation": [
+    "Read your bank's page about scams. What do they say they'll never ask for?",
+    "Look up two common phone scams in your country and describe them in English."
+  ],
+  "related": [
+    "billing-dispute",
+    "parking-ticket-appeal"
+  ],
+  "durationMs": 132125
+}

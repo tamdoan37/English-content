@@ -1,0 +1,1088 @@
+{
+  "id": "signing-a-lease",
+  "title": "Signing a Lease",
+  "level": "intermediate",
+  "topicId": "home-housing",
+  "summary": "Asking about deposit, lease length, fees and repairs before signing.",
+  "sceneKey": "apartment_window",
+  "scene": {
+    "description": "A leasing office in an apartment complex."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "renter",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "New Renter"
+    },
+    {
+      "id": "agent",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Leasing Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "So, you liked the one-bedroom on the third floor?",
+      "startMs": 50,
+      "endMs": 2650,
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 50,
+          "endMs": 400
+        },
+        {
+          "text": "you",
+          "startMs": 675,
+          "endMs": 788
+        },
+        {
+          "text": "liked",
+          "startMs": 800,
+          "endMs": 1025
+        },
+        {
+          "text": "the",
+          "startMs": 1038,
+          "endMs": 1100
+        },
+        {
+          "text": "one-bedroom",
+          "startMs": 1113,
+          "endMs": 1675
+        },
+        {
+          "text": "on",
+          "startMs": 1688,
+          "endMs": 1788
+        },
+        {
+          "text": "the",
+          "startMs": 1800,
+          "endMs": 1863
+        },
+        {
+          "text": "third",
+          "startMs": 1875,
+          "endMs": 2150
+        },
+        {
+          "text": "floor?",
+          "startMs": 2163,
+          "endMs": 2650
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "renter",
+      "text": "I did. Before I sign anything, though, I have a few questions.",
+      "key": true,
+      "startMs": 4175,
+      "endMs": 8950,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 4175,
+          "endMs": 4338
+        },
+        {
+          "text": "did.",
+          "startMs": 4350,
+          "endMs": 4763
+        },
+        {
+          "text": "Before",
+          "startMs": 5625,
+          "endMs": 6000
+        },
+        {
+          "text": "I",
+          "startMs": 6013,
+          "endMs": 6100
+        },
+        {
+          "text": "sign",
+          "startMs": 6113,
+          "endMs": 6388
+        },
+        {
+          "text": "anything,",
+          "startMs": 6400,
+          "endMs": 6938
+        },
+        {
+          "text": "though,",
+          "startMs": 7100,
+          "endMs": 7438
+        },
+        {
+          "text": "I",
+          "startMs": 7600,
+          "endMs": 7713
+        },
+        {
+          "text": "have",
+          "startMs": 7725,
+          "endMs": 7850
+        },
+        {
+          "text": "a",
+          "startMs": 7863,
+          "endMs": 7925
+        },
+        {
+          "text": "few",
+          "startMs": 7938,
+          "endMs": 8125
+        },
+        {
+          "text": "questions.",
+          "startMs": 8138,
+          "endMs": 8950
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Of course. Ask away. It's much better to ask now than to be surprised later.",
+      "startMs": 10463,
+      "endMs": 16388,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 10463,
+          "endMs": 10650
+        },
+        {
+          "text": "course.",
+          "startMs": 10663,
+          "endMs": 11213
+        },
+        {
+          "text": "Ask",
+          "startMs": 12088,
+          "endMs": 12388
+        },
+        {
+          "text": "away.",
+          "startMs": 12400,
+          "endMs": 12850
+        },
+        {
+          "text": "It's",
+          "startMs": 13713,
+          "endMs": 13900
+        },
+        {
+          "text": "much",
+          "startMs": 13913,
+          "endMs": 14138
+        },
+        {
+          "text": "better",
+          "startMs": 14150,
+          "endMs": 14388
+        },
+        {
+          "text": "to",
+          "startMs": 14400,
+          "endMs": 14475
+        },
+        {
+          "text": "ask",
+          "startMs": 14488,
+          "endMs": 14813
+        },
+        {
+          "text": "now",
+          "startMs": 14825,
+          "endMs": 15025
+        },
+        {
+          "text": "than",
+          "startMs": 15038,
+          "endMs": 15175
+        },
+        {
+          "text": "to",
+          "startMs": 15188,
+          "endMs": 15263
+        },
+        {
+          "text": "be",
+          "startMs": 15275,
+          "endMs": 15413
+        },
+        {
+          "text": "surprised",
+          "startMs": 15425,
+          "endMs": 15988
+        },
+        {
+          "text": "later.",
+          "startMs": 16000,
+          "endMs": 16388
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "renter",
+      "text": "How much is the security deposit, and when do I get it back?",
+      "key": true,
+      "startMs": 17900,
+      "endMs": 20988,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 17900,
+          "endMs": 18088
+        },
+        {
+          "text": "much",
+          "startMs": 18100,
+          "endMs": 18288
+        },
+        {
+          "text": "is",
+          "startMs": 18300,
+          "endMs": 18388
+        },
+        {
+          "text": "the",
+          "startMs": 18400,
+          "endMs": 18500
+        },
+        {
+          "text": "security",
+          "startMs": 18513,
+          "endMs": 19000
+        },
+        {
+          "text": "deposit,",
+          "startMs": 19013,
+          "endMs": 19613
+        },
+        {
+          "text": "and",
+          "startMs": 19813,
+          "endMs": 19900
+        },
+        {
+          "text": "when",
+          "startMs": 19913,
+          "endMs": 20063
+        },
+        {
+          "text": "do",
+          "startMs": 20075,
+          "endMs": 20175
+        },
+        {
+          "text": "I",
+          "startMs": 20188,
+          "endMs": 20263
+        },
+        {
+          "text": "get",
+          "startMs": 20275,
+          "endMs": 20438
+        },
+        {
+          "text": "it",
+          "startMs": 20450,
+          "endMs": 20525
+        },
+        {
+          "text": "back?",
+          "startMs": 20538,
+          "endMs": 20988
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "It's one month's rent, fifteen hundred. You get it back within thirty days of moving out, minus any damage.",
+      "startMs": 22500,
+      "endMs": 29050,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 22500,
+          "endMs": 22700
+        },
+        {
+          "text": "one",
+          "startMs": 22713,
+          "endMs": 22925
+        },
+        {
+          "text": "month's",
+          "startMs": 22938,
+          "endMs": 23225
+        },
+        {
+          "text": "rent,",
+          "startMs": 23238,
+          "endMs": 23513
+        },
+        {
+          "text": "fifteen",
+          "startMs": 23675,
+          "endMs": 24113
+        },
+        {
+          "text": "hundred.",
+          "startMs": 24125,
+          "endMs": 24563
+        },
+        {
+          "text": "You",
+          "startMs": 25438,
+          "endMs": 25625
+        },
+        {
+          "text": "get",
+          "startMs": 25638,
+          "endMs": 25763
+        },
+        {
+          "text": "it",
+          "startMs": 25775,
+          "endMs": 25875
+        },
+        {
+          "text": "back",
+          "startMs": 25888,
+          "endMs": 26125
+        },
+        {
+          "text": "within",
+          "startMs": 26138,
+          "endMs": 26425
+        },
+        {
+          "text": "thirty",
+          "startMs": 26438,
+          "endMs": 26725
+        },
+        {
+          "text": "days",
+          "startMs": 26738,
+          "endMs": 27038
+        },
+        {
+          "text": "of",
+          "startMs": 27050,
+          "endMs": 27100
+        },
+        {
+          "text": "moving",
+          "startMs": 27113,
+          "endMs": 27450
+        },
+        {
+          "text": "out,",
+          "startMs": 27463,
+          "endMs": 27713
+        },
+        {
+          "text": "minus",
+          "startMs": 27900,
+          "endMs": 28313
+        },
+        {
+          "text": "any",
+          "startMs": 28325,
+          "endMs": 28513
+        },
+        {
+          "text": "damage.",
+          "startMs": 28525,
+          "endMs": 29050
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "renter",
+      "text": "Got it. Is the lease for a full year?",
+      "startMs": 30563,
+      "endMs": 33375,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 30563,
+          "endMs": 30825
+        },
+        {
+          "text": "it.",
+          "startMs": 30838,
+          "endMs": 31125
+        },
+        {
+          "text": "Is",
+          "startMs": 31988,
+          "endMs": 32150
+        },
+        {
+          "text": "the",
+          "startMs": 32163,
+          "endMs": 32275
+        },
+        {
+          "text": "lease",
+          "startMs": 32288,
+          "endMs": 32538
+        },
+        {
+          "text": "for",
+          "startMs": 32550,
+          "endMs": 32675
+        },
+        {
+          "text": "a",
+          "startMs": 32688,
+          "endMs": 32738
+        },
+        {
+          "text": "full",
+          "startMs": 32750,
+          "endMs": 32975
+        },
+        {
+          "text": "year?",
+          "startMs": 32988,
+          "endMs": 33375
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "Twelve months is standard, but we also have six-month leases for a hundred dollars more a month.",
+      "startMs": 34888,
+      "endMs": 39975,
+      "words": [
+        {
+          "text": "Twelve",
+          "startMs": 34888,
+          "endMs": 35225
+        },
+        {
+          "text": "months",
+          "startMs": 35238,
+          "endMs": 35550
+        },
+        {
+          "text": "is",
+          "startMs": 35563,
+          "endMs": 35688
+        },
+        {
+          "text": "standard,",
+          "startMs": 35700,
+          "endMs": 36175
+        },
+        {
+          "text": "but",
+          "startMs": 36388,
+          "endMs": 36538
+        },
+        {
+          "text": "we",
+          "startMs": 36550,
+          "endMs": 36688
+        },
+        {
+          "text": "also",
+          "startMs": 36700,
+          "endMs": 37063
+        },
+        {
+          "text": "have",
+          "startMs": 37075,
+          "endMs": 37325
+        },
+        {
+          "text": "six-month",
+          "startMs": 37338,
+          "endMs": 37850
+        },
+        {
+          "text": "leases",
+          "startMs": 37863,
+          "endMs": 38263
+        },
+        {
+          "text": "for",
+          "startMs": 38275,
+          "endMs": 38438
+        },
+        {
+          "text": "a",
+          "startMs": 38450,
+          "endMs": 38488
+        },
+        {
+          "text": "hundred",
+          "startMs": 38500,
+          "endMs": 38875
+        },
+        {
+          "text": "dollars",
+          "startMs": 38888,
+          "endMs": 39288
+        },
+        {
+          "text": "more",
+          "startMs": 39300,
+          "endMs": 39538
+        },
+        {
+          "text": "a",
+          "startMs": 39550,
+          "endMs": 39575
+        },
+        {
+          "text": "month.",
+          "startMs": 39588,
+          "endMs": 39975
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "renter",
+      "text": "I'll go with twelve. Are utilities included?",
+      "key": true,
+      "startMs": 41500,
+      "endMs": 44625,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 41500,
+          "endMs": 41675
+        },
+        {
+          "text": "go",
+          "startMs": 41688,
+          "endMs": 41813
+        },
+        {
+          "text": "with",
+          "startMs": 41825,
+          "endMs": 41975
+        },
+        {
+          "text": "twelve.",
+          "startMs": 41988,
+          "endMs": 42500
+        },
+        {
+          "text": "Are",
+          "startMs": 43363,
+          "endMs": 43513
+        },
+        {
+          "text": "utilities",
+          "startMs": 43525,
+          "endMs": 44063
+        },
+        {
+          "text": "included?",
+          "startMs": 44075,
+          "endMs": 44625
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Water and trash are included. Electricity and internet are on you.",
+      "startMs": 46138,
+      "endMs": 50688,
+      "words": [
+        {
+          "text": "Water",
+          "startMs": 46138,
+          "endMs": 46588
+        },
+        {
+          "text": "and",
+          "startMs": 46600,
+          "endMs": 46700
+        },
+        {
+          "text": "trash",
+          "startMs": 46713,
+          "endMs": 47113
+        },
+        {
+          "text": "are",
+          "startMs": 47125,
+          "endMs": 47225
+        },
+        {
+          "text": "included.",
+          "startMs": 47238,
+          "endMs": 47750
+        },
+        {
+          "text": "Electricity",
+          "startMs": 48613,
+          "endMs": 49400
+        },
+        {
+          "text": "and",
+          "startMs": 49413,
+          "endMs": 49575
+        },
+        {
+          "text": "internet",
+          "startMs": 49588,
+          "endMs": 49988
+        },
+        {
+          "text": "are",
+          "startMs": 50000,
+          "endMs": 50125
+        },
+        {
+          "text": "on",
+          "startMs": 50138,
+          "endMs": 50338
+        },
+        {
+          "text": "you.",
+          "startMs": 50350,
+          "endMs": 50688
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "renter",
+      "text": "And if something breaks, who takes care of it?",
+      "key": true,
+      "startMs": 52200,
+      "endMs": 54525,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 52200,
+          "endMs": 52375
+        },
+        {
+          "text": "if",
+          "startMs": 52388,
+          "endMs": 52475
+        },
+        {
+          "text": "something",
+          "startMs": 52488,
+          "endMs": 52838
+        },
+        {
+          "text": "breaks,",
+          "startMs": 52850,
+          "endMs": 53338
+        },
+        {
+          "text": "who",
+          "startMs": 53475,
+          "endMs": 53588
+        },
+        {
+          "text": "takes",
+          "startMs": 53600,
+          "endMs": 53913
+        },
+        {
+          "text": "care",
+          "startMs": 53925,
+          "endMs": 54138
+        },
+        {
+          "text": "of",
+          "startMs": 54150,
+          "endMs": 54238
+        },
+        {
+          "text": "it?",
+          "startMs": 54250,
+          "endMs": 54525
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "We do. Just submit a request online, and maintenance usually comes within forty-eight hours.",
+      "startMs": 56038,
+      "endMs": 62150,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 56038,
+          "endMs": 56250
+        },
+        {
+          "text": "do.",
+          "startMs": 56263,
+          "endMs": 56675
+        },
+        {
+          "text": "Just",
+          "startMs": 57538,
+          "endMs": 57838
+        },
+        {
+          "text": "submit",
+          "startMs": 57850,
+          "endMs": 58188
+        },
+        {
+          "text": "a",
+          "startMs": 58200,
+          "endMs": 58238
+        },
+        {
+          "text": "request",
+          "startMs": 58250,
+          "endMs": 58675
+        },
+        {
+          "text": "online,",
+          "startMs": 58688,
+          "endMs": 59238
+        },
+        {
+          "text": "and",
+          "startMs": 59450,
+          "endMs": 59600
+        },
+        {
+          "text": "maintenance",
+          "startMs": 59613,
+          "endMs": 60050
+        },
+        {
+          "text": "usually",
+          "startMs": 60063,
+          "endMs": 60463
+        },
+        {
+          "text": "comes",
+          "startMs": 60475,
+          "endMs": 60788
+        },
+        {
+          "text": "within",
+          "startMs": 60800,
+          "endMs": 61075
+        },
+        {
+          "text": "forty-eight",
+          "startMs": 61088,
+          "endMs": 61575
+        },
+        {
+          "text": "hours.",
+          "startMs": 61588,
+          "endMs": 62150
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "renter",
+      "text": "That's good to hear. Can I read the whole lease tonight before I sign?",
+      "key": true,
+      "startMs": 63663,
+      "endMs": 67688,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 63663,
+          "endMs": 63950
+        },
+        {
+          "text": "good",
+          "startMs": 63963,
+          "endMs": 64125
+        },
+        {
+          "text": "to",
+          "startMs": 64138,
+          "endMs": 64213
+        },
+        {
+          "text": "hear.",
+          "startMs": 64225,
+          "endMs": 64638
+        },
+        {
+          "text": "Can",
+          "startMs": 65500,
+          "endMs": 65663
+        },
+        {
+          "text": "I",
+          "startMs": 65675,
+          "endMs": 65750
+        },
+        {
+          "text": "read",
+          "startMs": 65763,
+          "endMs": 65938
+        },
+        {
+          "text": "the",
+          "startMs": 65950,
+          "endMs": 66000
+        },
+        {
+          "text": "whole",
+          "startMs": 66013,
+          "endMs": 66275
+        },
+        {
+          "text": "lease",
+          "startMs": 66288,
+          "endMs": 66488
+        },
+        {
+          "text": "tonight",
+          "startMs": 66500,
+          "endMs": 66813
+        },
+        {
+          "text": "before",
+          "startMs": 66825,
+          "endMs": 67125
+        },
+        {
+          "text": "I",
+          "startMs": 67138,
+          "endMs": 67225
+        },
+        {
+          "text": "sign?",
+          "startMs": 67238,
+          "endMs": 67688
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "Absolutely. Take your time and bring it back tomorrow. No pressure.",
+      "startMs": 69200,
+      "endMs": 74538,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 69200,
+          "endMs": 70013
+        },
+        {
+          "text": "Take",
+          "startMs": 70863,
+          "endMs": 71050
+        },
+        {
+          "text": "your",
+          "startMs": 71063,
+          "endMs": 71175
+        },
+        {
+          "text": "time",
+          "startMs": 71188,
+          "endMs": 71513
+        },
+        {
+          "text": "and",
+          "startMs": 71525,
+          "endMs": 71625
+        },
+        {
+          "text": "bring",
+          "startMs": 71638,
+          "endMs": 71875
+        },
+        {
+          "text": "it",
+          "startMs": 71888,
+          "endMs": 71988
+        },
+        {
+          "text": "back",
+          "startMs": 72000,
+          "endMs": 72225
+        },
+        {
+          "text": "tomorrow.",
+          "startMs": 72238,
+          "endMs": 72813
+        },
+        {
+          "text": "No",
+          "startMs": 73675,
+          "endMs": 73950
+        },
+        {
+          "text": "pressure.",
+          "startMs": 73963,
+          "endMs": 74538
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask about money before signing",
+    "Understand what's included",
+    "Take time to read a contract"
+  ],
+  "preListening": [
+    "What would you ask before renting an apartment?",
+    "Why is it important to read a contract before signing?"
+  ],
+  "opinions": [
+    "You should never sign a contract on the same day.",
+    "Utilities should always be included in rent.",
+    "A shorter lease is worth paying more for."
+  ],
+  "vocabulary": [
+    {
+      "term": "lease",
+      "meaning": "A contract to rent a home.",
+      "example": "Signing a lease"
+    },
+    {
+      "term": "security deposit",
+      "meaning": "Money you pay at the start and get back if nothing is damaged.",
+      "example": "How much is the security deposit?"
+    },
+    {
+      "term": "damage",
+      "meaning": "Something broken or harmed.",
+      "example": "minus any damage"
+    },
+    {
+      "term": "standard",
+      "meaning": "Normal; the usual option.",
+      "example": "Twelve months is standard."
+    },
+    {
+      "term": "utilities",
+      "meaning": "Services like water, electricity and gas.",
+      "example": "Are utilities included?"
+    },
+    {
+      "term": "submit a request",
+      "meaning": "Send an official request.",
+      "example": "Just submit a request online."
+    },
+    {
+      "term": "on you",
+      "meaning": "Your responsibility to pay.",
+      "example": "Electricity and internet are on you.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Ask away",
+      "meaning": "Please ask any questions.",
+      "example": "Of course. Ask away.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much is the security deposit?",
+      "choices": [
+        "Five hundred",
+        "One thousand",
+        "Fifteen hundred",
+        "Two months' rent"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "Which utilities are included?",
+      "choices": [
+        "Everything",
+        "Water and trash",
+        "Electricity and internet",
+        "None"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "What does Jenny want to do before signing?",
+      "choices": [
+        "Call her parents",
+        "Read the whole lease tonight",
+        "See another apartment",
+        "Ask for a discount"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "You want to ask several questions before agreeing. How can you start?",
+      "choices": [
+        "Before I sign anything, I have a few questions.",
+        "On you.",
+        "No pressure."
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Getting your deposit back",
+      "body": "Take photos of the apartment on move-in day. They help you get your security deposit back if there's a disagreement about damage later.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "List three questions you'd ask before renting, then say them out loud.",
+    "Practice \"Can I take this home and read it first?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the apartment lease.",
+    "keyPoints": [
+      "deposit is fifteen hundred",
+      "a twelve-month lease",
+      "water and trash included",
+      "read it tonight before signing"
+    ]
+  },
+  "investigation": [
+    "Find a sample lease online and look for the words deposit, utilities and maintenance.",
+    "Compare average rent for a one-bedroom in two cities."
+  ],
+  "related": [
+    "noisy-neighbor",
+    "hiring-movers"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 75350
+}

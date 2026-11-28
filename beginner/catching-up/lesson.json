@@ -1,0 +1,827 @@
+{
+  "id": "catching-up",
+  "title": "Catching Up with an Old Friend",
+  "level": "beginner",
+  "topicId": "relationships",
+  "summary": "Two old friends meet by chance and share their news.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "A busy sidewalk outside a grocery store."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Old Friend"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Old Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "jenny",
+      "text": "Guy? Is that you? Wow, long time no see!",
+      "key": true,
+      "direction": "excited",
+      "startMs": 50,
+      "endMs": 5338,
+      "words": [
+        {
+          "text": "Guy?",
+          "startMs": 50,
+          "endMs": 600
+        },
+        {
+          "text": "Is",
+          "startMs": 1450,
+          "endMs": 1675
+        },
+        {
+          "text": "that",
+          "startMs": 1688,
+          "endMs": 1963
+        },
+        {
+          "text": "you?",
+          "startMs": 1975,
+          "endMs": 2413
+        },
+        {
+          "text": "Wow,",
+          "startMs": 3275,
+          "endMs": 3850
+        },
+        {
+          "text": "long",
+          "startMs": 4075,
+          "endMs": 4338
+        },
+        {
+          "text": "time",
+          "startMs": 4350,
+          "endMs": 4588
+        },
+        {
+          "text": "no",
+          "startMs": 4600,
+          "endMs": 4788
+        },
+        {
+          "text": "see!",
+          "startMs": 4800,
+          "endMs": 5338
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guy",
+      "text": "Jenny! Oh my gosh, how are you? It's been, what, three years?",
+      "startMs": 6850,
+      "endMs": 12588,
+      "words": [
+        {
+          "text": "Jenny!",
+          "startMs": 6850,
+          "endMs": 7450
+        },
+        {
+          "text": "Oh",
+          "startMs": 8325,
+          "endMs": 8488
+        },
+        {
+          "text": "my",
+          "startMs": 8500,
+          "endMs": 8650
+        },
+        {
+          "text": "gosh,",
+          "startMs": 8675,
+          "endMs": 9050
+        },
+        {
+          "text": "how",
+          "startMs": 9238,
+          "endMs": 9350
+        },
+        {
+          "text": "are",
+          "startMs": 9375,
+          "endMs": 9500
+        },
+        {
+          "text": "you?",
+          "startMs": 9525,
+          "endMs": 9725
+        },
+        {
+          "text": "It's",
+          "startMs": 10613,
+          "endMs": 10875
+        },
+        {
+          "text": "been,",
+          "startMs": 10888,
+          "endMs": 11175
+        },
+        {
+          "text": "what,",
+          "startMs": 11400,
+          "endMs": 11650
+        },
+        {
+          "text": "three",
+          "startMs": 11775,
+          "endMs": 12088
+        },
+        {
+          "text": "years?",
+          "startMs": 12113,
+          "endMs": 12588
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "jenny",
+      "text": "At least! I'm good. How have you been?",
+      "key": true,
+      "startMs": 14100,
+      "endMs": 17975,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 14100,
+          "endMs": 14325
+        },
+        {
+          "text": "least!",
+          "startMs": 14338,
+          "endMs": 14763
+        },
+        {
+          "text": "I'm",
+          "startMs": 15625,
+          "endMs": 15838
+        },
+        {
+          "text": "good.",
+          "startMs": 15850,
+          "endMs": 16250
+        },
+        {
+          "text": "How",
+          "startMs": 17113,
+          "endMs": 17288
+        },
+        {
+          "text": "have",
+          "startMs": 17300,
+          "endMs": 17425
+        },
+        {
+          "text": "you",
+          "startMs": 17438,
+          "endMs": 17550
+        },
+        {
+          "text": "been?",
+          "startMs": 17563,
+          "endMs": 17975
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guy",
+      "text": "Really good. I started a new job last year. I'm a teacher now.",
+      "key": true,
+      "startMs": 19488,
+      "endMs": 25025,
+      "words": [
+        {
+          "text": "Really",
+          "startMs": 19488,
+          "endMs": 19963
+        },
+        {
+          "text": "good.",
+          "startMs": 19988,
+          "endMs": 20388
+        },
+        {
+          "text": "I",
+          "startMs": 21263,
+          "endMs": 21413
+        },
+        {
+          "text": "started",
+          "startMs": 21438,
+          "endMs": 21850
+        },
+        {
+          "text": "a",
+          "startMs": 21875,
+          "endMs": 21913
+        },
+        {
+          "text": "new",
+          "startMs": 21925,
+          "endMs": 22100
+        },
+        {
+          "text": "job",
+          "startMs": 22125,
+          "endMs": 22425
+        },
+        {
+          "text": "last",
+          "startMs": 22438,
+          "endMs": 22700
+        },
+        {
+          "text": "year.",
+          "startMs": 22713,
+          "endMs": 23013
+        },
+        {
+          "text": "I'm",
+          "startMs": 23900,
+          "endMs": 24138
+        },
+        {
+          "text": "a",
+          "startMs": 24163,
+          "endMs": 24225
+        },
+        {
+          "text": "teacher",
+          "startMs": 24250,
+          "endMs": 24625
+        },
+        {
+          "text": "now.",
+          "startMs": 24638,
+          "endMs": 25025
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "jenny",
+      "text": "No way! That's perfect for you. Do you like it?",
+      "startMs": 26538,
+      "endMs": 31013,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 26538,
+          "endMs": 26775
+        },
+        {
+          "text": "way!",
+          "startMs": 26788,
+          "endMs": 27213
+        },
+        {
+          "text": "That's",
+          "startMs": 28075,
+          "endMs": 28363
+        },
+        {
+          "text": "perfect",
+          "startMs": 28375,
+          "endMs": 28800
+        },
+        {
+          "text": "for",
+          "startMs": 28813,
+          "endMs": 28975
+        },
+        {
+          "text": "you.",
+          "startMs": 28988,
+          "endMs": 29325
+        },
+        {
+          "text": "Do",
+          "startMs": 30188,
+          "endMs": 30300
+        },
+        {
+          "text": "you",
+          "startMs": 30313,
+          "endMs": 30450
+        },
+        {
+          "text": "like",
+          "startMs": 30463,
+          "endMs": 30700
+        },
+        {
+          "text": "it?",
+          "startMs": 30713,
+          "endMs": 31013
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guy",
+      "text": "I love it. The kids are funny. What about you? Still at the hospital?",
+      "startMs": 32525,
+      "endMs": 39075,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 32525,
+          "endMs": 32663
+        },
+        {
+          "text": "love",
+          "startMs": 32675,
+          "endMs": 32925
+        },
+        {
+          "text": "it.",
+          "startMs": 32950,
+          "endMs": 33188
+        },
+        {
+          "text": "The",
+          "startMs": 34063,
+          "endMs": 34225
+        },
+        {
+          "text": "kids",
+          "startMs": 34250,
+          "endMs": 34563
+        },
+        {
+          "text": "are",
+          "startMs": 34575,
+          "endMs": 34688
+        },
+        {
+          "text": "funny.",
+          "startMs": 34713,
+          "endMs": 35175
+        },
+        {
+          "text": "What",
+          "startMs": 36038,
+          "endMs": 36238
+        },
+        {
+          "text": "about",
+          "startMs": 36263,
+          "endMs": 36550
+        },
+        {
+          "text": "you?",
+          "startMs": 36575,
+          "endMs": 36963
+        },
+        {
+          "text": "Still",
+          "startMs": 37838,
+          "endMs": 38213
+        },
+        {
+          "text": "at",
+          "startMs": 38238,
+          "endMs": 38325
+        },
+        {
+          "text": "the",
+          "startMs": 38350,
+          "endMs": 38450
+        },
+        {
+          "text": "hospital?",
+          "startMs": 38463,
+          "endMs": 39075
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "jenny",
+      "text": "Yep, still there. And big news: I got married in the spring!",
+      "key": true,
+      "startMs": 40600,
+      "endMs": 45125,
+      "words": [
+        {
+          "text": "Yep,",
+          "startMs": 40600,
+          "endMs": 41000
+        },
+        {
+          "text": "still",
+          "startMs": 41175,
+          "endMs": 41438
+        },
+        {
+          "text": "there.",
+          "startMs": 41450,
+          "endMs": 41850
+        },
+        {
+          "text": "And",
+          "startMs": 42713,
+          "endMs": 42888
+        },
+        {
+          "text": "big",
+          "startMs": 42900,
+          "endMs": 43113
+        },
+        {
+          "text": "news:",
+          "startMs": 43125,
+          "endMs": 43600
+        },
+        {
+          "text": "I",
+          "startMs": 43788,
+          "endMs": 43863
+        },
+        {
+          "text": "got",
+          "startMs": 43875,
+          "endMs": 44050
+        },
+        {
+          "text": "married",
+          "startMs": 44063,
+          "endMs": 44388
+        },
+        {
+          "text": "in",
+          "startMs": 44400,
+          "endMs": 44488
+        },
+        {
+          "text": "the",
+          "startMs": 44500,
+          "endMs": 44575
+        },
+        {
+          "text": "spring!",
+          "startMs": 44588,
+          "endMs": 45125
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guy",
+      "text": "Congratulations! That's amazing.",
+      "startMs": 46638,
+      "endMs": 49600,
+      "words": [
+        {
+          "text": "Congratulations!",
+          "startMs": 46638,
+          "endMs": 47788
+        },
+        {
+          "text": "That's",
+          "startMs": 48663,
+          "endMs": 48988
+        },
+        {
+          "text": "amazing.",
+          "startMs": 49000,
+          "endMs": 49600
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "jenny",
+      "text": "Thanks! Hey, we should grab coffee sometime and really catch up.",
+      "startMs": 51113,
+      "endMs": 55600,
+      "words": [
+        {
+          "text": "Thanks!",
+          "startMs": 51113,
+          "endMs": 51688
+        },
+        {
+          "text": "Hey,",
+          "startMs": 52550,
+          "endMs": 52925
+        },
+        {
+          "text": "we",
+          "startMs": 53063,
+          "endMs": 53175
+        },
+        {
+          "text": "should",
+          "startMs": 53188,
+          "endMs": 53388
+        },
+        {
+          "text": "grab",
+          "startMs": 53400,
+          "endMs": 53663
+        },
+        {
+          "text": "coffee",
+          "startMs": 53675,
+          "endMs": 54013
+        },
+        {
+          "text": "sometime",
+          "startMs": 54025,
+          "endMs": 54538
+        },
+        {
+          "text": "and",
+          "startMs": 54550,
+          "endMs": 54675
+        },
+        {
+          "text": "really",
+          "startMs": 54688,
+          "endMs": 54950
+        },
+        {
+          "text": "catch",
+          "startMs": 54963,
+          "endMs": 55263
+        },
+        {
+          "text": "up.",
+          "startMs": 55275,
+          "endMs": 55600
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guy",
+      "text": "Definitely. Here, let me give you my number.",
+      "key": true,
+      "startMs": 57113,
+      "endMs": 60738,
+      "words": [
+        {
+          "text": "Definitely.",
+          "startMs": 57113,
+          "endMs": 57950
+        },
+        {
+          "text": "Here,",
+          "startMs": 58813,
+          "endMs": 59163
+        },
+        {
+          "text": "let",
+          "startMs": 59413,
+          "endMs": 59588
+        },
+        {
+          "text": "me",
+          "startMs": 59600,
+          "endMs": 59725
+        },
+        {
+          "text": "give",
+          "startMs": 59750,
+          "endMs": 59913
+        },
+        {
+          "text": "you",
+          "startMs": 59938,
+          "endMs": 60063
+        },
+        {
+          "text": "my",
+          "startMs": 60088,
+          "endMs": 60213
+        },
+        {
+          "text": "number.",
+          "startMs": 60238,
+          "endMs": 60738
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "jenny",
+      "text": "Perfect. I'll text you this week. It's so good to see you!",
+      "startMs": 62263,
+      "endMs": 67175,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 62263,
+          "endMs": 62925
+        },
+        {
+          "text": "I'll",
+          "startMs": 63788,
+          "endMs": 63963
+        },
+        {
+          "text": "text",
+          "startMs": 63975,
+          "endMs": 64313
+        },
+        {
+          "text": "you",
+          "startMs": 64325,
+          "endMs": 64413
+        },
+        {
+          "text": "this",
+          "startMs": 64425,
+          "endMs": 64663
+        },
+        {
+          "text": "week.",
+          "startMs": 64675,
+          "endMs": 65075
+        },
+        {
+          "text": "It's",
+          "startMs": 65938,
+          "endMs": 66125
+        },
+        {
+          "text": "so",
+          "startMs": 66138,
+          "endMs": 66325
+        },
+        {
+          "text": "good",
+          "startMs": 66338,
+          "endMs": 66500
+        },
+        {
+          "text": "to",
+          "startMs": 66513,
+          "endMs": 66600
+        },
+        {
+          "text": "see",
+          "startMs": 66613,
+          "endMs": 66813
+        },
+        {
+          "text": "you!",
+          "startMs": 66825,
+          "endMs": 67175
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Greet someone you haven't seen in a long time",
+    "Share your news",
+    "Make a plan to meet again"
+  ],
+  "preListening": [
+    "Have you ever met an old friend by surprise? What did you talk about?",
+    "What news do people usually share when they meet again?"
+  ],
+  "opinions": [
+    "It's easy to stay in touch with old friends.",
+    "Meeting someone by chance is a nice surprise.",
+    "Saying \"Let's get coffee sometime\" usually means you will."
+  ],
+  "vocabulary": [
+    {
+      "term": "How have you been?",
+      "meaning": "How was your life since we last met?",
+      "example": "I'm good. How have you been?"
+    },
+    {
+      "term": "got married",
+      "meaning": "Became husband and wife.",
+      "example": "I got married in the spring!"
+    },
+    {
+      "term": "Congratulations!",
+      "meaning": "What you say when someone has good news.",
+      "example": "Congratulations! That's amazing."
+    },
+    {
+      "term": "number",
+      "meaning": "Your phone number.",
+      "example": "Let me give you my number."
+    },
+    {
+      "term": "catch up",
+      "meaning": "Talk about what happened since you last met.",
+      "example": "really catch up"
+    },
+    {
+      "term": "long time no see",
+      "meaning": "We haven't seen each other in a long time.",
+      "example": "Wow, long time no see!",
+      "kind": "idiom"
+    },
+    {
+      "term": "grab coffee",
+      "meaning": "Meet for a casual coffee.",
+      "example": "We should grab coffee sometime.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How long since they last met?",
+      "choices": [
+        "One month",
+        "One year",
+        "About three years",
+        "Ten years"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What is Guy's job now?",
+      "choices": [
+        "Nurse",
+        "Teacher",
+        "Doctor",
+        "Cashier"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What is Jenny's big news?",
+      "choices": [
+        "A new job",
+        "She moved",
+        "She got married",
+        "She has a baby"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "You see a friend after a long time. What's a natural greeting?",
+      "choices": [
+        "Long time no see! How have you been?",
+        "Congratulations!",
+        "Here's my number."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Let's get coffee sometime\"",
+      "body": "Americans often say \"We should grab coffee sometime.\" Sometimes it's just friendly; giving a number, like here, shows they really mean it.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Message an old friend in English and ask \"How have you been?\"",
+    "Practice sharing one piece of news in two sentences."
+  ],
+  "retell": {
+    "prompt": "Tell your partner who you ran into today.",
+    "keyPoints": [
+      "haven't seen each other in three years",
+      "Guy is a teacher now",
+      "Jenny got married",
+      "grab coffee this week"
+    ]
+  },
+  "investigation": [
+    "Think of three pieces of news from your year. Say each one in English.",
+    "Notice how friends greet each other in English videos or shows."
+  ],
+  "related": [
+    "talking-about-family",
+    "nice-to-meet-you"
+  ],
+  "nextChallenge": "neighbor-small-talk",
+  "featured": true,
+  "durationMs": 67988
+}

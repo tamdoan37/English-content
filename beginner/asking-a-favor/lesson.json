@@ -1,0 +1,736 @@
+{
+  "id": "asking-a-favor",
+  "title": "Asking a Friend for a Favor",
+  "level": "beginner",
+  "topicId": "relationships",
+  "summary": "Asking a friend to water your plants while you're away.",
+  "sceneKey": "coffee_counter",
+  "scene": {
+    "description": "Two friends having lunch at a small café."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "davis",
+      "text": "Hey, can I ask you a favor?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 1938,
+      "words": [
+        {
+          "text": "Hey,",
+          "startMs": 50,
+          "endMs": 438
+        },
+        {
+          "text": "can",
+          "startMs": 700,
+          "endMs": 850
+        },
+        {
+          "text": "I",
+          "startMs": 863,
+          "endMs": 975
+        },
+        {
+          "text": "ask",
+          "startMs": 988,
+          "endMs": 1225
+        },
+        {
+          "text": "you",
+          "startMs": 1238,
+          "endMs": 1363
+        },
+        {
+          "text": "a",
+          "startMs": 1375,
+          "endMs": 1425
+        },
+        {
+          "text": "favor?",
+          "startMs": 1438,
+          "endMs": 1938
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "aria",
+      "text": "Sure, what's up?",
+      "startMs": 3450,
+      "endMs": 4675,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 3450,
+          "endMs": 3950
+        },
+        {
+          "text": "what's",
+          "startMs": 4088,
+          "endMs": 4313
+        },
+        {
+          "text": "up?",
+          "startMs": 4325,
+          "endMs": 4675
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "davis",
+      "text": "I'm going to visit my parents next week. Could you water my plants while I'm gone?",
+      "key": true,
+      "startMs": 6188,
+      "endMs": 11088,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 6188,
+          "endMs": 6375
+        },
+        {
+          "text": "going",
+          "startMs": 6388,
+          "endMs": 6625
+        },
+        {
+          "text": "to",
+          "startMs": 6638,
+          "endMs": 6700
+        },
+        {
+          "text": "visit",
+          "startMs": 6713,
+          "endMs": 7025
+        },
+        {
+          "text": "my",
+          "startMs": 7038,
+          "endMs": 7163
+        },
+        {
+          "text": "parents",
+          "startMs": 7175,
+          "endMs": 7575
+        },
+        {
+          "text": "next",
+          "startMs": 7588,
+          "endMs": 7875
+        },
+        {
+          "text": "week.",
+          "startMs": 7888,
+          "endMs": 8263
+        },
+        {
+          "text": "Could",
+          "startMs": 9125,
+          "endMs": 9313
+        },
+        {
+          "text": "you",
+          "startMs": 9325,
+          "endMs": 9438
+        },
+        {
+          "text": "water",
+          "startMs": 9450,
+          "endMs": 9725
+        },
+        {
+          "text": "my",
+          "startMs": 9738,
+          "endMs": 9888
+        },
+        {
+          "text": "plants",
+          "startMs": 9900,
+          "endMs": 10275
+        },
+        {
+          "text": "while",
+          "startMs": 10288,
+          "endMs": 10525
+        },
+        {
+          "text": "I'm",
+          "startMs": 10538,
+          "endMs": 10650
+        },
+        {
+          "text": "gone?",
+          "startMs": 10663,
+          "endMs": 11088
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "aria",
+      "text": "Of course. How long will you be away?",
+      "startMs": 12613,
+      "endMs": 15563,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 12613,
+          "endMs": 12800
+        },
+        {
+          "text": "course.",
+          "startMs": 12813,
+          "endMs": 13388
+        },
+        {
+          "text": "How",
+          "startMs": 14250,
+          "endMs": 14450
+        },
+        {
+          "text": "long",
+          "startMs": 14463,
+          "endMs": 14700
+        },
+        {
+          "text": "will",
+          "startMs": 14713,
+          "endMs": 14788
+        },
+        {
+          "text": "you",
+          "startMs": 14800,
+          "endMs": 14938
+        },
+        {
+          "text": "be",
+          "startMs": 14950,
+          "endMs": 15075
+        },
+        {
+          "text": "away?",
+          "startMs": 15088,
+          "endMs": 15563
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "davis",
+      "text": "Just five days, from Monday to Friday.",
+      "startMs": 17088,
+      "endMs": 19488,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 17088,
+          "endMs": 17400
+        },
+        {
+          "text": "five",
+          "startMs": 17413,
+          "endMs": 17700
+        },
+        {
+          "text": "days,",
+          "startMs": 17713,
+          "endMs": 18150
+        },
+        {
+          "text": "from",
+          "startMs": 18313,
+          "endMs": 18488
+        },
+        {
+          "text": "Monday",
+          "startMs": 18500,
+          "endMs": 18825
+        },
+        {
+          "text": "to",
+          "startMs": 18838,
+          "endMs": 18950
+        },
+        {
+          "text": "Friday.",
+          "startMs": 18963,
+          "endMs": 19488
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "aria",
+      "text": "No problem. How often do they need water?",
+      "key": true,
+      "startMs": 21000,
+      "endMs": 24300,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 21000,
+          "endMs": 21263
+        },
+        {
+          "text": "problem.",
+          "startMs": 21275,
+          "endMs": 21863
+        },
+        {
+          "text": "How",
+          "startMs": 22725,
+          "endMs": 22963
+        },
+        {
+          "text": "often",
+          "startMs": 22975,
+          "endMs": 23375
+        },
+        {
+          "text": "do",
+          "startMs": 23388,
+          "endMs": 23463
+        },
+        {
+          "text": "they",
+          "startMs": 23475,
+          "endMs": 23600
+        },
+        {
+          "text": "need",
+          "startMs": 23613,
+          "endMs": 23825
+        },
+        {
+          "text": "water?",
+          "startMs": 23838,
+          "endMs": 24300
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "davis",
+      "text": "Every two days is fine. The big one by the window needs a little more.",
+      "startMs": 25825,
+      "endMs": 30288,
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 25825,
+          "endMs": 26113
+        },
+        {
+          "text": "two",
+          "startMs": 26125,
+          "endMs": 26313
+        },
+        {
+          "text": "days",
+          "startMs": 26325,
+          "endMs": 26625
+        },
+        {
+          "text": "is",
+          "startMs": 26638,
+          "endMs": 26763
+        },
+        {
+          "text": "fine.",
+          "startMs": 26775,
+          "endMs": 27225
+        },
+        {
+          "text": "The",
+          "startMs": 28088,
+          "endMs": 28238
+        },
+        {
+          "text": "big",
+          "startMs": 28250,
+          "endMs": 28438
+        },
+        {
+          "text": "one",
+          "startMs": 28450,
+          "endMs": 28650
+        },
+        {
+          "text": "by",
+          "startMs": 28663,
+          "endMs": 28788
+        },
+        {
+          "text": "the",
+          "startMs": 28800,
+          "endMs": 28900
+        },
+        {
+          "text": "window",
+          "startMs": 28913,
+          "endMs": 29250
+        },
+        {
+          "text": "needs",
+          "startMs": 29263,
+          "endMs": 29538
+        },
+        {
+          "text": "a",
+          "startMs": 29550,
+          "endMs": 29613
+        },
+        {
+          "text": "little",
+          "startMs": 29625,
+          "endMs": 29850
+        },
+        {
+          "text": "more.",
+          "startMs": 29863,
+          "endMs": 30288
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "aria",
+      "text": "Got it. Where can I get your key?",
+      "startMs": 31813,
+      "endMs": 34600,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 31813,
+          "endMs": 32088
+        },
+        {
+          "text": "it.",
+          "startMs": 32100,
+          "endMs": 32400
+        },
+        {
+          "text": "Where",
+          "startMs": 33263,
+          "endMs": 33550
+        },
+        {
+          "text": "can",
+          "startMs": 33563,
+          "endMs": 33700
+        },
+        {
+          "text": "I",
+          "startMs": 33713,
+          "endMs": 33813
+        },
+        {
+          "text": "get",
+          "startMs": 33825,
+          "endMs": 34025
+        },
+        {
+          "text": "your",
+          "startMs": 34038,
+          "endMs": 34188
+        },
+        {
+          "text": "key?",
+          "startMs": 34200,
+          "endMs": 34600
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "davis",
+      "text": "I'll drop it off at your place on Sunday.",
+      "key": true,
+      "startMs": 36125,
+      "endMs": 38163,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 36125,
+          "endMs": 36338
+        },
+        {
+          "text": "drop",
+          "startMs": 36350,
+          "endMs": 36600
+        },
+        {
+          "text": "it",
+          "startMs": 36613,
+          "endMs": 36700
+        },
+        {
+          "text": "off",
+          "startMs": 36713,
+          "endMs": 36913
+        },
+        {
+          "text": "at",
+          "startMs": 36925,
+          "endMs": 37013
+        },
+        {
+          "text": "your",
+          "startMs": 37025,
+          "endMs": 37150
+        },
+        {
+          "text": "place",
+          "startMs": 37163,
+          "endMs": 37463
+        },
+        {
+          "text": "on",
+          "startMs": 37475,
+          "endMs": 37625
+        },
+        {
+          "text": "Sunday.",
+          "startMs": 37638,
+          "endMs": 38163
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "aria",
+      "text": "Sounds good. Have a great trip!",
+      "startMs": 39675,
+      "endMs": 42488,
+      "words": [
+        {
+          "text": "Sounds",
+          "startMs": 39675,
+          "endMs": 40100
+        },
+        {
+          "text": "good.",
+          "startMs": 40113,
+          "endMs": 40538
+        },
+        {
+          "text": "Have",
+          "startMs": 41413,
+          "endMs": 41625
+        },
+        {
+          "text": "a",
+          "startMs": 41638,
+          "endMs": 41713
+        },
+        {
+          "text": "great",
+          "startMs": 41725,
+          "endMs": 42025
+        },
+        {
+          "text": "trip!",
+          "startMs": 42038,
+          "endMs": 42488
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "davis",
+      "text": "Thanks so much. I owe you one!",
+      "key": true,
+      "direction": "happy",
+      "startMs": 44000,
+      "endMs": 47050,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 44000,
+          "endMs": 44313
+        },
+        {
+          "text": "so",
+          "startMs": 44325,
+          "endMs": 44538
+        },
+        {
+          "text": "much.",
+          "startMs": 44550,
+          "endMs": 45088
+        },
+        {
+          "text": "I",
+          "startMs": 45950,
+          "endMs": 46275
+        },
+        {
+          "text": "owe",
+          "startMs": 46288,
+          "endMs": 46450
+        },
+        {
+          "text": "you",
+          "startMs": 46463,
+          "endMs": 46675
+        },
+        {
+          "text": "one!",
+          "startMs": 46688,
+          "endMs": 47050
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask a friend for a favor politely",
+    "Give simple instructions",
+    "Thank someone warmly"
+  ],
+  "preListening": [
+    "What favors do you ask friends for?",
+    "Is it easy for you to ask for help?"
+  ],
+  "opinions": [
+    "It's easy to ask friends for help.",
+    "Neighbors should help each other.",
+    "You should always do something nice for a friend who helps you."
+  ],
+  "vocabulary": [
+    {
+      "term": "favor",
+      "meaning": "Something kind you do to help someone.",
+      "example": "Can I ask you a favor?"
+    },
+    {
+      "term": "water (plants)",
+      "meaning": "Give plants water.",
+      "example": "Could you water my plants?"
+    },
+    {
+      "term": "while I'm gone",
+      "meaning": "During the time I'm away.",
+      "example": "while I'm gone"
+    },
+    {
+      "term": "How often…?",
+      "meaning": "A question about how many times.",
+      "example": "How often do they need water?"
+    },
+    {
+      "term": "drop (something) off",
+      "meaning": "Bring something to a place and leave it.",
+      "example": "I'll drop it off at your place."
+    },
+    {
+      "term": "Got it",
+      "meaning": "I understand.",
+      "example": "Got it. Where can I get your key?",
+      "kind": "idiom"
+    },
+    {
+      "term": "I owe you one",
+      "meaning": "I'll help you next time to thank you.",
+      "example": "Thanks so much. I owe you one!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is Davis going away?",
+      "choices": [
+        "For work",
+        "To visit his parents",
+        "For a vacation at the beach",
+        "To move"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "How often do the plants need water?",
+      "choices": [
+        "Every day",
+        "Every two days",
+        "Once a week",
+        "Only once"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "How will Aria get the key?",
+      "choices": [
+        "Davis will drop it off on Sunday",
+        "It's under the door mat",
+        "She already has one",
+        "From a neighbor"
+      ],
+      "answer": 0,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "A friend helps you. What's a warm way to thank them?",
+      "choices": [
+        "Thanks so much. I owe you one!",
+        "Got it.",
+        "What's up?"
+      ],
+      "answer": 0,
+      "lineId": "l11",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Asking for favors",
+      "body": "Starting with \"Can I ask you a favor?\" gives your friend a moment to say yes before you explain. It sounds polite and friendly.",
+      "lineId": "l1"
+    }
+  ],
+  "postListening": [
+    "Ask someone for a small favor in English this week, starting with \"Can I ask you a favor?\"",
+    "Explain how to take care of something you own in three short instructions."
+  ],
+  "retell": {
+    "prompt": "Tell another friend what Davis asked you to do.",
+    "keyPoints": [
+      "visit his parents next week",
+      "water the plants",
+      "every two days",
+      "drop off the key on Sunday"
+    ]
+  },
+  "investigation": [
+    "Make a list of three favors you could ask a friend or neighbor, in English.",
+    "Notice how people say thank you in English shows: \"I owe you one,\" \"You're a lifesaver.\""
+  ],
+  "related": [
+    "birthday-invitation",
+    "talking-about-family"
+  ],
+  "nextChallenge": "neighbor-small-talk",
+  "durationMs": 47875
+}

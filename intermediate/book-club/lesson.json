@@ -1,0 +1,1165 @@
+{
+  "id": "book-club",
+  "title": "At a Book Club",
+  "level": "intermediate",
+  "topicId": "leisure",
+  "summary": "Sharing opinions about a book and disagreeing kindly.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A monthly book club in a friend's living room."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Host"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Member"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Member"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "jenny",
+      "text": "Okay, everyone has coffee? Let's talk about the book. What did you all think?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 6075,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 50,
+          "endMs": 538
+        },
+        {
+          "text": "everyone",
+          "startMs": 738,
+          "endMs": 1138
+        },
+        {
+          "text": "has",
+          "startMs": 1150,
+          "endMs": 1350
+        },
+        {
+          "text": "coffee?",
+          "startMs": 1363,
+          "endMs": 1888
+        },
+        {
+          "text": "Let's",
+          "startMs": 2750,
+          "endMs": 3038
+        },
+        {
+          "text": "talk",
+          "startMs": 3050,
+          "endMs": 3263
+        },
+        {
+          "text": "about",
+          "startMs": 3275,
+          "endMs": 3513
+        },
+        {
+          "text": "the",
+          "startMs": 3525,
+          "endMs": 3613
+        },
+        {
+          "text": "book.",
+          "startMs": 3625,
+          "endMs": 4050
+        },
+        {
+          "text": "What",
+          "startMs": 4913,
+          "endMs": 5113
+        },
+        {
+          "text": "did",
+          "startMs": 5125,
+          "endMs": 5263
+        },
+        {
+          "text": "you",
+          "startMs": 5275,
+          "endMs": 5388
+        },
+        {
+          "text": "all",
+          "startMs": 5400,
+          "endMs": 5563
+        },
+        {
+          "text": "think?",
+          "startMs": 5575,
+          "endMs": 6075
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guy",
+      "text": "Honestly, I couldn't put it down. I stayed up until two finishing it.",
+      "key": true,
+      "startMs": 7588,
+      "endMs": 12338,
+      "words": [
+        {
+          "text": "Honestly,",
+          "startMs": 7588,
+          "endMs": 8188
+        },
+        {
+          "text": "I",
+          "startMs": 8338,
+          "endMs": 8450
+        },
+        {
+          "text": "couldn't",
+          "startMs": 8475,
+          "endMs": 8788
+        },
+        {
+          "text": "put",
+          "startMs": 8800,
+          "endMs": 8963
+        },
+        {
+          "text": "it",
+          "startMs": 8988,
+          "endMs": 9088
+        },
+        {
+          "text": "down.",
+          "startMs": 9100,
+          "endMs": 9488
+        },
+        {
+          "text": "I",
+          "startMs": 10375,
+          "endMs": 10563
+        },
+        {
+          "text": "stayed",
+          "startMs": 10588,
+          "endMs": 10900
+        },
+        {
+          "text": "up",
+          "startMs": 10925,
+          "endMs": 11063
+        },
+        {
+          "text": "until",
+          "startMs": 11075,
+          "endMs": 11388
+        },
+        {
+          "text": "two",
+          "startMs": 11413,
+          "endMs": 11625
+        },
+        {
+          "text": "finishing",
+          "startMs": 11650,
+          "endMs": 12150
+        },
+        {
+          "text": "it.",
+          "startMs": 12163,
+          "endMs": 12338
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "aria",
+      "text": "Really? I had a hard time getting into it. The first hundred pages felt slow to me.",
+      "startMs": 13863,
+      "endMs": 20238,
+      "words": [
+        {
+          "text": "Really?",
+          "startMs": 13863,
+          "endMs": 14413
+        },
+        {
+          "text": "I",
+          "startMs": 15263,
+          "endMs": 15413
+        },
+        {
+          "text": "had",
+          "startMs": 15425,
+          "endMs": 15600
+        },
+        {
+          "text": "a",
+          "startMs": 15613,
+          "endMs": 15650
+        },
+        {
+          "text": "hard",
+          "startMs": 15663,
+          "endMs": 15950
+        },
+        {
+          "text": "time",
+          "startMs": 15963,
+          "endMs": 16250
+        },
+        {
+          "text": "getting",
+          "startMs": 16263,
+          "endMs": 16538
+        },
+        {
+          "text": "into",
+          "startMs": 16550,
+          "endMs": 16800
+        },
+        {
+          "text": "it.",
+          "startMs": 16813,
+          "endMs": 17138
+        },
+        {
+          "text": "The",
+          "startMs": 18013,
+          "endMs": 18175
+        },
+        {
+          "text": "first",
+          "startMs": 18188,
+          "endMs": 18488
+        },
+        {
+          "text": "hundred",
+          "startMs": 18500,
+          "endMs": 18800
+        },
+        {
+          "text": "pages",
+          "startMs": 18813,
+          "endMs": 19275
+        },
+        {
+          "text": "felt",
+          "startMs": 19288,
+          "endMs": 19525
+        },
+        {
+          "text": "slow",
+          "startMs": 19538,
+          "endMs": 19813
+        },
+        {
+          "text": "to",
+          "startMs": 19825,
+          "endMs": 19938
+        },
+        {
+          "text": "me.",
+          "startMs": 19950,
+          "endMs": 20238
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "jenny",
+      "text": "I can see that. It takes a while to get going. What changed your mind, Guy?",
+      "startMs": 21763,
+      "endMs": 27713,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 21763,
+          "endMs": 21900
+        },
+        {
+          "text": "can",
+          "startMs": 21913,
+          "endMs": 22113
+        },
+        {
+          "text": "see",
+          "startMs": 22125,
+          "endMs": 22313
+        },
+        {
+          "text": "that.",
+          "startMs": 22325,
+          "endMs": 22750
+        },
+        {
+          "text": "It",
+          "startMs": 23613,
+          "endMs": 23763
+        },
+        {
+          "text": "takes",
+          "startMs": 23775,
+          "endMs": 24013
+        },
+        {
+          "text": "a",
+          "startMs": 24025,
+          "endMs": 24075
+        },
+        {
+          "text": "while",
+          "startMs": 24088,
+          "endMs": 24388
+        },
+        {
+          "text": "to",
+          "startMs": 24400,
+          "endMs": 24500
+        },
+        {
+          "text": "get",
+          "startMs": 24513,
+          "endMs": 24713
+        },
+        {
+          "text": "going.",
+          "startMs": 24725,
+          "endMs": 25213
+        },
+        {
+          "text": "What",
+          "startMs": 26075,
+          "endMs": 26300
+        },
+        {
+          "text": "changed",
+          "startMs": 26313,
+          "endMs": 26650
+        },
+        {
+          "text": "your",
+          "startMs": 26663,
+          "endMs": 26763
+        },
+        {
+          "text": "mind,",
+          "startMs": 26775,
+          "endMs": 27188
+        },
+        {
+          "text": "Guy?",
+          "startMs": 27338,
+          "endMs": 27713
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guy",
+      "text": "The scene where the sister comes back. That's when it really grabbed me.",
+      "startMs": 29225,
+      "endMs": 33513,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 29225,
+          "endMs": 29363
+        },
+        {
+          "text": "scene",
+          "startMs": 29388,
+          "endMs": 29675
+        },
+        {
+          "text": "where",
+          "startMs": 29700,
+          "endMs": 29850
+        },
+        {
+          "text": "the",
+          "startMs": 29863,
+          "endMs": 29975
+        },
+        {
+          "text": "sister",
+          "startMs": 30000,
+          "endMs": 30388
+        },
+        {
+          "text": "comes",
+          "startMs": 30413,
+          "endMs": 30675
+        },
+        {
+          "text": "back.",
+          "startMs": 30700,
+          "endMs": 31088
+        },
+        {
+          "text": "That's",
+          "startMs": 31950,
+          "endMs": 32263
+        },
+        {
+          "text": "when",
+          "startMs": 32275,
+          "endMs": 32425
+        },
+        {
+          "text": "it",
+          "startMs": 32438,
+          "endMs": 32575
+        },
+        {
+          "text": "really",
+          "startMs": 32588,
+          "endMs": 32875
+        },
+        {
+          "text": "grabbed",
+          "startMs": 32900,
+          "endMs": 33250
+        },
+        {
+          "text": "me.",
+          "startMs": 33263,
+          "endMs": 33513
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "aria",
+      "text": "I'll give you that. That chapter was beautiful. I just wish it had happened sooner.",
+      "key": true,
+      "startMs": 35025,
+      "endMs": 41063,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 35025,
+          "endMs": 35250
+        },
+        {
+          "text": "give",
+          "startMs": 35263,
+          "endMs": 35438
+        },
+        {
+          "text": "you",
+          "startMs": 35450,
+          "endMs": 35588
+        },
+        {
+          "text": "that.",
+          "startMs": 35600,
+          "endMs": 36025
+        },
+        {
+          "text": "That",
+          "startMs": 36888,
+          "endMs": 37188
+        },
+        {
+          "text": "chapter",
+          "startMs": 37200,
+          "endMs": 37625
+        },
+        {
+          "text": "was",
+          "startMs": 37638,
+          "endMs": 37800
+        },
+        {
+          "text": "beautiful.",
+          "startMs": 37813,
+          "endMs": 38400
+        },
+        {
+          "text": "I",
+          "startMs": 39275,
+          "endMs": 39438
+        },
+        {
+          "text": "just",
+          "startMs": 39450,
+          "endMs": 39738
+        },
+        {
+          "text": "wish",
+          "startMs": 39750,
+          "endMs": 39975
+        },
+        {
+          "text": "it",
+          "startMs": 39988,
+          "endMs": 40050
+        },
+        {
+          "text": "had",
+          "startMs": 40063,
+          "endMs": 40175
+        },
+        {
+          "text": "happened",
+          "startMs": 40188,
+          "endMs": 40563
+        },
+        {
+          "text": "sooner.",
+          "startMs": 40575,
+          "endMs": 41063
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "jenny",
+      "text": "What did you think of the ending? I was a little disappointed, to be honest.",
+      "startMs": 42575,
+      "endMs": 47163,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 42575,
+          "endMs": 42775
+        },
+        {
+          "text": "did",
+          "startMs": 42788,
+          "endMs": 42938
+        },
+        {
+          "text": "you",
+          "startMs": 42950,
+          "endMs": 43038
+        },
+        {
+          "text": "think",
+          "startMs": 43050,
+          "endMs": 43300
+        },
+        {
+          "text": "of",
+          "startMs": 43313,
+          "endMs": 43388
+        },
+        {
+          "text": "the",
+          "startMs": 43400,
+          "endMs": 43500
+        },
+        {
+          "text": "ending?",
+          "startMs": 43513,
+          "endMs": 43963
+        },
+        {
+          "text": "I",
+          "startMs": 44825,
+          "endMs": 44950
+        },
+        {
+          "text": "was",
+          "startMs": 44963,
+          "endMs": 45100
+        },
+        {
+          "text": "a",
+          "startMs": 45113,
+          "endMs": 45175
+        },
+        {
+          "text": "little",
+          "startMs": 45188,
+          "endMs": 45425
+        },
+        {
+          "text": "disappointed,",
+          "startMs": 45438,
+          "endMs": 46175
+        },
+        {
+          "text": "to",
+          "startMs": 46325,
+          "endMs": 46413
+        },
+        {
+          "text": "be",
+          "startMs": 46425,
+          "endMs": 46575
+        },
+        {
+          "text": "honest.",
+          "startMs": 46588,
+          "endMs": 47163
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guy",
+      "text": "Oh, I loved it. I thought it was realistic. Life doesn't always wrap up neatly.",
+      "startMs": 48675,
+      "endMs": 55063,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 48675,
+          "endMs": 48975
+        },
+        {
+          "text": "I",
+          "startMs": 49163,
+          "endMs": 49275
+        },
+        {
+          "text": "loved",
+          "startMs": 49288,
+          "endMs": 49600
+        },
+        {
+          "text": "it.",
+          "startMs": 49613,
+          "endMs": 49825
+        },
+        {
+          "text": "I",
+          "startMs": 50700,
+          "endMs": 50850
+        },
+        {
+          "text": "thought",
+          "startMs": 50863,
+          "endMs": 51125
+        },
+        {
+          "text": "it",
+          "startMs": 51150,
+          "endMs": 51238
+        },
+        {
+          "text": "was",
+          "startMs": 51263,
+          "endMs": 51450
+        },
+        {
+          "text": "realistic.",
+          "startMs": 51463,
+          "endMs": 52225
+        },
+        {
+          "text": "Life",
+          "startMs": 53088,
+          "endMs": 53375
+        },
+        {
+          "text": "doesn't",
+          "startMs": 53400,
+          "endMs": 53725
+        },
+        {
+          "text": "always",
+          "startMs": 53750,
+          "endMs": 54163
+        },
+        {
+          "text": "wrap",
+          "startMs": 54188,
+          "endMs": 54438
+        },
+        {
+          "text": "up",
+          "startMs": 54450,
+          "endMs": 54600
+        },
+        {
+          "text": "neatly.",
+          "startMs": 54625,
+          "endMs": 55063
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "aria",
+      "text": "I'm with Jenny on this one. After all that, I wanted a happier ending.",
+      "key": true,
+      "startMs": 56600,
+      "endMs": 61513,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 56600,
+          "endMs": 56800
+        },
+        {
+          "text": "with",
+          "startMs": 56813,
+          "endMs": 56975
+        },
+        {
+          "text": "Jenny",
+          "startMs": 56988,
+          "endMs": 57325
+        },
+        {
+          "text": "on",
+          "startMs": 57338,
+          "endMs": 57463
+        },
+        {
+          "text": "this",
+          "startMs": 57475,
+          "endMs": 57663
+        },
+        {
+          "text": "one.",
+          "startMs": 57675,
+          "endMs": 58025
+        },
+        {
+          "text": "After",
+          "startMs": 58888,
+          "endMs": 59313
+        },
+        {
+          "text": "all",
+          "startMs": 59325,
+          "endMs": 59475
+        },
+        {
+          "text": "that,",
+          "startMs": 59488,
+          "endMs": 59825
+        },
+        {
+          "text": "I",
+          "startMs": 60075,
+          "endMs": 60138
+        },
+        {
+          "text": "wanted",
+          "startMs": 60150,
+          "endMs": 60488
+        },
+        {
+          "text": "a",
+          "startMs": 60500,
+          "endMs": 60538
+        },
+        {
+          "text": "happier",
+          "startMs": 60550,
+          "endMs": 61050
+        },
+        {
+          "text": "ending.",
+          "startMs": 61063,
+          "endMs": 61513
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guy",
+      "text": "Fair enough. I guess that's what makes it a good book club pick. We all see it differently.",
+      "startMs": 63025,
+      "endMs": 69563,
+      "words": [
+        {
+          "text": "Fair",
+          "startMs": 63025,
+          "endMs": 63388
+        },
+        {
+          "text": "enough.",
+          "startMs": 63413,
+          "endMs": 63913
+        },
+        {
+          "text": "I",
+          "startMs": 64788,
+          "endMs": 64950
+        },
+        {
+          "text": "guess",
+          "startMs": 64963,
+          "endMs": 65175
+        },
+        {
+          "text": "that's",
+          "startMs": 65200,
+          "endMs": 65438
+        },
+        {
+          "text": "what",
+          "startMs": 65463,
+          "endMs": 65638
+        },
+        {
+          "text": "makes",
+          "startMs": 65650,
+          "endMs": 65888
+        },
+        {
+          "text": "it",
+          "startMs": 65913,
+          "endMs": 66000
+        },
+        {
+          "text": "a",
+          "startMs": 66025,
+          "endMs": 66088
+        },
+        {
+          "text": "good",
+          "startMs": 66100,
+          "endMs": 66313
+        },
+        {
+          "text": "book",
+          "startMs": 66338,
+          "endMs": 66538
+        },
+        {
+          "text": "club",
+          "startMs": 66563,
+          "endMs": 66813
+        },
+        {
+          "text": "pick.",
+          "startMs": 66838,
+          "endMs": 67175
+        },
+        {
+          "text": "We",
+          "startMs": 68063,
+          "endMs": 68275
+        },
+        {
+          "text": "all",
+          "startMs": 68300,
+          "endMs": 68513
+        },
+        {
+          "text": "see",
+          "startMs": 68538,
+          "endMs": 68750
+        },
+        {
+          "text": "it",
+          "startMs": 68775,
+          "endMs": 68900
+        },
+        {
+          "text": "differently.",
+          "startMs": 68925,
+          "endMs": 69563
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "jenny",
+      "text": "Exactly. Okay, next month's pick. Any suggestions?",
+      "key": true,
+      "startMs": 71100,
+      "endMs": 76463,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 71100,
+          "endMs": 71900
+        },
+        {
+          "text": "Okay,",
+          "startMs": 72763,
+          "endMs": 73250
+        },
+        {
+          "text": "next",
+          "startMs": 73413,
+          "endMs": 73713
+        },
+        {
+          "text": "month's",
+          "startMs": 73725,
+          "endMs": 73975
+        },
+        {
+          "text": "pick.",
+          "startMs": 73988,
+          "endMs": 74438
+        },
+        {
+          "text": "Any",
+          "startMs": 75300,
+          "endMs": 75538
+        },
+        {
+          "text": "suggestions?",
+          "startMs": 75550,
+          "endMs": 76463
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "aria",
+      "text": "How about something lighter? Maybe a mystery?",
+      "startMs": 77975,
+      "endMs": 81175,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 77975,
+          "endMs": 78238
+        },
+        {
+          "text": "about",
+          "startMs": 78250,
+          "endMs": 78500
+        },
+        {
+          "text": "something",
+          "startMs": 78513,
+          "endMs": 78838
+        },
+        {
+          "text": "lighter?",
+          "startMs": 78850,
+          "endMs": 79300
+        },
+        {
+          "text": "Maybe",
+          "startMs": 80163,
+          "endMs": 80563
+        },
+        {
+          "text": "a",
+          "startMs": 80575,
+          "endMs": 80625
+        },
+        {
+          "text": "mystery?",
+          "startMs": 80638,
+          "endMs": 81175
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "guy",
+      "text": "Sounds good to me. As long as it's a page-turner.",
+      "key": true,
+      "startMs": 82688,
+      "endMs": 86375,
+      "words": [
+        {
+          "text": "Sounds",
+          "startMs": 82688,
+          "endMs": 83175
+        },
+        {
+          "text": "good",
+          "startMs": 83200,
+          "endMs": 83400
+        },
+        {
+          "text": "to",
+          "startMs": 83425,
+          "endMs": 83513
+        },
+        {
+          "text": "me.",
+          "startMs": 83525,
+          "endMs": 83825
+        },
+        {
+          "text": "As",
+          "startMs": 84700,
+          "endMs": 84925
+        },
+        {
+          "text": "long",
+          "startMs": 84950,
+          "endMs": 85200
+        },
+        {
+          "text": "as",
+          "startMs": 85225,
+          "endMs": 85338
+        },
+        {
+          "text": "it's",
+          "startMs": 85363,
+          "endMs": 85488
+        },
+        {
+          "text": "a",
+          "startMs": 85500,
+          "endMs": 85575
+        },
+        {
+          "text": "page-turner.",
+          "startMs": 85600,
+          "endMs": 86375
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Give your opinion about a book or movie",
+    "Disagree politely",
+    "Suggest the next choice"
+  ],
+  "preListening": [
+    "What's a book or movie you loved that a friend didn't?",
+    "How do you disagree with someone kindly?"
+  ],
+  "opinions": [
+    "Slow beginnings ruin a good story.",
+    "Realistic endings are better than happy endings.",
+    "Book clubs are a great way to practice English."
+  ],
+  "vocabulary": [
+    {
+      "term": "get into (something)",
+      "meaning": "Start to enjoy or be interested in it.",
+      "example": "I had a hard time getting into it."
+    },
+    {
+      "term": "get going",
+      "meaning": "Start moving forward.",
+      "example": "It takes a while to get going."
+    },
+    {
+      "term": "grab (someone)",
+      "meaning": "Catch someone's attention strongly.",
+      "example": "That's when it really grabbed me."
+    },
+    {
+      "term": "disappointed",
+      "meaning": "Sad because something wasn't as good as hoped.",
+      "example": "I was a little disappointed."
+    },
+    {
+      "term": "wrap up",
+      "meaning": "Finish or end.",
+      "example": "Life doesn't always wrap up neatly."
+    },
+    {
+      "term": "pick",
+      "meaning": "A choice.",
+      "example": "a good book club pick"
+    },
+    {
+      "term": "couldn't put it down",
+      "meaning": "Enjoyed a book so much you kept reading.",
+      "example": "I couldn't put it down.",
+      "kind": "idiom"
+    },
+    {
+      "term": "a page-turner",
+      "meaning": "A very exciting book.",
+      "example": "As long as it's a page-turner.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How did Guy feel about the book?",
+      "choices": [
+        "Bored",
+        "He couldn't put it down",
+        "Confused",
+        "Angry"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What was Aria's problem with the book?",
+      "choices": [
+        "The ending only",
+        "The beginning felt slow",
+        "It was too short",
+        "The characters"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q3",
+      "question": "What kind of book does Aria suggest next?",
+      "choices": [
+        "A romance",
+        "A mystery",
+        "A biography",
+        "Science fiction"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "You partly agree with someone. What's a gracious way to say it?",
+      "choices": [
+        "I'll give you that.",
+        "You're wrong.",
+        "Exactly."
+      ],
+      "answer": 0,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Disagreeing kindly",
+      "body": "\"I can see that,\" \"I'll give you that,\" and \"Fair enough\" let you accept part of someone's view before sharing yours. They keep group conversations friendly.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Tell someone about a book or show you liked, with one thing you didn't like.",
+    "Practice disagreeing with \"I'll give you that, but…\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the book club discussion.",
+    "keyPoints": [
+      "Guy couldn't put it down",
+      "Aria found the beginning slow",
+      "they disagreed about the ending",
+      "a mystery next month"
+    ]
+  },
+  "investigation": [
+    "Find a book club or reading group near you or online.",
+    "Read a short story in English and write two opinions about it."
+  ],
+  "related": [
+    "pottery-class",
+    "streaming-recommendations"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 87200
+}

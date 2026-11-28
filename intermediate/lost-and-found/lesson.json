@@ -1,0 +1,1109 @@
+{
+  "id": "lost-and-found",
+  "title": "At the Lost and Found",
+  "level": "intermediate",
+  "topicId": "daily-life",
+  "summary": "Describing a lost bag and proving it's yours.",
+  "sceneKey": "train_platform",
+  "scene": {
+    "description": "The lost and found office at a city train station."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Traveler"
+    },
+    {
+      "id": "agent",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Station Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "traveler",
+      "text": "Hi, I left my backpack on the train this morning. Has anyone turned one in?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 5013,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 425
+        },
+        {
+          "text": "I",
+          "startMs": 663,
+          "endMs": 775
+        },
+        {
+          "text": "left",
+          "startMs": 788,
+          "endMs": 1025
+        },
+        {
+          "text": "my",
+          "startMs": 1038,
+          "endMs": 1163
+        },
+        {
+          "text": "backpack",
+          "startMs": 1175,
+          "endMs": 1663
+        },
+        {
+          "text": "on",
+          "startMs": 1675,
+          "endMs": 1763
+        },
+        {
+          "text": "the",
+          "startMs": 1775,
+          "endMs": 1838
+        },
+        {
+          "text": "train",
+          "startMs": 1850,
+          "endMs": 2125
+        },
+        {
+          "text": "this",
+          "startMs": 2138,
+          "endMs": 2300
+        },
+        {
+          "text": "morning.",
+          "startMs": 2313,
+          "endMs": 2788
+        },
+        {
+          "text": "Has",
+          "startMs": 3650,
+          "endMs": 3900
+        },
+        {
+          "text": "anyone",
+          "startMs": 3913,
+          "endMs": 4213
+        },
+        {
+          "text": "turned",
+          "startMs": 4225,
+          "endMs": 4500
+        },
+        {
+          "text": "one",
+          "startMs": 4513,
+          "endMs": 4713
+        },
+        {
+          "text": "in?",
+          "startMs": 4725,
+          "endMs": 5013
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "agent",
+      "text": "Let's see what we have. Which train were you on, and around what time?",
+      "startMs": 6538,
+      "endMs": 11275,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 6538,
+          "endMs": 6888
+        },
+        {
+          "text": "see",
+          "startMs": 6900,
+          "endMs": 7075
+        },
+        {
+          "text": "what",
+          "startMs": 7088,
+          "endMs": 7238
+        },
+        {
+          "text": "we",
+          "startMs": 7250,
+          "endMs": 7363
+        },
+        {
+          "text": "have.",
+          "startMs": 7375,
+          "endMs": 7863
+        },
+        {
+          "text": "Which",
+          "startMs": 8725,
+          "endMs": 9038
+        },
+        {
+          "text": "train",
+          "startMs": 9050,
+          "endMs": 9350
+        },
+        {
+          "text": "were",
+          "startMs": 9363,
+          "endMs": 9475
+        },
+        {
+          "text": "you",
+          "startMs": 9488,
+          "endMs": 9613
+        },
+        {
+          "text": "on,",
+          "startMs": 9625,
+          "endMs": 9913
+        },
+        {
+          "text": "and",
+          "startMs": 10125,
+          "endMs": 10263
+        },
+        {
+          "text": "around",
+          "startMs": 10275,
+          "endMs": 10638
+        },
+        {
+          "text": "what",
+          "startMs": 10650,
+          "endMs": 10800
+        },
+        {
+          "text": "time?",
+          "startMs": 10813,
+          "endMs": 11275
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "traveler",
+      "text": "The eight fifteen from Riverside. I got off at Central around eight forty.",
+      "key": true,
+      "startMs": 12788,
+      "endMs": 17388,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 12788,
+          "endMs": 12963
+        },
+        {
+          "text": "eight",
+          "startMs": 12975,
+          "endMs": 13163
+        },
+        {
+          "text": "fifteen",
+          "startMs": 13175,
+          "endMs": 13638
+        },
+        {
+          "text": "from",
+          "startMs": 13650,
+          "endMs": 13825
+        },
+        {
+          "text": "Riverside.",
+          "startMs": 13838,
+          "endMs": 14500
+        },
+        {
+          "text": "I",
+          "startMs": 15363,
+          "endMs": 15513
+        },
+        {
+          "text": "got",
+          "startMs": 15525,
+          "endMs": 15713
+        },
+        {
+          "text": "off",
+          "startMs": 15725,
+          "endMs": 15925
+        },
+        {
+          "text": "at",
+          "startMs": 15938,
+          "endMs": 16038
+        },
+        {
+          "text": "Central",
+          "startMs": 16050,
+          "endMs": 16413
+        },
+        {
+          "text": "around",
+          "startMs": 16425,
+          "endMs": 16775
+        },
+        {
+          "text": "eight",
+          "startMs": 16788,
+          "endMs": 16913
+        },
+        {
+          "text": "forty.",
+          "startMs": 16925,
+          "endMs": 17388
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "agent",
+      "text": "Okay. Can you describe the backpack?",
+      "startMs": 18913,
+      "endMs": 21938,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 18913,
+          "endMs": 19550
+        },
+        {
+          "text": "Can",
+          "startMs": 20413,
+          "endMs": 20613
+        },
+        {
+          "text": "you",
+          "startMs": 20625,
+          "endMs": 20725
+        },
+        {
+          "text": "describe",
+          "startMs": 20738,
+          "endMs": 21175
+        },
+        {
+          "text": "the",
+          "startMs": 21188,
+          "endMs": 21263
+        },
+        {
+          "text": "backpack?",
+          "startMs": 21275,
+          "endMs": 21938
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "traveler",
+      "text": "It's dark green with a black zipper and a small patch of a mountain on the front.",
+      "key": true,
+      "startMs": 23450,
+      "endMs": 27388,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 23450,
+          "endMs": 23675
+        },
+        {
+          "text": "dark",
+          "startMs": 23688,
+          "endMs": 23950
+        },
+        {
+          "text": "green",
+          "startMs": 23963,
+          "endMs": 24325
+        },
+        {
+          "text": "with",
+          "startMs": 24338,
+          "endMs": 24475
+        },
+        {
+          "text": "a",
+          "startMs": 24488,
+          "endMs": 24538
+        },
+        {
+          "text": "black",
+          "startMs": 24550,
+          "endMs": 24850
+        },
+        {
+          "text": "zipper",
+          "startMs": 24863,
+          "endMs": 25363
+        },
+        {
+          "text": "and",
+          "startMs": 25375,
+          "endMs": 25513
+        },
+        {
+          "text": "a",
+          "startMs": 25525,
+          "endMs": 25575
+        },
+        {
+          "text": "small",
+          "startMs": 25588,
+          "endMs": 25938
+        },
+        {
+          "text": "patch",
+          "startMs": 25950,
+          "endMs": 26250
+        },
+        {
+          "text": "of",
+          "startMs": 26263,
+          "endMs": 26325
+        },
+        {
+          "text": "a",
+          "startMs": 26338,
+          "endMs": 26425
+        },
+        {
+          "text": "mountain",
+          "startMs": 26438,
+          "endMs": 26863
+        },
+        {
+          "text": "on",
+          "startMs": 26875,
+          "endMs": 26975
+        },
+        {
+          "text": "the",
+          "startMs": 26988,
+          "endMs": 27038
+        },
+        {
+          "text": "front.",
+          "startMs": 27050,
+          "endMs": 27388
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "agent",
+      "text": "We do have a green backpack from that line. What's inside it?",
+      "startMs": 28900,
+      "endMs": 33175,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 28900,
+          "endMs": 29088
+        },
+        {
+          "text": "do",
+          "startMs": 29100,
+          "endMs": 29300
+        },
+        {
+          "text": "have",
+          "startMs": 29313,
+          "endMs": 29500
+        },
+        {
+          "text": "a",
+          "startMs": 29513,
+          "endMs": 29588
+        },
+        {
+          "text": "green",
+          "startMs": 29600,
+          "endMs": 29888
+        },
+        {
+          "text": "backpack",
+          "startMs": 29900,
+          "endMs": 30463
+        },
+        {
+          "text": "from",
+          "startMs": 30475,
+          "endMs": 30613
+        },
+        {
+          "text": "that",
+          "startMs": 30625,
+          "endMs": 30825
+        },
+        {
+          "text": "line.",
+          "startMs": 30838,
+          "endMs": 31250
+        },
+        {
+          "text": "What's",
+          "startMs": 32113,
+          "endMs": 32400
+        },
+        {
+          "text": "inside",
+          "startMs": 32413,
+          "endMs": 32888
+        },
+        {
+          "text": "it?",
+          "startMs": 32900,
+          "endMs": 33175
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "traveler",
+      "text": "A gray laptop, a water bottle and a notebook with my name on the first page.",
+      "startMs": 34700,
+      "endMs": 38925,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 34700,
+          "endMs": 34838
+        },
+        {
+          "text": "gray",
+          "startMs": 34850,
+          "endMs": 35075
+        },
+        {
+          "text": "laptop,",
+          "startMs": 35088,
+          "endMs": 35625
+        },
+        {
+          "text": "a",
+          "startMs": 35800,
+          "endMs": 35863
+        },
+        {
+          "text": "water",
+          "startMs": 35875,
+          "endMs": 36188
+        },
+        {
+          "text": "bottle",
+          "startMs": 36200,
+          "endMs": 36600
+        },
+        {
+          "text": "and",
+          "startMs": 36613,
+          "endMs": 36738
+        },
+        {
+          "text": "a",
+          "startMs": 36750,
+          "endMs": 36788
+        },
+        {
+          "text": "notebook",
+          "startMs": 36800,
+          "endMs": 37250
+        },
+        {
+          "text": "with",
+          "startMs": 37263,
+          "endMs": 37388
+        },
+        {
+          "text": "my",
+          "startMs": 37400,
+          "endMs": 37525
+        },
+        {
+          "text": "name",
+          "startMs": 37538,
+          "endMs": 37863
+        },
+        {
+          "text": "on",
+          "startMs": 37875,
+          "endMs": 37963
+        },
+        {
+          "text": "the",
+          "startMs": 37975,
+          "endMs": 38038
+        },
+        {
+          "text": "first",
+          "startMs": 38050,
+          "endMs": 38363
+        },
+        {
+          "text": "page.",
+          "startMs": 38375,
+          "endMs": 38925
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "agent",
+      "text": "I'll need to check. Can I see some ID so I can match the name?",
+      "startMs": 40450,
+      "endMs": 44588,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 40450,
+          "endMs": 40663
+        },
+        {
+          "text": "need",
+          "startMs": 40675,
+          "endMs": 40888
+        },
+        {
+          "text": "to",
+          "startMs": 40900,
+          "endMs": 40988
+        },
+        {
+          "text": "check.",
+          "startMs": 41000,
+          "endMs": 41488
+        },
+        {
+          "text": "Can",
+          "startMs": 42363,
+          "endMs": 42538
+        },
+        {
+          "text": "I",
+          "startMs": 42550,
+          "endMs": 42638
+        },
+        {
+          "text": "see",
+          "startMs": 42650,
+          "endMs": 42863
+        },
+        {
+          "text": "some",
+          "startMs": 42875,
+          "endMs": 43038
+        },
+        {
+          "text": "ID",
+          "startMs": 43050,
+          "endMs": 43400
+        },
+        {
+          "text": "so",
+          "startMs": 43413,
+          "endMs": 43575
+        },
+        {
+          "text": "I",
+          "startMs": 43588,
+          "endMs": 43663
+        },
+        {
+          "text": "can",
+          "startMs": 43675,
+          "endMs": 43800
+        },
+        {
+          "text": "match",
+          "startMs": 43813,
+          "endMs": 44100
+        },
+        {
+          "text": "the",
+          "startMs": 44113,
+          "endMs": 44213
+        },
+        {
+          "text": "name?",
+          "startMs": 44225,
+          "endMs": 44588
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "traveler",
+      "text": "Sure, here's my driver's license.",
+      "key": true,
+      "startMs": 46100,
+      "endMs": 48250,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 46100,
+          "endMs": 46513
+        },
+        {
+          "text": "here's",
+          "startMs": 46775,
+          "endMs": 47038
+        },
+        {
+          "text": "my",
+          "startMs": 47050,
+          "endMs": 47175
+        },
+        {
+          "text": "driver's",
+          "startMs": 47188,
+          "endMs": 47638
+        },
+        {
+          "text": "license.",
+          "startMs": 47650,
+          "endMs": 48250
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "agent",
+      "text": "Davis Brown. Yes, the notebook matches. Here you go. Everything should be there.",
+      "startMs": 49763,
+      "endMs": 57188,
+      "words": [
+        {
+          "text": "Davis",
+          "startMs": 49763,
+          "endMs": 50200
+        },
+        {
+          "text": "Brown.",
+          "startMs": 50213,
+          "endMs": 50725
+        },
+        {
+          "text": "Yes,",
+          "startMs": 51588,
+          "endMs": 52075
+        },
+        {
+          "text": "the",
+          "startMs": 52200,
+          "endMs": 52288
+        },
+        {
+          "text": "notebook",
+          "startMs": 52300,
+          "endMs": 52738
+        },
+        {
+          "text": "matches.",
+          "startMs": 52750,
+          "endMs": 53388
+        },
+        {
+          "text": "Here",
+          "startMs": 54250,
+          "endMs": 54513
+        },
+        {
+          "text": "you",
+          "startMs": 54525,
+          "endMs": 54638
+        },
+        {
+          "text": "go.",
+          "startMs": 54650,
+          "endMs": 55025
+        },
+        {
+          "text": "Everything",
+          "startMs": 55900,
+          "endMs": 56438
+        },
+        {
+          "text": "should",
+          "startMs": 56450,
+          "endMs": 56625
+        },
+        {
+          "text": "be",
+          "startMs": 56638,
+          "endMs": 56775
+        },
+        {
+          "text": "there.",
+          "startMs": 56788,
+          "endMs": 57188
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "traveler",
+      "text": "Oh, thank goodness. I thought it was gone for good.",
+      "direction": "sighing",
+      "startMs": 58700,
+      "endMs": 62625,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 58700,
+          "endMs": 58938
+        },
+        {
+          "text": "thank",
+          "startMs": 59250,
+          "endMs": 59538
+        },
+        {
+          "text": "goodness.",
+          "startMs": 59550,
+          "endMs": 60088
+        },
+        {
+          "text": "I",
+          "startMs": 60950,
+          "endMs": 61125
+        },
+        {
+          "text": "thought",
+          "startMs": 61138,
+          "endMs": 61438
+        },
+        {
+          "text": "it",
+          "startMs": 61450,
+          "endMs": 61513
+        },
+        {
+          "text": "was",
+          "startMs": 61525,
+          "endMs": 61688
+        },
+        {
+          "text": "gone",
+          "startMs": 61700,
+          "endMs": 61988
+        },
+        {
+          "text": "for",
+          "startMs": 62000,
+          "endMs": 62200
+        },
+        {
+          "text": "good.",
+          "startMs": 62213,
+          "endMs": 62625
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "agent",
+      "text": "You got lucky. Someone found it under a seat and brought it straight here.",
+      "startMs": 64150,
+      "endMs": 68775,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 64150,
+          "endMs": 64313
+        },
+        {
+          "text": "got",
+          "startMs": 64325,
+          "endMs": 64563
+        },
+        {
+          "text": "lucky.",
+          "startMs": 64575,
+          "endMs": 65050
+        },
+        {
+          "text": "Someone",
+          "startMs": 65925,
+          "endMs": 66400
+        },
+        {
+          "text": "found",
+          "startMs": 66413,
+          "endMs": 66725
+        },
+        {
+          "text": "it",
+          "startMs": 66738,
+          "endMs": 66825
+        },
+        {
+          "text": "under",
+          "startMs": 66838,
+          "endMs": 67100
+        },
+        {
+          "text": "a",
+          "startMs": 67113,
+          "endMs": 67175
+        },
+        {
+          "text": "seat",
+          "startMs": 67188,
+          "endMs": 67575
+        },
+        {
+          "text": "and",
+          "startMs": 67588,
+          "endMs": 67700
+        },
+        {
+          "text": "brought",
+          "startMs": 67713,
+          "endMs": 67963
+        },
+        {
+          "text": "it",
+          "startMs": 67975,
+          "endMs": 68075
+        },
+        {
+          "text": "straight",
+          "startMs": 68088,
+          "endMs": 68388
+        },
+        {
+          "text": "here.",
+          "startMs": 68400,
+          "endMs": 68775
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "traveler",
+      "text": "That's so kind. If I can't thank them, I'll at least pay it forward.",
+      "key": true,
+      "startMs": 70300,
+      "endMs": 74688,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 70300,
+          "endMs": 70625
+        },
+        {
+          "text": "so",
+          "startMs": 70638,
+          "endMs": 70825
+        },
+        {
+          "text": "kind.",
+          "startMs": 70838,
+          "endMs": 71313
+        },
+        {
+          "text": "If",
+          "startMs": 72175,
+          "endMs": 72338
+        },
+        {
+          "text": "I",
+          "startMs": 72350,
+          "endMs": 72463
+        },
+        {
+          "text": "can't",
+          "startMs": 72475,
+          "endMs": 72738
+        },
+        {
+          "text": "thank",
+          "startMs": 72750,
+          "endMs": 72963
+        },
+        {
+          "text": "them,",
+          "startMs": 72975,
+          "endMs": 73213
+        },
+        {
+          "text": "I'll",
+          "startMs": 73438,
+          "endMs": 73588
+        },
+        {
+          "text": "at",
+          "startMs": 73600,
+          "endMs": 73700
+        },
+        {
+          "text": "least",
+          "startMs": 73713,
+          "endMs": 73925
+        },
+        {
+          "text": "pay",
+          "startMs": 73938,
+          "endMs": 74113
+        },
+        {
+          "text": "it",
+          "startMs": 74125,
+          "endMs": 74213
+        },
+        {
+          "text": "forward.",
+          "startMs": 74225,
+          "endMs": 74688
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Report something you lost",
+    "Describe an object in detail",
+    "Prove something belongs to you"
+  ],
+  "preListening": [
+    "Have you ever lost something important? Did you get it back?",
+    "How would you describe your bag to someone?"
+  ],
+  "opinions": [
+    "Most people return things they find.",
+    "You should always put your name inside your bag.",
+    "Lost and found offices should be online."
+  ],
+  "vocabulary": [
+    {
+      "term": "turn (something) in",
+      "meaning": "Give something you found to the people in charge.",
+      "example": "Has anyone turned one in?"
+    },
+    {
+      "term": "describe",
+      "meaning": "Say what something looks like.",
+      "example": "Can you describe the backpack?"
+    },
+    {
+      "term": "zipper",
+      "meaning": "A metal or plastic closer on bags and clothes.",
+      "example": "a black zipper"
+    },
+    {
+      "term": "patch",
+      "meaning": "A small piece of cloth sewn on.",
+      "example": "a small patch of a mountain"
+    },
+    {
+      "term": "match",
+      "meaning": "Be the same; fit together.",
+      "example": "the notebook matches"
+    },
+    {
+      "term": "under a seat",
+      "meaning": "Below a seat.",
+      "example": "found it under a seat"
+    },
+    {
+      "term": "gone for good",
+      "meaning": "Lost forever.",
+      "example": "I thought it was gone for good.",
+      "kind": "idiom"
+    },
+    {
+      "term": "pay it forward",
+      "meaning": "Do something kind for someone else because someone was kind to you.",
+      "example": "I'll at least pay it forward.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where did Davis leave his backpack?",
+      "choices": [
+        "On a bus",
+        "On the train",
+        "At a café",
+        "At work"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "What color is the backpack?",
+      "choices": [
+        "Black",
+        "Gray",
+        "Dark green",
+        "Blue"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "How does the agent confirm it's his?",
+      "choices": [
+        "The laptop password",
+        "His name in the notebook and his ID",
+        "A receipt",
+        "A photo"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "Something you lost is returned. How can you show relief?",
+      "choices": [
+        "Oh, thank goodness.",
+        "Can you describe it?",
+        "Here you go."
+      ],
+      "answer": 0,
+      "lineId": "l11",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Describing objects",
+      "body": "When describing something lost, give color, material, size and something unique (a patch, a sticker, a scratch). It helps staff match it fast.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Describe your own bag or phone case in three details.",
+    "Practice \"Has anyone turned in a…?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you got your backpack back.",
+    "keyPoints": [
+      "left it on the eight fifteen train",
+      "dark green with a mountain patch",
+      "notebook with his name",
+      "someone found it under a seat"
+    ]
+  },
+  "investigation": [
+    "Find out where the lost and found is for a transit system near you.",
+    "Write a short description of something you own as if you'd lost it."
+  ],
+  "related": [
+    "dmv-renewal",
+    "weekend-plans"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 75513
+}

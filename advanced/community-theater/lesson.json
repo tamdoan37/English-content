@@ -1,0 +1,1755 @@
+{
+  "id": "community-theater",
+  "title": "A Community Theater Audition",
+  "level": "advanced",
+  "topicId": "leisure",
+  "summary": "Introducing yourself, a cold reading and taking direction notes.",
+  "sceneKey": "movie_theater",
+  "scene": {
+    "description": "A small community theater stage during auditions."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "actor",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Auditioner"
+    },
+    {
+      "id": "director",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Director"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "director",
+      "text": "Hi, come on up. Whenever you're ready, tell us a little about yourself.",
+      "startMs": 50,
+      "endMs": 4938,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 425
+        },
+        {
+          "text": "come",
+          "startMs": 613,
+          "endMs": 825
+        },
+        {
+          "text": "on",
+          "startMs": 850,
+          "endMs": 975
+        },
+        {
+          "text": "up.",
+          "startMs": 1000,
+          "endMs": 1238
+        },
+        {
+          "text": "Whenever",
+          "startMs": 2125,
+          "endMs": 2550
+        },
+        {
+          "text": "you're",
+          "startMs": 2575,
+          "endMs": 2725
+        },
+        {
+          "text": "ready,",
+          "startMs": 2750,
+          "endMs": 3063
+        },
+        {
+          "text": "tell",
+          "startMs": 3288,
+          "endMs": 3475
+        },
+        {
+          "text": "us",
+          "startMs": 3488,
+          "endMs": 3613
+        },
+        {
+          "text": "a",
+          "startMs": 3638,
+          "endMs": 3700
+        },
+        {
+          "text": "little",
+          "startMs": 3725,
+          "endMs": 4000
+        },
+        {
+          "text": "about",
+          "startMs": 4025,
+          "endMs": 4313
+        },
+        {
+          "text": "yourself.",
+          "startMs": 4325,
+          "endMs": 4938
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "actor",
+      "text": "Hi, I'm Jenny. I'm a high school teacher, and I haven't been on stage since college, so I'm a little rusty. But I've always missed it, and I thought, why not?",
+      "key": true,
+      "startMs": 6463,
+      "endMs": 16888,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 6463,
+          "endMs": 6838
+        },
+        {
+          "text": "I'm",
+          "startMs": 7038,
+          "endMs": 7188
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 7200,
+          "endMs": 7688
+        },
+        {
+          "text": "I'm",
+          "startMs": 8550,
+          "endMs": 8725
+        },
+        {
+          "text": "a",
+          "startMs": 8738,
+          "endMs": 8775
+        },
+        {
+          "text": "high",
+          "startMs": 8788,
+          "endMs": 8988
+        },
+        {
+          "text": "school",
+          "startMs": 9000,
+          "endMs": 9275
+        },
+        {
+          "text": "teacher,",
+          "startMs": 9288,
+          "endMs": 9788
+        },
+        {
+          "text": "and",
+          "startMs": 10025,
+          "endMs": 10100
+        },
+        {
+          "text": "I",
+          "startMs": 10113,
+          "endMs": 10163
+        },
+        {
+          "text": "haven't",
+          "startMs": 10175,
+          "endMs": 10450
+        },
+        {
+          "text": "been",
+          "startMs": 10463,
+          "endMs": 10613
+        },
+        {
+          "text": "on",
+          "startMs": 10625,
+          "endMs": 10763
+        },
+        {
+          "text": "stage",
+          "startMs": 10775,
+          "endMs": 11138
+        },
+        {
+          "text": "since",
+          "startMs": 11150,
+          "endMs": 11388
+        },
+        {
+          "text": "college,",
+          "startMs": 11400,
+          "endMs": 11950
+        },
+        {
+          "text": "so",
+          "startMs": 12138,
+          "endMs": 12300
+        },
+        {
+          "text": "I'm",
+          "startMs": 12313,
+          "endMs": 12425
+        },
+        {
+          "text": "a",
+          "startMs": 12438,
+          "endMs": 12488
+        },
+        {
+          "text": "little",
+          "startMs": 12500,
+          "endMs": 12763
+        },
+        {
+          "text": "rusty.",
+          "startMs": 12775,
+          "endMs": 13350
+        },
+        {
+          "text": "But",
+          "startMs": 14213,
+          "endMs": 14363
+        },
+        {
+          "text": "I've",
+          "startMs": 14375,
+          "endMs": 14488
+        },
+        {
+          "text": "always",
+          "startMs": 14500,
+          "endMs": 14813
+        },
+        {
+          "text": "missed",
+          "startMs": 14825,
+          "endMs": 15113
+        },
+        {
+          "text": "it,",
+          "startMs": 15125,
+          "endMs": 15313
+        },
+        {
+          "text": "and",
+          "startMs": 15513,
+          "endMs": 15613
+        },
+        {
+          "text": "I",
+          "startMs": 15625,
+          "endMs": 15700
+        },
+        {
+          "text": "thought,",
+          "startMs": 15713,
+          "endMs": 16100
+        },
+        {
+          "text": "why",
+          "startMs": 16250,
+          "endMs": 16400
+        },
+        {
+          "text": "not?",
+          "startMs": 16413,
+          "endMs": 16888
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "director",
+      "text": "Love that. Lots of our best people started exactly that way. Have you had a chance to look at the scene?",
+      "startMs": 18400,
+      "endMs": 25650,
+      "words": [
+        {
+          "text": "Love",
+          "startMs": 18400,
+          "endMs": 18775
+        },
+        {
+          "text": "that.",
+          "startMs": 18788,
+          "endMs": 19213
+        },
+        {
+          "text": "Lots",
+          "startMs": 20088,
+          "endMs": 20413
+        },
+        {
+          "text": "of",
+          "startMs": 20425,
+          "endMs": 20513
+        },
+        {
+          "text": "our",
+          "startMs": 20538,
+          "endMs": 20675
+        },
+        {
+          "text": "best",
+          "startMs": 20700,
+          "endMs": 20975
+        },
+        {
+          "text": "people",
+          "startMs": 21000,
+          "endMs": 21325
+        },
+        {
+          "text": "started",
+          "startMs": 21350,
+          "endMs": 21725
+        },
+        {
+          "text": "exactly",
+          "startMs": 21738,
+          "endMs": 22263
+        },
+        {
+          "text": "that",
+          "startMs": 22288,
+          "endMs": 22513
+        },
+        {
+          "text": "way.",
+          "startMs": 22538,
+          "endMs": 22850
+        },
+        {
+          "text": "Have",
+          "startMs": 23738,
+          "endMs": 23925
+        },
+        {
+          "text": "you",
+          "startMs": 23950,
+          "endMs": 24075
+        },
+        {
+          "text": "had",
+          "startMs": 24100,
+          "endMs": 24275
+        },
+        {
+          "text": "a",
+          "startMs": 24300,
+          "endMs": 24338
+        },
+        {
+          "text": "chance",
+          "startMs": 24363,
+          "endMs": 24700
+        },
+        {
+          "text": "to",
+          "startMs": 24713,
+          "endMs": 24813
+        },
+        {
+          "text": "look",
+          "startMs": 24825,
+          "endMs": 25013
+        },
+        {
+          "text": "at",
+          "startMs": 25038,
+          "endMs": 25113
+        },
+        {
+          "text": "the",
+          "startMs": 25138,
+          "endMs": 25238
+        },
+        {
+          "text": "scene?",
+          "startMs": 25250,
+          "endMs": 25650
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "actor",
+      "text": "I have. I'll be reading for Margaret, the older sister, from act two, where she finds out about the letter.",
+      "startMs": 27175,
+      "endMs": 33875,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 27175,
+          "endMs": 27338
+        },
+        {
+          "text": "have.",
+          "startMs": 27350,
+          "endMs": 27800
+        },
+        {
+          "text": "I'll",
+          "startMs": 28663,
+          "endMs": 28813
+        },
+        {
+          "text": "be",
+          "startMs": 28825,
+          "endMs": 28963
+        },
+        {
+          "text": "reading",
+          "startMs": 28975,
+          "endMs": 29263
+        },
+        {
+          "text": "for",
+          "startMs": 29275,
+          "endMs": 29413
+        },
+        {
+          "text": "Margaret,",
+          "startMs": 29425,
+          "endMs": 29950
+        },
+        {
+          "text": "the",
+          "startMs": 30113,
+          "endMs": 30213
+        },
+        {
+          "text": "older",
+          "startMs": 30225,
+          "endMs": 30525
+        },
+        {
+          "text": "sister,",
+          "startMs": 30538,
+          "endMs": 31063
+        },
+        {
+          "text": "from",
+          "startMs": 31263,
+          "endMs": 31438
+        },
+        {
+          "text": "act",
+          "startMs": 31450,
+          "endMs": 31738
+        },
+        {
+          "text": "two,",
+          "startMs": 31750,
+          "endMs": 32088
+        },
+        {
+          "text": "where",
+          "startMs": 32300,
+          "endMs": 32450
+        },
+        {
+          "text": "she",
+          "startMs": 32463,
+          "endMs": 32600
+        },
+        {
+          "text": "finds",
+          "startMs": 32613,
+          "endMs": 32925
+        },
+        {
+          "text": "out",
+          "startMs": 32938,
+          "endMs": 33075
+        },
+        {
+          "text": "about",
+          "startMs": 33088,
+          "endMs": 33313
+        },
+        {
+          "text": "the",
+          "startMs": 33325,
+          "endMs": 33413
+        },
+        {
+          "text": "letter.",
+          "startMs": 33425,
+          "endMs": 33875
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "director",
+      "text": "Great. Just so you know, it's a cold reading, so don't worry about memorizing. Our stage manager will read the other part. Go ahead when you're ready.",
+      "startMs": 35388,
+      "endMs": 45800,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 35388,
+          "endMs": 35950
+        },
+        {
+          "text": "Just",
+          "startMs": 36813,
+          "endMs": 37038
+        },
+        {
+          "text": "so",
+          "startMs": 37050,
+          "endMs": 37138
+        },
+        {
+          "text": "you",
+          "startMs": 37163,
+          "endMs": 37288
+        },
+        {
+          "text": "know,",
+          "startMs": 37300,
+          "endMs": 37550
+        },
+        {
+          "text": "it's",
+          "startMs": 37738,
+          "endMs": 37888
+        },
+        {
+          "text": "a",
+          "startMs": 37900,
+          "endMs": 37975
+        },
+        {
+          "text": "cold",
+          "startMs": 37988,
+          "endMs": 38250
+        },
+        {
+          "text": "reading,",
+          "startMs": 38275,
+          "endMs": 38613
+        },
+        {
+          "text": "so",
+          "startMs": 38825,
+          "endMs": 38963
+        },
+        {
+          "text": "don't",
+          "startMs": 38975,
+          "endMs": 39163
+        },
+        {
+          "text": "worry",
+          "startMs": 39175,
+          "endMs": 39413
+        },
+        {
+          "text": "about",
+          "startMs": 39438,
+          "endMs": 39700
+        },
+        {
+          "text": "memorizing.",
+          "startMs": 39713,
+          "endMs": 40388
+        },
+        {
+          "text": "Our",
+          "startMs": 41275,
+          "endMs": 41488
+        },
+        {
+          "text": "stage",
+          "startMs": 41513,
+          "endMs": 41850
+        },
+        {
+          "text": "manager",
+          "startMs": 41875,
+          "endMs": 42350
+        },
+        {
+          "text": "will",
+          "startMs": 42375,
+          "endMs": 42538
+        },
+        {
+          "text": "read",
+          "startMs": 42563,
+          "endMs": 42750
+        },
+        {
+          "text": "the",
+          "startMs": 42775,
+          "endMs": 42888
+        },
+        {
+          "text": "other",
+          "startMs": 42900,
+          "endMs": 43163
+        },
+        {
+          "text": "part.",
+          "startMs": 43188,
+          "endMs": 43563
+        },
+        {
+          "text": "Go",
+          "startMs": 44438,
+          "endMs": 44688
+        },
+        {
+          "text": "ahead",
+          "startMs": 44700,
+          "endMs": 45038
+        },
+        {
+          "text": "when",
+          "startMs": 45063,
+          "endMs": 45213
+        },
+        {
+          "text": "you're",
+          "startMs": 45238,
+          "endMs": 45375
+        },
+        {
+          "text": "ready.",
+          "startMs": 45400,
+          "endMs": 45800
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "actor",
+      "text": "Thank you. Give me just a second to get into it.",
+      "direction": "pause",
+      "startMs": 48025,
+      "endMs": 51413,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 48025,
+          "endMs": 48313
+        },
+        {
+          "text": "you.",
+          "startMs": 48325,
+          "endMs": 48663
+        },
+        {
+          "text": "Give",
+          "startMs": 49525,
+          "endMs": 49700
+        },
+        {
+          "text": "me",
+          "startMs": 49713,
+          "endMs": 49838
+        },
+        {
+          "text": "just",
+          "startMs": 49850,
+          "endMs": 50088
+        },
+        {
+          "text": "a",
+          "startMs": 50100,
+          "endMs": 50150
+        },
+        {
+          "text": "second",
+          "startMs": 50163,
+          "endMs": 50538
+        },
+        {
+          "text": "to",
+          "startMs": 50550,
+          "endMs": 50638
+        },
+        {
+          "text": "get",
+          "startMs": 50650,
+          "endMs": 50813
+        },
+        {
+          "text": "into",
+          "startMs": 50825,
+          "endMs": 51125
+        },
+        {
+          "text": "it.",
+          "startMs": 51138,
+          "endMs": 51413
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "actor",
+      "text": "\"You kept this from me for three years? Three years, and you never thought I deserved to know?\"",
+      "key": true,
+      "direction": "frustrated",
+      "startMs": 52925,
+      "endMs": 58463,
+      "words": [
+        {
+          "text": "\"You",
+          "startMs": 52925,
+          "endMs": 53075
+        },
+        {
+          "text": "kept",
+          "startMs": 53088,
+          "endMs": 53313
+        },
+        {
+          "text": "this",
+          "startMs": 53325,
+          "endMs": 53513
+        },
+        {
+          "text": "from",
+          "startMs": 53525,
+          "endMs": 53688
+        },
+        {
+          "text": "me",
+          "startMs": 53700,
+          "endMs": 53850
+        },
+        {
+          "text": "for",
+          "startMs": 53863,
+          "endMs": 54013
+        },
+        {
+          "text": "three",
+          "startMs": 54025,
+          "endMs": 54313
+        },
+        {
+          "text": "years?",
+          "startMs": 54325,
+          "endMs": 54913
+        },
+        {
+          "text": "Three",
+          "startMs": 55775,
+          "endMs": 56063
+        },
+        {
+          "text": "years,",
+          "startMs": 56075,
+          "endMs": 56588
+        },
+        {
+          "text": "and",
+          "startMs": 56825,
+          "endMs": 56938
+        },
+        {
+          "text": "you",
+          "startMs": 56950,
+          "endMs": 57063
+        },
+        {
+          "text": "never",
+          "startMs": 57075,
+          "endMs": 57300
+        },
+        {
+          "text": "thought",
+          "startMs": 57313,
+          "endMs": 57538
+        },
+        {
+          "text": "I",
+          "startMs": 57550,
+          "endMs": 57600
+        },
+        {
+          "text": "deserved",
+          "startMs": 57613,
+          "endMs": 57988
+        },
+        {
+          "text": "to",
+          "startMs": 58000,
+          "endMs": 58088
+        },
+        {
+          "text": "know?\"",
+          "startMs": 58100,
+          "endMs": 58463
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "director",
+      "text": "Okay, thank you. That was strong. I'd like to try it again with a different direction, if you're up for it.",
+      "startMs": 59988,
+      "endMs": 67200,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 59988,
+          "endMs": 60425
+        },
+        {
+          "text": "thank",
+          "startMs": 60625,
+          "endMs": 60888
+        },
+        {
+          "text": "you.",
+          "startMs": 60913,
+          "endMs": 61150
+        },
+        {
+          "text": "That",
+          "startMs": 62025,
+          "endMs": 62338
+        },
+        {
+          "text": "was",
+          "startMs": 62363,
+          "endMs": 62538
+        },
+        {
+          "text": "strong.",
+          "startMs": 62550,
+          "endMs": 63088
+        },
+        {
+          "text": "I'd",
+          "startMs": 63950,
+          "endMs": 64188
+        },
+        {
+          "text": "like",
+          "startMs": 64200,
+          "endMs": 64338
+        },
+        {
+          "text": "to",
+          "startMs": 64350,
+          "endMs": 64425
+        },
+        {
+          "text": "try",
+          "startMs": 64438,
+          "endMs": 64663
+        },
+        {
+          "text": "it",
+          "startMs": 64688,
+          "endMs": 64763
+        },
+        {
+          "text": "again",
+          "startMs": 64788,
+          "endMs": 65100
+        },
+        {
+          "text": "with",
+          "startMs": 65113,
+          "endMs": 65250
+        },
+        {
+          "text": "a",
+          "startMs": 65275,
+          "endMs": 65350
+        },
+        {
+          "text": "different",
+          "startMs": 65363,
+          "endMs": 65700
+        },
+        {
+          "text": "direction,",
+          "startMs": 65713,
+          "endMs": 66175
+        },
+        {
+          "text": "if",
+          "startMs": 66338,
+          "endMs": 66450
+        },
+        {
+          "text": "you're",
+          "startMs": 66475,
+          "endMs": 66650
+        },
+        {
+          "text": "up",
+          "startMs": 66675,
+          "endMs": 66800
+        },
+        {
+          "text": "for",
+          "startMs": 66825,
+          "endMs": 67025
+        },
+        {
+          "text": "it.",
+          "startMs": 67038,
+          "endMs": 67200
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "actor",
+      "text": "Absolutely. What would you like me to change?",
+      "key": true,
+      "startMs": 68738,
+      "endMs": 71988,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 68738,
+          "endMs": 69600
+        },
+        {
+          "text": "What",
+          "startMs": 70463,
+          "endMs": 70625
+        },
+        {
+          "text": "would",
+          "startMs": 70638,
+          "endMs": 70775
+        },
+        {
+          "text": "you",
+          "startMs": 70788,
+          "endMs": 70888
+        },
+        {
+          "text": "like",
+          "startMs": 70900,
+          "endMs": 71100
+        },
+        {
+          "text": "me",
+          "startMs": 71113,
+          "endMs": 71213
+        },
+        {
+          "text": "to",
+          "startMs": 71225,
+          "endMs": 71325
+        },
+        {
+          "text": "change?",
+          "startMs": 71338,
+          "endMs": 71988
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "director",
+      "text": "You played her angry, which works. But this time, I want you to think of her as heartbroken instead. She's not shouting. She's almost too hurt to speak.",
+      "startMs": 73500,
+      "endMs": 84013,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 73500,
+          "endMs": 73688
+        },
+        {
+          "text": "played",
+          "startMs": 73713,
+          "endMs": 73950
+        },
+        {
+          "text": "her",
+          "startMs": 73963,
+          "endMs": 74125
+        },
+        {
+          "text": "angry,",
+          "startMs": 74138,
+          "endMs": 74488
+        },
+        {
+          "text": "which",
+          "startMs": 74675,
+          "endMs": 74863
+        },
+        {
+          "text": "works.",
+          "startMs": 74888,
+          "endMs": 75363
+        },
+        {
+          "text": "But",
+          "startMs": 76238,
+          "endMs": 76388
+        },
+        {
+          "text": "this",
+          "startMs": 76413,
+          "endMs": 76588
+        },
+        {
+          "text": "time,",
+          "startMs": 76600,
+          "endMs": 76900
+        },
+        {
+          "text": "I",
+          "startMs": 77088,
+          "endMs": 77138
+        },
+        {
+          "text": "want",
+          "startMs": 77163,
+          "endMs": 77388
+        },
+        {
+          "text": "you",
+          "startMs": 77400,
+          "endMs": 77500
+        },
+        {
+          "text": "to",
+          "startMs": 77525,
+          "endMs": 77600
+        },
+        {
+          "text": "think",
+          "startMs": 77625,
+          "endMs": 77888
+        },
+        {
+          "text": "of",
+          "startMs": 77900,
+          "endMs": 78000
+        },
+        {
+          "text": "her",
+          "startMs": 78025,
+          "endMs": 78200
+        },
+        {
+          "text": "as",
+          "startMs": 78213,
+          "endMs": 78313
+        },
+        {
+          "text": "heartbroken",
+          "startMs": 78338,
+          "endMs": 78963
+        },
+        {
+          "text": "instead.",
+          "startMs": 78975,
+          "endMs": 79525
+        },
+        {
+          "text": "She's",
+          "startMs": 80400,
+          "endMs": 80700
+        },
+        {
+          "text": "not",
+          "startMs": 80725,
+          "endMs": 80963
+        },
+        {
+          "text": "shouting.",
+          "startMs": 80988,
+          "endMs": 81475
+        },
+        {
+          "text": "She's",
+          "startMs": 82350,
+          "endMs": 82625
+        },
+        {
+          "text": "almost",
+          "startMs": 82650,
+          "endMs": 82988
+        },
+        {
+          "text": "too",
+          "startMs": 83013,
+          "endMs": 83175
+        },
+        {
+          "text": "hurt",
+          "startMs": 83200,
+          "endMs": 83438
+        },
+        {
+          "text": "to",
+          "startMs": 83450,
+          "endMs": 83550
+        },
+        {
+          "text": "speak.",
+          "startMs": 83563,
+          "endMs": 84013
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "actor",
+      "text": "That makes a lot of sense. So it's quieter, more about disappointment than anger.",
+      "startMs": 85538,
+      "endMs": 90825,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 85538,
+          "endMs": 85775
+        },
+        {
+          "text": "makes",
+          "startMs": 85788,
+          "endMs": 86013
+        },
+        {
+          "text": "a",
+          "startMs": 86025,
+          "endMs": 86088
+        },
+        {
+          "text": "lot",
+          "startMs": 86100,
+          "endMs": 86338
+        },
+        {
+          "text": "of",
+          "startMs": 86350,
+          "endMs": 86425
+        },
+        {
+          "text": "sense.",
+          "startMs": 86438,
+          "endMs": 87050
+        },
+        {
+          "text": "So",
+          "startMs": 87913,
+          "endMs": 88138
+        },
+        {
+          "text": "it's",
+          "startMs": 88150,
+          "endMs": 88300
+        },
+        {
+          "text": "quieter,",
+          "startMs": 88313,
+          "endMs": 88850
+        },
+        {
+          "text": "more",
+          "startMs": 89050,
+          "endMs": 89213
+        },
+        {
+          "text": "about",
+          "startMs": 89225,
+          "endMs": 89475
+        },
+        {
+          "text": "disappointment",
+          "startMs": 89488,
+          "endMs": 90175
+        },
+        {
+          "text": "than",
+          "startMs": 90188,
+          "endMs": 90350
+        },
+        {
+          "text": "anger.",
+          "startMs": 90363,
+          "endMs": 90825
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "director",
+      "text": "Exactly. Take your time with the pauses.",
+      "startMs": 92338,
+      "endMs": 95625,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 92338,
+          "endMs": 93200
+        },
+        {
+          "text": "Take",
+          "startMs": 94063,
+          "endMs": 94288
+        },
+        {
+          "text": "your",
+          "startMs": 94313,
+          "endMs": 94438
+        },
+        {
+          "text": "time",
+          "startMs": 94463,
+          "endMs": 94750
+        },
+        {
+          "text": "with",
+          "startMs": 94775,
+          "endMs": 94913
+        },
+        {
+          "text": "the",
+          "startMs": 94938,
+          "endMs": 95038
+        },
+        {
+          "text": "pauses.",
+          "startMs": 95063,
+          "endMs": 95625
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "actor",
+      "text": "\"You kept this from me... for three years. Three years. And you never thought I deserved to know.\"",
+      "key": true,
+      "direction": "sad",
+      "startMs": 97163,
+      "endMs": 105613,
+      "words": [
+        {
+          "text": "\"You",
+          "startMs": 97163,
+          "endMs": 97375
+        },
+        {
+          "text": "kept",
+          "startMs": 97388,
+          "endMs": 97725
+        },
+        {
+          "text": "this",
+          "startMs": 97738,
+          "endMs": 97988
+        },
+        {
+          "text": "from",
+          "startMs": 98000,
+          "endMs": 98163
+        },
+        {
+          "text": "me...",
+          "startMs": 98175,
+          "endMs": 98475
+        },
+        {
+          "text": "for",
+          "startMs": 98763,
+          "endMs": 99025
+        },
+        {
+          "text": "three",
+          "startMs": 99038,
+          "endMs": 99425
+        },
+        {
+          "text": "years.",
+          "startMs": 99438,
+          "endMs": 100113
+        },
+        {
+          "text": "Three",
+          "startMs": 100988,
+          "endMs": 101438
+        },
+        {
+          "text": "years.",
+          "startMs": 101450,
+          "endMs": 102238
+        },
+        {
+          "text": "And",
+          "startMs": 103113,
+          "endMs": 103288
+        },
+        {
+          "text": "you",
+          "startMs": 103300,
+          "endMs": 103463
+        },
+        {
+          "text": "never",
+          "startMs": 103475,
+          "endMs": 103913
+        },
+        {
+          "text": "thought",
+          "startMs": 103925,
+          "endMs": 104313
+        },
+        {
+          "text": "I",
+          "startMs": 104325,
+          "endMs": 104400
+        },
+        {
+          "text": "deserved",
+          "startMs": 104413,
+          "endMs": 104950
+        },
+        {
+          "text": "to",
+          "startMs": 104963,
+          "endMs": 105088
+        },
+        {
+          "text": "know.\"",
+          "startMs": 105100,
+          "endMs": 105613
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "director",
+      "text": "Wow. That gave me chills. Thank you, Jenny. We'll post the cast list on Friday. Whatever happens, I hope you'll stay involved with us.",
+      "startMs": 107138,
+      "endMs": 118075,
+      "words": [
+        {
+          "text": "Wow.",
+          "startMs": 107138,
+          "endMs": 107650
+        },
+        {
+          "text": "That",
+          "startMs": 108500,
+          "endMs": 108763
+        },
+        {
+          "text": "gave",
+          "startMs": 108788,
+          "endMs": 108975
+        },
+        {
+          "text": "me",
+          "startMs": 108988,
+          "endMs": 109113
+        },
+        {
+          "text": "chills.",
+          "startMs": 109138,
+          "endMs": 109663
+        },
+        {
+          "text": "Thank",
+          "startMs": 110538,
+          "endMs": 110863
+        },
+        {
+          "text": "you,",
+          "startMs": 110888,
+          "endMs": 111075
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 111275,
+          "endMs": 111725
+        },
+        {
+          "text": "We'll",
+          "startMs": 112613,
+          "endMs": 112850
+        },
+        {
+          "text": "post",
+          "startMs": 112863,
+          "endMs": 113150
+        },
+        {
+          "text": "the",
+          "startMs": 113175,
+          "endMs": 113275
+        },
+        {
+          "text": "cast",
+          "startMs": 113300,
+          "endMs": 113638
+        },
+        {
+          "text": "list",
+          "startMs": 113663,
+          "endMs": 113913
+        },
+        {
+          "text": "on",
+          "startMs": 113938,
+          "endMs": 114050
+        },
+        {
+          "text": "Friday.",
+          "startMs": 114075,
+          "endMs": 114563
+        },
+        {
+          "text": "Whatever",
+          "startMs": 115438,
+          "endMs": 115850
+        },
+        {
+          "text": "happens,",
+          "startMs": 115863,
+          "endMs": 116313
+        },
+        {
+          "text": "I",
+          "startMs": 116513,
+          "endMs": 116575
+        },
+        {
+          "text": "hope",
+          "startMs": 116600,
+          "endMs": 116788
+        },
+        {
+          "text": "you'll",
+          "startMs": 116813,
+          "endMs": 116963
+        },
+        {
+          "text": "stay",
+          "startMs": 116988,
+          "endMs": 117175
+        },
+        {
+          "text": "involved",
+          "startMs": 117188,
+          "endMs": 117575
+        },
+        {
+          "text": "with",
+          "startMs": 117600,
+          "endMs": 117763
+        },
+        {
+          "text": "us.",
+          "startMs": 117788,
+          "endMs": 118075
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "actor",
+      "text": "Thank you so much for the note. It really helped. I'd love to be involved either way, even if it's painting sets.",
+      "key": true,
+      "startMs": 119613,
+      "endMs": 127225,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 119613,
+          "endMs": 119863
+        },
+        {
+          "text": "you",
+          "startMs": 119875,
+          "endMs": 119963
+        },
+        {
+          "text": "so",
+          "startMs": 119975,
+          "endMs": 120188
+        },
+        {
+          "text": "much",
+          "startMs": 120200,
+          "endMs": 120438
+        },
+        {
+          "text": "for",
+          "startMs": 120450,
+          "endMs": 120575
+        },
+        {
+          "text": "the",
+          "startMs": 120588,
+          "endMs": 120675
+        },
+        {
+          "text": "note.",
+          "startMs": 120688,
+          "endMs": 121138
+        },
+        {
+          "text": "It",
+          "startMs": 122000,
+          "endMs": 122163
+        },
+        {
+          "text": "really",
+          "startMs": 122175,
+          "endMs": 122463
+        },
+        {
+          "text": "helped.",
+          "startMs": 122475,
+          "endMs": 122963
+        },
+        {
+          "text": "I'd",
+          "startMs": 123825,
+          "endMs": 124050
+        },
+        {
+          "text": "love",
+          "startMs": 124063,
+          "endMs": 124238
+        },
+        {
+          "text": "to",
+          "startMs": 124250,
+          "endMs": 124338
+        },
+        {
+          "text": "be",
+          "startMs": 124350,
+          "endMs": 124475
+        },
+        {
+          "text": "involved",
+          "startMs": 124488,
+          "endMs": 124925
+        },
+        {
+          "text": "either",
+          "startMs": 124938,
+          "endMs": 125188
+        },
+        {
+          "text": "way,",
+          "startMs": 125200,
+          "endMs": 125538
+        },
+        {
+          "text": "even",
+          "startMs": 125750,
+          "endMs": 125950
+        },
+        {
+          "text": "if",
+          "startMs": 125963,
+          "endMs": 126063
+        },
+        {
+          "text": "it's",
+          "startMs": 126075,
+          "endMs": 126225
+        },
+        {
+          "text": "painting",
+          "startMs": 126238,
+          "endMs": 126650
+        },
+        {
+          "text": "sets.",
+          "startMs": 126663,
+          "endMs": 127225
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Introduce yourself briefly and with honesty",
+    "Ask how to improve",
+    "Take a note and show you understood it"
+  ],
+  "preListening": [
+    "Have you ever performed in front of people? How did it feel?",
+    "How do you feel when someone gives you instructions to do something differently?"
+  ],
+  "opinions": [
+    "It's never too late to try acting.",
+    "Being able to take direction is more important than talent.",
+    "Community theater is good practice for speaking confidently."
+  ],
+  "vocabulary": [
+    {
+      "term": "audition",
+      "meaning": "A short performance to try to get a role.",
+      "example": "A Community Theater Audition"
+    },
+    {
+      "term": "rusty",
+      "meaning": "Not as good as before because you haven't practiced.",
+      "example": "I'm a little rusty."
+    },
+    {
+      "term": "read for (a role)",
+      "meaning": "Audition for a part.",
+      "example": "I'll be reading for Margaret."
+    },
+    {
+      "term": "act",
+      "meaning": "A main part of a play.",
+      "example": "from act two"
+    },
+    {
+      "term": "cold reading",
+      "meaning": "Reading a script aloud without practicing first.",
+      "example": "it's a cold reading"
+    },
+    {
+      "term": "stage manager",
+      "meaning": "The person who organizes everything during a show.",
+      "example": "Our stage manager will read the other part."
+    },
+    {
+      "term": "heartbroken",
+      "meaning": "Extremely sad.",
+      "example": "think of her as heartbroken instead"
+    },
+    {
+      "term": "cast list",
+      "meaning": "The list of actors chosen for a show.",
+      "example": "We'll post the cast list on Friday."
+    },
+    {
+      "term": "sets",
+      "meaning": "The scenery on a stage.",
+      "example": "even if it's painting sets"
+    },
+    {
+      "term": "up for (something)",
+      "meaning": "Willing to try.",
+      "example": "if you're up for it",
+      "kind": "idiom"
+    },
+    {
+      "term": "give (someone) chills",
+      "meaning": "Make someone feel a strong emotion.",
+      "example": "That gave me chills.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Jenny's job?",
+      "choices": [
+        "Actor",
+        "High school teacher",
+        "Nurse",
+        "Director"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What role is she reading for?",
+      "choices": [
+        "The younger brother",
+        "Margaret, the older sister",
+        "The mother",
+        "The narrator"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "How does the director want the second reading?",
+      "choices": [
+        "Louder and angrier",
+        "Heartbroken and quieter",
+        "Faster",
+        "Funny"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "When will the cast list be posted?",
+      "choices": [
+        "Tonight",
+        "Friday",
+        "Next month",
+        "After the show"
+      ],
+      "answer": 1,
+      "lineId": "l14"
+    },
+    {
+      "id": "q5",
+      "question": "Someone gives you a note to change what you did. What's a great reply?",
+      "choices": [
+        "Absolutely. What would you like me to change?",
+        "I think mine was fine.",
+        "Why?"
+      ],
+      "answer": 0,
+      "lineId": "l9",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Repeat the note back",
+      "body": "\"So it's quieter, more about disappointment than anger\" shows you understood the direction. It works for any feedback: at work, in class or on stage.",
+      "lineId": "l11"
+    },
+    {
+      "title": "Pauses carry meaning",
+      "body": "In the second reading, the same words sound completely different with pauses. Try it: emotion in English is often in rhythm and silence, not just volume.",
+      "lineId": "l13"
+    }
+  ],
+  "postListening": [
+    "Say the line from l7 two ways: angry, then heartbroken.",
+    "Practice taking a note: \"So it's more about… than…\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your audition.",
+    "keyPoints": [
+      "first time on stage since college",
+      "a cold reading for Margaret",
+      "the director asked for heartbroken, not angry",
+      "the cast list comes out Friday"
+    ]
+  },
+  "investigation": [
+    "Find a community theater or speaking club near you.",
+    "Read a short scene from a play aloud and record it twice with different emotions."
+  ],
+  "related": [
+    "presentation-qa",
+    "concert-ticket-problem"
+  ],
+  "durationMs": 128038
+}

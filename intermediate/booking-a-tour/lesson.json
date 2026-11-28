@@ -1,0 +1,1094 @@
+{
+  "id": "booking-a-tour",
+  "title": "Booking a Tour",
+  "level": "intermediate",
+  "topicId": "travel",
+  "summary": "Comparing tour options, prices and what's included.",
+  "sceneKey": "ticket_booth",
+  "scene": {
+    "description": "A tour booth near a busy harbor."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "tourist",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Tourist"
+    },
+    {
+      "id": "agent",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Tour Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Hi! Are you interested in a tour today?",
+      "startMs": 50,
+      "endMs": 3225,
+      "words": [
+        {
+          "text": "Hi!",
+          "startMs": 50,
+          "endMs": 613
+        },
+        {
+          "text": "Are",
+          "startMs": 1475,
+          "endMs": 1625
+        },
+        {
+          "text": "you",
+          "startMs": 1638,
+          "endMs": 1750
+        },
+        {
+          "text": "interested",
+          "startMs": 1763,
+          "endMs": 2313
+        },
+        {
+          "text": "in",
+          "startMs": 2325,
+          "endMs": 2413
+        },
+        {
+          "text": "a",
+          "startMs": 2425,
+          "endMs": 2488
+        },
+        {
+          "text": "tour",
+          "startMs": 2500,
+          "endMs": 2775
+        },
+        {
+          "text": "today?",
+          "startMs": 2788,
+          "endMs": 3225
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "tourist",
+      "text": "Yes. I've only got one day in the city. What would you recommend?",
+      "key": true,
+      "startMs": 4738,
+      "endMs": 9875,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 4738,
+          "endMs": 5300
+        },
+        {
+          "text": "I've",
+          "startMs": 6150,
+          "endMs": 6375
+        },
+        {
+          "text": "only",
+          "startMs": 6388,
+          "endMs": 6600
+        },
+        {
+          "text": "got",
+          "startMs": 6613,
+          "endMs": 6813
+        },
+        {
+          "text": "one",
+          "startMs": 6825,
+          "endMs": 7050
+        },
+        {
+          "text": "day",
+          "startMs": 7063,
+          "endMs": 7238
+        },
+        {
+          "text": "in",
+          "startMs": 7250,
+          "endMs": 7325
+        },
+        {
+          "text": "the",
+          "startMs": 7338,
+          "endMs": 7425
+        },
+        {
+          "text": "city.",
+          "startMs": 7438,
+          "endMs": 7838
+        },
+        {
+          "text": "What",
+          "startMs": 8700,
+          "endMs": 8900
+        },
+        {
+          "text": "would",
+          "startMs": 8913,
+          "endMs": 9063
+        },
+        {
+          "text": "you",
+          "startMs": 9075,
+          "endMs": 9200
+        },
+        {
+          "text": "recommend?",
+          "startMs": 9213,
+          "endMs": 9875
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Our two most popular are the bike tour and the boat tour around the harbor.",
+      "startMs": 11388,
+      "endMs": 15263,
+      "words": [
+        {
+          "text": "Our",
+          "startMs": 11388,
+          "endMs": 11600
+        },
+        {
+          "text": "two",
+          "startMs": 11613,
+          "endMs": 11813
+        },
+        {
+          "text": "most",
+          "startMs": 11825,
+          "endMs": 12113
+        },
+        {
+          "text": "popular",
+          "startMs": 12125,
+          "endMs": 12688
+        },
+        {
+          "text": "are",
+          "startMs": 12700,
+          "endMs": 12813
+        },
+        {
+          "text": "the",
+          "startMs": 12825,
+          "endMs": 12938
+        },
+        {
+          "text": "bike",
+          "startMs": 12950,
+          "endMs": 13238
+        },
+        {
+          "text": "tour",
+          "startMs": 13250,
+          "endMs": 13625
+        },
+        {
+          "text": "and",
+          "startMs": 13638,
+          "endMs": 13725
+        },
+        {
+          "text": "the",
+          "startMs": 13738,
+          "endMs": 13838
+        },
+        {
+          "text": "boat",
+          "startMs": 13850,
+          "endMs": 14100
+        },
+        {
+          "text": "tour",
+          "startMs": 14113,
+          "endMs": 14363
+        },
+        {
+          "text": "around",
+          "startMs": 14375,
+          "endMs": 14688
+        },
+        {
+          "text": "the",
+          "startMs": 14700,
+          "endMs": 14750
+        },
+        {
+          "text": "harbor.",
+          "startMs": 14763,
+          "endMs": 15263
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "tourist",
+      "text": "What's the difference?",
+      "key": true,
+      "startMs": 16775,
+      "endMs": 17775,
+      "words": [
+        {
+          "text": "What's",
+          "startMs": 16775,
+          "endMs": 17050
+        },
+        {
+          "text": "the",
+          "startMs": 17063,
+          "endMs": 17175
+        },
+        {
+          "text": "difference?",
+          "startMs": 17188,
+          "endMs": 17775
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "The bike tour is three hours and covers the old town and the market. It's forty-five dollars, and it includes the bike and a helmet.",
+      "startMs": 19300,
+      "endMs": 27425,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 19300,
+          "endMs": 19475
+        },
+        {
+          "text": "bike",
+          "startMs": 19488,
+          "endMs": 19750
+        },
+        {
+          "text": "tour",
+          "startMs": 19763,
+          "endMs": 20038
+        },
+        {
+          "text": "is",
+          "startMs": 20050,
+          "endMs": 20188
+        },
+        {
+          "text": "three",
+          "startMs": 20200,
+          "endMs": 20463
+        },
+        {
+          "text": "hours",
+          "startMs": 20475,
+          "endMs": 20900
+        },
+        {
+          "text": "and",
+          "startMs": 20913,
+          "endMs": 21163
+        },
+        {
+          "text": "covers",
+          "startMs": 21175,
+          "endMs": 21575
+        },
+        {
+          "text": "the",
+          "startMs": 21588,
+          "endMs": 21700
+        },
+        {
+          "text": "old",
+          "startMs": 21713,
+          "endMs": 21963
+        },
+        {
+          "text": "town",
+          "startMs": 21975,
+          "endMs": 22338
+        },
+        {
+          "text": "and",
+          "startMs": 22350,
+          "endMs": 22438
+        },
+        {
+          "text": "the",
+          "startMs": 22450,
+          "endMs": 22513
+        },
+        {
+          "text": "market.",
+          "startMs": 22525,
+          "endMs": 23088
+        },
+        {
+          "text": "It's",
+          "startMs": 23963,
+          "endMs": 24200
+        },
+        {
+          "text": "forty-five",
+          "startMs": 24213,
+          "endMs": 24813
+        },
+        {
+          "text": "dollars,",
+          "startMs": 24825,
+          "endMs": 25325
+        },
+        {
+          "text": "and",
+          "startMs": 25500,
+          "endMs": 25638
+        },
+        {
+          "text": "it",
+          "startMs": 25650,
+          "endMs": 25750
+        },
+        {
+          "text": "includes",
+          "startMs": 25763,
+          "endMs": 26263
+        },
+        {
+          "text": "the",
+          "startMs": 26275,
+          "endMs": 26375
+        },
+        {
+          "text": "bike",
+          "startMs": 26388,
+          "endMs": 26700
+        },
+        {
+          "text": "and",
+          "startMs": 26713,
+          "endMs": 26813
+        },
+        {
+          "text": "a",
+          "startMs": 26825,
+          "endMs": 26850
+        },
+        {
+          "text": "helmet.",
+          "startMs": 26863,
+          "endMs": 27425
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "agent",
+      "text": "The boat tour is ninety minutes, sixty dollars, and you'll see the lighthouse and the islands.",
+      "startMs": 28950,
+      "endMs": 34038,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 28950,
+          "endMs": 29125
+        },
+        {
+          "text": "boat",
+          "startMs": 29138,
+          "endMs": 29375
+        },
+        {
+          "text": "tour",
+          "startMs": 29388,
+          "endMs": 29663
+        },
+        {
+          "text": "is",
+          "startMs": 29675,
+          "endMs": 29800
+        },
+        {
+          "text": "ninety",
+          "startMs": 29813,
+          "endMs": 30150
+        },
+        {
+          "text": "minutes,",
+          "startMs": 30163,
+          "endMs": 30625
+        },
+        {
+          "text": "sixty",
+          "startMs": 30825,
+          "endMs": 31200
+        },
+        {
+          "text": "dollars,",
+          "startMs": 31213,
+          "endMs": 31700
+        },
+        {
+          "text": "and",
+          "startMs": 31900,
+          "endMs": 32050
+        },
+        {
+          "text": "you'll",
+          "startMs": 32063,
+          "endMs": 32213
+        },
+        {
+          "text": "see",
+          "startMs": 32225,
+          "endMs": 32400
+        },
+        {
+          "text": "the",
+          "startMs": 32413,
+          "endMs": 32525
+        },
+        {
+          "text": "lighthouse",
+          "startMs": 32538,
+          "endMs": 33038
+        },
+        {
+          "text": "and",
+          "startMs": 33050,
+          "endMs": 33250
+        },
+        {
+          "text": "the",
+          "startMs": 33263,
+          "endMs": 33375
+        },
+        {
+          "text": "islands.",
+          "startMs": 33388,
+          "endMs": 34038
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "tourist",
+      "text": "Hmm. Is the bike tour hard? I'm not in great shape.",
+      "direction": "laughing",
+      "startMs": 35563,
+      "endMs": 40063,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 35563,
+          "endMs": 35888
+        },
+        {
+          "text": "Is",
+          "startMs": 36738,
+          "endMs": 36913
+        },
+        {
+          "text": "the",
+          "startMs": 36925,
+          "endMs": 37038
+        },
+        {
+          "text": "bike",
+          "startMs": 37050,
+          "endMs": 37325
+        },
+        {
+          "text": "tour",
+          "startMs": 37338,
+          "endMs": 37550
+        },
+        {
+          "text": "hard?",
+          "startMs": 37563,
+          "endMs": 38000
+        },
+        {
+          "text": "I'm",
+          "startMs": 38875,
+          "endMs": 39088
+        },
+        {
+          "text": "not",
+          "startMs": 39100,
+          "endMs": 39263
+        },
+        {
+          "text": "in",
+          "startMs": 39275,
+          "endMs": 39375
+        },
+        {
+          "text": "great",
+          "startMs": 39388,
+          "endMs": 39663
+        },
+        {
+          "text": "shape.",
+          "startMs": 39675,
+          "endMs": 40063
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "agent",
+      "text": "Not at all. It's mostly flat, and we stop every twenty minutes.",
+      "startMs": 41588,
+      "endMs": 46250,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 41588,
+          "endMs": 41913
+        },
+        {
+          "text": "at",
+          "startMs": 41925,
+          "endMs": 42013
+        },
+        {
+          "text": "all.",
+          "startMs": 42025,
+          "endMs": 42400
+        },
+        {
+          "text": "It's",
+          "startMs": 43263,
+          "endMs": 43488
+        },
+        {
+          "text": "mostly",
+          "startMs": 43500,
+          "endMs": 43913
+        },
+        {
+          "text": "flat,",
+          "startMs": 43925,
+          "endMs": 44350
+        },
+        {
+          "text": "and",
+          "startMs": 44538,
+          "endMs": 44625
+        },
+        {
+          "text": "we",
+          "startMs": 44638,
+          "endMs": 44738
+        },
+        {
+          "text": "stop",
+          "startMs": 44750,
+          "endMs": 45088
+        },
+        {
+          "text": "every",
+          "startMs": 45100,
+          "endMs": 45325
+        },
+        {
+          "text": "twenty",
+          "startMs": 45338,
+          "endMs": 45688
+        },
+        {
+          "text": "minutes.",
+          "startMs": 45700,
+          "endMs": 46250
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "tourist",
+      "text": "And is food included in either one?",
+      "key": true,
+      "startMs": 47775,
+      "endMs": 49488,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 47775,
+          "endMs": 47938
+        },
+        {
+          "text": "is",
+          "startMs": 47950,
+          "endMs": 48088
+        },
+        {
+          "text": "food",
+          "startMs": 48100,
+          "endMs": 48363
+        },
+        {
+          "text": "included",
+          "startMs": 48375,
+          "endMs": 48788
+        },
+        {
+          "text": "in",
+          "startMs": 48800,
+          "endMs": 48913
+        },
+        {
+          "text": "either",
+          "startMs": 48925,
+          "endMs": 49138
+        },
+        {
+          "text": "one?",
+          "startMs": 49150,
+          "endMs": 49488
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "agent",
+      "text": "The bike tour stops at the market for a free tasting. The boat has drinks for sale.",
+      "startMs": 51013,
+      "endMs": 56313,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 51013,
+          "endMs": 51188
+        },
+        {
+          "text": "bike",
+          "startMs": 51200,
+          "endMs": 51475
+        },
+        {
+          "text": "tour",
+          "startMs": 51488,
+          "endMs": 51788
+        },
+        {
+          "text": "stops",
+          "startMs": 51800,
+          "endMs": 52213
+        },
+        {
+          "text": "at",
+          "startMs": 52225,
+          "endMs": 52300
+        },
+        {
+          "text": "the",
+          "startMs": 52313,
+          "endMs": 52388
+        },
+        {
+          "text": "market",
+          "startMs": 52400,
+          "endMs": 52813
+        },
+        {
+          "text": "for",
+          "startMs": 52825,
+          "endMs": 52988
+        },
+        {
+          "text": "a",
+          "startMs": 53000,
+          "endMs": 53050
+        },
+        {
+          "text": "free",
+          "startMs": 53063,
+          "endMs": 53288
+        },
+        {
+          "text": "tasting.",
+          "startMs": 53300,
+          "endMs": 53875
+        },
+        {
+          "text": "The",
+          "startMs": 54750,
+          "endMs": 54913
+        },
+        {
+          "text": "boat",
+          "startMs": 54925,
+          "endMs": 55163
+        },
+        {
+          "text": "has",
+          "startMs": 55175,
+          "endMs": 55363
+        },
+        {
+          "text": "drinks",
+          "startMs": 55375,
+          "endMs": 55700
+        },
+        {
+          "text": "for",
+          "startMs": 55713,
+          "endMs": 55850
+        },
+        {
+          "text": "sale.",
+          "startMs": 55863,
+          "endMs": 56313
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "tourist",
+      "text": "Then the bike tour sounds like a better deal. When's the next one?",
+      "key": true,
+      "startMs": 57838,
+      "endMs": 62063,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 57838,
+          "endMs": 58075
+        },
+        {
+          "text": "the",
+          "startMs": 58088,
+          "endMs": 58175
+        },
+        {
+          "text": "bike",
+          "startMs": 58188,
+          "endMs": 58463
+        },
+        {
+          "text": "tour",
+          "startMs": 58475,
+          "endMs": 58763
+        },
+        {
+          "text": "sounds",
+          "startMs": 58775,
+          "endMs": 59138
+        },
+        {
+          "text": "like",
+          "startMs": 59150,
+          "endMs": 59288
+        },
+        {
+          "text": "a",
+          "startMs": 59300,
+          "endMs": 59375
+        },
+        {
+          "text": "better",
+          "startMs": 59388,
+          "endMs": 59638
+        },
+        {
+          "text": "deal.",
+          "startMs": 59650,
+          "endMs": 60100
+        },
+        {
+          "text": "When's",
+          "startMs": 60963,
+          "endMs": 61288
+        },
+        {
+          "text": "the",
+          "startMs": 61300,
+          "endMs": 61388
+        },
+        {
+          "text": "next",
+          "startMs": 61400,
+          "endMs": 61700
+        },
+        {
+          "text": "one?",
+          "startMs": 61713,
+          "endMs": 62063
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "agent",
+      "text": "There's one at one o'clock. It meets right here. Wear comfortable shoes.",
+      "startMs": 63588,
+      "endMs": 69263,
+      "words": [
+        {
+          "text": "There's",
+          "startMs": 63588,
+          "endMs": 63875
+        },
+        {
+          "text": "one",
+          "startMs": 63888,
+          "endMs": 64113
+        },
+        {
+          "text": "at",
+          "startMs": 64125,
+          "endMs": 64225
+        },
+        {
+          "text": "one",
+          "startMs": 64238,
+          "endMs": 64425
+        },
+        {
+          "text": "o'clock.",
+          "startMs": 64438,
+          "endMs": 64988
+        },
+        {
+          "text": "It",
+          "startMs": 65850,
+          "endMs": 66038
+        },
+        {
+          "text": "meets",
+          "startMs": 66050,
+          "endMs": 66350
+        },
+        {
+          "text": "right",
+          "startMs": 66363,
+          "endMs": 66575
+        },
+        {
+          "text": "here.",
+          "startMs": 66588,
+          "endMs": 67013
+        },
+        {
+          "text": "Wear",
+          "startMs": 67875,
+          "endMs": 68125
+        },
+        {
+          "text": "comfortable",
+          "startMs": 68138,
+          "endMs": 68675
+        },
+        {
+          "text": "shoes.",
+          "startMs": 68688,
+          "endMs": 69263
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "tourist",
+      "text": "Perfect. One ticket for the one o'clock, please.",
+      "key": true,
+      "startMs": 70775,
+      "endMs": 74450,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 70775,
+          "endMs": 71425
+        },
+        {
+          "text": "One",
+          "startMs": 72275,
+          "endMs": 72575
+        },
+        {
+          "text": "ticket",
+          "startMs": 72588,
+          "endMs": 72900
+        },
+        {
+          "text": "for",
+          "startMs": 72913,
+          "endMs": 73013
+        },
+        {
+          "text": "the",
+          "startMs": 73025,
+          "endMs": 73100
+        },
+        {
+          "text": "one",
+          "startMs": 73113,
+          "endMs": 73288
+        },
+        {
+          "text": "o'clock,",
+          "startMs": 73300,
+          "endMs": 73738
+        },
+        {
+          "text": "please.",
+          "startMs": 73925,
+          "endMs": 74450
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for a recommendation",
+    "Compare two options",
+    "Ask what's included"
+  ],
+  "preListening": [
+    "What kind of tours do you like when you travel?",
+    "What do you want to know before booking a tour?"
+  ],
+  "opinions": [
+    "A bike tour is the best way to see a city.",
+    "Free food makes a tour a better deal.",
+    "It's better to explore a city on your own than with a tour."
+  ],
+  "vocabulary": [
+    {
+      "term": "recommend",
+      "meaning": "Suggest as a good choice.",
+      "example": "What would you recommend?"
+    },
+    {
+      "term": "cover",
+      "meaning": "Include or go through.",
+      "example": "covers the old town and the market"
+    },
+    {
+      "term": "helmet",
+      "meaning": "A hard hat for safety.",
+      "example": "a bike and a helmet"
+    },
+    {
+      "term": "harbor",
+      "meaning": "A place where boats stay near land.",
+      "example": "around the harbor"
+    },
+    {
+      "term": "flat",
+      "meaning": "Without hills.",
+      "example": "It's mostly flat."
+    },
+    {
+      "term": "tasting",
+      "meaning": "Trying small amounts of food.",
+      "example": "a free tasting"
+    },
+    {
+      "term": "a better deal",
+      "meaning": "Better value for the money.",
+      "example": "That sounds like a better deal."
+    },
+    {
+      "term": "in great shape",
+      "meaning": "Physically fit.",
+      "example": "I'm not in great shape.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Not at all",
+      "meaning": "Not even a little.",
+      "example": "Not at all. It's mostly flat.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How long is the bike tour?",
+      "choices": [
+        "Ninety minutes",
+        "Two hours",
+        "Three hours",
+        "All day"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "What will you see on the boat tour?",
+      "choices": [
+        "The old town",
+        "The lighthouse and the islands",
+        "The market",
+        "A museum"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "Why does Davis choose the bike tour?",
+      "choices": [
+        "It's shorter",
+        "It's a better deal with a free tasting",
+        "He loves boats",
+        "It's the only one left"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "You have little time in a new place. What's a good question for a local?",
+      "choices": [
+        "What would you recommend?",
+        "Not at all.",
+        "Wear comfortable shoes."
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Comparing options",
+      "body": "Asking \"What's the difference?\" and \"What's included?\" is the quickest way to compare tours, plans or products in English.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Compare two options for something you'll buy this month: price, time and what's included.",
+    "Ask someone \"What would you recommend?\" this week."
+  ],
+  "retell": {
+    "prompt": "Tell a friend which tour you booked and why.",
+    "keyPoints": [
+      "only one day in the city",
+      "bike tour or boat tour",
+      "the bike tour includes a free tasting",
+      "one o'clock today"
+    ]
+  },
+  "investigation": [
+    "Look up tours in a city you'd like to visit. Compare two of them.",
+    "Learn five words for places in a city: harbor, market, old town, lighthouse, square."
+  ],
+  "related": [
+    "lost-luggage",
+    "car-rental"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 75275
+}

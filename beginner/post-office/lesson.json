@@ -1,0 +1,798 @@
+{
+  "id": "post-office",
+  "title": "At the Post Office",
+  "level": "beginner",
+  "topicId": "daily-life",
+  "summary": "Mailing a package, choosing a speed and buying stamps.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A small neighborhood post office."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Postal Clerk"
+    },
+    {
+      "id": "customer",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "clerk",
+      "text": "Next, please. What can I do for you?",
+      "startMs": 50,
+      "endMs": 3238,
+      "words": [
+        {
+          "text": "Next,",
+          "startMs": 50,
+          "endMs": 525
+        },
+        {
+          "text": "please.",
+          "startMs": 725,
+          "endMs": 1300
+        },
+        {
+          "text": "What",
+          "startMs": 2150,
+          "endMs": 2338
+        },
+        {
+          "text": "can",
+          "startMs": 2350,
+          "endMs": 2463
+        },
+        {
+          "text": "I",
+          "startMs": 2475,
+          "endMs": 2550
+        },
+        {
+          "text": "do",
+          "startMs": 2563,
+          "endMs": 2763
+        },
+        {
+          "text": "for",
+          "startMs": 2775,
+          "endMs": 2938
+        },
+        {
+          "text": "you?",
+          "startMs": 2950,
+          "endMs": 3238
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Hi. I'd like to mail this package to Texas.",
+      "key": true,
+      "startMs": 4763,
+      "endMs": 8463,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 4763,
+          "endMs": 5338
+        },
+        {
+          "text": "I'd",
+          "startMs": 6200,
+          "endMs": 6400
+        },
+        {
+          "text": "like",
+          "startMs": 6413,
+          "endMs": 6613
+        },
+        {
+          "text": "to",
+          "startMs": 6625,
+          "endMs": 6725
+        },
+        {
+          "text": "mail",
+          "startMs": 6738,
+          "endMs": 7025
+        },
+        {
+          "text": "this",
+          "startMs": 7038,
+          "endMs": 7225
+        },
+        {
+          "text": "package",
+          "startMs": 7238,
+          "endMs": 7700
+        },
+        {
+          "text": "to",
+          "startMs": 7713,
+          "endMs": 7788
+        },
+        {
+          "text": "Texas.",
+          "startMs": 7800,
+          "endMs": 8463
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "clerk",
+      "text": "Sure. Let me weigh it. It's two pounds. Is there anything fragile inside?",
+      "startMs": 9975,
+      "endMs": 16688,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 9975,
+          "endMs": 10450
+        },
+        {
+          "text": "Let",
+          "startMs": 11300,
+          "endMs": 11500
+        },
+        {
+          "text": "me",
+          "startMs": 11513,
+          "endMs": 11638
+        },
+        {
+          "text": "weigh",
+          "startMs": 11650,
+          "endMs": 11888
+        },
+        {
+          "text": "it.",
+          "startMs": 11900,
+          "endMs": 12088
+        },
+        {
+          "text": "It's",
+          "startMs": 12950,
+          "endMs": 13213
+        },
+        {
+          "text": "two",
+          "startMs": 13225,
+          "endMs": 13375
+        },
+        {
+          "text": "pounds.",
+          "startMs": 13388,
+          "endMs": 14050
+        },
+        {
+          "text": "Is",
+          "startMs": 14913,
+          "endMs": 15100
+        },
+        {
+          "text": "there",
+          "startMs": 15113,
+          "endMs": 15325
+        },
+        {
+          "text": "anything",
+          "startMs": 15338,
+          "endMs": 15713
+        },
+        {
+          "text": "fragile",
+          "startMs": 15725,
+          "endMs": 16138
+        },
+        {
+          "text": "inside?",
+          "startMs": 16150,
+          "endMs": 16688
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "No, it's just books.",
+      "startMs": 18213,
+      "endMs": 19725,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 18213,
+          "endMs": 18613
+        },
+        {
+          "text": "it's",
+          "startMs": 18725,
+          "endMs": 18925
+        },
+        {
+          "text": "just",
+          "startMs": 18938,
+          "endMs": 19188
+        },
+        {
+          "text": "books.",
+          "startMs": 19200,
+          "endMs": 19725
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "clerk",
+      "text": "How fast do you need it to get there?",
+      "startMs": 21238,
+      "endMs": 23038,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 21238,
+          "endMs": 21475
+        },
+        {
+          "text": "fast",
+          "startMs": 21488,
+          "endMs": 21838
+        },
+        {
+          "text": "do",
+          "startMs": 21850,
+          "endMs": 21925
+        },
+        {
+          "text": "you",
+          "startMs": 21938,
+          "endMs": 22063
+        },
+        {
+          "text": "need",
+          "startMs": 22075,
+          "endMs": 22263
+        },
+        {
+          "text": "it",
+          "startMs": 22275,
+          "endMs": 22338
+        },
+        {
+          "text": "to",
+          "startMs": 22350,
+          "endMs": 22450
+        },
+        {
+          "text": "get",
+          "startMs": 22463,
+          "endMs": 22663
+        },
+        {
+          "text": "there?",
+          "startMs": 22675,
+          "endMs": 23038
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "What are my options?",
+      "key": true,
+      "startMs": 24563,
+      "endMs": 25775,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 24563,
+          "endMs": 24813
+        },
+        {
+          "text": "are",
+          "startMs": 24825,
+          "endMs": 24900
+        },
+        {
+          "text": "my",
+          "startMs": 24913,
+          "endMs": 25100
+        },
+        {
+          "text": "options?",
+          "startMs": 25113,
+          "endMs": 25775
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "clerk",
+      "text": "Priority Mail takes two to three days and costs twelve dollars. Ground takes about five days for eight dollars.",
+      "startMs": 27288,
+      "endMs": 34063,
+      "words": [
+        {
+          "text": "Priority",
+          "startMs": 27288,
+          "endMs": 27788
+        },
+        {
+          "text": "Mail",
+          "startMs": 27800,
+          "endMs": 28100
+        },
+        {
+          "text": "takes",
+          "startMs": 28113,
+          "endMs": 28350
+        },
+        {
+          "text": "two",
+          "startMs": 28363,
+          "endMs": 28513
+        },
+        {
+          "text": "to",
+          "startMs": 28525,
+          "endMs": 28588
+        },
+        {
+          "text": "three",
+          "startMs": 28600,
+          "endMs": 28888
+        },
+        {
+          "text": "days",
+          "startMs": 28900,
+          "endMs": 29300
+        },
+        {
+          "text": "and",
+          "startMs": 29313,
+          "endMs": 29425
+        },
+        {
+          "text": "costs",
+          "startMs": 29438,
+          "endMs": 29838
+        },
+        {
+          "text": "twelve",
+          "startMs": 29850,
+          "endMs": 30150
+        },
+        {
+          "text": "dollars.",
+          "startMs": 30163,
+          "endMs": 30763
+        },
+        {
+          "text": "Ground",
+          "startMs": 31638,
+          "endMs": 31988
+        },
+        {
+          "text": "takes",
+          "startMs": 32000,
+          "endMs": 32225
+        },
+        {
+          "text": "about",
+          "startMs": 32238,
+          "endMs": 32513
+        },
+        {
+          "text": "five",
+          "startMs": 32525,
+          "endMs": 32838
+        },
+        {
+          "text": "days",
+          "startMs": 32850,
+          "endMs": 33150
+        },
+        {
+          "text": "for",
+          "startMs": 33163,
+          "endMs": 33313
+        },
+        {
+          "text": "eight",
+          "startMs": 33325,
+          "endMs": 33463
+        },
+        {
+          "text": "dollars.",
+          "startMs": 33475,
+          "endMs": 34063
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Ground is fine. There's no rush.",
+      "key": true,
+      "startMs": 35588,
+      "endMs": 38513,
+      "words": [
+        {
+          "text": "Ground",
+          "startMs": 35588,
+          "endMs": 35975
+        },
+        {
+          "text": "is",
+          "startMs": 35988,
+          "endMs": 36113
+        },
+        {
+          "text": "fine.",
+          "startMs": 36125,
+          "endMs": 36600
+        },
+        {
+          "text": "There's",
+          "startMs": 37463,
+          "endMs": 37738
+        },
+        {
+          "text": "no",
+          "startMs": 37750,
+          "endMs": 38000
+        },
+        {
+          "text": "rush.",
+          "startMs": 38013,
+          "endMs": 38513
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "clerk",
+      "text": "Okay. Anything else today?",
+      "startMs": 40025,
+      "endMs": 42550,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 40025,
+          "endMs": 40563
+        },
+        {
+          "text": "Anything",
+          "startMs": 41413,
+          "endMs": 41850
+        },
+        {
+          "text": "else",
+          "startMs": 41863,
+          "endMs": 42075
+        },
+        {
+          "text": "today?",
+          "startMs": 42088,
+          "endMs": 42550
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Yes, can I also get a book of stamps?",
+      "key": true,
+      "startMs": 44075,
+      "endMs": 46425,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 44075,
+          "endMs": 44563
+        },
+        {
+          "text": "can",
+          "startMs": 44688,
+          "endMs": 44838
+        },
+        {
+          "text": "I",
+          "startMs": 44850,
+          "endMs": 44963
+        },
+        {
+          "text": "also",
+          "startMs": 44975,
+          "endMs": 45300
+        },
+        {
+          "text": "get",
+          "startMs": 45313,
+          "endMs": 45463
+        },
+        {
+          "text": "a",
+          "startMs": 45475,
+          "endMs": 45525
+        },
+        {
+          "text": "book",
+          "startMs": 45538,
+          "endMs": 45725
+        },
+        {
+          "text": "of",
+          "startMs": 45738,
+          "endMs": 45825
+        },
+        {
+          "text": "stamps?",
+          "startMs": 45838,
+          "endMs": 46425
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "clerk",
+      "text": "Sure. Your total is seventeen dollars. Here's your receipt with the tracking number.",
+      "startMs": 47950,
+      "endMs": 53950,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 47950,
+          "endMs": 48425
+        },
+        {
+          "text": "Your",
+          "startMs": 49275,
+          "endMs": 49513
+        },
+        {
+          "text": "total",
+          "startMs": 49525,
+          "endMs": 49900
+        },
+        {
+          "text": "is",
+          "startMs": 49913,
+          "endMs": 50025
+        },
+        {
+          "text": "seventeen",
+          "startMs": 50038,
+          "endMs": 50588
+        },
+        {
+          "text": "dollars.",
+          "startMs": 50600,
+          "endMs": 51200
+        },
+        {
+          "text": "Here's",
+          "startMs": 52075,
+          "endMs": 52413
+        },
+        {
+          "text": "your",
+          "startMs": 52425,
+          "endMs": 52550
+        },
+        {
+          "text": "receipt",
+          "startMs": 52563,
+          "endMs": 52900
+        },
+        {
+          "text": "with",
+          "startMs": 52913,
+          "endMs": 53038
+        },
+        {
+          "text": "the",
+          "startMs": 53050,
+          "endMs": 53125
+        },
+        {
+          "text": "tracking",
+          "startMs": 53138,
+          "endMs": 53550
+        },
+        {
+          "text": "number.",
+          "startMs": 53563,
+          "endMs": 53950
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Thanks so much. Have a nice day.",
+      "startMs": 55463,
+      "endMs": 58363,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 55463,
+          "endMs": 55800
+        },
+        {
+          "text": "so",
+          "startMs": 55813,
+          "endMs": 55988
+        },
+        {
+          "text": "much.",
+          "startMs": 56000,
+          "endMs": 56475
+        },
+        {
+          "text": "Have",
+          "startMs": 57338,
+          "endMs": 57563
+        },
+        {
+          "text": "a",
+          "startMs": 57575,
+          "endMs": 57625
+        },
+        {
+          "text": "nice",
+          "startMs": 57638,
+          "endMs": 57938
+        },
+        {
+          "text": "day.",
+          "startMs": 57950,
+          "endMs": 58363
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Mail a package",
+    "Ask about options",
+    "Buy stamps"
+  ],
+  "preListening": [
+    "When was the last time you mailed something?",
+    "What do you need to know before you mail a package?"
+  ],
+  "opinions": [
+    "Mailing letters is still important today.",
+    "Slower shipping is fine if it's cheaper.",
+    "Post offices are easier than shipping stores."
+  ],
+  "vocabulary": [
+    {
+      "term": "mail",
+      "meaning": "Send by post.",
+      "example": "I'd like to mail this package."
+    },
+    {
+      "term": "weigh",
+      "meaning": "Measure how heavy something is.",
+      "example": "Let me weigh it."
+    },
+    {
+      "term": "fragile",
+      "meaning": "Easy to break.",
+      "example": "anything fragile inside?"
+    },
+    {
+      "term": "options",
+      "meaning": "Choices.",
+      "example": "What are my options?"
+    },
+    {
+      "term": "stamps",
+      "meaning": "Small stickers you put on letters to pay for mail.",
+      "example": "a book of stamps"
+    },
+    {
+      "term": "no rush",
+      "meaning": "No need to hurry.",
+      "example": "There's no rush.",
+      "kind": "idiom"
+    },
+    {
+      "term": "What can I do for you?",
+      "meaning": "How can I help you?",
+      "example": "Next, please. What can I do for you?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where is the package going?",
+      "choices": [
+        "Florida",
+        "Texas",
+        "New York",
+        "Mexico"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What's inside?",
+      "choices": [
+        "Clothes",
+        "Books",
+        "Food",
+        "Glass"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "Which option does Aria choose?",
+      "choices": [
+        "Priority Mail",
+        "Ground",
+        "Express",
+        "Overnight"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "The clerk asks how fast you need it, and you're not sure. What do you say?",
+      "choices": [
+        "What are my options?",
+        "No, thanks.",
+        "It's two pounds."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Pounds",
+      "body": "The US uses pounds for weight. One pound is about 450 grams, so two pounds is almost one kilogram.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Ask \"What are my options?\" about anything you buy this week.",
+    "Practice saying a price and a time: \"two to three days for twelve dollars.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you mailed your package.",
+    "keyPoints": [
+      "books to Texas",
+      "two pounds",
+      "Ground for eight dollars",
+      "a book of stamps"
+    ]
+  },
+  "investigation": [
+    "Find out how much a stamp costs in the US.",
+    "Look up the shipping options at your local post office."
+  ],
+  "related": [
+    "laundromat",
+    "nice-to-meet-you"
+  ],
+  "nextChallenge": "shipping-a-package",
+  "durationMs": 59188
+}

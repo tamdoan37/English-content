@@ -1,0 +1,817 @@
+{
+  "id": "grocery-checkout",
+  "title": "At the Checkout",
+  "level": "beginner",
+  "topicId": "grocery-retail",
+  "summary": "Paying for groceries and answering the cashier's usual questions.",
+  "sceneKey": "grocery_aisle",
+  "scene": {
+    "description": "A busy grocery store checkout lane on a Saturday morning."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "cashier",
+      "name": "Maria",
+      "voice": "en-US-JennyNeural",
+      "role": "Cashier"
+    },
+    {
+      "id": "customer",
+      "name": "Sam",
+      "voice": "en-US-GuyNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "cashier",
+      "text": "Hi there! Did you find everything okay today?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 3213,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 50,
+          "endMs": 288
+        },
+        {
+          "text": "there!",
+          "startMs": 300,
+          "endMs": 650
+        },
+        {
+          "text": "Did",
+          "startMs": 1513,
+          "endMs": 1675
+        },
+        {
+          "text": "you",
+          "startMs": 1688,
+          "endMs": 1788
+        },
+        {
+          "text": "find",
+          "startMs": 1800,
+          "endMs": 2063
+        },
+        {
+          "text": "everything",
+          "startMs": 2075,
+          "endMs": 2500
+        },
+        {
+          "text": "okay",
+          "startMs": 2513,
+          "endMs": 2775
+        },
+        {
+          "text": "today?",
+          "startMs": 2788,
+          "endMs": 3213
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Yes, thanks. I couldn't find the oat milk, though.",
+      "key": true,
+      "startMs": 4725,
+      "endMs": 8613,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 4725,
+          "endMs": 5150
+        },
+        {
+          "text": "thanks.",
+          "startMs": 5300,
+          "endMs": 5813
+        },
+        {
+          "text": "I",
+          "startMs": 6688,
+          "endMs": 6863
+        },
+        {
+          "text": "couldn't",
+          "startMs": 6888,
+          "endMs": 7213
+        },
+        {
+          "text": "find",
+          "startMs": 7238,
+          "endMs": 7525
+        },
+        {
+          "text": "the",
+          "startMs": 7538,
+          "endMs": 7638
+        },
+        {
+          "text": "oat",
+          "startMs": 7650,
+          "endMs": 7838
+        },
+        {
+          "text": "milk,",
+          "startMs": 7850,
+          "endMs": 8150
+        },
+        {
+          "text": "though.",
+          "startMs": 8300,
+          "endMs": 8613
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "cashier",
+      "text": "Oh, it's in aisle seven, next to the yogurt. Want me to grab one for you?",
+      "startMs": 10150,
+      "endMs": 15125,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 10150,
+          "endMs": 10525
+        },
+        {
+          "text": "it's",
+          "startMs": 10625,
+          "endMs": 10788
+        },
+        {
+          "text": "in",
+          "startMs": 10800,
+          "endMs": 10925
+        },
+        {
+          "text": "aisle",
+          "startMs": 10938,
+          "endMs": 11188
+        },
+        {
+          "text": "seven,",
+          "startMs": 11200,
+          "endMs": 11638
+        },
+        {
+          "text": "next",
+          "startMs": 11800,
+          "endMs": 12088
+        },
+        {
+          "text": "to",
+          "startMs": 12100,
+          "endMs": 12163
+        },
+        {
+          "text": "the",
+          "startMs": 12175,
+          "endMs": 12250
+        },
+        {
+          "text": "yogurt.",
+          "startMs": 12263,
+          "endMs": 12838
+        },
+        {
+          "text": "Want",
+          "startMs": 13700,
+          "endMs": 13913
+        },
+        {
+          "text": "me",
+          "startMs": 13925,
+          "endMs": 14025
+        },
+        {
+          "text": "to",
+          "startMs": 14038,
+          "endMs": 14150
+        },
+        {
+          "text": "grab",
+          "startMs": 14163,
+          "endMs": 14463
+        },
+        {
+          "text": "one",
+          "startMs": 14475,
+          "endMs": 14638
+        },
+        {
+          "text": "for",
+          "startMs": 14650,
+          "endMs": 14825
+        },
+        {
+          "text": "you?",
+          "startMs": 14838,
+          "endMs": 15125
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "No worries, I'll get it next time.",
+      "key": true,
+      "startMs": 16638,
+      "endMs": 18575,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 16638,
+          "endMs": 16863
+        },
+        {
+          "text": "worries,",
+          "startMs": 16875,
+          "endMs": 17263
+        },
+        {
+          "text": "I'll",
+          "startMs": 17550,
+          "endMs": 17650
+        },
+        {
+          "text": "get",
+          "startMs": 17675,
+          "endMs": 17825
+        },
+        {
+          "text": "it",
+          "startMs": 17850,
+          "endMs": 17950
+        },
+        {
+          "text": "next",
+          "startMs": 17975,
+          "endMs": 18225
+        },
+        {
+          "text": "time.",
+          "startMs": 18250,
+          "endMs": 18575
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "cashier",
+      "text": "Do you have a rewards card with us?",
+      "startMs": 20113,
+      "endMs": 21813,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 20113,
+          "endMs": 20213
+        },
+        {
+          "text": "you",
+          "startMs": 20225,
+          "endMs": 20325
+        },
+        {
+          "text": "have",
+          "startMs": 20338,
+          "endMs": 20463
+        },
+        {
+          "text": "a",
+          "startMs": 20475,
+          "endMs": 20525
+        },
+        {
+          "text": "rewards",
+          "startMs": 20538,
+          "endMs": 20988
+        },
+        {
+          "text": "card",
+          "startMs": 21000,
+          "endMs": 21238
+        },
+        {
+          "text": "with",
+          "startMs": 21250,
+          "endMs": 21388
+        },
+        {
+          "text": "us?",
+          "startMs": 21400,
+          "endMs": 21813
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "I don't. Is it free to sign up?",
+      "key": true,
+      "startMs": 23325,
+      "endMs": 26213,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 23325,
+          "endMs": 23475
+        },
+        {
+          "text": "don't.",
+          "startMs": 23500,
+          "endMs": 24038
+        },
+        {
+          "text": "Is",
+          "startMs": 24913,
+          "endMs": 25100
+        },
+        {
+          "text": "it",
+          "startMs": 25125,
+          "endMs": 25238
+        },
+        {
+          "text": "free",
+          "startMs": 25263,
+          "endMs": 25513
+        },
+        {
+          "text": "to",
+          "startMs": 25538,
+          "endMs": 25625
+        },
+        {
+          "text": "sign",
+          "startMs": 25650,
+          "endMs": 25925
+        },
+        {
+          "text": "up?",
+          "startMs": 25950,
+          "endMs": 26213
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "cashier",
+      "text": "It is. I just need your phone number.",
+      "startMs": 27738,
+      "endMs": 30650,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 27738,
+          "endMs": 27900
+        },
+        {
+          "text": "is.",
+          "startMs": 27913,
+          "endMs": 28338
+        },
+        {
+          "text": "I",
+          "startMs": 29200,
+          "endMs": 29363
+        },
+        {
+          "text": "just",
+          "startMs": 29375,
+          "endMs": 29625
+        },
+        {
+          "text": "need",
+          "startMs": 29638,
+          "endMs": 29788
+        },
+        {
+          "text": "your",
+          "startMs": 29800,
+          "endMs": 29925
+        },
+        {
+          "text": "phone",
+          "startMs": 29938,
+          "endMs": 30175
+        },
+        {
+          "text": "number.",
+          "startMs": 30188,
+          "endMs": 30650
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Maybe next time. I'm in a bit of a hurry.",
+      "startMs": 32163,
+      "endMs": 35450,
+      "words": [
+        {
+          "text": "Maybe",
+          "startMs": 32163,
+          "endMs": 32500
+        },
+        {
+          "text": "next",
+          "startMs": 32525,
+          "endMs": 32813
+        },
+        {
+          "text": "time.",
+          "startMs": 32838,
+          "endMs": 33188
+        },
+        {
+          "text": "I'm",
+          "startMs": 34063,
+          "endMs": 34325
+        },
+        {
+          "text": "in",
+          "startMs": 34350,
+          "endMs": 34463
+        },
+        {
+          "text": "a",
+          "startMs": 34488,
+          "endMs": 34550
+        },
+        {
+          "text": "bit",
+          "startMs": 34575,
+          "endMs": 34763
+        },
+        {
+          "text": "of",
+          "startMs": 34788,
+          "endMs": 34863
+        },
+        {
+          "text": "a",
+          "startMs": 34875,
+          "endMs": 34938
+        },
+        {
+          "text": "hurry.",
+          "startMs": 34963,
+          "endMs": 35450
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "cashier",
+      "text": "Totally fine. Your total is thirty-two fifty. Paper or plastic?",
+      "startMs": 36988,
+      "endMs": 42613,
+      "words": [
+        {
+          "text": "Totally",
+          "startMs": 36988,
+          "endMs": 37413
+        },
+        {
+          "text": "fine.",
+          "startMs": 37425,
+          "endMs": 37963
+        },
+        {
+          "text": "Your",
+          "startMs": 38825,
+          "endMs": 39025
+        },
+        {
+          "text": "total",
+          "startMs": 39038,
+          "endMs": 39413
+        },
+        {
+          "text": "is",
+          "startMs": 39425,
+          "endMs": 39575
+        },
+        {
+          "text": "thirty-two",
+          "startMs": 39588,
+          "endMs": 40050
+        },
+        {
+          "text": "fifty.",
+          "startMs": 40063,
+          "endMs": 40613
+        },
+        {
+          "text": "Paper",
+          "startMs": 41475,
+          "endMs": 41825
+        },
+        {
+          "text": "or",
+          "startMs": 41838,
+          "endMs": 41925
+        },
+        {
+          "text": "plastic?",
+          "startMs": 41938,
+          "endMs": 42613
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "I brought my own bags. Can I pay with my phone?",
+      "key": true,
+      "startMs": 44125,
+      "endMs": 47700,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 44125,
+          "endMs": 44275
+        },
+        {
+          "text": "brought",
+          "startMs": 44288,
+          "endMs": 44563
+        },
+        {
+          "text": "my",
+          "startMs": 44588,
+          "endMs": 44775
+        },
+        {
+          "text": "own",
+          "startMs": 44800,
+          "endMs": 44963
+        },
+        {
+          "text": "bags.",
+          "startMs": 44988,
+          "endMs": 45488
+        },
+        {
+          "text": "Can",
+          "startMs": 46350,
+          "endMs": 46525
+        },
+        {
+          "text": "I",
+          "startMs": 46550,
+          "endMs": 46638
+        },
+        {
+          "text": "pay",
+          "startMs": 46650,
+          "endMs": 46875
+        },
+        {
+          "text": "with",
+          "startMs": 46900,
+          "endMs": 47075
+        },
+        {
+          "text": "my",
+          "startMs": 47088,
+          "endMs": 47213
+        },
+        {
+          "text": "phone?",
+          "startMs": 47238,
+          "endMs": 47700
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "cashier",
+      "text": "Sure, just tap it right here. Have a great weekend!",
+      "direction": "cheerfully",
+      "startMs": 49238,
+      "endMs": 53338,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 49238,
+          "endMs": 49725
+        },
+        {
+          "text": "just",
+          "startMs": 49888,
+          "endMs": 50113
+        },
+        {
+          "text": "tap",
+          "startMs": 50125,
+          "endMs": 50375
+        },
+        {
+          "text": "it",
+          "startMs": 50388,
+          "endMs": 50513
+        },
+        {
+          "text": "right",
+          "startMs": 50525,
+          "endMs": 50750
+        },
+        {
+          "text": "here.",
+          "startMs": 50763,
+          "endMs": 51138
+        },
+        {
+          "text": "Have",
+          "startMs": 51988,
+          "endMs": 52288
+        },
+        {
+          "text": "a",
+          "startMs": 52300,
+          "endMs": 52388
+        },
+        {
+          "text": "great",
+          "startMs": 52400,
+          "endMs": 52738
+        },
+        {
+          "text": "weekend!",
+          "startMs": 52750,
+          "endMs": 53338
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "You too. Thanks!",
+      "startMs": 54838,
+      "endMs": 57125,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 54838,
+          "endMs": 55138
+        },
+        {
+          "text": "too.",
+          "startMs": 55150,
+          "endMs": 55638
+        },
+        {
+          "text": "Thanks!",
+          "startMs": 56513,
+          "endMs": 57125
+        }
+      ]
+    }
+  ],
+  "preListening": [
+    "What do cashiers usually ask you when you pay at a store?",
+    "Do you prefer paying by card, cash or phone? Why?"
+  ],
+  "vocabulary": [
+    {
+      "term": "Did you find everything okay?",
+      "meaning": "A friendly checkout question; you can just say yes or mention what you couldn't find.",
+      "example": "Yes, thanks. I couldn't find the oat milk, though."
+    },
+    {
+      "term": "aisle",
+      "meaning": "A row between shelves in a store. Sounds like \"I'll\".",
+      "example": "It's in aisle seven."
+    },
+    {
+      "term": "rewards card",
+      "meaning": "A free store membership that gives discounts or points.",
+      "example": "Do you have a rewards card with us?"
+    },
+    {
+      "term": "No worries",
+      "meaning": "A relaxed way to say \"it's okay\" or \"don't worry about it\".",
+      "example": "No worries, I'll get it next time.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Paper or plastic?",
+      "meaning": "Asking which kind of bag you want.",
+      "example": "I brought my own bags."
+    },
+    {
+      "kind": "idiom",
+      "term": "in a bit of a hurry",
+      "meaning": "You need to leave soon, so you don't have much time.",
+      "example": "Sorry, I'm in a bit of a hurry today."
+    },
+    {
+      "term": "sign up",
+      "meaning": "To join a program or service by giving your details.",
+      "example": "It only takes a minute to sign up."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What couldn't Sam find?",
+      "choices": [
+        "Yogurt",
+        "Oat milk",
+        "Paper bags",
+        "His phone"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't Sam sign up for the rewards card?",
+      "choices": [
+        "It isn't free",
+        "He already has one",
+        "He's in a hurry",
+        "He forgot his phone number"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "How does Sam pay?",
+      "choices": [
+        "Cash",
+        "With his phone",
+        "With a check",
+        "With a rewards card"
+      ],
+      "answer": 1,
+      "lineId": "l10",
+      "explanation": "\"Can I pay with my phone?\" — \"Sure, just tap it right here.\""
+    },
+    {
+      "id": "q4",
+      "kind": "response",
+      "question": "You don't have a rewards card and you're busy. What's a natural reply?",
+      "choices": [
+        "It's in aisle seven.",
+        "I don't. Maybe next time.",
+        "Yes, paper, please."
+      ],
+      "answer": 1,
+      "lineId": "l5",
+      "explanation": "A short answer plus \"maybe next time\" is a friendly way to say no."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Money amounts",
+      "body": "Americans often drop the word \"dollars\": \"thirty-two fifty\" means $32.50.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Next time you shop, answer \"Did you find everything okay?\" with a full sentence.",
+    "Practice saying a price out loud the American way, like \"twelve ninety-nine\"."
+  ],
+  "goals": [
+    "Answer a cashier's usual questions",
+    "Say \"no\" politely",
+    "Understand a price at the register"
+  ],
+  "opinions": [
+    "Rewards cards are worth signing up for.",
+    "Paying with your phone is easier than paying with cash.",
+    "Small talk with a cashier is friendly, not annoying."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how your trip to the checkout went.",
+    "keyPoints": [
+      "couldn't find the oat milk",
+      "no rewards card",
+      "thirty-two fifty",
+      "paid with my phone"
+    ]
+  },
+  "investigation": [
+    "Notice whether stores near you ask \"paper or plastic?\" or charge for bags.",
+    "Listen for the first question a cashier asks you this week."
+  ],
+  "related": [
+    "coffee-order"
+  ],
+  "nextChallenge": "pharmacy-pickup",
+  "featured": true,
+  "durationMs": 57925
+}

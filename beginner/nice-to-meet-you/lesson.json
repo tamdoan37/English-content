@@ -1,0 +1,918 @@
+{
+  "id": "nice-to-meet-you",
+  "title": "Meeting New People",
+  "level": "beginner",
+  "topicId": "daily-life",
+  "summary": "Introducing yourself and others at a friend's party.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A small backyard party with snacks and music."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "host",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Host"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Guest"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Guest"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "host",
+      "text": "Guy, I'm so glad you made it! Come meet my friend Aria.",
+      "direction": "excited",
+      "startMs": 50,
+      "endMs": 4750,
+      "words": [
+        {
+          "text": "Guy,",
+          "startMs": 50,
+          "endMs": 488
+        },
+        {
+          "text": "I'm",
+          "startMs": 675,
+          "endMs": 850
+        },
+        {
+          "text": "so",
+          "startMs": 863,
+          "endMs": 1213
+        },
+        {
+          "text": "glad",
+          "startMs": 1225,
+          "endMs": 1575
+        },
+        {
+          "text": "you",
+          "startMs": 1588,
+          "endMs": 1675
+        },
+        {
+          "text": "made",
+          "startMs": 1688,
+          "endMs": 1963
+        },
+        {
+          "text": "it!",
+          "startMs": 1975,
+          "endMs": 2288
+        },
+        {
+          "text": "Come",
+          "startMs": 3163,
+          "endMs": 3413
+        },
+        {
+          "text": "meet",
+          "startMs": 3425,
+          "endMs": 3650
+        },
+        {
+          "text": "my",
+          "startMs": 3663,
+          "endMs": 3825
+        },
+        {
+          "text": "friend",
+          "startMs": 3838,
+          "endMs": 4175
+        },
+        {
+          "text": "Aria.",
+          "startMs": 4188,
+          "endMs": 4750
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guy",
+      "text": "Hi, Aria. I'm Guy. Nice to meet you.",
+      "key": true,
+      "startMs": 6263,
+      "endMs": 10763,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 6263,
+          "endMs": 6613
+        },
+        {
+          "text": "Aria.",
+          "startMs": 6800,
+          "endMs": 7363
+        },
+        {
+          "text": "I'm",
+          "startMs": 8225,
+          "endMs": 8500
+        },
+        {
+          "text": "Guy.",
+          "startMs": 8513,
+          "endMs": 8913
+        },
+        {
+          "text": "Nice",
+          "startMs": 9788,
+          "endMs": 10163
+        },
+        {
+          "text": "to",
+          "startMs": 10175,
+          "endMs": 10275
+        },
+        {
+          "text": "meet",
+          "startMs": 10288,
+          "endMs": 10500
+        },
+        {
+          "text": "you.",
+          "startMs": 10513,
+          "endMs": 10763
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "aria",
+      "text": "Nice to meet you too. How do you know Jenny?",
+      "key": true,
+      "startMs": 12288,
+      "endMs": 15425,
+      "words": [
+        {
+          "text": "Nice",
+          "startMs": 12288,
+          "endMs": 12663
+        },
+        {
+          "text": "to",
+          "startMs": 12675,
+          "endMs": 12763
+        },
+        {
+          "text": "meet",
+          "startMs": 12775,
+          "endMs": 12950
+        },
+        {
+          "text": "you",
+          "startMs": 12963,
+          "endMs": 13100
+        },
+        {
+          "text": "too.",
+          "startMs": 13113,
+          "endMs": 13550
+        },
+        {
+          "text": "How",
+          "startMs": 14413,
+          "endMs": 14588
+        },
+        {
+          "text": "do",
+          "startMs": 14600,
+          "endMs": 14700
+        },
+        {
+          "text": "you",
+          "startMs": 14713,
+          "endMs": 14800
+        },
+        {
+          "text": "know",
+          "startMs": 14813,
+          "endMs": 14963
+        },
+        {
+          "text": "Jenny?",
+          "startMs": 14975,
+          "endMs": 15425
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guy",
+      "text": "We work together. We're on the same team at the bank.",
+      "startMs": 16938,
+      "endMs": 20613,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 16938,
+          "endMs": 17138
+        },
+        {
+          "text": "work",
+          "startMs": 17163,
+          "endMs": 17413
+        },
+        {
+          "text": "together.",
+          "startMs": 17438,
+          "endMs": 18000
+        },
+        {
+          "text": "We're",
+          "startMs": 18863,
+          "endMs": 19125
+        },
+        {
+          "text": "on",
+          "startMs": 19150,
+          "endMs": 19238
+        },
+        {
+          "text": "the",
+          "startMs": 19263,
+          "endMs": 19363
+        },
+        {
+          "text": "same",
+          "startMs": 19375,
+          "endMs": 19675
+        },
+        {
+          "text": "team",
+          "startMs": 19688,
+          "endMs": 19950
+        },
+        {
+          "text": "at",
+          "startMs": 19975,
+          "endMs": 20050
+        },
+        {
+          "text": "the",
+          "startMs": 20075,
+          "endMs": 20175
+        },
+        {
+          "text": "bank.",
+          "startMs": 20188,
+          "endMs": 20613
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "host",
+      "text": "He's the one who always brings donuts on Fridays.",
+      "direction": "laughing",
+      "startMs": 22125,
+      "endMs": 24863,
+      "words": [
+        {
+          "text": "He's",
+          "startMs": 22125,
+          "endMs": 22363
+        },
+        {
+          "text": "the",
+          "startMs": 22375,
+          "endMs": 22488
+        },
+        {
+          "text": "one",
+          "startMs": 22500,
+          "endMs": 22700
+        },
+        {
+          "text": "who",
+          "startMs": 22713,
+          "endMs": 22838
+        },
+        {
+          "text": "always",
+          "startMs": 22850,
+          "endMs": 23288
+        },
+        {
+          "text": "brings",
+          "startMs": 23300,
+          "endMs": 23600
+        },
+        {
+          "text": "donuts",
+          "startMs": 23613,
+          "endMs": 24013
+        },
+        {
+          "text": "on",
+          "startMs": 24025,
+          "endMs": 24163
+        },
+        {
+          "text": "Fridays.",
+          "startMs": 24175,
+          "endMs": 24863
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "aria",
+      "text": "Ha! Good to know. I'm Jenny's neighbor. I live right next door.",
+      "startMs": 26375,
+      "endMs": 32675,
+      "words": [
+        {
+          "text": "Ha!",
+          "startMs": 26375,
+          "endMs": 26813
+        },
+        {
+          "text": "Good",
+          "startMs": 27663,
+          "endMs": 27900
+        },
+        {
+          "text": "to",
+          "startMs": 27913,
+          "endMs": 28013
+        },
+        {
+          "text": "know.",
+          "startMs": 28025,
+          "endMs": 28438
+        },
+        {
+          "text": "I'm",
+          "startMs": 29300,
+          "endMs": 29550
+        },
+        {
+          "text": "Jenny's",
+          "startMs": 29563,
+          "endMs": 29938
+        },
+        {
+          "text": "neighbor.",
+          "startMs": 29950,
+          "endMs": 30438
+        },
+        {
+          "text": "I",
+          "startMs": 31300,
+          "endMs": 31438
+        },
+        {
+          "text": "live",
+          "startMs": 31450,
+          "endMs": 31738
+        },
+        {
+          "text": "right",
+          "startMs": 31750,
+          "endMs": 31963
+        },
+        {
+          "text": "next",
+          "startMs": 31975,
+          "endMs": 32263
+        },
+        {
+          "text": "door.",
+          "startMs": 32275,
+          "endMs": 32675
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guy",
+      "text": "Oh, cool. Have you lived here long?",
+      "key": true,
+      "startMs": 34200,
+      "endMs": 37325,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 34200,
+          "endMs": 34575
+        },
+        {
+          "text": "cool.",
+          "startMs": 34725,
+          "endMs": 35225
+        },
+        {
+          "text": "Have",
+          "startMs": 36100,
+          "endMs": 36300
+        },
+        {
+          "text": "you",
+          "startMs": 36325,
+          "endMs": 36450
+        },
+        {
+          "text": "lived",
+          "startMs": 36475,
+          "endMs": 36700
+        },
+        {
+          "text": "here",
+          "startMs": 36725,
+          "endMs": 36913
+        },
+        {
+          "text": "long?",
+          "startMs": 36938,
+          "endMs": 37325
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "aria",
+      "text": "About two years. What about you? Are you from around here?",
+      "startMs": 38863,
+      "endMs": 43875,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 38863,
+          "endMs": 39275
+        },
+        {
+          "text": "two",
+          "startMs": 39288,
+          "endMs": 39500
+        },
+        {
+          "text": "years.",
+          "startMs": 39513,
+          "endMs": 40075
+        },
+        {
+          "text": "What",
+          "startMs": 40950,
+          "endMs": 41188
+        },
+        {
+          "text": "about",
+          "startMs": 41200,
+          "endMs": 41463
+        },
+        {
+          "text": "you?",
+          "startMs": 41475,
+          "endMs": 41838
+        },
+        {
+          "text": "Are",
+          "startMs": 42700,
+          "endMs": 42875
+        },
+        {
+          "text": "you",
+          "startMs": 42888,
+          "endMs": 43000
+        },
+        {
+          "text": "from",
+          "startMs": 43013,
+          "endMs": 43175
+        },
+        {
+          "text": "around",
+          "startMs": 43188,
+          "endMs": 43525
+        },
+        {
+          "text": "here?",
+          "startMs": 43538,
+          "endMs": 43875
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guy",
+      "text": "Not really. I grew up in Ohio, but I moved here for work last spring.",
+      "key": true,
+      "startMs": 45388,
+      "endMs": 50288,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 45388,
+          "endMs": 45725
+        },
+        {
+          "text": "really.",
+          "startMs": 45738,
+          "endMs": 46188
+        },
+        {
+          "text": "I",
+          "startMs": 47063,
+          "endMs": 47238
+        },
+        {
+          "text": "grew",
+          "startMs": 47250,
+          "endMs": 47463
+        },
+        {
+          "text": "up",
+          "startMs": 47488,
+          "endMs": 47613
+        },
+        {
+          "text": "in",
+          "startMs": 47638,
+          "endMs": 47738
+        },
+        {
+          "text": "Ohio,",
+          "startMs": 47763,
+          "endMs": 48225
+        },
+        {
+          "text": "but",
+          "startMs": 48488,
+          "endMs": 48625
+        },
+        {
+          "text": "I",
+          "startMs": 48638,
+          "endMs": 48688
+        },
+        {
+          "text": "moved",
+          "startMs": 48713,
+          "endMs": 48975
+        },
+        {
+          "text": "here",
+          "startMs": 49000,
+          "endMs": 49175
+        },
+        {
+          "text": "for",
+          "startMs": 49188,
+          "endMs": 49350
+        },
+        {
+          "text": "work",
+          "startMs": 49375,
+          "endMs": 49613
+        },
+        {
+          "text": "last",
+          "startMs": 49625,
+          "endMs": 49875
+        },
+        {
+          "text": "spring.",
+          "startMs": 49888,
+          "endMs": 50288
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "aria",
+      "text": "Welcome to the neighborhood! It's a great place to live.",
+      "startMs": 51825,
+      "endMs": 55538,
+      "words": [
+        {
+          "text": "Welcome",
+          "startMs": 51825,
+          "endMs": 52263
+        },
+        {
+          "text": "to",
+          "startMs": 52275,
+          "endMs": 52350
+        },
+        {
+          "text": "the",
+          "startMs": 52363,
+          "endMs": 52475
+        },
+        {
+          "text": "neighborhood!",
+          "startMs": 52488,
+          "endMs": 53175
+        },
+        {
+          "text": "It's",
+          "startMs": 54038,
+          "endMs": 54238
+        },
+        {
+          "text": "a",
+          "startMs": 54250,
+          "endMs": 54325
+        },
+        {
+          "text": "great",
+          "startMs": 54338,
+          "endMs": 54638
+        },
+        {
+          "text": "place",
+          "startMs": 54650,
+          "endMs": 54950
+        },
+        {
+          "text": "to",
+          "startMs": 54963,
+          "endMs": 55063
+        },
+        {
+          "text": "live.",
+          "startMs": 55075,
+          "endMs": 55538
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "host",
+      "text": "Okay, you two. Grab a drink and help yourselves to some food.",
+      "startMs": 57050,
+      "endMs": 61475,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 57050,
+          "endMs": 57538
+        },
+        {
+          "text": "you",
+          "startMs": 57688,
+          "endMs": 57863
+        },
+        {
+          "text": "two.",
+          "startMs": 57875,
+          "endMs": 58338
+        },
+        {
+          "text": "Grab",
+          "startMs": 59200,
+          "endMs": 59450
+        },
+        {
+          "text": "a",
+          "startMs": 59463,
+          "endMs": 59525
+        },
+        {
+          "text": "drink",
+          "startMs": 59538,
+          "endMs": 59875
+        },
+        {
+          "text": "and",
+          "startMs": 59888,
+          "endMs": 59975
+        },
+        {
+          "text": "help",
+          "startMs": 59988,
+          "endMs": 60175
+        },
+        {
+          "text": "yourselves",
+          "startMs": 60188,
+          "endMs": 60638
+        },
+        {
+          "text": "to",
+          "startMs": 60650,
+          "endMs": 60750
+        },
+        {
+          "text": "some",
+          "startMs": 60763,
+          "endMs": 60963
+        },
+        {
+          "text": "food.",
+          "startMs": 60975,
+          "endMs": 61475
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "guy",
+      "text": "Thanks, Jenny. Aria, can I get you something to drink?",
+      "key": true,
+      "startMs": 62988,
+      "endMs": 67213,
+      "words": [
+        {
+          "text": "Thanks,",
+          "startMs": 62988,
+          "endMs": 63450
+        },
+        {
+          "text": "Jenny.",
+          "startMs": 63600,
+          "endMs": 64063
+        },
+        {
+          "text": "Aria,",
+          "startMs": 64938,
+          "endMs": 65400
+        },
+        {
+          "text": "can",
+          "startMs": 65650,
+          "endMs": 65813
+        },
+        {
+          "text": "I",
+          "startMs": 65838,
+          "endMs": 65913
+        },
+        {
+          "text": "get",
+          "startMs": 65938,
+          "endMs": 66138
+        },
+        {
+          "text": "you",
+          "startMs": 66150,
+          "endMs": 66263
+        },
+        {
+          "text": "something",
+          "startMs": 66288,
+          "endMs": 66650
+        },
+        {
+          "text": "to",
+          "startMs": 66663,
+          "endMs": 66763
+        },
+        {
+          "text": "drink?",
+          "startMs": 66788,
+          "endMs": 67213
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Introduce yourself",
+    "Ask how someone knows the host",
+    "Ask simple questions to keep talking"
+  ],
+  "preListening": [
+    "What do you usually say when you meet someone new?",
+    "What questions are safe to ask a new person at a party?"
+  ],
+  "opinions": [
+    "It's easy to talk to people you just met.",
+    "Parties are a good place to make new friends.",
+    "Asking \"Where are you from?\" is always polite."
+  ],
+  "vocabulary": [
+    {
+      "term": "Nice to meet you",
+      "meaning": "What you say when you meet someone for the first time.",
+      "example": "Hi, Aria. I'm Guy. Nice to meet you."
+    },
+    {
+      "term": "How do you know…?",
+      "meaning": "A common question at parties about how you're connected to the host.",
+      "example": "How do you know Jenny?"
+    },
+    {
+      "term": "neighbor",
+      "meaning": "A person who lives next to you or near you.",
+      "example": "I'm Jenny's neighbor."
+    },
+    {
+      "term": "grow up",
+      "meaning": "Live somewhere as a child.",
+      "example": "I grew up in Ohio."
+    },
+    {
+      "term": "from around here",
+      "meaning": "From this town or area.",
+      "example": "Are you from around here?"
+    },
+    {
+      "term": "glad you made it",
+      "meaning": "Happy that you came.",
+      "example": "I'm so glad you made it!",
+      "kind": "idiom"
+    },
+    {
+      "term": "help yourself",
+      "meaning": "Take what you want; you don't need to ask.",
+      "example": "Help yourselves to some food.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How does Guy know Jenny?",
+      "choices": [
+        "They're neighbors",
+        "They work together",
+        "They went to school together",
+        "They're cousins"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Where does Aria live?",
+      "choices": [
+        "In Ohio",
+        "Next door to Jenny",
+        "Near the bank",
+        "Downtown"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "When did Guy move here?",
+      "choices": [
+        "Two years ago",
+        "Last spring",
+        "Last week",
+        "When he was a child"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Someone says, \"Nice to meet you.\" What do you say back?",
+      "choices": [
+        "Nice to meet you too.",
+        "I grew up in Ohio.",
+        "Help yourself."
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"How do you know…?\"",
+      "body": "At American parties, people often start a conversation by asking how you know the host. It's an easy, friendly opener.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Introduce yourself out loud: your name, how you know someone, and where you're from.",
+    "Practice asking one follow-up question, like \"Have you lived here long?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the person you met at the party.",
+    "keyPoints": [
+      "Aria is Jenny's neighbor",
+      "Guy works with Jenny",
+      "grew up in Ohio",
+      "moved here last spring"
+    ]
+  },
+  "investigation": [
+    "Next time you meet someone, ask \"How do you know…?\" and listen to the answer.",
+    "Notice how people in shows or podcasts introduce friends to each other."
+  ],
+  "related": [
+    "coffee-order",
+    "pizza-by-phone"
+  ],
+  "nextChallenge": "neighbor-small-talk",
+  "featured": true,
+  "durationMs": 68050
+}

@@ -1,0 +1,1056 @@
+{
+  "id": "streaming-recommendations",
+  "title": "What Should We Watch?",
+  "level": "intermediate",
+  "topicId": "leisure",
+  "summary": "Agreeing on a show to watch: genres, ratings and reviews.",
+  "sceneKey": "movie_theater",
+  "scene": {
+    "description": "A couple deciding what to watch on a Friday night."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Partner"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Partner"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "aria",
+      "text": "Okay, what are we in the mood for tonight? Something funny or something serious?",
+      "key": true,
+      "startMs": 50,
+      "endMs": 4963,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 50,
+          "endMs": 500
+        },
+        {
+          "text": "what",
+          "startMs": 700,
+          "endMs": 863
+        },
+        {
+          "text": "are",
+          "startMs": 875,
+          "endMs": 963
+        },
+        {
+          "text": "we",
+          "startMs": 975,
+          "endMs": 1088
+        },
+        {
+          "text": "in",
+          "startMs": 1100,
+          "endMs": 1188
+        },
+        {
+          "text": "the",
+          "startMs": 1200,
+          "endMs": 1263
+        },
+        {
+          "text": "mood",
+          "startMs": 1275,
+          "endMs": 1500
+        },
+        {
+          "text": "for",
+          "startMs": 1513,
+          "endMs": 1625
+        },
+        {
+          "text": "tonight?",
+          "startMs": 1638,
+          "endMs": 2163
+        },
+        {
+          "text": "Something",
+          "startMs": 3025,
+          "endMs": 3513
+        },
+        {
+          "text": "funny",
+          "startMs": 3525,
+          "endMs": 3850
+        },
+        {
+          "text": "or",
+          "startMs": 3863,
+          "endMs": 3950
+        },
+        {
+          "text": "something",
+          "startMs": 3963,
+          "endMs": 4325
+        },
+        {
+          "text": "serious?",
+          "startMs": 4338,
+          "endMs": 4963
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guy",
+      "text": "Something light. It's been a long week. Maybe a comedy?",
+      "key": true,
+      "startMs": 6475,
+      "endMs": 11450,
+      "words": [
+        {
+          "text": "Something",
+          "startMs": 6475,
+          "endMs": 7013
+        },
+        {
+          "text": "light.",
+          "startMs": 7025,
+          "endMs": 7425
+        },
+        {
+          "text": "It's",
+          "startMs": 8288,
+          "endMs": 8513
+        },
+        {
+          "text": "been",
+          "startMs": 8538,
+          "endMs": 8700
+        },
+        {
+          "text": "a",
+          "startMs": 8725,
+          "endMs": 8788
+        },
+        {
+          "text": "long",
+          "startMs": 8813,
+          "endMs": 9113
+        },
+        {
+          "text": "week.",
+          "startMs": 9125,
+          "endMs": 9500
+        },
+        {
+          "text": "Maybe",
+          "startMs": 10375,
+          "endMs": 10750
+        },
+        {
+          "text": "a",
+          "startMs": 10775,
+          "endMs": 10850
+        },
+        {
+          "text": "comedy?",
+          "startMs": 10875,
+          "endMs": 11450
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "aria",
+      "text": "How about that new series everyone's talking about? The one about the chef? My sister says it's the best thing she's watched all year.",
+      "startMs": 12975,
+      "endMs": 21750,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 12975,
+          "endMs": 13238
+        },
+        {
+          "text": "about",
+          "startMs": 13250,
+          "endMs": 13513
+        },
+        {
+          "text": "that",
+          "startMs": 13525,
+          "endMs": 13738
+        },
+        {
+          "text": "new",
+          "startMs": 13750,
+          "endMs": 13925
+        },
+        {
+          "text": "series",
+          "startMs": 13938,
+          "endMs": 14450
+        },
+        {
+          "text": "everyone's",
+          "startMs": 14463,
+          "endMs": 14913
+        },
+        {
+          "text": "talking",
+          "startMs": 14925,
+          "endMs": 15288
+        },
+        {
+          "text": "about?",
+          "startMs": 15300,
+          "endMs": 15763
+        },
+        {
+          "text": "The",
+          "startMs": 16625,
+          "endMs": 16788
+        },
+        {
+          "text": "one",
+          "startMs": 16800,
+          "endMs": 17000
+        },
+        {
+          "text": "about",
+          "startMs": 17013,
+          "endMs": 17263
+        },
+        {
+          "text": "the",
+          "startMs": 17275,
+          "endMs": 17350
+        },
+        {
+          "text": "chef?",
+          "startMs": 17363,
+          "endMs": 17863
+        },
+        {
+          "text": "My",
+          "startMs": 18725,
+          "endMs": 18938
+        },
+        {
+          "text": "sister",
+          "startMs": 18950,
+          "endMs": 19375
+        },
+        {
+          "text": "says",
+          "startMs": 19388,
+          "endMs": 19663
+        },
+        {
+          "text": "it's",
+          "startMs": 19675,
+          "endMs": 19838
+        },
+        {
+          "text": "the",
+          "startMs": 19850,
+          "endMs": 19950
+        },
+        {
+          "text": "best",
+          "startMs": 19963,
+          "endMs": 20225
+        },
+        {
+          "text": "thing",
+          "startMs": 20238,
+          "endMs": 20488
+        },
+        {
+          "text": "she's",
+          "startMs": 20500,
+          "endMs": 20713
+        },
+        {
+          "text": "watched",
+          "startMs": 20725,
+          "endMs": 21138
+        },
+        {
+          "text": "all",
+          "startMs": 21150,
+          "endMs": 21338
+        },
+        {
+          "text": "year.",
+          "startMs": 21350,
+          "endMs": 21750
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guy",
+      "text": "I heard it's good, but isn't it kind of stressful? Lots of yelling in the kitchen?",
+      "startMs": 23275,
+      "endMs": 28325,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 23275,
+          "endMs": 23425
+        },
+        {
+          "text": "heard",
+          "startMs": 23450,
+          "endMs": 23650
+        },
+        {
+          "text": "it's",
+          "startMs": 23663,
+          "endMs": 23800
+        },
+        {
+          "text": "good,",
+          "startMs": 23825,
+          "endMs": 24125
+        },
+        {
+          "text": "but",
+          "startMs": 24413,
+          "endMs": 24600
+        },
+        {
+          "text": "isn't",
+          "startMs": 24625,
+          "endMs": 24888
+        },
+        {
+          "text": "it",
+          "startMs": 24900,
+          "endMs": 25000
+        },
+        {
+          "text": "kind",
+          "startMs": 25025,
+          "endMs": 25225
+        },
+        {
+          "text": "of",
+          "startMs": 25238,
+          "endMs": 25313
+        },
+        {
+          "text": "stressful?",
+          "startMs": 25325,
+          "endMs": 25913
+        },
+        {
+          "text": "Lots",
+          "startMs": 26775,
+          "endMs": 27150
+        },
+        {
+          "text": "of",
+          "startMs": 27163,
+          "endMs": 27263
+        },
+        {
+          "text": "yelling",
+          "startMs": 27288,
+          "endMs": 27650
+        },
+        {
+          "text": "in",
+          "startMs": 27663,
+          "endMs": 27725
+        },
+        {
+          "text": "the",
+          "startMs": 27750,
+          "endMs": 27850
+        },
+        {
+          "text": "kitchen?",
+          "startMs": 27875,
+          "endMs": 28325
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "aria",
+      "text": "True. Okay, what about this movie? It's a romantic comedy with great reviews.",
+      "key": true,
+      "startMs": 29838,
+      "endMs": 36138,
+      "words": [
+        {
+          "text": "True.",
+          "startMs": 29838,
+          "endMs": 30400
+        },
+        {
+          "text": "Okay,",
+          "startMs": 31250,
+          "endMs": 31700
+        },
+        {
+          "text": "what",
+          "startMs": 31900,
+          "endMs": 32038
+        },
+        {
+          "text": "about",
+          "startMs": 32050,
+          "endMs": 32288
+        },
+        {
+          "text": "this",
+          "startMs": 32300,
+          "endMs": 32463
+        },
+        {
+          "text": "movie?",
+          "startMs": 32475,
+          "endMs": 32900
+        },
+        {
+          "text": "It's",
+          "startMs": 33763,
+          "endMs": 33975
+        },
+        {
+          "text": "a",
+          "startMs": 33988,
+          "endMs": 34050
+        },
+        {
+          "text": "romantic",
+          "startMs": 34063,
+          "endMs": 34563
+        },
+        {
+          "text": "comedy",
+          "startMs": 34575,
+          "endMs": 35038
+        },
+        {
+          "text": "with",
+          "startMs": 35050,
+          "endMs": 35213
+        },
+        {
+          "text": "great",
+          "startMs": 35225,
+          "endMs": 35500
+        },
+        {
+          "text": "reviews.",
+          "startMs": 35513,
+          "endMs": 36138
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guy",
+      "text": "What's it rated?",
+      "startMs": 37650,
+      "endMs": 38575,
+      "words": [
+        {
+          "text": "What's",
+          "startMs": 37650,
+          "endMs": 37963
+        },
+        {
+          "text": "it",
+          "startMs": 37975,
+          "endMs": 38100
+        },
+        {
+          "text": "rated?",
+          "startMs": 38113,
+          "endMs": 38575
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "aria",
+      "text": "Ninety-two percent from critics, and the audience score is even higher.",
+      "startMs": 40100,
+      "endMs": 44100,
+      "words": [
+        {
+          "text": "Ninety-two",
+          "startMs": 40100,
+          "endMs": 40713
+        },
+        {
+          "text": "percent",
+          "startMs": 40725,
+          "endMs": 41125
+        },
+        {
+          "text": "from",
+          "startMs": 41138,
+          "endMs": 41300
+        },
+        {
+          "text": "critics,",
+          "startMs": 41313,
+          "endMs": 41825
+        },
+        {
+          "text": "and",
+          "startMs": 42113,
+          "endMs": 42250
+        },
+        {
+          "text": "the",
+          "startMs": 42263,
+          "endMs": 42363
+        },
+        {
+          "text": "audience",
+          "startMs": 42375,
+          "endMs": 42875
+        },
+        {
+          "text": "score",
+          "startMs": 42888,
+          "endMs": 43200
+        },
+        {
+          "text": "is",
+          "startMs": 43213,
+          "endMs": 43350
+        },
+        {
+          "text": "even",
+          "startMs": 43363,
+          "endMs": 43625
+        },
+        {
+          "text": "higher.",
+          "startMs": 43638,
+          "endMs": 44100
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guy",
+      "text": "That's impressive. How long is it?",
+      "key": true,
+      "startMs": 45613,
+      "endMs": 48350,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 45613,
+          "endMs": 45925
+        },
+        {
+          "text": "impressive.",
+          "startMs": 45938,
+          "endMs": 46625
+        },
+        {
+          "text": "How",
+          "startMs": 47500,
+          "endMs": 47650
+        },
+        {
+          "text": "long",
+          "startMs": 47663,
+          "endMs": 47950
+        },
+        {
+          "text": "is",
+          "startMs": 47975,
+          "endMs": 48113
+        },
+        {
+          "text": "it?",
+          "startMs": 48125,
+          "endMs": 48350
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "aria",
+      "text": "Just under two hours. Is that too long for a Friday night, or are you okay with that?",
+      "startMs": 49875,
+      "endMs": 55563,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 49875,
+          "endMs": 50213
+        },
+        {
+          "text": "under",
+          "startMs": 50225,
+          "endMs": 50463
+        },
+        {
+          "text": "two",
+          "startMs": 50475,
+          "endMs": 50700
+        },
+        {
+          "text": "hours.",
+          "startMs": 50713,
+          "endMs": 51288
+        },
+        {
+          "text": "Is",
+          "startMs": 52150,
+          "endMs": 52338
+        },
+        {
+          "text": "that",
+          "startMs": 52350,
+          "endMs": 52575
+        },
+        {
+          "text": "too",
+          "startMs": 52588,
+          "endMs": 52788
+        },
+        {
+          "text": "long",
+          "startMs": 52800,
+          "endMs": 53075
+        },
+        {
+          "text": "for",
+          "startMs": 53088,
+          "endMs": 53238
+        },
+        {
+          "text": "a",
+          "startMs": 53250,
+          "endMs": 53300
+        },
+        {
+          "text": "Friday",
+          "startMs": 53313,
+          "endMs": 53625
+        },
+        {
+          "text": "night,",
+          "startMs": 53638,
+          "endMs": 54000
+        },
+        {
+          "text": "or",
+          "startMs": 54250,
+          "endMs": 54400
+        },
+        {
+          "text": "are",
+          "startMs": 54413,
+          "endMs": 54538
+        },
+        {
+          "text": "you",
+          "startMs": 54550,
+          "endMs": 54688
+        },
+        {
+          "text": "okay",
+          "startMs": 54700,
+          "endMs": 54988
+        },
+        {
+          "text": "with",
+          "startMs": 55000,
+          "endMs": 55125
+        },
+        {
+          "text": "that?",
+          "startMs": 55138,
+          "endMs": 55563
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guy",
+      "text": "No, that's fine, as long as we start now. I'll probably fall asleep otherwise.",
+      "direction": "laughing",
+      "startMs": 57088,
+      "endMs": 62750,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 57088,
+          "endMs": 57475
+        },
+        {
+          "text": "that's",
+          "startMs": 57750,
+          "endMs": 57975
+        },
+        {
+          "text": "fine,",
+          "startMs": 57988,
+          "endMs": 58400
+        },
+        {
+          "text": "as",
+          "startMs": 58613,
+          "endMs": 58763
+        },
+        {
+          "text": "long",
+          "startMs": 58775,
+          "endMs": 59013
+        },
+        {
+          "text": "as",
+          "startMs": 59025,
+          "endMs": 59113
+        },
+        {
+          "text": "we",
+          "startMs": 59125,
+          "endMs": 59238
+        },
+        {
+          "text": "start",
+          "startMs": 59250,
+          "endMs": 59525
+        },
+        {
+          "text": "now.",
+          "startMs": 59538,
+          "endMs": 59888
+        },
+        {
+          "text": "I'll",
+          "startMs": 60750,
+          "endMs": 60950
+        },
+        {
+          "text": "probably",
+          "startMs": 60963,
+          "endMs": 61363
+        },
+        {
+          "text": "fall",
+          "startMs": 61375,
+          "endMs": 61650
+        },
+        {
+          "text": "asleep",
+          "startMs": 61663,
+          "endMs": 62025
+        },
+        {
+          "text": "otherwise.",
+          "startMs": 62038,
+          "endMs": 62750
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "aria",
+      "text": "Deal. And if we don't like it after twenty minutes, we switch to the chef show.",
+      "key": true,
+      "startMs": 64263,
+      "endMs": 69450,
+      "words": [
+        {
+          "text": "Deal.",
+          "startMs": 64263,
+          "endMs": 64825
+        },
+        {
+          "text": "And",
+          "startMs": 65688,
+          "endMs": 65888
+        },
+        {
+          "text": "if",
+          "startMs": 65900,
+          "endMs": 66013
+        },
+        {
+          "text": "we",
+          "startMs": 66025,
+          "endMs": 66125
+        },
+        {
+          "text": "don't",
+          "startMs": 66138,
+          "endMs": 66375
+        },
+        {
+          "text": "like",
+          "startMs": 66388,
+          "endMs": 66600
+        },
+        {
+          "text": "it",
+          "startMs": 66613,
+          "endMs": 66700
+        },
+        {
+          "text": "after",
+          "startMs": 66713,
+          "endMs": 67025
+        },
+        {
+          "text": "twenty",
+          "startMs": 67038,
+          "endMs": 67338
+        },
+        {
+          "text": "minutes,",
+          "startMs": 67350,
+          "endMs": 67813
+        },
+        {
+          "text": "we",
+          "startMs": 68013,
+          "endMs": 68150
+        },
+        {
+          "text": "switch",
+          "startMs": 68163,
+          "endMs": 68525
+        },
+        {
+          "text": "to",
+          "startMs": 68538,
+          "endMs": 68613
+        },
+        {
+          "text": "the",
+          "startMs": 68625,
+          "endMs": 68713
+        },
+        {
+          "text": "chef",
+          "startMs": 68725,
+          "endMs": 68988
+        },
+        {
+          "text": "show.",
+          "startMs": 69000,
+          "endMs": 69450
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "guy",
+      "text": "Fair. I'll make the popcorn. You find the remote.",
+      "key": true,
+      "startMs": 70975,
+      "endMs": 75825,
+      "words": [
+        {
+          "text": "Fair.",
+          "startMs": 70975,
+          "endMs": 71600
+        },
+        {
+          "text": "I'll",
+          "startMs": 72450,
+          "endMs": 72700
+        },
+        {
+          "text": "make",
+          "startMs": 72713,
+          "endMs": 72913
+        },
+        {
+          "text": "the",
+          "startMs": 72938,
+          "endMs": 73038
+        },
+        {
+          "text": "popcorn.",
+          "startMs": 73050,
+          "endMs": 73700
+        },
+        {
+          "text": "You",
+          "startMs": 74575,
+          "endMs": 74800
+        },
+        {
+          "text": "find",
+          "startMs": 74825,
+          "endMs": 75138
+        },
+        {
+          "text": "the",
+          "startMs": 75163,
+          "endMs": 75250
+        },
+        {
+          "text": "remote.",
+          "startMs": 75263,
+          "endMs": 75825
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Talk about what you feel like watching",
+    "Use reviews and ratings to decide",
+    "Agree on a plan with a backup"
+  ],
+  "preListening": [
+    "How do you choose a show or movie to watch?",
+    "Do you trust online reviews?"
+  ],
+  "opinions": [
+    "Reviews are the best way to choose a movie.",
+    "Comedies are better after a long week.",
+    "It's okay to stop watching something you don't like."
+  ],
+  "vocabulary": [
+    {
+      "term": "in the mood for (something)",
+      "meaning": "Wanting to do or have something now.",
+      "example": "What are we in the mood for?"
+    },
+    {
+      "term": "light",
+      "meaning": "Easy, not serious.",
+      "example": "Something light."
+    },
+    {
+      "term": "series",
+      "meaning": "A show with many episodes.",
+      "example": "that new series"
+    },
+    {
+      "term": "stressful",
+      "meaning": "Making you feel worried or tense.",
+      "example": "isn't it kind of stressful?"
+    },
+    {
+      "term": "review",
+      "meaning": "An opinion about a movie, book or product.",
+      "example": "great reviews"
+    },
+    {
+      "term": "rated",
+      "meaning": "Given a score.",
+      "example": "What's it rated?"
+    },
+    {
+      "term": "critics",
+      "meaning": "People whose job is to review movies.",
+      "example": "ninety-two percent from critics"
+    },
+    {
+      "term": "everyone's talking about",
+      "meaning": "Very popular right now.",
+      "example": "the new series everyone's talking about",
+      "kind": "idiom"
+    },
+    {
+      "term": "fall asleep",
+      "meaning": "Start sleeping.",
+      "example": "I'll probably fall asleep otherwise.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What kind of show does Guy want?",
+      "choices": [
+        "Something light",
+        "A scary movie",
+        "A documentary",
+        "The news"
+      ],
+      "answer": 0,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't he want the chef series tonight?",
+      "choices": [
+        "It's too long",
+        "It sounds stressful",
+        "He's seen it",
+        "It's not funny"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What's their backup plan?",
+      "choices": [
+        "Go to bed",
+        "Switch to the chef show after twenty minutes",
+        "Read a book",
+        "Go out"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "You want to suggest a plan with an easy way out. What can you say?",
+      "choices": [
+        "If we don't like it, we switch.",
+        "What's it rated?",
+        "I'll make popcorn."
+      ],
+      "answer": 0,
+      "lineId": "l11",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Ratings",
+      "body": "Review sites often show two scores: one from professional critics and one from regular viewers (the audience score). They don't always agree.",
+      "lineId": "l7"
+    }
+  ],
+  "postListening": [
+    "Recommend a show or movie to a friend with one reason and one rating.",
+    "Practice \"I'm in the mood for…\" with three things you want right now."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you chose what to watch.",
+    "keyPoints": [
+      "something light after a long week",
+      "the chef show sounded stressful",
+      "a romantic comedy with great reviews",
+      "switch after twenty minutes if it's bad"
+    ]
+  },
+  "investigation": [
+    "Look up a movie on a review site. Compare the critic and audience scores.",
+    "Watch a trailer in English and describe it in three sentences."
+  ],
+  "related": [
+    "book-club",
+    "watching-the-game"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 76638
+}

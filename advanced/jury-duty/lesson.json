@@ -1,0 +1,1757 @@
+{
+  "id": "jury-duty",
+  "title": "Postponing Jury Duty",
+  "level": "advanced",
+  "topicId": "daily-life",
+  "summary": "Explaining a conflict to a court clerk and rescheduling jury service.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A phone call to the county jury office."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "citizen",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Citizen"
+    },
+    {
+      "id": "clerk",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Jury Clerk"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "clerk",
+      "text": "County Jury Office, this is Ms. Rivera. How can I help you?",
+      "startMs": 50,
+      "endMs": 4288,
+      "words": [
+        {
+          "text": "County",
+          "startMs": 50,
+          "endMs": 388
+        },
+        {
+          "text": "Jury",
+          "startMs": 400,
+          "endMs": 675
+        },
+        {
+          "text": "Office,",
+          "startMs": 688,
+          "endMs": 1200
+        },
+        {
+          "text": "this",
+          "startMs": 1338,
+          "endMs": 1525
+        },
+        {
+          "text": "is",
+          "startMs": 1538,
+          "endMs": 1663
+        },
+        {
+          "text": "Ms.",
+          "startMs": 1675,
+          "endMs": 1900
+        },
+        {
+          "text": "Rivera.",
+          "startMs": 1913,
+          "endMs": 2438
+        },
+        {
+          "text": "How",
+          "startMs": 3300,
+          "endMs": 3500
+        },
+        {
+          "text": "can",
+          "startMs": 3513,
+          "endMs": 3663
+        },
+        {
+          "text": "I",
+          "startMs": 3675,
+          "endMs": 3738
+        },
+        {
+          "text": "help",
+          "startMs": 3750,
+          "endMs": 3963
+        },
+        {
+          "text": "you?",
+          "startMs": 3975,
+          "endMs": 4288
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "citizen",
+      "text": "Good morning. I received a jury summons for March fourteenth, and I'm calling to ask about postponing it.",
+      "key": true,
+      "startMs": 5800,
+      "endMs": 12025,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 5800,
+          "endMs": 6025
+        },
+        {
+          "text": "morning.",
+          "startMs": 6050,
+          "endMs": 6538
+        },
+        {
+          "text": "I",
+          "startMs": 7400,
+          "endMs": 7575
+        },
+        {
+          "text": "received",
+          "startMs": 7600,
+          "endMs": 8013
+        },
+        {
+          "text": "a",
+          "startMs": 8038,
+          "endMs": 8088
+        },
+        {
+          "text": "jury",
+          "startMs": 8113,
+          "endMs": 8413
+        },
+        {
+          "text": "summons",
+          "startMs": 8438,
+          "endMs": 8825
+        },
+        {
+          "text": "for",
+          "startMs": 8850,
+          "endMs": 8988
+        },
+        {
+          "text": "March",
+          "startMs": 9013,
+          "endMs": 9263
+        },
+        {
+          "text": "fourteenth,",
+          "startMs": 9288,
+          "endMs": 9813
+        },
+        {
+          "text": "and",
+          "startMs": 10038,
+          "endMs": 10175
+        },
+        {
+          "text": "I'm",
+          "startMs": 10188,
+          "endMs": 10288
+        },
+        {
+          "text": "calling",
+          "startMs": 10313,
+          "endMs": 10575
+        },
+        {
+          "text": "to",
+          "startMs": 10588,
+          "endMs": 10675
+        },
+        {
+          "text": "ask",
+          "startMs": 10700,
+          "endMs": 10950
+        },
+        {
+          "text": "about",
+          "startMs": 10963,
+          "endMs": 11225
+        },
+        {
+          "text": "postponing",
+          "startMs": 11238,
+          "endMs": 11850
+        },
+        {
+          "text": "it.",
+          "startMs": 11863,
+          "endMs": 12025
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "clerk",
+      "text": "Okay. Can I have your juror number? It's on the top right of the summons.",
+      "startMs": 13563,
+      "endMs": 18900,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 13563,
+          "endMs": 14113
+        },
+        {
+          "text": "Can",
+          "startMs": 14975,
+          "endMs": 15138
+        },
+        {
+          "text": "I",
+          "startMs": 15150,
+          "endMs": 15213
+        },
+        {
+          "text": "have",
+          "startMs": 15225,
+          "endMs": 15375
+        },
+        {
+          "text": "your",
+          "startMs": 15388,
+          "endMs": 15538
+        },
+        {
+          "text": "juror",
+          "startMs": 15550,
+          "endMs": 15813
+        },
+        {
+          "text": "number?",
+          "startMs": 15825,
+          "endMs": 16275
+        },
+        {
+          "text": "It's",
+          "startMs": 17138,
+          "endMs": 17338
+        },
+        {
+          "text": "on",
+          "startMs": 17350,
+          "endMs": 17463
+        },
+        {
+          "text": "the",
+          "startMs": 17475,
+          "endMs": 17563
+        },
+        {
+          "text": "top",
+          "startMs": 17575,
+          "endMs": 17850
+        },
+        {
+          "text": "right",
+          "startMs": 17863,
+          "endMs": 18050
+        },
+        {
+          "text": "of",
+          "startMs": 18063,
+          "endMs": 18125
+        },
+        {
+          "text": "the",
+          "startMs": 18138,
+          "endMs": 18225
+        },
+        {
+          "text": "summons.",
+          "startMs": 18238,
+          "endMs": 18900
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "citizen",
+      "text": "Sure, it's four, seven, two, nine, one, six.",
+      "startMs": 20413,
+      "endMs": 24025,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 20413,
+          "endMs": 20813
+        },
+        {
+          "text": "it's",
+          "startMs": 20975,
+          "endMs": 21125
+        },
+        {
+          "text": "four,",
+          "startMs": 21138,
+          "endMs": 21488
+        },
+        {
+          "text": "seven,",
+          "startMs": 21638,
+          "endMs": 21988
+        },
+        {
+          "text": "two,",
+          "startMs": 22175,
+          "endMs": 22438
+        },
+        {
+          "text": "nine,",
+          "startMs": 22613,
+          "endMs": 22900
+        },
+        {
+          "text": "one,",
+          "startMs": 23113,
+          "endMs": 23350
+        },
+        {
+          "text": "six.",
+          "startMs": 23525,
+          "endMs": 24025
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "clerk",
+      "text": "Thank you, Mr. Brown. What's the reason for the request?",
+      "startMs": 25563,
+      "endMs": 29625,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 25563,
+          "endMs": 25850
+        },
+        {
+          "text": "you,",
+          "startMs": 25863,
+          "endMs": 26125
+        },
+        {
+          "text": "Mr.",
+          "startMs": 26313,
+          "endMs": 26600
+        },
+        {
+          "text": "Brown.",
+          "startMs": 26613,
+          "endMs": 27063
+        },
+        {
+          "text": "What's",
+          "startMs": 27925,
+          "endMs": 28188
+        },
+        {
+          "text": "the",
+          "startMs": 28200,
+          "endMs": 28300
+        },
+        {
+          "text": "reason",
+          "startMs": 28313,
+          "endMs": 28663
+        },
+        {
+          "text": "for",
+          "startMs": 28675,
+          "endMs": 28788
+        },
+        {
+          "text": "the",
+          "startMs": 28800,
+          "endMs": 28888
+        },
+        {
+          "text": "request?",
+          "startMs": 28900,
+          "endMs": 29625
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "citizen",
+      "text": "I'm a teacher, and that week is our state testing week. I'm responsible for giving the exams to two classes, and it would be very hard to find a substitute who's trained for it.",
+      "key": true,
+      "startMs": 31138,
+      "endMs": 40888,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 31138,
+          "endMs": 31363
+        },
+        {
+          "text": "a",
+          "startMs": 31388,
+          "endMs": 31450
+        },
+        {
+          "text": "teacher,",
+          "startMs": 31475,
+          "endMs": 31888
+        },
+        {
+          "text": "and",
+          "startMs": 32125,
+          "endMs": 32200
+        },
+        {
+          "text": "that",
+          "startMs": 32225,
+          "endMs": 32413
+        },
+        {
+          "text": "week",
+          "startMs": 32425,
+          "endMs": 32650
+        },
+        {
+          "text": "is",
+          "startMs": 32675,
+          "endMs": 32800
+        },
+        {
+          "text": "our",
+          "startMs": 32825,
+          "endMs": 32950
+        },
+        {
+          "text": "state",
+          "startMs": 32975,
+          "endMs": 33238
+        },
+        {
+          "text": "testing",
+          "startMs": 33263,
+          "endMs": 33650
+        },
+        {
+          "text": "week.",
+          "startMs": 33663,
+          "endMs": 33975
+        },
+        {
+          "text": "I'm",
+          "startMs": 34863,
+          "endMs": 35088
+        },
+        {
+          "text": "responsible",
+          "startMs": 35100,
+          "endMs": 35763
+        },
+        {
+          "text": "for",
+          "startMs": 35788,
+          "endMs": 35950
+        },
+        {
+          "text": "giving",
+          "startMs": 35975,
+          "endMs": 36263
+        },
+        {
+          "text": "the",
+          "startMs": 36288,
+          "endMs": 36363
+        },
+        {
+          "text": "exams",
+          "startMs": 36388,
+          "endMs": 36850
+        },
+        {
+          "text": "to",
+          "startMs": 36875,
+          "endMs": 36963
+        },
+        {
+          "text": "two",
+          "startMs": 36988,
+          "endMs": 37163
+        },
+        {
+          "text": "classes,",
+          "startMs": 37175,
+          "endMs": 37638
+        },
+        {
+          "text": "and",
+          "startMs": 37888,
+          "endMs": 38000
+        },
+        {
+          "text": "it",
+          "startMs": 38025,
+          "endMs": 38100
+        },
+        {
+          "text": "would",
+          "startMs": 38113,
+          "endMs": 38225
+        },
+        {
+          "text": "be",
+          "startMs": 38238,
+          "endMs": 38350
+        },
+        {
+          "text": "very",
+          "startMs": 38375,
+          "endMs": 38650
+        },
+        {
+          "text": "hard",
+          "startMs": 38675,
+          "endMs": 38913
+        },
+        {
+          "text": "to",
+          "startMs": 38925,
+          "endMs": 39000
+        },
+        {
+          "text": "find",
+          "startMs": 39025,
+          "endMs": 39250
+        },
+        {
+          "text": "a",
+          "startMs": 39263,
+          "endMs": 39313
+        },
+        {
+          "text": "substitute",
+          "startMs": 39338,
+          "endMs": 39963
+        },
+        {
+          "text": "who's",
+          "startMs": 39988,
+          "endMs": 40150
+        },
+        {
+          "text": "trained",
+          "startMs": 40175,
+          "endMs": 40475
+        },
+        {
+          "text": "for",
+          "startMs": 40500,
+          "endMs": 40713
+        },
+        {
+          "text": "it.",
+          "startMs": 40725,
+          "endMs": 40888
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "clerk",
+      "text": "I understand. Just so you know, work alone usually isn't enough for an excuse, but it can be a reason to postpone. You're not asking to be excused completely, right?",
+      "startMs": 42425,
+      "endMs": 53500,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 42425,
+          "endMs": 42600
+        },
+        {
+          "text": "understand.",
+          "startMs": 42613,
+          "endMs": 43350
+        },
+        {
+          "text": "Just",
+          "startMs": 44213,
+          "endMs": 44500
+        },
+        {
+          "text": "so",
+          "startMs": 44513,
+          "endMs": 44650
+        },
+        {
+          "text": "you",
+          "startMs": 44663,
+          "endMs": 44800
+        },
+        {
+          "text": "know,",
+          "startMs": 44813,
+          "endMs": 45175
+        },
+        {
+          "text": "work",
+          "startMs": 45425,
+          "endMs": 45625
+        },
+        {
+          "text": "alone",
+          "startMs": 45638,
+          "endMs": 45950
+        },
+        {
+          "text": "usually",
+          "startMs": 45963,
+          "endMs": 46413
+        },
+        {
+          "text": "isn't",
+          "startMs": 46425,
+          "endMs": 46700
+        },
+        {
+          "text": "enough",
+          "startMs": 46713,
+          "endMs": 46975
+        },
+        {
+          "text": "for",
+          "startMs": 46988,
+          "endMs": 47138
+        },
+        {
+          "text": "an",
+          "startMs": 47150,
+          "endMs": 47238
+        },
+        {
+          "text": "excuse,",
+          "startMs": 47250,
+          "endMs": 47900
+        },
+        {
+          "text": "but",
+          "startMs": 48063,
+          "endMs": 48200
+        },
+        {
+          "text": "it",
+          "startMs": 48213,
+          "endMs": 48300
+        },
+        {
+          "text": "can",
+          "startMs": 48313,
+          "endMs": 48450
+        },
+        {
+          "text": "be",
+          "startMs": 48463,
+          "endMs": 48588
+        },
+        {
+          "text": "a",
+          "startMs": 48600,
+          "endMs": 48663
+        },
+        {
+          "text": "reason",
+          "startMs": 48675,
+          "endMs": 49000
+        },
+        {
+          "text": "to",
+          "startMs": 49013,
+          "endMs": 49100
+        },
+        {
+          "text": "postpone.",
+          "startMs": 49113,
+          "endMs": 49875
+        },
+        {
+          "text": "You're",
+          "startMs": 50738,
+          "endMs": 50925
+        },
+        {
+          "text": "not",
+          "startMs": 50938,
+          "endMs": 51138
+        },
+        {
+          "text": "asking",
+          "startMs": 51150,
+          "endMs": 51500
+        },
+        {
+          "text": "to",
+          "startMs": 51513,
+          "endMs": 51588
+        },
+        {
+          "text": "be",
+          "startMs": 51600,
+          "endMs": 51713
+        },
+        {
+          "text": "excused",
+          "startMs": 51725,
+          "endMs": 52200
+        },
+        {
+          "text": "completely,",
+          "startMs": 52213,
+          "endMs": 52850
+        },
+        {
+          "text": "right?",
+          "startMs": 53050,
+          "endMs": 53500
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "citizen",
+      "text": "No, not at all. I'm happy to serve. I just need a different date. Summer would be ideal, since school is out.",
+      "key": true,
+      "startMs": 55013,
+      "endMs": 64175,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 55013,
+          "endMs": 55388
+        },
+        {
+          "text": "not",
+          "startMs": 55650,
+          "endMs": 55838
+        },
+        {
+          "text": "at",
+          "startMs": 55863,
+          "endMs": 55963
+        },
+        {
+          "text": "all.",
+          "startMs": 55988,
+          "endMs": 56388
+        },
+        {
+          "text": "I'm",
+          "startMs": 57263,
+          "endMs": 57500
+        },
+        {
+          "text": "happy",
+          "startMs": 57525,
+          "endMs": 57825
+        },
+        {
+          "text": "to",
+          "startMs": 57850,
+          "endMs": 57925
+        },
+        {
+          "text": "serve.",
+          "startMs": 57950,
+          "endMs": 58475
+        },
+        {
+          "text": "I",
+          "startMs": 59350,
+          "endMs": 59525
+        },
+        {
+          "text": "just",
+          "startMs": 59550,
+          "endMs": 59813
+        },
+        {
+          "text": "need",
+          "startMs": 59825,
+          "endMs": 60038
+        },
+        {
+          "text": "a",
+          "startMs": 60063,
+          "endMs": 60138
+        },
+        {
+          "text": "different",
+          "startMs": 60150,
+          "endMs": 60513
+        },
+        {
+          "text": "date.",
+          "startMs": 60538,
+          "endMs": 60900
+        },
+        {
+          "text": "Summer",
+          "startMs": 61763,
+          "endMs": 62188
+        },
+        {
+          "text": "would",
+          "startMs": 62213,
+          "endMs": 62350
+        },
+        {
+          "text": "be",
+          "startMs": 62375,
+          "endMs": 62513
+        },
+        {
+          "text": "ideal,",
+          "startMs": 62538,
+          "endMs": 62975
+        },
+        {
+          "text": "since",
+          "startMs": 63125,
+          "endMs": 63363
+        },
+        {
+          "text": "school",
+          "startMs": 63375,
+          "endMs": 63688
+        },
+        {
+          "text": "is",
+          "startMs": 63713,
+          "endMs": 63838
+        },
+        {
+          "text": "out.",
+          "startMs": 63863,
+          "endMs": 64175
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "clerk",
+      "text": "That's helpful. We can postpone up to six months. I have openings in June and July.",
+      "startMs": 65700,
+      "endMs": 72175,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 65700,
+          "endMs": 65988
+        },
+        {
+          "text": "helpful.",
+          "startMs": 66000,
+          "endMs": 66600
+        },
+        {
+          "text": "We",
+          "startMs": 67463,
+          "endMs": 67625
+        },
+        {
+          "text": "can",
+          "startMs": 67638,
+          "endMs": 67800
+        },
+        {
+          "text": "postpone",
+          "startMs": 67813,
+          "endMs": 68338
+        },
+        {
+          "text": "up",
+          "startMs": 68350,
+          "endMs": 68475
+        },
+        {
+          "text": "to",
+          "startMs": 68488,
+          "endMs": 68575
+        },
+        {
+          "text": "six",
+          "startMs": 68588,
+          "endMs": 68888
+        },
+        {
+          "text": "months.",
+          "startMs": 68900,
+          "endMs": 69438
+        },
+        {
+          "text": "I",
+          "startMs": 70300,
+          "endMs": 70438
+        },
+        {
+          "text": "have",
+          "startMs": 70450,
+          "endMs": 70613
+        },
+        {
+          "text": "openings",
+          "startMs": 70625,
+          "endMs": 71075
+        },
+        {
+          "text": "in",
+          "startMs": 71088,
+          "endMs": 71225
+        },
+        {
+          "text": "June",
+          "startMs": 71238,
+          "endMs": 71525
+        },
+        {
+          "text": "and",
+          "startMs": 71538,
+          "endMs": 71638
+        },
+        {
+          "text": "July.",
+          "startMs": 71650,
+          "endMs": 72175
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "citizen",
+      "text": "June twenty-third would be perfect. Is there anything you need from me to make it official?",
+      "startMs": 73688,
+      "endMs": 78913,
+      "words": [
+        {
+          "text": "June",
+          "startMs": 73688,
+          "endMs": 74038
+        },
+        {
+          "text": "twenty-third",
+          "startMs": 74063,
+          "endMs": 74713
+        },
+        {
+          "text": "would",
+          "startMs": 74738,
+          "endMs": 74888
+        },
+        {
+          "text": "be",
+          "startMs": 74900,
+          "endMs": 75013
+        },
+        {
+          "text": "perfect.",
+          "startMs": 75038,
+          "endMs": 75613
+        },
+        {
+          "text": "Is",
+          "startMs": 76488,
+          "endMs": 76688
+        },
+        {
+          "text": "there",
+          "startMs": 76713,
+          "endMs": 76900
+        },
+        {
+          "text": "anything",
+          "startMs": 76913,
+          "endMs": 77250
+        },
+        {
+          "text": "you",
+          "startMs": 77275,
+          "endMs": 77388
+        },
+        {
+          "text": "need",
+          "startMs": 77400,
+          "endMs": 77600
+        },
+        {
+          "text": "from",
+          "startMs": 77625,
+          "endMs": 77813
+        },
+        {
+          "text": "me",
+          "startMs": 77838,
+          "endMs": 77963
+        },
+        {
+          "text": "to",
+          "startMs": 77975,
+          "endMs": 78075
+        },
+        {
+          "text": "make",
+          "startMs": 78088,
+          "endMs": 78288
+        },
+        {
+          "text": "it",
+          "startMs": 78300,
+          "endMs": 78388
+        },
+        {
+          "text": "official?",
+          "startMs": 78413,
+          "endMs": 78913
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "clerk",
+      "text": "Yes. Please send a short letter from your principal confirming the testing dates. You can upload it on our website or email it.",
+      "startMs": 80438,
+      "endMs": 88700,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 80438,
+          "endMs": 81038
+        },
+        {
+          "text": "Please",
+          "startMs": 81900,
+          "endMs": 82163
+        },
+        {
+          "text": "send",
+          "startMs": 82175,
+          "endMs": 82363
+        },
+        {
+          "text": "a",
+          "startMs": 82375,
+          "endMs": 82413
+        },
+        {
+          "text": "short",
+          "startMs": 82425,
+          "endMs": 82738
+        },
+        {
+          "text": "letter",
+          "startMs": 82750,
+          "endMs": 83038
+        },
+        {
+          "text": "from",
+          "startMs": 83050,
+          "endMs": 83213
+        },
+        {
+          "text": "your",
+          "startMs": 83225,
+          "endMs": 83338
+        },
+        {
+          "text": "principal",
+          "startMs": 83350,
+          "endMs": 83888
+        },
+        {
+          "text": "confirming",
+          "startMs": 83900,
+          "endMs": 84425
+        },
+        {
+          "text": "the",
+          "startMs": 84438,
+          "endMs": 84525
+        },
+        {
+          "text": "testing",
+          "startMs": 84538,
+          "endMs": 84950
+        },
+        {
+          "text": "dates.",
+          "startMs": 84963,
+          "endMs": 85463
+        },
+        {
+          "text": "You",
+          "startMs": 86325,
+          "endMs": 86488
+        },
+        {
+          "text": "can",
+          "startMs": 86500,
+          "endMs": 86650
+        },
+        {
+          "text": "upload",
+          "startMs": 86663,
+          "endMs": 86988
+        },
+        {
+          "text": "it",
+          "startMs": 87000,
+          "endMs": 87088
+        },
+        {
+          "text": "on",
+          "startMs": 87100,
+          "endMs": 87213
+        },
+        {
+          "text": "our",
+          "startMs": 87225,
+          "endMs": 87338
+        },
+        {
+          "text": "website",
+          "startMs": 87350,
+          "endMs": 87900
+        },
+        {
+          "text": "or",
+          "startMs": 87913,
+          "endMs": 88038
+        },
+        {
+          "text": "email",
+          "startMs": 88050,
+          "endMs": 88413
+        },
+        {
+          "text": "it.",
+          "startMs": 88425,
+          "endMs": 88700
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "citizen",
+      "text": "No problem. I'll have it to you by the end of the week. Will I get a new summons in the mail?",
+      "key": true,
+      "startMs": 90213,
+      "endMs": 96638,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 90213,
+          "endMs": 90525
+        },
+        {
+          "text": "problem.",
+          "startMs": 90538,
+          "endMs": 91125
+        },
+        {
+          "text": "I'll",
+          "startMs": 91988,
+          "endMs": 92188
+        },
+        {
+          "text": "have",
+          "startMs": 92213,
+          "endMs": 92375
+        },
+        {
+          "text": "it",
+          "startMs": 92400,
+          "endMs": 92488
+        },
+        {
+          "text": "to",
+          "startMs": 92513,
+          "endMs": 92600
+        },
+        {
+          "text": "you",
+          "startMs": 92625,
+          "endMs": 92775
+        },
+        {
+          "text": "by",
+          "startMs": 92788,
+          "endMs": 92950
+        },
+        {
+          "text": "the",
+          "startMs": 92963,
+          "endMs": 93075
+        },
+        {
+          "text": "end",
+          "startMs": 93100,
+          "endMs": 93313
+        },
+        {
+          "text": "of",
+          "startMs": 93325,
+          "endMs": 93400
+        },
+        {
+          "text": "the",
+          "startMs": 93425,
+          "endMs": 93525
+        },
+        {
+          "text": "week.",
+          "startMs": 93550,
+          "endMs": 93900
+        },
+        {
+          "text": "Will",
+          "startMs": 94788,
+          "endMs": 95013
+        },
+        {
+          "text": "I",
+          "startMs": 95025,
+          "endMs": 95100
+        },
+        {
+          "text": "get",
+          "startMs": 95125,
+          "endMs": 95288
+        },
+        {
+          "text": "a",
+          "startMs": 95313,
+          "endMs": 95350
+        },
+        {
+          "text": "new",
+          "startMs": 95363,
+          "endMs": 95538
+        },
+        {
+          "text": "summons",
+          "startMs": 95563,
+          "endMs": 96000
+        },
+        {
+          "text": "in",
+          "startMs": 96025,
+          "endMs": 96100
+        },
+        {
+          "text": "the",
+          "startMs": 96125,
+          "endMs": 96213
+        },
+        {
+          "text": "mail?",
+          "startMs": 96225,
+          "endMs": 96638
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "clerk",
+      "text": "You'll get an email confirmation once we receive the letter, and a new summons about a month before your date. Please keep in mind that this is a one-time postponement.",
+      "startMs": 98163,
+      "endMs": 107313,
+      "words": [
+        {
+          "text": "You'll",
+          "startMs": 98163,
+          "endMs": 98375
+        },
+        {
+          "text": "get",
+          "startMs": 98388,
+          "endMs": 98538
+        },
+        {
+          "text": "an",
+          "startMs": 98550,
+          "endMs": 98675
+        },
+        {
+          "text": "email",
+          "startMs": 98688,
+          "endMs": 99038
+        },
+        {
+          "text": "confirmation",
+          "startMs": 99050,
+          "endMs": 99763
+        },
+        {
+          "text": "once",
+          "startMs": 99775,
+          "endMs": 100013
+        },
+        {
+          "text": "we",
+          "startMs": 100025,
+          "endMs": 100138
+        },
+        {
+          "text": "receive",
+          "startMs": 100150,
+          "endMs": 100475
+        },
+        {
+          "text": "the",
+          "startMs": 100488,
+          "endMs": 100588
+        },
+        {
+          "text": "letter,",
+          "startMs": 100600,
+          "endMs": 101000
+        },
+        {
+          "text": "and",
+          "startMs": 101250,
+          "endMs": 101338
+        },
+        {
+          "text": "a",
+          "startMs": 101350,
+          "endMs": 101388
+        },
+        {
+          "text": "new",
+          "startMs": 101400,
+          "endMs": 101600
+        },
+        {
+          "text": "summons",
+          "startMs": 101613,
+          "endMs": 102050
+        },
+        {
+          "text": "about",
+          "startMs": 102063,
+          "endMs": 102275
+        },
+        {
+          "text": "a",
+          "startMs": 102288,
+          "endMs": 102325
+        },
+        {
+          "text": "month",
+          "startMs": 102338,
+          "endMs": 102700
+        },
+        {
+          "text": "before",
+          "startMs": 102713,
+          "endMs": 103050
+        },
+        {
+          "text": "your",
+          "startMs": 103063,
+          "endMs": 103188
+        },
+        {
+          "text": "date.",
+          "startMs": 103200,
+          "endMs": 103675
+        },
+        {
+          "text": "Please",
+          "startMs": 104538,
+          "endMs": 104825
+        },
+        {
+          "text": "keep",
+          "startMs": 104838,
+          "endMs": 105038
+        },
+        {
+          "text": "in",
+          "startMs": 105050,
+          "endMs": 105163
+        },
+        {
+          "text": "mind",
+          "startMs": 105175,
+          "endMs": 105488
+        },
+        {
+          "text": "that",
+          "startMs": 105500,
+          "endMs": 105638
+        },
+        {
+          "text": "this",
+          "startMs": 105650,
+          "endMs": 105850
+        },
+        {
+          "text": "is",
+          "startMs": 105863,
+          "endMs": 105963
+        },
+        {
+          "text": "a",
+          "startMs": 105975,
+          "endMs": 106038
+        },
+        {
+          "text": "one-time",
+          "startMs": 106050,
+          "endMs": 106488
+        },
+        {
+          "text": "postponement.",
+          "startMs": 106500,
+          "endMs": 107313
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "citizen",
+      "text": "Understood. So no more changes after this one. Thank you for being so helpful.",
+      "key": true,
+      "startMs": 108825,
+      "endMs": 115188,
+      "words": [
+        {
+          "text": "Understood.",
+          "startMs": 108825,
+          "endMs": 109738
+        },
+        {
+          "text": "So",
+          "startMs": 110613,
+          "endMs": 110850
+        },
+        {
+          "text": "no",
+          "startMs": 110875,
+          "endMs": 111075
+        },
+        {
+          "text": "more",
+          "startMs": 111088,
+          "endMs": 111288
+        },
+        {
+          "text": "changes",
+          "startMs": 111300,
+          "endMs": 111775
+        },
+        {
+          "text": "after",
+          "startMs": 111800,
+          "endMs": 112063
+        },
+        {
+          "text": "this",
+          "startMs": 112075,
+          "endMs": 112250
+        },
+        {
+          "text": "one.",
+          "startMs": 112275,
+          "endMs": 112563
+        },
+        {
+          "text": "Thank",
+          "startMs": 113438,
+          "endMs": 113750
+        },
+        {
+          "text": "you",
+          "startMs": 113775,
+          "endMs": 113888
+        },
+        {
+          "text": "for",
+          "startMs": 113913,
+          "endMs": 114063
+        },
+        {
+          "text": "being",
+          "startMs": 114088,
+          "endMs": 114363
+        },
+        {
+          "text": "so",
+          "startMs": 114388,
+          "endMs": 114613
+        },
+        {
+          "text": "helpful.",
+          "startMs": 114638,
+          "endMs": 115188
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "clerk",
+      "text": "You're welcome. We appreciate people who call ahead instead of just not showing up.",
+      "startMs": 116713,
+      "endMs": 121763,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 116713,
+          "endMs": 116950
+        },
+        {
+          "text": "welcome.",
+          "startMs": 116963,
+          "endMs": 117525
+        },
+        {
+          "text": "We",
+          "startMs": 118388,
+          "endMs": 118563
+        },
+        {
+          "text": "appreciate",
+          "startMs": 118575,
+          "endMs": 119113
+        },
+        {
+          "text": "people",
+          "startMs": 119125,
+          "endMs": 119475
+        },
+        {
+          "text": "who",
+          "startMs": 119488,
+          "endMs": 119600
+        },
+        {
+          "text": "call",
+          "startMs": 119613,
+          "endMs": 119863
+        },
+        {
+          "text": "ahead",
+          "startMs": 119875,
+          "endMs": 120188
+        },
+        {
+          "text": "instead",
+          "startMs": 120200,
+          "endMs": 120600
+        },
+        {
+          "text": "of",
+          "startMs": 120613,
+          "endMs": 120688
+        },
+        {
+          "text": "just",
+          "startMs": 120700,
+          "endMs": 120925
+        },
+        {
+          "text": "not",
+          "startMs": 120938,
+          "endMs": 121138
+        },
+        {
+          "text": "showing",
+          "startMs": 121150,
+          "endMs": 121475
+        },
+        {
+          "text": "up.",
+          "startMs": 121488,
+          "endMs": 121763
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a conflict with a civic duty",
+    "Show you're willing to cooperate",
+    "Confirm the next steps and rules"
+  ],
+  "preListening": [
+    "Do people serve on juries in your country?",
+    "How would you ask to change the date of an official appointment?"
+  ],
+  "opinions": [
+    "Everyone should serve on a jury when called.",
+    "Work should be a valid reason to postpone jury duty.",
+    "Calling ahead shows respect for official rules."
+  ],
+  "vocabulary": [
+    {
+      "term": "jury duty",
+      "meaning": "The responsibility to serve on a jury.",
+      "example": "Postponing Jury Duty"
+    },
+    {
+      "term": "summons",
+      "meaning": "An official order to appear in court.",
+      "example": "a jury summons"
+    },
+    {
+      "term": "postpone",
+      "meaning": "Move to a later date.",
+      "example": "postponing it"
+    },
+    {
+      "term": "juror number",
+      "meaning": "An ID number for a person called to a jury.",
+      "example": "your juror number"
+    },
+    {
+      "term": "substitute",
+      "meaning": "A temporary teacher who replaces another.",
+      "example": "a substitute who's trained for it"
+    },
+    {
+      "term": "excused",
+      "meaning": "Officially allowed not to do something.",
+      "example": "asking to be excused completely"
+    },
+    {
+      "term": "serve",
+      "meaning": "Do your duty (on a jury, in the military).",
+      "example": "I'm happy to serve."
+    },
+    {
+      "term": "principal",
+      "meaning": "The head of a school.",
+      "example": "a short letter from your principal"
+    },
+    {
+      "term": "one-time",
+      "meaning": "Happening only once.",
+      "example": "a one-time postponement"
+    },
+    {
+      "term": "make it official",
+      "meaning": "Do what's needed so it's formally approved.",
+      "example": "to make it official",
+      "kind": "idiom"
+    },
+    {
+      "term": "call ahead",
+      "meaning": "Contact someone before you arrive or miss something.",
+      "example": "people who call ahead",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When is Guy's original jury date?",
+      "choices": [
+        "March fourteenth",
+        "June twenty-third",
+        "July first",
+        "December"
+      ],
+      "answer": 0,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why does he need to postpone?",
+      "choices": [
+        "He's sick",
+        "It's state testing week at his school",
+        "He's traveling",
+        "He has a court case"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What does he need to send?",
+      "choices": [
+        "A doctor's note",
+        "A letter from his principal",
+        "His passport",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "What rule does the clerk mention?",
+      "choices": [
+        "He can postpone many times",
+        "It's a one-time postponement",
+        "He must pay a fee",
+        "He must come in person"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "You need to change an official date but want to show you'll still cooperate. What can you say?",
+      "choices": [
+        "I'm happy to serve. I just need a different date.",
+        "I don't want to do it.",
+        "Can someone else go?"
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Postpone vs. excuse",
+      "body": "\"Postpone\" means moving to a later date. \"Excuse\" means not doing it at all. Asking to postpone is usually easier to get approved.",
+      "lineId": "l7"
+    },
+    {
+      "title": "Confirming rules",
+      "body": "\"So no more changes after this one\" repeats the rule in your own words. It shows you understood and prevents surprises later.",
+      "lineId": "l14"
+    }
+  ],
+  "postListening": [
+    "Ask to move an appointment: the date, the reason, and a better time.",
+    "Repeat a rule back: \"So…\""
+  ],
+  "retell": {
+    "prompt": "Tell a coworker what happened with your jury summons.",
+    "keyPoints": [
+      "summons during state testing week",
+      "postponed, not excused",
+      "new date June twenty-third",
+      "a letter from the principal; one-time only"
+    ]
+  },
+  "investigation": [
+    "Find out how jury duty works where you live, or in one US state.",
+    "Write a short, polite email asking to reschedule an official appointment."
+  ],
+  "related": [
+    "parking-ticket-appeal",
+    "scam-call"
+  ],
+  "durationMs": 122575
+}

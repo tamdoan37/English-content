@@ -1,0 +1,893 @@
+{
+  "id": "shoe-store",
+  "title": "Trying On Shoes",
+  "level": "beginner",
+  "topicId": "grocery-retail",
+  "summary": "Asking for a size, trying shoes on, and deciding.",
+  "sceneKey": "grocery_aisle",
+  "scene": {
+    "description": "A shoe store at the mall on a weekend."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Store Clerk"
+    },
+    {
+      "id": "shopper",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Shopper"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "clerk",
+      "text": "Hi there! Can I help you find anything?",
+      "startMs": 50,
+      "endMs": 3025,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 50,
+          "endMs": 300
+        },
+        {
+          "text": "there!",
+          "startMs": 313,
+          "endMs": 725
+        },
+        {
+          "text": "Can",
+          "startMs": 1600,
+          "endMs": 1813
+        },
+        {
+          "text": "I",
+          "startMs": 1838,
+          "endMs": 1925
+        },
+        {
+          "text": "help",
+          "startMs": 1950,
+          "endMs": 2150
+        },
+        {
+          "text": "you",
+          "startMs": 2163,
+          "endMs": 2288
+        },
+        {
+          "text": "find",
+          "startMs": 2300,
+          "endMs": 2588
+        },
+        {
+          "text": "anything?",
+          "startMs": 2613,
+          "endMs": 3025
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "shopper",
+      "text": "Yes, please. Do you have these running shoes in a size eight?",
+      "key": true,
+      "startMs": 4550,
+      "endMs": 8713,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 4550,
+          "endMs": 5075
+        },
+        {
+          "text": "please.",
+          "startMs": 5238,
+          "endMs": 5800
+        },
+        {
+          "text": "Do",
+          "startMs": 6663,
+          "endMs": 6775
+        },
+        {
+          "text": "you",
+          "startMs": 6788,
+          "endMs": 6875
+        },
+        {
+          "text": "have",
+          "startMs": 6888,
+          "endMs": 7013
+        },
+        {
+          "text": "these",
+          "startMs": 7025,
+          "endMs": 7238
+        },
+        {
+          "text": "running",
+          "startMs": 7250,
+          "endMs": 7513
+        },
+        {
+          "text": "shoes",
+          "startMs": 7525,
+          "endMs": 7800
+        },
+        {
+          "text": "in",
+          "startMs": 7813,
+          "endMs": 7900
+        },
+        {
+          "text": "a",
+          "startMs": 7913,
+          "endMs": 7963
+        },
+        {
+          "text": "size",
+          "startMs": 7975,
+          "endMs": 8325
+        },
+        {
+          "text": "eight?",
+          "startMs": 8338,
+          "endMs": 8713
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "clerk",
+      "text": "Let me check in the back. One moment.",
+      "startMs": 10225,
+      "endMs": 13438,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 10225,
+          "endMs": 10475
+        },
+        {
+          "text": "me",
+          "startMs": 10488,
+          "endMs": 10613
+        },
+        {
+          "text": "check",
+          "startMs": 10638,
+          "endMs": 10925
+        },
+        {
+          "text": "in",
+          "startMs": 10950,
+          "endMs": 11038
+        },
+        {
+          "text": "the",
+          "startMs": 11063,
+          "endMs": 11163
+        },
+        {
+          "text": "back.",
+          "startMs": 11175,
+          "endMs": 11588
+        },
+        {
+          "text": "One",
+          "startMs": 12450,
+          "endMs": 12813
+        },
+        {
+          "text": "moment.",
+          "startMs": 12838,
+          "endMs": 13438
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "clerk",
+      "text": "Here you go. Size eight in blue. We also have them in black.",
+      "startMs": 14963,
+      "endMs": 20188,
+      "words": [
+        {
+          "text": "Here",
+          "startMs": 14963,
+          "endMs": 15238
+        },
+        {
+          "text": "you",
+          "startMs": 15263,
+          "endMs": 15375
+        },
+        {
+          "text": "go.",
+          "startMs": 15400,
+          "endMs": 15763
+        },
+        {
+          "text": "Size",
+          "startMs": 16638,
+          "endMs": 17100
+        },
+        {
+          "text": "eight",
+          "startMs": 17125,
+          "endMs": 17300
+        },
+        {
+          "text": "in",
+          "startMs": 17313,
+          "endMs": 17438
+        },
+        {
+          "text": "blue.",
+          "startMs": 17450,
+          "endMs": 17800
+        },
+        {
+          "text": "We",
+          "startMs": 18675,
+          "endMs": 18888
+        },
+        {
+          "text": "also",
+          "startMs": 18913,
+          "endMs": 19188
+        },
+        {
+          "text": "have",
+          "startMs": 19213,
+          "endMs": 19425
+        },
+        {
+          "text": "them",
+          "startMs": 19450,
+          "endMs": 19600
+        },
+        {
+          "text": "in",
+          "startMs": 19613,
+          "endMs": 19725
+        },
+        {
+          "text": "black.",
+          "startMs": 19738,
+          "endMs": 20188
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "shopper",
+      "text": "Thanks. Can I try them on?",
+      "key": true,
+      "startMs": 21700,
+      "endMs": 24163,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 21700,
+          "endMs": 22300
+        },
+        {
+          "text": "Can",
+          "startMs": 23163,
+          "endMs": 23325
+        },
+        {
+          "text": "I",
+          "startMs": 23338,
+          "endMs": 23400
+        },
+        {
+          "text": "try",
+          "startMs": 23413,
+          "endMs": 23663
+        },
+        {
+          "text": "them",
+          "startMs": 23675,
+          "endMs": 23825
+        },
+        {
+          "text": "on?",
+          "startMs": 23838,
+          "endMs": 24163
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "clerk",
+      "text": "Of course. Have a seat right here. How do they feel?",
+      "startMs": 25675,
+      "endMs": 30350,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 25675,
+          "endMs": 25875
+        },
+        {
+          "text": "course.",
+          "startMs": 25900,
+          "endMs": 26413
+        },
+        {
+          "text": "Have",
+          "startMs": 27288,
+          "endMs": 27488
+        },
+        {
+          "text": "a",
+          "startMs": 27500,
+          "endMs": 27563
+        },
+        {
+          "text": "seat",
+          "startMs": 27588,
+          "endMs": 27900
+        },
+        {
+          "text": "right",
+          "startMs": 27913,
+          "endMs": 28100
+        },
+        {
+          "text": "here.",
+          "startMs": 28125,
+          "endMs": 28500
+        },
+        {
+          "text": "How",
+          "startMs": 29375,
+          "endMs": 29538
+        },
+        {
+          "text": "do",
+          "startMs": 29563,
+          "endMs": 29675
+        },
+        {
+          "text": "they",
+          "startMs": 29688,
+          "endMs": 29825
+        },
+        {
+          "text": "feel?",
+          "startMs": 29850,
+          "endMs": 30350
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "shopper",
+      "text": "They're a little tight in the front. Do you have a size eight and a half?",
+      "key": true,
+      "startMs": 31875,
+      "endMs": 36025,
+      "words": [
+        {
+          "text": "They're",
+          "startMs": 31875,
+          "endMs": 32075
+        },
+        {
+          "text": "a",
+          "startMs": 32088,
+          "endMs": 32150
+        },
+        {
+          "text": "little",
+          "startMs": 32163,
+          "endMs": 32425
+        },
+        {
+          "text": "tight",
+          "startMs": 32438,
+          "endMs": 32750
+        },
+        {
+          "text": "in",
+          "startMs": 32763,
+          "endMs": 32850
+        },
+        {
+          "text": "the",
+          "startMs": 32863,
+          "endMs": 32938
+        },
+        {
+          "text": "front.",
+          "startMs": 32950,
+          "endMs": 33463
+        },
+        {
+          "text": "Do",
+          "startMs": 34325,
+          "endMs": 34438
+        },
+        {
+          "text": "you",
+          "startMs": 34450,
+          "endMs": 34525
+        },
+        {
+          "text": "have",
+          "startMs": 34538,
+          "endMs": 34650
+        },
+        {
+          "text": "a",
+          "startMs": 34663,
+          "endMs": 34725
+        },
+        {
+          "text": "size",
+          "startMs": 34738,
+          "endMs": 35125
+        },
+        {
+          "text": "eight",
+          "startMs": 35138,
+          "endMs": 35313
+        },
+        {
+          "text": "and",
+          "startMs": 35325,
+          "endMs": 35450
+        },
+        {
+          "text": "a",
+          "startMs": 35463,
+          "endMs": 35500
+        },
+        {
+          "text": "half?",
+          "startMs": 35513,
+          "endMs": 36025
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "clerk",
+      "text": "Sure. Try these. Walk around a bit.",
+      "startMs": 37538,
+      "endMs": 41775,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 37538,
+          "endMs": 38125
+        },
+        {
+          "text": "Try",
+          "startMs": 38975,
+          "endMs": 39288
+        },
+        {
+          "text": "these.",
+          "startMs": 39300,
+          "endMs": 39800
+        },
+        {
+          "text": "Walk",
+          "startMs": 40663,
+          "endMs": 40988
+        },
+        {
+          "text": "around",
+          "startMs": 41000,
+          "endMs": 41338
+        },
+        {
+          "text": "a",
+          "startMs": 41363,
+          "endMs": 41413
+        },
+        {
+          "text": "bit.",
+          "startMs": 41425,
+          "endMs": 41775
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "shopper",
+      "text": "Much better. These fit like a glove. How much are they?",
+      "startMs": 43288,
+      "endMs": 48038,
+      "words": [
+        {
+          "text": "Much",
+          "startMs": 43288,
+          "endMs": 43625
+        },
+        {
+          "text": "better.",
+          "startMs": 43638,
+          "endMs": 44100
+        },
+        {
+          "text": "These",
+          "startMs": 44963,
+          "endMs": 45250
+        },
+        {
+          "text": "fit",
+          "startMs": 45263,
+          "endMs": 45463
+        },
+        {
+          "text": "like",
+          "startMs": 45475,
+          "endMs": 45663
+        },
+        {
+          "text": "a",
+          "startMs": 45675,
+          "endMs": 45738
+        },
+        {
+          "text": "glove.",
+          "startMs": 45750,
+          "endMs": 46263
+        },
+        {
+          "text": "How",
+          "startMs": 47125,
+          "endMs": 47313
+        },
+        {
+          "text": "much",
+          "startMs": 47325,
+          "endMs": 47550
+        },
+        {
+          "text": "are",
+          "startMs": 47563,
+          "endMs": 47688
+        },
+        {
+          "text": "they?",
+          "startMs": 47700,
+          "endMs": 48038
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "clerk",
+      "text": "They're seventy-nine dollars, but they're twenty percent off today.",
+      "startMs": 49550,
+      "endMs": 52738,
+      "words": [
+        {
+          "text": "They're",
+          "startMs": 49550,
+          "endMs": 49750
+        },
+        {
+          "text": "seventy-nine",
+          "startMs": 49775,
+          "endMs": 50363
+        },
+        {
+          "text": "dollars,",
+          "startMs": 50388,
+          "endMs": 50825
+        },
+        {
+          "text": "but",
+          "startMs": 51000,
+          "endMs": 51138
+        },
+        {
+          "text": "they're",
+          "startMs": 51150,
+          "endMs": 51313
+        },
+        {
+          "text": "twenty",
+          "startMs": 51338,
+          "endMs": 51638
+        },
+        {
+          "text": "percent",
+          "startMs": 51663,
+          "endMs": 52063
+        },
+        {
+          "text": "off",
+          "startMs": 52075,
+          "endMs": 52263
+        },
+        {
+          "text": "today.",
+          "startMs": 52288,
+          "endMs": 52738
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "shopper",
+      "text": "Great. I'll take them. Can I keep them on?",
+      "key": true,
+      "startMs": 54275,
+      "endMs": 58375,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 54275,
+          "endMs": 54838
+        },
+        {
+          "text": "I'll",
+          "startMs": 55700,
+          "endMs": 55875
+        },
+        {
+          "text": "take",
+          "startMs": 55888,
+          "endMs": 56150
+        },
+        {
+          "text": "them.",
+          "startMs": 56163,
+          "endMs": 56513
+        },
+        {
+          "text": "Can",
+          "startMs": 57375,
+          "endMs": 57538
+        },
+        {
+          "text": "I",
+          "startMs": 57550,
+          "endMs": 57625
+        },
+        {
+          "text": "keep",
+          "startMs": 57638,
+          "endMs": 57875
+        },
+        {
+          "text": "them",
+          "startMs": 57888,
+          "endMs": 58025
+        },
+        {
+          "text": "on?",
+          "startMs": 58038,
+          "endMs": 58375
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "clerk",
+      "text": "No problem. I'll put your old shoes in the box. You're good to go!",
+      "startMs": 59888,
+      "endMs": 65338,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 59888,
+          "endMs": 60200
+        },
+        {
+          "text": "problem.",
+          "startMs": 60213,
+          "endMs": 60800
+        },
+        {
+          "text": "I'll",
+          "startMs": 61663,
+          "endMs": 61875
+        },
+        {
+          "text": "put",
+          "startMs": 61900,
+          "endMs": 62075
+        },
+        {
+          "text": "your",
+          "startMs": 62100,
+          "endMs": 62275
+        },
+        {
+          "text": "old",
+          "startMs": 62300,
+          "endMs": 62463
+        },
+        {
+          "text": "shoes",
+          "startMs": 62488,
+          "endMs": 62825
+        },
+        {
+          "text": "in",
+          "startMs": 62850,
+          "endMs": 62913
+        },
+        {
+          "text": "the",
+          "startMs": 62938,
+          "endMs": 63038
+        },
+        {
+          "text": "box.",
+          "startMs": 63050,
+          "endMs": 63525
+        },
+        {
+          "text": "You're",
+          "startMs": 64400,
+          "endMs": 64638
+        },
+        {
+          "text": "good",
+          "startMs": 64663,
+          "endMs": 64838
+        },
+        {
+          "text": "to",
+          "startMs": 64863,
+          "endMs": 64950
+        },
+        {
+          "text": "go!",
+          "startMs": 64975,
+          "endMs": 65338
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for a size and color",
+    "Say how shoes feel",
+    "Decide to buy"
+  ],
+  "preListening": [
+    "What size shoes do you wear?",
+    "What do you check when you try on shoes?"
+  ],
+  "opinions": [
+    "It's better to buy shoes in a store than online.",
+    "Comfort is more important than style.",
+    "Sales make shopping more fun."
+  ],
+  "vocabulary": [
+    {
+      "term": "size",
+      "meaning": "How big something is.",
+      "example": "a size eight"
+    },
+    {
+      "term": "try on",
+      "meaning": "Put on clothes or shoes to see if they fit.",
+      "example": "Can I try them on?"
+    },
+    {
+      "term": "tight",
+      "meaning": "Too small; pressing on you.",
+      "example": "a little tight in the front"
+    },
+    {
+      "term": "in the back",
+      "meaning": "In the storage room of a store.",
+      "example": "Let me check in the back."
+    },
+    {
+      "term": "percent off",
+      "meaning": "A discount.",
+      "example": "twenty percent off today"
+    },
+    {
+      "term": "fit like a glove",
+      "meaning": "Fit perfectly.",
+      "example": "These fit like a glove.",
+      "kind": "idiom"
+    },
+    {
+      "term": "good to go",
+      "meaning": "Ready to leave.",
+      "example": "You're good to go!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What size does Jenny ask for first?",
+      "choices": [
+        "Seven",
+        "Eight",
+        "Eight and a half",
+        "Nine"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What's wrong with the first pair?",
+      "choices": [
+        "Too big",
+        "A little tight in the front",
+        "Wrong color",
+        "Too expensive"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "How much are the shoes before the discount?",
+      "choices": [
+        "Fifty-nine dollars",
+        "Seventy-nine dollars",
+        "Ninety dollars",
+        "Twenty dollars"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "The clerk asks how the shoes feel and they're too small. What do you say?",
+      "choices": [
+        "They're a little tight. Do you have a bigger size?",
+        "I'll take them.",
+        "Yes, please."
+      ],
+      "answer": 0,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Half sizes",
+      "body": "US shoe sizes come in halves, like eight and a half. Women's and men's sizes are different, so ask if you're not sure.",
+      "lineId": "l7"
+    }
+  ],
+  "postListening": [
+    "Ask for something in your size and a different color.",
+    "Say how something feels: tight, loose or perfect."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your new shoes.",
+    "keyPoints": [
+      "running shoes",
+      "size eight was tight",
+      "eight and a half fit",
+      "twenty percent off"
+    ]
+  },
+  "investigation": [
+    "Find your shoe size in US sizes.",
+    "Learn three words for shoe types: sneakers, boots, sandals."
+  ],
+  "related": [
+    "store-return",
+    "finding-a-product"
+  ],
+  "nextChallenge": "price-match",
+  "durationMs": 66163
+}

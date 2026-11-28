@@ -1,0 +1,1157 @@
+{
+  "id": "phone-plan-upgrade",
+  "title": "Changing a Phone Plan",
+  "level": "intermediate",
+  "topicId": "grocery-retail",
+  "summary": "Switching to a better phone plan without surprise fees.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A mobile phone store in a shopping mall."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "rep",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Store Representative"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "rep",
+      "text": "Hi, welcome in. What brings you by today?",
+      "startMs": 50,
+      "endMs": 3563,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 50,
+          "endMs": 425
+        },
+        {
+          "text": "welcome",
+          "startMs": 663,
+          "endMs": 1038
+        },
+        {
+          "text": "in.",
+          "startMs": 1050,
+          "endMs": 1363
+        },
+        {
+          "text": "What",
+          "startMs": 2238,
+          "endMs": 2500
+        },
+        {
+          "text": "brings",
+          "startMs": 2513,
+          "endMs": 2775
+        },
+        {
+          "text": "you",
+          "startMs": 2788,
+          "endMs": 2875
+        },
+        {
+          "text": "by",
+          "startMs": 2888,
+          "endMs": 3063
+        },
+        {
+          "text": "today?",
+          "startMs": 3075,
+          "endMs": 3563
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Hi. I keep running out of data before the end of the month, so I think I need a different plan.",
+      "key": true,
+      "startMs": 5088,
+      "endMs": 10475,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 5088,
+          "endMs": 5538
+        },
+        {
+          "text": "I",
+          "startMs": 6388,
+          "endMs": 6538
+        },
+        {
+          "text": "keep",
+          "startMs": 6550,
+          "endMs": 6750
+        },
+        {
+          "text": "running",
+          "startMs": 6763,
+          "endMs": 7013
+        },
+        {
+          "text": "out",
+          "startMs": 7025,
+          "endMs": 7125
+        },
+        {
+          "text": "of",
+          "startMs": 7138,
+          "endMs": 7238
+        },
+        {
+          "text": "data",
+          "startMs": 7250,
+          "endMs": 7550
+        },
+        {
+          "text": "before",
+          "startMs": 7563,
+          "endMs": 7938
+        },
+        {
+          "text": "the",
+          "startMs": 7950,
+          "endMs": 8025
+        },
+        {
+          "text": "end",
+          "startMs": 8038,
+          "endMs": 8213
+        },
+        {
+          "text": "of",
+          "startMs": 8225,
+          "endMs": 8288
+        },
+        {
+          "text": "the",
+          "startMs": 8300,
+          "endMs": 8363
+        },
+        {
+          "text": "month,",
+          "startMs": 8375,
+          "endMs": 8663
+        },
+        {
+          "text": "so",
+          "startMs": 8838,
+          "endMs": 9013
+        },
+        {
+          "text": "I",
+          "startMs": 9025,
+          "endMs": 9088
+        },
+        {
+          "text": "think",
+          "startMs": 9100,
+          "endMs": 9338
+        },
+        {
+          "text": "I",
+          "startMs": 9350,
+          "endMs": 9388
+        },
+        {
+          "text": "need",
+          "startMs": 9400,
+          "endMs": 9613
+        },
+        {
+          "text": "a",
+          "startMs": 9625,
+          "endMs": 9700
+        },
+        {
+          "text": "different",
+          "startMs": 9713,
+          "endMs": 10000
+        },
+        {
+          "text": "plan.",
+          "startMs": 10013,
+          "endMs": 10475
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "rep",
+      "text": "Sure, let's take a look. Right now you're on the five gig plan for thirty-five a month.",
+      "startMs": 12000,
+      "endMs": 17663,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 12000,
+          "endMs": 12500
+        },
+        {
+          "text": "let's",
+          "startMs": 12675,
+          "endMs": 12913
+        },
+        {
+          "text": "take",
+          "startMs": 12925,
+          "endMs": 13125
+        },
+        {
+          "text": "a",
+          "startMs": 13138,
+          "endMs": 13188
+        },
+        {
+          "text": "look.",
+          "startMs": 13200,
+          "endMs": 13625
+        },
+        {
+          "text": "Right",
+          "startMs": 14488,
+          "endMs": 14800
+        },
+        {
+          "text": "now",
+          "startMs": 14813,
+          "endMs": 15013
+        },
+        {
+          "text": "you're",
+          "startMs": 15025,
+          "endMs": 15200
+        },
+        {
+          "text": "on",
+          "startMs": 15213,
+          "endMs": 15338
+        },
+        {
+          "text": "the",
+          "startMs": 15350,
+          "endMs": 15425
+        },
+        {
+          "text": "five",
+          "startMs": 15438,
+          "endMs": 15763
+        },
+        {
+          "text": "gig",
+          "startMs": 15775,
+          "endMs": 15988
+        },
+        {
+          "text": "plan",
+          "startMs": 16000,
+          "endMs": 16363
+        },
+        {
+          "text": "for",
+          "startMs": 16375,
+          "endMs": 16525
+        },
+        {
+          "text": "thirty-five",
+          "startMs": 16538,
+          "endMs": 17125
+        },
+        {
+          "text": "a",
+          "startMs": 17138,
+          "endMs": 17200
+        },
+        {
+          "text": "month.",
+          "startMs": 17213,
+          "endMs": 17663
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Right. And I'm usually out by the twentieth.",
+      "direction": "frustrated",
+      "startMs": 19188,
+      "endMs": 21975,
+      "words": [
+        {
+          "text": "Right.",
+          "startMs": 19188,
+          "endMs": 19563
+        },
+        {
+          "text": "And",
+          "startMs": 20413,
+          "endMs": 20525
+        },
+        {
+          "text": "I'm",
+          "startMs": 20538,
+          "endMs": 20638
+        },
+        {
+          "text": "usually",
+          "startMs": 20650,
+          "endMs": 21025
+        },
+        {
+          "text": "out",
+          "startMs": 21038,
+          "endMs": 21175
+        },
+        {
+          "text": "by",
+          "startMs": 21188,
+          "endMs": 21288
+        },
+        {
+          "text": "the",
+          "startMs": 21300,
+          "endMs": 21388
+        },
+        {
+          "text": "twentieth.",
+          "startMs": 21400,
+          "endMs": 21975
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "rep",
+      "text": "Then you'd probably be better off with unlimited. It's fifty a month, or forty-five if you sign up for autopay.",
+      "startMs": 23500,
+      "endMs": 30388,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 23500,
+          "endMs": 23763
+        },
+        {
+          "text": "you'd",
+          "startMs": 23775,
+          "endMs": 23925
+        },
+        {
+          "text": "probably",
+          "startMs": 23938,
+          "endMs": 24413
+        },
+        {
+          "text": "be",
+          "startMs": 24425,
+          "endMs": 24563
+        },
+        {
+          "text": "better",
+          "startMs": 24575,
+          "endMs": 24875
+        },
+        {
+          "text": "off",
+          "startMs": 24888,
+          "endMs": 25138
+        },
+        {
+          "text": "with",
+          "startMs": 25150,
+          "endMs": 25300
+        },
+        {
+          "text": "unlimited.",
+          "startMs": 25313,
+          "endMs": 25988
+        },
+        {
+          "text": "It's",
+          "startMs": 26863,
+          "endMs": 27125
+        },
+        {
+          "text": "fifty",
+          "startMs": 27138,
+          "endMs": 27450
+        },
+        {
+          "text": "a",
+          "startMs": 27463,
+          "endMs": 27513
+        },
+        {
+          "text": "month,",
+          "startMs": 27525,
+          "endMs": 27863
+        },
+        {
+          "text": "or",
+          "startMs": 28075,
+          "endMs": 28238
+        },
+        {
+          "text": "forty-five",
+          "startMs": 28250,
+          "endMs": 28938
+        },
+        {
+          "text": "if",
+          "startMs": 28950,
+          "endMs": 29038
+        },
+        {
+          "text": "you",
+          "startMs": 29050,
+          "endMs": 29150
+        },
+        {
+          "text": "sign",
+          "startMs": 29163,
+          "endMs": 29438
+        },
+        {
+          "text": "up",
+          "startMs": 29450,
+          "endMs": 29588
+        },
+        {
+          "text": "for",
+          "startMs": 29600,
+          "endMs": 29788
+        },
+        {
+          "text": "autopay.",
+          "startMs": 29800,
+          "endMs": 30388
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "Is there a contract? I don't want to be locked in.",
+      "key": true,
+      "startMs": 31913,
+      "endMs": 35113,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 31913,
+          "endMs": 32113
+        },
+        {
+          "text": "there",
+          "startMs": 32125,
+          "endMs": 32313
+        },
+        {
+          "text": "a",
+          "startMs": 32325,
+          "endMs": 32375
+        },
+        {
+          "text": "contract?",
+          "startMs": 32388,
+          "endMs": 33063
+        },
+        {
+          "text": "I",
+          "startMs": 33938,
+          "endMs": 34050
+        },
+        {
+          "text": "don't",
+          "startMs": 34063,
+          "endMs": 34200
+        },
+        {
+          "text": "want",
+          "startMs": 34213,
+          "endMs": 34325
+        },
+        {
+          "text": "to",
+          "startMs": 34338,
+          "endMs": 34375
+        },
+        {
+          "text": "be",
+          "startMs": 34388,
+          "endMs": 34513
+        },
+        {
+          "text": "locked",
+          "startMs": 34525,
+          "endMs": 34838
+        },
+        {
+          "text": "in.",
+          "startMs": 34850,
+          "endMs": 35113
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "rep",
+      "text": "Nope, it's month-to-month. You can switch back or cancel whenever you want.",
+      "startMs": 36638,
+      "endMs": 41575,
+      "words": [
+        {
+          "text": "Nope,",
+          "startMs": 36638,
+          "endMs": 37063
+        },
+        {
+          "text": "it's",
+          "startMs": 37225,
+          "endMs": 37413
+        },
+        {
+          "text": "month-to-month.",
+          "startMs": 37425,
+          "endMs": 38163
+        },
+        {
+          "text": "You",
+          "startMs": 39025,
+          "endMs": 39200
+        },
+        {
+          "text": "can",
+          "startMs": 39213,
+          "endMs": 39388
+        },
+        {
+          "text": "switch",
+          "startMs": 39400,
+          "endMs": 39738
+        },
+        {
+          "text": "back",
+          "startMs": 39750,
+          "endMs": 40038
+        },
+        {
+          "text": "or",
+          "startMs": 40050,
+          "endMs": 40163
+        },
+        {
+          "text": "cancel",
+          "startMs": 40175,
+          "endMs": 40588
+        },
+        {
+          "text": "whenever",
+          "startMs": 40600,
+          "endMs": 40975
+        },
+        {
+          "text": "you",
+          "startMs": 40988,
+          "endMs": 41113
+        },
+        {
+          "text": "want.",
+          "startMs": 41125,
+          "endMs": 41575
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Okay. Are there any extra fees I should know about?",
+      "key": true,
+      "startMs": 43088,
+      "endMs": 46650,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 43088,
+          "endMs": 43625
+        },
+        {
+          "text": "Are",
+          "startMs": 44475,
+          "endMs": 44600
+        },
+        {
+          "text": "there",
+          "startMs": 44613,
+          "endMs": 44800
+        },
+        {
+          "text": "any",
+          "startMs": 44813,
+          "endMs": 45038
+        },
+        {
+          "text": "extra",
+          "startMs": 45050,
+          "endMs": 45350
+        },
+        {
+          "text": "fees",
+          "startMs": 45363,
+          "endMs": 45700
+        },
+        {
+          "text": "I",
+          "startMs": 45713,
+          "endMs": 45825
+        },
+        {
+          "text": "should",
+          "startMs": 45838,
+          "endMs": 46050
+        },
+        {
+          "text": "know",
+          "startMs": 46063,
+          "endMs": 46250
+        },
+        {
+          "text": "about?",
+          "startMs": 46263,
+          "endMs": 46650
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "rep",
+      "text": "Normally there's a twenty-dollar change fee, but I can waive it today.",
+      "startMs": 48175,
+      "endMs": 51763,
+      "words": [
+        {
+          "text": "Normally",
+          "startMs": 48175,
+          "endMs": 48688
+        },
+        {
+          "text": "there's",
+          "startMs": 48700,
+          "endMs": 48888
+        },
+        {
+          "text": "a",
+          "startMs": 48900,
+          "endMs": 48963
+        },
+        {
+          "text": "twenty-dollar",
+          "startMs": 48975,
+          "endMs": 49650
+        },
+        {
+          "text": "change",
+          "startMs": 49663,
+          "endMs": 50013
+        },
+        {
+          "text": "fee,",
+          "startMs": 50025,
+          "endMs": 50313
+        },
+        {
+          "text": "but",
+          "startMs": 50525,
+          "endMs": 50663
+        },
+        {
+          "text": "I",
+          "startMs": 50675,
+          "endMs": 50750
+        },
+        {
+          "text": "can",
+          "startMs": 50763,
+          "endMs": 50925
+        },
+        {
+          "text": "waive",
+          "startMs": 50938,
+          "endMs": 51163
+        },
+        {
+          "text": "it",
+          "startMs": 51175,
+          "endMs": 51263
+        },
+        {
+          "text": "today.",
+          "startMs": 51275,
+          "endMs": 51763
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "That's great. Will I keep the same phone number?",
+      "startMs": 53288,
+      "endMs": 56575,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 53288,
+          "endMs": 53625
+        },
+        {
+          "text": "great.",
+          "startMs": 53638,
+          "endMs": 54025
+        },
+        {
+          "text": "Will",
+          "startMs": 54888,
+          "endMs": 55063
+        },
+        {
+          "text": "I",
+          "startMs": 55075,
+          "endMs": 55188
+        },
+        {
+          "text": "keep",
+          "startMs": 55200,
+          "endMs": 55413
+        },
+        {
+          "text": "the",
+          "startMs": 55425,
+          "endMs": 55525
+        },
+        {
+          "text": "same",
+          "startMs": 55538,
+          "endMs": 55838
+        },
+        {
+          "text": "phone",
+          "startMs": 55850,
+          "endMs": 56125
+        },
+        {
+          "text": "number?",
+          "startMs": 56138,
+          "endMs": 56575
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "rep",
+      "text": "Absolutely. Nothing changes except your plan. It'll kick in at the start of your next billing cycle.",
+      "startMs": 58088,
+      "endMs": 65275,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 58088,
+          "endMs": 59000
+        },
+        {
+          "text": "Nothing",
+          "startMs": 59863,
+          "endMs": 60313
+        },
+        {
+          "text": "changes",
+          "startMs": 60325,
+          "endMs": 60788
+        },
+        {
+          "text": "except",
+          "startMs": 60800,
+          "endMs": 61225
+        },
+        {
+          "text": "your",
+          "startMs": 61238,
+          "endMs": 61363
+        },
+        {
+          "text": "plan.",
+          "startMs": 61375,
+          "endMs": 61863
+        },
+        {
+          "text": "It'll",
+          "startMs": 62738,
+          "endMs": 63000
+        },
+        {
+          "text": "kick",
+          "startMs": 63013,
+          "endMs": 63263
+        },
+        {
+          "text": "in",
+          "startMs": 63275,
+          "endMs": 63438
+        },
+        {
+          "text": "at",
+          "startMs": 63450,
+          "endMs": 63513
+        },
+        {
+          "text": "the",
+          "startMs": 63525,
+          "endMs": 63613
+        },
+        {
+          "text": "start",
+          "startMs": 63625,
+          "endMs": 63913
+        },
+        {
+          "text": "of",
+          "startMs": 63925,
+          "endMs": 63988
+        },
+        {
+          "text": "your",
+          "startMs": 64000,
+          "endMs": 64113
+        },
+        {
+          "text": "next",
+          "startMs": 64125,
+          "endMs": 64475
+        },
+        {
+          "text": "billing",
+          "startMs": 64488,
+          "endMs": 64788
+        },
+        {
+          "text": "cycle.",
+          "startMs": 64800,
+          "endMs": 65275
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "So the twenty-fifth?",
+      "startMs": 66800,
+      "endMs": 67963,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 66800,
+          "endMs": 67050
+        },
+        {
+          "text": "the",
+          "startMs": 67063,
+          "endMs": 67175
+        },
+        {
+          "text": "twenty-fifth?",
+          "startMs": 67188,
+          "endMs": 67963
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "rep",
+      "text": "Exactly. You'll get a text to confirm, and the new price will show up on your next bill.",
+      "startMs": 69488,
+      "endMs": 75263,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 69488,
+          "endMs": 70363
+        },
+        {
+          "text": "You'll",
+          "startMs": 71225,
+          "endMs": 71438
+        },
+        {
+          "text": "get",
+          "startMs": 71450,
+          "endMs": 71600
+        },
+        {
+          "text": "a",
+          "startMs": 71613,
+          "endMs": 71675
+        },
+        {
+          "text": "text",
+          "startMs": 71688,
+          "endMs": 72025
+        },
+        {
+          "text": "to",
+          "startMs": 72038,
+          "endMs": 72100
+        },
+        {
+          "text": "confirm,",
+          "startMs": 72113,
+          "endMs": 72625
+        },
+        {
+          "text": "and",
+          "startMs": 72888,
+          "endMs": 72975
+        },
+        {
+          "text": "the",
+          "startMs": 72988,
+          "endMs": 73088
+        },
+        {
+          "text": "new",
+          "startMs": 73100,
+          "endMs": 73300
+        },
+        {
+          "text": "price",
+          "startMs": 73313,
+          "endMs": 73713
+        },
+        {
+          "text": "will",
+          "startMs": 73725,
+          "endMs": 73850
+        },
+        {
+          "text": "show",
+          "startMs": 73863,
+          "endMs": 74150
+        },
+        {
+          "text": "up",
+          "startMs": 74163,
+          "endMs": 74313
+        },
+        {
+          "text": "on",
+          "startMs": 74325,
+          "endMs": 74463
+        },
+        {
+          "text": "your",
+          "startMs": 74475,
+          "endMs": 74575
+        },
+        {
+          "text": "next",
+          "startMs": 74588,
+          "endMs": 74900
+        },
+        {
+          "text": "bill.",
+          "startMs": 74913,
+          "endMs": 75263
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "Sounds good. Let's do it.",
+      "key": true,
+      "startMs": 76788,
+      "endMs": 79250,
+      "words": [
+        {
+          "text": "Sounds",
+          "startMs": 76788,
+          "endMs": 77263
+        },
+        {
+          "text": "good.",
+          "startMs": 77275,
+          "endMs": 77675
+        },
+        {
+          "text": "Let's",
+          "startMs": 78538,
+          "endMs": 78850
+        },
+        {
+          "text": "do",
+          "startMs": 78863,
+          "endMs": 79088
+        },
+        {
+          "text": "it.",
+          "startMs": 79100,
+          "endMs": 79250
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a problem with your service",
+    "Ask about contracts and hidden fees",
+    "Confirm when a change starts"
+  ],
+  "preListening": [
+    "What's the most important thing to you in a phone plan?",
+    "Have you ever been surprised by a fee on a bill?"
+  ],
+  "opinions": [
+    "Unlimited data is worth paying more for.",
+    "Autopay discounts are a good deal.",
+    "Phone companies make their plans confusing on purpose."
+  ],
+  "vocabulary": [
+    {
+      "term": "run out of (something)",
+      "meaning": "Use all of something so none is left.",
+      "example": "I keep running out of data."
+    },
+    {
+      "term": "gig",
+      "meaning": "Short for gigabyte, an amount of data.",
+      "example": "the five gig plan"
+    },
+    {
+      "term": "autopay",
+      "meaning": "Paying a bill automatically every month.",
+      "example": "forty-five if you sign up for autopay"
+    },
+    {
+      "term": "contract",
+      "meaning": "A legal agreement to stay for a set time.",
+      "example": "Is there a contract?"
+    },
+    {
+      "term": "month-to-month",
+      "meaning": "With no long-term contract.",
+      "example": "It's month-to-month."
+    },
+    {
+      "term": "waive (a fee)",
+      "meaning": "Not charge it.",
+      "example": "I can waive it today."
+    },
+    {
+      "term": "billing cycle",
+      "meaning": "The period of time one bill covers.",
+      "example": "the start of your next billing cycle"
+    },
+    {
+      "term": "locked in",
+      "meaning": "Stuck in an agreement you can't leave easily.",
+      "example": "I don't want to be locked in.",
+      "kind": "idiom"
+    },
+    {
+      "term": "kick in",
+      "meaning": "Start working or take effect.",
+      "example": "It'll kick in at the start of your next billing cycle.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Davis's problem?",
+      "choices": [
+        "His phone is broken",
+        "He runs out of data",
+        "His bill is wrong",
+        "He lost his phone"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How much is the unlimited plan with autopay?",
+      "choices": [
+        "Thirty-five",
+        "Forty-five",
+        "Fifty",
+        "Twenty"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "When will the new plan start?",
+      "choices": [
+        "Today",
+        "Tomorrow",
+        "On the twenty-fifth",
+        "Next year"
+      ],
+      "answer": 2,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "You're happy with an offer and ready to agree. What's a natural thing to say?",
+      "choices": [
+        "Sounds good. Let's do it.",
+        "I don't want to be locked in.",
+        "What brings you by?"
+      ],
+      "answer": 0,
+      "lineId": "l13",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Five gig\"",
+      "body": "Americans say \"gig\" instead of \"gigabyte\" in everyday speech: \"a five gig plan,\" \"I used ten gigs.\"",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Check your own phone bill and explain your plan out loud in English.",
+    "Practice asking \"Are there any extra fees I should know about?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend what you changed about your phone plan.",
+    "keyPoints": [
+      "kept running out of data",
+      "switched to unlimited",
+      "no contract",
+      "the change fee was waived"
+    ]
+  },
+  "investigation": [
+    "Compare two phone plans online. Which one is better for you, and why?",
+    "Find the words \"autopay\" and \"billing cycle\" on a real bill or website."
+  ],
+  "related": [
+    "price-match",
+    "bank-account"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 80063
+}

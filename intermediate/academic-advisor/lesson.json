@@ -1,0 +1,1153 @@
+{
+  "id": "academic-advisor",
+  "title": "Meeting an Academic Advisor",
+  "level": "intermediate",
+  "topicId": "school-study",
+  "summary": "Choosing classes and making a schedule that fits around work.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "An advisor's small office at a community college."
+  },
+  "audio": "audio.mp3",
+  "speakers": [
+    {
+      "id": "student",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Student"
+    },
+    {
+      "id": "advisor",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Academic Advisor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "advisor",
+      "text": "Come on in, Davis. So, you're planning your schedule for the spring?",
+      "startMs": 50,
+      "endMs": 4638,
+      "words": [
+        {
+          "text": "Come",
+          "startMs": 50,
+          "endMs": 263
+        },
+        {
+          "text": "on",
+          "startMs": 275,
+          "endMs": 413
+        },
+        {
+          "text": "in,",
+          "startMs": 425,
+          "endMs": 613
+        },
+        {
+          "text": "Davis.",
+          "startMs": 788,
+          "endMs": 1388
+        },
+        {
+          "text": "So,",
+          "startMs": 2250,
+          "endMs": 2725
+        },
+        {
+          "text": "you're",
+          "startMs": 2838,
+          "endMs": 2988
+        },
+        {
+          "text": "planning",
+          "startMs": 3000,
+          "endMs": 3350
+        },
+        {
+          "text": "your",
+          "startMs": 3363,
+          "endMs": 3500
+        },
+        {
+          "text": "schedule",
+          "startMs": 3513,
+          "endMs": 3888
+        },
+        {
+          "text": "for",
+          "startMs": 3900,
+          "endMs": 4038
+        },
+        {
+          "text": "the",
+          "startMs": 4050,
+          "endMs": 4138
+        },
+        {
+          "text": "spring?",
+          "startMs": 4150,
+          "endMs": 4638
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "student",
+      "text": "Yes. I want to take four classes, but I also work about twenty hours a week.",
+      "key": true,
+      "startMs": 6150,
+      "endMs": 11325,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 6150,
+          "endMs": 6713
+        },
+        {
+          "text": "I",
+          "startMs": 7563,
+          "endMs": 7675
+        },
+        {
+          "text": "want",
+          "startMs": 7688,
+          "endMs": 7850
+        },
+        {
+          "text": "to",
+          "startMs": 7863,
+          "endMs": 7913
+        },
+        {
+          "text": "take",
+          "startMs": 7925,
+          "endMs": 8163
+        },
+        {
+          "text": "four",
+          "startMs": 8175,
+          "endMs": 8375
+        },
+        {
+          "text": "classes,",
+          "startMs": 8388,
+          "endMs": 8975
+        },
+        {
+          "text": "but",
+          "startMs": 9150,
+          "endMs": 9275
+        },
+        {
+          "text": "I",
+          "startMs": 9288,
+          "endMs": 9338
+        },
+        {
+          "text": "also",
+          "startMs": 9350,
+          "endMs": 9675
+        },
+        {
+          "text": "work",
+          "startMs": 9688,
+          "endMs": 9913
+        },
+        {
+          "text": "about",
+          "startMs": 9925,
+          "endMs": 10200
+        },
+        {
+          "text": "twenty",
+          "startMs": 10213,
+          "endMs": 10513
+        },
+        {
+          "text": "hours",
+          "startMs": 10525,
+          "endMs": 10838
+        },
+        {
+          "text": "a",
+          "startMs": 10850,
+          "endMs": 10913
+        },
+        {
+          "text": "week.",
+          "startMs": 10925,
+          "endMs": 11325
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "advisor",
+      "text": "Okay. Four classes is twelve credits. That's full-time, and it's a lot with a job.",
+      "startMs": 12838,
+      "endMs": 19238,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 12838,
+          "endMs": 13388
+        },
+        {
+          "text": "Four",
+          "startMs": 14250,
+          "endMs": 14488
+        },
+        {
+          "text": "classes",
+          "startMs": 14500,
+          "endMs": 15000
+        },
+        {
+          "text": "is",
+          "startMs": 15013,
+          "endMs": 15150
+        },
+        {
+          "text": "twelve",
+          "startMs": 15163,
+          "endMs": 15463
+        },
+        {
+          "text": "credits.",
+          "startMs": 15475,
+          "endMs": 16100
+        },
+        {
+          "text": "That's",
+          "startMs": 16963,
+          "endMs": 17250
+        },
+        {
+          "text": "full-time,",
+          "startMs": 17263,
+          "endMs": 17838
+        },
+        {
+          "text": "and",
+          "startMs": 17963,
+          "endMs": 18063
+        },
+        {
+          "text": "it's",
+          "startMs": 18075,
+          "endMs": 18213
+        },
+        {
+          "text": "a",
+          "startMs": 18225,
+          "endMs": 18288
+        },
+        {
+          "text": "lot",
+          "startMs": 18300,
+          "endMs": 18563
+        },
+        {
+          "text": "with",
+          "startMs": 18575,
+          "endMs": 18713
+        },
+        {
+          "text": "a",
+          "startMs": 18725,
+          "endMs": 18788
+        },
+        {
+          "text": "job.",
+          "startMs": 18800,
+          "endMs": 19238
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "student",
+      "text": "I know. I'm trying to finish my degree as fast as I can.",
+      "key": true,
+      "startMs": 20750,
+      "endMs": 24788,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 20750,
+          "endMs": 20888
+        },
+        {
+          "text": "know.",
+          "startMs": 20900,
+          "endMs": 21288
+        },
+        {
+          "text": "I'm",
+          "startMs": 22150,
+          "endMs": 22325
+        },
+        {
+          "text": "trying",
+          "startMs": 22338,
+          "endMs": 22638
+        },
+        {
+          "text": "to",
+          "startMs": 22650,
+          "endMs": 22713
+        },
+        {
+          "text": "finish",
+          "startMs": 22725,
+          "endMs": 23013
+        },
+        {
+          "text": "my",
+          "startMs": 23025,
+          "endMs": 23163
+        },
+        {
+          "text": "degree",
+          "startMs": 23175,
+          "endMs": 23563
+        },
+        {
+          "text": "as",
+          "startMs": 23575,
+          "endMs": 23713
+        },
+        {
+          "text": "fast",
+          "startMs": 23725,
+          "endMs": 24088
+        },
+        {
+          "text": "as",
+          "startMs": 24100,
+          "endMs": 24200
+        },
+        {
+          "text": "I",
+          "startMs": 24213,
+          "endMs": 24338
+        },
+        {
+          "text": "can.",
+          "startMs": 24350,
+          "endMs": 24788
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "advisor",
+      "text": "I get that, but I'd rather see you do well in three than struggle in four.",
+      "startMs": 26313,
+      "endMs": 30175,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 26313,
+          "endMs": 26463
+        },
+        {
+          "text": "get",
+          "startMs": 26475,
+          "endMs": 26688
+        },
+        {
+          "text": "that,",
+          "startMs": 26700,
+          "endMs": 27013
+        },
+        {
+          "text": "but",
+          "startMs": 27175,
+          "endMs": 27325
+        },
+        {
+          "text": "I'd",
+          "startMs": 27338,
+          "endMs": 27463
+        },
+        {
+          "text": "rather",
+          "startMs": 27475,
+          "endMs": 27800
+        },
+        {
+          "text": "see",
+          "startMs": 27813,
+          "endMs": 27975
+        },
+        {
+          "text": "you",
+          "startMs": 27988,
+          "endMs": 28100
+        },
+        {
+          "text": "do",
+          "startMs": 28113,
+          "endMs": 28288
+        },
+        {
+          "text": "well",
+          "startMs": 28300,
+          "endMs": 28538
+        },
+        {
+          "text": "in",
+          "startMs": 28550,
+          "endMs": 28663
+        },
+        {
+          "text": "three",
+          "startMs": 28675,
+          "endMs": 28963
+        },
+        {
+          "text": "than",
+          "startMs": 28975,
+          "endMs": 29138
+        },
+        {
+          "text": "struggle",
+          "startMs": 29150,
+          "endMs": 29538
+        },
+        {
+          "text": "in",
+          "startMs": 29550,
+          "endMs": 29650
+        },
+        {
+          "text": "four.",
+          "startMs": 29663,
+          "endMs": 30175
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "student",
+      "text": "That makes sense. Which ones do I need first?",
+      "startMs": 31688,
+      "endMs": 35113,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 31688,
+          "endMs": 31975
+        },
+        {
+          "text": "makes",
+          "startMs": 31988,
+          "endMs": 32200
+        },
+        {
+          "text": "sense.",
+          "startMs": 32213,
+          "endMs": 32725
+        },
+        {
+          "text": "Which",
+          "startMs": 33600,
+          "endMs": 33850
+        },
+        {
+          "text": "ones",
+          "startMs": 33863,
+          "endMs": 34125
+        },
+        {
+          "text": "do",
+          "startMs": 34138,
+          "endMs": 34288
+        },
+        {
+          "text": "I",
+          "startMs": 34300,
+          "endMs": 34350
+        },
+        {
+          "text": "need",
+          "startMs": 34363,
+          "endMs": 34613
+        },
+        {
+          "text": "first?",
+          "startMs": 34625,
+          "endMs": 35113
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "advisor",
+      "text": "English 102 and Statistics are required, and Statistics is only offered in the spring.",
+      "startMs": 36638,
+      "endMs": 41575,
+      "words": [
+        {
+          "text": "English",
+          "startMs": 36638,
+          "endMs": 37013
+        },
+        {
+          "text": "102",
+          "startMs": 37025,
+          "endMs": 37588
+        },
+        {
+          "text": "and",
+          "startMs": 37600,
+          "endMs": 37738
+        },
+        {
+          "text": "Statistics",
+          "startMs": 37750,
+          "endMs": 38388
+        },
+        {
+          "text": "are",
+          "startMs": 38400,
+          "endMs": 38513
+        },
+        {
+          "text": "required,",
+          "startMs": 38525,
+          "endMs": 39125
+        },
+        {
+          "text": "and",
+          "startMs": 39325,
+          "endMs": 39463
+        },
+        {
+          "text": "Statistics",
+          "startMs": 39475,
+          "endMs": 40113
+        },
+        {
+          "text": "is",
+          "startMs": 40125,
+          "endMs": 40275
+        },
+        {
+          "text": "only",
+          "startMs": 40288,
+          "endMs": 40550
+        },
+        {
+          "text": "offered",
+          "startMs": 40563,
+          "endMs": 40875
+        },
+        {
+          "text": "in",
+          "startMs": 40888,
+          "endMs": 40963
+        },
+        {
+          "text": "the",
+          "startMs": 40975,
+          "endMs": 41063
+        },
+        {
+          "text": "spring.",
+          "startMs": 41075,
+          "endMs": 41575
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "student",
+      "text": "Then those two for sure. Are there evening sections? I work in the mornings.",
+      "key": true,
+      "startMs": 43088,
+      "endMs": 48850,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 43088,
+          "endMs": 43363
+        },
+        {
+          "text": "those",
+          "startMs": 43375,
+          "endMs": 43638
+        },
+        {
+          "text": "two",
+          "startMs": 43650,
+          "endMs": 43838
+        },
+        {
+          "text": "for",
+          "startMs": 43850,
+          "endMs": 44000
+        },
+        {
+          "text": "sure.",
+          "startMs": 44013,
+          "endMs": 44438
+        },
+        {
+          "text": "Are",
+          "startMs": 45300,
+          "endMs": 45450
+        },
+        {
+          "text": "there",
+          "startMs": 45463,
+          "endMs": 45650
+        },
+        {
+          "text": "evening",
+          "startMs": 45663,
+          "endMs": 46025
+        },
+        {
+          "text": "sections?",
+          "startMs": 46038,
+          "endMs": 46750
+        },
+        {
+          "text": "I",
+          "startMs": 47625,
+          "endMs": 47775
+        },
+        {
+          "text": "work",
+          "startMs": 47788,
+          "endMs": 48063
+        },
+        {
+          "text": "in",
+          "startMs": 48075,
+          "endMs": 48150
+        },
+        {
+          "text": "the",
+          "startMs": 48163,
+          "endMs": 48225
+        },
+        {
+          "text": "mornings.",
+          "startMs": 48238,
+          "endMs": 48850
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "advisor",
+      "text": "Let me check. Yes, both meet Tuesday and Thursday from six to eight thirty.",
+      "startMs": 50375,
+      "endMs": 55550,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 50375,
+          "endMs": 50550
+        },
+        {
+          "text": "me",
+          "startMs": 50563,
+          "endMs": 50688
+        },
+        {
+          "text": "check.",
+          "startMs": 50700,
+          "endMs": 51238
+        },
+        {
+          "text": "Yes,",
+          "startMs": 52100,
+          "endMs": 52613
+        },
+        {
+          "text": "both",
+          "startMs": 52725,
+          "endMs": 52975
+        },
+        {
+          "text": "meet",
+          "startMs": 52988,
+          "endMs": 53213
+        },
+        {
+          "text": "Tuesday",
+          "startMs": 53225,
+          "endMs": 53613
+        },
+        {
+          "text": "and",
+          "startMs": 53625,
+          "endMs": 53763
+        },
+        {
+          "text": "Thursday",
+          "startMs": 53775,
+          "endMs": 54188
+        },
+        {
+          "text": "from",
+          "startMs": 54200,
+          "endMs": 54388
+        },
+        {
+          "text": "six",
+          "startMs": 54400,
+          "endMs": 54750
+        },
+        {
+          "text": "to",
+          "startMs": 54763,
+          "endMs": 54888
+        },
+        {
+          "text": "eight",
+          "startMs": 54900,
+          "endMs": 55100
+        },
+        {
+          "text": "thirty.",
+          "startMs": 55113,
+          "endMs": 55550
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "student",
+      "text": "Perfect. And for the third class, I was thinking about Intro to Psychology.",
+      "startMs": 57063,
+      "endMs": 62088,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 57063,
+          "endMs": 57713
+        },
+        {
+          "text": "And",
+          "startMs": 58563,
+          "endMs": 58738
+        },
+        {
+          "text": "for",
+          "startMs": 58750,
+          "endMs": 58863
+        },
+        {
+          "text": "the",
+          "startMs": 58875,
+          "endMs": 58988
+        },
+        {
+          "text": "third",
+          "startMs": 59000,
+          "endMs": 59300
+        },
+        {
+          "text": "class,",
+          "startMs": 59313,
+          "endMs": 59800
+        },
+        {
+          "text": "I",
+          "startMs": 60013,
+          "endMs": 60063
+        },
+        {
+          "text": "was",
+          "startMs": 60075,
+          "endMs": 60238
+        },
+        {
+          "text": "thinking",
+          "startMs": 60250,
+          "endMs": 60575
+        },
+        {
+          "text": "about",
+          "startMs": 60588,
+          "endMs": 60838
+        },
+        {
+          "text": "Intro",
+          "startMs": 60850,
+          "endMs": 61138
+        },
+        {
+          "text": "to",
+          "startMs": 61150,
+          "endMs": 61238
+        },
+        {
+          "text": "Psychology.",
+          "startMs": 61250,
+          "endMs": 62088
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "advisor",
+      "text": "Good choice. It counts toward your degree, and there's an online section.",
+      "startMs": 63600,
+      "endMs": 68388,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 63600,
+          "endMs": 63825
+        },
+        {
+          "text": "choice.",
+          "startMs": 63838,
+          "endMs": 64450
+        },
+        {
+          "text": "It",
+          "startMs": 65313,
+          "endMs": 65475
+        },
+        {
+          "text": "counts",
+          "startMs": 65488,
+          "endMs": 65788
+        },
+        {
+          "text": "toward",
+          "startMs": 65800,
+          "endMs": 66050
+        },
+        {
+          "text": "your",
+          "startMs": 66063,
+          "endMs": 66175
+        },
+        {
+          "text": "degree,",
+          "startMs": 66188,
+          "endMs": 66688
+        },
+        {
+          "text": "and",
+          "startMs": 66913,
+          "endMs": 67025
+        },
+        {
+          "text": "there's",
+          "startMs": 67038,
+          "endMs": 67238
+        },
+        {
+          "text": "an",
+          "startMs": 67250,
+          "endMs": 67363
+        },
+        {
+          "text": "online",
+          "startMs": 67375,
+          "endMs": 67763
+        },
+        {
+          "text": "section.",
+          "startMs": 67775,
+          "endMs": 68388
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "student",
+      "text": "Great. So, two evening classes and one online. That sounds doable.",
+      "key": true,
+      "startMs": 69900,
+      "endMs": 75938,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 69900,
+          "endMs": 70313
+        },
+        {
+          "text": "So,",
+          "startMs": 71163,
+          "endMs": 71538
+        },
+        {
+          "text": "two",
+          "startMs": 71788,
+          "endMs": 71988
+        },
+        {
+          "text": "evening",
+          "startMs": 72000,
+          "endMs": 72338
+        },
+        {
+          "text": "classes",
+          "startMs": 72350,
+          "endMs": 72875
+        },
+        {
+          "text": "and",
+          "startMs": 72888,
+          "endMs": 73050
+        },
+        {
+          "text": "one",
+          "startMs": 73063,
+          "endMs": 73275
+        },
+        {
+          "text": "online.",
+          "startMs": 73288,
+          "endMs": 73875
+        },
+        {
+          "text": "That",
+          "startMs": 74738,
+          "endMs": 75038
+        },
+        {
+          "text": "sounds",
+          "startMs": 75050,
+          "endMs": 75400
+        },
+        {
+          "text": "doable.",
+          "startMs": 75413,
+          "endMs": 75938
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "advisor",
+      "text": "I think so too. Register by Friday, though. Those sections fill up fast.",
+      "key": true,
+      "startMs": 77450,
+      "endMs": 83663,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 77450,
+          "endMs": 77600
+        },
+        {
+          "text": "think",
+          "startMs": 77613,
+          "endMs": 77838
+        },
+        {
+          "text": "so",
+          "startMs": 77850,
+          "endMs": 78050
+        },
+        {
+          "text": "too.",
+          "startMs": 78063,
+          "endMs": 78550
+        },
+        {
+          "text": "Register",
+          "startMs": 79413,
+          "endMs": 79900
+        },
+        {
+          "text": "by",
+          "startMs": 79913,
+          "endMs": 80050
+        },
+        {
+          "text": "Friday,",
+          "startMs": 80063,
+          "endMs": 80550
+        },
+        {
+          "text": "though.",
+          "startMs": 80738,
+          "endMs": 81088
+        },
+        {
+          "text": "Those",
+          "startMs": 81950,
+          "endMs": 82213
+        },
+        {
+          "text": "sections",
+          "startMs": 82225,
+          "endMs": 82713
+        },
+        {
+          "text": "fill",
+          "startMs": 82725,
+          "endMs": 82913
+        },
+        {
+          "text": "up",
+          "startMs": 82925,
+          "endMs": 83050
+        },
+        {
+          "text": "fast.",
+          "startMs": 83063,
+          "endMs": 83663
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain your situation and goals",
+    "Ask what's required",
+    "Agree on a realistic plan"
+  ],
+  "preListening": [
+    "How do you decide how many classes or projects to take on?",
+    "What questions would you ask an advisor?"
+  ],
+  "opinions": [
+    "It's better to take fewer classes and do them well.",
+    "Online classes are as good as in-person classes.",
+    "Working while studying makes you more organized."
+  ],
+  "vocabulary": [
+    {
+      "term": "schedule",
+      "meaning": "A plan of when things happen.",
+      "example": "planning your schedule for the spring"
+    },
+    {
+      "term": "credits",
+      "meaning": "Points you earn for each class toward a degree.",
+      "example": "Four classes is twelve credits."
+    },
+    {
+      "term": "full-time",
+      "meaning": "A complete load of classes (or work).",
+      "example": "That's full-time."
+    },
+    {
+      "term": "required",
+      "meaning": "Something you must do.",
+      "example": "English 102 and Statistics are required."
+    },
+    {
+      "term": "section",
+      "meaning": "One group or time of the same class.",
+      "example": "Are there evening sections?"
+    },
+    {
+      "term": "register",
+      "meaning": "Officially sign up.",
+      "example": "Register by Friday."
+    },
+    {
+      "term": "doable",
+      "meaning": "Possible to do.",
+      "example": "That sounds doable."
+    },
+    {
+      "term": "for sure",
+      "meaning": "Definitely.",
+      "example": "Then those two for sure.",
+      "kind": "idiom"
+    },
+    {
+      "term": "fill up fast",
+      "meaning": "Become full very quickly.",
+      "example": "Those sections fill up fast.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How many hours does Davis work each week?",
+      "choices": [
+        "Ten",
+        "Twenty",
+        "Thirty",
+        "Forty"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why must he take Statistics now?",
+      "choices": [
+        "It's easy",
+        "It's only offered in the spring",
+        "The advisor teaches it",
+        "It's online"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What is his final plan?",
+      "choices": [
+        "Four classes",
+        "Two evening classes and one online",
+        "Only online classes",
+        "One class"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "Someone gives you a good reason to change your plan. What can you say?",
+      "choices": [
+        "That makes sense.",
+        "For sure.",
+        "Register by Friday."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Credits",
+      "body": "In US colleges, a typical class is 3 credits, and 12 credits a term usually counts as full-time.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Explain your weekly schedule in English: work, study and free time.",
+    "Practice \"I'd rather… than…\" with two choices you're making."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your class plan for the spring.",
+    "keyPoints": [
+      "works twenty hours a week",
+      "three classes instead of four",
+      "Statistics only in the spring",
+      "register by Friday"
+    ]
+  },
+  "investigation": [
+    "Look at a college course catalog online. Find a class and its credits.",
+    "List the things you need to balance this month."
+  ],
+  "related": [
+    "group-project",
+    "office-hours"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 84475
+}
