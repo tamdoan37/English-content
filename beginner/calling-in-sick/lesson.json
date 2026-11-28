@@ -1,0 +1,228 @@
+{
+  "id": "calling-in-sick",
+  "title": "Calling In Sick",
+  "level": "beginner",
+  "topicId": "workplace",
+  "summary": "Telling your manager you're sick and can't come to work.",
+  "scene": {
+    "image": null,
+    "description": "Early morning; an employee calls her manager from home."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "employee",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Employee"
+    },
+    {
+      "id": "manager",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Manager"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "manager",
+      "text": "Hello, this is Davis."
+    },
+    {
+      "id": "l2",
+      "speakerId": "employee",
+      "text": "Hi, Davis. It's Jenny. I'm sorry, but I'm sick today. I don't think I can come in.",
+      "key": true,
+      "direction": "sighing"
+    },
+    {
+      "id": "l3",
+      "speakerId": "manager",
+      "text": "Oh no. What's wrong?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "employee",
+      "text": "I have a fever and a bad sore throat. I didn't sleep at all last night.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "manager",
+      "text": "That sounds awful. Please stay home and get some rest."
+    },
+    {
+      "id": "l6",
+      "speakerId": "employee",
+      "text": "Thanks. I'm worried about the meeting at ten, though.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "manager",
+      "text": "Don't worry about it. Maria can take notes, and we'll fill you in later."
+    },
+    {
+      "id": "l8",
+      "speakerId": "employee",
+      "text": "That's great. I'll check my email this afternoon if I feel better."
+    },
+    {
+      "id": "l9",
+      "speakerId": "manager",
+      "text": "No pressure. Just focus on getting well."
+    },
+    {
+      "id": "l10",
+      "speakerId": "employee",
+      "text": "Okay. I'll let you know about tomorrow.",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "manager",
+      "text": "Sounds good. Feel better soon, Jenny."
+    },
+    {
+      "id": "l12",
+      "speakerId": "employee",
+      "text": "Thank you. Bye.",
+      "key": true
+    }
+  ],
+  "goals": [
+    "Tell your manager you're sick",
+    "Describe how you feel",
+    "Talk about missed work"
+  ],
+  "preListening": [
+    "How do people tell their boss they're sick in your country?",
+    "Is it better to call, text or email when you're sick?"
+  ],
+  "opinions": [
+    "Calling is better than texting when you're sick.",
+    "People should stay home when they have a fever.",
+    "It's okay to check work email on a sick day."
+  ],
+  "vocabulary": [
+    {
+      "term": "call in sick",
+      "meaning": "Tell your work that you're sick and can't come.",
+      "example": "I'm calling in sick today."
+    },
+    {
+      "term": "fever",
+      "meaning": "A body temperature that is higher than normal.",
+      "example": "I have a fever."
+    },
+    {
+      "term": "sore throat",
+      "meaning": "Pain in your throat, often with a cold.",
+      "example": "a bad sore throat"
+    },
+    {
+      "term": "get some rest",
+      "meaning": "Sleep or relax so your body can recover.",
+      "example": "Please stay home and get some rest."
+    },
+    {
+      "term": "feel better soon",
+      "meaning": "A kind thing to say to someone who is sick.",
+      "example": "Feel better soon, Jenny."
+    },
+    {
+      "term": "fill (someone) in",
+      "meaning": "Tell someone what they missed.",
+      "example": "We'll fill you in later.",
+      "kind": "idiom"
+    },
+    {
+      "term": "no pressure",
+      "meaning": "You don't have to do it.",
+      "example": "No pressure. Just focus on getting well.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What's wrong with Jenny?",
+      "choices": [
+        "A headache and a cough",
+        "A fever and a sore throat",
+        "A broken arm",
+        "A stomachache"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What is she worried about?",
+      "choices": [
+        "Her paycheck",
+        "The meeting at ten",
+        "Her doctor's appointment",
+        "Her car"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "Who will take notes at the meeting?",
+      "choices": [
+        "Davis",
+        "Jenny",
+        "Maria",
+        "Nobody"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "Your coworker tells you they're sick. What's a kind reply?",
+      "choices": [
+        "Feel better soon.",
+        "Got it.",
+        "Sounds good. Bye."
+      ],
+      "answer": 0,
+      "lineId": "l11",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Sick days",
+      "body": "Many US companies give a few paid sick days each year. People usually call or message their manager before work starts.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Practice a short sick-day message: who you are, what's wrong, and when you'll update them.",
+    "Say \"Feel better soon\" to someone who isn't feeling well."
+  ],
+  "retell": {
+    "prompt": "Tell a coworker why Jenny isn't at work today.",
+    "keyPoints": [
+      "she has a fever",
+      "a sore throat",
+      "Maria will take notes",
+      "she'll let us know about tomorrow"
+    ]
+  },
+  "investigation": [
+    "Look up how many sick days workers get in your country and in the US.",
+    "Notice how people say they're sick in a TV show or movie."
+  ],
+  "related": [
+    "first-day-at-work",
+    "doctor-appointment-call"
+  ],
+  "nextChallenge": "scheduling-a-meeting",
+  "durationMs": 63763
+}

@@ -1,0 +1,247 @@
+{
+  "id": "bank-account",
+  "title": "Opening a Bank Account",
+  "level": "intermediate",
+  "topicId": "healthcare",
+  "summary": "Opening a checking account and asking about fees and cards.",
+  "scene": {
+    "image": null,
+    "description": "A quiet bank branch with small desks for meeting customers."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "banker",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Personal Banker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "banker",
+      "text": "Hi, have a seat. What can I help you with today?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "I just moved here, and I'd like to open a checking account.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "banker",
+      "text": "Welcome! I'll just need a photo ID and proof of address, like a lease or a utility bill."
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "I have my driver's license and my lease right here."
+    },
+    {
+      "id": "l5",
+      "speakerId": "banker",
+      "text": "Perfect. Our basic checking account has a twelve-dollar monthly fee, but we waive it if you set up direct deposit.",
+      "key": true
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "My job pays by direct deposit, so that should be fine. Is there a minimum balance?",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "banker",
+      "text": "No minimum for this account. You'll just need twenty-five dollars to open it today."
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Okay. And when will I get my debit card?"
+    },
+    {
+      "id": "l9",
+      "speakerId": "banker",
+      "text": "It'll be mailed to you in seven to ten business days. In the meantime, you can use the app to pay people and check your balance."
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Great. Is there a fee if I use another bank's ATM?",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "banker",
+      "text": "It's two fifty per withdrawal, so I'd stick to our machines. There's one right outside."
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Good to know. Can I set up a savings account too, while I'm here?"
+    },
+    {
+      "id": "l13",
+      "speakerId": "banker",
+      "text": "Sure thing. Let's get the checking account done first, and then we'll take care of that.",
+      "key": true
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "Sounds like a plan."
+    }
+  ],
+  "goals": [
+    "Open a bank account",
+    "Ask about fees and requirements",
+    "Understand when your card will arrive"
+  ],
+  "preListening": [
+    "What do you need to open a bank account in your country?",
+    "Which bank fees bother you the most?"
+  ],
+  "opinions": [
+    "Bank fees are too high.",
+    "Using a banking app is better than going to a branch.",
+    "Everyone should have a savings account."
+  ],
+  "vocabulary": [
+    {
+      "term": "checking account",
+      "meaning": "A bank account for everyday spending.",
+      "example": "I'd like to open a checking account."
+    },
+    {
+      "term": "proof of address",
+      "meaning": "A document that shows where you live.",
+      "example": "proof of address, like a lease"
+    },
+    {
+      "term": "direct deposit",
+      "meaning": "When your pay goes straight into your bank account.",
+      "example": "if you set up direct deposit"
+    },
+    {
+      "term": "minimum balance",
+      "meaning": "The least money you must keep in the account.",
+      "example": "Is there a minimum balance?"
+    },
+    {
+      "term": "business days",
+      "meaning": "Monday to Friday, not counting holidays.",
+      "example": "seven to ten business days"
+    },
+    {
+      "term": "withdrawal",
+      "meaning": "Taking money out of an account.",
+      "example": "two fifty per withdrawal"
+    },
+    {
+      "term": "stick to (something)",
+      "meaning": "Keep using only one thing.",
+      "example": "I'd stick to our machines."
+    },
+    {
+      "term": "in the meantime",
+      "meaning": "Until something else happens.",
+      "example": "In the meantime, you can use the app.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Sounds like a plan",
+      "meaning": "That's a good idea; let's do it.",
+      "example": "Sounds like a plan.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What documents does Jenny show?",
+      "choices": [
+        "A passport and a bill",
+        "A driver's license and her lease",
+        "Her work ID",
+        "A credit card"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "How can she avoid the monthly fee?",
+      "choices": [
+        "Keep a minimum balance",
+        "Set up direct deposit",
+        "Use the app",
+        "Open a savings account"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "How much does it cost to use another bank's ATM?",
+      "choices": [
+        "Nothing",
+        "One dollar",
+        "Two fifty",
+        "Twelve dollars"
+      ],
+      "answer": 2,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "Someone suggests a good order for doing things. What's a natural reply?",
+      "choices": [
+        "Sounds like a plan.",
+        "In the meantime.",
+        "Two fifty per withdrawal."
+      ],
+      "answer": 0,
+      "lineId": "l13",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Checking vs. savings",
+      "body": "A checking account is for daily spending with a debit card. A savings account is for money you want to keep, and it usually earns a little interest.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Explain the difference between a checking and a savings account in your own words.",
+    "Ask \"Is there a fee for that?\" the next time you pay for a service."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how opening your bank account went.",
+    "keyPoints": [
+      "opened a checking account",
+      "no fee with direct deposit",
+      "debit card in seven to ten days",
+      "use their ATMs"
+    ]
+  },
+  "investigation": [
+    "Look at a bank's website and find its monthly fees and how to avoid them.",
+    "Find two documents at home that could be proof of address."
+  ],
+  "related": [
+    "pharmacy-pickup",
+    "phone-plan-upgrade"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 83175
+}

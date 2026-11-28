@@ -1,0 +1,247 @@
+{
+  "id": "car-rental",
+  "title": "Renting a Car",
+  "level": "intermediate",
+  "topicId": "travel",
+  "summary": "Picking up a rental car and sorting out insurance, gas and return time.",
+  "scene": {
+    "image": null,
+    "description": "A car rental counter at an airport."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "agent",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Rental Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Hi, do you have a reservation with us?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Yes, it should be under Lopez. A compact car through Sunday.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Here it is. Can I see your driver's license and the credit card you booked with?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Sure, here you go."
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Thanks. For just ten more dollars a day, I can upgrade you to a midsize. It has a lot more room."
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "I'm good with the compact, thanks. It's just me and one bag.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "No problem. Would you like to add our insurance coverage? It's twenty-two a day."
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "I think my credit card covers rental cars, so I'll skip it.",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Okay. The car comes with a full tank. If you bring it back full, there's no charge. Otherwise it's six dollars a gallon."
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Wow, okay. I'll make sure to fill it up. What time do I need to return it?",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "By noon on Sunday. After that, they'll charge you for an extra day."
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Got it. Anything else I should know?"
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "Before you leave, walk around the car and take photos of any scratches. That way you won't get blamed for them."
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "Smart. I'll do that. Thanks for the heads-up!",
+      "key": true
+    }
+  ],
+  "goals": [
+    "Pick up a rental car",
+    "Say no to extras",
+    "Understand the rules for gas and return time"
+  ],
+  "preListening": [
+    "Have you ever rented a car? What surprised you?",
+    "What extra costs can come with renting a car?"
+  ],
+  "opinions": [
+    "Rental car insurance is worth buying.",
+    "Upgrades are usually not worth the money.",
+    "Taking photos of a rental car is a smart idea."
+  ],
+  "vocabulary": [
+    {
+      "term": "reservation",
+      "meaning": "A booking made ahead of time.",
+      "example": "Do you have a reservation with us?"
+    },
+    {
+      "term": "compact",
+      "meaning": "A small car.",
+      "example": "A compact car through Sunday."
+    },
+    {
+      "term": "upgrade",
+      "meaning": "Change to a better or bigger option.",
+      "example": "I can upgrade you to a midsize."
+    },
+    {
+      "term": "coverage",
+      "meaning": "What an insurance plan pays for.",
+      "example": "our insurance coverage"
+    },
+    {
+      "term": "full tank",
+      "meaning": "As much gas as the car can hold.",
+      "example": "The car comes with a full tank."
+    },
+    {
+      "term": "gallon",
+      "meaning": "A US unit for liquids, about 3.8 liters.",
+      "example": "six dollars a gallon"
+    },
+    {
+      "term": "scratch",
+      "meaning": "A thin mark on a surface.",
+      "example": "take photos of any scratches"
+    },
+    {
+      "term": "I'm good",
+      "meaning": "No, thank you; I don't need that.",
+      "example": "I'm good with the compact, thanks.",
+      "kind": "idiom"
+    },
+    {
+      "term": "heads-up",
+      "meaning": "A warning or useful tip before something happens.",
+      "example": "Thanks for the heads-up!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What size car did Aria reserve?",
+      "choices": [
+        "Compact",
+        "Midsize",
+        "SUV",
+        "Van"
+      ],
+      "answer": 0,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why does she skip the insurance?",
+      "choices": [
+        "It's too expensive",
+        "She thinks her credit card covers it",
+        "She already bought it online",
+        "She's only driving one day"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What happens if she returns the car after noon on Sunday?",
+      "choices": [
+        "Nothing",
+        "She pays for an extra day",
+        "She pays a gas fee",
+        "She loses her deposit"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "Someone gives you a useful tip. What's a natural way to thank them?",
+      "choices": [
+        "Thanks for the heads-up!",
+        "I'm good with the compact.",
+        "Here you go."
+      ],
+      "answer": 0,
+      "lineId": "l13",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Gas prices",
+      "body": "US gas is sold by the gallon. Rental companies charge much more per gallon than gas stations if you return the car without a full tank.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Practice saying no to an extra politely: \"I'm good, thanks.\"",
+    "Explain the gas rule for a rental car in your own words."
+  ],
+  "retell": {
+    "prompt": "Tell a friend what you agreed to at the rental counter.",
+    "keyPoints": [
+      "kept the compact car",
+      "skipped the insurance",
+      "return it with a full tank",
+      "by noon on Sunday"
+    ]
+  },
+  "investigation": [
+    "Look up the price of a one-day compact car rental near you.",
+    "Find out if any credit card you know covers rental cars."
+  ],
+  "related": [
+    "airport-check-in",
+    "price-match"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 88763
+}

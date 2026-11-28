@@ -1,0 +1,222 @@
+{
+  "id": "pharmacy-pickup",
+  "title": "Picking Up a Prescription",
+  "level": "intermediate",
+  "topicId": "healthcare",
+  "summary": "Confirming your details and asking how to take a new medicine.",
+  "scene": {
+    "image": null,
+    "description": "The pharmacy counter at the back of a drugstore."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "pharmacist",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Pharmacist"
+    },
+    {
+      "id": "patient",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Patient"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "pharmacist",
+      "text": "Hi, are you picking up or dropping off?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "patient",
+      "text": "Picking up. My doctor said she called it in this morning.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "pharmacist",
+      "text": "Okay. Can I get your last name and date of birth?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "patient",
+      "text": "Sure. It's Lopez, L-O-P-E-Z. March fourth, nineteen ninety.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "pharmacist",
+      "text": "Got it. Have you taken this medication before?"
+    },
+    {
+      "id": "l6",
+      "speakerId": "patient",
+      "text": "No, this is my first time. Should I take it with food?",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "pharmacist",
+      "text": "Yes, once a day with a meal. It might make you a little drowsy, so be careful driving."
+    },
+    {
+      "id": "l8",
+      "speakerId": "patient",
+      "text": "Good to know. Is there a generic version? It's cheaper, right?",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "pharmacist",
+      "text": "This already is the generic. Your copay comes to ten dollars."
+    },
+    {
+      "id": "l10",
+      "speakerId": "patient",
+      "text": "Great. Thanks for explaining everything.",
+      "direction": "relieved"
+    }
+  ],
+  "preListening": [
+    "What information does a pharmacy usually ask for?",
+    "What would you want to know before taking a new medicine?"
+  ],
+  "vocabulary": [
+    {
+      "term": "call it in",
+      "meaning": "When a doctor sends a prescription to the pharmacy.",
+      "example": "My doctor said she called it in this morning.",
+      "kind": "idiom"
+    },
+    {
+      "term": "date of birth",
+      "meaning": "Your birthday with the year; often used to confirm who you are.",
+      "example": ""
+    },
+    {
+      "term": "drowsy",
+      "meaning": "Sleepy.",
+      "example": "It might make you a little drowsy."
+    },
+    {
+      "term": "generic",
+      "meaning": "A cheaper version of a medicine without the brand name.",
+      "example": ""
+    },
+    {
+      "term": "copay",
+      "meaning": "The part of the cost you pay when you have insurance.",
+      "example": "Your copay comes to ten dollars."
+    },
+    {
+      "kind": "idiom",
+      "term": "Good to know.",
+      "meaning": "Thanks, that's useful information.",
+      "example": "The store closes at nine? Good to know."
+    },
+    {
+      "term": "picking up or dropping off",
+      "meaning": "Collecting a ready prescription, or leaving a new one to be filled.",
+      "example": "Are you picking up or dropping off today?"
+    },
+    {
+      "term": "with food",
+      "meaning": "Taken during or right after a meal.",
+      "example": "Take one tablet with food."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Is Aria picking up or dropping off?",
+      "choices": [
+        "Dropping off",
+        "Picking up",
+        "Both",
+        "Neither"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How should she take the medicine?",
+      "choices": [
+        "Twice a day",
+        "Before bed",
+        "Once a day with a meal",
+        "Only when needed"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "How much is her copay?",
+      "choices": [
+        "Five dollars",
+        "Ten dollars",
+        "Fifteen dollars",
+        "Nothing"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "kind": "response",
+      "question": "The pharmacist asks if you've taken this before. You haven't. What do you say?",
+      "choices": [
+        "March fourth.",
+        "No, this is my first time.",
+        "Picking up, please."
+      ],
+      "answer": 1,
+      "lineId": "l5",
+      "explanation": "Saying it's your first time invites the pharmacist to explain how to take it."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Saying dates",
+      "body": "Americans say the month first: \"March fourth, nineteen ninety\" is 3/4/1990.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Say your own name, spelling and date of birth the American way.",
+    "Write down two questions you'd ask a pharmacist about a new medicine, then say them out loud."
+  ],
+  "goals": [
+    "Pick up a prescription",
+    "Give your name and date of birth",
+    "Ask how to take a new medicine"
+  ],
+  "opinions": [
+    "Pharmacists are as helpful as doctors for simple questions.",
+    "Generic medicine is just as good as the brand name.",
+    "It's okay to ask the same question twice at a pharmacy."
+  ],
+  "retell": {
+    "prompt": "Tell a family member what the pharmacist said about your new medicine.",
+    "keyPoints": [
+      "once a day",
+      "with a meal",
+      "might make me drowsy",
+      "ten dollar copay"
+    ]
+  },
+  "investigation": [
+    "Look at the label on a medicine at home and find how often to take it.",
+    "Practice saying your own date of birth the American way: month, day, year."
+  ],
+  "related": [
+    "grocery-checkout"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 55625
+}

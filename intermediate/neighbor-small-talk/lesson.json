@@ -1,0 +1,228 @@
+{
+  "id": "neighbor-small-talk",
+  "title": "Small Talk with a Neighbor",
+  "level": "intermediate",
+  "topicId": "daily-life",
+  "summary": "Chatting about the weekend, the weather, and a package mix-up.",
+  "scene": {
+    "image": null,
+    "description": "Two neighbors meet by the mailboxes of an apartment building."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "jen",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Neighbor"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "New Tenant"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "jen",
+      "text": "Hey, you must be the new guy in 4B. I'm Jenny, right across the hall."
+    },
+    {
+      "id": "l2",
+      "speakerId": "guy",
+      "text": "Nice to meet you! Yeah, I just moved in last Tuesday.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "jen",
+      "text": "How are you settling in? Moving is such a pain."
+    },
+    {
+      "id": "l4",
+      "speakerId": "guy",
+      "text": "Honestly, I'm still living out of boxes, but I'm getting there.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "jen",
+      "text": "Ha, I know the feeling. Oh, by the way, I think I got one of your packages.",
+      "direction": "laughing"
+    },
+    {
+      "id": "l6",
+      "speakerId": "guy",
+      "text": "Seriously? I was wondering where that went. Thanks for holding on to it.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "jen",
+      "text": "No problem. The delivery guys mix up our doors all the time."
+    },
+    {
+      "id": "l8",
+      "speakerId": "guy",
+      "text": "Good to know. Is it always this hot in June around here?"
+    },
+    {
+      "id": "l9",
+      "speakerId": "jen",
+      "text": "Pretty much. It cools off in the evening, though. The rooftop's nice around sunset."
+    },
+    {
+      "id": "l10",
+      "speakerId": "guy",
+      "text": "I'll have to check it out. Let me know if you ever need anything.",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "jen",
+      "text": "Same here. Welcome to the building!"
+    }
+  ],
+  "preListening": [
+    "What do you talk about with neighbors you don't know well?",
+    "How do you introduce yourself when you move somewhere new?"
+  ],
+  "vocabulary": [
+    {
+      "term": "settling in",
+      "meaning": "Getting used to a new home or place.",
+      "example": "How are you settling in?"
+    },
+    {
+      "term": "living out of boxes",
+      "meaning": "Still not unpacked after moving.",
+      "example": "",
+      "kind": "idiom"
+    },
+    {
+      "term": "I'm getting there.",
+      "meaning": "Making progress, but not finished yet.",
+      "example": ""
+    },
+    {
+      "term": "hold on to (something)",
+      "meaning": "Keep something safe for someone.",
+      "example": "Thanks for holding on to it."
+    },
+    {
+      "term": "mix up",
+      "meaning": "Confuse one thing with another.",
+      "example": "They mix up our doors all the time."
+    },
+    {
+      "kind": "idiom",
+      "term": "I know the feeling",
+      "meaning": "You've had the same experience, so you understand.",
+      "example": "Mondays are tough. I know the feeling."
+    },
+    {
+      "term": "such a pain",
+      "meaning": "Very annoying or tiring.",
+      "example": "Parking downtown is such a pain."
+    },
+    {
+      "term": "check it out",
+      "meaning": "To go and look at something.",
+      "example": "There's a new café on Main Street. Let's check it out."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When did Guy move in?",
+      "choices": [
+        "Last weekend",
+        "Last Tuesday",
+        "Yesterday",
+        "Last month"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What did Jenny get by mistake?",
+      "choices": [
+        "His mail key",
+        "One of his packages",
+        "His parking spot",
+        "A pizza delivery"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Where does Jenny suggest going at sunset?",
+      "choices": [
+        "The park",
+        "The lobby",
+        "The rooftop",
+        "The beach"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "kind": "response",
+      "question": "Your neighbor asks how you're settling in. What's a natural reply?",
+      "choices": [
+        "I'm getting there, thanks.",
+        "I'm in 4B.",
+        "It cools off in the evening."
+      ],
+      "answer": 0,
+      "lineId": "l3",
+      "explanation": "\"I'm getting there\" means things are going fine, just not finished."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Small talk topics",
+      "body": "Safe topics with American neighbors: moving, the weather, the building, weekend plans. Personal money and politics usually wait.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Introduce yourself to someone new using one line from this conversation.",
+    "Ask a neighbor or coworker \"How are you settling in?\" or \"How's your week going?\""
+  ],
+  "goals": [
+    "Introduce yourself to a neighbor",
+    "Keep small talk going with easy questions",
+    "Offer help in a friendly way"
+  ],
+  "opinions": [
+    "It's important to know your neighbors.",
+    "Talking about the weather is boring.",
+    "Neighbors should accept packages for each other."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about meeting your new neighbor.",
+    "keyPoints": [
+      "just moved in",
+      "living out of boxes",
+      "got my package",
+      "the rooftop at sunset"
+    ]
+  },
+  "investigation": [
+    "Think of two easy small-talk questions you could ask a neighbor this week.",
+    "Notice the topics people use for small talk in elevators, lines or waiting rooms."
+  ],
+  "related": [
+    "coffee-order",
+    "project-standup"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 64250
+}

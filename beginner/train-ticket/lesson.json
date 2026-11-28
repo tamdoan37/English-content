@@ -1,0 +1,227 @@
+{
+  "id": "train-ticket",
+  "title": "Buying a Train Ticket",
+  "level": "beginner",
+  "topicId": "travel",
+  "summary": "Buying a round-trip train ticket and finding the right platform.",
+  "scene": {
+    "image": null,
+    "description": "The ticket window at a city train station."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Traveler"
+    },
+    {
+      "id": "agent",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Ticket Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Next, please. Where are you headed?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "traveler",
+      "text": "Hi. One ticket to Boston, please.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "One way or round trip?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "traveler",
+      "text": "Round trip. I'm coming back on Sunday.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Okay. The next train leaves at eleven forty. That's forty-eight dollars round trip."
+    },
+    {
+      "id": "l6",
+      "speakerId": "traveler",
+      "text": "Is there anything cheaper?",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "The one at two fifteen is thirty-nine, but it makes more stops."
+    },
+    {
+      "id": "l8",
+      "speakerId": "traveler",
+      "text": "I'm in no rush. I'll take the two fifteen.",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Sounds good. Here's your ticket. You'll leave from platform six."
+    },
+    {
+      "id": "l10",
+      "speakerId": "traveler",
+      "text": "Platform six. Where is that?",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "Down the stairs and to the left. Boarding starts fifteen minutes before."
+    },
+    {
+      "id": "l12",
+      "speakerId": "traveler",
+      "text": "Thanks so much. Have a good one!"
+    }
+  ],
+  "goals": [
+    "Buy a train or bus ticket",
+    "Ask for a cheaper option",
+    "Find your platform"
+  ],
+  "preListening": [
+    "Have you ever bought a ticket at a station? What did they ask you?",
+    "Would you pay more to get somewhere faster?"
+  ],
+  "opinions": [
+    "Trains are better than planes for short trips.",
+    "Saving money is worth a longer trip.",
+    "Buying tickets at a window is easier than using an app."
+  ],
+  "vocabulary": [
+    {
+      "term": "Where are you headed?",
+      "meaning": "Where are you going?",
+      "example": "Next, please. Where are you headed?"
+    },
+    {
+      "term": "one way / round trip",
+      "meaning": "A ticket to go only, or to go and come back.",
+      "example": "One way or round trip?"
+    },
+    {
+      "term": "platform",
+      "meaning": "The place in a station where you get on the train.",
+      "example": "You'll leave from platform six."
+    },
+    {
+      "term": "stops",
+      "meaning": "Places where the train stops for passengers.",
+      "example": "It makes more stops."
+    },
+    {
+      "term": "boarding",
+      "meaning": "Getting on the train, bus or plane.",
+      "example": "Boarding starts fifteen minutes before."
+    },
+    {
+      "term": "in no rush",
+      "meaning": "Not in a hurry; you have time.",
+      "example": "I'm in no rush.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Have a good one",
+      "meaning": "A casual way to say \"have a good day\".",
+      "example": "Thanks so much. Have a good one!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where is Jenny going?",
+      "choices": [
+        "New York",
+        "Boston",
+        "Chicago",
+        "Washington"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Which train does she choose?",
+      "choices": [
+        "The eleven forty",
+        "The two fifteen",
+        "The first train tomorrow",
+        "The Sunday train"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "Why is that train cheaper?",
+      "choices": [
+        "It's slower and makes more stops",
+        "It's an old train",
+        "It's one way",
+        "She has a discount"
+      ],
+      "answer": 0,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "The agent asks, \"One way or round trip?\" You want to come back. What do you say?",
+      "choices": [
+        "Round trip, please.",
+        "Platform six.",
+        "Have a good one!"
+      ],
+      "answer": 0,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Have a good one\"",
+      "body": "\"Have a good one\" is a very common, casual goodbye in the US. It works any time of day.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Practice asking \"Is there anything cheaper?\" when you buy something this week.",
+    "Say three times out loud, like 11:40, 2:15 and 6:30."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your train ticket to Boston.",
+    "keyPoints": [
+      "round trip to Boston",
+      "the two fifteen train",
+      "thirty-nine dollars",
+      "platform six"
+    ]
+  },
+  "investigation": [
+    "Look up a train or bus schedule for your city. When is the next trip to a nearby town?",
+    "Compare the price of one way and round trip for one route."
+  ],
+  "related": [
+    "asking-for-directions",
+    "finding-a-product"
+  ],
+  "nextChallenge": "airport-check-in",
+  "durationMs": 58075
+}

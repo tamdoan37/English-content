@@ -1,0 +1,227 @@
+{
+  "id": "clinic-check-in",
+  "title": "Checking In at the Clinic",
+  "level": "beginner",
+  "topicId": "healthcare",
+  "summary": "Checking in at the front desk before a doctor's visit.",
+  "scene": {
+    "image": null,
+    "description": "The front desk of a small medical clinic."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "desk",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Front Desk"
+    },
+    {
+      "id": "patient",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Patient"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "desk",
+      "text": "Hi there. Are you checking in?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "patient",
+      "text": "Yes. I have an appointment at two with Dr. Lee.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "desk",
+      "text": "Great. Can I have your name and date of birth?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "patient",
+      "text": "Guy Martin. June twelfth, nineteen ninety-two.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "desk",
+      "text": "Thank you. Can I see your photo ID and insurance card?"
+    },
+    {
+      "id": "l6",
+      "speakerId": "patient",
+      "text": "Sure, here you go.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "desk",
+      "text": "Perfect. Has anything changed since your last visit, like your address or phone number?"
+    },
+    {
+      "id": "l8",
+      "speakerId": "patient",
+      "text": "Actually, yes. I moved last month.",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "desk",
+      "text": "No problem. Please write your new address on this form. Your copay today is twenty dollars."
+    },
+    {
+      "id": "l10",
+      "speakerId": "patient",
+      "text": "Okay. Can I pay with a card?"
+    },
+    {
+      "id": "l11",
+      "speakerId": "desk",
+      "text": "Of course. Then have a seat, and the nurse will call your name in a few minutes."
+    },
+    {
+      "id": "l12",
+      "speakerId": "patient",
+      "text": "Thanks. Is it okay if I fill this out over there?",
+      "key": true
+    }
+  ],
+  "goals": [
+    "Check in for an appointment",
+    "Give your personal details",
+    "Tell the clinic about changes"
+  ],
+  "preListening": [
+    "What do you need to bring to a doctor's appointment?",
+    "Which personal details do clinics usually ask for?"
+  ],
+  "opinions": [
+    "Clinic forms ask for too much information.",
+    "Paying at the front desk is better than getting a bill later.",
+    "Waiting rooms should show how long the wait is."
+  ],
+  "vocabulary": [
+    {
+      "term": "check in",
+      "meaning": "Tell the front desk you have arrived.",
+      "example": "Are you checking in?"
+    },
+    {
+      "term": "date of birth",
+      "meaning": "The day, month and year you were born.",
+      "example": "Can I have your date of birth?"
+    },
+    {
+      "term": "photo ID",
+      "meaning": "An official card with your picture, like a driver's license.",
+      "example": "Can I see your photo ID?"
+    },
+    {
+      "term": "copay",
+      "meaning": "The part of the cost you pay at the visit.",
+      "example": "Your copay today is twenty dollars."
+    },
+    {
+      "term": "form",
+      "meaning": "A paper or screen where you write information.",
+      "example": "Write your new address on this form."
+    },
+    {
+      "term": "have a seat",
+      "meaning": "Please sit down.",
+      "example": "Then have a seat.",
+      "kind": "idiom"
+    },
+    {
+      "term": "fill (something) out",
+      "meaning": "Write the answers on a form.",
+      "example": "Is it okay if I fill this out over there?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What time is Guy's appointment?",
+      "choices": [
+        "At noon",
+        "At one",
+        "At two",
+        "At three"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What changed since his last visit?",
+      "choices": [
+        "His phone number",
+        "His address",
+        "His insurance",
+        "His name"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "How much is his copay?",
+      "choices": [
+        "Ten dollars",
+        "Twelve dollars",
+        "Twenty dollars",
+        "Nothing"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "The front desk asks, \"Can I see your insurance card?\" What do you say as you hand it over?",
+      "choices": [
+        "Sure, here you go.",
+        "No problem.",
+        "You're kidding."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Dates of birth",
+      "body": "Americans say the month first: \"June twelfth, nineteen ninety-two\" is written 6/12/1992.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Say your own name and date of birth the American way, month first.",
+    "Practice \"Sure, here you go\" when you hand someone something."
+  ],
+  "retell": {
+    "prompt": "Tell a friend what you had to do when you checked in.",
+    "keyPoints": [
+      "appointment at two",
+      "showed my ID and insurance card",
+      "new address on the form",
+      "twenty dollar copay"
+    ]
+  },
+  "investigation": [
+    "Write your date of birth in the US style (month/day/year) and in your country's style.",
+    "Look at a clinic check-in form online. Which words are new to you?"
+  ],
+  "related": [
+    "doctor-appointment-call",
+    "grocery-checkout"
+  ],
+  "nextChallenge": "pharmacy-pickup",
+  "durationMs": 62313
+}

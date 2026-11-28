@@ -1,0 +1,234 @@
+{
+  "id": "project-standup",
+  "title": "Morning Stand-up Meeting",
+  "level": "intermediate",
+  "topicId": "workplace",
+  "summary": "A three-person team shares updates and flags a blocker.",
+  "scene": {
+    "image": null,
+    "description": "A small team gathered around a screen for a quick morning check-in."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "lead",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Project Lead"
+    },
+    {
+      "id": "dev",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Developer"
+    },
+    {
+      "id": "design",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Designer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "lead",
+      "text": "Morning, everyone. Let's keep this quick. Davis, do you want to kick us off?",
+      "key": true
+    },
+    {
+      "id": "l2",
+      "speakerId": "dev",
+      "text": "Sure. Yesterday I wrapped up the login screen. Today I'm moving on to the settings page.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "lead",
+      "text": "Great. Anything blocking you?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "dev",
+      "text": "Kind of. I'm still waiting on the final icons before I can ship it.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "design",
+      "text": "That's on me, sorry. I'll have them over to you by lunch."
+    },
+    {
+      "id": "l6",
+      "speakerId": "lead",
+      "text": "Perfect. Jenny, how's the onboarding flow coming along?"
+    },
+    {
+      "id": "l7",
+      "speakerId": "design",
+      "text": "It's almost there. I'd love a second pair of eyes on it this afternoon.",
+      "key": true
+    },
+    {
+      "id": "l8",
+      "speakerId": "lead",
+      "text": "Let's set up fifteen minutes at two. Does that work for both of you?",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "dev",
+      "text": "Works for me."
+    },
+    {
+      "id": "l10",
+      "speakerId": "design",
+      "text": "Same. I'll send out an invite."
+    },
+    {
+      "id": "l11",
+      "speakerId": "lead",
+      "text": "Awesome. Thanks, team. Let's have a good one.",
+      "direction": "cheerfully"
+    }
+  ],
+  "preListening": [
+    "What happens in a short daily team meeting?",
+    "How would you tell your team that you're stuck on something?"
+  ],
+  "vocabulary": [
+    {
+      "term": "kick us off",
+      "meaning": "Start the meeting or discussion.",
+      "example": "Davis, do you want to kick us off?"
+    },
+    {
+      "term": "wrap up",
+      "meaning": "Finish something.",
+      "example": "Yesterday I wrapped up the login screen."
+    },
+    {
+      "term": "blocking you / a blocker",
+      "meaning": "Something that stops your work from moving forward.",
+      "example": "Anything blocking you?"
+    },
+    {
+      "term": "That's on me.",
+      "meaning": "A polite way to take responsibility.",
+      "example": "",
+      "kind": "idiom"
+    },
+    {
+      "term": "a second pair of eyes",
+      "meaning": "Someone else to review your work.",
+      "example": "",
+      "kind": "idiom"
+    },
+    {
+      "term": "move on to",
+      "meaning": "To start the next task.",
+      "example": "After lunch, let's move on to the budget."
+    },
+    {
+      "term": "by lunch",
+      "meaning": "No later than lunchtime.",
+      "example": "I'll have the report done by lunch."
+    },
+    {
+      "term": "Works for me.",
+      "meaning": "That plan or time is fine for me.",
+      "example": "Friday at ten? Works for me."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What did Davis finish yesterday?",
+      "choices": [
+        "The settings page",
+        "The login screen",
+        "The icons",
+        "The onboarding flow"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What is Davis waiting for?",
+      "choices": [
+        "Final icons",
+        "A code review",
+        "A new laptop",
+        "Customer feedback"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "When is the review meeting?",
+      "choices": [
+        "At lunch",
+        "At ten",
+        "At two",
+        "Tomorrow morning"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "kind": "response",
+      "question": "Your lead asks, \"Anything blocking you?\" You're waiting on icons. What do you say?",
+      "choices": [
+        "Morning, everyone.",
+        "I'll send out an invite.",
+        "Kind of. I'm waiting on the icons."
+      ],
+      "answer": 2,
+      "lineId": "l3",
+      "explanation": "Name the blocker briefly so the team can help."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Stand-up format",
+      "body": "Many US teams answer three things: what I did yesterday, what I'm doing today, and anything blocking me.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Give your own 3-part update out loud: yesterday, today, and one blocker.",
+    "Practice offering help with \"I'd love a second pair of eyes on…\""
+  ],
+  "goals": [
+    "Give a quick update: yesterday, today, blockers",
+    "Take responsibility politely",
+    "Agree on a time to meet"
+  ],
+  "opinions": [
+    "Daily stand-up meetings are a good use of time.",
+    "Saying \"That's on me\" makes a good impression.",
+    "Asking for help at work shows strength, not weakness."
+  ],
+  "retell": {
+    "prompt": "Tell a coworker who missed the meeting what the team decided.",
+    "keyPoints": [
+      "login screen is done",
+      "waiting on the icons",
+      "icons by lunch",
+      "meeting at two"
+    ]
+  },
+  "investigation": [
+    "Write a three-line stand-up update about your own day: yesterday, today, and anything blocking you.",
+    "In your next meeting, listen for how people kick it off and wrap it up."
+  ],
+  "related": [
+    "salary-negotiation"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 60875
+}

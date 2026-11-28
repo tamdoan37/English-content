@@ -1,0 +1,223 @@
+{
+  "id": "coffee-order",
+  "title": "Ordering Coffee",
+  "level": "beginner",
+  "topicId": "daily-life",
+  "summary": "Ordering a drink, making a small change, and paying at a café.",
+  "scene": {
+    "image": null,
+    "description": "A cozy neighborhood coffee shop with a short line."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "barista",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Barista"
+    },
+    {
+      "id": "guest",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "barista",
+      "text": "Good morning! What can I get started for you?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "guest",
+      "text": "Can I get a medium latte, please?",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "barista",
+      "text": "Sure. Hot or iced?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "guest",
+      "text": "Iced, with oat milk if you have it.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "barista",
+      "text": "We do. Any flavor? We've got vanilla and caramel."
+    },
+    {
+      "id": "l6",
+      "speakerId": "guest",
+      "text": "Just a little vanilla. Not too sweet.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "barista",
+      "text": "You got it. Can I get a name for the order?"
+    },
+    {
+      "id": "l8",
+      "speakerId": "guest",
+      "text": "It's Aria. A, R, I, A."
+    },
+    {
+      "id": "l9",
+      "speakerId": "barista",
+      "text": "Perfect. That'll be five seventy-five."
+    },
+    {
+      "id": "l10",
+      "speakerId": "guest",
+      "text": "Here you go. Keep the change.",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "barista",
+      "text": "Thank you! It'll be ready at the end of the counter.",
+      "direction": "cheerfully"
+    }
+  ],
+  "preListening": [
+    "What do you usually order at a coffee shop?",
+    "How would you ask for a small change to your drink?"
+  ],
+  "vocabulary": [
+    {
+      "term": "What can I get started for you?",
+      "meaning": "A common way baristas ask for your order.",
+      "example": ""
+    },
+    {
+      "term": "Can I get…?",
+      "meaning": "The most common, polite way to order in the US.",
+      "example": "Can I get a medium latte, please?"
+    },
+    {
+      "term": "iced",
+      "meaning": "Served cold, with ice.",
+      "example": "Iced, with oat milk if you have it."
+    },
+    {
+      "term": "You got it.",
+      "meaning": "A friendly \"okay, I'll do that\".",
+      "example": "",
+      "kind": "idiom"
+    },
+    {
+      "term": "Keep the change.",
+      "meaning": "Telling the cashier they can keep the extra money as a tip.",
+      "example": "",
+      "kind": "idiom"
+    },
+    {
+      "term": "oat milk",
+      "meaning": "A plant milk made from oats; a common dairy-free choice.",
+      "example": "Can I get that with oat milk?"
+    },
+    {
+      "term": "Not too sweet",
+      "meaning": "A polite way to ask for less sugar or syrup.",
+      "example": "Just a little honey, not too sweet."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What size latte does Aria order?",
+      "choices": [
+        "Small",
+        "Medium",
+        "Large",
+        "Extra large"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What flavor does she choose?",
+      "choices": [
+        "Caramel",
+        "Chocolate",
+        "Vanilla",
+        "No flavor"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "Where will the drink be ready?",
+      "choices": [
+        "At her table",
+        "At the end of the counter",
+        "At the window",
+        "At the register"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "kind": "response",
+      "question": "The barista asks for a name. What's the most natural reply?",
+      "choices": [
+        "It's Sam. S, A, M.",
+        "Yes, I can.",
+        "A medium, please."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "explanation": "Give your name, then spell it if it might be misheard."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Spelling your name",
+      "body": "Baristas often write your name on the cup, so spelling it letter by letter is normal: \"A, R, I, A.\"",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Order a drink using \"Can I get…, please?\" and add one change, like \"with oat milk\".",
+    "Practice spelling your own name clearly, letter by letter."
+  ],
+  "goals": [
+    "Order a drink and say how you like it",
+    "Spell your name clearly",
+    "Pay and thank the barista"
+  ],
+  "opinions": [
+    "Ordering coffee in English is harder than ordering food.",
+    "It's fine to ask the barista to repeat a question.",
+    "Leaving a tip at a coffee shop is a nice habit."
+  ],
+  "retell": {
+    "prompt": "A friend asks what you ordered this morning. Tell them about your coffee run.",
+    "keyPoints": [
+      "medium iced latte",
+      "oat milk",
+      "a little vanilla",
+      "five seventy-five"
+    ]
+  },
+  "investigation": [
+    "Next time you're at a café, notice which sizes they use and how the barista asks for your name.",
+    "Get ready for \"For here or to go?\" and practice your answer."
+  ],
+  "related": [
+    "grocery-checkout"
+  ],
+  "nextChallenge": "neighbor-small-talk",
+  "featured": true,
+  "durationMs": 49700
+}

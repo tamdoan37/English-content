@@ -1,0 +1,248 @@
+{
+  "id": "scheduling-a-meeting",
+  "title": "Finding a Time to Meet",
+  "level": "intermediate",
+  "topicId": "workplace",
+  "summary": "Two coworkers in different time zones set up a meeting.",
+  "scene": {
+    "image": null,
+    "description": "A quick video call between offices in New York and California."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "lead",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Project Lead (New York)"
+    },
+    {
+      "id": "analyst",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Analyst (California)"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "lead",
+      "text": "Hey Davis, do you have a minute? I'd like to set up a meeting to go over the budget.",
+      "key": true
+    },
+    {
+      "id": "l2",
+      "speakerId": "analyst",
+      "text": "Sure. When were you thinking?"
+    },
+    {
+      "id": "l3",
+      "speakerId": "lead",
+      "text": "How about Wednesday at ten?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "analyst",
+      "text": "Is that ten your time or mine? Don't forget I'm three hours behind you.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "lead",
+      "text": "Oh, right. Ten for me would be seven for you. That's way too early.",
+      "direction": "laughing"
+    },
+    {
+      "id": "l6",
+      "speakerId": "analyst",
+      "text": "Yeah, I'm not much use before my coffee. Could we do one your time instead?"
+    },
+    {
+      "id": "l7",
+      "speakerId": "lead",
+      "text": "One works. That's ten for you. Should we invite Jenny from finance too?",
+      "key": true
+    },
+    {
+      "id": "l8",
+      "speakerId": "analyst",
+      "text": "Good idea. She has all the numbers from last quarter."
+    },
+    {
+      "id": "l9",
+      "speakerId": "lead",
+      "text": "Let me check her calendar. Hmm, she's booked until one thirty."
+    },
+    {
+      "id": "l10",
+      "speakerId": "analyst",
+      "text": "Then let's push it to two your time. Does that still work for you?",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "lead",
+      "text": "Two is fine. I'll send out an invite for thirty minutes, with a video link."
+    },
+    {
+      "id": "l12",
+      "speakerId": "analyst",
+      "text": "Sounds good. Can you attach the draft so we can look it over beforehand?",
+      "key": true
+    },
+    {
+      "id": "l13",
+      "speakerId": "lead",
+      "text": "Will do. I'll send it by end of day today."
+    },
+    {
+      "id": "l14",
+      "speakerId": "analyst",
+      "text": "Great. Talk to you Wednesday."
+    }
+  ],
+  "goals": [
+    "Suggest a meeting time",
+    "Handle time zones clearly",
+    "Confirm what to prepare before a meeting"
+  ],
+  "preListening": [
+    "Have you ever worked or studied with people in another time zone?",
+    "What makes scheduling a meeting difficult?"
+  ],
+  "opinions": [
+    "Video meetings are just as good as meeting in person.",
+    "Thirty minutes is long enough for most meetings.",
+    "Early morning meetings should be avoided."
+  ],
+  "vocabulary": [
+    {
+      "term": "set up a meeting",
+      "meaning": "Arrange a time to meet.",
+      "example": "I'd like to set up a meeting."
+    },
+    {
+      "term": "go over (something)",
+      "meaning": "Review or discuss something carefully.",
+      "example": "to go over the budget"
+    },
+    {
+      "term": "time zone",
+      "meaning": "An area that uses the same clock time.",
+      "example": "I'm three hours behind you."
+    },
+    {
+      "term": "booked",
+      "meaning": "Busy; already has plans.",
+      "example": "She's booked until one thirty."
+    },
+    {
+      "term": "push (something) to…",
+      "meaning": "Move something to a later time.",
+      "example": "Let's push it to two."
+    },
+    {
+      "term": "invite",
+      "meaning": "A calendar request for a meeting.",
+      "example": "I'll send out an invite."
+    },
+    {
+      "term": "draft",
+      "meaning": "An early version of a document.",
+      "example": "Can you attach the draft?"
+    },
+    {
+      "term": "not much use",
+      "meaning": "Not able to help or do well.",
+      "example": "I'm not much use before my coffee.",
+      "kind": "idiom"
+    },
+    {
+      "term": "end of day",
+      "meaning": "By the end of the work day.",
+      "example": "I'll send it by end of day today.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is the meeting about?",
+      "choices": [
+        "Hiring",
+        "The budget",
+        "A new client",
+        "Vacation days"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't ten o'clock work?",
+      "choices": [
+        "Davis is busy",
+        "It would be seven in California",
+        "Jenny is on vacation",
+        "The room is booked"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What time will the meeting be in New York?",
+      "choices": [
+        "Ten",
+        "One",
+        "One thirty",
+        "Two"
+      ],
+      "answer": 3,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A coworker asks you to send a file today. What's a short, natural reply?",
+      "choices": [
+        "Will do.",
+        "I'm booked.",
+        "That's way too early."
+      ],
+      "answer": 0,
+      "lineId": "l12",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "US time zones",
+      "body": "The continental US has four main time zones. New York (Eastern) is three hours ahead of California (Pacific), so always say whose time you mean.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Suggest a meeting time out loud and say which time zone it's in.",
+    "Practice \"Let's push it to…\" with two different times."
+  ],
+  "retell": {
+    "prompt": "Tell Jenny about the meeting you just set up.",
+    "keyPoints": [
+      "going over the budget",
+      "Wednesday at two",
+      "thirty minutes with a video link",
+      "the draft by end of day"
+    ]
+  },
+  "investigation": [
+    "Find out what time it is right now in New York and Los Angeles.",
+    "Look at a calendar invite in English. What information does it include?"
+  ],
+  "related": [
+    "project-standup",
+    "bank-account"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 78713
+}

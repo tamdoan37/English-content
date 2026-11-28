@@ -1,0 +1,248 @@
+{
+  "id": "price-match",
+  "title": "Asking for a Price Match",
+  "level": "intermediate",
+  "topicId": "grocery-retail",
+  "summary": "Getting an electronics store to match a lower price you found online.",
+  "scene": {
+    "image": null,
+    "description": "The checkout counter of a big electronics store on a Saturday."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "associate",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Sales Associate"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "associate",
+      "text": "Hey there, are you all set, or can I help you with anything?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Actually, yes. I want to get these headphones, but I saw them for forty dollars less online.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "associate",
+      "text": "Gotcha. Do you remember which store it was?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "It was TechWorld. Here, I pulled it up on my phone.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "associate",
+      "text": "Okay, let me take a look. Same model, same color, and it says it's in stock. That's good."
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "So does that mean you'll match it?"
+    },
+    {
+      "id": "l7",
+      "speakerId": "associate",
+      "text": "We do match prices from most big retailers, as long as it's the exact same item. I just need my manager to sign off on it."
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Sure, no problem. I'm not in a rush.",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "associate",
+      "text": "Alright, she approved it. So instead of two forty-nine, it comes to two oh nine before tax."
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Perfect. That's a lot better.",
+      "direction": "happy"
+    },
+    {
+      "id": "l11",
+      "speakerId": "associate",
+      "text": "While I've got you, would you be interested in our two-year protection plan? It's thirty-nine ninety-nine."
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "I think I'll pass on that, but thanks for asking.",
+      "key": true
+    },
+    {
+      "id": "l13",
+      "speakerId": "associate",
+      "text": "No worries. And just so you know, if the price drops again in the next fourteen days, come back and we'll refund the difference."
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "Oh, that's good to know. Thanks for all your help!",
+      "key": true
+    }
+  ],
+  "goals": [
+    "Ask a store to match a lower price",
+    "Understand a store's conditions",
+    "Turn down an extra offer politely"
+  ],
+  "preListening": [
+    "Have you ever asked a store to give you a better price?",
+    "Do you usually compare prices online before you buy something?"
+  ],
+  "opinions": [
+    "It's fine to ask a store to match a lower price.",
+    "Extended warranties are usually a waste of money.",
+    "Shopping in a store is worth paying a little more."
+  ],
+  "vocabulary": [
+    {
+      "term": "price match",
+      "meaning": "When a store lowers its price to match a competitor's.",
+      "example": "We do match prices from most big retailers."
+    },
+    {
+      "term": "pull (something) up",
+      "meaning": "Open something on a screen.",
+      "example": "I pulled it up on my phone."
+    },
+    {
+      "term": "in stock",
+      "meaning": "Available to buy right now.",
+      "example": "It says it's in stock."
+    },
+    {
+      "term": "retailer",
+      "meaning": "A company that sells things to customers.",
+      "example": "most big retailers"
+    },
+    {
+      "term": "before tax",
+      "meaning": "The price without sales tax added.",
+      "example": "It comes to two oh nine before tax."
+    },
+    {
+      "term": "protection plan",
+      "meaning": "An extra warranty you pay for.",
+      "example": "our two-year protection plan"
+    },
+    {
+      "term": "refund the difference",
+      "meaning": "Give back the money between the old and new price.",
+      "example": "We'll refund the difference."
+    },
+    {
+      "term": "sign off on (something)",
+      "meaning": "Give official approval.",
+      "example": "I need my manager to sign off on it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "pass on (something)",
+      "meaning": "Say no to an offer.",
+      "example": "I think I'll pass on that.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much cheaper were the headphones online?",
+      "choices": [
+        "Ten dollars",
+        "Twenty dollars",
+        "Forty dollars",
+        "Fifty dollars"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What does the store need for a price match?",
+      "choices": [
+        "A coupon",
+        "The exact same item in stock",
+        "A membership card",
+        "A receipt from the other store"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What happens if the price drops again within fourteen days?",
+      "choices": [
+        "Nothing",
+        "They refund the difference",
+        "She gets a gift card",
+        "She can return it for free"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q4",
+      "question": "A clerk offers an extra warranty you don't want. What's a polite reply?",
+      "choices": [
+        "I think I'll pass on that, but thanks.",
+        "That's on me.",
+        "Sign off on it."
+      ],
+      "answer": 0,
+      "lineId": "l11",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Prices without tax",
+      "body": "US price tags usually don't include sales tax. It's added at the register, and the rate depends on the state and city.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Next time you shop, ask: \"Do you price match?\" even if you don't need it.",
+    "Practice saying no politely: \"I think I'll pass, but thanks for asking.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you saved money on your headphones.",
+    "keyPoints": [
+      "forty dollars less online",
+      "the manager approved it",
+      "two oh nine before tax",
+      "passed on the protection plan"
+    ]
+  },
+  "investigation": [
+    "Look up the price-match policy of a big store in your area.",
+    "Compare the price of one item at two different stores."
+  ],
+  "related": [
+    "phone-plan-upgrade",
+    "farmers-market"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 84100
+}

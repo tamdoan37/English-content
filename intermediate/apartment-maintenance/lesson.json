@@ -1,0 +1,243 @@
+{
+  "id": "apartment-maintenance",
+  "title": "Reporting a Problem to the Landlord",
+  "level": "intermediate",
+  "topicId": "daily-life",
+  "summary": "Calling the building manager about a leak and setting up a repair.",
+  "scene": {
+    "image": null,
+    "description": "A small apartment kitchen with a bucket under the sink."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "tenant",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Tenant"
+    },
+    {
+      "id": "manager",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Property Manager"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "manager",
+      "text": "Maple Court Apartments, this is Jenny."
+    },
+    {
+      "id": "l2",
+      "speakerId": "tenant",
+      "text": "Hi Jenny, it's Guy in unit 3C. I think there's a leak under my kitchen sink.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "manager",
+      "text": "Oh no. How bad is it?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "tenant",
+      "text": "It's not flooding or anything, but it's dripping pretty steadily. I put a bucket under it for now.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "manager",
+      "text": "Good call. Can you turn off the water valve under the sink? It should be a little handle on the pipe."
+    },
+    {
+      "id": "l6",
+      "speakerId": "tenant",
+      "text": "Hang on, let me check.",
+      "direction": "pause"
+    },
+    {
+      "id": "l7",
+      "speakerId": "tenant",
+      "text": "Okay, I turned it. The dripping slowed way down."
+    },
+    {
+      "id": "l8",
+      "speakerId": "manager",
+      "text": "Perfect. I'll put in a work order. Our maintenance guy can come by tomorrow between nine and noon. Does that work?"
+    },
+    {
+      "id": "l9",
+      "speakerId": "tenant",
+      "text": "I have to be at work by nine. Is it okay if he lets himself in?",
+      "key": true
+    },
+    {
+      "id": "l10",
+      "speakerId": "manager",
+      "text": "Sure, as long as you give permission. He'll leave a note when he's done."
+    },
+    {
+      "id": "l11",
+      "speakerId": "tenant",
+      "text": "That's fine. Oh, and while I've got you, the heater in the bedroom has been making a weird clicking noise."
+    },
+    {
+      "id": "l12",
+      "speakerId": "manager",
+      "text": "I'll add that to the order so he can take a look at both."
+    },
+    {
+      "id": "l13",
+      "speakerId": "tenant",
+      "text": "Thanks. I really appreciate you getting on this so quickly.",
+      "key": true
+    },
+    {
+      "id": "l14",
+      "speakerId": "manager",
+      "text": "Of course. Just give me a call if it gets any worse overnight.",
+      "key": true
+    }
+  ],
+  "goals": [
+    "Describe a problem in your home",
+    "Follow simple instructions on the phone",
+    "Set up a time for a repair"
+  ],
+  "preListening": [
+    "What problems can happen in an apartment?",
+    "Who do you call when something breaks where you live?"
+  ],
+  "opinions": [
+    "Landlords usually fix problems quickly.",
+    "It's okay to let a repair person in when you're not home.",
+    "Renting is better than owning a home."
+  ],
+  "vocabulary": [
+    {
+      "term": "leak",
+      "meaning": "Water coming out where it shouldn't.",
+      "example": "There's a leak under my kitchen sink."
+    },
+    {
+      "term": "drip",
+      "meaning": "Fall in small drops.",
+      "example": "It's dripping pretty steadily."
+    },
+    {
+      "term": "valve",
+      "meaning": "A part that opens or closes the flow of water.",
+      "example": "turn off the water valve"
+    },
+    {
+      "term": "work order",
+      "meaning": "An official request for a repair.",
+      "example": "I'll put in a work order."
+    },
+    {
+      "term": "maintenance",
+      "meaning": "The work of keeping a building in good condition.",
+      "example": "our maintenance guy"
+    },
+    {
+      "term": "let (yourself) in",
+      "meaning": "Open the door and go inside.",
+      "example": "Is it okay if he lets himself in?"
+    },
+    {
+      "term": "Good call",
+      "meaning": "That was a good decision.",
+      "example": "Good call. Can you turn off the water valve?",
+      "kind": "idiom"
+    },
+    {
+      "term": "get on (something)",
+      "meaning": "Start dealing with a problem.",
+      "example": "Thanks for getting on this so quickly.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where is the leak?",
+      "choices": [
+        "In the bathroom",
+        "Under the kitchen sink",
+        "In the ceiling",
+        "Next to the heater"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What did Guy do to slow the dripping?",
+      "choices": [
+        "He called a plumber",
+        "He turned off the water valve",
+        "He fixed the pipe",
+        "He moved the bucket"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "Why can't Guy be home for the repair?",
+      "choices": [
+        "He's on vacation",
+        "He has to be at work by nine",
+        "He's sick",
+        "He's moving out"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Someone fixes a problem for you quickly. What's a warm way to thank them?",
+      "choices": [
+        "I really appreciate you getting on this so quickly.",
+        "Hang on, let me check.",
+        "How bad is it?"
+      ],
+      "answer": 0,
+      "lineId": "l12",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Entering your apartment",
+      "body": "In most US states, a landlord must give notice or get permission before entering your apartment, except in an emergency.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Describe one thing in your home that needs fixing, as if you're calling a manager.",
+    "Practice \"Hang on, let me check\" and \"Good call\" in a conversation this week."
+  ],
+  "retell": {
+    "prompt": "Tell your roommate what's happening with the leak.",
+    "keyPoints": [
+      "leak under the kitchen sink",
+      "turned off the valve",
+      "maintenance is coming tomorrow",
+      "they'll check the heater too"
+    ]
+  },
+  "investigation": [
+    "Find out who you would call for repairs where you live, and save the number.",
+    "Find the water shut-off valve in your kitchen or bathroom."
+  ],
+  "related": [
+    "neighbor-small-talk",
+    "weekend-plans"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 83575
+}

@@ -1,0 +1,230 @@
+{
+  "id": "grocery-checkout",
+  "title": "At the Checkout",
+  "level": "beginner",
+  "topicId": "grocery-retail",
+  "summary": "Paying for groceries and answering the cashier's usual questions.",
+  "scene": {
+    "image": null,
+    "description": "A busy grocery store checkout lane on a Saturday morning."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "cashier",
+      "name": "Maria",
+      "voice": "en-US-JennyNeural",
+      "role": "Cashier"
+    },
+    {
+      "id": "customer",
+      "name": "Sam",
+      "voice": "en-US-GuyNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "cashier",
+      "text": "Hi there! Did you find everything okay today?",
+      "key": true
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Yes, thanks. I couldn't find the oat milk, though.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "cashier",
+      "text": "Oh, it's in aisle seven, next to the yogurt. Want me to grab one for you?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "No worries, I'll get it next time.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "cashier",
+      "text": "Do you have a rewards card with us?"
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "I don't. Is it free to sign up?",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "cashier",
+      "text": "It is. I just need your phone number."
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Maybe next time. I'm in a bit of a hurry."
+    },
+    {
+      "id": "l9",
+      "speakerId": "cashier",
+      "text": "Totally fine. Your total is thirty-two fifty. Paper or plastic?"
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "I brought my own bags. Can I pay with my phone?",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "cashier",
+      "text": "Sure, just tap it right here. Have a great weekend!",
+      "direction": "cheerfully"
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "You too. Thanks!"
+    }
+  ],
+  "preListening": [
+    "What do cashiers usually ask you when you pay at a store?",
+    "Do you prefer paying by card, cash or phone? Why?"
+  ],
+  "vocabulary": [
+    {
+      "term": "Did you find everything okay?",
+      "meaning": "A friendly checkout question; you can just say yes or mention what you couldn't find.",
+      "example": "Yes, thanks. I couldn't find the oat milk, though."
+    },
+    {
+      "term": "aisle",
+      "meaning": "A row between shelves in a store. Sounds like \"I'll\".",
+      "example": "It's in aisle seven."
+    },
+    {
+      "term": "rewards card",
+      "meaning": "A free store membership that gives discounts or points.",
+      "example": "Do you have a rewards card with us?"
+    },
+    {
+      "term": "No worries",
+      "meaning": "A relaxed way to say \"it's okay\" or \"don't worry about it\".",
+      "example": "No worries, I'll get it next time.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Paper or plastic?",
+      "meaning": "Asking which kind of bag you want.",
+      "example": "I brought my own bags."
+    },
+    {
+      "kind": "idiom",
+      "term": "in a bit of a hurry",
+      "meaning": "You need to leave soon, so you don't have much time.",
+      "example": "Sorry, I'm in a bit of a hurry today."
+    },
+    {
+      "term": "sign up",
+      "meaning": "To join a program or service by giving your details.",
+      "example": "It only takes a minute to sign up."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What couldn't Sam find?",
+      "choices": [
+        "Yogurt",
+        "Oat milk",
+        "Paper bags",
+        "His phone"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't Sam sign up for the rewards card?",
+      "choices": [
+        "It isn't free",
+        "He already has one",
+        "He's in a hurry",
+        "He forgot his phone number"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "How does Sam pay?",
+      "choices": [
+        "Cash",
+        "With his phone",
+        "With a check",
+        "With a rewards card"
+      ],
+      "answer": 1,
+      "lineId": "l10",
+      "explanation": "\"Can I pay with my phone?\" — \"Sure, just tap it right here.\""
+    },
+    {
+      "id": "q4",
+      "kind": "response",
+      "question": "You don't have a rewards card and you're busy. What's a natural reply?",
+      "choices": [
+        "It's in aisle seven.",
+        "I don't. Maybe next time.",
+        "Yes, paper, please."
+      ],
+      "answer": 1,
+      "lineId": "l5",
+      "explanation": "A short answer plus \"maybe next time\" is a friendly way to say no."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Money amounts",
+      "body": "Americans often drop the word \"dollars\": \"thirty-two fifty\" means $32.50.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Next time you shop, answer \"Did you find everything okay?\" with a full sentence.",
+    "Practice saying a price out loud the American way, like \"twelve ninety-nine\"."
+  ],
+  "goals": [
+    "Answer a cashier's usual questions",
+    "Say \"no\" politely",
+    "Understand a price at the register"
+  ],
+  "opinions": [
+    "Rewards cards are worth signing up for.",
+    "Paying with your phone is easier than paying with cash.",
+    "Small talk with a cashier is friendly, not annoying."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how your trip to the checkout went.",
+    "keyPoints": [
+      "couldn't find the oat milk",
+      "no rewards card",
+      "thirty-two fifty",
+      "paid with my phone"
+    ]
+  },
+  "investigation": [
+    "Notice whether stores near you ask \"paper or plastic?\" or charge for bags.",
+    "Listen for the first question a cashier asks you this week."
+  ],
+  "related": [
+    "coffee-order"
+  ],
+  "nextChallenge": "pharmacy-pickup",
+  "featured": true,
+  "durationMs": 57925
+}

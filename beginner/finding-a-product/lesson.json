@@ -1,0 +1,229 @@
+{
+  "id": "finding-a-product",
+  "title": "Where Can I Find…?",
+  "level": "beginner",
+  "topicId": "grocery-retail",
+  "summary": "Asking a store employee where something is, and what to do when it's sold out.",
+  "scene": {
+    "image": null,
+    "description": "A large supermarket on a weekday evening."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "shopper",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Shopper"
+    },
+    {
+      "id": "employee",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Store Employee"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "shopper",
+      "text": "Excuse me, do you work here?",
+      "key": true
+    },
+    {
+      "id": "l2",
+      "speakerId": "employee",
+      "text": "I sure do. What can I help you find?"
+    },
+    {
+      "id": "l3",
+      "speakerId": "shopper",
+      "text": "I'm looking for peanut butter. I checked the bread aisle, but I don't see it.",
+      "key": true
+    },
+    {
+      "id": "l4",
+      "speakerId": "employee",
+      "text": "It's in aisle four, with the jam and honey. Top shelf, on the left."
+    },
+    {
+      "id": "l5",
+      "speakerId": "shopper",
+      "text": "Thanks! Oh, and do you have the crunchy kind? The shelf was empty last week.",
+      "key": true
+    },
+    {
+      "id": "l6",
+      "speakerId": "employee",
+      "text": "Hmm, we've been out of that one for a few days. Let me check in the back.",
+      "direction": "friendly"
+    },
+    {
+      "id": "l7",
+      "speakerId": "employee",
+      "text": "Sorry, no luck. It should come in on Thursday's truck."
+    },
+    {
+      "id": "l8",
+      "speakerId": "shopper",
+      "text": "No problem. I'll just get the smooth one for now.",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "employee",
+      "text": "Good call. If you want, I can hold a jar of crunchy for you on Thursday."
+    },
+    {
+      "id": "l10",
+      "speakerId": "shopper",
+      "text": "That's really nice of you, but I'll swing by on the weekend.",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "employee",
+      "text": "Sounds good. Anything else you need today?"
+    },
+    {
+      "id": "l12",
+      "speakerId": "shopper",
+      "text": "Nope, that's it. Thanks for your help!"
+    }
+  ],
+  "goals": [
+    "Ask where something is in a store",
+    "Understand directions inside a store",
+    "Respond when an item is sold out"
+  ],
+  "preListening": [
+    "What do you say when you can't find something in a store?",
+    "What do you do when a product is sold out?"
+  ],
+  "opinions": [
+    "Asking an employee is faster than looking on your own.",
+    "Stores should always tell you when new stock arrives.",
+    "It's fine to buy a different brand when yours is sold out."
+  ],
+  "vocabulary": [
+    {
+      "term": "aisle",
+      "meaning": "A row between shelves in a store.",
+      "example": "It's in aisle four."
+    },
+    {
+      "term": "top shelf",
+      "meaning": "The highest shelf in a row.",
+      "example": "Top shelf, on the left."
+    },
+    {
+      "term": "out of (something)",
+      "meaning": "The store has none left.",
+      "example": "We've been out of that one for a few days."
+    },
+    {
+      "term": "in the back",
+      "meaning": "The storage room behind the sales floor.",
+      "example": "Let me check in the back."
+    },
+    {
+      "term": "hold (something) for you",
+      "meaning": "Keep it so nobody else buys it.",
+      "example": "I can hold a jar for you."
+    },
+    {
+      "term": "no luck",
+      "meaning": "It didn't work; I couldn't find it.",
+      "example": "Sorry, no luck.",
+      "kind": "idiom"
+    },
+    {
+      "term": "swing by",
+      "meaning": "Visit a place quickly, usually on the way somewhere.",
+      "example": "I'll swing by on the weekend.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Aria looking for?",
+      "choices": [
+        "Bread",
+        "Honey",
+        "Peanut butter",
+        "Jam"
+      ],
+      "answer": 2,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "Where is it?",
+      "choices": [
+        "Aisle four, top shelf",
+        "The bread aisle",
+        "In the back",
+        "Next to the register"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "When will the crunchy kind arrive?",
+      "choices": [
+        "Tomorrow",
+        "On Thursday",
+        "On the weekend",
+        "Next month"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "A clerk asks, \"Anything else you need today?\" You're finished. What do you say?",
+      "choices": [
+        "Nope, that's it. Thanks!",
+        "It's in aisle four.",
+        "I sure do."
+      ],
+      "answer": 0,
+      "lineId": "l11",
+      "kind": "response",
+      "explanation": "\"Nope, that's it\" is a friendly way to say you're done."
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Do you work here?\"",
+      "body": "In US stores it's normal to stop any employee and ask for help. Starting with \"Excuse me\" is polite and enough.",
+      "lineId": "l1"
+    }
+  ],
+  "postListening": [
+    "Next time you shop, ask an employee where one item is, even if you could find it yourself.",
+    "Practice saying \"Sorry, no luck\" and \"No problem\" until they feel natural."
+  ],
+  "retell": {
+    "prompt": "Tell a friend what happened when you went to buy peanut butter.",
+    "keyPoints": [
+      "aisle four",
+      "crunchy was sold out",
+      "comes in on Thursday",
+      "got the smooth one"
+    ]
+  },
+  "investigation": [
+    "Look at the signs above the aisles in a store near you. Which words do you know?",
+    "Notice how employees answer when something is out of stock."
+  ],
+  "related": [
+    "grocery-checkout",
+    "store-return"
+  ],
+  "nextChallenge": "farmers-market",
+  "durationMs": 63713
+}

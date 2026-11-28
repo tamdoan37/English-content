@@ -1,0 +1,249 @@
+{
+  "id": "airport-check-in",
+  "title": "Checking In at the Airport",
+  "level": "intermediate",
+  "topicId": "travel",
+  "summary": "Checking a bag that's a little too heavy and finding your gate.",
+  "scene": {
+    "image": null,
+    "description": "A busy airline check-in counter early in the morning."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "traveler",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Traveler"
+    },
+    {
+      "id": "agent",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Airline Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Good morning. Where are you flying to today?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "traveler",
+      "text": "Denver. Here's my passport.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Thank you. Are you checking any bags?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "traveler",
+      "text": "Just this one suitcase.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Go ahead and put it on the scale. Hmm, it's fifty-two pounds. The limit is fifty."
+    },
+    {
+      "id": "l6",
+      "speakerId": "traveler",
+      "text": "Oh no. What happens if it's over?",
+      "direction": "sighing"
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "There's a hundred-dollar overweight fee. But if you move a couple of things to your carry-on, you'll be fine."
+    },
+    {
+      "id": "l8",
+      "speakerId": "traveler",
+      "text": "Let me grab my jacket and these shoes out of it.",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Okay, let's try again. Forty-nine. You're good to go."
+    },
+    {
+      "id": "l10",
+      "speakerId": "traveler",
+      "text": "Phew. Can I get an aisle seat, by any chance?",
+      "key": true,
+      "direction": "laughing"
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "Let me see what's open. I can put you in 18C, on the aisle."
+    },
+    {
+      "id": "l12",
+      "speakerId": "traveler",
+      "text": "Perfect, thanks."
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "Here's your boarding pass. You're at gate B12, and boarding starts at eight fifteen. Security is to your left, and the line is pretty long this morning, so I'd head over now."
+    },
+    {
+      "id": "l14",
+      "speakerId": "traveler",
+      "text": "Gate B12 at eight fifteen. Got it. Thanks so much!",
+      "key": true
+    }
+  ],
+  "goals": [
+    "Check in for a flight",
+    "Deal with a bag that's too heavy",
+    "Ask for a seat and understand gate information"
+  ],
+  "preListening": [
+    "What do you usually pack in your carry-on bag?",
+    "What can go wrong when you check in at an airport?"
+  ],
+  "opinions": [
+    "Airlines charge too much for bags.",
+    "An aisle seat is better than a window seat.",
+    "Arriving two hours early for a flight is a waste of time."
+  ],
+  "vocabulary": [
+    {
+      "term": "check a bag",
+      "meaning": "Give a suitcase to the airline to put under the plane.",
+      "example": "Are you checking any bags?"
+    },
+    {
+      "term": "scale",
+      "meaning": "A machine that measures weight.",
+      "example": "Put it on the scale."
+    },
+    {
+      "term": "overweight fee",
+      "meaning": "Extra money for a bag that weighs too much.",
+      "example": "a hundred-dollar overweight fee"
+    },
+    {
+      "term": "carry-on",
+      "meaning": "A small bag you take on the plane with you.",
+      "example": "move a couple of things to your carry-on"
+    },
+    {
+      "term": "aisle seat",
+      "meaning": "A seat next to the walkway, not the window.",
+      "example": "Can I get an aisle seat?"
+    },
+    {
+      "term": "boarding pass",
+      "meaning": "The ticket that lets you get on the plane.",
+      "example": "Here's your boarding pass."
+    },
+    {
+      "term": "gate",
+      "meaning": "The area where you get on your plane.",
+      "example": "You're at gate B12."
+    },
+    {
+      "term": "good to go",
+      "meaning": "Ready; everything is fine.",
+      "example": "Forty-nine. You're good to go.",
+      "kind": "idiom"
+    },
+    {
+      "term": "by any chance",
+      "meaning": "A polite way to ask if something is possible.",
+      "example": "Can I get an aisle seat, by any chance?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How heavy was Guy's suitcase at first?",
+      "choices": [
+        "Forty-nine pounds",
+        "Fifty pounds",
+        "Fifty-two pounds",
+        "Sixty pounds"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "How does he avoid the fee?",
+      "choices": [
+        "He pays it",
+        "He moves things to his carry-on",
+        "He checks a second bag",
+        "He buys a bigger suitcase"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "When does boarding start?",
+      "choices": [
+        "Seven fifteen",
+        "Eight",
+        "Eight fifteen",
+        "Eight fifty"
+      ],
+      "answer": 2,
+      "lineId": "l13"
+    },
+    {
+      "id": "q4",
+      "question": "You'd like something but it's not a big deal if you can't get it. How can you ask politely?",
+      "choices": [
+        "Can I get an aisle seat, by any chance?",
+        "Give me an aisle seat.",
+        "You're good to go."
+      ],
+      "answer": 0,
+      "lineId": "l10",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Fifty pounds",
+      "body": "Most US airlines allow 50 pounds (about 23 kg) for a checked bag in economy. Heavier bags cost extra.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Practice asking for a seat politely with \"by any chance.\"",
+    "Repeat gate and time information back, like Guy does: \"Gate B12 at eight fifteen. Got it.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about checking in for your flight.",
+    "keyPoints": [
+      "the suitcase was too heavy",
+      "moved my jacket and shoes",
+      "got an aisle seat",
+      "gate B12 at eight fifteen"
+    ]
+  },
+  "investigation": [
+    "Look up the checked-bag weight limit for one airline. Convert it to kilograms.",
+    "Find the words \"gate,\" \"boarding\" and \"carry-on\" on an airline website."
+  ],
+  "related": [
+    "car-rental",
+    "weekend-plans"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 80825
+}

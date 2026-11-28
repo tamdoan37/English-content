@@ -1,0 +1,236 @@
+{
+  "id": "nice-to-meet-you",
+  "title": "Meeting New People",
+  "level": "beginner",
+  "topicId": "daily-life",
+  "summary": "Introducing yourself and others at a friend's party.",
+  "scene": {
+    "image": null,
+    "description": "A small backyard party with snacks and music."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "host",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Host"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Guest"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Guest"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "host",
+      "text": "Guy, I'm so glad you made it! Come meet my friend Aria.",
+      "direction": "excited"
+    },
+    {
+      "id": "l2",
+      "speakerId": "guy",
+      "text": "Hi, Aria. I'm Guy. Nice to meet you.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "aria",
+      "text": "Nice to meet you too. How do you know Jenny?",
+      "key": true
+    },
+    {
+      "id": "l4",
+      "speakerId": "guy",
+      "text": "We work together. We're on the same team at the bank."
+    },
+    {
+      "id": "l5",
+      "speakerId": "host",
+      "text": "He's the one who always brings donuts on Fridays.",
+      "direction": "laughing"
+    },
+    {
+      "id": "l6",
+      "speakerId": "aria",
+      "text": "Ha! Good to know. I'm Jenny's neighbor. I live right next door."
+    },
+    {
+      "id": "l7",
+      "speakerId": "guy",
+      "text": "Oh, cool. Have you lived here long?",
+      "key": true
+    },
+    {
+      "id": "l8",
+      "speakerId": "aria",
+      "text": "About two years. What about you? Are you from around here?"
+    },
+    {
+      "id": "l9",
+      "speakerId": "guy",
+      "text": "Not really. I grew up in Ohio, but I moved here for work last spring.",
+      "key": true
+    },
+    {
+      "id": "l10",
+      "speakerId": "aria",
+      "text": "Welcome to the neighborhood! It's a great place to live."
+    },
+    {
+      "id": "l11",
+      "speakerId": "host",
+      "text": "Okay, you two. Grab a drink and help yourselves to some food."
+    },
+    {
+      "id": "l12",
+      "speakerId": "guy",
+      "text": "Thanks, Jenny. Aria, can I get you something to drink?",
+      "key": true
+    }
+  ],
+  "goals": [
+    "Introduce yourself",
+    "Ask how someone knows the host",
+    "Ask simple questions to keep talking"
+  ],
+  "preListening": [
+    "What do you usually say when you meet someone new?",
+    "What questions are safe to ask a new person at a party?"
+  ],
+  "opinions": [
+    "It's easy to talk to people you just met.",
+    "Parties are a good place to make new friends.",
+    "Asking \"Where are you from?\" is always polite."
+  ],
+  "vocabulary": [
+    {
+      "term": "Nice to meet you",
+      "meaning": "What you say when you meet someone for the first time.",
+      "example": "Hi, Aria. I'm Guy. Nice to meet you."
+    },
+    {
+      "term": "How do you know…?",
+      "meaning": "A common question at parties about how you're connected to the host.",
+      "example": "How do you know Jenny?"
+    },
+    {
+      "term": "neighbor",
+      "meaning": "A person who lives next to you or near you.",
+      "example": "I'm Jenny's neighbor."
+    },
+    {
+      "term": "grow up",
+      "meaning": "Live somewhere as a child.",
+      "example": "I grew up in Ohio."
+    },
+    {
+      "term": "from around here",
+      "meaning": "From this town or area.",
+      "example": "Are you from around here?"
+    },
+    {
+      "term": "glad you made it",
+      "meaning": "Happy that you came.",
+      "example": "I'm so glad you made it!",
+      "kind": "idiom"
+    },
+    {
+      "term": "help yourself",
+      "meaning": "Take what you want; you don't need to ask.",
+      "example": "Help yourselves to some food.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How does Guy know Jenny?",
+      "choices": [
+        "They're neighbors",
+        "They work together",
+        "They went to school together",
+        "They're cousins"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Where does Aria live?",
+      "choices": [
+        "In Ohio",
+        "Next door to Jenny",
+        "Near the bank",
+        "Downtown"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "When did Guy move here?",
+      "choices": [
+        "Two years ago",
+        "Last spring",
+        "Last week",
+        "When he was a child"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Someone says, \"Nice to meet you.\" What do you say back?",
+      "choices": [
+        "Nice to meet you too.",
+        "I grew up in Ohio.",
+        "Help yourself."
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"How do you know…?\"",
+      "body": "At American parties, people often start a conversation by asking how you know the host. It's an easy, friendly opener.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Introduce yourself out loud: your name, how you know someone, and where you're from.",
+    "Practice asking one follow-up question, like \"Have you lived here long?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the person you met at the party.",
+    "keyPoints": [
+      "Aria is Jenny's neighbor",
+      "Guy works with Jenny",
+      "grew up in Ohio",
+      "moved here last spring"
+    ]
+  },
+  "investigation": [
+    "Next time you meet someone, ask \"How do you know…?\" and listen to the answer.",
+    "Notice how people in shows or podcasts introduce friends to each other."
+  ],
+  "related": [
+    "coffee-order",
+    "pizza-by-phone"
+  ],
+  "nextChallenge": "neighbor-small-talk",
+  "featured": true,
+  "durationMs": 68050
+}

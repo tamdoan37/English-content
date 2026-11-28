@@ -1,0 +1,228 @@
+{
+  "id": "store-return",
+  "title": "Returning a Shirt",
+  "level": "beginner",
+  "topicId": "grocery-retail",
+  "summary": "Returning clothes that don't fit, with or without a receipt.",
+  "scene": {
+    "image": null,
+    "description": "The customer service desk of a clothing store."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Store Clerk"
+    },
+    {
+      "id": "customer",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "clerk",
+      "text": "Hi, how can I help you?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Hi. I'd like to return this shirt. It's too small.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "clerk",
+      "text": "Sure. Do you have the receipt?",
+      "key": true
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "I do. It's right here. I bought it last Saturday."
+    },
+    {
+      "id": "l5",
+      "speakerId": "clerk",
+      "text": "Great. Was anything wrong with it, or just the size?"
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "Just the size. Could I exchange it for a large instead?",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "clerk",
+      "text": "Let me look. Hmm, we're out of large in blue, but we have it in gray."
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Gray works. I'm not picky.",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "clerk",
+      "text": "Okay, it's the same price, so it's an even exchange. Do you want to try it on first?"
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Good idea. Where are the fitting rooms?",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "clerk",
+      "text": "Right behind you, next to the shoes. Take your time.",
+      "direction": "friendly"
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Thanks a lot."
+    }
+  ],
+  "goals": [
+    "Explain why you're returning something",
+    "Ask for an exchange",
+    "Ask where the fitting rooms are"
+  ],
+  "preListening": [
+    "Have you ever returned something to a store? What happened?",
+    "What do stores usually ask when you return an item?"
+  ],
+  "opinions": [
+    "Stores should accept returns without a receipt.",
+    "Trying clothes on in the store is worth the time.",
+    "Online shopping makes returns too easy."
+  ],
+  "vocabulary": [
+    {
+      "term": "return",
+      "meaning": "Give something back to the store for your money.",
+      "example": "I'd like to return this shirt."
+    },
+    {
+      "term": "receipt",
+      "meaning": "The paper or email that shows what you paid.",
+      "example": "Do you have the receipt?"
+    },
+    {
+      "term": "exchange",
+      "meaning": "Trade an item for a different one.",
+      "example": "Could I exchange it for a large?"
+    },
+    {
+      "term": "try (something) on",
+      "meaning": "Put on clothes to see if they fit.",
+      "example": "Do you want to try it on first?"
+    },
+    {
+      "term": "fitting room",
+      "meaning": "A small room in a store where you try on clothes.",
+      "example": "Where are the fitting rooms?"
+    },
+    {
+      "term": "even exchange",
+      "meaning": "A trade where you pay nothing extra.",
+      "example": "It's the same price, so it's an even exchange.",
+      "kind": "idiom"
+    },
+    {
+      "term": "I'm not picky",
+      "meaning": "You're happy with many options.",
+      "example": "Gray works. I'm not picky.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is Davis returning the shirt?",
+      "choices": [
+        "It's broken",
+        "It's too small",
+        "He doesn't like the color",
+        "It was too expensive"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What color does he get instead?",
+      "choices": [
+        "Blue",
+        "Black",
+        "Gray",
+        "White"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "Where are the fitting rooms?",
+      "choices": [
+        "Next to the register",
+        "Behind him, next to the shoes",
+        "Upstairs",
+        "Near the door"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "The clerk says, \"Do you have the receipt?\" You do. What do you say?",
+      "choices": [
+        "Gray works.",
+        "I do. It's right here.",
+        "Take your time."
+      ],
+      "answer": 1,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Returns in the US",
+      "body": "Most US stores accept returns for 30 days or more with a receipt. Without one, you may only get store credit.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Practice saying why you want to return something: \"It's too small / too big / the wrong color.\"",
+    "Ask a store about its return policy, even if you don't need to return anything."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how your return went.",
+    "keyPoints": [
+      "the shirt was too small",
+      "had the receipt",
+      "exchanged it for gray",
+      "tried it on"
+    ]
+  },
+  "investigation": [
+    "Find the return policy on a receipt or a store's website. How many days do you have?",
+    "Notice whether stores near you give money back or store credit."
+  ],
+  "related": [
+    "finding-a-product",
+    "grocery-checkout"
+  ],
+  "nextChallenge": "price-match",
+  "durationMs": 59325
+}

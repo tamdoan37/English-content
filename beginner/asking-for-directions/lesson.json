@@ -1,0 +1,224 @@
+{
+  "id": "asking-for-directions",
+  "title": "Asking for Directions",
+  "level": "beginner",
+  "topicId": "travel",
+  "summary": "Asking a local how to walk to a museum downtown.",
+  "scene": {
+    "image": null,
+    "description": "A busy downtown street corner on a sunny afternoon."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "visitor",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Visitor"
+    },
+    {
+      "id": "local",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Local"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "visitor",
+      "text": "Excuse me, sorry to bother you. Do you know how to get to the art museum?",
+      "key": true
+    },
+    {
+      "id": "l2",
+      "speakerId": "local",
+      "text": "Sure. Are you walking?"
+    },
+    {
+      "id": "l3",
+      "speakerId": "visitor",
+      "text": "Yes. Is it far from here?",
+      "key": true
+    },
+    {
+      "id": "l4",
+      "speakerId": "local",
+      "text": "Not really. It's about ten minutes on foot."
+    },
+    {
+      "id": "l5",
+      "speakerId": "local",
+      "text": "Go straight down this street for two blocks, then turn left at the bank."
+    },
+    {
+      "id": "l6",
+      "speakerId": "visitor",
+      "text": "Straight for two blocks, then left at the bank. Got it.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "local",
+      "text": "Right. Keep going past the park, and the museum is on your right. You can't miss it."
+    },
+    {
+      "id": "l8",
+      "speakerId": "visitor",
+      "text": "Great. Is there a coffee shop on the way?",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "local",
+      "text": "Yeah, there's a nice little café across from the park."
+    },
+    {
+      "id": "l10",
+      "speakerId": "visitor",
+      "text": "Perfect. Thank you so much!",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "local",
+      "text": "No problem. Enjoy the museum!",
+      "direction": "cheerful"
+    }
+  ],
+  "goals": [
+    "Ask how to get somewhere",
+    "Understand simple directions",
+    "Repeat directions to check them"
+  ],
+  "preListening": [
+    "Do you prefer to ask people for directions or use a map app?",
+    "What words do people use to give directions?"
+  ],
+  "opinions": [
+    "Asking a stranger for directions is a little scary.",
+    "Walking is the best way to see a new city.",
+    "Map apps have made asking for directions unnecessary."
+  ],
+  "vocabulary": [
+    {
+      "term": "How do I get to…?",
+      "meaning": "A common way to ask for directions.",
+      "example": "Do you know how to get to the art museum?"
+    },
+    {
+      "term": "on foot",
+      "meaning": "Walking.",
+      "example": "It's about ten minutes on foot."
+    },
+    {
+      "term": "block",
+      "meaning": "The distance from one street corner to the next.",
+      "example": "Go straight for two blocks."
+    },
+    {
+      "term": "turn left / turn right",
+      "meaning": "Change direction at a corner.",
+      "example": "Turn left at the bank."
+    },
+    {
+      "term": "on your right",
+      "meaning": "On the right side as you walk.",
+      "example": "The museum is on your right."
+    },
+    {
+      "term": "sorry to bother you",
+      "meaning": "A polite way to start talking to a stranger.",
+      "example": "Excuse me, sorry to bother you.",
+      "kind": "idiom"
+    },
+    {
+      "term": "you can't miss it",
+      "meaning": "It's very easy to find.",
+      "example": "The museum is on your right. You can't miss it.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How long is the walk?",
+      "choices": [
+        "Two minutes",
+        "About ten minutes",
+        "Half an hour",
+        "An hour"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Where should Aria turn left?",
+      "choices": [
+        "At the park",
+        "At the café",
+        "At the bank",
+        "At the museum"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Where is the café?",
+      "choices": [
+        "Next to the bank",
+        "Inside the museum",
+        "Across from the park",
+        "Two blocks away"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Someone gives you directions. How can you check you understood?",
+      "choices": [
+        "Repeat the directions back",
+        "Say \"You can't miss it\"",
+        "Say \"Enjoy the museum!\""
+      ],
+      "answer": 0,
+      "lineId": "l6",
+      "kind": "response",
+      "explanation": "Repeating directions back is a natural way to check, like Aria does."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Blocks",
+      "body": "In many US cities, distance is measured in blocks. \"Two blocks\" means you pass two street corners.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Give a friend directions from your home to a nearby store in English.",
+    "Practice repeating directions back: \"Straight for two blocks, then left. Got it.\""
+  ],
+  "retell": {
+    "prompt": "Tell your friend how to get to the art museum.",
+    "keyPoints": [
+      "ten minutes on foot",
+      "two blocks",
+      "turn left at the bank",
+      "the museum is on your right"
+    ]
+  },
+  "investigation": [
+    "Open a map of your town and describe one walking route using left, right and blocks.",
+    "Notice how a map app gives directions in English."
+  ],
+  "related": [
+    "train-ticket",
+    "nice-to-meet-you"
+  ],
+  "nextChallenge": "car-rental",
+  "durationMs": 54925
+}

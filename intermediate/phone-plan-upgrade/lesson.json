@@ -1,0 +1,247 @@
+{
+  "id": "phone-plan-upgrade",
+  "title": "Changing a Phone Plan",
+  "level": "intermediate",
+  "topicId": "grocery-retail",
+  "summary": "Switching to a better phone plan without surprise fees.",
+  "scene": {
+    "image": null,
+    "description": "A mobile phone store in a shopping mall."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "rep",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Store Representative"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "rep",
+      "text": "Hi, welcome in. What brings you by today?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Hi. I keep running out of data before the end of the month, so I think I need a different plan.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "rep",
+      "text": "Sure, let's take a look. Right now you're on the five gig plan for thirty-five a month."
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Right. And I'm usually out by the twentieth.",
+      "direction": "frustrated"
+    },
+    {
+      "id": "l5",
+      "speakerId": "rep",
+      "text": "Then you'd probably be better off with unlimited. It's fifty a month, or forty-five if you sign up for autopay."
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "Is there a contract? I don't want to be locked in.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "rep",
+      "text": "Nope, it's month-to-month. You can switch back or cancel whenever you want."
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Okay. Are there any extra fees I should know about?",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "rep",
+      "text": "Normally there's a twenty-dollar change fee, but I can waive it today."
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "That's great. Will I keep the same phone number?"
+    },
+    {
+      "id": "l11",
+      "speakerId": "rep",
+      "text": "Absolutely. Nothing changes except your plan. It'll kick in at the start of your next billing cycle."
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "So the twenty-fifth?"
+    },
+    {
+      "id": "l13",
+      "speakerId": "rep",
+      "text": "Exactly. You'll get a text to confirm, and the new price will show up on your next bill."
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "Sounds good. Let's do it.",
+      "key": true
+    }
+  ],
+  "goals": [
+    "Explain a problem with your service",
+    "Ask about contracts and hidden fees",
+    "Confirm when a change starts"
+  ],
+  "preListening": [
+    "What's the most important thing to you in a phone plan?",
+    "Have you ever been surprised by a fee on a bill?"
+  ],
+  "opinions": [
+    "Unlimited data is worth paying more for.",
+    "Autopay discounts are a good deal.",
+    "Phone companies make their plans confusing on purpose."
+  ],
+  "vocabulary": [
+    {
+      "term": "run out of (something)",
+      "meaning": "Use all of something so none is left.",
+      "example": "I keep running out of data."
+    },
+    {
+      "term": "gig",
+      "meaning": "Short for gigabyte, an amount of data.",
+      "example": "the five gig plan"
+    },
+    {
+      "term": "autopay",
+      "meaning": "Paying a bill automatically every month.",
+      "example": "forty-five if you sign up for autopay"
+    },
+    {
+      "term": "contract",
+      "meaning": "A legal agreement to stay for a set time.",
+      "example": "Is there a contract?"
+    },
+    {
+      "term": "month-to-month",
+      "meaning": "With no long-term contract.",
+      "example": "It's month-to-month."
+    },
+    {
+      "term": "waive (a fee)",
+      "meaning": "Not charge it.",
+      "example": "I can waive it today."
+    },
+    {
+      "term": "billing cycle",
+      "meaning": "The period of time one bill covers.",
+      "example": "the start of your next billing cycle"
+    },
+    {
+      "term": "locked in",
+      "meaning": "Stuck in an agreement you can't leave easily.",
+      "example": "I don't want to be locked in.",
+      "kind": "idiom"
+    },
+    {
+      "term": "kick in",
+      "meaning": "Start working or take effect.",
+      "example": "It'll kick in at the start of your next billing cycle.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Davis's problem?",
+      "choices": [
+        "His phone is broken",
+        "He runs out of data",
+        "His bill is wrong",
+        "He lost his phone"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How much is the unlimited plan with autopay?",
+      "choices": [
+        "Thirty-five",
+        "Forty-five",
+        "Fifty",
+        "Twenty"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "When will the new plan start?",
+      "choices": [
+        "Today",
+        "Tomorrow",
+        "On the twenty-fifth",
+        "Next year"
+      ],
+      "answer": 2,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "You're happy with an offer and ready to agree. What's a natural thing to say?",
+      "choices": [
+        "Sounds good. Let's do it.",
+        "I don't want to be locked in.",
+        "What brings you by?"
+      ],
+      "answer": 0,
+      "lineId": "l13",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Five gig\"",
+      "body": "Americans say \"gig\" instead of \"gigabyte\" in everyday speech: \"a five gig plan,\" \"I used ten gigs.\"",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Check your own phone bill and explain your plan out loud in English.",
+    "Practice asking \"Are there any extra fees I should know about?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend what you changed about your phone plan.",
+    "keyPoints": [
+      "kept running out of data",
+      "switched to unlimited",
+      "no contract",
+      "the change fee was waived"
+    ]
+  },
+  "investigation": [
+    "Compare two phone plans online. Which one is better for you, and why?",
+    "Find the words \"autopay\" and \"billing cycle\" on a real bill or website."
+  ],
+  "related": [
+    "price-match",
+    "bank-account"
+  ],
+  "nextChallenge": "salary-negotiation",
+  "durationMs": 80063
+}

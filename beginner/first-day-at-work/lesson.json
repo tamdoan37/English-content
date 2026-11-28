@@ -1,0 +1,228 @@
+{
+  "id": "first-day-at-work",
+  "title": "First Day at Work",
+  "level": "beginner",
+  "topicId": "workplace",
+  "summary": "Meeting your manager on your first day and learning the basics.",
+  "scene": {
+    "image": null,
+    "description": "A bright office lobby on a Monday morning."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "manager",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Manager"
+    },
+    {
+      "id": "newhire",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "New Employee"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "manager",
+      "text": "Good morning! You must be Guy. Welcome to the team!",
+      "direction": "friendly"
+    },
+    {
+      "id": "l2",
+      "speakerId": "newhire",
+      "text": "Thank you! I'm excited to be here.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "manager",
+      "text": "Let's get you set up. First, here's your badge. You'll need it to open the doors."
+    },
+    {
+      "id": "l4",
+      "speakerId": "newhire",
+      "text": "Got it. What time do I usually start?",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "manager",
+      "text": "Most of us come in at nine and leave at five. Lunch is from twelve to one."
+    },
+    {
+      "id": "l6",
+      "speakerId": "newhire",
+      "text": "Great. Where should I sit?"
+    },
+    {
+      "id": "l7",
+      "speakerId": "manager",
+      "text": "Your desk is by the window, next to Davis. He'll show you the ropes this week."
+    },
+    {
+      "id": "l8",
+      "speakerId": "newhire",
+      "text": "Sounds good. Is there anything I should read first?",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "manager",
+      "text": "Just the welcome email. IT will send you your password before ten."
+    },
+    {
+      "id": "l10",
+      "speakerId": "newhire",
+      "text": "Perfect. Who do I ask if I have questions?",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "manager",
+      "text": "You can always ask me or Davis. My door is always open."
+    },
+    {
+      "id": "l12",
+      "speakerId": "newhire",
+      "text": "Thanks, Aria. I really appreciate it.",
+      "key": true
+    }
+  ],
+  "goals": [
+    "Greet a new manager",
+    "Ask about your schedule",
+    "Ask who can help you"
+  ],
+  "preListening": [
+    "How do you feel on the first day at a new job or school?",
+    "What questions would you ask on your first day?"
+  ],
+  "opinions": [
+    "The first day at a new job is stressful.",
+    "It's better to ask many questions than to guess.",
+    "Having a buddy at work makes the first week easier."
+  ],
+  "vocabulary": [
+    {
+      "term": "welcome to the team",
+      "meaning": "A friendly greeting for a new coworker.",
+      "example": "Welcome to the team!"
+    },
+    {
+      "term": "badge",
+      "meaning": "A card with your name and photo that opens doors at work.",
+      "example": "Here's your badge."
+    },
+    {
+      "term": "get (someone) set up",
+      "meaning": "Give someone what they need to start.",
+      "example": "Let's get you set up."
+    },
+    {
+      "term": "desk",
+      "meaning": "The table where you work.",
+      "example": "Your desk is by the window."
+    },
+    {
+      "term": "IT",
+      "meaning": "The team that helps with computers and passwords.",
+      "example": "IT will send you your password."
+    },
+    {
+      "term": "show (someone) the ropes",
+      "meaning": "Teach someone how things work.",
+      "example": "He'll show you the ropes this week.",
+      "kind": "idiom"
+    },
+    {
+      "term": "my door is always open",
+      "meaning": "You can come talk to me any time.",
+      "example": "My door is always open.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Guy need the badge for?",
+      "choices": [
+        "To get lunch",
+        "To open the doors",
+        "To use the printer",
+        "To park his car"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What time does lunch start?",
+      "choices": [
+        "At eleven",
+        "At twelve",
+        "At one",
+        "At five"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Who will help Guy this week?",
+      "choices": [
+        "IT",
+        "Aria's boss",
+        "Davis",
+        "Nobody"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "question": "Your new manager says, \"Welcome to the team!\" What's a natural reply?",
+      "choices": [
+        "Thank you! I'm excited to be here.",
+        "Where should I sit?",
+        "Got it."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Nine to five",
+      "body": "\"Nine to five\" is a common way to describe a regular office job in the US, even when the hours are a little different.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Practice three first-day questions: start time, where to sit, and who to ask.",
+    "Say \"Thanks, I really appreciate it\" to someone who helps you this week."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how your first day at work went.",
+    "keyPoints": [
+      "got my badge",
+      "nine to five",
+      "desk by the window",
+      "Davis will show me the ropes"
+    ]
+  },
+  "investigation": [
+    "Think about your own day. What time do you start and finish? Say it in English.",
+    "Notice how people greet a new person at work or school."
+  ],
+  "related": [
+    "calling-in-sick",
+    "nice-to-meet-you"
+  ],
+  "nextChallenge": "project-standup",
+  "durationMs": 66300
+}

@@ -1,0 +1,249 @@
+{
+  "id": "weekend-plans",
+  "title": "Making Weekend Plans with Friends",
+  "level": "intermediate",
+  "topicId": "daily-life",
+  "summary": "Three friends agree on a plan, even with rain in the forecast.",
+  "scene": {
+    "image": null,
+    "description": "Three friends on a group video call on a Thursday night."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "aria",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "guy",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "davis",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "aria",
+      "text": "Okay, so what are we doing this Saturday? I'm totally free.",
+      "key": true
+    },
+    {
+      "id": "l2",
+      "speakerId": "guy",
+      "text": "I was thinking we could finally do that hike up to Eagle Point."
+    },
+    {
+      "id": "l3",
+      "speakerId": "davis",
+      "text": "I'm down, but have you checked the forecast? It's supposed to rain all morning.",
+      "key": true
+    },
+    {
+      "id": "l4",
+      "speakerId": "guy",
+      "text": "Seriously? Ugh, I didn't see that.",
+      "direction": "disappointed"
+    },
+    {
+      "id": "l5",
+      "speakerId": "aria",
+      "text": "What if we do brunch in the morning and hike in the afternoon, once it clears up?",
+      "key": true
+    },
+    {
+      "id": "l6",
+      "speakerId": "davis",
+      "text": "That works for me. There's a new place downtown called Sunny Side. I heard it's really good."
+    },
+    {
+      "id": "l7",
+      "speakerId": "guy",
+      "text": "Do they take reservations? Brunch spots get packed on weekends."
+    },
+    {
+      "id": "l8",
+      "speakerId": "davis",
+      "text": "I'll call tomorrow and see. If not, we can just put our names on the list."
+    },
+    {
+      "id": "l9",
+      "speakerId": "aria",
+      "text": "Cool. And who's driving? My car's in the shop until Monday."
+    },
+    {
+      "id": "l10",
+      "speakerId": "guy",
+      "text": "I can pick everyone up. I'll swing by Aria's first, then Davis's, around ten thirty?",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "davis",
+      "text": "Perfect. I'll text the group if I get the reservation."
+    },
+    {
+      "id": "l12",
+      "speakerId": "aria",
+      "text": "And if it's still pouring by two, let's just play it by ear and do a movie instead.",
+      "key": true
+    },
+    {
+      "id": "l13",
+      "speakerId": "guy",
+      "text": "Deal. See you guys Saturday!"
+    }
+  ],
+  "goals": [
+    "Suggest plans to friends",
+    "Change plans because of the weather",
+    "Agree on a time and who's driving"
+  ],
+  "preListening": [
+    "What do you like to do with friends on the weekend?",
+    "What do you do when the weather ruins your plans?"
+  ],
+  "opinions": [
+    "It's better to make plans early than to decide on the day.",
+    "Brunch is the best meal of the week.",
+    "Bad weather is a good excuse to stay home."
+  ],
+  "vocabulary": [
+    {
+      "term": "totally free",
+      "meaning": "With no plans at all.",
+      "example": "I'm totally free."
+    },
+    {
+      "term": "forecast",
+      "meaning": "What the weather is expected to be.",
+      "example": "Have you checked the forecast?"
+    },
+    {
+      "term": "clear up",
+      "meaning": "Become sunny after rain.",
+      "example": "once it clears up"
+    },
+    {
+      "term": "reservation",
+      "meaning": "A table you book ahead of time.",
+      "example": "Do they take reservations?"
+    },
+    {
+      "term": "packed",
+      "meaning": "Very crowded.",
+      "example": "Brunch spots get packed on weekends."
+    },
+    {
+      "term": "in the shop",
+      "meaning": "Being repaired at a garage.",
+      "example": "My car's in the shop until Monday."
+    },
+    {
+      "term": "pouring",
+      "meaning": "Raining very hard.",
+      "example": "if it's still pouring by two"
+    },
+    {
+      "term": "I'm down",
+      "meaning": "I'm interested; I'll join.",
+      "example": "I'm down, but have you checked the forecast?",
+      "kind": "idiom"
+    },
+    {
+      "term": "play it by ear",
+      "meaning": "Decide later, depending on what happens.",
+      "example": "Let's just play it by ear.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What was Guy's first idea?",
+      "choices": [
+        "A movie",
+        "Brunch",
+        "A hike up to Eagle Point",
+        "A trip to the beach"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why do they change the plan?",
+      "choices": [
+        "Aria is busy",
+        "It's supposed to rain in the morning",
+        "The trail is closed",
+        "Davis is sick"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q3",
+      "question": "Why can't Aria drive?",
+      "choices": [
+        "She doesn't have a license",
+        "Her car is in the shop",
+        "She's meeting them there",
+        "She lives too far away"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "A friend suggests a plan and you want to join. What's a casual reply?",
+      "choices": [
+        "I'm down.",
+        "My car's in the shop.",
+        "Do they take reservations?"
+      ],
+      "answer": 0,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Putting your name on the list",
+      "body": "Popular US brunch places often don't take reservations. You give your name at the door and wait, sometimes 30–60 minutes.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Make a weekend plan with a friend in English, including a backup plan.",
+    "Use \"I'm down\" or \"Let's play it by ear\" in a real message."
+  ],
+  "retell": {
+    "prompt": "Tell another friend what the group decided for Saturday.",
+    "keyPoints": [
+      "rain in the morning",
+      "brunch first",
+      "hike in the afternoon",
+      "Guy is driving"
+    ]
+  },
+  "investigation": [
+    "Check the weekend forecast in English on a weather app or website.",
+    "Look up a popular brunch place near you. Do they take reservations?"
+  ],
+  "related": [
+    "neighbor-small-talk",
+    "apartment-maintenance"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 76813
+}

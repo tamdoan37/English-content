@@ -1,0 +1,221 @@
+{
+  "id": "salary-negotiation",
+  "title": "Negotiating an Offer",
+  "level": "advanced",
+  "topicId": "workplace",
+  "summary": "Politely pushing back on a job offer and finding a middle ground.",
+  "scene": {
+    "image": null,
+    "description": "A video call between a recruiter and a candidate."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "recruiter",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Recruiter"
+    },
+    {
+      "id": "candidate",
+      "name": "Guy",
+      "voice": "en-US-GuyNeural",
+      "role": "Candidate"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "recruiter",
+      "text": "So, have you had a chance to look over the offer we sent?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "candidate",
+      "text": "I have, and I'm really excited about the role. Thank you for putting it together.",
+      "key": true,
+      "direction": "warmly"
+    },
+    {
+      "id": "l3",
+      "speakerId": "recruiter",
+      "text": "Of course. Do you have any questions or concerns?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "candidate",
+      "text": "Just one. Based on my experience and what I'm seeing in the market, I was hoping for something closer to ninety-five.",
+      "key": true,
+      "direction": "hesitating"
+    },
+    {
+      "id": "l5",
+      "speakerId": "recruiter",
+      "text": "I hear you. The base is a little tight this year, but let me see what flexibility we have."
+    },
+    {
+      "id": "l6",
+      "speakerId": "candidate",
+      "text": "I appreciate that. I'm also open to other options, like a signing bonus or extra time off.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "recruiter",
+      "text": "That's helpful. I think we could do ninety on the base, plus a five thousand dollar signing bonus."
+    },
+    {
+      "id": "l8",
+      "speakerId": "candidate",
+      "text": "That sounds fair. Could I have until Friday to get back to you?",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "recruiter",
+      "text": "Absolutely. I'll send the updated letter over this afternoon."
+    }
+  ],
+  "preListening": [
+    "Is it normal to negotiate a job offer in your culture?",
+    "What could you ask for besides more salary?"
+  ],
+  "vocabulary": [
+    {
+      "term": "look over",
+      "meaning": "Review something.",
+      "example": "Have you had a chance to look over the offer?"
+    },
+    {
+      "term": "closer to (a number)",
+      "meaning": "A polite way to ask for a higher amount.",
+      "example": "I was hoping for something closer to ninety-five."
+    },
+    {
+      "term": "tight",
+      "meaning": "Limited, with little room to change.",
+      "example": "The base is a little tight this year."
+    },
+    {
+      "term": "signing bonus",
+      "meaning": "A one-time payment for accepting a job.",
+      "example": ""
+    },
+    {
+      "term": "get back to you",
+      "meaning": "Reply later with an answer.",
+      "example": "Could I have until Friday to get back to you?"
+    },
+    {
+      "kind": "idiom",
+      "term": "I hear you.",
+      "meaning": "I understand your point (even if I can't fully agree yet).",
+      "example": "I hear you. Let me see what I can do."
+    },
+    {
+      "term": "the base",
+      "meaning": "Short for base salary: the fixed yearly pay before bonuses.",
+      "example": "The base is fixed, but the bonus can change."
+    },
+    {
+      "term": "flexibility",
+      "meaning": "Room to change or adjust something.",
+      "example": "Is there any flexibility on the start date?"
+    },
+    {
+      "term": "open to (something)",
+      "meaning": "Willing to consider it.",
+      "example": "I'm open to working from the office twice a week."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What salary did the candidate hope for?",
+      "choices": [
+        "About ninety",
+        "About ninety-five",
+        "About a hundred",
+        "About eighty-five"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What other options does he mention?",
+      "choices": [
+        "A company car",
+        "A signing bonus or extra time off",
+        "Working from home",
+        "A higher title"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What does the recruiter offer in the end?",
+      "choices": [
+        "Ninety-five base",
+        "Ninety base plus a $5,000 signing bonus",
+        "Ninety base only",
+        "Extra vacation days"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q4",
+      "kind": "response",
+      "question": "The recruiter asks if you have any questions or concerns. What's a natural opening?",
+      "choices": [
+        "Just one, about the base salary.",
+        "I'll send the letter this afternoon.",
+        "Absolutely."
+      ],
+      "answer": 0,
+      "lineId": "l3",
+      "explanation": "Keep it short and specific before you explain your reasons."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Talking about salary",
+      "body": "In US offers, \"ninety-five\" usually means $95,000 a year. People often thank the company first, then ask.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Practice the polite pattern: thank them, give a reason, then name a number.",
+    "Say \"Could I have until Friday to get back to you?\" until it feels natural."
+  ],
+  "goals": [
+    "Thank someone before you negotiate",
+    "Ask for more in a calm, polite way",
+    "Suggest options besides salary"
+  ],
+  "opinions": [
+    "Everyone should negotiate their first job offer.",
+    "A signing bonus is as good as a higher salary.",
+    "It's rude to ask for more time before you accept."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how your offer call went.",
+    "keyPoints": [
+      "asked for ninety-five",
+      "ninety on the base",
+      "five thousand dollar signing bonus",
+      "until Friday"
+    ]
+  },
+  "investigation": [
+    "Look up the typical salary range for a job you're interested in.",
+    "Practice one sentence that starts with \"Based on my experience…\"."
+  ],
+  "related": [
+    "project-standup"
+  ],
+  "durationMs": 58800
+}

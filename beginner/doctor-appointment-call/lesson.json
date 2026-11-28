@@ -1,0 +1,227 @@
+{
+  "id": "doctor-appointment-call",
+  "title": "Making a Doctor's Appointment",
+  "level": "beginner",
+  "topicId": "healthcare",
+  "summary": "Calling a doctor's office to book a visit.",
+  "scene": {
+    "image": null,
+    "description": "A family doctor's office; the receptionist answers the phone."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "receptionist",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Receptionist"
+    },
+    {
+      "id": "patient",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Patient"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "receptionist",
+      "text": "Good morning, Valley Family Doctors. How can I help you?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "patient",
+      "text": "Hi. I'd like to make an appointment, please.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "receptionist",
+      "text": "Sure. Are you a new patient or have you been here before?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "patient",
+      "text": "I've been here before. My name is Davis Brown.",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "receptionist",
+      "text": "Thank you. And what's the reason for your visit?"
+    },
+    {
+      "id": "l6",
+      "speakerId": "patient",
+      "text": "My back has been hurting for about a week.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "receptionist",
+      "text": "I'm sorry to hear that. The doctor has an opening tomorrow at three fifteen. Does that work?"
+    },
+    {
+      "id": "l8",
+      "speakerId": "patient",
+      "text": "Tomorrow is tough. Do you have anything on Thursday morning?",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "receptionist",
+      "text": "Let me check. Yes, Thursday at nine thirty."
+    },
+    {
+      "id": "l10",
+      "speakerId": "patient",
+      "text": "Perfect. I'll take it.",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "receptionist",
+      "text": "Great. Please come in ten minutes early and bring your insurance card."
+    },
+    {
+      "id": "l12",
+      "speakerId": "patient",
+      "text": "Will do. Thanks for your help."
+    }
+  ],
+  "goals": [
+    "Book an appointment by phone",
+    "Explain why you need to see a doctor",
+    "Ask for a different time"
+  ],
+  "preListening": [
+    "How do you usually make a doctor's appointment?",
+    "What information does a doctor's office ask for?"
+  ],
+  "opinions": [
+    "Booking by phone is easier than booking online.",
+    "Doctors' offices should have more evening appointments.",
+    "It's fine to ask for a different time if the first one doesn't work."
+  ],
+  "vocabulary": [
+    {
+      "term": "make an appointment",
+      "meaning": "Set a time to see a doctor or other professional.",
+      "example": "I'd like to make an appointment."
+    },
+    {
+      "term": "new patient",
+      "meaning": "Someone who hasn't seen this doctor before.",
+      "example": "Are you a new patient?"
+    },
+    {
+      "term": "reason for your visit",
+      "meaning": "Why you need to see the doctor.",
+      "example": "What's the reason for your visit?"
+    },
+    {
+      "term": "opening",
+      "meaning": "A free time in a schedule.",
+      "example": "The doctor has an opening tomorrow."
+    },
+    {
+      "term": "insurance card",
+      "meaning": "The card that shows your health insurance.",
+      "example": "bring your insurance card"
+    },
+    {
+      "term": "I'll take it",
+      "meaning": "Yes, I want that time.",
+      "example": "Perfect. I'll take it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Will do",
+      "meaning": "Okay, I'll do that.",
+      "example": "Will do. Thanks for your help.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why does Davis need to see the doctor?",
+      "choices": [
+        "His back hurts",
+        "He has a fever",
+        "He needs a checkup",
+        "His knee hurts"
+      ],
+      "answer": 0,
+      "lineId": "l6"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't he take the first time?",
+      "choices": [
+        "It's too early",
+        "Tomorrow is tough for him",
+        "The doctor is busy",
+        "He forgot his card"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "When is his appointment?",
+      "choices": [
+        "Tomorrow at three fifteen",
+        "Thursday at nine thirty",
+        "Friday at ten",
+        "Thursday afternoon"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "The receptionist offers a time that works for you. What do you say?",
+      "choices": [
+        "Perfect. I'll take it.",
+        "Tomorrow is tough.",
+        "I'm sorry to hear that."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Come in early",
+      "body": "US clinics often ask you to arrive 10–15 minutes early to fill out forms and check your insurance.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Practice asking for a different time: \"Do you have anything on…?\"",
+    "Say the reason for a visit in one sentence: \"My ___ has been hurting for ___.\""
+  ],
+  "retell": {
+    "prompt": "Tell your family about your doctor's appointment.",
+    "keyPoints": [
+      "my back hurts",
+      "Thursday at nine thirty",
+      "come in ten minutes early",
+      "bring my insurance card"
+    ]
+  },
+  "investigation": [
+    "Find the phone number and hours of a clinic near you.",
+    "Practice reading times out loud, like 3:15 and 9:30."
+  ],
+  "related": [
+    "clinic-check-in",
+    "calling-in-sick"
+  ],
+  "nextChallenge": "bank-account",
+  "durationMs": 61275
+}

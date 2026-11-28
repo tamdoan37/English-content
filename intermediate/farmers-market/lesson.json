@@ -1,0 +1,243 @@
+{
+  "id": "farmers-market",
+  "title": "At the Farmers Market",
+  "level": "intermediate",
+  "topicId": "grocery-retail",
+  "summary": "Chatting with a vendor, asking about produce, and getting a deal.",
+  "scene": {
+    "image": null,
+    "description": "An outdoor farmers market on a sunny Saturday morning."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "shopper",
+      "name": "Aria",
+      "voice": "en-US-AriaNeural",
+      "role": "Shopper"
+    },
+    {
+      "id": "vendor",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Farmer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "vendor",
+      "text": "Morning! Feel free to try a sample. Those peaches just came in this morning."
+    },
+    {
+      "id": "l2",
+      "speakerId": "shopper",
+      "text": "Oh wow, these are amazing. Are they from your farm?",
+      "key": true,
+      "direction": "excited"
+    },
+    {
+      "id": "l3",
+      "speakerId": "vendor",
+      "text": "Yep, about forty miles north of here. We picked them yesterday afternoon."
+    },
+    {
+      "id": "l4",
+      "speakerId": "shopper",
+      "text": "How much are they?",
+      "key": true
+    },
+    {
+      "id": "l5",
+      "speakerId": "vendor",
+      "text": "They're three dollars a pound, or a whole basket for ten."
+    },
+    {
+      "id": "l6",
+      "speakerId": "shopper",
+      "text": "A basket might be too much for me. I live by myself.",
+      "key": true
+    },
+    {
+      "id": "l7",
+      "speakerId": "vendor",
+      "text": "Fair enough. Grab a couple pounds, then. They'll keep for about a week on the counter."
+    },
+    {
+      "id": "l8",
+      "speakerId": "shopper",
+      "text": "Great. And do you have any tomatoes left? I'm making a salad tonight."
+    },
+    {
+      "id": "l9",
+      "speakerId": "vendor",
+      "text": "These heirloom ones are the last of the season, so I'm doing three for five dollars."
+    },
+    {
+      "id": "l10",
+      "speakerId": "shopper",
+      "text": "Okay, you talked me into it. I'll take two pounds of peaches and three tomatoes.",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "vendor",
+      "text": "That's eleven even. We take cash or card, whatever's easier."
+    },
+    {
+      "id": "l12",
+      "speakerId": "shopper",
+      "text": "Card's easier. Are you here every Saturday?",
+      "key": true
+    },
+    {
+      "id": "l13",
+      "speakerId": "vendor",
+      "text": "Rain or shine, from May through October. Next week we'll have the first apples."
+    },
+    {
+      "id": "l14",
+      "speakerId": "shopper",
+      "text": "Then I'll see you next week!"
+    }
+  ],
+  "goals": [
+    "Ask about price and where food comes from",
+    "Buy something by the pound",
+    "Make small talk with a vendor"
+  ],
+  "preListening": [
+    "Do you prefer to buy food at a market or a supermarket?",
+    "What do you like to ask when you buy fruit or vegetables?"
+  ],
+  "opinions": [
+    "Food from a farmers market tastes better.",
+    "It's worth paying more to buy from local farms.",
+    "Talking with vendors makes shopping more fun."
+  ],
+  "vocabulary": [
+    {
+      "term": "sample",
+      "meaning": "A small free taste of something.",
+      "example": "Feel free to try a sample."
+    },
+    {
+      "term": "by the pound",
+      "meaning": "Priced by weight (one pound is about 450 grams).",
+      "example": "three dollars a pound"
+    },
+    {
+      "term": "basket",
+      "meaning": "A container that holds a larger amount of produce.",
+      "example": "a whole basket for ten"
+    },
+    {
+      "term": "keep",
+      "meaning": "Stay fresh.",
+      "example": "They'll keep for about a week."
+    },
+    {
+      "term": "heirloom",
+      "meaning": "An older, traditional variety of a fruit or vegetable.",
+      "example": "these heirloom tomatoes"
+    },
+    {
+      "term": "the last of the season",
+      "meaning": "The final ones before they stop growing for the year.",
+      "example": "the last of the season"
+    },
+    {
+      "term": "talk (someone) into (something)",
+      "meaning": "Convince someone to do something.",
+      "example": "You talked me into it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "rain or shine",
+      "meaning": "No matter what the weather is.",
+      "example": "Rain or shine, from May through October.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How far away is the farm?",
+      "choices": [
+        "Four miles",
+        "Fourteen miles",
+        "About forty miles",
+        "Four hundred miles"
+      ],
+      "answer": 2,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't Aria buy a whole basket?",
+      "choices": [
+        "It's too expensive",
+        "She lives by herself",
+        "They're not ripe",
+        "She has no cash"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What will the farmer have next week?",
+      "choices": [
+        "Peaches",
+        "Tomatoes",
+        "The first apples",
+        "Strawberries"
+      ],
+      "answer": 2,
+      "lineId": "l13"
+    },
+    {
+      "id": "q4",
+      "question": "A vendor offers a good deal and you decide to buy. What can you say?",
+      "choices": [
+        "Okay, you talked me into it.",
+        "Rain or shine.",
+        "Fair enough."
+      ],
+      "answer": 0,
+      "lineId": "l9",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Pounds, not kilos",
+      "body": "The US sells produce by the pound. One pound is about 0.45 kilograms, so two pounds is just under a kilo.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Visit a market or store and ask one question about where a food comes from.",
+    "Practice saying prices by weight: \"three dollars a pound.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend what you bought at the farmers market.",
+    "keyPoints": [
+      "peaches from a farm nearby",
+      "two pounds of peaches",
+      "three tomatoes",
+      "apples next week"
+    ]
+  },
+  "investigation": [
+    "Find a farmers market near you. Which days and months is it open?",
+    "Convert one recipe from kilograms to pounds."
+  ],
+  "related": [
+    "price-match",
+    "weekend-plans"
+  ],
+  "nextChallenge": "hotel-checkin",
+  "durationMs": 78888
+}

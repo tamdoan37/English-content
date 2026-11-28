@@ -1,0 +1,238 @@
+{
+  "id": "hotel-checkin",
+  "title": "Checking In Late",
+  "level": "advanced",
+  "topicId": "travel",
+  "summary": "Sorting out a reservation problem after a delayed flight.",
+  "scene": {
+    "image": null,
+    "description": "A quiet hotel lobby near midnight."
+  },
+  "audio": "audio.mp3",
+  "timestamps": "timestamps.json",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Jenny",
+      "voice": "en-US-JennyNeural",
+      "role": "Front Desk"
+    },
+    {
+      "id": "traveler",
+      "name": "Davis",
+      "voice": "en-US-DavisNeural",
+      "role": "Traveler"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "clerk",
+      "text": "Good evening, welcome in. Checking in tonight?"
+    },
+    {
+      "id": "l2",
+      "speakerId": "traveler",
+      "text": "Yes, finally. My flight got delayed three hours, so I'm running really late.",
+      "key": true
+    },
+    {
+      "id": "l3",
+      "speakerId": "clerk",
+      "text": "Oh no, I'm sorry to hear that. What's the name on the reservation?"
+    },
+    {
+      "id": "l4",
+      "speakerId": "traveler",
+      "text": "It should be under Walker. I booked a king room with a late arrival note."
+    },
+    {
+      "id": "l5",
+      "speakerId": "clerk",
+      "text": "Let me take a look. Hmm, it looks like the system released your room as a no-show.",
+      "direction": "hesitating"
+    },
+    {
+      "id": "l6",
+      "speakerId": "traveler",
+      "text": "You're kidding. I called ahead specifically to avoid that.",
+      "key": true,
+      "direction": "frustrated"
+    },
+    {
+      "id": "l7",
+      "speakerId": "clerk",
+      "text": "I completely understand. We don't have a king left, but I can put you in a double for the same rate."
+    },
+    {
+      "id": "l8",
+      "speakerId": "traveler",
+      "text": "I'd appreciate that. Is there any way you could waive the parking fee, given the mix-up?",
+      "key": true
+    },
+    {
+      "id": "l9",
+      "speakerId": "clerk",
+      "text": "That's the least I can do. I'll also move you to a king tomorrow if one opens up."
+    },
+    {
+      "id": "l10",
+      "speakerId": "traveler",
+      "text": "That works. Thanks for going the extra mile, I really mean it.",
+      "key": true
+    },
+    {
+      "id": "l11",
+      "speakerId": "clerk",
+      "text": "Of course. Here are your keys. Get some rest."
+    }
+  ],
+  "preListening": [
+    "What can go wrong when you check in to a hotel?",
+    "How do you stay polite when you're tired and frustrated?"
+  ],
+  "vocabulary": [
+    {
+      "term": "no-show",
+      "meaning": "A guest who never arrives, so the booking may be canceled.",
+      "example": ""
+    },
+    {
+      "term": "You're kidding.",
+      "meaning": "An expression of surprise or frustration.",
+      "example": "",
+      "kind": "idiom"
+    },
+    {
+      "term": "waive (a fee)",
+      "meaning": "Not charge it.",
+      "example": "Could you waive the parking fee?"
+    },
+    {
+      "term": "given the mix-up",
+      "meaning": "Because of the mistake.",
+      "example": ""
+    },
+    {
+      "term": "go the extra mile",
+      "meaning": "Do more than you have to.",
+      "example": "Thanks for going the extra mile.",
+      "kind": "idiom"
+    },
+    {
+      "term": "check in",
+      "meaning": "To arrive at a hotel and get your room.",
+      "example": "We can check in after three."
+    },
+    {
+      "term": "under (a name)",
+      "meaning": "The name a booking is saved with.",
+      "example": "The table is under Kim."
+    },
+    {
+      "term": "the least I can do",
+      "meaning": "A humble way to say a favor is small compared with the trouble caused.",
+      "example": "Let me pay for lunch. It's the least I can do."
+    },
+    {
+      "term": "call ahead",
+      "meaning": "To phone before you arrive.",
+      "example": "Call ahead to make sure they're open."
+    },
+    {
+      "term": "open up",
+      "meaning": "To become available.",
+      "example": "I'll tell you if a spot opens up."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is the traveler late?",
+      "choices": [
+        "Traffic",
+        "His flight was delayed",
+        "He lost his keys",
+        "He went to the wrong hotel"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What happened to his reservation?",
+      "choices": [
+        "It was moved to tomorrow",
+        "It was released as a no-show",
+        "It was upgraded",
+        "It was never made"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What does he ask the clerk to waive?",
+      "choices": [
+        "The room rate",
+        "Breakfast",
+        "The parking fee",
+        "The late fee"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "kind": "response",
+      "question": "The clerk asks for the name on the reservation. What's the most natural reply?",
+      "choices": [
+        "I booked it online.",
+        "A king room, please.",
+        "It should be under Walker."
+      ],
+      "answer": 2,
+      "lineId": "l3",
+      "explanation": "\"Under\" + a name is how Americans say whose name a booking uses."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Polite pushback",
+      "body": "\"Is there any way you could…?\" is a soft, polite way to ask for something extra, even when you're upset.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Practice asking for something extra with \"Is there any way you could…?\"",
+    "Thank someone for helping you with \"Thanks for going the extra mile.\""
+  ],
+  "goals": [
+    "Explain a problem calmly",
+    "Ask for something extra politely",
+    "Thank someone who helps you"
+  ],
+  "opinions": [
+    "Hotels should always hold a room if you call ahead.",
+    "Asking for a discount after a mistake is fair.",
+    "Staying calm gets better results than getting angry."
+  ],
+  "retell": {
+    "prompt": "Tell a coworker what happened when you got to the hotel.",
+    "keyPoints": [
+      "flight was delayed",
+      "room was released",
+      "a double for the same rate",
+      "parking fee",
+      "a king tomorrow"
+    ]
+  },
+  "investigation": [
+    "Read a hotel's booking page and find what it says about late arrivals or no-shows.",
+    "Practice one polite request that starts with \"Is there any way you could…\"."
+  ],
+  "related": [
+    "pharmacy-pickup"
+  ],
+  "durationMs": 67963
+}
