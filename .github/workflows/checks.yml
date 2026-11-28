@@ -1,0 +1,27 @@
+name: checks
+
+on:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: PBS feed script tests
+        run: node --test scripts/pbs-daily.test.mjs
+      - name: All JSON files parse
+        run: |
+          node -e '
+            const { execSync } = require("child_process");
+            const files = execSync("git ls-files \"*.json\"").toString().split("\n").filter(Boolean);
+            let bad = 0;
+            for (const f of files) { try { JSON.parse(require("fs").readFileSync(f, "utf8")); } catch (e) { bad++; console.error(f + ": " + e.message); } }
+            console.log(files.length + " JSON files checked");
+            process.exit(bad ? 1 : 0);
+          '
+      - name: Feed builds from curated clips
+        run: node scripts/pbs-daily.mjs
