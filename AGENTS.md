@@ -56,4 +56,4 @@ layout itself. Don't move folders by hand: apps read each lesson's `path` from t
    `channelId` is empty; `pbs/curated.json` is empty; Cloudflare Pages project not created.
 
 ## Broadcast catalog
-Run the app repo's `scripts/refresh-broadcast.mjs` with `YOUTUBE_API_KEY` in the publisher's environment. Submit each catalog refresh in a content PR. Use the category slugs from the app registry and include only approved timed transcripts and language notes. The daily PBS feed has its own publishing workflow.
+Run the app repo's `scripts/refresh-broadcast.mjs` with `YOUTUBE_API_KEY` in the publisher's environment. Submit each catalog refresh in a content PR. Use the category slugs from the app registry and include only approved timed transcripts and language notes. Version 2 provides catalog language, speech locale, tokenization mode and category order. Use `endSeconds: null` for full videos. Reviewed vocabulary references segment indices and UTF-16 offsets. Label original exercises with `practiceSample: true` so learners can distinguish them from the spoken captions. The daily PBS feed has its own publishing workflow.
