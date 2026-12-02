@@ -1,140 +1,452 @@
 {
-  "updatedAt": "2026-12-01T22:31:12.887Z",
+  "languageCode": "en-US",
+  "sttLocale": "en-US",
+  "tokenizationMode": "space-delimited",
+  "schemaVersion": 2,
+  "categories": [
+    {
+      "id": "news",
+      "label": "News",
+      "sortOrder": 1
+    },
+    {
+      "id": "finance",
+      "label": "Finance",
+      "sortOrder": 2
+    },
+    {
+      "id": "sports",
+      "label": "Sports",
+      "sortOrder": 3
+    },
+    {
+      "id": "science",
+      "label": "Science",
+      "sortOrder": 4
+    },
+    {
+      "id": "tedtalks",
+      "label": "TED Talks",
+      "sortOrder": 5
+    }
+  ],
+  "updatedAt": "2026-12-02T16:42:31.253Z",
   "clips": [
     {
-      "id": "youtube-BP7IEjWW8wI",
-      "title": "WATCH: Trump signs notice to Congress in move to end restrictions on Azerbaijan",
-      "videoId": "BP7IEjWW8wI",
+      "id": "youtube-qxf00UfiDXM",
+      "title": "Warren Buffett, legendary investor and philanthropist, dies at 96",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 296,
+      "publishedDate": "2026-12-02",
+      "segments": [
+        {
+          "index": 0,
+          "text": "An investor can hold shares in a company for decades.",
+          "startSec": 0,
+          "endSec": 37,
+          "linkedNotes": [
+            "Read the opening phrase as a single thought."
+          ]
+        },
+        {
+          "index": 1,
+          "text": "A shareholder owns a small part of the business.",
+          "startSec": 37,
+          "endSec": 74,
+          "linkedNotes": []
+        },
+        {
+          "index": 2,
+          "text": "Look at what the company earns each year.",
+          "startSec": 74,
+          "endSec": 111,
+          "linkedNotes": []
+        },
+        {
+          "index": 3,
+          "text": "The price on the screen changes more often than its factories do.",
+          "startSec": 111,
+          "endSec": 148,
+          "linkedNotes": []
+        },
+        {
+          "index": 4,
+          "text": "Patience is one reason long-term investors ignore daily swings.",
+          "startSec": 148,
+          "endSec": 185,
+          "linkedNotes": []
+        },
+        {
+          "index": 5,
+          "text": "Profits can fund new equipment or go back to shareholders.",
+          "startSec": 185,
+          "endSec": 222,
+          "linkedNotes": []
+        },
+        {
+          "index": 6,
+          "text": "Some investors give much of their wealth to charity.",
+          "startSec": 222,
+          "endSec": 259,
+          "linkedNotes": []
+        },
+        {
+          "index": 7,
+          "text": "A financial legacy can extend beyond the stock market.",
+          "startSec": 259,
+          "endSec": 296,
+          "linkedNotes": []
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Opening",
+          "startSec": 0
+        },
+        {
+          "title": "Practice in context",
+          "startSec": 148
+        }
+      ],
+      "learnItems": [
+        {
+          "itemId": "vocab-1",
+          "segmentIndex": 1,
+          "targetWord": "shareholder",
+          "charOffset": 2,
+          "charLength": 11,
+          "distractors": [
+            "pattern",
+            "distance",
+            "signal"
+          ],
+          "meaning": "owns a small part of a company",
+          "linkedSpeechNote": "Connect the word to the next phrase without a long pause."
+        },
+        {
+          "itemId": "opening-word",
+          "segmentIndex": 0,
+          "targetWord": "shares",
+          "charOffset": 21,
+          "charLength": 6,
+          "distractors": [
+            "loans",
+            "bills",
+            "bonds"
+          ],
+          "meaning": "Units of ownership in a company.",
+          "linkedSpeechNote": "Link the final sound of shares to the vowel in in."
+        }
+      ],
+      "practiceSample": true,
+      "wpm": 126,
+      "difficulty": "beginner",
+      "videoId": "qxf00UfiDXM",
       "channel": "PBS NewsHour",
       "category": "news",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "qxf00UfiDXM",
+      "categoryId": "news",
+      "sourceChannel": "PBS NewsHour"
+    },
+    {
+      "id": "youtube--QPTRS9ZiX4",
+      "title": "Remembering cinema icon Michael Caine and his extraordinary career",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 258,
+      "publishedDate": "2026-12-01",
+      "segments": [
+        {
+          "index": 0,
+          "text": "An actor can make a quiet scene feel urgent.",
+          "startSec": 0,
+          "endSec": 32,
+          "linkedNotes": [
+            "Read the opening phrase as a single thought."
+          ]
+        },
+        {
+          "index": 1,
+          "text": "Listen for the pause before the answer.",
+          "startSec": 32,
+          "endSec": 64,
+          "linkedNotes": []
+        },
+        {
+          "index": 2,
+          "text": "A close-up draws attention to small changes in expression.",
+          "startSec": 64,
+          "endSec": 96,
+          "linkedNotes": []
+        },
+        {
+          "index": 3,
+          "text": "Two actors can perform the same line very differently.",
+          "startSec": 96,
+          "endSec": 129,
+          "linkedNotes": []
+        },
+        {
+          "index": 4,
+          "text": "A supporting role can change the direction of a story.",
+          "startSec": 129,
+          "endSec": 161,
+          "linkedNotes": []
+        },
+        {
+          "index": 5,
+          "text": "Some performances become more memorable with time.",
+          "startSec": 161,
+          "endSec": 193,
+          "linkedNotes": []
+        },
+        {
+          "index": 6,
+          "text": "Critics often describe an actor?s range across several films.",
+          "startSec": 193,
+          "endSec": 225,
+          "linkedNotes": []
+        },
+        {
+          "index": 7,
+          "text": "Which detail would you mention in a short review?",
+          "startSec": 225,
+          "endSec": 258,
+          "linkedNotes": []
+        }
+      ],
+      "chapters": [
+        {
+          "title": "Opening",
+          "startSec": 0
+        },
+        {
+          "title": "Practice in context",
+          "startSec": 129
+        }
+      ],
+      "learnItems": [
+        {
+          "itemId": "vocab-1",
+          "segmentIndex": 1,
+          "targetWord": "pause",
+          "charOffset": 15,
+          "charLength": 5,
+          "distractors": [
+            "pattern",
+            "distance",
+            "signal"
+          ],
+          "meaning": "a short break",
+          "linkedSpeechNote": "Connect the word to the next phrase without a long pause."
+        },
+        {
+          "itemId": "opening-word",
+          "segmentIndex": 0,
+          "targetWord": "scene",
+          "charOffset": 26,
+          "charLength": 5,
+          "distractors": [
+            "stage",
+            "screen",
+            "script"
+          ],
+          "meaning": "One part of a play or film.",
+          "linkedSpeechNote": "Keep quiet scene together as one phrase."
+        }
+      ],
+      "practiceSample": true,
+      "wpm": 146,
+      "difficulty": "intermediate",
+      "videoId": "-QPTRS9ZiX4",
+      "channel": "PBS NewsHour",
+      "category": "news",
+      "youtubeVideoId": "-QPTRS9ZiX4",
+      "categoryId": "news",
+      "sourceChannel": "PBS NewsHour"
+    },
+    {
+      "id": "youtube-7o4skV9twfc",
+      "title": "WATCH: Sen. Cantwell makes opening statement in Sean Duffy hearing on national ground stop",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 453,
+      "publishedDate": "2026-12-02",
+      "videoId": "7o4skV9twfc",
+      "channel": "PBS NewsHour",
+      "category": "news",
+      "youtubeVideoId": "7o4skV9twfc",
+      "categoryId": "news",
+      "sourceChannel": "PBS NewsHour"
+    },
+    {
+      "id": "youtube-1JkSuR0IDlM",
+      "title": "WATCH: Sen. Duckworth makes opening statement in Sean Duffy hearing on national ground stop",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 333,
+      "publishedDate": "2026-12-02",
+      "videoId": "1JkSuR0IDlM",
+      "channel": "PBS NewsHour",
+      "category": "news",
+      "youtubeVideoId": "1JkSuR0IDlM",
+      "categoryId": "news",
+      "sourceChannel": "PBS NewsHour"
     },
     {
       "id": "youtube-bx0glWbuP20",
       "title": "The Himalayas Are Upside Down",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 377,
+      "publishedDate": "2026-12-01",
       "videoId": "bx0glWbuP20",
       "channel": "SciShow",
       "category": "science",
-      "endSeconds": 45,
-      "initialSeconds": 0
-    },
-    {
-      "id": "youtube-gkfeHpq7A5o",
-      "title": "WATCH: Schumer says Senate Democrats will discuss filibuster changes ‘at great length’",
-      "videoId": "gkfeHpq7A5o",
-      "channel": "PBS NewsHour",
-      "category": "news",
-      "endSeconds": 45,
-      "initialSeconds": 0
-    },
-    {
-      "id": "youtube-vcrDtrTrANo",
-      "title": "WATCH: Johnson criticizes Massie’s 2nd Epstein Files Transparency Act as ‘unnecessary’",
-      "videoId": "vcrDtrTrANo",
-      "channel": "PBS NewsHour",
-      "category": "news",
-      "endSeconds": 45,
-      "initialSeconds": 0
-    },
-    {
-      "id": "youtube-93cadyU8wyE",
-      "title": "WATCH: Johnson defends Nvidia’s Jensen Huang as ‘indispensible,’ but has ‘a lot to answer for’",
-      "videoId": "93cadyU8wyE",
-      "channel": "PBS NewsHour",
-      "category": "news",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "bx0glWbuP20",
+      "categoryId": "science",
+      "sourceChannel": "SciShow"
     },
     {
       "id": "youtube-o5S5YWSfoK4",
       "title": "What is borderline personality disorder? - Anees Bahji",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 346,
+      "publishedDate": "2026-12-01",
       "videoId": "o5S5YWSfoK4",
       "channel": "TED-Ed",
       "category": "tedtalks",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "o5S5YWSfoK4",
+      "categoryId": "tedtalks",
+      "sourceChannel": "TED-Ed"
     },
     {
       "id": "youtube-up3yGEnyI1Q",
       "title": "Kids React to a Poop Scientist | Actually Possible | TED",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 635,
+      "publishedDate": "2026-12-01",
       "videoId": "up3yGEnyI1Q",
       "channel": "TED",
       "category": "tedtalks",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "up3yGEnyI1Q",
+      "categoryId": "tedtalks",
+      "sourceChannel": "TED"
     },
     {
       "id": "youtube-J8P45fKIeOA",
       "title": "That Time Albert Einstein Invented a Refrigerator",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 723,
+      "publishedDate": "2026-11-30",
       "videoId": "J8P45fKIeOA",
       "channel": "SciShow",
       "category": "science",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "J8P45fKIeOA",
+      "categoryId": "science",
+      "sourceChannel": "SciShow"
     },
     {
       "id": "youtube--Kv_5EUjGaE",
       "title": "How Fossil Fuel Companies Keep Your Energy Costs High | Jon Powers | TED",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 562,
+      "publishedDate": "2026-11-29",
       "videoId": "-Kv_5EUjGaE",
       "channel": "TED",
       "category": "tedtalks",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "-Kv_5EUjGaE",
+      "categoryId": "tedtalks",
+      "sourceChannel": "TED"
     },
     {
       "id": "youtube-IAVZ8p_igiU",
       "title": "Geologists Blame Everything on Theia",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 906,
+      "publishedDate": "2026-11-27",
       "videoId": "IAVZ8p_igiU",
       "channel": "SciShow",
       "category": "science",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "IAVZ8p_igiU",
+      "categoryId": "science",
+      "sourceChannel": "SciShow"
     },
     {
       "id": "youtube-Zsc9B3-1kTI",
       "title": "The Surprising Beauty of Mosquitos | Felix Hol | TED",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 419,
+      "publishedDate": "2026-11-27",
       "videoId": "Zsc9B3-1kTI",
       "channel": "TED",
       "category": "tedtalks",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "Zsc9B3-1kTI",
+      "categoryId": "tedtalks",
+      "sourceChannel": "TED"
     },
     {
       "id": "youtube-LIQXGtPzxBA",
       "title": "It's Not Just You: Why Everything You Buy Sucks Now",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 899,
+      "publishedDate": "2026-11-27",
       "videoId": "LIQXGtPzxBA",
       "channel": "CNBC Make It",
       "category": "finance",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "LIQXGtPzxBA",
+      "categoryId": "finance",
+      "sourceChannel": "CNBC Make It"
     },
     {
       "id": "youtube-yuvAjI2B8zo",
       "title": "Does The Uberman Sleep Schedule Really Work?",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 884,
+      "publishedDate": "2026-11-25",
       "videoId": "yuvAjI2B8zo",
       "channel": "SciShow",
       "category": "science",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "yuvAjI2B8zo",
+      "categoryId": "science",
+      "sourceChannel": "SciShow"
     },
     {
       "id": "youtube-z9Cd0WqlFwQ",
       "title": "I Make $323K/Year In DC – And Spend Less Than $20K/Year",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 506,
+      "publishedDate": "2026-11-25",
       "videoId": "z9Cd0WqlFwQ",
       "channel": "CNBC Make It",
       "category": "finance",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "z9Cd0WqlFwQ",
+      "categoryId": "finance",
+      "sourceChannel": "CNBC Make It"
     },
     {
       "id": "youtube-Ko-rV1vj-Tk",
       "title": "How People Are Bringing In Millions In California’s Gold Country",
+      "startSeconds": 0,
+      "endSeconds": null,
+      "durationSeconds": 1080,
+      "publishedDate": "2026-11-21",
       "videoId": "Ko-rV1vj-Tk",
       "channel": "CNBC Make It",
       "category": "finance",
-      "endSeconds": 45,
-      "initialSeconds": 0
+      "youtubeVideoId": "Ko-rV1vj-Tk",
+      "categoryId": "finance",
+      "sourceChannel": "CNBC Make It"
     }
   ]
 }
