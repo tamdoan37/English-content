@@ -8,7 +8,7 @@
   "scene": {
     "description": "A shoe store at the mall on a weekend."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "clerk",
@@ -28,48 +28,48 @@
       "id": "l1",
       "speakerId": "clerk",
       "text": "Hi there! Can I help you find anything?",
-      "startMs": 50,
-      "endMs": 3025,
+      "startMs": 30,
+      "endMs": 2150,
       "words": [
         {
           "text": "Hi",
-          "startMs": 50,
-          "endMs": 300
+          "startMs": 30,
+          "endMs": 150
         },
         {
           "text": "there!",
-          "startMs": 313,
-          "endMs": 725
+          "startMs": 150,
+          "endMs": 750
         },
         {
           "text": "Can",
-          "startMs": 1600,
-          "endMs": 1813
+          "startMs": 870,
+          "endMs": 1070
         },
         {
           "text": "I",
-          "startMs": 1838,
-          "endMs": 1925
+          "startMs": 1070,
+          "endMs": 1110
         },
         {
           "text": "help",
-          "startMs": 1950,
-          "endMs": 2150
+          "startMs": 1110,
+          "endMs": 1270
         },
         {
           "text": "you",
-          "startMs": 2163,
-          "endMs": 2288
+          "startMs": 1270,
+          "endMs": 1390
         },
         {
           "text": "find",
-          "startMs": 2300,
-          "endMs": 2588
+          "startMs": 1390,
+          "endMs": 1630
         },
         {
           "text": "anything?",
-          "startMs": 2613,
-          "endMs": 3025
+          "startMs": 1630,
+          "endMs": 2150
         }
       ]
     },
@@ -78,68 +78,68 @@
       "speakerId": "shopper",
       "text": "Yes, please. Do you have these running shoes in a size eight?",
       "key": true,
-      "startMs": 4550,
-      "endMs": 8713,
+      "startMs": 2730,
+      "endMs": 6930,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 4550,
-          "endMs": 5075
+          "startMs": 2730,
+          "endMs": 3250
         },
         {
           "text": "please.",
-          "startMs": 5238,
-          "endMs": 5800
+          "startMs": 3250,
+          "endMs": 3970
         },
         {
           "text": "Do",
-          "startMs": 6663,
-          "endMs": 6775
+          "startMs": 4330,
+          "endMs": 4530
         },
         {
           "text": "you",
-          "startMs": 6788,
-          "endMs": 6875
+          "startMs": 4530,
+          "endMs": 4650
         },
         {
           "text": "have",
-          "startMs": 6888,
-          "endMs": 7013
+          "startMs": 4650,
+          "endMs": 4850
         },
         {
           "text": "these",
-          "startMs": 7025,
-          "endMs": 7238
+          "startMs": 4850,
+          "endMs": 5049
         },
         {
           "text": "running",
-          "startMs": 7250,
-          "endMs": 7513
+          "startMs": 5049,
+          "endMs": 5410
         },
         {
           "text": "shoes",
-          "startMs": 7525,
-          "endMs": 7800
+          "startMs": 5410,
+          "endMs": 5770
         },
         {
           "text": "in",
-          "startMs": 7813,
-          "endMs": 7900
+          "startMs": 5770,
+          "endMs": 5850
         },
         {
           "text": "a",
-          "startMs": 7913,
-          "endMs": 7963
+          "startMs": 5850,
+          "endMs": 5930
         },
         {
           "text": "size",
-          "startMs": 7975,
-          "endMs": 8325
+          "startMs": 5930,
+          "endMs": 6330
         },
         {
           "text": "eight?",
-          "startMs": 8338,
-          "endMs": 8713
+          "startMs": 6330,
+          "endMs": 6930
         }
       ]
     },
@@ -147,48 +147,48 @@
       "id": "l3",
       "speakerId": "clerk",
       "text": "Let me check in the back. One moment.",
-      "startMs": 10225,
-      "endMs": 13438,
+      "startMs": 7480,
+      "endMs": 9960,
       "words": [
         {
           "text": "Let",
-          "startMs": 10225,
-          "endMs": 10475
+          "startMs": 7480,
+          "endMs": 7600
         },
         {
           "text": "me",
-          "startMs": 10488,
-          "endMs": 10613
+          "startMs": 7600,
+          "endMs": 7720
         },
         {
           "text": "check",
-          "startMs": 10638,
-          "endMs": 10925
+          "startMs": 7720,
+          "endMs": 7920
         },
         {
           "text": "in",
-          "startMs": 10950,
-          "endMs": 11038
+          "startMs": 7920,
+          "endMs": 8000
         },
         {
           "text": "the",
-          "startMs": 11063,
-          "endMs": 11163
+          "startMs": 8000,
+          "endMs": 8120
         },
         {
           "text": "back.",
-          "startMs": 11175,
-          "endMs": 11588
+          "startMs": 8120,
+          "endMs": 8760
         },
         {
           "text": "One",
-          "startMs": 12450,
-          "endMs": 12813
+          "startMs": 9120,
+          "endMs": 9360
         },
         {
           "text": "moment.",
-          "startMs": 12838,
-          "endMs": 13438
+          "startMs": 9360,
+          "endMs": 9960
         }
       ]
     },
@@ -196,73 +196,73 @@
       "id": "l4",
       "speakerId": "clerk",
       "text": "Here you go. Size eight in blue. We also have them in black.",
-      "startMs": 14963,
-      "endMs": 20188,
+      "startMs": 10460,
+      "endMs": 14820,
       "words": [
         {
           "text": "Here",
-          "startMs": 14963,
-          "endMs": 15238
+          "startMs": 10460,
+          "endMs": 10620
         },
         {
           "text": "you",
-          "startMs": 15263,
-          "endMs": 15375
+          "startMs": 10620,
+          "endMs": 10820
         },
         {
           "text": "go.",
-          "startMs": 15400,
-          "endMs": 15763
+          "startMs": 11540,
+          "endMs": 11620
         },
         {
           "text": "Size",
-          "startMs": 16638,
-          "endMs": 17100
+          "startMs": 11620,
+          "endMs": 11980
         },
         {
           "text": "eight",
-          "startMs": 17125,
-          "endMs": 17300
+          "startMs": 11980,
+          "endMs": 12379
         },
         {
           "text": "in",
-          "startMs": 17313,
-          "endMs": 17438
+          "startMs": 12460,
+          "endMs": 12659
         },
         {
           "text": "blue.",
-          "startMs": 17450,
-          "endMs": 17800
+          "startMs": 12659,
+          "endMs": 13179
         },
         {
           "text": "We",
-          "startMs": 18675,
-          "endMs": 18888
+          "startMs": 13540,
+          "endMs": 13699
         },
         {
           "text": "also",
-          "startMs": 18913,
-          "endMs": 19188
+          "startMs": 13699,
+          "endMs": 13980
         },
         {
           "text": "have",
-          "startMs": 19213,
-          "endMs": 19425
+          "startMs": 13980,
+          "endMs": 14139
         },
         {
           "text": "them",
-          "startMs": 19450,
-          "endMs": 19600
+          "startMs": 14139,
+          "endMs": 14299
         },
         {
           "text": "in",
-          "startMs": 19613,
-          "endMs": 19725
+          "startMs": 14299,
+          "endMs": 14380
         },
         {
           "text": "black.",
-          "startMs": 19738,
-          "endMs": 20188
+          "startMs": 14380,
+          "endMs": 14820
         }
       ]
     },
@@ -271,38 +271,38 @@
       "speakerId": "shopper",
       "text": "Thanks. Can I try them on?",
       "key": true,
-      "startMs": 21700,
-      "endMs": 24163,
+      "startMs": 15430,
+      "endMs": 17190,
       "words": [
         {
           "text": "Thanks.",
-          "startMs": 21700,
-          "endMs": 22300
+          "startMs": 15430,
+          "endMs": 16030
         },
         {
           "text": "Can",
-          "startMs": 23163,
-          "endMs": 23325
+          "startMs": 16270,
+          "endMs": 16470
         },
         {
           "text": "I",
-          "startMs": 23338,
-          "endMs": 23400
+          "startMs": 16470,
+          "endMs": 16550
         },
         {
           "text": "try",
-          "startMs": 23413,
-          "endMs": 23663
+          "startMs": 16550,
+          "endMs": 16750
         },
         {
           "text": "them",
-          "startMs": 23675,
-          "endMs": 23825
+          "startMs": 16750,
+          "endMs": 16910
         },
         {
           "text": "on?",
-          "startMs": 23838,
-          "endMs": 24163
+          "startMs": 16910,
+          "endMs": 17190
         }
       ]
     },
@@ -310,63 +310,63 @@
       "id": "l6",
       "speakerId": "clerk",
       "text": "Of course. Have a seat right here. How do they feel?",
-      "startMs": 25675,
-      "endMs": 30350,
+      "startMs": 17800,
+      "endMs": 21079,
       "words": [
         {
           "text": "Of",
-          "startMs": 25675,
-          "endMs": 25875
+          "startMs": 17800,
+          "endMs": 17960
         },
         {
           "text": "course.",
-          "startMs": 25900,
-          "endMs": 26413
+          "startMs": 17960,
+          "endMs": 18720
         },
         {
           "text": "Have",
-          "startMs": 27288,
-          "endMs": 27488
+          "startMs": 18720,
+          "endMs": 18960
         },
         {
           "text": "a",
-          "startMs": 27500,
-          "endMs": 27563
+          "startMs": 18960,
+          "endMs": 19000
         },
         {
           "text": "seat",
-          "startMs": 27588,
-          "endMs": 27900
+          "startMs": 19000,
+          "endMs": 19240
         },
         {
           "text": "right",
-          "startMs": 27913,
-          "endMs": 28100
+          "startMs": 19240,
+          "endMs": 19440
         },
         {
           "text": "here.",
-          "startMs": 28125,
-          "endMs": 28500
+          "startMs": 19440,
+          "endMs": 20079
         },
         {
           "text": "How",
-          "startMs": 29375,
-          "endMs": 29538
+          "startMs": 20199,
+          "endMs": 20400
         },
         {
           "text": "do",
-          "startMs": 29563,
-          "endMs": 29675
+          "startMs": 20400,
+          "endMs": 20480
         },
         {
           "text": "they",
-          "startMs": 29688,
-          "endMs": 29825
+          "startMs": 20480,
+          "endMs": 20639
         },
         {
           "text": "feel?",
-          "startMs": 29850,
-          "endMs": 30350
+          "startMs": 20639,
+          "endMs": 21079
         }
       ]
     },
@@ -375,88 +375,88 @@
       "speakerId": "shopper",
       "text": "They're a little tight in the front. Do you have a size eight and a half?",
       "key": true,
-      "startMs": 31875,
-      "endMs": 36025,
+      "startMs": 21650,
+      "endMs": 24810,
       "words": [
         {
           "text": "They're",
-          "startMs": 31875,
-          "endMs": 32075
+          "startMs": 21650,
+          "endMs": 21890
         },
         {
           "text": "a",
-          "startMs": 32088,
-          "endMs": 32150
+          "startMs": 21890,
+          "endMs": 21930
         },
         {
           "text": "little",
-          "startMs": 32163,
-          "endMs": 32425
+          "startMs": 21930,
+          "endMs": 22170
         },
         {
           "text": "tight",
-          "startMs": 32438,
-          "endMs": 32750
+          "startMs": 22170,
+          "endMs": 22370
         },
         {
           "text": "in",
-          "startMs": 32763,
-          "endMs": 32850
+          "startMs": 22370,
+          "endMs": 22450
         },
         {
           "text": "the",
-          "startMs": 32863,
-          "endMs": 32938
+          "startMs": 22450,
+          "endMs": 22570
         },
         {
           "text": "front.",
-          "startMs": 32950,
-          "endMs": 33463
+          "startMs": 22570,
+          "endMs": 23130
         },
         {
           "text": "Do",
-          "startMs": 34325,
-          "endMs": 34438
+          "startMs": 23330,
+          "endMs": 23610
         },
         {
           "text": "you",
-          "startMs": 34450,
-          "endMs": 34525
+          "startMs": 23610,
+          "endMs": 23730
         },
         {
           "text": "have",
-          "startMs": 34538,
-          "endMs": 34650
+          "startMs": 23730,
+          "endMs": 24009
         },
         {
           "text": "a",
-          "startMs": 34663,
-          "endMs": 34725
+          "startMs": 24009,
+          "endMs": 24370
         },
         {
           "text": "size",
-          "startMs": 34738,
-          "endMs": 35125
+          "startMs": 24370,
+          "endMs": 24810
         },
         {
           "text": "eight",
-          "startMs": 35138,
-          "endMs": 35313
+          "startMs": 24810,
+          "endMs": 24810
         },
         {
           "text": "and",
-          "startMs": 35325,
-          "endMs": 35450
+          "startMs": 24810,
+          "endMs": 24810
         },
         {
           "text": "a",
-          "startMs": 35463,
-          "endMs": 35500
+          "startMs": 24810,
+          "endMs": 24810
         },
         {
           "text": "half?",
-          "startMs": 35513,
-          "endMs": 36025
+          "startMs": 24810,
+          "endMs": 24810
         }
       ]
     },
@@ -464,43 +464,43 @@
       "id": "l8",
       "speakerId": "clerk",
       "text": "Sure. Try these. Walk around a bit.",
-      "startMs": 37538,
-      "endMs": 41775,
+      "startMs": 25250,
+      "endMs": 27730,
       "words": [
         {
           "text": "Sure.",
-          "startMs": 37538,
-          "endMs": 38125
+          "startMs": 25250,
+          "endMs": 25850
         },
         {
           "text": "Try",
-          "startMs": 38975,
-          "endMs": 39288
+          "startMs": 25890,
+          "endMs": 26170
         },
         {
           "text": "these.",
-          "startMs": 39300,
-          "endMs": 39800
+          "startMs": 26170,
+          "endMs": 26530
         },
         {
           "text": "Walk",
-          "startMs": 40663,
-          "endMs": 40988
+          "startMs": 26850,
+          "endMs": 27090
         },
         {
           "text": "around",
-          "startMs": 41000,
-          "endMs": 41338
+          "startMs": 27090,
+          "endMs": 27370
         },
         {
           "text": "a",
-          "startMs": 41363,
-          "endMs": 41413
+          "startMs": 27370,
+          "endMs": 27410
         },
         {
           "text": "bit.",
-          "startMs": 41425,
-          "endMs": 41775
+          "startMs": 27410,
+          "endMs": 27730
         }
       ]
     },
@@ -508,63 +508,63 @@
       "id": "l9",
       "speakerId": "shopper",
       "text": "Much better. These fit like a glove. How much are they?",
-      "startMs": 43288,
-      "endMs": 48038,
+      "startMs": 28300,
+      "endMs": 32420,
       "words": [
         {
           "text": "Much",
-          "startMs": 43288,
-          "endMs": 43625
+          "startMs": 28300,
+          "endMs": 28660
         },
         {
           "text": "better.",
-          "startMs": 43638,
-          "endMs": 44100
+          "startMs": 28660,
+          "endMs": 29300
         },
         {
           "text": "These",
-          "startMs": 44963,
-          "endMs": 45250
+          "startMs": 29460,
+          "endMs": 29820
         },
         {
           "text": "fit",
-          "startMs": 45263,
-          "endMs": 45463
+          "startMs": 29820,
+          "endMs": 30020
         },
         {
           "text": "like",
-          "startMs": 45475,
-          "endMs": 45663
+          "startMs": 30020,
+          "endMs": 30220
         },
         {
           "text": "a",
-          "startMs": 45675,
-          "endMs": 45738
+          "startMs": 30220,
+          "endMs": 30299
         },
         {
           "text": "glove.",
-          "startMs": 45750,
-          "endMs": 46263
+          "startMs": 30299,
+          "endMs": 31300
         },
         {
           "text": "How",
-          "startMs": 47125,
-          "endMs": 47313
+          "startMs": 31340,
+          "endMs": 31579
         },
         {
           "text": "much",
-          "startMs": 47325,
-          "endMs": 47550
+          "startMs": 31579,
+          "endMs": 31780
         },
         {
           "text": "are",
-          "startMs": 47563,
-          "endMs": 47688
+          "startMs": 31780,
+          "endMs": 31900
         },
         {
           "text": "they?",
-          "startMs": 47700,
-          "endMs": 48038
+          "startMs": 31900,
+          "endMs": 32420
         }
       ]
     },
@@ -572,53 +572,53 @@
       "id": "l10",
       "speakerId": "clerk",
       "text": "They're seventy-nine dollars, but they're twenty percent off today.",
-      "startMs": 49550,
-      "endMs": 52738,
+      "startMs": 32900,
+      "endMs": 35699,
       "words": [
         {
           "text": "They're",
-          "startMs": 49550,
-          "endMs": 49750
+          "startMs": 32900,
+          "endMs": 33180
         },
         {
           "text": "seventy-nine",
-          "startMs": 49775,
-          "endMs": 50363
+          "startMs": 33180,
+          "endMs": 33580
         },
         {
           "text": "dollars,",
-          "startMs": 50388,
-          "endMs": 50825
+          "startMs": 33580,
+          "endMs": 34060
         },
         {
           "text": "but",
-          "startMs": 51000,
-          "endMs": 51138
+          "startMs": 34060,
+          "endMs": 34220
         },
         {
           "text": "they're",
-          "startMs": 51150,
-          "endMs": 51313
+          "startMs": 34220,
+          "endMs": 34460
         },
         {
           "text": "twenty",
-          "startMs": 51338,
-          "endMs": 51638
+          "startMs": 34460,
+          "endMs": 34700
         },
         {
           "text": "percent",
-          "startMs": 51663,
-          "endMs": 52063
+          "startMs": 34700,
+          "endMs": 34980
         },
         {
           "text": "off",
-          "startMs": 52075,
-          "endMs": 52263
+          "startMs": 34980,
+          "endMs": 35140
         },
         {
           "text": "today.",
-          "startMs": 52288,
-          "endMs": 52738
+          "startMs": 35140,
+          "endMs": 35699
         }
       ]
     },
@@ -627,53 +627,53 @@
       "speakerId": "shopper",
       "text": "Great. I'll take them. Can I keep them on?",
       "key": true,
-      "startMs": 54275,
-      "endMs": 58375,
+      "startMs": 36150,
+      "endMs": 38630,
       "words": [
         {
           "text": "Great.",
-          "startMs": 54275,
-          "endMs": 54838
+          "startMs": 36150,
+          "endMs": 36550
         },
         {
           "text": "I'll",
-          "startMs": 55700,
-          "endMs": 55875
+          "startMs": 36750,
+          "endMs": 36950
         },
         {
           "text": "take",
-          "startMs": 55888,
-          "endMs": 56150
+          "startMs": 36950,
+          "endMs": 37150
         },
         {
           "text": "them.",
-          "startMs": 56163,
-          "endMs": 56513
+          "startMs": 37150,
+          "endMs": 37470
         },
         {
           "text": "Can",
-          "startMs": 57375,
-          "endMs": 57538
+          "startMs": 37750,
+          "endMs": 37950
         },
         {
           "text": "I",
-          "startMs": 57550,
-          "endMs": 57625
+          "startMs": 37950,
+          "endMs": 38030
         },
         {
           "text": "keep",
-          "startMs": 57638,
-          "endMs": 57875
+          "startMs": 38030,
+          "endMs": 38190
         },
         {
           "text": "them",
-          "startMs": 57888,
-          "endMs": 58025
+          "startMs": 38190,
+          "endMs": 38350
         },
         {
           "text": "on?",
-          "startMs": 58038,
-          "endMs": 58375
+          "startMs": 38350,
+          "endMs": 38630
         }
       ]
     },
@@ -681,78 +681,78 @@
       "id": "l12",
       "speakerId": "clerk",
       "text": "No problem. I'll put your old shoes in the box. You're good to go!",
-      "startMs": 59888,
-      "endMs": 65338,
+      "startMs": 39250,
+      "endMs": 42410,
       "words": [
         {
           "text": "No",
-          "startMs": 59888,
-          "endMs": 60200
+          "startMs": 39250,
+          "endMs": 39410
         },
         {
           "text": "problem.",
-          "startMs": 60213,
-          "endMs": 60800
+          "startMs": 39410,
+          "endMs": 39970
         },
         {
           "text": "I'll",
-          "startMs": 61663,
-          "endMs": 61875
+          "startMs": 40090,
+          "endMs": 40250
         },
         {
           "text": "put",
-          "startMs": 61900,
-          "endMs": 62075
+          "startMs": 40250,
+          "endMs": 40370
         },
         {
           "text": "your",
-          "startMs": 62100,
-          "endMs": 62275
+          "startMs": 40370,
+          "endMs": 40490
         },
         {
           "text": "old",
-          "startMs": 62300,
-          "endMs": 62463
+          "startMs": 40490,
+          "endMs": 40610
         },
         {
           "text": "shoes",
-          "startMs": 62488,
-          "endMs": 62825
+          "startMs": 40610,
+          "endMs": 40810
         },
         {
           "text": "in",
-          "startMs": 62850,
-          "endMs": 62913
+          "startMs": 40810,
+          "endMs": 40890
         },
         {
           "text": "the",
-          "startMs": 62938,
-          "endMs": 63038
+          "startMs": 40890,
+          "endMs": 41010
         },
         {
           "text": "box.",
-          "startMs": 63050,
-          "endMs": 63525
+          "startMs": 41010,
+          "endMs": 41529
         },
         {
           "text": "You're",
-          "startMs": 64400,
-          "endMs": 64638
+          "startMs": 41730,
+          "endMs": 41970
         },
         {
           "text": "good",
-          "startMs": 64663,
-          "endMs": 64838
+          "startMs": 41970,
+          "endMs": 42129
         },
         {
           "text": "to",
-          "startMs": 64863,
-          "endMs": 64950
+          "startMs": 42129,
+          "endMs": 42410
         },
         {
           "text": "go!",
-          "startMs": 64975,
-          "endMs": 65338
+          "startMs": 42410,
+          "endMs": 42410
         }
       ]
     }
@@ -889,5 +889,5 @@
     "finding-a-product"
   ],
   "nextChallenge": "price-match",
-  "durationMs": 66163
+  "durationMs": 42420
 }

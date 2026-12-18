@@ -8,7 +8,7 @@
   "scene": {
     "description": "A quiet bank branch with small desks for meeting customers."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "customer",
@@ -28,63 +28,63 @@
       "id": "l1",
       "speakerId": "banker",
       "text": "Hi, have a seat. What can I help you with today?",
-      "startMs": 50,
-      "endMs": 3625,
+      "startMs": 30,
+      "endMs": 3190,
       "words": [
         {
           "text": "Hi,",
-          "startMs": 50,
-          "endMs": 413
+          "startMs": 30,
+          "endMs": 350
         },
         {
           "text": "have",
-          "startMs": 688,
-          "endMs": 838
+          "startMs": 630,
+          "endMs": 870
         },
         {
           "text": "a",
-          "startMs": 850,
-          "endMs": 938
+          "startMs": 870,
+          "endMs": 910
         },
         {
           "text": "seat.",
-          "startMs": 950,
-          "endMs": 1350
+          "startMs": 910,
+          "endMs": 1310
         },
         {
           "text": "What",
-          "startMs": 2213,
-          "endMs": 2400
+          "startMs": 1870,
+          "endMs": 2029
         },
         {
           "text": "can",
-          "startMs": 2413,
-          "endMs": 2513
+          "startMs": 2029,
+          "endMs": 2150
         },
         {
           "text": "I",
-          "startMs": 2525,
-          "endMs": 2625
+          "startMs": 2150,
+          "endMs": 2230
         },
         {
           "text": "help",
-          "startMs": 2638,
-          "endMs": 2838
+          "startMs": 2230,
+          "endMs": 2389
         },
         {
           "text": "you",
-          "startMs": 2850,
-          "endMs": 2988
+          "startMs": 2389,
+          "endMs": 2510
         },
         {
           "text": "with",
-          "startMs": 3000,
-          "endMs": 3163
+          "startMs": 2510,
+          "endMs": 2670
         },
         {
           "text": "today?",
-          "startMs": 3175,
-          "endMs": 3625
+          "startMs": 2670,
+          "endMs": 3190
         }
       ]
     },
@@ -93,68 +93,68 @@
       "speakerId": "customer",
       "text": "I just moved here, and I'd like to open a checking account.",
       "key": true,
-      "startMs": 5150,
-      "endMs": 8175,
+      "startMs": 3630,
+      "endMs": 6469,
       "words": [
         {
           "text": "I",
-          "startMs": 5150,
-          "endMs": 5300
+          "startMs": 3630,
+          "endMs": 3790
         },
         {
           "text": "just",
-          "startMs": 5313,
-          "endMs": 5550
+          "startMs": 3790,
+          "endMs": 3990
         },
         {
           "text": "moved",
-          "startMs": 5563,
-          "endMs": 5800
+          "startMs": 3990,
+          "endMs": 4230
         },
         {
           "text": "here,",
-          "startMs": 5813,
-          "endMs": 6113
+          "startMs": 4230,
+          "endMs": 4550
         },
         {
           "text": "and",
-          "startMs": 6325,
-          "endMs": 6425
+          "startMs": 4550,
+          "endMs": 4870
         },
         {
           "text": "I'd",
-          "startMs": 6438,
-          "endMs": 6575
+          "startMs": 4910,
+          "endMs": 5070
         },
         {
           "text": "like",
-          "startMs": 6588,
-          "endMs": 6775
+          "startMs": 5070,
+          "endMs": 5270
         },
         {
           "text": "to",
-          "startMs": 6788,
-          "endMs": 6863
+          "startMs": 5270,
+          "endMs": 5350
         },
         {
           "text": "open",
-          "startMs": 6875,
-          "endMs": 7125
+          "startMs": 5350,
+          "endMs": 5629
         },
         {
           "text": "a",
-          "startMs": 7138,
-          "endMs": 7188
+          "startMs": 5629,
+          "endMs": 5710
         },
         {
           "text": "checking",
-          "startMs": 7200,
-          "endMs": 7588
+          "startMs": 5710,
+          "endMs": 6029
         },
         {
           "text": "account.",
-          "startMs": 7600,
-          "endMs": 8175
+          "startMs": 6029,
+          "endMs": 6469
         }
       ]
     },
@@ -162,98 +162,98 @@
       "id": "l3",
       "speakerId": "banker",
       "text": "Welcome! I'll just need a photo ID and proof of address, like a lease or a utility bill.",
-      "startMs": 9688,
-      "endMs": 15713,
+      "startMs": 7080,
+      "endMs": 11840,
       "words": [
         {
           "text": "Welcome!",
-          "startMs": 9688,
-          "endMs": 10325
+          "startMs": 7080,
+          "endMs": 7480
         },
         {
           "text": "I'll",
-          "startMs": 11175,
-          "endMs": 11400
+          "startMs": 7920,
+          "endMs": 8080
         },
         {
           "text": "just",
-          "startMs": 11413,
-          "endMs": 11588
+          "startMs": 8080,
+          "endMs": 8280
         },
         {
           "text": "need",
-          "startMs": 11600,
-          "endMs": 11788
+          "startMs": 8280,
+          "endMs": 8400
         },
         {
           "text": "a",
-          "startMs": 11800,
-          "endMs": 11850
+          "startMs": 8400,
+          "endMs": 8440
         },
         {
           "text": "photo",
-          "startMs": 11863,
-          "endMs": 12263
+          "startMs": 8440,
+          "endMs": 8760
         },
         {
           "text": "ID",
-          "startMs": 12275,
-          "endMs": 12713
+          "startMs": 8760,
+          "endMs": 9160
         },
         {
           "text": "and",
-          "startMs": 12725,
-          "endMs": 12838
+          "startMs": 9160,
+          "endMs": 9280
         },
         {
           "text": "proof",
-          "startMs": 12850,
-          "endMs": 13138
+          "startMs": 9280,
+          "endMs": 9519
         },
         {
           "text": "of",
-          "startMs": 13150,
-          "endMs": 13250
+          "startMs": 9519,
+          "endMs": 9600
         },
         {
           "text": "address,",
-          "startMs": 13263,
-          "endMs": 13750
+          "startMs": 9600,
+          "endMs": 10120
         },
         {
           "text": "like",
-          "startMs": 13925,
-          "endMs": 14100
+          "startMs": 10160,
+          "endMs": 10359
         },
         {
           "text": "a",
-          "startMs": 14113,
-          "endMs": 14188
+          "startMs": 10359,
+          "endMs": 10439
         },
         {
           "text": "lease",
-          "startMs": 14200,
-          "endMs": 14500
+          "startMs": 10439,
+          "endMs": 10839
         },
         {
           "text": "or",
-          "startMs": 14513,
-          "endMs": 14700
+          "startMs": 10839,
+          "endMs": 10999
         },
         {
           "text": "a",
-          "startMs": 14713,
-          "endMs": 14750
+          "startMs": 10999,
+          "endMs": 11039
         },
         {
           "text": "utility",
-          "startMs": 14763,
-          "endMs": 15288
+          "startMs": 11039,
+          "endMs": 11480
         },
         {
           "text": "bill.",
-          "startMs": 15300,
-          "endMs": 15713
+          "startMs": 11480,
+          "endMs": 11840
         }
       ]
     },
@@ -261,58 +261,58 @@
       "id": "l4",
       "speakerId": "customer",
       "text": "I have my driver's license and my lease right here.",
-      "startMs": 17225,
-      "endMs": 19775,
+      "startMs": 12430,
+      "endMs": 14950,
       "words": [
         {
           "text": "I",
-          "startMs": 17225,
-          "endMs": 17363
+          "startMs": 12430,
+          "endMs": 12550
         },
         {
           "text": "have",
-          "startMs": 17375,
-          "endMs": 17525
+          "startMs": 12550,
+          "endMs": 12750
         },
         {
           "text": "my",
-          "startMs": 17538,
-          "endMs": 17663
+          "startMs": 12750,
+          "endMs": 12870
         },
         {
           "text": "driver's",
-          "startMs": 17675,
-          "endMs": 18113
+          "startMs": 12870,
+          "endMs": 13230
         },
         {
           "text": "license",
-          "startMs": 18125,
-          "endMs": 18588
+          "startMs": 13230,
+          "endMs": 13630
         },
         {
           "text": "and",
-          "startMs": 18600,
-          "endMs": 18725
+          "startMs": 13630,
+          "endMs": 13870
         },
         {
           "text": "my",
-          "startMs": 18738,
-          "endMs": 18863
+          "startMs": 13870,
+          "endMs": 14030
         },
         {
           "text": "lease",
-          "startMs": 18875,
-          "endMs": 19163
+          "startMs": 14030,
+          "endMs": 14270
         },
         {
           "text": "right",
-          "startMs": 19175,
-          "endMs": 19388
+          "startMs": 14270,
+          "endMs": 14429
         },
         {
           "text": "here.",
-          "startMs": 19400,
-          "endMs": 19775
+          "startMs": 14429,
+          "endMs": 14950
         }
       ]
     },
@@ -321,108 +321,108 @@
       "speakerId": "banker",
       "text": "Perfect. Our basic checking account has a twelve-dollar monthly fee, but we waive it if you set up direct deposit.",
       "key": true,
-      "startMs": 21288,
-      "endMs": 28113,
+      "startMs": 15430,
+      "endMs": 20990,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 21288,
-          "endMs": 21938
+          "startMs": 15430,
+          "endMs": 15950
         },
         {
           "text": "Our",
-          "startMs": 22788,
-          "endMs": 22988
+          "startMs": 16190,
+          "endMs": 16390
         },
         {
           "text": "basic",
-          "startMs": 23000,
-          "endMs": 23363
+          "startMs": 16390,
+          "endMs": 16710
         },
         {
           "text": "checking",
-          "startMs": 23375,
-          "endMs": 23725
+          "startMs": 16710,
+          "endMs": 17030
         },
         {
           "text": "account",
-          "startMs": 23738,
-          "endMs": 24075
+          "startMs": 17030,
+          "endMs": 17350
         },
         {
           "text": "has",
-          "startMs": 24088,
-          "endMs": 24250
+          "startMs": 17350,
+          "endMs": 17470
         },
         {
           "text": "a",
-          "startMs": 24263,
-          "endMs": 24325
+          "startMs": 17470,
+          "endMs": 17550
         },
         {
           "text": "twelve-dollar",
-          "startMs": 24338,
-          "endMs": 24938
+          "startMs": 17550,
+          "endMs": 18030
         },
         {
           "text": "monthly",
-          "startMs": 24950,
-          "endMs": 25313
+          "startMs": 18030,
+          "endMs": 18389
         },
         {
           "text": "fee,",
-          "startMs": 25325,
-          "endMs": 25650
+          "startMs": 18389,
+          "endMs": 18789
         },
         {
           "text": "but",
-          "startMs": 25913,
-          "endMs": 26063
+          "startMs": 18829,
+          "endMs": 18990
         },
         {
           "text": "we",
-          "startMs": 26075,
-          "endMs": 26188
+          "startMs": 18990,
+          "endMs": 19150
         },
         {
           "text": "waive",
-          "startMs": 26200,
-          "endMs": 26488
+          "startMs": 19150,
+          "endMs": 19389
         },
         {
           "text": "it",
-          "startMs": 26500,
-          "endMs": 26588
+          "startMs": 19389,
+          "endMs": 19470
         },
         {
           "text": "if",
-          "startMs": 26600,
-          "endMs": 26700
+          "startMs": 19470,
+          "endMs": 19590
         },
         {
           "text": "you",
-          "startMs": 26713,
-          "endMs": 26825
+          "startMs": 19590,
+          "endMs": 19710
         },
         {
           "text": "set",
-          "startMs": 26838,
-          "endMs": 27050
+          "startMs": 19710,
+          "endMs": 19870
         },
         {
           "text": "up",
-          "startMs": 27063,
-          "endMs": 27175
+          "startMs": 19870,
+          "endMs": 19990
         },
         {
           "text": "direct",
-          "startMs": 27188,
-          "endMs": 27538
+          "startMs": 19990,
+          "endMs": 20350
         },
         {
           "text": "deposit.",
-          "startMs": 27550,
-          "endMs": 28113
+          "startMs": 20350,
+          "endMs": 20990
         }
       ]
     },
@@ -431,88 +431,88 @@
       "speakerId": "customer",
       "text": "My job pays by direct deposit, so that should be fine. Is there a minimum balance?",
       "key": true,
-      "startMs": 29625,
-      "endMs": 35138,
+      "startMs": 21480,
+      "endMs": 26080,
       "words": [
         {
           "text": "My",
-          "startMs": 29625,
-          "endMs": 29825
+          "startMs": 21480,
+          "endMs": 21720
         },
         {
           "text": "job",
-          "startMs": 29838,
-          "endMs": 30113
+          "startMs": 21720,
+          "endMs": 21960
         },
         {
           "text": "pays",
-          "startMs": 30125,
-          "endMs": 30413
+          "startMs": 21960,
+          "endMs": 22240
         },
         {
           "text": "by",
-          "startMs": 30425,
-          "endMs": 30550
+          "startMs": 22240,
+          "endMs": 22440
         },
         {
           "text": "direct",
-          "startMs": 30563,
-          "endMs": 30925
+          "startMs": 22440,
+          "endMs": 22680
         },
         {
           "text": "deposit,",
-          "startMs": 30938,
-          "endMs": 31538
+          "startMs": 22680,
+          "endMs": 23280
         },
         {
           "text": "so",
-          "startMs": 31738,
-          "endMs": 31900
+          "startMs": 23280,
+          "endMs": 23479
         },
         {
           "text": "that",
-          "startMs": 31913,
-          "endMs": 32100
+          "startMs": 23479,
+          "endMs": 23600
         },
         {
           "text": "should",
-          "startMs": 32113,
-          "endMs": 32275
+          "startMs": 23600,
+          "endMs": 23839
         },
         {
           "text": "be",
-          "startMs": 32288,
-          "endMs": 32400
+          "startMs": 23839,
+          "endMs": 23919
         },
         {
           "text": "fine.",
-          "startMs": 32413,
-          "endMs": 32913
+          "startMs": 23919,
+          "endMs": 24439
         },
         {
           "text": "Is",
-          "startMs": 33775,
-          "endMs": 33938
+          "startMs": 24640,
+          "endMs": 24839
         },
         {
           "text": "there",
-          "startMs": 33950,
-          "endMs": 34100
+          "startMs": 24839,
+          "endMs": 25040
         },
         {
           "text": "a",
-          "startMs": 34113,
-          "endMs": 34163
+          "startMs": 25040,
+          "endMs": 25080
         },
         {
           "text": "minimum",
-          "startMs": 34175,
-          "endMs": 34525
+          "startMs": 25080,
+          "endMs": 25439
         },
         {
           "text": "balance?",
-          "startMs": 34538,
-          "endMs": 35138
+          "startMs": 25439,
+          "endMs": 26080
         }
       ]
     },
@@ -520,78 +520,78 @@
       "id": "l7",
       "speakerId": "banker",
       "text": "No minimum for this account. You'll just need twenty-five dollars to open it today.",
-      "startMs": 36650,
-      "endMs": 41725,
+      "startMs": 26630,
+      "endMs": 30750,
       "words": [
         {
           "text": "No",
-          "startMs": 36650,
-          "endMs": 36925
+          "startMs": 26630,
+          "endMs": 26910
         },
         {
           "text": "minimum",
-          "startMs": 36938,
-          "endMs": 37313
+          "startMs": 26910,
+          "endMs": 27270
         },
         {
           "text": "for",
-          "startMs": 37325,
-          "endMs": 37450
+          "startMs": 27270,
+          "endMs": 27430
         },
         {
           "text": "this",
-          "startMs": 37463,
-          "endMs": 37650
+          "startMs": 27430,
+          "endMs": 27590
         },
         {
           "text": "account.",
-          "startMs": 37663,
-          "endMs": 38125
+          "startMs": 27590,
+          "endMs": 28230
         },
         {
           "text": "You'll",
-          "startMs": 38988,
-          "endMs": 39275
+          "startMs": 28310,
+          "endMs": 28550
         },
         {
           "text": "just",
-          "startMs": 39288,
-          "endMs": 39475
+          "startMs": 28550,
+          "endMs": 28750
         },
         {
           "text": "need",
-          "startMs": 39488,
-          "endMs": 39713
+          "startMs": 28750,
+          "endMs": 28909
         },
         {
           "text": "twenty-five",
-          "startMs": 39725,
-          "endMs": 40325
+          "startMs": 28909,
+          "endMs": 29429
         },
         {
           "text": "dollars",
-          "startMs": 40338,
-          "endMs": 40763
+          "startMs": 29429,
+          "endMs": 29790
         },
         {
           "text": "to",
-          "startMs": 40775,
-          "endMs": 40863
+          "startMs": 29790,
+          "endMs": 29870
         },
         {
           "text": "open",
-          "startMs": 40875,
-          "endMs": 41163
+          "startMs": 29870,
+          "endMs": 30110
         },
         {
           "text": "it",
-          "startMs": 41175,
-          "endMs": 41263
+          "startMs": 30110,
+          "endMs": 30190
         },
         {
           "text": "today.",
-          "startMs": 41275,
-          "endMs": 41725
+          "startMs": 30190,
+          "endMs": 30750
         }
       ]
     },
@@ -599,53 +599,53 @@
       "id": "l8",
       "speakerId": "customer",
       "text": "Okay. And when will I get my debit card?",
-      "startMs": 43250,
-      "endMs": 46238,
+      "startMs": 31280,
+      "endMs": 33800,
       "words": [
         {
           "text": "Okay.",
-          "startMs": 43250,
-          "endMs": 43800
+          "startMs": 31280,
+          "endMs": 31720
         },
         {
           "text": "And",
-          "startMs": 44663,
-          "endMs": 44825
+          "startMs": 32040,
+          "endMs": 32440
         },
         {
           "text": "when",
-          "startMs": 44838,
-          "endMs": 44988
+          "startMs": 32440,
+          "endMs": 32680
         },
         {
           "text": "will",
-          "startMs": 45000,
-          "endMs": 45113
+          "startMs": 32680,
+          "endMs": 32880
         },
         {
           "text": "I",
-          "startMs": 45125,
-          "endMs": 45200
+          "startMs": 32880,
+          "endMs": 32920
         },
         {
           "text": "get",
-          "startMs": 45213,
-          "endMs": 45363
+          "startMs": 32920,
+          "endMs": 33040
         },
         {
           "text": "my",
-          "startMs": 45375,
-          "endMs": 45475
+          "startMs": 33040,
+          "endMs": 33160
         },
         {
           "text": "debit",
-          "startMs": 45488,
-          "endMs": 45800
+          "startMs": 33160,
+          "endMs": 33400
         },
         {
           "text": "card?",
-          "startMs": 45813,
-          "endMs": 46238
+          "startMs": 33400,
+          "endMs": 33800
         }
       ]
     },
@@ -653,138 +653,138 @@
       "id": "l9",
       "speakerId": "banker",
       "text": "It'll be mailed to you in seven to ten business days. In the meantime, you can use the app to pay people and check your balance.",
-      "startMs": 47750,
-      "endMs": 55025,
+      "startMs": 34380,
+      "endMs": 40540,
       "words": [
         {
           "text": "It'll",
-          "startMs": 47750,
-          "endMs": 47963
+          "startMs": 34380,
+          "endMs": 34620
         },
         {
           "text": "be",
-          "startMs": 47975,
-          "endMs": 48088
+          "startMs": 34620,
+          "endMs": 34660
         },
         {
           "text": "mailed",
-          "startMs": 48100,
-          "endMs": 48413
+          "startMs": 34660,
+          "endMs": 34940
         },
         {
           "text": "to",
-          "startMs": 48425,
-          "endMs": 48513
+          "startMs": 34940,
+          "endMs": 35020
         },
         {
           "text": "you",
-          "startMs": 48525,
-          "endMs": 48725
+          "startMs": 35020,
+          "endMs": 35220
         },
         {
           "text": "in",
-          "startMs": 48738,
-          "endMs": 48850
+          "startMs": 35220,
+          "endMs": 35300
         },
         {
           "text": "seven",
-          "startMs": 48863,
-          "endMs": 49188
+          "startMs": 35300,
+          "endMs": 35580
         },
         {
           "text": "to",
-          "startMs": 49200,
-          "endMs": 49288
+          "startMs": 35580,
+          "endMs": 35660
         },
         {
           "text": "ten",
-          "startMs": 49300,
-          "endMs": 49588
+          "startMs": 35660,
+          "endMs": 35860
         },
         {
           "text": "business",
-          "startMs": 49600,
-          "endMs": 49975
+          "startMs": 35860,
+          "endMs": 36180
         },
         {
           "text": "days.",
-          "startMs": 49988,
-          "endMs": 50488
+          "startMs": 36180,
+          "endMs": 36540
         },
         {
           "text": "In",
-          "startMs": 51350,
-          "endMs": 51488
+          "startMs": 36900,
+          "endMs": 37020
         },
         {
           "text": "the",
-          "startMs": 51500,
-          "endMs": 51563
+          "startMs": 37020,
+          "endMs": 37139
         },
         {
           "text": "meantime,",
-          "startMs": 51575,
-          "endMs": 52175
+          "startMs": 37139,
+          "endMs": 37819
         },
         {
           "text": "you",
-          "startMs": 52400,
-          "endMs": 52513
+          "startMs": 37860,
+          "endMs": 38020
         },
         {
           "text": "can",
-          "startMs": 52525,
-          "endMs": 52638
+          "startMs": 38020,
+          "endMs": 38139
         },
         {
           "text": "use",
-          "startMs": 52650,
-          "endMs": 52900
+          "startMs": 38139,
+          "endMs": 38339
         },
         {
           "text": "the",
-          "startMs": 52913,
-          "endMs": 53000
+          "startMs": 38339,
+          "endMs": 38500
         },
         {
           "text": "app",
-          "startMs": 53013,
-          "endMs": 53213
+          "startMs": 38500,
+          "endMs": 38700
         },
         {
           "text": "to",
-          "startMs": 53225,
-          "endMs": 53325
+          "startMs": 38700,
+          "endMs": 38820
         },
         {
           "text": "pay",
-          "startMs": 53338,
-          "endMs": 53513
+          "startMs": 38820,
+          "endMs": 39020
         },
         {
           "text": "people",
-          "startMs": 53525,
-          "endMs": 53950
+          "startMs": 39020,
+          "endMs": 39540
         },
         {
           "text": "and",
-          "startMs": 53963,
-          "endMs": 54063
+          "startMs": 39540,
+          "endMs": 39700
         },
         {
           "text": "check",
-          "startMs": 54075,
-          "endMs": 54300
+          "startMs": 39700,
+          "endMs": 39900
         },
         {
           "text": "your",
-          "startMs": 54313,
-          "endMs": 54450
+          "startMs": 39900,
+          "endMs": 40060
         },
         {
           "text": "balance.",
-          "startMs": 54463,
-          "endMs": 55025
+          "startMs": 40060,
+          "endMs": 40540
         }
       ]
     },
@@ -793,63 +793,63 @@
       "speakerId": "customer",
       "text": "Great. Is there a fee if I use another bank's ATM?",
       "key": true,
-      "startMs": 56538,
-      "endMs": 60200,
+      "startMs": 41180,
+      "endMs": 45300,
       "words": [
         {
           "text": "Great.",
-          "startMs": 56538,
-          "endMs": 57100
+          "startMs": 41180,
+          "endMs": 41860
         },
         {
           "text": "Is",
-          "startMs": 57963,
-          "endMs": 58138
+          "startMs": 42220,
+          "endMs": 42460
         },
         {
           "text": "there",
-          "startMs": 58150,
-          "endMs": 58300
+          "startMs": 42460,
+          "endMs": 42660
         },
         {
           "text": "a",
-          "startMs": 58313,
-          "endMs": 58375
+          "startMs": 42660,
+          "endMs": 42700
         },
         {
           "text": "fee",
-          "startMs": 58388,
-          "endMs": 58588
+          "startMs": 42700,
+          "endMs": 43220
         },
         {
           "text": "if",
-          "startMs": 58600,
-          "endMs": 58700
+          "startMs": 43220,
+          "endMs": 43340
         },
         {
           "text": "I",
-          "startMs": 58713,
-          "endMs": 58763
+          "startMs": 43340,
+          "endMs": 43459
         },
         {
           "text": "use",
-          "startMs": 58775,
-          "endMs": 58975
+          "startMs": 43459,
+          "endMs": 43700
         },
         {
           "text": "another",
-          "startMs": 58988,
-          "endMs": 59300
+          "startMs": 43700,
+          "endMs": 44059
         },
         {
           "text": "bank's",
-          "startMs": 59313,
-          "endMs": 59600
+          "startMs": 44059,
+          "endMs": 44380
         },
         {
           "text": "ATM?",
-          "startMs": 59613,
-          "endMs": 60200
+          "startMs": 44380,
+          "endMs": 45300
         }
       ]
     },
@@ -857,83 +857,83 @@
       "id": "l11",
       "speakerId": "banker",
       "text": "It's two fifty per withdrawal, so I'd stick to our machines. There's one right outside.",
-      "startMs": 61713,
-      "endMs": 67250,
+      "startMs": 45780,
+      "endMs": 50180,
       "words": [
         {
           "text": "It's",
-          "startMs": 61713,
-          "endMs": 61950
+          "startMs": 45780,
+          "endMs": 45980
         },
         {
           "text": "two",
-          "startMs": 61963,
-          "endMs": 62150
+          "startMs": 45980,
+          "endMs": 46100
         },
         {
           "text": "fifty",
-          "startMs": 62163,
-          "endMs": 62438
+          "startMs": 46100,
+          "endMs": 46420
         },
         {
           "text": "per",
-          "startMs": 62450,
-          "endMs": 62613
+          "startMs": 46420,
+          "endMs": 46580
         },
         {
           "text": "withdrawal,",
-          "startMs": 62625,
-          "endMs": 63175
+          "startMs": 46580,
+          "endMs": 47260
         },
         {
           "text": "so",
-          "startMs": 63338,
-          "endMs": 63550
+          "startMs": 47340,
+          "endMs": 47540
         },
         {
           "text": "I'd",
-          "startMs": 63563,
-          "endMs": 63713
+          "startMs": 47540,
+          "endMs": 47660
         },
         {
           "text": "stick",
-          "startMs": 63725,
-          "endMs": 63975
+          "startMs": 47660,
+          "endMs": 47900
         },
         {
           "text": "to",
-          "startMs": 63988,
-          "endMs": 64113
+          "startMs": 47900,
+          "endMs": 47980
         },
         {
           "text": "our",
-          "startMs": 64125,
-          "endMs": 64225
+          "startMs": 47980,
+          "endMs": 48099
         },
         {
           "text": "machines.",
-          "startMs": 64238,
-          "endMs": 64938
+          "startMs": 48099,
+          "endMs": 48820
         },
         {
           "text": "There's",
-          "startMs": 65800,
-          "endMs": 66075
+          "startMs": 48900,
+          "endMs": 49179
         },
         {
           "text": "one",
-          "startMs": 66088,
-          "endMs": 66350
+          "startMs": 49179,
+          "endMs": 49340
         },
         {
           "text": "right",
-          "startMs": 66363,
-          "endMs": 66563
+          "startMs": 49340,
+          "endMs": 49539
         },
         {
           "text": "outside.",
-          "startMs": 66575,
-          "endMs": 67250
+          "startMs": 49539,
+          "endMs": 50180
         }
       ]
     },
@@ -941,78 +941,78 @@
       "id": "l12",
       "speakerId": "customer",
       "text": "Good to know. Can I set up a savings account too, while I'm here?",
-      "startMs": 68763,
-      "endMs": 73013,
+      "startMs": 50580,
+      "endMs": 54379,
       "words": [
         {
           "text": "Good",
-          "startMs": 68763,
-          "endMs": 68963
+          "startMs": 50580,
+          "endMs": 50780
         },
         {
           "text": "to",
-          "startMs": 68975,
-          "endMs": 69075
+          "startMs": 50780,
+          "endMs": 50820
         },
         {
           "text": "know.",
-          "startMs": 69088,
-          "endMs": 69525
+          "startMs": 50820,
+          "endMs": 51580
         },
         {
           "text": "Can",
-          "startMs": 70388,
-          "endMs": 70550
+          "startMs": 51860,
+          "endMs": 52100
         },
         {
           "text": "I",
-          "startMs": 70563,
-          "endMs": 70625
+          "startMs": 52100,
+          "endMs": 52180
         },
         {
           "text": "set",
-          "startMs": 70638,
-          "endMs": 70825
+          "startMs": 52180,
+          "endMs": 52460
         },
         {
           "text": "up",
-          "startMs": 70838,
-          "endMs": 70938
+          "startMs": 52460,
+          "endMs": 52540
         },
         {
           "text": "a",
-          "startMs": 70950,
-          "endMs": 71013
+          "startMs": 52540,
+          "endMs": 52579
         },
         {
           "text": "savings",
-          "startMs": 71025,
-          "endMs": 71475
+          "startMs": 52579,
+          "endMs": 52939
         },
         {
           "text": "account",
-          "startMs": 71488,
-          "endMs": 71825
+          "startMs": 52939,
+          "endMs": 53260
         },
         {
           "text": "too,",
-          "startMs": 71838,
-          "endMs": 72150
+          "startMs": 53260,
+          "endMs": 53499
         },
         {
           "text": "while",
-          "startMs": 72375,
-          "endMs": 72525
+          "startMs": 53499,
+          "endMs": 53700
         },
         {
           "text": "I'm",
-          "startMs": 72538,
-          "endMs": 72663
+          "startMs": 53700,
+          "endMs": 53780
         },
         {
           "text": "here?",
-          "startMs": 72675,
-          "endMs": 73013
+          "startMs": 53780,
+          "endMs": 54379
         }
       ]
     },
@@ -1021,88 +1021,88 @@
       "speakerId": "banker",
       "text": "Sure thing. Let's get the checking account done first, and then we'll take care of that.",
       "key": true,
-      "startMs": 74525,
-      "endMs": 79688,
+      "startMs": 54830,
+      "endMs": 59150,
       "words": [
         {
           "text": "Sure",
-          "startMs": 74525,
-          "endMs": 74813
+          "startMs": 54830,
+          "endMs": 55070
         },
         {
           "text": "thing.",
-          "startMs": 74825,
-          "endMs": 75250
+          "startMs": 55070,
+          "endMs": 55550
         },
         {
           "text": "Let's",
-          "startMs": 76113,
-          "endMs": 76363
+          "startMs": 55790,
+          "endMs": 56030
         },
         {
           "text": "get",
-          "startMs": 76375,
-          "endMs": 76500
+          "startMs": 56030,
+          "endMs": 56110
         },
         {
           "text": "the",
-          "startMs": 76513,
-          "endMs": 76600
+          "startMs": 56110,
+          "endMs": 56230
         },
         {
           "text": "checking",
-          "startMs": 76613,
-          "endMs": 76963
+          "startMs": 56230,
+          "endMs": 56510
         },
         {
           "text": "account",
-          "startMs": 76975,
-          "endMs": 77300
+          "startMs": 56510,
+          "endMs": 56870
         },
         {
           "text": "done",
-          "startMs": 77313,
-          "endMs": 77538
+          "startMs": 56870,
+          "endMs": 57070
         },
         {
           "text": "first,",
-          "startMs": 77550,
-          "endMs": 78013
+          "startMs": 57070,
+          "endMs": 57709
         },
         {
           "text": "and",
-          "startMs": 78225,
-          "endMs": 78350
+          "startMs": 57749,
+          "endMs": 57910
         },
         {
           "text": "then",
-          "startMs": 78363,
-          "endMs": 78625
+          "startMs": 57910,
+          "endMs": 58030
         },
         {
           "text": "we'll",
-          "startMs": 78638,
-          "endMs": 78813
+          "startMs": 58030,
+          "endMs": 58229
         },
         {
           "text": "take",
-          "startMs": 78825,
-          "endMs": 79038
+          "startMs": 58229,
+          "endMs": 58390
         },
         {
           "text": "care",
-          "startMs": 79050,
-          "endMs": 79288
+          "startMs": 58390,
+          "endMs": 58550
         },
         {
           "text": "of",
-          "startMs": 79300,
-          "endMs": 79400
+          "startMs": 58550,
+          "endMs": 58629
         },
         {
           "text": "that.",
-          "startMs": 79413,
-          "endMs": 79688
+          "startMs": 58629,
+          "endMs": 59150
         }
       ]
     },
@@ -1110,28 +1110,28 @@
       "id": "l14",
       "speakerId": "customer",
       "text": "Sounds like a plan.",
-      "startMs": 81213,
-      "endMs": 82363,
+      "startMs": 59670,
+      "endMs": 60710,
       "words": [
         {
           "text": "Sounds",
-          "startMs": 81213,
-          "endMs": 81575
+          "startMs": 59670,
+          "endMs": 59910
         },
         {
           "text": "like",
-          "startMs": 81588,
-          "endMs": 81738
+          "startMs": 59910,
+          "endMs": 60070
         },
         {
           "text": "a",
-          "startMs": 81750,
-          "endMs": 81813
+          "startMs": 60070,
+          "endMs": 60150
         },
         {
           "text": "plan.",
-          "startMs": 81825,
-          "endMs": 82363
+          "startMs": 60150,
+          "endMs": 60710
         }
       ]
     }
@@ -1278,5 +1278,5 @@
     "phone-plan-upgrade"
   ],
   "nextChallenge": "insurance-claim",
-  "durationMs": 83175
+  "durationMs": 61420
 }

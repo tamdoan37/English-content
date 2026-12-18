@@ -8,7 +8,7 @@
   "scene": {
     "description": "A tourist information desk in a city center."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "staff",
@@ -28,58 +28,58 @@
       "id": "l1",
       "speakerId": "staff",
       "text": "Good morning! Welcome to the city. How can I help?",
-      "startMs": 50,
-      "endMs": 4425,
+      "startMs": 30,
+      "endMs": 3309,
       "words": [
         {
           "text": "Good",
-          "startMs": 50,
-          "endMs": 250
+          "startMs": 30,
+          "endMs": 270
         },
         {
           "text": "morning!",
-          "startMs": 263,
-          "endMs": 763
+          "startMs": 270,
+          "endMs": 1030
         },
         {
           "text": "Welcome",
-          "startMs": 1625,
-          "endMs": 2000
+          "startMs": 1070,
+          "endMs": 1470
         },
         {
           "text": "to",
-          "startMs": 2013,
-          "endMs": 2100
+          "startMs": 1470,
+          "endMs": 1550
         },
         {
           "text": "the",
-          "startMs": 2113,
-          "endMs": 2225
+          "startMs": 1550,
+          "endMs": 1710
         },
         {
           "text": "city.",
-          "startMs": 2238,
-          "endMs": 2713
+          "startMs": 1710,
+          "endMs": 2190
         },
         {
           "text": "How",
-          "startMs": 3575,
-          "endMs": 3775
+          "startMs": 2349,
+          "endMs": 2670
         },
         {
           "text": "can",
-          "startMs": 3788,
-          "endMs": 3938
+          "startMs": 2670,
+          "endMs": 2789
         },
         {
           "text": "I",
-          "startMs": 3950,
-          "endMs": 4013
+          "startMs": 2789,
+          "endMs": 2869
         },
         {
           "text": "help?",
-          "startMs": 4025,
-          "endMs": 4425
+          "startMs": 2869,
+          "endMs": 3309
         }
       ]
     },
@@ -88,63 +88,63 @@
       "speakerId": "visitor",
       "text": "Hi. I only have one day here. What should I see?",
       "key": true,
-      "startMs": 5938,
-      "endMs": 10513,
+      "startMs": 3830,
+      "endMs": 7229,
       "words": [
         {
           "text": "Hi.",
-          "startMs": 5938,
-          "endMs": 6388
+          "startMs": 3830,
+          "endMs": 4190
         },
         {
           "text": "I",
-          "startMs": 7238,
-          "endMs": 7400
+          "startMs": 4470,
+          "endMs": 4670
         },
         {
           "text": "only",
-          "startMs": 7413,
-          "endMs": 7663
+          "startMs": 4670,
+          "endMs": 4870
         },
         {
           "text": "have",
-          "startMs": 7675,
-          "endMs": 7888
+          "startMs": 4870,
+          "endMs": 5070
         },
         {
           "text": "one",
-          "startMs": 7900,
-          "endMs": 8125
+          "startMs": 5070,
+          "endMs": 5270
         },
         {
           "text": "day",
-          "startMs": 8138,
-          "endMs": 8300
+          "startMs": 5270,
+          "endMs": 5470
         },
         {
           "text": "here.",
-          "startMs": 8313,
-          "endMs": 8713
+          "startMs": 5470,
+          "endMs": 6070
         },
         {
           "text": "What",
-          "startMs": 9575,
-          "endMs": 9788
+          "startMs": 6269,
+          "endMs": 6470
         },
         {
           "text": "should",
-          "startMs": 9800,
-          "endMs": 9950
+          "startMs": 6470,
+          "endMs": 6709
         },
         {
           "text": "I",
-          "startMs": 9963,
-          "endMs": 10063
+          "startMs": 6709,
+          "endMs": 6749
         },
         {
           "text": "see?",
-          "startMs": 10075,
-          "endMs": 10513
+          "startMs": 6749,
+          "endMs": 7229
         }
       ]
     },
@@ -152,68 +152,68 @@
       "id": "l3",
       "speakerId": "staff",
       "text": "The old town is beautiful, and the art museum is very popular.",
-      "startMs": 12038,
-      "endMs": 15613,
+      "startMs": 7730,
+      "endMs": 12170,
       "words": [
         {
           "text": "The",
-          "startMs": 12038,
-          "endMs": 12188
+          "startMs": 7730,
+          "endMs": 8010
         },
         {
           "text": "old",
-          "startMs": 12200,
-          "endMs": 12413
+          "startMs": 8010,
+          "endMs": 8250
         },
         {
           "text": "town",
-          "startMs": 12425,
-          "endMs": 12675
+          "startMs": 8250,
+          "endMs": 8570
         },
         {
           "text": "is",
-          "startMs": 12688,
-          "endMs": 12813
+          "startMs": 8570,
+          "endMs": 8770
         },
         {
           "text": "beautiful,",
-          "startMs": 12825,
-          "endMs": 13413
+          "startMs": 8770,
+          "endMs": 9610
         },
         {
           "text": "and",
-          "startMs": 13638,
-          "endMs": 13700
+          "startMs": 9650,
+          "endMs": 9970
         },
         {
           "text": "the",
-          "startMs": 13713,
-          "endMs": 13813
+          "startMs": 9970,
+          "endMs": 10129
         },
         {
           "text": "art",
-          "startMs": 13825,
-          "endMs": 14038
+          "startMs": 10129,
+          "endMs": 10370
         },
         {
           "text": "museum",
-          "startMs": 14050,
-          "endMs": 14513
+          "startMs": 10370,
+          "endMs": 10770
         },
         {
           "text": "is",
-          "startMs": 14525,
-          "endMs": 14688
+          "startMs": 10770,
+          "endMs": 10970
         },
         {
           "text": "very",
-          "startMs": 14700,
-          "endMs": 14938
+          "startMs": 10970,
+          "endMs": 11450
         },
         {
           "text": "popular.",
-          "startMs": 14950,
-          "endMs": 15613
+          "startMs": 11450,
+          "endMs": 12170
         }
       ]
     },
@@ -222,38 +222,38 @@
       "speakerId": "visitor",
       "text": "What time does the museum open?",
       "key": true,
-      "startMs": 17125,
-      "endMs": 18888,
+      "startMs": 12780,
+      "endMs": 14260,
       "words": [
         {
           "text": "What",
-          "startMs": 17125,
-          "endMs": 17375
+          "startMs": 12780,
+          "endMs": 12940
         },
         {
           "text": "time",
-          "startMs": 17388,
-          "endMs": 17688
+          "startMs": 12940,
+          "endMs": 13180
         },
         {
           "text": "does",
-          "startMs": 17700,
-          "endMs": 17863
+          "startMs": 13180,
+          "endMs": 13340
         },
         {
           "text": "the",
-          "startMs": 17875,
-          "endMs": 17950
+          "startMs": 13340,
+          "endMs": 13460
         },
         {
           "text": "museum",
-          "startMs": 17963,
-          "endMs": 18438
+          "startMs": 13460,
+          "endMs": 13860
         },
         {
           "text": "open?",
-          "startMs": 18450,
-          "endMs": 18888
+          "startMs": 13860,
+          "endMs": 14260
         }
       ]
     },
@@ -261,68 +261,68 @@
       "id": "l5",
       "speakerId": "staff",
       "text": "It opens at ten and closes at five. It's free on Tuesdays.",
-      "startMs": 20413,
-      "endMs": 24788,
+      "startMs": 15150,
+      "endMs": 18230,
       "words": [
         {
           "text": "It",
-          "startMs": 20413,
-          "endMs": 20563
+          "startMs": 15150,
+          "endMs": 15270
         },
         {
           "text": "opens",
-          "startMs": 20575,
-          "endMs": 20875
+          "startMs": 15270,
+          "endMs": 15510
         },
         {
           "text": "at",
-          "startMs": 20888,
-          "endMs": 21000
+          "startMs": 15510,
+          "endMs": 15590
         },
         {
           "text": "ten",
-          "startMs": 21013,
-          "endMs": 21338
+          "startMs": 15590,
+          "endMs": 15910
         },
         {
           "text": "and",
-          "startMs": 21350,
-          "endMs": 21475
+          "startMs": 15910,
+          "endMs": 16070
         },
         {
           "text": "closes",
-          "startMs": 21488,
-          "endMs": 21900
+          "startMs": 16070,
+          "endMs": 16430
         },
         {
           "text": "at",
-          "startMs": 21913,
-          "endMs": 22000
+          "startMs": 16430,
+          "endMs": 16550
         },
         {
           "text": "five.",
-          "startMs": 22013,
-          "endMs": 22588
+          "startMs": 16550,
+          "endMs": 17070
         },
         {
           "text": "It's",
-          "startMs": 23450,
-          "endMs": 23663
+          "startMs": 17070,
+          "endMs": 17310
         },
         {
           "text": "free",
-          "startMs": 23675,
-          "endMs": 23875
+          "startMs": 17310,
+          "endMs": 17469
         },
         {
           "text": "on",
-          "startMs": 23888,
-          "endMs": 24025
+          "startMs": 17469,
+          "endMs": 17589
         },
         {
           "text": "Tuesdays.",
-          "startMs": 24038,
-          "endMs": 24788
+          "startMs": 17589,
+          "endMs": 18230
         }
       ]
     },
@@ -331,58 +331,58 @@
       "speakerId": "visitor",
       "text": "Today's Tuesday! Lucky me. Can I have a map, please?",
       "key": true,
-      "startMs": 26300,
-      "endMs": 31375,
+      "startMs": 18800,
+      "endMs": 22599,
       "words": [
         {
           "text": "Today's",
-          "startMs": 26300,
-          "endMs": 26663
+          "startMs": 18800,
+          "endMs": 19160
         },
         {
           "text": "Tuesday!",
-          "startMs": 26675,
-          "endMs": 27250
+          "startMs": 19160,
+          "endMs": 20040
         },
         {
           "text": "Lucky",
-          "startMs": 28113,
-          "endMs": 28513
+          "startMs": 20120,
+          "endMs": 20480
         },
         {
           "text": "me.",
-          "startMs": 28525,
-          "endMs": 28888
+          "startMs": 20480,
+          "endMs": 21040
         },
         {
           "text": "Can",
-          "startMs": 29750,
-          "endMs": 29938
+          "startMs": 21320,
+          "endMs": 21480
         },
         {
           "text": "I",
-          "startMs": 29950,
-          "endMs": 30063
+          "startMs": 21480,
+          "endMs": 21520
         },
         {
           "text": "have",
-          "startMs": 30075,
-          "endMs": 30250
+          "startMs": 21520,
+          "endMs": 21679
         },
         {
           "text": "a",
-          "startMs": 30263,
-          "endMs": 30338
+          "startMs": 21679,
+          "endMs": 21759
         },
         {
           "text": "map,",
-          "startMs": 30350,
-          "endMs": 30663
+          "startMs": 21759,
+          "endMs": 21920
         },
         {
           "text": "please?",
-          "startMs": 30863,
-          "endMs": 31375
+          "startMs": 21920,
+          "endMs": 22599
         }
       ]
     },
@@ -390,78 +390,78 @@
       "id": "l7",
       "speakerId": "staff",
       "text": "Of course. Here you go. We're here, and the museum is a fifteen-minute walk.",
-      "startMs": 32900,
-      "endMs": 39175,
+      "startMs": 23100,
+      "endMs": 28180,
       "words": [
         {
           "text": "Of",
-          "startMs": 32900,
-          "endMs": 33063
+          "startMs": 23100,
+          "endMs": 23260
         },
         {
           "text": "course.",
-          "startMs": 33075,
-          "endMs": 33663
+          "startMs": 23260,
+          "endMs": 23860
         },
         {
           "text": "Here",
-          "startMs": 34525,
-          "endMs": 34788
+          "startMs": 24020,
+          "endMs": 24300
         },
         {
           "text": "you",
-          "startMs": 34800,
-          "endMs": 34938
+          "startMs": 24300,
+          "endMs": 24420
         },
         {
           "text": "go.",
-          "startMs": 34950,
-          "endMs": 35388
+          "startMs": 24420,
+          "endMs": 24860
         },
         {
           "text": "We're",
-          "startMs": 36250,
-          "endMs": 36500
+          "startMs": 25060,
+          "endMs": 25340
         },
         {
           "text": "here,",
-          "startMs": 36513,
-          "endMs": 36913
+          "startMs": 25340,
+          "endMs": 25820
         },
         {
           "text": "and",
-          "startMs": 37138,
-          "endMs": 37225
+          "startMs": 25820,
+          "endMs": 25979
         },
         {
           "text": "the",
-          "startMs": 37238,
-          "endMs": 37313
+          "startMs": 25979,
+          "endMs": 26100
         },
         {
           "text": "museum",
-          "startMs": 37325,
-          "endMs": 37788
+          "startMs": 26100,
+          "endMs": 26580
         },
         {
           "text": "is",
-          "startMs": 37800,
-          "endMs": 37938
+          "startMs": 26580,
+          "endMs": 26740
         },
         {
           "text": "a",
-          "startMs": 37950,
-          "endMs": 38013
+          "startMs": 26740,
+          "endMs": 26859
         },
         {
           "text": "fifteen-minute",
-          "startMs": 38025,
-          "endMs": 38700
+          "startMs": 26859,
+          "endMs": 27700
         },
         {
           "text": "walk.",
-          "startMs": 38713,
-          "endMs": 39175
+          "startMs": 27700,
+          "endMs": 28180
         }
       ]
     },
@@ -469,58 +469,58 @@
       "id": "l8",
       "speakerId": "visitor",
       "text": "Is there a good place to eat near the museum?",
-      "startMs": 40688,
-      "endMs": 42863,
+      "startMs": 28650,
+      "endMs": 30610,
       "words": [
         {
           "text": "Is",
-          "startMs": 40688,
-          "endMs": 40875
+          "startMs": 28650,
+          "endMs": 28770
         },
         {
           "text": "there",
-          "startMs": 40888,
-          "endMs": 41075
+          "startMs": 28770,
+          "endMs": 28970
         },
         {
           "text": "a",
-          "startMs": 41088,
-          "endMs": 41138
+          "startMs": 28970,
+          "endMs": 29010
         },
         {
           "text": "good",
-          "startMs": 41150,
-          "endMs": 41350
+          "startMs": 29010,
+          "endMs": 29210
         },
         {
           "text": "place",
-          "startMs": 41363,
-          "endMs": 41613
+          "startMs": 29210,
+          "endMs": 29450
         },
         {
           "text": "to",
-          "startMs": 41625,
-          "endMs": 41725
+          "startMs": 29450,
+          "endMs": 29530
         },
         {
           "text": "eat",
-          "startMs": 41738,
-          "endMs": 41950
+          "startMs": 29530,
+          "endMs": 29810
         },
         {
           "text": "near",
-          "startMs": 41963,
-          "endMs": 42138
+          "startMs": 29810,
+          "endMs": 29970
         },
         {
           "text": "the",
-          "startMs": 42150,
-          "endMs": 42225
+          "startMs": 29970,
+          "endMs": 30130
         },
         {
           "text": "museum?",
-          "startMs": 42238,
-          "endMs": 42863
+          "startMs": 30130,
+          "endMs": 30610
         }
       ]
     },
@@ -528,63 +528,63 @@
       "id": "l9",
       "speakerId": "staff",
       "text": "Yes, there's a nice café across the street. Try the soup.",
-      "startMs": 44375,
-      "endMs": 48688,
+      "startMs": 31250,
+      "endMs": 35049,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 44375,
-          "endMs": 44875
+          "startMs": 31250,
+          "endMs": 31970
         },
         {
           "text": "there's",
-          "startMs": 45013,
-          "endMs": 45213
+          "startMs": 32010,
+          "endMs": 32290
         },
         {
           "text": "a",
-          "startMs": 45225,
-          "endMs": 45275
+          "startMs": 32290,
+          "endMs": 32330
         },
         {
           "text": "nice",
-          "startMs": 45288,
-          "endMs": 45600
+          "startMs": 32330,
+          "endMs": 32610
         },
         {
           "text": "café",
-          "startMs": 45613,
-          "endMs": 45975
+          "startMs": 32610,
+          "endMs": 32930
         },
         {
           "text": "across",
-          "startMs": 45988,
-          "endMs": 46350
+          "startMs": 32930,
+          "endMs": 33370
         },
         {
           "text": "the",
-          "startMs": 46363,
-          "endMs": 46463
+          "startMs": 33370,
+          "endMs": 33490
         },
         {
           "text": "street.",
-          "startMs": 46475,
-          "endMs": 46975
+          "startMs": 33490,
+          "endMs": 34009
         },
         {
           "text": "Try",
-          "startMs": 47838,
-          "endMs": 48075
+          "startMs": 34290,
+          "endMs": 34569
         },
         {
           "text": "the",
-          "startMs": 48088,
-          "endMs": 48200
+          "startMs": 34569,
+          "endMs": 34689
         },
         {
           "text": "soup.",
-          "startMs": 48213,
-          "endMs": 48688
+          "startMs": 34689,
+          "endMs": 35049
         }
       ]
     },
@@ -593,48 +593,48 @@
       "speakerId": "visitor",
       "text": "Thank you so much. You've been very helpful.",
       "key": true,
-      "startMs": 50200,
-      "endMs": 53563,
+      "startMs": 35650,
+      "endMs": 37850,
       "words": [
         {
           "text": "Thank",
-          "startMs": 50200,
-          "endMs": 50450
+          "startMs": 35650,
+          "endMs": 35850
         },
         {
           "text": "you",
-          "startMs": 50463,
-          "endMs": 50600
+          "startMs": 35850,
+          "endMs": 35970
         },
         {
           "text": "so",
-          "startMs": 50613,
-          "endMs": 50863
+          "startMs": 35970,
+          "endMs": 36170
         },
         {
           "text": "much.",
-          "startMs": 50875,
-          "endMs": 51350
+          "startMs": 36170,
+          "endMs": 36610
         },
         {
           "text": "You've",
-          "startMs": 52213,
-          "endMs": 52475
+          "startMs": 36610,
+          "endMs": 36850
         },
         {
           "text": "been",
-          "startMs": 52488,
-          "endMs": 52675
+          "startMs": 36850,
+          "endMs": 37010
         },
         {
           "text": "very",
-          "startMs": 52688,
-          "endMs": 53013
+          "startMs": 37010,
+          "endMs": 37250
         },
         {
           "text": "helpful.",
-          "startMs": 53025,
-          "endMs": 53563
+          "startMs": 37250,
+          "endMs": 37850
         }
       ]
     },
@@ -642,33 +642,33 @@
       "id": "l11",
       "speakerId": "staff",
       "text": "My pleasure. Enjoy your day!",
-      "startMs": 55075,
-      "endMs": 57725,
+      "startMs": 38350,
+      "endMs": 40550,
       "words": [
         {
           "text": "My",
-          "startMs": 55075,
-          "endMs": 55263
+          "startMs": 38350,
+          "endMs": 38670
         },
         {
           "text": "pleasure.",
-          "startMs": 55275,
-          "endMs": 55900
+          "startMs": 38670,
+          "endMs": 39350
         },
         {
           "text": "Enjoy",
-          "startMs": 56763,
-          "endMs": 57125
+          "startMs": 39430,
+          "endMs": 39790
         },
         {
           "text": "your",
-          "startMs": 57138,
-          "endMs": 57288
+          "startMs": 39790,
+          "endMs": 39950
         },
         {
           "text": "day!",
-          "startMs": 57300,
-          "endMs": 57725
+          "startMs": 39950,
+          "endMs": 40550
         }
       ]
     }
@@ -805,5 +805,5 @@
     "train-ticket"
   ],
   "nextChallenge": "booking-a-tour",
-  "durationMs": 58538
+  "durationMs": 40470
 }

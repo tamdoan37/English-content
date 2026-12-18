@@ -8,7 +8,7 @@
   "scene": {
     "description": "A cozy neighborhood coffee shop with a short line."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "barista",
@@ -28,53 +28,53 @@
       "id": "l1",
       "speakerId": "barista",
       "text": "Good morning! What can I get started for you?",
-      "startMs": 50,
-      "endMs": 3075,
+      "startMs": 30,
+      "endMs": 2389,
       "words": [
         {
           "text": "Good",
-          "startMs": 50,
-          "endMs": 288
+          "startMs": 30,
+          "endMs": 190
         },
         {
           "text": "morning!",
-          "startMs": 300,
-          "endMs": 800
+          "startMs": 190,
+          "endMs": 830
         },
         {
           "text": "What",
-          "startMs": 1663,
-          "endMs": 1850
+          "startMs": 950,
+          "endMs": 1110
         },
         {
           "text": "can",
-          "startMs": 1863,
-          "endMs": 1975
+          "startMs": 1110,
+          "endMs": 1230
         },
         {
           "text": "I",
-          "startMs": 1988,
-          "endMs": 2075
+          "startMs": 1230,
+          "endMs": 1310
         },
         {
           "text": "get",
-          "startMs": 2088,
-          "endMs": 2238
+          "startMs": 1310,
+          "endMs": 1430
         },
         {
           "text": "started",
-          "startMs": 2250,
-          "endMs": 2613
+          "startMs": 1430,
+          "endMs": 1750
         },
         {
           "text": "for",
-          "startMs": 2625,
-          "endMs": 2788
+          "startMs": 1750,
+          "endMs": 1950
         },
         {
           "text": "you?",
-          "startMs": 2800,
-          "endMs": 3075
+          "startMs": 1950,
+          "endMs": 2389
         }
       ]
     },
@@ -83,43 +83,43 @@
       "speakerId": "guest",
       "text": "Can I get a medium latte, please?",
       "key": true,
-      "startMs": 4600,
-      "endMs": 6713,
+      "startMs": 2880,
+      "endMs": 4560,
       "words": [
         {
           "text": "Can",
-          "startMs": 4600,
-          "endMs": 4788
+          "startMs": 2880,
+          "endMs": 3040
         },
         {
           "text": "I",
-          "startMs": 4800,
-          "endMs": 4913
+          "startMs": 3040,
+          "endMs": 3160
         },
         {
           "text": "get",
-          "startMs": 4925,
-          "endMs": 5088
+          "startMs": 3160,
+          "endMs": 3280
         },
         {
           "text": "a",
-          "startMs": 5100,
-          "endMs": 5150
+          "startMs": 3280,
+          "endMs": 3320
         },
         {
           "text": "medium",
-          "startMs": 5163,
-          "endMs": 5538
+          "startMs": 3320,
+          "endMs": 3680
         },
         {
           "text": "latte,",
-          "startMs": 5550,
-          "endMs": 6000
+          "startMs": 3680,
+          "endMs": 4080
         },
         {
           "text": "please?",
-          "startMs": 6200,
-          "endMs": 6713
+          "startMs": 4080,
+          "endMs": 4560
         }
       ]
     },
@@ -127,28 +127,28 @@
       "id": "l3",
       "speakerId": "barista",
       "text": "Sure. Hot or iced?",
-      "startMs": 8225,
-      "endMs": 10438,
+      "startMs": 5250,
+      "endMs": 6890,
       "words": [
         {
           "text": "Sure.",
-          "startMs": 8225,
-          "endMs": 8700
+          "startMs": 5250,
+          "endMs": 6050
         },
         {
           "text": "Hot",
-          "startMs": 9550,
-          "endMs": 9863
+          "startMs": 6170,
+          "endMs": 6410
         },
         {
           "text": "or",
-          "startMs": 9875,
-          "endMs": 10000
+          "startMs": 6410,
+          "endMs": 6530
         },
         {
           "text": "iced?",
-          "startMs": 10013,
-          "endMs": 10438
+          "startMs": 6530,
+          "endMs": 6890
         }
       ]
     },
@@ -157,48 +157,48 @@
       "speakerId": "guest",
       "text": "Iced, with oat milk if you have it.",
       "key": true,
-      "startMs": 11963,
-      "endMs": 14038,
+      "startMs": 7620,
+      "endMs": 9500,
       "words": [
         {
           "text": "Iced,",
-          "startMs": 11963,
-          "endMs": 12425
+          "startMs": 7620,
+          "endMs": 8140
         },
         {
           "text": "with",
-          "startMs": 12575,
-          "endMs": 12750
+          "startMs": 8140,
+          "endMs": 8380
         },
         {
           "text": "oat",
-          "startMs": 12763,
-          "endMs": 12963
+          "startMs": 8380,
+          "endMs": 8580
         },
         {
           "text": "milk",
-          "startMs": 12975,
-          "endMs": 13250
+          "startMs": 8580,
+          "endMs": 8780
         },
         {
           "text": "if",
-          "startMs": 13263,
-          "endMs": 13363
+          "startMs": 8780,
+          "endMs": 8860
         },
         {
           "text": "you",
-          "startMs": 13375,
-          "endMs": 13488
+          "startMs": 8860,
+          "endMs": 8980
         },
         {
           "text": "have",
-          "startMs": 13500,
-          "endMs": 13738
+          "startMs": 8980,
+          "endMs": 9180
         },
         {
           "text": "it.",
-          "startMs": 13750,
-          "endMs": 14038
+          "startMs": 9180,
+          "endMs": 9500
         }
       ]
     },
@@ -206,53 +206,53 @@
       "id": "l5",
       "speakerId": "barista",
       "text": "We do. Any flavor? We've got vanilla and caramel.",
-      "startMs": 15563,
-      "endMs": 20625,
+      "startMs": 9990,
+      "endMs": 13789,
       "words": [
         {
           "text": "We",
-          "startMs": 15563,
-          "endMs": 15775
+          "startMs": 9990,
+          "endMs": 10190
         },
         {
           "text": "do.",
-          "startMs": 15788,
-          "endMs": 16200
+          "startMs": 10190,
+          "endMs": 10790
         },
         {
           "text": "Any",
-          "startMs": 17063,
-          "endMs": 17300
+          "startMs": 10910,
+          "endMs": 11190
         },
         {
           "text": "flavor?",
-          "startMs": 17313,
-          "endMs": 17875
+          "startMs": 11190,
+          "endMs": 11870
         },
         {
           "text": "We've",
-          "startMs": 18750,
-          "endMs": 19000
+          "startMs": 12110,
+          "endMs": 12309
         },
         {
           "text": "got",
-          "startMs": 19013,
-          "endMs": 19225
+          "startMs": 12309,
+          "endMs": 12510
         },
         {
           "text": "vanilla",
-          "startMs": 19238,
-          "endMs": 19750
+          "startMs": 12510,
+          "endMs": 12869
         },
         {
           "text": "and",
-          "startMs": 19763,
-          "endMs": 19925
+          "startMs": 12869,
+          "endMs": 13150
         },
         {
           "text": "caramel.",
-          "startMs": 19938,
-          "endMs": 20625
+          "startMs": 13150,
+          "endMs": 13789
         }
       ]
     },
@@ -261,43 +261,43 @@
       "speakerId": "guest",
       "text": "Just a little vanilla. Not too sweet.",
       "key": true,
-      "startMs": 22138,
-      "endMs": 25275,
+      "startMs": 14340,
+      "endMs": 16659,
       "words": [
         {
           "text": "Just",
-          "startMs": 22138,
-          "endMs": 22463
+          "startMs": 14340,
+          "endMs": 14580
         },
         {
           "text": "a",
-          "startMs": 22475,
-          "endMs": 22525
+          "startMs": 14580,
+          "endMs": 14620
         },
         {
           "text": "little",
-          "startMs": 22538,
-          "endMs": 22775
+          "startMs": 14620,
+          "endMs": 14860
         },
         {
           "text": "vanilla.",
-          "startMs": 22788,
-          "endMs": 23325
+          "startMs": 14860,
+          "endMs": 15500
         },
         {
           "text": "Not",
-          "startMs": 24200,
-          "endMs": 24538
+          "startMs": 15820,
+          "endMs": 16060
         },
         {
           "text": "too",
-          "startMs": 24550,
-          "endMs": 24763
+          "startMs": 16060,
+          "endMs": 16220
         },
         {
           "text": "sweet.",
-          "startMs": 24775,
-          "endMs": 25275
+          "startMs": 16220,
+          "endMs": 16659
         }
       ]
     },
@@ -305,63 +305,63 @@
       "id": "l7",
       "speakerId": "barista",
       "text": "You got it. Can I get a name for the order?",
-      "startMs": 26788,
-      "endMs": 29763,
+      "startMs": 17240,
+      "endMs": 19760,
       "words": [
         {
           "text": "You",
-          "startMs": 26788,
-          "endMs": 27013
+          "startMs": 17240,
+          "endMs": 17400
         },
         {
           "text": "got",
-          "startMs": 27025,
-          "endMs": 27275
+          "startMs": 17400,
+          "endMs": 17600
         },
         {
           "text": "it.",
-          "startMs": 27288,
-          "endMs": 27463
+          "startMs": 17600,
+          "endMs": 17960
         },
         {
           "text": "Can",
-          "startMs": 28325,
-          "endMs": 28500
+          "startMs": 18240,
+          "endMs": 18480
         },
         {
           "text": "I",
-          "startMs": 28513,
-          "endMs": 28613
+          "startMs": 18480,
+          "endMs": 18520
         },
         {
           "text": "get",
-          "startMs": 28625,
-          "endMs": 28750
+          "startMs": 18520,
+          "endMs": 18640
         },
         {
           "text": "a",
-          "startMs": 28763,
-          "endMs": 28800
+          "startMs": 18640,
+          "endMs": 18720
         },
         {
           "text": "name",
-          "startMs": 28813,
-          "endMs": 29088
+          "startMs": 18720,
+          "endMs": 18960
         },
         {
           "text": "for",
-          "startMs": 29100,
-          "endMs": 29213
+          "startMs": 18960,
+          "endMs": 19080
         },
         {
           "text": "the",
-          "startMs": 29225,
-          "endMs": 29313
+          "startMs": 19080,
+          "endMs": 19200
         },
         {
           "text": "order?",
-          "startMs": 29325,
-          "endMs": 29763
+          "startMs": 19200,
+          "endMs": 19760
         }
       ]
     },
@@ -369,38 +369,38 @@
       "id": "l8",
       "speakerId": "guest",
       "text": "It's Aria. A, R, I, A.",
-      "startMs": 31275,
-      "endMs": 34975,
+      "startMs": 20190,
+      "endMs": 24149,
       "words": [
         {
           "text": "It's",
-          "startMs": 31275,
-          "endMs": 31500
+          "startMs": 20190,
+          "endMs": 20430
         },
         {
           "text": "Aria.",
-          "startMs": 31513,
-          "endMs": 32050
+          "startMs": 20430,
+          "endMs": 21150
         },
         {
           "text": "A,",
-          "startMs": 32913,
-          "endMs": 33250
+          "startMs": 21590,
+          "endMs": 22110
         },
         {
           "text": "R,",
-          "startMs": 33463,
-          "endMs": 33863
+          "startMs": 22390,
+          "endMs": 22870
         },
         {
           "text": "I,",
-          "startMs": 34050,
-          "endMs": 34300
+          "startMs": 23069,
+          "endMs": 23589
         },
         {
           "text": "A.",
-          "startMs": 34550,
-          "endMs": 34975
+          "startMs": 23790,
+          "endMs": 24149
         }
       ]
     },
@@ -408,33 +408,33 @@
       "id": "l9",
       "speakerId": "barista",
       "text": "Perfect. That'll be five seventy-five.",
-      "startMs": 36488,
-      "endMs": 39763,
+      "startMs": 24790,
+      "endMs": 27189,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 36488,
-          "endMs": 37138
+          "startMs": 24790,
+          "endMs": 25350
         },
         {
           "text": "That'll",
-          "startMs": 37988,
-          "endMs": 38325
+          "startMs": 25550,
+          "endMs": 25870
         },
         {
           "text": "be",
-          "startMs": 38338,
-          "endMs": 38475
+          "startMs": 25870,
+          "endMs": 26030
         },
         {
           "text": "five",
-          "startMs": 38488,
-          "endMs": 38863
+          "startMs": 26030,
+          "endMs": 26430
         },
         {
           "text": "seventy-five.",
-          "startMs": 38875,
-          "endMs": 39763
+          "startMs": 26430,
+          "endMs": 27189
         }
       ]
     },
@@ -443,38 +443,38 @@
       "speakerId": "guest",
       "text": "Here you go. Keep the change.",
       "key": true,
-      "startMs": 41275,
-      "endMs": 43913,
+      "startMs": 27840,
+      "endMs": 29760,
       "words": [
         {
           "text": "Here",
-          "startMs": 41275,
-          "endMs": 41538
+          "startMs": 27840,
+          "endMs": 28040
         },
         {
           "text": "you",
-          "startMs": 41550,
-          "endMs": 41663
+          "startMs": 28040,
+          "endMs": 28120
         },
         {
           "text": "go.",
-          "startMs": 41675,
-          "endMs": 42050
+          "startMs": 28120,
+          "endMs": 28480
         },
         {
           "text": "Keep",
-          "startMs": 42925,
-          "endMs": 43188
+          "startMs": 28880,
+          "endMs": 29120
         },
         {
           "text": "the",
-          "startMs": 43200,
-          "endMs": 43313
+          "startMs": 29120,
+          "endMs": 29240
         },
         {
           "text": "change.",
-          "startMs": 43325,
-          "endMs": 43913
+          "startMs": 29240,
+          "endMs": 29760
         }
       ]
     },
@@ -483,63 +483,63 @@
       "speakerId": "barista",
       "text": "Thank you! It'll be ready at the end of the counter.",
       "direction": "cheerfully",
-      "startMs": 45425,
-      "endMs": 48888,
+      "startMs": 30340,
+      "endMs": 32540,
       "words": [
         {
           "text": "Thank",
-          "startMs": 45425,
-          "endMs": 45750
+          "startMs": 30340,
+          "endMs": 30620
         },
         {
           "text": "you!",
-          "startMs": 45763,
-          "endMs": 46100
+          "startMs": 30620,
+          "endMs": 31020
         },
         {
           "text": "It'll",
-          "startMs": 46975,
-          "endMs": 47200
+          "startMs": 31060,
+          "endMs": 31300
         },
         {
           "text": "be",
-          "startMs": 47213,
-          "endMs": 47363
+          "startMs": 31300,
+          "endMs": 31380
         },
         {
           "text": "ready",
-          "startMs": 47375,
-          "endMs": 47738
+          "startMs": 31380,
+          "endMs": 31620
         },
         {
           "text": "at",
-          "startMs": 47750,
-          "endMs": 47838
+          "startMs": 31620,
+          "endMs": 31700
         },
         {
           "text": "the",
-          "startMs": 47850,
-          "endMs": 47925
+          "startMs": 31700,
+          "endMs": 31820
         },
         {
           "text": "end",
-          "startMs": 47938,
-          "endMs": 48175
+          "startMs": 31820,
+          "endMs": 31900
         },
         {
           "text": "of",
-          "startMs": 48188,
-          "endMs": 48263
+          "startMs": 31900,
+          "endMs": 31980
         },
         {
           "text": "the",
-          "startMs": 48275,
-          "endMs": 48350
+          "startMs": 31980,
+          "endMs": 32100
         },
         {
           "text": "counter.",
-          "startMs": 48363,
-          "endMs": 48888
+          "startMs": 32100,
+          "endMs": 32540
         }
       ]
     }
@@ -677,5 +677,5 @@
   ],
   "nextChallenge": "food-allergy",
   "featured": true,
-  "durationMs": 49700
+  "durationMs": 32560
 }

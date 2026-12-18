@@ -8,7 +8,7 @@
   "scene": {
     "description": "A small apartment kitchen at seven in the morning."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "aria",
@@ -28,38 +28,38 @@
       "id": "l1",
       "speakerId": "aria",
       "text": "Good morning! Did you sleep well?",
-      "startMs": 50,
-      "endMs": 2663,
+      "startMs": 30,
+      "endMs": 2550,
       "words": [
         {
           "text": "Good",
-          "startMs": 50,
-          "endMs": 250
+          "startMs": 30,
+          "endMs": 270
         },
         {
           "text": "morning!",
-          "startMs": 263,
-          "endMs": 750
+          "startMs": 270,
+          "endMs": 1150
         },
         {
           "text": "Did",
-          "startMs": 1613,
-          "endMs": 1825
+          "startMs": 1350,
+          "endMs": 1590
         },
         {
           "text": "you",
-          "startMs": 1838,
-          "endMs": 1963
+          "startMs": 1590,
+          "endMs": 1710
         },
         {
           "text": "sleep",
-          "startMs": 1975,
-          "endMs": 2300
+          "startMs": 1710,
+          "endMs": 1950
         },
         {
           "text": "well?",
-          "startMs": 2313,
-          "endMs": 2663
+          "startMs": 1950,
+          "endMs": 2550
         }
       ]
     },
@@ -68,63 +68,63 @@
       "speakerId": "davis",
       "text": "Not really. I stayed up too late. Is the bathroom free?",
       "key": true,
-      "startMs": 4175,
-      "endMs": 9000,
+      "startMs": 2930,
+      "endMs": 6729,
       "words": [
         {
           "text": "Not",
-          "startMs": 4175,
-          "endMs": 4500
+          "startMs": 2930,
+          "endMs": 3210
         },
         {
           "text": "really.",
-          "startMs": 4513,
-          "endMs": 4938
+          "startMs": 3210,
+          "endMs": 3850
         },
         {
           "text": "I",
-          "startMs": 5813,
-          "endMs": 5950
+          "startMs": 4050,
+          "endMs": 4130
         },
         {
           "text": "stayed",
-          "startMs": 5963,
-          "endMs": 6225
+          "startMs": 4130,
+          "endMs": 4450
         },
         {
           "text": "up",
-          "startMs": 6238,
-          "endMs": 6363
+          "startMs": 4450,
+          "endMs": 4530
         },
         {
           "text": "too",
-          "startMs": 6375,
-          "endMs": 6550
+          "startMs": 4530,
+          "endMs": 4730
         },
         {
           "text": "late.",
-          "startMs": 6563,
-          "endMs": 6888
+          "startMs": 4730,
+          "endMs": 5209
         },
         {
           "text": "Is",
-          "startMs": 7750,
-          "endMs": 7950
+          "startMs": 5530,
+          "endMs": 5689
         },
         {
           "text": "the",
-          "startMs": 7963,
-          "endMs": 8050
+          "startMs": 5689,
+          "endMs": 5809
         },
         {
           "text": "bathroom",
-          "startMs": 8063,
-          "endMs": 8513
+          "startMs": 5809,
+          "endMs": 6249
         },
         {
           "text": "free?",
-          "startMs": 8525,
-          "endMs": 9000
+          "startMs": 6249,
+          "endMs": 6729
         }
       ]
     },
@@ -132,58 +132,58 @@
       "id": "l3",
       "speakerId": "aria",
       "text": "Yes, I just finished. What time do you leave today?",
-      "startMs": 10525,
-      "endMs": 14400,
+      "startMs": 7230,
+      "endMs": 11029,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 10525,
-          "endMs": 11000
+          "startMs": 7230,
+          "endMs": 7830
         },
         {
           "text": "I",
-          "startMs": 11150,
-          "endMs": 11250
+          "startMs": 7870,
+          "endMs": 8070
         },
         {
           "text": "just",
-          "startMs": 11263,
-          "endMs": 11563
+          "startMs": 8070,
+          "endMs": 8430
         },
         {
           "text": "finished.",
-          "startMs": 11575,
-          "endMs": 12125
+          "startMs": 8430,
+          "endMs": 9070
         },
         {
           "text": "What",
-          "startMs": 12988,
-          "endMs": 13238
+          "startMs": 9509,
+          "endMs": 9790
         },
         {
           "text": "time",
-          "startMs": 13250,
-          "endMs": 13513
+          "startMs": 9790,
+          "endMs": 10029
         },
         {
           "text": "do",
-          "startMs": 13525,
-          "endMs": 13588
+          "startMs": 10029,
+          "endMs": 10109
         },
         {
           "text": "you",
-          "startMs": 13600,
-          "endMs": 13688
+          "startMs": 10109,
+          "endMs": 10230
         },
         {
           "text": "leave",
-          "startMs": 13700,
-          "endMs": 13913
+          "startMs": 10230,
+          "endMs": 10430
         },
         {
           "text": "today?",
-          "startMs": 13925,
-          "endMs": 14400
+          "startMs": 10430,
+          "endMs": 11029
         }
       ]
     },
@@ -192,58 +192,58 @@
       "speakerId": "davis",
       "text": "At eight. I have an early meeting. What about you?",
       "key": true,
-      "startMs": 15925,
-      "endMs": 20088,
+      "startMs": 11530,
+      "endMs": 14130,
       "words": [
         {
           "text": "At",
-          "startMs": 15925,
-          "endMs": 16113
+          "startMs": 11530,
+          "endMs": 12090
         },
         {
           "text": "eight.",
-          "startMs": 16125,
-          "endMs": 16388
+          "startMs": 12250,
+          "endMs": 12410
         },
         {
           "text": "I",
-          "startMs": 17250,
-          "endMs": 17413
+          "startMs": 12410,
+          "endMs": 12490
         },
         {
           "text": "have",
-          "startMs": 17425,
-          "endMs": 17575
+          "startMs": 12490,
+          "endMs": 13010
         },
         {
           "text": "an",
-          "startMs": 17588,
-          "endMs": 17688
+          "startMs": 13050,
+          "endMs": 13130
         },
         {
           "text": "early",
-          "startMs": 17700,
-          "endMs": 17938
+          "startMs": 13410,
+          "endMs": 13889
         },
         {
           "text": "meeting.",
-          "startMs": 17950,
-          "endMs": 18400
+          "startMs": 14130,
+          "endMs": 14130
         },
         {
           "text": "What",
-          "startMs": 19263,
-          "endMs": 19438
+          "startMs": 14130,
+          "endMs": 14130
         },
         {
           "text": "about",
-          "startMs": 19450,
-          "endMs": 19750
+          "startMs": 14130,
+          "endMs": 14130
         },
         {
           "text": "you?",
-          "startMs": 19763,
-          "endMs": 20088
+          "startMs": 14130,
+          "endMs": 14130
         }
       ]
     },
@@ -251,83 +251,83 @@
       "id": "l5",
       "speakerId": "aria",
       "text": "I leave at eight thirty. Do you want some coffee? I just made a pot.",
-      "startMs": 21613,
-      "endMs": 27050,
+      "startMs": 14680,
+      "endMs": 18680,
       "words": [
         {
           "text": "I",
-          "startMs": 21613,
-          "endMs": 21763
+          "startMs": 14680,
+          "endMs": 14880
         },
         {
           "text": "leave",
-          "startMs": 21775,
-          "endMs": 22025
+          "startMs": 14880,
+          "endMs": 15080
         },
         {
           "text": "at",
-          "startMs": 22038,
-          "endMs": 22163
+          "startMs": 15080,
+          "endMs": 15120
         },
         {
           "text": "eight",
-          "startMs": 22175,
-          "endMs": 22363
+          "startMs": 15120,
+          "endMs": 15320
         },
         {
           "text": "thirty.",
-          "startMs": 22375,
-          "endMs": 22825
+          "startMs": 15320,
+          "endMs": 16000
         },
         {
           "text": "Do",
-          "startMs": 23700,
-          "endMs": 23850
+          "startMs": 16240,
+          "endMs": 16320
         },
         {
           "text": "you",
-          "startMs": 23863,
-          "endMs": 23963
+          "startMs": 16320,
+          "endMs": 16440
         },
         {
           "text": "want",
-          "startMs": 23975,
-          "endMs": 24200
+          "startMs": 16440,
+          "endMs": 16600
         },
         {
           "text": "some",
-          "startMs": 24213,
-          "endMs": 24400
+          "startMs": 16600,
+          "endMs": 16760
         },
         {
           "text": "coffee?",
-          "startMs": 24413,
-          "endMs": 24900
+          "startMs": 16760,
+          "endMs": 17280
         },
         {
           "text": "I",
-          "startMs": 25763,
-          "endMs": 25925
+          "startMs": 17559,
+          "endMs": 17720
         },
         {
           "text": "just",
-          "startMs": 25938,
-          "endMs": 26263
+          "startMs": 17720,
+          "endMs": 17959
         },
         {
           "text": "made",
-          "startMs": 26275,
-          "endMs": 26475
+          "startMs": 17959,
+          "endMs": 18119
         },
         {
           "text": "a",
-          "startMs": 26488,
-          "endMs": 26550
+          "startMs": 18119,
+          "endMs": 18160
         },
         {
           "text": "pot.",
-          "startMs": 26563,
-          "endMs": 27050
+          "startMs": 18160,
+          "endMs": 18680
         }
       ]
     },
@@ -336,33 +336,33 @@
       "speakerId": "davis",
       "text": "Yes, please! You're a lifesaver.",
       "key": true,
-      "startMs": 28563,
-      "endMs": 31750,
+      "startMs": 19180,
+      "endMs": 21700,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 28563,
-          "endMs": 29063
+          "startMs": 19180,
+          "endMs": 19540
         },
         {
           "text": "please!",
-          "startMs": 29275,
-          "endMs": 29850
+          "startMs": 19540,
+          "endMs": 20260
         },
         {
           "text": "You're",
-          "startMs": 30725,
-          "endMs": 30988
+          "startMs": 20260,
+          "endMs": 20580
         },
         {
           "text": "a",
-          "startMs": 31000,
-          "endMs": 31063
+          "startMs": 20580,
+          "endMs": 20620
         },
         {
           "text": "lifesaver.",
-          "startMs": 31075,
-          "endMs": 31750
+          "startMs": 20620,
+          "endMs": 21700
         }
       ]
     },
@@ -370,48 +370,48 @@
       "id": "l7",
       "speakerId": "aria",
       "text": "There's also toast and eggs if you're hungry.",
-      "startMs": 33263,
-      "endMs": 35550,
+      "startMs": 22130,
+      "endMs": 24610,
       "words": [
         {
           "text": "There's",
-          "startMs": 33263,
-          "endMs": 33538
+          "startMs": 22130,
+          "endMs": 22410
         },
         {
           "text": "also",
-          "startMs": 33550,
-          "endMs": 33888
+          "startMs": 22410,
+          "endMs": 22690
         },
         {
           "text": "toast",
-          "startMs": 33900,
-          "endMs": 34313
+          "startMs": 22690,
+          "endMs": 23130
         },
         {
           "text": "and",
-          "startMs": 34325,
-          "endMs": 34450
+          "startMs": 23130,
+          "endMs": 23330
         },
         {
           "text": "eggs",
-          "startMs": 34463,
-          "endMs": 34763
+          "startMs": 23330,
+          "endMs": 23730
         },
         {
           "text": "if",
-          "startMs": 34775,
-          "endMs": 34875
+          "startMs": 23730,
+          "endMs": 23850
         },
         {
           "text": "you're",
-          "startMs": 34888,
-          "endMs": 35000
+          "startMs": 23850,
+          "endMs": 24050
         },
         {
           "text": "hungry.",
-          "startMs": 35013,
-          "endMs": 35550
+          "startMs": 24050,
+          "endMs": 24610
         }
       ]
     },
@@ -419,43 +419,43 @@
       "id": "l8",
       "speakerId": "davis",
       "text": "Just toast for me. I'm running late.",
-      "startMs": 37075,
-      "endMs": 39913,
+      "startMs": 25130,
+      "endMs": 27290,
       "words": [
         {
           "text": "Just",
-          "startMs": 37075,
-          "endMs": 37375
+          "startMs": 25130,
+          "endMs": 25290
         },
         {
           "text": "toast",
-          "startMs": 37388,
-          "endMs": 37650
+          "startMs": 25290,
+          "endMs": 25570
         },
         {
           "text": "for",
-          "startMs": 37663,
-          "endMs": 37800
+          "startMs": 25570,
+          "endMs": 25730
         },
         {
           "text": "me.",
-          "startMs": 37813,
-          "endMs": 38200
+          "startMs": 25730,
+          "endMs": 26290
         },
         {
           "text": "I'm",
-          "startMs": 39063,
-          "endMs": 39288
+          "startMs": 26370,
+          "endMs": 26530
         },
         {
           "text": "running",
-          "startMs": 39300,
-          "endMs": 39575
+          "startMs": 26530,
+          "endMs": 26810
         },
         {
           "text": "late.",
-          "startMs": 39588,
-          "endMs": 39913
+          "startMs": 26810,
+          "endMs": 27290
         }
       ]
     },
@@ -463,63 +463,63 @@
       "id": "l9",
       "speakerId": "aria",
       "text": "Don't forget your keys. You left them on the table yesterday.",
-      "startMs": 41425,
-      "endMs": 45525,
+      "startMs": 27830,
+      "endMs": 30990,
       "words": [
         {
           "text": "Don't",
-          "startMs": 41425,
-          "endMs": 41688
+          "startMs": 27830,
+          "endMs": 28030
         },
         {
           "text": "forget",
-          "startMs": 41700,
-          "endMs": 42025
+          "startMs": 28030,
+          "endMs": 28270
         },
         {
           "text": "your",
-          "startMs": 42038,
-          "endMs": 42175
+          "startMs": 28270,
+          "endMs": 28430
         },
         {
           "text": "keys.",
-          "startMs": 42188,
-          "endMs": 42763
+          "startMs": 28430,
+          "endMs": 28990
         },
         {
           "text": "You",
-          "startMs": 43625,
-          "endMs": 43825
+          "startMs": 29110,
+          "endMs": 29390
         },
         {
           "text": "left",
-          "startMs": 43838,
-          "endMs": 44125
+          "startMs": 29390,
+          "endMs": 29590
         },
         {
           "text": "them",
-          "startMs": 44138,
-          "endMs": 44275
+          "startMs": 29590,
+          "endMs": 29750
         },
         {
           "text": "on",
-          "startMs": 44288,
-          "endMs": 44400
+          "startMs": 29750,
+          "endMs": 29829
         },
         {
           "text": "the",
-          "startMs": 44413,
-          "endMs": 44488
+          "startMs": 29829,
+          "endMs": 29950
         },
         {
           "text": "table",
-          "startMs": 44500,
-          "endMs": 44838
+          "startMs": 29950,
+          "endMs": 30229
         },
         {
           "text": "yesterday.",
-          "startMs": 44850,
-          "endMs": 45525
+          "startMs": 30229,
+          "endMs": 30990
         }
       ]
     },
@@ -528,58 +528,58 @@
       "speakerId": "davis",
       "text": "Oh, right. Thanks for the reminder. Have a good day!",
       "key": true,
-      "startMs": 47050,
-      "endMs": 51763,
+      "startMs": 31530,
+      "endMs": 35010,
       "words": [
         {
           "text": "Oh,",
-          "startMs": 47050,
-          "endMs": 47338
+          "startMs": 31530,
+          "endMs": 31850
         },
         {
           "text": "right.",
-          "startMs": 47613,
-          "endMs": 47975
+          "startMs": 32210,
+          "endMs": 32810
         },
         {
           "text": "Thanks",
-          "startMs": 48838,
-          "endMs": 49113
+          "startMs": 32930,
+          "endMs": 33210
         },
         {
           "text": "for",
-          "startMs": 49125,
-          "endMs": 49238
+          "startMs": 33210,
+          "endMs": 33330
         },
         {
           "text": "the",
-          "startMs": 49250,
-          "endMs": 49338
+          "startMs": 33330,
+          "endMs": 33410
         },
         {
           "text": "reminder.",
-          "startMs": 49350,
-          "endMs": 49975
+          "startMs": 33410,
+          "endMs": 34050
         },
         {
           "text": "Have",
-          "startMs": 50838,
-          "endMs": 51050
+          "startMs": 34170,
+          "endMs": 34409
         },
         {
           "text": "a",
-          "startMs": 51063,
-          "endMs": 51138
+          "startMs": 34409,
+          "endMs": 34449
         },
         {
           "text": "good",
-          "startMs": 51150,
-          "endMs": 51350
+          "startMs": 34449,
+          "endMs": 34610
         },
         {
           "text": "day!",
-          "startMs": 51363,
-          "endMs": 51763
+          "startMs": 34610,
+          "endMs": 35010
         }
       ]
     },
@@ -587,33 +587,33 @@
       "id": "l11",
       "speakerId": "aria",
       "text": "You too. See you tonight!",
-      "startMs": 53275,
-      "endMs": 55738,
+      "startMs": 35480,
+      "endMs": 37160,
       "words": [
         {
           "text": "You",
-          "startMs": 53275,
-          "endMs": 53488
+          "startMs": 35480,
+          "endMs": 35720
         },
         {
           "text": "too.",
-          "startMs": 53500,
-          "endMs": 53950
+          "startMs": 35720,
+          "endMs": 36320
         },
         {
           "text": "See",
-          "startMs": 54813,
-          "endMs": 55038
+          "startMs": 36360,
+          "endMs": 36760
         },
         {
           "text": "you",
-          "startMs": 55050,
-          "endMs": 55163
+          "startMs": 36760,
+          "endMs": 36880
         },
         {
           "text": "tonight!",
-          "startMs": 55175,
-          "endMs": 55738
+          "startMs": 36880,
+          "endMs": 37160
         }
       ]
     }
@@ -750,5 +750,5 @@
     "laundromat"
   ],
   "nextChallenge": "neighbor-small-talk",
-  "durationMs": 56550
+  "durationMs": 37270
 }

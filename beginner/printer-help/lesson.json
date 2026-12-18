@@ -8,7 +8,7 @@
   "scene": {
     "description": "An office desk with a printer that isn't working."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "worker",
@@ -28,73 +28,73 @@
       "id": "l1",
       "speakerId": "it",
       "text": "Hi, this is Davis from IT. You sent a ticket about the printer?",
-      "startMs": 50,
-      "endMs": 4575,
+      "startMs": 30,
+      "endMs": 3829,
       "words": [
         {
           "text": "Hi,",
-          "startMs": 50,
-          "endMs": 400
+          "startMs": 30,
+          "endMs": 350
         },
         {
           "text": "this",
-          "startMs": 638,
-          "endMs": 838
+          "startMs": 510,
+          "endMs": 750
         },
         {
           "text": "is",
-          "startMs": 850,
-          "endMs": 975
+          "startMs": 750,
+          "endMs": 870
         },
         {
           "text": "Davis",
-          "startMs": 988,
-          "endMs": 1338
+          "startMs": 870,
+          "endMs": 1190
         },
         {
           "text": "from",
-          "startMs": 1350,
-          "endMs": 1500
+          "startMs": 1190,
+          "endMs": 1430
         },
         {
           "text": "IT.",
-          "startMs": 1513,
-          "endMs": 2038
+          "startMs": 1430,
+          "endMs": 1830
         },
         {
           "text": "You",
-          "startMs": 2900,
-          "endMs": 3113
+          "startMs": 2270,
+          "endMs": 2510
         },
         {
           "text": "sent",
-          "startMs": 3125,
-          "endMs": 3338
+          "startMs": 2510,
+          "endMs": 2670
         },
         {
           "text": "a",
-          "startMs": 3350,
-          "endMs": 3413
+          "startMs": 2670,
+          "endMs": 2710
         },
         {
           "text": "ticket",
-          "startMs": 3425,
-          "endMs": 3725
+          "startMs": 2710,
+          "endMs": 2949
         },
         {
           "text": "about",
-          "startMs": 3738,
-          "endMs": 3963
+          "startMs": 2949,
+          "endMs": 3110
         },
         {
           "text": "the",
-          "startMs": 3975,
-          "endMs": 4050
+          "startMs": 3110,
+          "endMs": 3270
         },
         {
           "text": "printer?",
-          "startMs": 4063,
-          "endMs": 4575
+          "startMs": 3270,
+          "endMs": 3829
         }
       ]
     },
@@ -103,53 +103,53 @@
       "speakerId": "worker",
       "text": "Yes, thanks for coming. The printer won't print anything.",
       "key": true,
-      "startMs": 6088,
-      "endMs": 10075,
+      "startMs": 4330,
+      "endMs": 7850,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 6088,
-          "endMs": 6600
+          "startMs": 4330,
+          "endMs": 4810
         },
         {
           "text": "thanks",
-          "startMs": 6700,
-          "endMs": 6975
+          "startMs": 4810,
+          "endMs": 5090
         },
         {
           "text": "for",
-          "startMs": 6988,
-          "endMs": 7125
+          "startMs": 5090,
+          "endMs": 5210
         },
         {
           "text": "coming.",
-          "startMs": 7138,
-          "endMs": 7625
+          "startMs": 5210,
+          "endMs": 5970
         },
         {
           "text": "The",
-          "startMs": 8488,
-          "endMs": 8625
+          "startMs": 5970,
+          "endMs": 6210
         },
         {
           "text": "printer",
-          "startMs": 8638,
-          "endMs": 9000
+          "startMs": 6210,
+          "endMs": 6609
         },
         {
           "text": "won't",
-          "startMs": 9013,
-          "endMs": 9225
+          "startMs": 6609,
+          "endMs": 6850
         },
         {
           "text": "print",
-          "startMs": 9238,
-          "endMs": 9463
+          "startMs": 6850,
+          "endMs": 7129
         },
         {
           "text": "anything.",
-          "startMs": 9475,
-          "endMs": 10075
+          "startMs": 7129,
+          "endMs": 7850
         }
       ]
     },
@@ -157,53 +157,53 @@
       "id": "l3",
       "speakerId": "it",
       "text": "Okay. Is there an error message on the screen?",
-      "startMs": 11588,
-      "endMs": 14825,
+      "startMs": 8480,
+      "endMs": 11000,
       "words": [
         {
           "text": "Okay.",
-          "startMs": 11588,
-          "endMs": 12125
+          "startMs": 8480,
+          "endMs": 8840
         },
         {
           "text": "Is",
-          "startMs": 12975,
-          "endMs": 13163
+          "startMs": 9360,
+          "endMs": 9520
         },
         {
           "text": "there",
-          "startMs": 13175,
-          "endMs": 13363
+          "startMs": 9520,
+          "endMs": 9680
         },
         {
           "text": "an",
-          "startMs": 13375,
-          "endMs": 13488
+          "startMs": 9680,
+          "endMs": 9760
         },
         {
           "text": "error",
-          "startMs": 13500,
-          "endMs": 13738
+          "startMs": 9760,
+          "endMs": 10080
         },
         {
           "text": "message",
-          "startMs": 13750,
-          "endMs": 14100
+          "startMs": 10080,
+          "endMs": 10400
         },
         {
           "text": "on",
-          "startMs": 14113,
-          "endMs": 14200
+          "startMs": 10400,
+          "endMs": 10479
         },
         {
           "text": "the",
-          "startMs": 14213,
-          "endMs": 14288
+          "startMs": 10479,
+          "endMs": 10600
         },
         {
           "text": "screen?",
-          "startMs": 14300,
-          "endMs": 14825
+          "startMs": 10600,
+          "endMs": 11000
         }
       ]
     },
@@ -212,78 +212,78 @@
       "speakerId": "worker",
       "text": "Yes, it says \"paper jam,\" but I already checked, and there's no paper stuck.",
       "key": true,
-      "startMs": 16350,
-      "endMs": 20913,
+      "startMs": 11630,
+      "endMs": 16990,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 16350,
-          "endMs": 16838
+          "startMs": 11630,
+          "endMs": 12230
         },
         {
           "text": "it",
-          "startMs": 16950,
-          "endMs": 17063
+          "startMs": 12230,
+          "endMs": 12390
         },
         {
           "text": "says",
-          "startMs": 17075,
-          "endMs": 17288
+          "startMs": 12390,
+          "endMs": 12710
         },
         {
           "text": "\"paper",
-          "startMs": 17300,
-          "endMs": 17650
+          "startMs": 12710,
+          "endMs": 13110
         },
         {
           "text": "jam,\"",
-          "startMs": 17663,
-          "endMs": 18100
+          "startMs": 13110,
+          "endMs": 13710
         },
         {
           "text": "but",
-          "startMs": 18225,
-          "endMs": 18363
+          "startMs": 13790,
+          "endMs": 14029
         },
         {
           "text": "I",
-          "startMs": 18375,
-          "endMs": 18475
+          "startMs": 14029,
+          "endMs": 14150
         },
         {
           "text": "already",
-          "startMs": 18488,
-          "endMs": 18863
+          "startMs": 14150,
+          "endMs": 14589
         },
         {
           "text": "checked,",
-          "startMs": 18875,
-          "endMs": 19363
+          "startMs": 14589,
+          "endMs": 15150
         },
         {
           "text": "and",
-          "startMs": 19563,
-          "endMs": 19650
+          "startMs": 15190,
+          "endMs": 15389
         },
         {
           "text": "there's",
-          "startMs": 19663,
-          "endMs": 19863
+          "startMs": 15389,
+          "endMs": 15670
         },
         {
           "text": "no",
-          "startMs": 19875,
-          "endMs": 20013
+          "startMs": 15670,
+          "endMs": 15990
         },
         {
           "text": "paper",
-          "startMs": 20025,
-          "endMs": 20400
+          "startMs": 15990,
+          "endMs": 16350
         },
         {
           "text": "stuck.",
-          "startMs": 20413,
-          "endMs": 20913
+          "startMs": 16350,
+          "endMs": 16990
         }
       ]
     },
@@ -291,103 +291,103 @@
       "id": "l5",
       "speakerId": "it",
       "text": "Let me take a look. Ah, there's a small piece of paper in the back. It's hard to see.",
-      "startMs": 22425,
-      "endMs": 28538,
+      "startMs": 17480,
+      "endMs": 22680,
       "words": [
         {
           "text": "Let",
-          "startMs": 22425,
-          "endMs": 22600
+          "startMs": 17480,
+          "endMs": 17600
         },
         {
           "text": "me",
-          "startMs": 22613,
-          "endMs": 22725
+          "startMs": 17600,
+          "endMs": 17720
         },
         {
           "text": "take",
-          "startMs": 22738,
-          "endMs": 22925
+          "startMs": 17720,
+          "endMs": 17920
         },
         {
           "text": "a",
-          "startMs": 22938,
-          "endMs": 23013
+          "startMs": 17920,
+          "endMs": 17960
         },
         {
           "text": "look.",
-          "startMs": 23025,
-          "endMs": 23388
+          "startMs": 17960,
+          "endMs": 18640
         },
         {
           "text": "Ah,",
-          "startMs": 24250,
-          "endMs": 24513
+          "startMs": 19400,
+          "endMs": 19759
         },
         {
           "text": "there's",
-          "startMs": 24725,
-          "endMs": 24950
+          "startMs": 19759,
+          "endMs": 20000
         },
         {
           "text": "a",
-          "startMs": 24963,
-          "endMs": 25025
+          "startMs": 20000,
+          "endMs": 20040
         },
         {
           "text": "small",
-          "startMs": 25038,
-          "endMs": 25375
+          "startMs": 20040,
+          "endMs": 20279
         },
         {
           "text": "piece",
-          "startMs": 25388,
-          "endMs": 25650
+          "startMs": 20279,
+          "endMs": 20480
         },
         {
           "text": "of",
-          "startMs": 25663,
-          "endMs": 25750
+          "startMs": 20480,
+          "endMs": 20560
         },
         {
           "text": "paper",
-          "startMs": 25763,
-          "endMs": 26075
+          "startMs": 20560,
+          "endMs": 20799
         },
         {
           "text": "in",
-          "startMs": 26088,
-          "endMs": 26150
+          "startMs": 20799,
+          "endMs": 20879
         },
         {
           "text": "the",
-          "startMs": 26163,
-          "endMs": 26238
+          "startMs": 20879,
+          "endMs": 21040
         },
         {
           "text": "back.",
-          "startMs": 26250,
-          "endMs": 26663
+          "startMs": 21040,
+          "endMs": 21640
         },
         {
           "text": "It's",
-          "startMs": 27538,
-          "endMs": 27763
+          "startMs": 21720,
+          "endMs": 21920
         },
         {
           "text": "hard",
-          "startMs": 27775,
-          "endMs": 28038
+          "startMs": 21920,
+          "endMs": 22080
         },
         {
           "text": "to",
-          "startMs": 28050,
-          "endMs": 28113
+          "startMs": 22080,
+          "endMs": 22160
         },
         {
           "text": "see.",
-          "startMs": 28125,
-          "endMs": 28538
+          "startMs": 22160,
+          "endMs": 22680
         }
       ]
     },
@@ -395,43 +395,43 @@
       "id": "l6",
       "speakerId": "worker",
       "text": "Oh, I didn't know to look there.",
-      "startMs": 30050,
-      "endMs": 31788,
+      "startMs": 23280,
+      "endMs": 25160,
       "words": [
         {
           "text": "Oh,",
-          "startMs": 30050,
-          "endMs": 30413
+          "startMs": 23280,
+          "endMs": 23800
         },
         {
           "text": "I",
-          "startMs": 30538,
-          "endMs": 30625
+          "startMs": 23960,
+          "endMs": 24120
         },
         {
           "text": "didn't",
-          "startMs": 30638,
-          "endMs": 30863
+          "startMs": 24120,
+          "endMs": 24400
         },
         {
           "text": "know",
-          "startMs": 30875,
-          "endMs": 31013
+          "startMs": 24400,
+          "endMs": 24560
         },
         {
           "text": "to",
-          "startMs": 31025,
-          "endMs": 31138
+          "startMs": 24560,
+          "endMs": 24640
         },
         {
           "text": "look",
-          "startMs": 31150,
-          "endMs": 31375
+          "startMs": 24640,
+          "endMs": 24800
         },
         {
           "text": "there.",
-          "startMs": 31388,
-          "endMs": 31788
+          "startMs": 24800,
+          "endMs": 25160
         }
       ]
     },
@@ -439,28 +439,28 @@
       "id": "l7",
       "speakerId": "it",
       "text": "Try printing again now.",
-      "startMs": 33300,
-      "endMs": 34638,
+      "startMs": 25730,
+      "endMs": 26970,
       "words": [
         {
           "text": "Try",
-          "startMs": 33300,
-          "endMs": 33538
+          "startMs": 25730,
+          "endMs": 25970
         },
         {
           "text": "printing",
-          "startMs": 33550,
-          "endMs": 33925
+          "startMs": 25970,
+          "endMs": 26290
         },
         {
           "text": "again",
-          "startMs": 33938,
-          "endMs": 34238
+          "startMs": 26290,
+          "endMs": 26530
         },
         {
           "text": "now.",
-          "startMs": 34250,
-          "endMs": 34638
+          "startMs": 26530,
+          "endMs": 26970
         }
       ]
     },
@@ -469,53 +469,53 @@
       "speakerId": "worker",
       "text": "It's working! That was quick. Thank you so much.",
       "key": true,
-      "startMs": 36150,
-      "endMs": 40750,
+      "startMs": 28100,
+      "endMs": 30700,
       "words": [
         {
           "text": "It's",
-          "startMs": 36150,
-          "endMs": 36363
+          "startMs": 28100,
+          "endMs": 28300
         },
         {
           "text": "working!",
-          "startMs": 36375,
-          "endMs": 36963
+          "startMs": 28300,
+          "endMs": 28860
         },
         {
           "text": "That",
-          "startMs": 37825,
-          "endMs": 38063
+          "startMs": 28900,
+          "endMs": 29020
         },
         {
           "text": "was",
-          "startMs": 38075,
-          "endMs": 38238
+          "startMs": 29020,
+          "endMs": 29180
         },
         {
           "text": "quick.",
-          "startMs": 38250,
-          "endMs": 38738
+          "startMs": 29180,
+          "endMs": 29660
         },
         {
           "text": "Thank",
-          "startMs": 39600,
-          "endMs": 39838
+          "startMs": 29660,
+          "endMs": 29900
         },
         {
           "text": "you",
-          "startMs": 39850,
-          "endMs": 39950
+          "startMs": 29900,
+          "endMs": 30060
         },
         {
           "text": "so",
-          "startMs": 39963,
-          "endMs": 40188
+          "startMs": 30060,
+          "endMs": 30220
         },
         {
           "text": "much.",
-          "startMs": 40200,
-          "endMs": 40750
+          "startMs": 30220,
+          "endMs": 30700
         }
       ]
     },
@@ -523,63 +523,63 @@
       "id": "l9",
       "speakerId": "it",
       "text": "No problem. If it happens again, open this back door first.",
-      "startMs": 42263,
-      "endMs": 46725,
+      "startMs": 31250,
+      "endMs": 35009,
       "words": [
         {
           "text": "No",
-          "startMs": 42263,
-          "endMs": 42525
+          "startMs": 31250,
+          "endMs": 31450
         },
         {
           "text": "problem.",
-          "startMs": 42538,
-          "endMs": 43138
+          "startMs": 31450,
+          "endMs": 32050
         },
         {
           "text": "If",
-          "startMs": 44000,
-          "endMs": 44163
+          "startMs": 32130,
+          "endMs": 32290
         },
         {
           "text": "it",
-          "startMs": 44175,
-          "endMs": 44238
+          "startMs": 32290,
+          "endMs": 32370
         },
         {
           "text": "happens",
-          "startMs": 44250,
-          "endMs": 44625
+          "startMs": 32370,
+          "endMs": 32690
         },
         {
           "text": "again,",
-          "startMs": 44638,
-          "endMs": 45075
+          "startMs": 32690,
+          "endMs": 33170
         },
         {
           "text": "open",
-          "startMs": 45275,
-          "endMs": 45513
+          "startMs": 33370,
+          "endMs": 33689
         },
         {
           "text": "this",
-          "startMs": 45525,
-          "endMs": 45675
+          "startMs": 33689,
+          "endMs": 33850
         },
         {
           "text": "back",
-          "startMs": 45688,
-          "endMs": 45950
+          "startMs": 33850,
+          "endMs": 34049
         },
         {
           "text": "door",
-          "startMs": 45963,
-          "endMs": 46200
+          "startMs": 34049,
+          "endMs": 34250
         },
         {
           "text": "first.",
-          "startMs": 46213,
-          "endMs": 46725
+          "startMs": 34250,
+          "endMs": 35009
         }
       ]
     },
@@ -588,43 +588,43 @@
       "speakerId": "worker",
       "text": "Got it. I'll remember that next time.",
       "key": true,
-      "startMs": 48250,
-      "endMs": 51163,
+      "startMs": 35450,
+      "endMs": 37650,
       "words": [
         {
           "text": "Got",
-          "startMs": 48250,
-          "endMs": 48513
+          "startMs": 35450,
+          "endMs": 35690
         },
         {
           "text": "it.",
-          "startMs": 48525,
-          "endMs": 48813
+          "startMs": 35690,
+          "endMs": 35930
         },
         {
           "text": "I'll",
-          "startMs": 49675,
-          "endMs": 49838
+          "startMs": 36170,
+          "endMs": 36370
         },
         {
           "text": "remember",
-          "startMs": 49850,
-          "endMs": 50225
+          "startMs": 36370,
+          "endMs": 36730
         },
         {
           "text": "that",
-          "startMs": 50238,
-          "endMs": 50425
+          "startMs": 36730,
+          "endMs": 36890
         },
         {
           "text": "next",
-          "startMs": 50438,
-          "endMs": 50725
+          "startMs": 36890,
+          "endMs": 37050
         },
         {
           "text": "time.",
-          "startMs": 50738,
-          "endMs": 51163
+          "startMs": 37050,
+          "endMs": 37650
         }
       ]
     },
@@ -632,48 +632,48 @@
       "id": "l11",
       "speakerId": "it",
       "text": "Great. Have a good rest of your day!",
-      "startMs": 52675,
-      "endMs": 55325,
+      "startMs": 38050,
+      "endMs": 39930,
       "words": [
         {
           "text": "Great.",
-          "startMs": 52675,
-          "endMs": 53088
+          "startMs": 38050,
+          "endMs": 38610
         },
         {
           "text": "Have",
-          "startMs": 53938,
-          "endMs": 54138
+          "startMs": 38690,
+          "endMs": 38850
         },
         {
           "text": "a",
-          "startMs": 54150,
-          "endMs": 54225
+          "startMs": 38850,
+          "endMs": 38970
         },
         {
           "text": "good",
-          "startMs": 54238,
-          "endMs": 54413
+          "startMs": 38970,
+          "endMs": 39130
         },
         {
           "text": "rest",
-          "startMs": 54425,
-          "endMs": 54675
+          "startMs": 39130,
+          "endMs": 39290
         },
         {
           "text": "of",
-          "startMs": 54688,
-          "endMs": 54725
+          "startMs": 39290,
+          "endMs": 39370
         },
         {
           "text": "your",
-          "startMs": 54738,
-          "endMs": 54913
+          "startMs": 39370,
+          "endMs": 39530
         },
         {
           "text": "day!",
-          "startMs": 54925,
-          "endMs": 55325
+          "startMs": 39530,
+          "endMs": 39930
         }
       ]
     }
@@ -810,5 +810,5 @@
     "calling-in-sick"
   ],
   "nextChallenge": "scheduling-a-meeting",
-  "durationMs": 56150
+  "durationMs": 39870
 }
