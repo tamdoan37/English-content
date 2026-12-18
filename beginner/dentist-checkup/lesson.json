@@ -8,7 +8,7 @@
   "scene": {
     "description": "A bright dentist's office."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "dentist",
@@ -28,83 +28,83 @@
       "id": "l1",
       "speakerId": "dentist",
       "text": "Hi, Jenny. Today is just a cleaning and a checkup. How are your teeth feeling?",
-      "startMs": 50,
-      "endMs": 6125,
+      "startMs": 30,
+      "endMs": 4390,
       "words": [
         {
           "text": "Hi,",
-          "startMs": 50,
-          "endMs": 438
+          "startMs": 30,
+          "endMs": 190
         },
         {
           "text": "Jenny.",
-          "startMs": 763,
-          "endMs": 1188
+          "startMs": 190,
+          "endMs": 590
         },
         {
           "text": "Today",
-          "startMs": 2050,
-          "endMs": 2375
+          "startMs": 950,
+          "endMs": 1310
         },
         {
           "text": "is",
-          "startMs": 2388,
-          "endMs": 2525
+          "startMs": 1310,
+          "endMs": 1430
         },
         {
           "text": "just",
-          "startMs": 2538,
-          "endMs": 2750
+          "startMs": 1430,
+          "endMs": 1670
         },
         {
           "text": "a",
-          "startMs": 2763,
-          "endMs": 2825
+          "startMs": 1670,
+          "endMs": 1750
         },
         {
           "text": "cleaning",
-          "startMs": 2838,
-          "endMs": 3263
+          "startMs": 1750,
+          "endMs": 2150
         },
         {
           "text": "and",
-          "startMs": 3275,
-          "endMs": 3438
+          "startMs": 2150,
+          "endMs": 2309
         },
         {
           "text": "a",
-          "startMs": 3450,
-          "endMs": 3513
+          "startMs": 2309,
+          "endMs": 2349
         },
         {
           "text": "checkup.",
-          "startMs": 3525,
-          "endMs": 4000
+          "startMs": 2349,
+          "endMs": 2949
         },
         {
           "text": "How",
-          "startMs": 4863,
-          "endMs": 5088
+          "startMs": 3230,
+          "endMs": 3429
         },
         {
           "text": "are",
-          "startMs": 5100,
-          "endMs": 5200
+          "startMs": 3429,
+          "endMs": 3550
         },
         {
           "text": "your",
-          "startMs": 5213,
-          "endMs": 5375
+          "startMs": 3550,
+          "endMs": 3710
         },
         {
           "text": "teeth",
-          "startMs": 5388,
-          "endMs": 5663
+          "startMs": 3710,
+          "endMs": 3909
         },
         {
           "text": "feeling?",
-          "startMs": 5675,
-          "endMs": 6125
+          "startMs": 3909,
+          "endMs": 4390
         }
       ]
     },
@@ -113,73 +113,73 @@
       "speakerId": "patient",
       "text": "Pretty good. But one tooth hurts a little when I drink something cold.",
       "key": true,
-      "startMs": 7650,
-      "endMs": 11900,
+      "startMs": 4880,
+      "endMs": 9000,
       "words": [
         {
           "text": "Pretty",
-          "startMs": 7650,
-          "endMs": 7938
+          "startMs": 4880,
+          "endMs": 5120
         },
         {
           "text": "good.",
-          "startMs": 7950,
-          "endMs": 8375
+          "startMs": 5120,
+          "endMs": 5800
         },
         {
           "text": "But",
-          "startMs": 9238,
-          "endMs": 9400
+          "startMs": 5840,
+          "endMs": 6200
         },
         {
           "text": "one",
-          "startMs": 9413,
-          "endMs": 9638
+          "startMs": 6200,
+          "endMs": 6520
         },
         {
           "text": "tooth",
-          "startMs": 9650,
-          "endMs": 9888
+          "startMs": 6520,
+          "endMs": 6840
         },
         {
           "text": "hurts",
-          "startMs": 9900,
-          "endMs": 10150
+          "startMs": 6840,
+          "endMs": 7159
         },
         {
           "text": "a",
-          "startMs": 10163,
-          "endMs": 10225
+          "startMs": 7159,
+          "endMs": 7239
         },
         {
           "text": "little",
-          "startMs": 10238,
-          "endMs": 10538
+          "startMs": 7239,
+          "endMs": 7560
         },
         {
           "text": "when",
-          "startMs": 10550,
-          "endMs": 10675
+          "startMs": 7560,
+          "endMs": 7719
         },
         {
           "text": "I",
-          "startMs": 10688,
-          "endMs": 10763
+          "startMs": 7719,
+          "endMs": 7799
         },
         {
           "text": "drink",
-          "startMs": 10775,
-          "endMs": 11050
+          "startMs": 7799,
+          "endMs": 8040
         },
         {
           "text": "something",
-          "startMs": 11063,
-          "endMs": 11413
+          "startMs": 8040,
+          "endMs": 8400
         },
         {
           "text": "cold.",
-          "startMs": 11425,
-          "endMs": 11900
+          "startMs": 8400,
+          "endMs": 9000
         }
       ]
     },
@@ -187,48 +187,48 @@
       "id": "l3",
       "speakerId": "dentist",
       "text": "Okay, I'll take a look. Please open wide.",
-      "startMs": 13413,
-      "endMs": 16963,
+      "startMs": 9580,
+      "endMs": 12419,
       "words": [
         {
           "text": "Okay,",
-          "startMs": 13413,
-          "endMs": 13888
+          "startMs": 9580,
+          "endMs": 10020
         },
         {
           "text": "I'll",
-          "startMs": 14113,
-          "endMs": 14338
+          "startMs": 10260,
+          "endMs": 10420
         },
         {
           "text": "take",
-          "startMs": 14350,
-          "endMs": 14525
+          "startMs": 10420,
+          "endMs": 10580
         },
         {
           "text": "a",
-          "startMs": 14538,
-          "endMs": 14613
+          "startMs": 10580,
+          "endMs": 10620
         },
         {
           "text": "look.",
-          "startMs": 14625,
-          "endMs": 14988
+          "startMs": 10620,
+          "endMs": 11340
         },
         {
           "text": "Please",
-          "startMs": 15863,
-          "endMs": 16200
+          "startMs": 11500,
+          "endMs": 11780
         },
         {
           "text": "open",
-          "startMs": 16213,
-          "endMs": 16500
+          "startMs": 11780,
+          "endMs": 12060
         },
         {
           "text": "wide.",
-          "startMs": 16513,
-          "endMs": 16963
+          "startMs": 12060,
+          "endMs": 12419
         }
       ]
     },
@@ -236,68 +236,68 @@
       "id": "l4",
       "speakerId": "dentist",
       "text": "Hmm. It's not a cavity. Your teeth are just a little sensitive.",
-      "startMs": 18475,
-      "endMs": 23475,
+      "startMs": 13110,
+      "endMs": 17070,
       "words": [
         {
           "text": "Hmm.",
-          "startMs": 18475,
-          "endMs": 18888
+          "startMs": 13110,
+          "endMs": 13230
         },
         {
           "text": "It's",
-          "startMs": 19738,
-          "endMs": 19963
+          "startMs": 13230,
+          "endMs": 13390
         },
         {
           "text": "not",
-          "startMs": 19975,
-          "endMs": 20175
+          "startMs": 14190,
+          "endMs": 14310
         },
         {
           "text": "a",
-          "startMs": 20188,
-          "endMs": 20238
+          "startMs": 14310,
+          "endMs": 14390
         },
         {
           "text": "cavity.",
-          "startMs": 20250,
-          "endMs": 20813
+          "startMs": 14390,
+          "endMs": 15029
         },
         {
           "text": "Your",
-          "startMs": 21675,
-          "endMs": 21913
+          "startMs": 15349,
+          "endMs": 15590
         },
         {
           "text": "teeth",
-          "startMs": 21925,
-          "endMs": 22238
+          "startMs": 15590,
+          "endMs": 15789
         },
         {
           "text": "are",
-          "startMs": 22250,
-          "endMs": 22338
+          "startMs": 15789,
+          "endMs": 15869
         },
         {
           "text": "just",
-          "startMs": 22350,
-          "endMs": 22563
+          "startMs": 15869,
+          "endMs": 16070
         },
         {
           "text": "a",
-          "startMs": 22575,
-          "endMs": 22625
+          "startMs": 16070,
+          "endMs": 16110
         },
         {
           "text": "little",
-          "startMs": 22638,
-          "endMs": 22863
+          "startMs": 16110,
+          "endMs": 16349
         },
         {
           "text": "sensitive.",
-          "startMs": 22875,
-          "endMs": 23475
+          "startMs": 16349,
+          "endMs": 17070
         }
       ]
     },
@@ -306,43 +306,43 @@
       "speakerId": "patient",
       "text": "That's a relief. What should I do?",
       "key": true,
-      "startMs": 25000,
-      "endMs": 27750,
+      "startMs": 17580,
+      "endMs": 19939,
       "words": [
         {
           "text": "That's",
-          "startMs": 25000,
-          "endMs": 25288
+          "startMs": 17580,
+          "endMs": 17860
         },
         {
           "text": "a",
-          "startMs": 25300,
-          "endMs": 25350
+          "startMs": 17860,
+          "endMs": 17900
         },
         {
           "text": "relief.",
-          "startMs": 25363,
-          "endMs": 25975
+          "startMs": 17900,
+          "endMs": 18660
         },
         {
           "text": "What",
-          "startMs": 26838,
-          "endMs": 27038
+          "startMs": 18820,
+          "endMs": 19020
         },
         {
           "text": "should",
-          "startMs": 27050,
-          "endMs": 27200
+          "startMs": 19020,
+          "endMs": 19260
         },
         {
           "text": "I",
-          "startMs": 27213,
-          "endMs": 27300
+          "startMs": 19260,
+          "endMs": 19340
         },
         {
           "text": "do?",
-          "startMs": 27313,
-          "endMs": 27750
+          "startMs": 19340,
+          "endMs": 19939
         }
       ]
     },
@@ -350,63 +350,63 @@
       "id": "l6",
       "speakerId": "dentist",
       "text": "Try a toothpaste for sensitive teeth. And don't brush too hard.",
-      "startMs": 29263,
-      "endMs": 33350,
+      "startMs": 20430,
+      "endMs": 23590,
       "words": [
         {
           "text": "Try",
-          "startMs": 29263,
-          "endMs": 29525
+          "startMs": 20430,
+          "endMs": 20670
         },
         {
           "text": "a",
-          "startMs": 29538,
-          "endMs": 29600
+          "startMs": 20670,
+          "endMs": 20710
         },
         {
           "text": "toothpaste",
-          "startMs": 29613,
-          "endMs": 30125
+          "startMs": 20710,
+          "endMs": 21190
         },
         {
           "text": "for",
-          "startMs": 30138,
-          "endMs": 30250
+          "startMs": 21190,
+          "endMs": 21310
         },
         {
           "text": "sensitive",
-          "startMs": 30263,
-          "endMs": 30725
+          "startMs": 21310,
+          "endMs": 21750
         },
         {
           "text": "teeth.",
-          "startMs": 30738,
-          "endMs": 31125
+          "startMs": 21750,
+          "endMs": 22190
         },
         {
           "text": "And",
-          "startMs": 31988,
-          "endMs": 32150
+          "startMs": 22310,
+          "endMs": 22510
         },
         {
           "text": "don't",
-          "startMs": 32163,
-          "endMs": 32400
+          "startMs": 22510,
+          "endMs": 22709
         },
         {
           "text": "brush",
-          "startMs": 32413,
-          "endMs": 32663
+          "startMs": 22709,
+          "endMs": 22990
         },
         {
           "text": "too",
-          "startMs": 32675,
-          "endMs": 32850
+          "startMs": 22990,
+          "endMs": 23110
         },
         {
           "text": "hard.",
-          "startMs": 32863,
-          "endMs": 33350
+          "startMs": 23110,
+          "endMs": 23590
         }
       ]
     },
@@ -415,38 +415,38 @@
       "speakerId": "patient",
       "text": "Okay. Should I floss every day?",
       "key": true,
-      "startMs": 34863,
-      "endMs": 37513,
+      "startMs": 24130,
+      "endMs": 26010,
       "words": [
         {
           "text": "Okay.",
-          "startMs": 34863,
-          "endMs": 35413
+          "startMs": 24130,
+          "endMs": 24690
         },
         {
           "text": "Should",
-          "startMs": 36275,
-          "endMs": 36488
+          "startMs": 24730,
+          "endMs": 25010
         },
         {
           "text": "I",
-          "startMs": 36500,
-          "endMs": 36575
+          "startMs": 25010,
+          "endMs": 25090
         },
         {
           "text": "floss",
-          "startMs": 36588,
-          "endMs": 36900
+          "startMs": 25090,
+          "endMs": 25370
         },
         {
           "text": "every",
-          "startMs": 36913,
-          "endMs": 37125
+          "startMs": 25370,
+          "endMs": 25570
         },
         {
           "text": "day?",
-          "startMs": 37138,
-          "endMs": 37513
+          "startMs": 25570,
+          "endMs": 26010
         }
       ]
     },
@@ -454,78 +454,78 @@
       "id": "l8",
       "speakerId": "dentist",
       "text": "Yes, once a day is great. Your teeth look healthy overall. Keep it up!",
-      "startMs": 39025,
-      "endMs": 44825,
+      "startMs": 26530,
+      "endMs": 30970,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 39025,
-          "endMs": 39500
+          "startMs": 26530,
+          "endMs": 27090
         },
         {
           "text": "once",
-          "startMs": 39675,
-          "endMs": 39925
+          "startMs": 27130,
+          "endMs": 27370
         },
         {
           "text": "a",
-          "startMs": 39938,
-          "endMs": 40013
+          "startMs": 27370,
+          "endMs": 27410
         },
         {
           "text": "day",
-          "startMs": 40025,
-          "endMs": 40188
+          "startMs": 27410,
+          "endMs": 27610
         },
         {
           "text": "is",
-          "startMs": 40200,
-          "endMs": 40338
+          "startMs": 27610,
+          "endMs": 27690
         },
         {
           "text": "great.",
-          "startMs": 40350,
-          "endMs": 40700
+          "startMs": 27690,
+          "endMs": 28210
         },
         {
           "text": "Your",
-          "startMs": 41563,
-          "endMs": 41800
+          "startMs": 28290,
+          "endMs": 28570
         },
         {
           "text": "teeth",
-          "startMs": 41813,
-          "endMs": 42113
+          "startMs": 28570,
+          "endMs": 28889
         },
         {
           "text": "look",
-          "startMs": 42125,
-          "endMs": 42325
+          "startMs": 28889,
+          "endMs": 29090
         },
         {
           "text": "healthy",
-          "startMs": 42338,
-          "endMs": 42675
+          "startMs": 29090,
+          "endMs": 29489
         },
         {
           "text": "overall.",
-          "startMs": 42688,
-          "endMs": 43375
+          "startMs": 29489,
+          "endMs": 30210
         },
         {
           "text": "Keep",
-          "startMs": 44238,
-          "endMs": 44450
+          "startMs": 30369,
+          "endMs": 30610
         },
         {
           "text": "it",
-          "startMs": 44463,
-          "endMs": 44563
+          "startMs": 30610,
+          "endMs": 30690
         },
         {
           "text": "up!",
-          "startMs": 44575,
-          "endMs": 44825
+          "startMs": 30690,
+          "endMs": 30970
         }
       ]
     },
@@ -533,43 +533,43 @@
       "id": "l9",
       "speakerId": "patient",
       "text": "Thank you. When should I come back?",
-      "startMs": 46338,
-      "endMs": 48975,
+      "startMs": 31580,
+      "endMs": 33780,
       "words": [
         {
           "text": "Thank",
-          "startMs": 46338,
-          "endMs": 46625
+          "startMs": 31580,
+          "endMs": 31860
         },
         {
           "text": "you.",
-          "startMs": 46638,
-          "endMs": 46975
+          "startMs": 31860,
+          "endMs": 32540
         },
         {
           "text": "When",
-          "startMs": 47838,
-          "endMs": 48025
+          "startMs": 32620,
+          "endMs": 32780
         },
         {
           "text": "should",
-          "startMs": 48038,
-          "endMs": 48188
+          "startMs": 32780,
+          "endMs": 33020
         },
         {
           "text": "I",
-          "startMs": 48200,
-          "endMs": 48275
+          "startMs": 33020,
+          "endMs": 33140
         },
         {
           "text": "come",
-          "startMs": 48288,
-          "endMs": 48500
+          "startMs": 33140,
+          "endMs": 33300
         },
         {
           "text": "back?",
-          "startMs": 48513,
-          "endMs": 48975
+          "startMs": 33300,
+          "endMs": 33780
         }
       ]
     },
@@ -578,63 +578,63 @@
       "speakerId": "dentist",
       "text": "In six months. You can book it at the front desk.",
       "key": true,
-      "startMs": 50488,
-      "endMs": 53988,
+      "startMs": 34380,
+      "endMs": 37219,
       "words": [
         {
           "text": "In",
-          "startMs": 50488,
-          "endMs": 50700
+          "startMs": 34380,
+          "endMs": 34500
         },
         {
           "text": "six",
-          "startMs": 50713,
-          "endMs": 50988
+          "startMs": 34500,
+          "endMs": 34780
         },
         {
           "text": "months.",
-          "startMs": 51000,
-          "endMs": 51525
+          "startMs": 34780,
+          "endMs": 35260
         },
         {
           "text": "You",
-          "startMs": 52400,
-          "endMs": 52588
+          "startMs": 35780,
+          "endMs": 35980
         },
         {
           "text": "can",
-          "startMs": 52600,
-          "endMs": 52725
+          "startMs": 35980,
+          "endMs": 36140
         },
         {
           "text": "book",
-          "startMs": 52738,
-          "endMs": 52925
+          "startMs": 36140,
+          "endMs": 36260
         },
         {
           "text": "it",
-          "startMs": 52938,
-          "endMs": 53025
+          "startMs": 36260,
+          "endMs": 36340
         },
         {
           "text": "at",
-          "startMs": 53038,
-          "endMs": 53113
+          "startMs": 36340,
+          "endMs": 36420
         },
         {
           "text": "the",
-          "startMs": 53125,
-          "endMs": 53200
+          "startMs": 36420,
+          "endMs": 36540
         },
         {
           "text": "front",
-          "startMs": 53213,
-          "endMs": 53488
+          "startMs": 36540,
+          "endMs": 36739
         },
         {
           "text": "desk.",
-          "startMs": 53500,
-          "endMs": 53988
+          "startMs": 36739,
+          "endMs": 37219
         }
       ]
     },
@@ -642,23 +642,23 @@
       "id": "l11",
       "speakerId": "patient",
       "text": "Great. Thanks, Doctor!",
-      "startMs": 55513,
-      "endMs": 58088,
+      "startMs": 37730,
+      "endMs": 39410,
       "words": [
         {
           "text": "Great.",
-          "startMs": 55513,
-          "endMs": 56075
+          "startMs": 37730,
+          "endMs": 38250
         },
         {
           "text": "Thanks,",
-          "startMs": 56938,
-          "endMs": 57413
+          "startMs": 38330,
+          "endMs": 38730
         },
         {
           "text": "Doctor!",
-          "startMs": 57550,
-          "endMs": 58088
+          "startMs": 38730,
+          "endMs": 39410
         }
       ]
     }
@@ -795,5 +795,5 @@
     "clinic-check-in"
   ],
   "nextChallenge": "urgent-care",
-  "durationMs": 58900
+  "durationMs": 39520
 }

@@ -8,7 +8,7 @@
   "scene": {
     "description": "The counter at a neighborhood shipping store."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "customer",
@@ -28,43 +28,43 @@
       "id": "l1",
       "speakerId": "clerk",
       "text": "Hi there. What are we sending today?",
-      "startMs": 50,
-      "endMs": 3025,
+      "startMs": 30,
+      "endMs": 1910,
       "words": [
         {
           "text": "Hi",
-          "startMs": 50,
-          "endMs": 313
+          "startMs": 30,
+          "endMs": 110
         },
         {
           "text": "there.",
-          "startMs": 325,
-          "endMs": 763
+          "startMs": 110,
+          "endMs": 630
         },
         {
           "text": "What",
-          "startMs": 1638,
-          "endMs": 1863
+          "startMs": 670,
+          "endMs": 870
         },
         {
           "text": "are",
-          "startMs": 1888,
-          "endMs": 2000
+          "startMs": 870,
+          "endMs": 990
         },
         {
           "text": "we",
-          "startMs": 2013,
-          "endMs": 2138
+          "startMs": 990,
+          "endMs": 1070
         },
         {
           "text": "sending",
-          "startMs": 2163,
-          "endMs": 2563
+          "startMs": 1070,
+          "endMs": 1350
         },
         {
           "text": "today?",
-          "startMs": 2588,
-          "endMs": 3025
+          "startMs": 1350,
+          "endMs": 1910
         }
       ]
     },
@@ -73,88 +73,88 @@
       "speakerId": "customer",
       "text": "A birthday package for my mom in Mexico City. It's mostly clothes and a few books.",
       "key": true,
-      "startMs": 4563,
-      "endMs": 10150,
+      "startMs": 2400,
+      "endMs": 7240,
       "words": [
         {
           "text": "A",
-          "startMs": 4563,
-          "endMs": 4700
+          "startMs": 2400,
+          "endMs": 2520
         },
         {
           "text": "birthday",
-          "startMs": 4713,
-          "endMs": 5113
+          "startMs": 2520,
+          "endMs": 2960
         },
         {
           "text": "package",
-          "startMs": 5125,
-          "endMs": 5575
+          "startMs": 2960,
+          "endMs": 3360
         },
         {
           "text": "for",
-          "startMs": 5588,
-          "endMs": 5700
+          "startMs": 3360,
+          "endMs": 3480
         },
         {
           "text": "my",
-          "startMs": 5713,
-          "endMs": 5850
+          "startMs": 3480,
+          "endMs": 3640
         },
         {
           "text": "mom",
-          "startMs": 5863,
-          "endMs": 6188
+          "startMs": 3640,
+          "endMs": 3880
         },
         {
           "text": "in",
-          "startMs": 6200,
-          "endMs": 6300
+          "startMs": 3880,
+          "endMs": 4000
         },
         {
           "text": "Mexico",
-          "startMs": 6313,
-          "endMs": 6763
+          "startMs": 4000,
+          "endMs": 4399
         },
         {
           "text": "City.",
-          "startMs": 6775,
-          "endMs": 7225
+          "startMs": 4399,
+          "endMs": 5000
         },
         {
           "text": "It's",
-          "startMs": 8100,
-          "endMs": 8325
+          "startMs": 5080,
+          "endMs": 5400
         },
         {
           "text": "mostly",
-          "startMs": 8338,
-          "endMs": 8750
+          "startMs": 5400,
+          "endMs": 5759
         },
         {
           "text": "clothes",
-          "startMs": 8763,
-          "endMs": 9213
+          "startMs": 5759,
+          "endMs": 6279
         },
         {
           "text": "and",
-          "startMs": 9225,
-          "endMs": 9388
+          "startMs": 6279,
+          "endMs": 6440
         },
         {
           "text": "a",
-          "startMs": 9400,
-          "endMs": 9450
+          "startMs": 6440,
+          "endMs": 6480
         },
         {
           "text": "few",
-          "startMs": 9463,
-          "endMs": 9625
+          "startMs": 6480,
+          "endMs": 6720
         },
         {
           "text": "books.",
-          "startMs": 9638,
-          "endMs": 10150
+          "startMs": 6720,
+          "endMs": 7240
         }
       ]
     },
@@ -162,88 +162,88 @@
       "id": "l3",
       "speakerId": "clerk",
       "text": "Nice. Since it's international, you'll need to fill out a customs form. What's the total value?",
-      "startMs": 11663,
-      "endMs": 18663,
+      "startMs": 7800,
+      "endMs": 12840,
       "words": [
         {
           "text": "Nice.",
-          "startMs": 11663,
-          "endMs": 12288
+          "startMs": 7800,
+          "endMs": 8400
         },
         {
           "text": "Since",
-          "startMs": 13150,
-          "endMs": 13500
+          "startMs": 8600,
+          "endMs": 8880
         },
         {
           "text": "it's",
-          "startMs": 13513,
-          "endMs": 13675
+          "startMs": 8880,
+          "endMs": 9000
         },
         {
           "text": "international,",
-          "startMs": 13688,
-          "endMs": 14375
+          "startMs": 9000,
+          "endMs": 9680
         },
         {
           "text": "you'll",
-          "startMs": 14613,
-          "endMs": 14763
+          "startMs": 9680,
+          "endMs": 9960
         },
         {
           "text": "need",
-          "startMs": 14788,
-          "endMs": 14938
+          "startMs": 9960,
+          "endMs": 10239
         },
         {
           "text": "to",
-          "startMs": 14950,
-          "endMs": 15038
+          "startMs": 10239,
+          "endMs": 10360
         },
         {
           "text": "fill",
-          "startMs": 15050,
-          "endMs": 15275
+          "startMs": 10360,
+          "endMs": 10520
         },
         {
           "text": "out",
-          "startMs": 15300,
-          "endMs": 15413
+          "startMs": 10520,
+          "endMs": 10599
         },
         {
           "text": "a",
-          "startMs": 15438,
-          "endMs": 15500
+          "startMs": 10599,
+          "endMs": 10639
         },
         {
           "text": "customs",
-          "startMs": 15525,
-          "endMs": 16000
+          "startMs": 10639,
+          "endMs": 10920
         },
         {
           "text": "form.",
-          "startMs": 16025,
-          "endMs": 16413
+          "startMs": 10920,
+          "endMs": 11520
         },
         {
           "text": "What's",
-          "startMs": 17300,
-          "endMs": 17600
+          "startMs": 11719,
+          "endMs": 12000
         },
         {
           "text": "the",
-          "startMs": 17613,
-          "endMs": 17738
+          "startMs": 12000,
+          "endMs": 12120
         },
         {
           "text": "total",
-          "startMs": 17750,
-          "endMs": 18125
+          "startMs": 12120,
+          "endMs": 12360
         },
         {
           "text": "value?",
-          "startMs": 18150,
-          "endMs": 18663
+          "startMs": 12360,
+          "endMs": 12840
         }
       ]
     },
@@ -252,38 +252,38 @@
       "speakerId": "customer",
       "text": "Around a hundred and twenty dollars.",
       "key": true,
-      "startMs": 20188,
-      "endMs": 22025,
+      "startMs": 13500,
+      "endMs": 15300,
       "words": [
         {
           "text": "Around",
-          "startMs": 20188,
-          "endMs": 20563
+          "startMs": 13500,
+          "endMs": 13900
         },
         {
           "text": "a",
-          "startMs": 20575,
-          "endMs": 20613
+          "startMs": 13940,
+          "endMs": 13980
         },
         {
           "text": "hundred",
-          "startMs": 20625,
-          "endMs": 20975
+          "startMs": 13980,
+          "endMs": 14340
         },
         {
           "text": "and",
-          "startMs": 20988,
-          "endMs": 21063
+          "startMs": 14340,
+          "endMs": 14420
         },
         {
           "text": "twenty",
-          "startMs": 21075,
-          "endMs": 21388
+          "startMs": 14420,
+          "endMs": 14660
         },
         {
           "text": "dollars.",
-          "startMs": 21400,
-          "endMs": 22025
+          "startMs": 14660,
+          "endMs": 15300
         }
       ]
     },
@@ -291,78 +291,78 @@
       "id": "l5",
       "speakerId": "clerk",
       "text": "Great. List each item and its value here. Do you want standard or express?",
-      "startMs": 23550,
-      "endMs": 29775,
+      "startMs": 15870,
+      "endMs": 20830,
       "words": [
         {
           "text": "Great.",
-          "startMs": 23550,
-          "endMs": 24113
+          "startMs": 15870,
+          "endMs": 16310
         },
         {
           "text": "List",
-          "startMs": 24975,
-          "endMs": 25300
+          "startMs": 16550,
+          "endMs": 16910
         },
         {
           "text": "each",
-          "startMs": 25325,
-          "endMs": 25513
+          "startMs": 16910,
+          "endMs": 17230
         },
         {
           "text": "item",
-          "startMs": 25538,
-          "endMs": 25850
+          "startMs": 17230,
+          "endMs": 17630
         },
         {
           "text": "and",
-          "startMs": 25875,
-          "endMs": 25988
+          "startMs": 17670,
+          "endMs": 17869
         },
         {
           "text": "its",
-          "startMs": 26013,
-          "endMs": 26175
+          "startMs": 17869,
+          "endMs": 17990
         },
         {
           "text": "value",
-          "startMs": 26188,
-          "endMs": 26563
+          "startMs": 17990,
+          "endMs": 18350
         },
         {
           "text": "here.",
-          "startMs": 26588,
-          "endMs": 26988
+          "startMs": 18350,
+          "endMs": 18910
         },
         {
           "text": "Do",
-          "startMs": 27863,
-          "endMs": 27975
+          "startMs": 18910,
+          "endMs": 19070
         },
         {
           "text": "you",
-          "startMs": 27988,
-          "endMs": 28113
+          "startMs": 19070,
+          "endMs": 19189
         },
         {
           "text": "want",
-          "startMs": 28138,
-          "endMs": 28363
+          "startMs": 19189,
+          "endMs": 19350
         },
         {
           "text": "standard",
-          "startMs": 28388,
-          "endMs": 28900
+          "startMs": 19350,
+          "endMs": 19950
         },
         {
           "text": "or",
-          "startMs": 28925,
-          "endMs": 29100
+          "startMs": 19950,
+          "endMs": 20110
         },
         {
           "text": "express?",
-          "startMs": 29113,
-          "endMs": 29775
+          "startMs": 20110,
+          "endMs": 20830
         }
       ]
     },
@@ -371,43 +371,43 @@
       "speakerId": "customer",
       "text": "What's the difference in price and time?",
       "key": true,
-      "startMs": 31288,
-      "endMs": 33150,
+      "startMs": 21420,
+      "endMs": 23300,
       "words": [
         {
           "text": "What's",
-          "startMs": 31288,
-          "endMs": 31600
+          "startMs": 21420,
+          "endMs": 21700
         },
         {
           "text": "the",
-          "startMs": 31613,
-          "endMs": 31725
+          "startMs": 21700,
+          "endMs": 21820
         },
         {
           "text": "difference",
-          "startMs": 31738,
-          "endMs": 32150
+          "startMs": 21820,
+          "endMs": 22220
         },
         {
           "text": "in",
-          "startMs": 32163,
-          "endMs": 32263
+          "startMs": 22220,
+          "endMs": 22340
         },
         {
           "text": "price",
-          "startMs": 32275,
-          "endMs": 32588
+          "startMs": 22340,
+          "endMs": 22620
         },
         {
           "text": "and",
-          "startMs": 32600,
-          "endMs": 32700
+          "startMs": 22620,
+          "endMs": 22740
         },
         {
           "text": "time?",
-          "startMs": 32713,
-          "endMs": 33150
+          "startMs": 22740,
+          "endMs": 23300
         }
       ]
     },
@@ -415,98 +415,98 @@
       "id": "l7",
       "speakerId": "clerk",
       "text": "Standard is forty-five dollars and takes two to three weeks. Express is ninety and takes about five days.",
-      "startMs": 34663,
-      "endMs": 41013,
+      "startMs": 23820,
+      "endMs": 29740,
       "words": [
         {
           "text": "Standard",
-          "startMs": 34663,
-          "endMs": 35150
+          "startMs": 23820,
+          "endMs": 24300
         },
         {
           "text": "is",
-          "startMs": 35175,
-          "endMs": 35288
+          "startMs": 24300,
+          "endMs": 24460
         },
         {
           "text": "forty-five",
-          "startMs": 35300,
-          "endMs": 35838
+          "startMs": 24460,
+          "endMs": 25020
         },
         {
           "text": "dollars",
-          "startMs": 35863,
-          "endMs": 36263
+          "startMs": 25020,
+          "endMs": 25540
         },
         {
           "text": "and",
-          "startMs": 36288,
-          "endMs": 36375
+          "startMs": 25580,
+          "endMs": 25740
         },
         {
           "text": "takes",
-          "startMs": 36400,
-          "endMs": 36638
+          "startMs": 25740,
+          "endMs": 25980
         },
         {
           "text": "two",
-          "startMs": 36650,
-          "endMs": 36788
+          "startMs": 25980,
+          "endMs": 26139
         },
         {
           "text": "to",
-          "startMs": 36813,
-          "endMs": 36888
+          "startMs": 26139,
+          "endMs": 26219
         },
         {
           "text": "three",
-          "startMs": 36913,
-          "endMs": 37138
+          "startMs": 26219,
+          "endMs": 26460
         },
         {
           "text": "weeks.",
-          "startMs": 37163,
-          "endMs": 37600
+          "startMs": 26460,
+          "endMs": 26940
         },
         {
           "text": "Express",
-          "startMs": 38488,
-          "endMs": 39025
+          "startMs": 27219,
+          "endMs": 27739
         },
         {
           "text": "is",
-          "startMs": 39038,
-          "endMs": 39175
+          "startMs": 27739,
+          "endMs": 27860
         },
         {
           "text": "ninety",
-          "startMs": 39200,
-          "endMs": 39575
+          "startMs": 27860,
+          "endMs": 28380
         },
         {
           "text": "and",
-          "startMs": 39600,
-          "endMs": 39700
+          "startMs": 28420,
+          "endMs": 28540
         },
         {
           "text": "takes",
-          "startMs": 39725,
-          "endMs": 39963
+          "startMs": 28540,
+          "endMs": 28740
         },
         {
           "text": "about",
-          "startMs": 39988,
-          "endMs": 40250
+          "startMs": 28740,
+          "endMs": 29020
         },
         {
           "text": "five",
-          "startMs": 40275,
-          "endMs": 40550
+          "startMs": 29020,
+          "endMs": 29300
         },
         {
           "text": "days.",
-          "startMs": 40563,
-          "endMs": 41013
+          "startMs": 29300,
+          "endMs": 29740
         }
       ]
     },
@@ -515,68 +515,68 @@
       "speakerId": "customer",
       "text": "Her birthday is in ten days, so I'd better go with express.",
       "direction": "sighing",
-      "startMs": 42550,
-      "endMs": 46450,
+      "startMs": 30370,
+      "endMs": 33610,
       "words": [
         {
           "text": "Her",
-          "startMs": 42550,
-          "endMs": 42763
+          "startMs": 30370,
+          "endMs": 30530
         },
         {
           "text": "birthday",
-          "startMs": 42775,
-          "endMs": 43263
+          "startMs": 30530,
+          "endMs": 30850
         },
         {
           "text": "is",
-          "startMs": 43275,
-          "endMs": 43413
+          "startMs": 30850,
+          "endMs": 30930
         },
         {
           "text": "in",
-          "startMs": 43425,
-          "endMs": 43550
+          "startMs": 30930,
+          "endMs": 31050
         },
         {
           "text": "ten",
-          "startMs": 43563,
-          "endMs": 43863
+          "startMs": 31050,
+          "endMs": 31330
         },
         {
           "text": "days,",
-          "startMs": 43875,
-          "endMs": 44388
+          "startMs": 31330,
+          "endMs": 31850
         },
         {
           "text": "so",
-          "startMs": 44675,
-          "endMs": 44825
+          "startMs": 31930,
+          "endMs": 32170
         },
         {
           "text": "I'd",
-          "startMs": 44838,
-          "endMs": 44988
+          "startMs": 32170,
+          "endMs": 32290
         },
         {
           "text": "better",
-          "startMs": 45000,
-          "endMs": 45313
+          "startMs": 32290,
+          "endMs": 32570
         },
         {
           "text": "go",
-          "startMs": 45325,
-          "endMs": 45500
+          "startMs": 32570,
+          "endMs": 32729
         },
         {
           "text": "with",
-          "startMs": 45513,
-          "endMs": 45663
+          "startMs": 32729,
+          "endMs": 32890
         },
         {
           "text": "express.",
-          "startMs": 45675,
-          "endMs": 46450
+          "startMs": 32890,
+          "endMs": 33610
         }
       ]
     },
@@ -584,88 +584,88 @@
       "id": "l9",
       "speakerId": "clerk",
       "text": "Smart choice. Would you like to add insurance? It's eight dollars for up to two hundred.",
-      "startMs": 47963,
-      "endMs": 54413,
+      "startMs": 34170,
+      "endMs": 39210,
       "words": [
         {
           "text": "Smart",
-          "startMs": 47963,
-          "endMs": 48425
+          "startMs": 34170,
+          "endMs": 34450
         },
         {
           "text": "choice.",
-          "startMs": 48450,
-          "endMs": 48988
+          "startMs": 34450,
+          "endMs": 35250
         },
         {
           "text": "Would",
-          "startMs": 49850,
-          "endMs": 50075
+          "startMs": 35610,
+          "endMs": 35970
         },
         {
           "text": "you",
-          "startMs": 50088,
-          "endMs": 50200
+          "startMs": 35970,
+          "endMs": 36090
         },
         {
           "text": "like",
-          "startMs": 50225,
-          "endMs": 50438
+          "startMs": 36090,
+          "endMs": 36330
         },
         {
           "text": "to",
-          "startMs": 50450,
-          "endMs": 50588
+          "startMs": 36330,
+          "endMs": 36410
         },
         {
           "text": "add",
-          "startMs": 50613,
-          "endMs": 50825
+          "startMs": 36410,
+          "endMs": 36529
         },
         {
           "text": "insurance?",
-          "startMs": 50838,
-          "endMs": 51500
+          "startMs": 36529,
+          "endMs": 37009
         },
         {
           "text": "It's",
-          "startMs": 52388,
-          "endMs": 52638
+          "startMs": 37250,
+          "endMs": 37489
         },
         {
           "text": "eight",
-          "startMs": 52663,
-          "endMs": 52838
+          "startMs": 37489,
+          "endMs": 37690
         },
         {
           "text": "dollars",
-          "startMs": 52863,
-          "endMs": 53288
+          "startMs": 37690,
+          "endMs": 38049
         },
         {
           "text": "for",
-          "startMs": 53313,
-          "endMs": 53488
+          "startMs": 38049,
+          "endMs": 38210
         },
         {
           "text": "up",
-          "startMs": 53513,
-          "endMs": 53625
+          "startMs": 38210,
+          "endMs": 38330
         },
         {
           "text": "to",
-          "startMs": 53638,
-          "endMs": 53738
+          "startMs": 38330,
+          "endMs": 38410
         },
         {
           "text": "two",
-          "startMs": 53763,
-          "endMs": 53950
+          "startMs": 38410,
+          "endMs": 38610
         },
         {
           "text": "hundred.",
-          "startMs": 53963,
-          "endMs": 54413
+          "startMs": 38610,
+          "endMs": 39210
         }
       ]
     },
@@ -674,38 +674,38 @@
       "speakerId": "customer",
       "text": "Yes, please. Better safe than sorry.",
       "key": true,
-      "startMs": 55950,
-      "endMs": 59325,
+      "startMs": 39670,
+      "endMs": 42790,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 55950,
-          "endMs": 56413
+          "startMs": 39670,
+          "endMs": 40070
         },
         {
           "text": "please.",
-          "startMs": 56550,
-          "endMs": 57113
+          "startMs": 40070,
+          "endMs": 40830
         },
         {
           "text": "Better",
-          "startMs": 57975,
-          "endMs": 58300
+          "startMs": 41150,
+          "endMs": 41430
         },
         {
           "text": "safe",
-          "startMs": 58313,
-          "endMs": 58638
+          "startMs": 41430,
+          "endMs": 41910
         },
         {
           "text": "than",
-          "startMs": 58650,
-          "endMs": 58838
+          "startMs": 41910,
+          "endMs": 42109
         },
         {
           "text": "sorry.",
-          "startMs": 58850,
-          "endMs": 59325
+          "startMs": 42109,
+          "endMs": 42790
         }
       ]
     },
@@ -713,93 +713,93 @@
       "id": "l11",
       "speakerId": "clerk",
       "text": "Okay, here's your receipt. The tracking number is at the top, so you can follow it online.",
-      "startMs": 60838,
-      "endMs": 66550,
+      "startMs": 43320,
+      "endMs": 48080,
       "words": [
         {
           "text": "Okay,",
-          "startMs": 60838,
-          "endMs": 61250
+          "startMs": 43320,
+          "endMs": 43680
         },
         {
           "text": "here's",
-          "startMs": 61475,
-          "endMs": 61688
+          "startMs": 43920,
+          "endMs": 44200
         },
         {
           "text": "your",
-          "startMs": 61713,
-          "endMs": 61838
+          "startMs": 44200,
+          "endMs": 44280
         },
         {
           "text": "receipt.",
-          "startMs": 61850,
-          "endMs": 62400
+          "startMs": 44280,
+          "endMs": 44800
         },
         {
           "text": "The",
-          "startMs": 63275,
-          "endMs": 63400
+          "startMs": 45120,
+          "endMs": 45280
         },
         {
           "text": "tracking",
-          "startMs": 63425,
-          "endMs": 63800
+          "startMs": 45280,
+          "endMs": 45599
         },
         {
           "text": "number",
-          "startMs": 63825,
-          "endMs": 64150
+          "startMs": 45599,
+          "endMs": 45840
         },
         {
           "text": "is",
-          "startMs": 64175,
-          "endMs": 64300
+          "startMs": 45840,
+          "endMs": 45960
         },
         {
           "text": "at",
-          "startMs": 64325,
-          "endMs": 64400
+          "startMs": 45960,
+          "endMs": 46040
         },
         {
           "text": "the",
-          "startMs": 64413,
-          "endMs": 64500
+          "startMs": 46040,
+          "endMs": 46159
         },
         {
           "text": "top,",
-          "startMs": 64525,
-          "endMs": 64838
+          "startMs": 46159,
+          "endMs": 46599
         },
         {
           "text": "so",
-          "startMs": 65125,
-          "endMs": 65238
+          "startMs": 46639,
+          "endMs": 46800
         },
         {
           "text": "you",
-          "startMs": 65263,
-          "endMs": 65388
+          "startMs": 46800,
+          "endMs": 46920
         },
         {
           "text": "can",
-          "startMs": 65400,
-          "endMs": 65550
+          "startMs": 46920,
+          "endMs": 47040
         },
         {
           "text": "follow",
-          "startMs": 65575,
-          "endMs": 65900
+          "startMs": 47040,
+          "endMs": 47360
         },
         {
           "text": "it",
-          "startMs": 65925,
-          "endMs": 66000
+          "startMs": 47360,
+          "endMs": 47440
         },
         {
           "text": "online.",
-          "startMs": 66025,
-          "endMs": 66550
+          "startMs": 47440,
+          "endMs": 48080
         }
       ]
     },
@@ -808,58 +808,58 @@
       "speakerId": "customer",
       "text": "Perfect. Will she have to pay anything when it arrives?",
       "key": true,
-      "startMs": 68088,
-      "endMs": 71838,
+      "startMs": 48520,
+      "endMs": 52040,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 68088,
-          "endMs": 68788
+          "startMs": 48520,
+          "endMs": 49480
         },
         {
           "text": "Will",
-          "startMs": 69638,
-          "endMs": 69825
+          "startMs": 49880,
+          "endMs": 50120
         },
         {
           "text": "she",
-          "startMs": 69838,
-          "endMs": 69988
+          "startMs": 50120,
+          "endMs": 50240
         },
         {
           "text": "have",
-          "startMs": 70000,
-          "endMs": 70200
+          "startMs": 50240,
+          "endMs": 50400
         },
         {
           "text": "to",
-          "startMs": 70213,
-          "endMs": 70313
+          "startMs": 50400,
+          "endMs": 50519
         },
         {
           "text": "pay",
-          "startMs": 70325,
-          "endMs": 70538
+          "startMs": 50519,
+          "endMs": 50720
         },
         {
           "text": "anything",
-          "startMs": 70550,
-          "endMs": 70963
+          "startMs": 50720,
+          "endMs": 51160
         },
         {
           "text": "when",
-          "startMs": 70975,
-          "endMs": 71100
+          "startMs": 51160,
+          "endMs": 51319
         },
         {
           "text": "it",
-          "startMs": 71113,
-          "endMs": 71175
+          "startMs": 51319,
+          "endMs": 51399
         },
         {
           "text": "arrives?",
-          "startMs": 71188,
-          "endMs": 71838
+          "startMs": 51399,
+          "endMs": 52040
         }
       ]
     },
@@ -867,83 +867,83 @@
       "id": "l13",
       "speakerId": "clerk",
       "text": "Sometimes the country charges import taxes, but for gifts under that value, it's usually nothing.",
-      "startMs": 73350,
-      "endMs": 78663,
+      "startMs": 52670,
+      "endMs": 58390,
       "words": [
         {
           "text": "Sometimes",
-          "startMs": 73350,
-          "endMs": 73925
+          "startMs": 52670,
+          "endMs": 53230
         },
         {
           "text": "the",
-          "startMs": 73950,
-          "endMs": 74063
+          "startMs": 53230,
+          "endMs": 53390
         },
         {
           "text": "country",
-          "startMs": 74088,
-          "endMs": 74425
+          "startMs": 53390,
+          "endMs": 53750
         },
         {
           "text": "charges",
-          "startMs": 74450,
-          "endMs": 74863
+          "startMs": 53750,
+          "endMs": 54230
         },
         {
           "text": "import",
-          "startMs": 74888,
-          "endMs": 75238
+          "startMs": 54230,
+          "endMs": 54669
         },
         {
           "text": "taxes,",
-          "startMs": 75263,
-          "endMs": 75713
+          "startMs": 54669,
+          "endMs": 55390
         },
         {
           "text": "but",
-          "startMs": 76000,
-          "endMs": 76163
+          "startMs": 55589,
+          "endMs": 55830
         },
         {
           "text": "for",
-          "startMs": 76188,
-          "endMs": 76338
+          "startMs": 55830,
+          "endMs": 55989
         },
         {
           "text": "gifts",
-          "startMs": 76363,
-          "endMs": 76638
+          "startMs": 55989,
+          "endMs": 56270
         },
         {
           "text": "under",
-          "startMs": 76663,
-          "endMs": 76888
+          "startMs": 56270,
+          "endMs": 56469
         },
         {
           "text": "that",
-          "startMs": 76900,
-          "endMs": 77075
+          "startMs": 56469,
+          "endMs": 56710
         },
         {
           "text": "value,",
-          "startMs": 77088,
-          "endMs": 77475
+          "startMs": 56710,
+          "endMs": 57270
         },
         {
           "text": "it's",
-          "startMs": 77638,
-          "endMs": 77813
+          "startMs": 57430,
+          "endMs": 57670
         },
         {
           "text": "usually",
-          "startMs": 77838,
-          "endMs": 78238
+          "startMs": 57670,
+          "endMs": 57950
         },
         {
           "text": "nothing.",
-          "startMs": 78263,
-          "endMs": 78663
+          "startMs": 57950,
+          "endMs": 58390
         }
       ]
     }
@@ -1090,5 +1090,5 @@
     "bank-account"
   ],
   "nextChallenge": "customs-immigration",
-  "durationMs": 79500
+  "durationMs": 58390
 }

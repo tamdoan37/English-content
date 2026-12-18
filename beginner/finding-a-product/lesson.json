@@ -8,7 +8,7 @@
   "scene": {
     "description": "A large supermarket on a weekday evening."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "shopper",
@@ -29,38 +29,38 @@
       "speakerId": "shopper",
       "text": "Excuse me, do you work here?",
       "key": true,
-      "startMs": 50,
-      "endMs": 1738,
+      "startMs": 70,
+      "endMs": 1950,
       "words": [
         {
           "text": "Excuse",
-          "startMs": 50,
-          "endMs": 588
+          "startMs": 70,
+          "endMs": 430
         },
         {
           "text": "me,",
-          "startMs": 600,
-          "endMs": 863
+          "startMs": 430,
+          "endMs": 710
         },
         {
           "text": "do",
-          "startMs": 1013,
-          "endMs": 1100
+          "startMs": 1030,
+          "endMs": 1230
         },
         {
           "text": "you",
-          "startMs": 1113,
-          "endMs": 1213
+          "startMs": 1230,
+          "endMs": 1350
         },
         {
           "text": "work",
-          "startMs": 1225,
-          "endMs": 1438
+          "startMs": 1350,
+          "endMs": 1590
         },
         {
           "text": "here?",
-          "startMs": 1450,
-          "endMs": 1738
+          "startMs": 1590,
+          "endMs": 1950
         }
       ]
     },
@@ -68,53 +68,53 @@
       "id": "l2",
       "speakerId": "employee",
       "text": "I sure do. What can I help you find?",
-      "startMs": 3250,
-      "endMs": 6263,
+      "startMs": 2530,
+      "endMs": 5050,
       "words": [
         {
           "text": "I",
-          "startMs": 3250,
-          "endMs": 3400
+          "startMs": 2530,
+          "endMs": 2650
         },
         {
           "text": "sure",
-          "startMs": 3413,
-          "endMs": 3688
+          "startMs": 2650,
+          "endMs": 2890
         },
         {
           "text": "do.",
-          "startMs": 3700,
-          "endMs": 4100
+          "startMs": 2890,
+          "endMs": 3210
         },
         {
           "text": "What",
-          "startMs": 4963,
-          "endMs": 5150
+          "startMs": 3810,
+          "endMs": 4050
         },
         {
           "text": "can",
-          "startMs": 5163,
-          "endMs": 5275
+          "startMs": 4050,
+          "endMs": 4130
         },
         {
           "text": "I",
-          "startMs": 5288,
-          "endMs": 5388
+          "startMs": 4130,
+          "endMs": 4210
         },
         {
           "text": "help",
-          "startMs": 5400,
-          "endMs": 5600
+          "startMs": 4210,
+          "endMs": 4410
         },
         {
           "text": "you",
-          "startMs": 5613,
-          "endMs": 5750
+          "startMs": 4410,
+          "endMs": 4529
         },
         {
           "text": "find?",
-          "startMs": 5763,
-          "endMs": 6263
+          "startMs": 4529,
+          "endMs": 5050
         }
       ]
     },
@@ -123,83 +123,83 @@
       "speakerId": "shopper",
       "text": "I'm looking for peanut butter. I checked the bread aisle, but I don't see it.",
       "key": true,
-      "startMs": 7775,
-      "endMs": 12413,
+      "startMs": 5530,
+      "endMs": 9970,
       "words": [
         {
           "text": "I'm",
-          "startMs": 7775,
-          "endMs": 7988
+          "startMs": 5530,
+          "endMs": 5810
         },
         {
           "text": "looking",
-          "startMs": 8000,
-          "endMs": 8313
+          "startMs": 5810,
+          "endMs": 6090
         },
         {
           "text": "for",
-          "startMs": 8325,
-          "endMs": 8475
+          "startMs": 6090,
+          "endMs": 6250
         },
         {
           "text": "peanut",
-          "startMs": 8488,
-          "endMs": 8838
+          "startMs": 6250,
+          "endMs": 6530
         },
         {
           "text": "butter.",
-          "startMs": 8850,
-          "endMs": 9238
+          "startMs": 6530,
+          "endMs": 7090
         },
         {
           "text": "I",
-          "startMs": 10113,
-          "endMs": 10288
+          "startMs": 7410,
+          "endMs": 7570
         },
         {
           "text": "checked",
-          "startMs": 10300,
-          "endMs": 10613
+          "startMs": 7570,
+          "endMs": 7849
         },
         {
           "text": "the",
-          "startMs": 10625,
-          "endMs": 10713
+          "startMs": 7849,
+          "endMs": 7969
         },
         {
           "text": "bread",
-          "startMs": 10725,
-          "endMs": 10950
+          "startMs": 7969,
+          "endMs": 8170
         },
         {
           "text": "aisle,",
-          "startMs": 10963,
-          "endMs": 11300
+          "startMs": 8170,
+          "endMs": 8650
         },
         {
           "text": "but",
-          "startMs": 11438,
-          "endMs": 11563
+          "startMs": 8809,
+          "endMs": 9170
         },
         {
           "text": "I",
-          "startMs": 11575,
-          "endMs": 11625
+          "startMs": 9170,
+          "endMs": 9289
         },
         {
           "text": "don't",
-          "startMs": 11638,
-          "endMs": 11888
+          "startMs": 9289,
+          "endMs": 9489
         },
         {
           "text": "see",
-          "startMs": 11900,
-          "endMs": 12075
+          "startMs": 9489,
+          "endMs": 9730
         },
         {
           "text": "it.",
-          "startMs": 12088,
-          "endMs": 12413
+          "startMs": 9730,
+          "endMs": 9970
         }
       ]
     },
@@ -207,78 +207,78 @@
       "id": "l4",
       "speakerId": "employee",
       "text": "It's in aisle four, with the jam and honey. Top shelf, on the left.",
-      "startMs": 13925,
-      "endMs": 18638,
+      "startMs": 10530,
+      "endMs": 14970,
       "words": [
         {
           "text": "It's",
-          "startMs": 13925,
-          "endMs": 14150
+          "startMs": 10530,
+          "endMs": 10730
         },
         {
           "text": "in",
-          "startMs": 14163,
-          "endMs": 14275
+          "startMs": 10730,
+          "endMs": 10850
         },
         {
           "text": "aisle",
-          "startMs": 14288,
-          "endMs": 14525
+          "startMs": 10850,
+          "endMs": 11090
         },
         {
           "text": "four,",
-          "startMs": 14538,
-          "endMs": 14913
+          "startMs": 11090,
+          "endMs": 11770
         },
         {
           "text": "with",
-          "startMs": 15100,
-          "endMs": 15225
+          "startMs": 11770,
+          "endMs": 11970
         },
         {
           "text": "the",
-          "startMs": 15238,
-          "endMs": 15325
+          "startMs": 11970,
+          "endMs": 12090
         },
         {
           "text": "jam",
-          "startMs": 15338,
-          "endMs": 15675
+          "startMs": 12090,
+          "endMs": 12370
         },
         {
           "text": "and",
-          "startMs": 15688,
-          "endMs": 15800
+          "startMs": 12370,
+          "endMs": 12529
         },
         {
           "text": "honey.",
-          "startMs": 15813,
-          "endMs": 16225
+          "startMs": 12529,
+          "endMs": 13010
         },
         {
           "text": "Top",
-          "startMs": 17088,
-          "endMs": 17350
+          "startMs": 13329,
+          "endMs": 13570
         },
         {
           "text": "shelf,",
-          "startMs": 17363,
-          "endMs": 17800
+          "startMs": 13570,
+          "endMs": 14170
         },
         {
           "text": "on",
-          "startMs": 17988,
-          "endMs": 18100
+          "startMs": 14170,
+          "endMs": 14329
         },
         {
           "text": "the",
-          "startMs": 18113,
-          "endMs": 18175
+          "startMs": 14329,
+          "endMs": 14449
         },
         {
           "text": "left.",
-          "startMs": 18188,
-          "endMs": 18638
+          "startMs": 14449,
+          "endMs": 14970
         }
       ]
     },
@@ -287,83 +287,83 @@
       "speakerId": "shopper",
       "text": "Thanks! Oh, and do you have the crunchy kind? The shelf was empty last week.",
       "key": true,
-      "startMs": 20163,
-      "endMs": 26325,
+      "startMs": 15470,
+      "endMs": 20830,
       "words": [
         {
           "text": "Thanks!",
-          "startMs": 20163,
-          "endMs": 20763
+          "startMs": 15470,
+          "endMs": 16110
         },
         {
           "text": "Oh,",
-          "startMs": 21613,
-          "endMs": 21963
+          "startMs": 16430,
+          "endMs": 16790
         },
         {
           "text": "and",
-          "startMs": 22113,
-          "endMs": 22263
+          "startMs": 16790,
+          "endMs": 17030
         },
         {
           "text": "do",
-          "startMs": 22275,
-          "endMs": 22375
+          "startMs": 17030,
+          "endMs": 17350
         },
         {
           "text": "you",
-          "startMs": 22388,
-          "endMs": 22488
+          "startMs": 17350,
+          "endMs": 17510
         },
         {
           "text": "have",
-          "startMs": 22500,
-          "endMs": 22713
+          "startMs": 17510,
+          "endMs": 17670
         },
         {
           "text": "the",
-          "startMs": 22725,
-          "endMs": 22813
+          "startMs": 17670,
+          "endMs": 17789
         },
         {
           "text": "crunchy",
-          "startMs": 22825,
-          "endMs": 23175
+          "startMs": 17789,
+          "endMs": 18229
         },
         {
           "text": "kind?",
-          "startMs": 23188,
-          "endMs": 23663
+          "startMs": 18229,
+          "endMs": 18869
         },
         {
           "text": "The",
-          "startMs": 24525,
-          "endMs": 24688
+          "startMs": 19070,
+          "endMs": 19269
         },
         {
           "text": "shelf",
-          "startMs": 24700,
-          "endMs": 25050
+          "startMs": 19269,
+          "endMs": 19550
         },
         {
           "text": "was",
-          "startMs": 25063,
-          "endMs": 25250
+          "startMs": 19550,
+          "endMs": 19710
         },
         {
           "text": "empty",
-          "startMs": 25263,
-          "endMs": 25563
+          "startMs": 19710,
+          "endMs": 20110
         },
         {
           "text": "last",
-          "startMs": 25575,
-          "endMs": 25925
+          "startMs": 20110,
+          "endMs": 20430
         },
         {
           "text": "week.",
-          "startMs": 25938,
-          "endMs": 26325
+          "startMs": 20430,
+          "endMs": 20830
         }
       ]
     },
@@ -372,93 +372,93 @@
       "speakerId": "employee",
       "text": "Hmm, we've been out of that one for a few days. Let me check in the back.",
       "direction": "friendly",
-      "startMs": 27838,
-      "endMs": 32113,
+      "startMs": 22170,
+      "endMs": 25289,
       "words": [
         {
           "text": "Hmm,",
-          "startMs": 27838,
-          "endMs": 28038
+          "startMs": 22170,
+          "endMs": 22290
         },
         {
           "text": "we've",
-          "startMs": 28375,
-          "endMs": 28538
+          "startMs": 22290,
+          "endMs": 22530
         },
         {
           "text": "been",
-          "startMs": 28550,
-          "endMs": 28663
+          "startMs": 22530,
+          "endMs": 22690
         },
         {
           "text": "out",
-          "startMs": 28675,
-          "endMs": 28775
+          "startMs": 22690,
+          "endMs": 22850
         },
         {
           "text": "of",
-          "startMs": 28788,
-          "endMs": 28850
+          "startMs": 22850,
+          "endMs": 23290
         },
         {
           "text": "that",
-          "startMs": 28863,
-          "endMs": 29025
+          "startMs": 23329,
+          "endMs": 23649
         },
         {
           "text": "one",
-          "startMs": 29038,
-          "endMs": 29188
+          "startMs": 24209,
+          "endMs": 24289
         },
         {
           "text": "for",
-          "startMs": 29200,
-          "endMs": 29338
+          "startMs": 24289,
+          "endMs": 24410
         },
         {
           "text": "a",
-          "startMs": 29350,
-          "endMs": 29388
+          "startMs": 24410,
+          "endMs": 24450
         },
         {
           "text": "few",
-          "startMs": 29400,
-          "endMs": 29625
+          "startMs": 24450,
+          "endMs": 24570
         },
         {
           "text": "days.",
-          "startMs": 29638,
-          "endMs": 30150
+          "startMs": 24570,
+          "endMs": 24729
         },
         {
           "text": "Let",
-          "startMs": 31013,
-          "endMs": 31175
+          "startMs": 24729,
+          "endMs": 24850
         },
         {
           "text": "me",
-          "startMs": 31188,
-          "endMs": 31288
+          "startMs": 24850,
+          "endMs": 24930
         },
         {
           "text": "check",
-          "startMs": 31300,
-          "endMs": 31563
+          "startMs": 24930,
+          "endMs": 25289
         },
         {
           "text": "in",
-          "startMs": 31575,
-          "endMs": 31638
+          "startMs": 25289,
+          "endMs": 25289
         },
         {
           "text": "the",
-          "startMs": 31650,
-          "endMs": 31713
+          "startMs": 25289,
+          "endMs": 25289
         },
         {
           "text": "back.",
-          "startMs": 31725,
-          "endMs": 32113
+          "startMs": 25289,
+          "endMs": 25289
         }
       ]
     },
@@ -466,58 +466,58 @@
       "id": "l7",
       "speakerId": "employee",
       "text": "Sorry, no luck. It should come in on Thursday's truck.",
-      "startMs": 33625,
-      "endMs": 37500,
+      "startMs": 25780,
+      "endMs": 29260,
       "words": [
         {
           "text": "Sorry,",
-          "startMs": 33625,
-          "endMs": 34138
+          "startMs": 25780,
+          "endMs": 26460
         },
         {
           "text": "no",
-          "startMs": 34338,
-          "endMs": 34525
+          "startMs": 26660,
+          "endMs": 26860
         },
         {
           "text": "luck.",
-          "startMs": 34538,
-          "endMs": 34913
+          "startMs": 26860,
+          "endMs": 27540
         },
         {
           "text": "It",
-          "startMs": 35775,
-          "endMs": 35950
+          "startMs": 27580,
+          "endMs": 27700
         },
         {
           "text": "should",
-          "startMs": 35963,
-          "endMs": 36113
+          "startMs": 27700,
+          "endMs": 27940
         },
         {
           "text": "come",
-          "startMs": 36125,
-          "endMs": 36325
+          "startMs": 27940,
+          "endMs": 28139
         },
         {
           "text": "in",
-          "startMs": 36338,
-          "endMs": 36438
+          "startMs": 28139,
+          "endMs": 28260
         },
         {
           "text": "on",
-          "startMs": 36450,
-          "endMs": 36575
+          "startMs": 28260,
+          "endMs": 28340
         },
         {
           "text": "Thursday's",
-          "startMs": 36588,
-          "endMs": 37050
+          "startMs": 28340,
+          "endMs": 28739
         },
         {
           "text": "truck.",
-          "startMs": 37063,
-          "endMs": 37500
+          "startMs": 28739,
+          "endMs": 29260
         }
       ]
     },
@@ -526,58 +526,58 @@
       "speakerId": "shopper",
       "text": "No problem. I'll just get the smooth one for now.",
       "key": true,
-      "startMs": 39013,
-      "endMs": 42538,
+      "startMs": 29730,
+      "endMs": 32569,
       "words": [
         {
           "text": "No",
-          "startMs": 39013,
-          "endMs": 39275
+          "startMs": 29730,
+          "endMs": 30010
         },
         {
           "text": "problem.",
-          "startMs": 39288,
-          "endMs": 39875
+          "startMs": 30010,
+          "endMs": 30770
         },
         {
           "text": "I'll",
-          "startMs": 40738,
-          "endMs": 40938
+          "startMs": 30810,
+          "endMs": 31010
         },
         {
           "text": "just",
-          "startMs": 40950,
-          "endMs": 41188
+          "startMs": 31010,
+          "endMs": 31170
         },
         {
           "text": "get",
-          "startMs": 41200,
-          "endMs": 41363
+          "startMs": 31170,
+          "endMs": 31250
         },
         {
           "text": "the",
-          "startMs": 41375,
-          "endMs": 41463
+          "startMs": 31250,
+          "endMs": 31410
         },
         {
           "text": "smooth",
-          "startMs": 41475,
-          "endMs": 41800
+          "startMs": 31410,
+          "endMs": 31690
         },
         {
           "text": "one",
-          "startMs": 41813,
-          "endMs": 42038
+          "startMs": 31690,
+          "endMs": 31890
         },
         {
           "text": "for",
-          "startMs": 42050,
-          "endMs": 42163
+          "startMs": 31890,
+          "endMs": 32009
         },
         {
           "text": "now.",
-          "startMs": 42175,
-          "endMs": 42538
+          "startMs": 32009,
+          "endMs": 32569
         }
       ]
     },
@@ -585,88 +585,88 @@
       "id": "l9",
       "speakerId": "employee",
       "text": "Good call. If you want, I can hold a jar of crunchy for you on Thursday.",
-      "startMs": 44063,
-      "endMs": 48963,
+      "startMs": 33030,
+      "endMs": 36789,
       "words": [
         {
           "text": "Good",
-          "startMs": 44063,
-          "endMs": 44325
+          "startMs": 33030,
+          "endMs": 33190
         },
         {
           "text": "call.",
-          "startMs": 44338,
-          "endMs": 44838
+          "startMs": 33190,
+          "endMs": 33550
         },
         {
           "text": "If",
-          "startMs": 45700,
-          "endMs": 45888
+          "startMs": 33750,
+          "endMs": 33990
         },
         {
           "text": "you",
-          "startMs": 45900,
-          "endMs": 46025
+          "startMs": 33990,
+          "endMs": 34110
         },
         {
           "text": "want,",
-          "startMs": 46038,
-          "endMs": 46363
+          "startMs": 34110,
+          "endMs": 34470
         },
         {
           "text": "I",
-          "startMs": 46575,
-          "endMs": 46650
+          "startMs": 34510,
+          "endMs": 34630
         },
         {
           "text": "can",
-          "startMs": 46663,
-          "endMs": 46763
+          "startMs": 34630,
+          "endMs": 34790
         },
         {
           "text": "hold",
-          "startMs": 46775,
-          "endMs": 47050
+          "startMs": 34790,
+          "endMs": 34950
         },
         {
           "text": "a",
-          "startMs": 47063,
-          "endMs": 47125
+          "startMs": 34950,
+          "endMs": 34990
         },
         {
           "text": "jar",
-          "startMs": 47138,
-          "endMs": 47363
+          "startMs": 34990,
+          "endMs": 35190
         },
         {
           "text": "of",
-          "startMs": 47375,
-          "endMs": 47450
+          "startMs": 35190,
+          "endMs": 35270
         },
         {
           "text": "crunchy",
-          "startMs": 47463,
-          "endMs": 47813
+          "startMs": 35270,
+          "endMs": 35630
         },
         {
           "text": "for",
-          "startMs": 47825,
-          "endMs": 47988
+          "startMs": 35630,
+          "endMs": 35789
         },
         {
           "text": "you",
-          "startMs": 48000,
-          "endMs": 48175
+          "startMs": 35789,
+          "endMs": 35949
         },
         {
           "text": "on",
-          "startMs": 48188,
-          "endMs": 48350
+          "startMs": 35949,
+          "endMs": 36030
         },
         {
           "text": "Thursday.",
-          "startMs": 48363,
-          "endMs": 48963
+          "startMs": 36030,
+          "endMs": 36789
         }
       ]
     },
@@ -675,68 +675,68 @@
       "speakerId": "shopper",
       "text": "That's really nice of you, but I'll swing by on the weekend.",
       "key": true,
-      "startMs": 50488,
-      "endMs": 53488,
+      "startMs": 37280,
+      "endMs": 40559,
       "words": [
         {
           "text": "That's",
-          "startMs": 50488,
-          "endMs": 50800
+          "startMs": 37280,
+          "endMs": 37560
         },
         {
           "text": "really",
-          "startMs": 50813,
-          "endMs": 51075
+          "startMs": 37560,
+          "endMs": 37800
         },
         {
           "text": "nice",
-          "startMs": 51088,
-          "endMs": 51388
+          "startMs": 37800,
+          "endMs": 38080
         },
         {
           "text": "of",
-          "startMs": 51400,
-          "endMs": 51463
+          "startMs": 38080,
+          "endMs": 38160
         },
         {
           "text": "you,",
-          "startMs": 51475,
-          "endMs": 51688
+          "startMs": 38160,
+          "endMs": 38640
         },
         {
           "text": "but",
-          "startMs": 51913,
-          "endMs": 52063
+          "startMs": 38720,
+          "endMs": 39120
         },
         {
           "text": "I'll",
-          "startMs": 52075,
-          "endMs": 52188
+          "startMs": 39120,
+          "endMs": 39320
         },
         {
           "text": "swing",
-          "startMs": 52200,
-          "endMs": 52475
+          "startMs": 39320,
+          "endMs": 39559
         },
         {
           "text": "by",
-          "startMs": 52488,
-          "endMs": 52700
+          "startMs": 39559,
+          "endMs": 39760
         },
         {
           "text": "on",
-          "startMs": 52713,
-          "endMs": 52813
+          "startMs": 39760,
+          "endMs": 39840
         },
         {
           "text": "the",
-          "startMs": 52825,
-          "endMs": 52888
+          "startMs": 39840,
+          "endMs": 39960
         },
         {
           "text": "weekend.",
-          "startMs": 52900,
-          "endMs": 53488
+          "startMs": 39960,
+          "endMs": 40559
         }
       ]
     },
@@ -744,43 +744,43 @@
       "id": "l11",
       "speakerId": "employee",
       "text": "Sounds good. Anything else you need today?",
-      "startMs": 55000,
-      "endMs": 58213,
+      "startMs": 41130,
+      "endMs": 43610,
       "words": [
         {
           "text": "Sounds",
-          "startMs": 55000,
-          "endMs": 55475
+          "startMs": 41130,
+          "endMs": 41410
         },
         {
           "text": "good.",
-          "startMs": 55488,
-          "endMs": 55888
+          "startMs": 41410,
+          "endMs": 41730
         },
         {
           "text": "Anything",
-          "startMs": 56750,
-          "endMs": 57188
+          "startMs": 42210,
+          "endMs": 42650
         },
         {
           "text": "else",
-          "startMs": 57200,
-          "endMs": 57413
+          "startMs": 42650,
+          "endMs": 42770
         },
         {
           "text": "you",
-          "startMs": 57425,
-          "endMs": 57525
+          "startMs": 42770,
+          "endMs": 42890
         },
         {
           "text": "need",
-          "startMs": 57538,
-          "endMs": 57750
+          "startMs": 42890,
+          "endMs": 43050
         },
         {
           "text": "today?",
-          "startMs": 57763,
-          "endMs": 58213
+          "startMs": 43050,
+          "endMs": 43610
         }
       ]
     },
@@ -788,43 +788,43 @@
       "id": "l12",
       "speakerId": "shopper",
       "text": "Nope, that's it. Thanks for your help!",
-      "startMs": 59738,
-      "endMs": 62900,
+      "startMs": 44030,
+      "endMs": 46550,
       "words": [
         {
           "text": "Nope,",
-          "startMs": 59738,
-          "endMs": 60138
+          "startMs": 44030,
+          "endMs": 44510
         },
         {
           "text": "that's",
-          "startMs": 60313,
-          "endMs": 60575
+          "startMs": 44670,
+          "endMs": 44950
         },
         {
           "text": "it.",
-          "startMs": 60588,
-          "endMs": 60938
+          "startMs": 44950,
+          "endMs": 45350
         },
         {
           "text": "Thanks",
-          "startMs": 61800,
-          "endMs": 62138
+          "startMs": 45590,
+          "endMs": 45870
         },
         {
           "text": "for",
-          "startMs": 62150,
-          "endMs": 62275
+          "startMs": 45870,
+          "endMs": 45990
         },
         {
           "text": "your",
-          "startMs": 62288,
-          "endMs": 62438
+          "startMs": 45990,
+          "endMs": 46150
         },
         {
           "text": "help!",
-          "startMs": 62450,
-          "endMs": 62900
+          "startMs": 46150,
+          "endMs": 46550
         }
       ]
     }
@@ -962,5 +962,5 @@
     "store-return"
   ],
   "nextChallenge": "farmers-market",
-  "durationMs": 63713
+  "durationMs": 46500
 }

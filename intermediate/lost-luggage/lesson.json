@@ -8,7 +8,7 @@
   "scene": {
     "description": "The baggage service office at an airport, late at night."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "traveler",
@@ -30,88 +30,88 @@
       "text": "Hi. My suitcase didn't come out on the carousel. I've been waiting for almost an hour.",
       "key": true,
       "direction": "frustrated",
-      "startMs": 50,
-      "endMs": 6338,
+      "startMs": 30,
+      "endMs": 4790,
       "words": [
         {
           "text": "Hi.",
-          "startMs": 50,
-          "endMs": 600
+          "startMs": 30,
+          "endMs": 350
         },
         {
           "text": "My",
-          "startMs": 1475,
-          "endMs": 1650
+          "startMs": 710,
+          "endMs": 790
         },
         {
           "text": "suitcase",
-          "startMs": 1663,
-          "endMs": 2238
+          "startMs": 790,
+          "endMs": 1310
         },
         {
           "text": "didn't",
-          "startMs": 2250,
-          "endMs": 2475
+          "startMs": 1310,
+          "endMs": 1550
         },
         {
           "text": "come",
-          "startMs": 2488,
-          "endMs": 2688
+          "startMs": 1550,
+          "endMs": 1750
         },
         {
           "text": "out",
-          "startMs": 2700,
-          "endMs": 2838
+          "startMs": 1750,
+          "endMs": 1870
         },
         {
           "text": "on",
-          "startMs": 2850,
-          "endMs": 2900
+          "startMs": 1870,
+          "endMs": 1950
         },
         {
           "text": "the",
-          "startMs": 2913,
-          "endMs": 2988
+          "startMs": 1950,
+          "endMs": 2070
         },
         {
           "text": "carousel.",
-          "startMs": 3000,
-          "endMs": 3738
+          "startMs": 2070,
+          "endMs": 2829
         },
         {
           "text": "I've",
-          "startMs": 4613,
-          "endMs": 4800
+          "startMs": 3030,
+          "endMs": 3150
         },
         {
           "text": "been",
-          "startMs": 4813,
-          "endMs": 4963
+          "startMs": 3150,
+          "endMs": 3270
         },
         {
           "text": "waiting",
-          "startMs": 4975,
-          "endMs": 5275
+          "startMs": 3270,
+          "endMs": 3590
         },
         {
           "text": "for",
-          "startMs": 5288,
-          "endMs": 5463
+          "startMs": 3590,
+          "endMs": 3750
         },
         {
           "text": "almost",
-          "startMs": 5475,
-          "endMs": 5825
+          "startMs": 3750,
+          "endMs": 4070
         },
         {
           "text": "an",
-          "startMs": 5838,
-          "endMs": 5913
+          "startMs": 4070,
+          "endMs": 4110
         },
         {
           "text": "hour.",
-          "startMs": 5925,
-          "endMs": 6338
+          "startMs": 4110,
+          "endMs": 4790
         }
       ]
     },
@@ -119,78 +119,78 @@
       "id": "l2",
       "speakerId": "agent",
       "text": "I'm sorry about that. Can I see your boarding pass and baggage claim tag?",
-      "startMs": 7863,
-      "endMs": 12438,
+      "startMs": 5230,
+      "endMs": 9550,
       "words": [
         {
           "text": "I'm",
-          "startMs": 7863,
-          "endMs": 8050
+          "startMs": 5230,
+          "endMs": 5510
         },
         {
           "text": "sorry",
-          "startMs": 8063,
-          "endMs": 8388
+          "startMs": 5510,
+          "endMs": 5790
         },
         {
           "text": "about",
-          "startMs": 8400,
-          "endMs": 8663
+          "startMs": 5790,
+          "endMs": 6030
         },
         {
           "text": "that.",
-          "startMs": 8675,
-          "endMs": 9088
+          "startMs": 6030,
+          "endMs": 6670
         },
         {
           "text": "Can",
-          "startMs": 9950,
-          "endMs": 10113
+          "startMs": 6710,
+          "endMs": 6950
         },
         {
           "text": "I",
-          "startMs": 10125,
-          "endMs": 10200
+          "startMs": 6950,
+          "endMs": 7030
         },
         {
           "text": "see",
-          "startMs": 10213,
-          "endMs": 10375
+          "startMs": 7030,
+          "endMs": 7229
         },
         {
           "text": "your",
-          "startMs": 10388,
-          "endMs": 10513
+          "startMs": 7229,
+          "endMs": 7390
         },
         {
           "text": "boarding",
-          "startMs": 10525,
-          "endMs": 10850
+          "startMs": 7390,
+          "endMs": 7750
         },
         {
           "text": "pass",
-          "startMs": 10863,
-          "endMs": 11200
+          "startMs": 7750,
+          "endMs": 8149
         },
         {
           "text": "and",
-          "startMs": 11213,
-          "endMs": 11313
+          "startMs": 8149,
+          "endMs": 8390
         },
         {
           "text": "baggage",
-          "startMs": 11325,
-          "endMs": 11700
+          "startMs": 8390,
+          "endMs": 8790
         },
         {
           "text": "claim",
-          "startMs": 11713,
-          "endMs": 11988
+          "startMs": 8790,
+          "endMs": 9029
         },
         {
           "text": "tag?",
-          "startMs": 12000,
-          "endMs": 12438
+          "startMs": 9029,
+          "endMs": 9550
         }
       ]
     },
@@ -199,73 +199,73 @@
       "speakerId": "traveler",
       "text": "Here they are. I flew in from Atlanta with a connection in Dallas.",
       "key": true,
-      "startMs": 13950,
-      "endMs": 18400,
+      "startMs": 10130,
+      "endMs": 14049,
       "words": [
         {
           "text": "Here",
-          "startMs": 13950,
-          "endMs": 14213
+          "startMs": 10130,
+          "endMs": 10370
         },
         {
           "text": "they",
-          "startMs": 14238,
-          "endMs": 14425
+          "startMs": 10370,
+          "endMs": 10490
         },
         {
           "text": "are.",
-          "startMs": 14450,
-          "endMs": 14863
+          "startMs": 10490,
+          "endMs": 11130
         },
         {
           "text": "I",
-          "startMs": 15738,
-          "endMs": 15913
+          "startMs": 11250,
+          "endMs": 11410
         },
         {
           "text": "flew",
-          "startMs": 15925,
-          "endMs": 16175
+          "startMs": 11410,
+          "endMs": 11730
         },
         {
           "text": "in",
-          "startMs": 16188,
-          "endMs": 16300
+          "startMs": 11730,
+          "endMs": 11810
         },
         {
           "text": "from",
-          "startMs": 16325,
-          "endMs": 16513
+          "startMs": 11810,
+          "endMs": 12010
         },
         {
           "text": "Atlanta",
-          "startMs": 16538,
-          "endMs": 16975
+          "startMs": 12010,
+          "endMs": 12489
         },
         {
           "text": "with",
-          "startMs": 17000,
-          "endMs": 17150
+          "startMs": 12489,
+          "endMs": 12690
         },
         {
           "text": "a",
-          "startMs": 17163,
-          "endMs": 17225
+          "startMs": 12690,
+          "endMs": 12770
         },
         {
           "text": "connection",
-          "startMs": 17250,
-          "endMs": 17750
+          "startMs": 12770,
+          "endMs": 13250
         },
         {
           "text": "in",
-          "startMs": 17775,
-          "endMs": 17863
+          "startMs": 13250,
+          "endMs": 13330
         },
         {
           "text": "Dallas.",
-          "startMs": 17888,
-          "endMs": 18400
+          "startMs": 13330,
+          "endMs": 14049
         }
       ]
     },
@@ -273,83 +273,83 @@
       "id": "l4",
       "speakerId": "agent",
       "text": "Thank you. It looks like your bag missed the connection in Dallas. It's still there.",
-      "startMs": 19913,
-      "endMs": 25650,
+      "startMs": 14630,
+      "endMs": 19710,
       "words": [
         {
           "text": "Thank",
-          "startMs": 19913,
-          "endMs": 20200
+          "startMs": 14630,
+          "endMs": 14910
         },
         {
           "text": "you.",
-          "startMs": 20213,
-          "endMs": 20550
+          "startMs": 14910,
+          "endMs": 15670
         },
         {
           "text": "It",
-          "startMs": 21413,
-          "endMs": 21575
+          "startMs": 15830,
+          "endMs": 15990
         },
         {
           "text": "looks",
-          "startMs": 21588,
-          "endMs": 21800
+          "startMs": 15990,
+          "endMs": 16230
         },
         {
           "text": "like",
-          "startMs": 21813,
-          "endMs": 21950
+          "startMs": 16230,
+          "endMs": 16390
         },
         {
           "text": "your",
-          "startMs": 21963,
-          "endMs": 22088
+          "startMs": 16390,
+          "endMs": 16550
         },
         {
           "text": "bag",
-          "startMs": 22100,
-          "endMs": 22438
+          "startMs": 16550,
+          "endMs": 16870
         },
         {
           "text": "missed",
-          "startMs": 22450,
-          "endMs": 22650
+          "startMs": 16870,
+          "endMs": 17150
         },
         {
           "text": "the",
-          "startMs": 22663,
-          "endMs": 22750
+          "startMs": 17150,
+          "endMs": 17270
         },
         {
           "text": "connection",
-          "startMs": 22763,
-          "endMs": 23238
+          "startMs": 17270,
+          "endMs": 17750
         },
         {
           "text": "in",
-          "startMs": 23250,
-          "endMs": 23350
+          "startMs": 17750,
+          "endMs": 17830
         },
         {
           "text": "Dallas.",
-          "startMs": 23363,
-          "endMs": 23950
+          "startMs": 17830,
+          "endMs": 18549
         },
         {
           "text": "It's",
-          "startMs": 24813,
-          "endMs": 25013
+          "startMs": 18750,
+          "endMs": 18950
         },
         {
           "text": "still",
-          "startMs": 25025,
-          "endMs": 25250
+          "startMs": 18950,
+          "endMs": 19150
         },
         {
           "text": "there.",
-          "startMs": 25263,
-          "endMs": 25650
+          "startMs": 19150,
+          "endMs": 19710
         }
       ]
     },
@@ -358,58 +358,58 @@
       "speakerId": "traveler",
       "text": "At least it's not lost. When will it get here?",
       "key": true,
-      "startMs": 27163,
-      "endMs": 30638,
+      "startMs": 20180,
+      "endMs": 23019,
       "words": [
         {
           "text": "At",
-          "startMs": 27163,
-          "endMs": 27363
+          "startMs": 20180,
+          "endMs": 20300
         },
         {
           "text": "least",
-          "startMs": 27375,
-          "endMs": 27638
+          "startMs": 20300,
+          "endMs": 20500
         },
         {
           "text": "it's",
-          "startMs": 27663,
-          "endMs": 27788
+          "startMs": 20500,
+          "endMs": 20660
         },
         {
           "text": "not",
-          "startMs": 27800,
-          "endMs": 28025
+          "startMs": 20660,
+          "endMs": 20860
         },
         {
           "text": "lost.",
-          "startMs": 28038,
-          "endMs": 28538
+          "startMs": 20860,
+          "endMs": 21580
         },
         {
           "text": "When",
-          "startMs": 29413,
-          "endMs": 29725
+          "startMs": 21860,
+          "endMs": 22100
         },
         {
           "text": "will",
-          "startMs": 29750,
-          "endMs": 29925
+          "startMs": 22100,
+          "endMs": 22260
         },
         {
           "text": "it",
-          "startMs": 29950,
-          "endMs": 30050
+          "startMs": 22260,
+          "endMs": 22340
         },
         {
           "text": "get",
-          "startMs": 30075,
-          "endMs": 30250
+          "startMs": 22340,
+          "endMs": 22539
         },
         {
           "text": "here?",
-          "startMs": 30275,
-          "endMs": 30638
+          "startMs": 22539,
+          "endMs": 23019
         }
       ]
     },
@@ -417,88 +417,88 @@
       "id": "l6",
       "speakerId": "agent",
       "text": "It should be on the first flight tomorrow morning. Can you describe it, just in case?",
-      "startMs": 32175,
-      "endMs": 37238,
+      "startMs": 23530,
+      "endMs": 27970,
       "words": [
         {
           "text": "It",
-          "startMs": 32175,
-          "endMs": 32325
+          "startMs": 23530,
+          "endMs": 23690
         },
         {
           "text": "should",
-          "startMs": 32338,
-          "endMs": 32513
+          "startMs": 23690,
+          "endMs": 23890
         },
         {
           "text": "be",
-          "startMs": 32525,
-          "endMs": 32663
+          "startMs": 23890,
+          "endMs": 23970
         },
         {
           "text": "on",
-          "startMs": 32675,
-          "endMs": 32788
+          "startMs": 23970,
+          "endMs": 24050
         },
         {
           "text": "the",
-          "startMs": 32800,
-          "endMs": 32875
+          "startMs": 24050,
+          "endMs": 24170
         },
         {
           "text": "first",
-          "startMs": 32888,
-          "endMs": 33225
+          "startMs": 24170,
+          "endMs": 24450
         },
         {
           "text": "flight",
-          "startMs": 33238,
-          "endMs": 33563
+          "startMs": 24450,
+          "endMs": 24690
         },
         {
           "text": "tomorrow",
-          "startMs": 33575,
-          "endMs": 33925
+          "startMs": 24690,
+          "endMs": 25010
         },
         {
           "text": "morning.",
-          "startMs": 33938,
-          "endMs": 34425
+          "startMs": 25010,
+          "endMs": 25730
         },
         {
           "text": "Can",
-          "startMs": 35288,
-          "endMs": 35450
+          "startMs": 25730,
+          "endMs": 25929
         },
         {
           "text": "you",
-          "startMs": 35463,
-          "endMs": 35550
+          "startMs": 25929,
+          "endMs": 26050
         },
         {
           "text": "describe",
-          "startMs": 35563,
-          "endMs": 35975
+          "startMs": 26050,
+          "endMs": 26489
         },
         {
           "text": "it,",
-          "startMs": 35988,
-          "endMs": 36175
+          "startMs": 26489,
+          "endMs": 26809
         },
         {
           "text": "just",
-          "startMs": 36288,
-          "endMs": 36563
+          "startMs": 26889,
+          "endMs": 27250
         },
         {
           "text": "in",
-          "startMs": 36575,
-          "endMs": 36675
+          "startMs": 27289,
+          "endMs": 27369
         },
         {
           "text": "case?",
-          "startMs": 36688,
-          "endMs": 37238
+          "startMs": 27369,
+          "endMs": 27970
         }
       ]
     },
@@ -506,68 +506,68 @@
       "id": "l7",
       "speakerId": "traveler",
       "text": "It's a large black suitcase with a red ribbon on the handle.",
-      "startMs": 38750,
-      "endMs": 41700,
+      "startMs": 28480,
+      "endMs": 31279,
       "words": [
         {
           "text": "It's",
-          "startMs": 38750,
-          "endMs": 38938
+          "startMs": 28480,
+          "endMs": 28680
         },
         {
           "text": "a",
-          "startMs": 38950,
-          "endMs": 39013
+          "startMs": 28680,
+          "endMs": 28760
         },
         {
           "text": "large",
-          "startMs": 39038,
-          "endMs": 39350
+          "startMs": 28760,
+          "endMs": 29080
         },
         {
           "text": "black",
-          "startMs": 39363,
-          "endMs": 39625
+          "startMs": 29080,
+          "endMs": 29360
         },
         {
           "text": "suitcase",
-          "startMs": 39650,
-          "endMs": 40163
+          "startMs": 29360,
+          "endMs": 29880
         },
         {
           "text": "with",
-          "startMs": 40188,
-          "endMs": 40338
+          "startMs": 29880,
+          "endMs": 30040
         },
         {
           "text": "a",
-          "startMs": 40363,
-          "endMs": 40413
+          "startMs": 30040,
+          "endMs": 30120
         },
         {
           "text": "red",
-          "startMs": 40438,
-          "endMs": 40675
+          "startMs": 30120,
+          "endMs": 30360
         },
         {
           "text": "ribbon",
-          "startMs": 40688,
-          "endMs": 40975
+          "startMs": 30360,
+          "endMs": 30640
         },
         {
           "text": "on",
-          "startMs": 41000,
-          "endMs": 41113
+          "startMs": 30640,
+          "endMs": 30720
         },
         {
           "text": "the",
-          "startMs": 41138,
-          "endMs": 41200
+          "startMs": 30720,
+          "endMs": 30839
         },
         {
           "text": "handle.",
-          "startMs": 41225,
-          "endMs": 41700
+          "startMs": 30839,
+          "endMs": 31279
         }
       ]
     },
@@ -575,78 +575,78 @@
       "id": "l8",
       "speakerId": "agent",
       "text": "Got it. Where are you staying? We'll deliver it to you, free of charge.",
-      "startMs": 43213,
-      "endMs": 48850,
+      "startMs": 31880,
+      "endMs": 35960,
       "words": [
         {
           "text": "Got",
-          "startMs": 43213,
-          "endMs": 43475
+          "startMs": 31880,
+          "endMs": 32120
         },
         {
           "text": "it.",
-          "startMs": 43488,
-          "endMs": 43775
+          "startMs": 32120,
+          "endMs": 32240
         },
         {
           "text": "Where",
-          "startMs": 44638,
-          "endMs": 44863
+          "startMs": 32800,
+          "endMs": 33000
         },
         {
           "text": "are",
-          "startMs": 44875,
-          "endMs": 44988
+          "startMs": 33000,
+          "endMs": 33120
         },
         {
           "text": "you",
-          "startMs": 45000,
-          "endMs": 45100
+          "startMs": 33120,
+          "endMs": 33240
         },
         {
           "text": "staying?",
-          "startMs": 45113,
-          "endMs": 45650
+          "startMs": 33240,
+          "endMs": 33680
         },
         {
           "text": "We'll",
-          "startMs": 46513,
-          "endMs": 46713
+          "startMs": 33960,
+          "endMs": 34159
         },
         {
           "text": "deliver",
-          "startMs": 46725,
-          "endMs": 47100
+          "startMs": 34159,
+          "endMs": 34520
         },
         {
           "text": "it",
-          "startMs": 47113,
-          "endMs": 47213
+          "startMs": 34520,
+          "endMs": 34600
         },
         {
           "text": "to",
-          "startMs": 47225,
-          "endMs": 47325
+          "startMs": 34600,
+          "endMs": 34679
         },
         {
           "text": "you,",
-          "startMs": 47338,
-          "endMs": 47650
+          "startMs": 34679,
+          "endMs": 35040
         },
         {
           "text": "free",
-          "startMs": 47863,
-          "endMs": 48075
+          "startMs": 35080,
+          "endMs": 35360
         },
         {
           "text": "of",
-          "startMs": 48088,
-          "endMs": 48188
+          "startMs": 35360,
+          "endMs": 35440
         },
         {
           "text": "charge.",
-          "startMs": 48200,
-          "endMs": 48850
+          "startMs": 35440,
+          "endMs": 35960
         }
       ]
     },
@@ -655,53 +655,53 @@
       "speakerId": "traveler",
       "text": "The Harbor Hotel downtown. Here's my phone number too.",
       "key": true,
-      "startMs": 50363,
-      "endMs": 54438,
+      "startMs": 36580,
+      "endMs": 39899,
       "words": [
         {
           "text": "The",
-          "startMs": 50363,
-          "endMs": 50513
+          "startMs": 36580,
+          "endMs": 36780
         },
         {
           "text": "Harbor",
-          "startMs": 50538,
-          "endMs": 50913
+          "startMs": 36780,
+          "endMs": 37180
         },
         {
           "text": "Hotel",
-          "startMs": 50938,
-          "endMs": 51388
+          "startMs": 37180,
+          "endMs": 37580
         },
         {
           "text": "downtown.",
-          "startMs": 51413,
-          "endMs": 52075
+          "startMs": 37580,
+          "endMs": 38300
         },
         {
           "text": "Here's",
-          "startMs": 52950,
-          "endMs": 53238
+          "startMs": 38460,
+          "endMs": 38820
         },
         {
           "text": "my",
-          "startMs": 53263,
-          "endMs": 53413
+          "startMs": 38820,
+          "endMs": 38979
         },
         {
           "text": "phone",
-          "startMs": 53438,
-          "endMs": 53713
+          "startMs": 38979,
+          "endMs": 39180
         },
         {
           "text": "number",
-          "startMs": 53738,
-          "endMs": 54050
+          "startMs": 39180,
+          "endMs": 39419
         },
         {
           "text": "too.",
-          "startMs": 54075,
-          "endMs": 54438
+          "startMs": 39419,
+          "endMs": 39899
         }
       ]
     },
@@ -709,88 +709,88 @@
       "id": "l10",
       "speakerId": "agent",
       "text": "Perfect. You'll get a text when it's on the way. Do you need anything for tonight?",
-      "startMs": 55963,
-      "endMs": 61738,
+      "startMs": 40470,
+      "endMs": 44830,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 55963,
-          "endMs": 56625
+          "startMs": 40470,
+          "endMs": 41310
         },
         {
           "text": "You'll",
-          "startMs": 57488,
-          "endMs": 57700
+          "startMs": 41350,
+          "endMs": 41590
         },
         {
           "text": "get",
-          "startMs": 57713,
-          "endMs": 57863
+          "startMs": 41590,
+          "endMs": 41710
         },
         {
           "text": "a",
-          "startMs": 57875,
-          "endMs": 57938
+          "startMs": 41710,
+          "endMs": 41750
         },
         {
           "text": "text",
-          "startMs": 57950,
-          "endMs": 58400
+          "startMs": 41750,
+          "endMs": 42110
         },
         {
           "text": "when",
-          "startMs": 58413,
-          "endMs": 58513
+          "startMs": 42110,
+          "endMs": 42270
         },
         {
           "text": "it's",
-          "startMs": 58525,
-          "endMs": 58675
+          "startMs": 42270,
+          "endMs": 42390
         },
         {
           "text": "on",
-          "startMs": 58688,
-          "endMs": 58825
+          "startMs": 42390,
+          "endMs": 42470
         },
         {
           "text": "the",
-          "startMs": 58838,
-          "endMs": 58913
+          "startMs": 42470,
+          "endMs": 42590
         },
         {
           "text": "way.",
-          "startMs": 58925,
-          "endMs": 59300
+          "startMs": 42590,
+          "endMs": 43110
         },
         {
           "text": "Do",
-          "startMs": 60163,
-          "endMs": 60275
+          "startMs": 43470,
+          "endMs": 43550
         },
         {
           "text": "you",
-          "startMs": 60288,
-          "endMs": 60375
+          "startMs": 43550,
+          "endMs": 43670
         },
         {
           "text": "need",
-          "startMs": 60388,
-          "endMs": 60563
+          "startMs": 43670,
+          "endMs": 43829
         },
         {
           "text": "anything",
-          "startMs": 60575,
-          "endMs": 61013
+          "startMs": 43829,
+          "endMs": 44150
         },
         {
           "text": "for",
-          "startMs": 61025,
-          "endMs": 61163
+          "startMs": 44150,
+          "endMs": 44269
         },
         {
           "text": "tonight?",
-          "startMs": 61175,
-          "endMs": 61738
+          "startMs": 44269,
+          "endMs": 44830
         }
       ]
     },
@@ -798,53 +798,53 @@
       "id": "l11",
       "speakerId": "traveler",
       "text": "Actually, yes. All my things are in that bag.",
-      "startMs": 63250,
-      "endMs": 66975,
+      "startMs": 45280,
+      "endMs": 48280,
       "words": [
         {
           "text": "Actually,",
-          "startMs": 63250,
-          "endMs": 63850
+          "startMs": 45280,
+          "endMs": 45720
         },
         {
           "text": "yes.",
-          "startMs": 64025,
-          "endMs": 64500
+          "startMs": 45720,
+          "endMs": 46520
         },
         {
           "text": "All",
-          "startMs": 65363,
-          "endMs": 65575
+          "startMs": 46720,
+          "endMs": 46960
         },
         {
           "text": "my",
-          "startMs": 65588,
-          "endMs": 65738
+          "startMs": 46960,
+          "endMs": 47160
         },
         {
           "text": "things",
-          "startMs": 65763,
-          "endMs": 66088
+          "startMs": 47160,
+          "endMs": 47480
         },
         {
           "text": "are",
-          "startMs": 66113,
-          "endMs": 66238
+          "startMs": 47480,
+          "endMs": 47599
         },
         {
           "text": "in",
-          "startMs": 66263,
-          "endMs": 66338
+          "startMs": 47599,
+          "endMs": 47719
         },
         {
           "text": "that",
-          "startMs": 66363,
-          "endMs": 66563
+          "startMs": 47719,
+          "endMs": 47920
         },
         {
           "text": "bag.",
-          "startMs": 66588,
-          "endMs": 66975
+          "startMs": 47920,
+          "endMs": 48280
         }
       ]
     },
@@ -852,103 +852,103 @@
       "id": "l12",
       "speakerId": "agent",
       "text": "Here's an overnight kit with a toothbrush and toiletries. You can also buy basics and send us the receipts.",
-      "startMs": 68513,
-      "endMs": 74975,
+      "startMs": 48930,
+      "endMs": 55290,
       "words": [
         {
           "text": "Here's",
-          "startMs": 68513,
-          "endMs": 68813
+          "startMs": 48930,
+          "endMs": 49170
         },
         {
           "text": "an",
-          "startMs": 68825,
-          "endMs": 68938
+          "startMs": 49170,
+          "endMs": 49290
         },
         {
           "text": "overnight",
-          "startMs": 68950,
-          "endMs": 69375
+          "startMs": 49290,
+          "endMs": 49810
         },
         {
           "text": "kit",
-          "startMs": 69388,
-          "endMs": 69725
+          "startMs": 49810,
+          "endMs": 50130
         },
         {
           "text": "with",
-          "startMs": 69738,
-          "endMs": 69850
+          "startMs": 50130,
+          "endMs": 50330
         },
         {
           "text": "a",
-          "startMs": 69863,
-          "endMs": 69925
+          "startMs": 50330,
+          "endMs": 50410
         },
         {
           "text": "toothbrush",
-          "startMs": 69938,
-          "endMs": 70463
+          "startMs": 50410,
+          "endMs": 51090
         },
         {
           "text": "and",
-          "startMs": 70475,
-          "endMs": 70563
+          "startMs": 51090,
+          "endMs": 51329
         },
         {
           "text": "toiletries.",
-          "startMs": 70575,
-          "endMs": 71413
+          "startMs": 51329,
+          "endMs": 52130
         },
         {
           "text": "You",
-          "startMs": 72275,
-          "endMs": 72438
+          "startMs": 52289,
+          "endMs": 52530
         },
         {
           "text": "can",
-          "startMs": 72450,
-          "endMs": 72588
+          "startMs": 52530,
+          "endMs": 52729
         },
         {
           "text": "also",
-          "startMs": 72600,
-          "endMs": 72875
+          "startMs": 52729,
+          "endMs": 53130
         },
         {
           "text": "buy",
-          "startMs": 72888,
-          "endMs": 73013
+          "startMs": 53130,
+          "endMs": 53370
         },
         {
           "text": "basics",
-          "startMs": 73025,
-          "endMs": 73575
+          "startMs": 53370,
+          "endMs": 53890
         },
         {
           "text": "and",
-          "startMs": 73588,
-          "endMs": 73813
+          "startMs": 53890,
+          "endMs": 54170
         },
         {
           "text": "send",
-          "startMs": 73825,
-          "endMs": 74050
+          "startMs": 54170,
+          "endMs": 54410
         },
         {
           "text": "us",
-          "startMs": 74063,
-          "endMs": 74175
+          "startMs": 54410,
+          "endMs": 54530
         },
         {
           "text": "the",
-          "startMs": 74188,
-          "endMs": 74275
+          "startMs": 54530,
+          "endMs": 54690
         },
         {
           "text": "receipts.",
-          "startMs": 74288,
-          "endMs": 74975
+          "startMs": 54690,
+          "endMs": 55290
         }
       ]
     },
@@ -957,48 +957,48 @@
       "speakerId": "traveler",
       "text": "That's a relief. Thanks for being so helpful.",
       "key": true,
-      "startMs": 76488,
-      "endMs": 79975,
+      "startMs": 55880,
+      "endMs": 58400,
       "words": [
         {
           "text": "That's",
-          "startMs": 76488,
-          "endMs": 76800
+          "startMs": 55880,
+          "endMs": 56120
         },
         {
           "text": "a",
-          "startMs": 76825,
-          "endMs": 76888
+          "startMs": 56120,
+          "endMs": 56160
         },
         {
           "text": "relief.",
-          "startMs": 76900,
-          "endMs": 77525
+          "startMs": 56160,
+          "endMs": 56840
         },
         {
           "text": "Thanks",
-          "startMs": 78388,
-          "endMs": 78700
+          "startMs": 57040,
+          "endMs": 57320
         },
         {
           "text": "for",
-          "startMs": 78725,
-          "endMs": 78863
+          "startMs": 57320,
+          "endMs": 57440
         },
         {
           "text": "being",
-          "startMs": 78888,
-          "endMs": 79150
+          "startMs": 57440,
+          "endMs": 57640
         },
         {
           "text": "so",
-          "startMs": 79175,
-          "endMs": 79413
+          "startMs": 57640,
+          "endMs": 57879
         },
         {
           "text": "helpful.",
-          "startMs": 79438,
-          "endMs": 79975
+          "startMs": 57879,
+          "endMs": 58400
         }
       ]
     }
@@ -1145,5 +1145,5 @@
     "booking-a-tour"
   ],
   "nextChallenge": "missed-connection",
-  "durationMs": 80788
+  "durationMs": 58400
 }

@@ -8,7 +8,7 @@
   "scene": {
     "description": "A busy Thai restaurant at lunchtime."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "guest",
@@ -28,83 +28,83 @@
       "id": "l1",
       "speakerId": "server",
       "text": "Hi there, are you ready to order, or do you need a few more minutes?",
-      "startMs": 50,
-      "endMs": 3563,
+      "startMs": 30,
+      "endMs": 3190,
       "words": [
         {
           "text": "Hi",
-          "startMs": 50,
-          "endMs": 325
+          "startMs": 30,
+          "endMs": 190
         },
         {
           "text": "there,",
-          "startMs": 338,
-          "endMs": 650
+          "startMs": 190,
+          "endMs": 670
         },
         {
           "text": "are",
-          "startMs": 825,
-          "endMs": 913
+          "startMs": 670,
+          "endMs": 790
         },
         {
           "text": "you",
-          "startMs": 925,
-          "endMs": 1075
+          "startMs": 790,
+          "endMs": 910
         },
         {
           "text": "ready",
-          "startMs": 1088,
-          "endMs": 1300
+          "startMs": 910,
+          "endMs": 1110
         },
         {
           "text": "to",
-          "startMs": 1313,
-          "endMs": 1400
+          "startMs": 1110,
+          "endMs": 1150
         },
         {
           "text": "order,",
-          "startMs": 1413,
-          "endMs": 1788
+          "startMs": 1150,
+          "endMs": 1710
         },
         {
           "text": "or",
-          "startMs": 1988,
-          "endMs": 2100
+          "startMs": 1750,
+          "endMs": 1870
         },
         {
           "text": "do",
-          "startMs": 2113,
-          "endMs": 2200
+          "startMs": 1870,
+          "endMs": 1950
         },
         {
           "text": "you",
-          "startMs": 2213,
-          "endMs": 2338
+          "startMs": 1950,
+          "endMs": 2070
         },
         {
           "text": "need",
-          "startMs": 2350,
-          "endMs": 2538
+          "startMs": 2070,
+          "endMs": 2230
         },
         {
           "text": "a",
-          "startMs": 2550,
-          "endMs": 2588
+          "startMs": 2230,
+          "endMs": 2270
         },
         {
           "text": "few",
-          "startMs": 2600,
-          "endMs": 2800
+          "startMs": 2270,
+          "endMs": 2429
         },
         {
           "text": "more",
-          "startMs": 2813,
-          "endMs": 3038
+          "startMs": 2429,
+          "endMs": 2630
         },
         {
           "text": "minutes?",
-          "startMs": 3050,
-          "endMs": 3563
+          "startMs": 2630,
+          "endMs": 3190
         }
       ]
     },
@@ -113,83 +113,83 @@
       "speakerId": "guest",
       "text": "I think I'm ready, but I have a quick question first. I'm allergic to peanuts.",
       "key": true,
-      "startMs": 5088,
-      "endMs": 10225,
+      "startMs": 3730,
+      "endMs": 8090,
       "words": [
         {
           "text": "I",
-          "startMs": 5088,
-          "endMs": 5250
+          "startMs": 3730,
+          "endMs": 3850
         },
         {
           "text": "think",
-          "startMs": 5263,
-          "endMs": 5525
+          "startMs": 3850,
+          "endMs": 4090
         },
         {
           "text": "I'm",
-          "startMs": 5538,
-          "endMs": 5688
+          "startMs": 4090,
+          "endMs": 4210
         },
         {
           "text": "ready,",
-          "startMs": 5700,
-          "endMs": 6000
+          "startMs": 4210,
+          "endMs": 4690
         },
         {
           "text": "but",
-          "startMs": 6163,
-          "endMs": 6313
+          "startMs": 4690,
+          "endMs": 5010
         },
         {
           "text": "I",
-          "startMs": 6325,
-          "endMs": 6388
+          "startMs": 5010,
+          "endMs": 5130
         },
         {
           "text": "have",
-          "startMs": 6400,
-          "endMs": 6575
+          "startMs": 5130,
+          "endMs": 5290
         },
         {
           "text": "a",
-          "startMs": 6588,
-          "endMs": 6663
+          "startMs": 5290,
+          "endMs": 5330
         },
         {
           "text": "quick",
-          "startMs": 6675,
-          "endMs": 6925
+          "startMs": 5330,
+          "endMs": 5530
         },
         {
           "text": "question",
-          "startMs": 6938,
-          "endMs": 7400
+          "startMs": 5530,
+          "endMs": 5890
         },
         {
           "text": "first.",
-          "startMs": 7413,
-          "endMs": 7925
+          "startMs": 5890,
+          "endMs": 6410
         },
         {
           "text": "I'm",
-          "startMs": 8788,
-          "endMs": 8975
+          "startMs": 6730,
+          "endMs": 6930
         },
         {
           "text": "allergic",
-          "startMs": 8988,
-          "endMs": 9463
+          "startMs": 6930,
+          "endMs": 7290
         },
         {
           "text": "to",
-          "startMs": 9475,
-          "endMs": 9575
+          "startMs": 7290,
+          "endMs": 7410
         },
         {
           "text": "peanuts.",
-          "startMs": 9588,
-          "endMs": 10225
+          "startMs": 7410,
+          "endMs": 8090
         }
       ]
     },
@@ -197,53 +197,53 @@
       "id": "l3",
       "speakerId": "server",
       "text": "Thanks for letting me know. How serious is it?",
-      "startMs": 11738,
-      "endMs": 14950,
+      "startMs": 8580,
+      "endMs": 11220,
       "words": [
         {
           "text": "Thanks",
-          "startMs": 11738,
-          "endMs": 12013
+          "startMs": 8580,
+          "endMs": 8820
         },
         {
           "text": "for",
-          "startMs": 12025,
-          "endMs": 12150
+          "startMs": 8820,
+          "endMs": 8940
         },
         {
           "text": "letting",
-          "startMs": 12163,
-          "endMs": 12438
+          "startMs": 8940,
+          "endMs": 9180
         },
         {
           "text": "me",
-          "startMs": 12450,
-          "endMs": 12563
+          "startMs": 9180,
+          "endMs": 9260
         },
         {
           "text": "know.",
-          "startMs": 12575,
-          "endMs": 12975
+          "startMs": 9260,
+          "endMs": 9820
         },
         {
           "text": "How",
-          "startMs": 13838,
-          "endMs": 14063
+          "startMs": 9940,
+          "endMs": 10260
         },
         {
           "text": "serious",
-          "startMs": 14075,
-          "endMs": 14588
+          "startMs": 10260,
+          "endMs": 10740
         },
         {
           "text": "is",
-          "startMs": 14600,
-          "endMs": 14775
+          "startMs": 10740,
+          "endMs": 10899
         },
         {
           "text": "it?",
-          "startMs": 14788,
-          "endMs": 14950
+          "startMs": 10899,
+          "endMs": 11220
         }
       ]
     },
@@ -252,93 +252,93 @@
       "speakerId": "guest",
       "text": "Pretty serious. Even a little bit can make me sick, so I have to be really careful.",
       "key": true,
-      "startMs": 16475,
-      "endMs": 21850,
+      "startMs": 11780,
+      "endMs": 16860,
       "words": [
         {
           "text": "Pretty",
-          "startMs": 16475,
-          "endMs": 16775
+          "startMs": 11780,
+          "endMs": 12060
         },
         {
           "text": "serious.",
-          "startMs": 16788,
-          "endMs": 17500
+          "startMs": 12060,
+          "endMs": 12780
         },
         {
           "text": "Even",
-          "startMs": 18363,
-          "endMs": 18663
+          "startMs": 12940,
+          "endMs": 13260
         },
         {
           "text": "a",
-          "startMs": 18675,
-          "endMs": 18738
+          "startMs": 13260,
+          "endMs": 13300
         },
         {
           "text": "little",
-          "startMs": 18750,
-          "endMs": 18988
+          "startMs": 13300,
+          "endMs": 13700
         },
         {
           "text": "bit",
-          "startMs": 19000,
-          "endMs": 19225
+          "startMs": 13700,
+          "endMs": 13940
         },
         {
           "text": "can",
-          "startMs": 19238,
-          "endMs": 19375
+          "startMs": 13940,
+          "endMs": 14099
         },
         {
           "text": "make",
-          "startMs": 19388,
-          "endMs": 19588
+          "startMs": 14099,
+          "endMs": 14300
         },
         {
           "text": "me",
-          "startMs": 19600,
-          "endMs": 19725
+          "startMs": 14300,
+          "endMs": 14460
         },
         {
           "text": "sick,",
-          "startMs": 19738,
-          "endMs": 20088
+          "startMs": 14460,
+          "endMs": 15020
         },
         {
           "text": "so",
-          "startMs": 20275,
-          "endMs": 20425
+          "startMs": 15020,
+          "endMs": 15219
         },
         {
           "text": "I",
-          "startMs": 20438,
-          "endMs": 20500
+          "startMs": 15219,
+          "endMs": 15260
         },
         {
           "text": "have",
-          "startMs": 20513,
-          "endMs": 20738
+          "startMs": 15260,
+          "endMs": 15460
         },
         {
           "text": "to",
-          "startMs": 20750,
-          "endMs": 20838
+          "startMs": 15460,
+          "endMs": 15539
         },
         {
           "text": "be",
-          "startMs": 20850,
-          "endMs": 21013
+          "startMs": 15539,
+          "endMs": 15820
         },
         {
           "text": "really",
-          "startMs": 21025,
-          "endMs": 21275
+          "startMs": 15820,
+          "endMs": 16260
         },
         {
           "text": "careful.",
-          "startMs": 21288,
-          "endMs": 21850
+          "startMs": 16260,
+          "endMs": 16860
         }
       ]
     },
@@ -346,88 +346,88 @@
       "id": "l5",
       "speakerId": "server",
       "text": "Got it. Our pad thai comes with peanuts on top, but we can leave them off.",
-      "startMs": 23363,
-      "endMs": 28113,
+      "startMs": 17380,
+      "endMs": 21500,
       "words": [
         {
           "text": "Got",
-          "startMs": 23363,
-          "endMs": 23638
+          "startMs": 17380,
+          "endMs": 17620
         },
         {
           "text": "it.",
-          "startMs": 23650,
-          "endMs": 23838
+          "startMs": 17620,
+          "endMs": 17740
         },
         {
           "text": "Our",
-          "startMs": 24700,
-          "endMs": 24900
+          "startMs": 18100,
+          "endMs": 18300
         },
         {
           "text": "pad",
-          "startMs": 24913,
-          "endMs": 25200
+          "startMs": 18300,
+          "endMs": 18580
         },
         {
           "text": "thai",
-          "startMs": 25213,
-          "endMs": 25425
+          "startMs": 18580,
+          "endMs": 18820
         },
         {
           "text": "comes",
-          "startMs": 25438,
-          "endMs": 25700
+          "startMs": 18820,
+          "endMs": 19100
         },
         {
           "text": "with",
-          "startMs": 25713,
-          "endMs": 25863
+          "startMs": 19100,
+          "endMs": 19260
         },
         {
           "text": "peanuts",
-          "startMs": 25875,
-          "endMs": 26225
+          "startMs": 19260,
+          "endMs": 19659
         },
         {
           "text": "on",
-          "startMs": 26238,
-          "endMs": 26363
+          "startMs": 19659,
+          "endMs": 19819
         },
         {
           "text": "top,",
-          "startMs": 26375,
-          "endMs": 26700
+          "startMs": 19819,
+          "endMs": 20299
         },
         {
           "text": "but",
-          "startMs": 26863,
-          "endMs": 27013
+          "startMs": 20299,
+          "endMs": 20500
         },
         {
           "text": "we",
-          "startMs": 27025,
-          "endMs": 27138
+          "startMs": 20500,
+          "endMs": 20620
         },
         {
           "text": "can",
-          "startMs": 27150,
-          "endMs": 27288
+          "startMs": 20620,
+          "endMs": 20739
         },
         {
           "text": "leave",
-          "startMs": 27300,
-          "endMs": 27538
+          "startMs": 20739,
+          "endMs": 20940
         },
         {
           "text": "them",
-          "startMs": 27550,
-          "endMs": 27700
+          "startMs": 20940,
+          "endMs": 21100
         },
         {
           "text": "off.",
-          "startMs": 27713,
-          "endMs": 28113
+          "startMs": 21100,
+          "endMs": 21500
         }
       ]
     },
@@ -436,68 +436,68 @@
       "speakerId": "guest",
       "text": "Is it cooked in peanut oil, though? Sometimes that's the hidden part.",
       "key": true,
-      "startMs": 29625,
-      "endMs": 34063,
+      "startMs": 21930,
+      "endMs": 25729,
       "words": [
         {
           "text": "Is",
-          "startMs": 29625,
-          "endMs": 29788
+          "startMs": 21930,
+          "endMs": 22130
         },
         {
           "text": "it",
-          "startMs": 29800,
-          "endMs": 29925
+          "startMs": 22130,
+          "endMs": 22210
         },
         {
           "text": "cooked",
-          "startMs": 29938,
-          "endMs": 30213
+          "startMs": 22210,
+          "endMs": 22570
         },
         {
           "text": "in",
-          "startMs": 30225,
-          "endMs": 30313
+          "startMs": 22570,
+          "endMs": 22730
         },
         {
           "text": "peanut",
-          "startMs": 30325,
-          "endMs": 30663
+          "startMs": 22730,
+          "endMs": 23050
         },
         {
           "text": "oil,",
-          "startMs": 30675,
-          "endMs": 31050
+          "startMs": 23050,
+          "endMs": 23290
         },
         {
           "text": "though?",
-          "startMs": 31150,
-          "endMs": 31500
+          "startMs": 23290,
+          "endMs": 23650
         },
         {
           "text": "Sometimes",
-          "startMs": 32375,
-          "endMs": 33025
+          "startMs": 23929,
+          "endMs": 24570
         },
         {
           "text": "that's",
-          "startMs": 33038,
-          "endMs": 33250
+          "startMs": 24570,
+          "endMs": 24809
         },
         {
           "text": "the",
-          "startMs": 33263,
-          "endMs": 33350
+          "startMs": 24809,
+          "endMs": 24930
         },
         {
           "text": "hidden",
-          "startMs": 33363,
-          "endMs": 33625
+          "startMs": 24930,
+          "endMs": 25170
         },
         {
           "text": "part.",
-          "startMs": 33638,
-          "endMs": 34063
+          "startMs": 25170,
+          "endMs": 25729
         }
       ]
     },
@@ -506,68 +506,68 @@
       "speakerId": "server",
       "text": "Good question. Let me double-check with the kitchen. I'd rather be sure.",
       "direction": "pause",
-      "startMs": 36275,
-      "endMs": 41500,
+      "startMs": 26830,
+      "endMs": 30950,
       "words": [
         {
           "text": "Good",
-          "startMs": 36275,
-          "endMs": 36550
+          "startMs": 26830,
+          "endMs": 27110
         },
         {
           "text": "question.",
-          "startMs": 36563,
-          "endMs": 37138
+          "startMs": 27110,
+          "endMs": 27750
         },
         {
           "text": "Let",
-          "startMs": 38000,
-          "endMs": 38188
+          "startMs": 27950,
+          "endMs": 28150
         },
         {
           "text": "me",
-          "startMs": 38200,
-          "endMs": 38313
+          "startMs": 28150,
+          "endMs": 28270
         },
         {
           "text": "double-check",
-          "startMs": 38325,
-          "endMs": 38863
+          "startMs": 28270,
+          "endMs": 28790
         },
         {
           "text": "with",
-          "startMs": 38875,
-          "endMs": 38988
+          "startMs": 28790,
+          "endMs": 28950
         },
         {
           "text": "the",
-          "startMs": 39000,
-          "endMs": 39075
+          "startMs": 28950,
+          "endMs": 29030
         },
         {
           "text": "kitchen.",
-          "startMs": 39088,
-          "endMs": 39575
+          "startMs": 29030,
+          "endMs": 29550
         },
         {
           "text": "I'd",
-          "startMs": 40438,
-          "endMs": 40663
+          "startMs": 29789,
+          "endMs": 29950
         },
         {
           "text": "rather",
-          "startMs": 40675,
-          "endMs": 40913
+          "startMs": 29950,
+          "endMs": 30189
         },
         {
           "text": "be",
-          "startMs": 40925,
-          "endMs": 41038
+          "startMs": 30189,
+          "endMs": 30310
         },
         {
           "text": "sure.",
-          "startMs": 41050,
-          "endMs": 41500
+          "startMs": 30310,
+          "endMs": 30950
         }
       ]
     },
@@ -575,113 +575,113 @@
       "id": "l8",
       "speakerId": "server",
       "text": "Okay, the chef says the pad thai uses peanut oil, but the green curry doesn't. It's made in a separate pan.",
-      "startMs": 43013,
-      "endMs": 49875,
+      "startMs": 31380,
+      "endMs": 37300,
       "words": [
         {
           "text": "Okay,",
-          "startMs": 43013,
-          "endMs": 43463
+          "startMs": 31380,
+          "endMs": 31780
         },
         {
           "text": "the",
-          "startMs": 43700,
-          "endMs": 43813
+          "startMs": 31980,
+          "endMs": 32140
         },
         {
           "text": "chef",
-          "startMs": 43825,
-          "endMs": 44125
+          "startMs": 32140,
+          "endMs": 32340
         },
         {
           "text": "says",
-          "startMs": 44138,
-          "endMs": 44388
+          "startMs": 32340,
+          "endMs": 32580
         },
         {
           "text": "the",
-          "startMs": 44400,
-          "endMs": 44500
+          "startMs": 32580,
+          "endMs": 32740
         },
         {
           "text": "pad",
-          "startMs": 44513,
-          "endMs": 44800
+          "startMs": 32740,
+          "endMs": 32980
         },
         {
           "text": "thai",
-          "startMs": 44813,
-          "endMs": 45013
+          "startMs": 32980,
+          "endMs": 33220
         },
         {
           "text": "uses",
-          "startMs": 45025,
-          "endMs": 45400
+          "startMs": 33220,
+          "endMs": 33580
         },
         {
           "text": "peanut",
-          "startMs": 45413,
-          "endMs": 45750
+          "startMs": 33580,
+          "endMs": 33900
         },
         {
           "text": "oil,",
-          "startMs": 45763,
-          "endMs": 46075
+          "startMs": 33900,
+          "endMs": 34299
         },
         {
           "text": "but",
-          "startMs": 46238,
-          "endMs": 46363
+          "startMs": 34299,
+          "endMs": 34420
         },
         {
           "text": "the",
-          "startMs": 46375,
-          "endMs": 46463
+          "startMs": 34420,
+          "endMs": 34540
         },
         {
           "text": "green",
-          "startMs": 46475,
-          "endMs": 46775
+          "startMs": 34540,
+          "endMs": 34819
         },
         {
           "text": "curry",
-          "startMs": 46788,
-          "endMs": 47100
+          "startMs": 34819,
+          "endMs": 35179
         },
         {
           "text": "doesn't.",
-          "startMs": 47113,
-          "endMs": 47500
+          "startMs": 35179,
+          "endMs": 35820
         },
         {
           "text": "It's",
-          "startMs": 48363,
-          "endMs": 48575
+          "startMs": 35900,
+          "endMs": 36140
         },
         {
           "text": "made",
-          "startMs": 48588,
-          "endMs": 48825
+          "startMs": 36140,
+          "endMs": 36300
         },
         {
           "text": "in",
-          "startMs": 48838,
-          "endMs": 48938
+          "startMs": 36300,
+          "endMs": 36380
         },
         {
           "text": "a",
-          "startMs": 48950,
-          "endMs": 49000
+          "startMs": 36380,
+          "endMs": 36460
         },
         {
           "text": "separate",
-          "startMs": 49013,
-          "endMs": 49413
+          "startMs": 36460,
+          "endMs": 36860
         },
         {
           "text": "pan.",
-          "startMs": 49425,
-          "endMs": 49875
+          "startMs": 36860,
+          "endMs": 37300
         }
       ]
     },
@@ -690,58 +690,58 @@
       "speakerId": "guest",
       "text": "Then I'll go with the green curry, please. Medium spicy.",
       "key": true,
-      "startMs": 51400,
-      "endMs": 55650,
+      "startMs": 37880,
+      "endMs": 40600,
       "words": [
         {
           "text": "Then",
-          "startMs": 51400,
-          "endMs": 51650
+          "startMs": 37880,
+          "endMs": 38040
         },
         {
           "text": "I'll",
-          "startMs": 51663,
-          "endMs": 51800
+          "startMs": 38040,
+          "endMs": 38160
         },
         {
           "text": "go",
-          "startMs": 51813,
-          "endMs": 51988
+          "startMs": 38160,
+          "endMs": 38240
         },
         {
           "text": "with",
-          "startMs": 52000,
-          "endMs": 52125
+          "startMs": 38240,
+          "endMs": 38400
         },
         {
           "text": "the",
-          "startMs": 52138,
-          "endMs": 52225
+          "startMs": 38400,
+          "endMs": 38480
         },
         {
           "text": "green",
-          "startMs": 52238,
-          "endMs": 52513
+          "startMs": 38480,
+          "endMs": 38680
         },
         {
           "text": "curry,",
-          "startMs": 52525,
-          "endMs": 52875
+          "startMs": 38680,
+          "endMs": 38960
         },
         {
           "text": "please.",
-          "startMs": 53063,
-          "endMs": 53600
+          "startMs": 38960,
+          "endMs": 39480
         },
         {
           "text": "Medium",
-          "startMs": 54463,
-          "endMs": 54988
+          "startMs": 39640,
+          "endMs": 40000
         },
         {
           "text": "spicy.",
-          "startMs": 55000,
-          "endMs": 55650
+          "startMs": 40000,
+          "endMs": 40600
         }
       ]
     },
@@ -749,103 +749,103 @@
       "id": "l10",
       "speakerId": "server",
       "text": "Perfect. I'll put a note on your order so the kitchen knows it's an allergy, not just a preference.",
-      "startMs": 57175,
-      "endMs": 63038,
+      "startMs": 41180,
+      "endMs": 46180,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 57175,
-          "endMs": 57825
+          "startMs": 41180,
+          "endMs": 41820
         },
         {
           "text": "I'll",
-          "startMs": 58675,
-          "endMs": 58900
+          "startMs": 42020,
+          "endMs": 42140
         },
         {
           "text": "put",
-          "startMs": 58913,
-          "endMs": 59050
+          "startMs": 42140,
+          "endMs": 42300
         },
         {
           "text": "a",
-          "startMs": 59063,
-          "endMs": 59088
+          "startMs": 42300,
+          "endMs": 42340
         },
         {
           "text": "note",
-          "startMs": 59100,
-          "endMs": 59338
+          "startMs": 42340,
+          "endMs": 42540
         },
         {
           "text": "on",
-          "startMs": 59350,
-          "endMs": 59475
+          "startMs": 42540,
+          "endMs": 42620
         },
         {
           "text": "your",
-          "startMs": 59488,
-          "endMs": 59638
+          "startMs": 42620,
+          "endMs": 42780
         },
         {
           "text": "order",
-          "startMs": 59650,
-          "endMs": 59950
+          "startMs": 42780,
+          "endMs": 43060
         },
         {
           "text": "so",
-          "startMs": 59963,
-          "endMs": 60113
+          "startMs": 43060,
+          "endMs": 43179
         },
         {
           "text": "the",
-          "startMs": 60125,
-          "endMs": 60238
+          "startMs": 43179,
+          "endMs": 43340
         },
         {
           "text": "kitchen",
-          "startMs": 60250,
-          "endMs": 60613
+          "startMs": 43340,
+          "endMs": 43660
         },
         {
           "text": "knows",
-          "startMs": 60625,
-          "endMs": 60913
+          "startMs": 43660,
+          "endMs": 43939
         },
         {
           "text": "it's",
-          "startMs": 60925,
-          "endMs": 61075
+          "startMs": 43939,
+          "endMs": 44099
         },
         {
           "text": "an",
-          "startMs": 61088,
-          "endMs": 61213
+          "startMs": 44099,
+          "endMs": 44180
         },
         {
           "text": "allergy,",
-          "startMs": 61225,
-          "endMs": 61700
+          "startMs": 44180,
+          "endMs": 44979
         },
         {
           "text": "not",
-          "startMs": 61913,
-          "endMs": 62138
+          "startMs": 44979,
+          "endMs": 45220
         },
         {
           "text": "just",
-          "startMs": 62150,
-          "endMs": 62350
+          "startMs": 45220,
+          "endMs": 45420
         },
         {
           "text": "a",
-          "startMs": 62363,
-          "endMs": 62413
+          "startMs": 45420,
+          "endMs": 45460
         },
         {
           "text": "preference.",
-          "startMs": 62425,
-          "endMs": 63038
+          "startMs": 45460,
+          "endMs": 46180
         }
       ]
     },
@@ -853,68 +853,68 @@
       "id": "l11",
       "speakerId": "guest",
       "text": "I really appreciate that. A lot of places don't take it seriously.",
-      "startMs": 64550,
-      "endMs": 69350,
+      "startMs": 46730,
+      "endMs": 50850,
       "words": [
         {
           "text": "I",
-          "startMs": 64550,
-          "endMs": 64713
+          "startMs": 46730,
+          "endMs": 46890
         },
         {
           "text": "really",
-          "startMs": 64725,
-          "endMs": 65075
+          "startMs": 46890,
+          "endMs": 47130
         },
         {
           "text": "appreciate",
-          "startMs": 65088,
-          "endMs": 65700
+          "startMs": 47130,
+          "endMs": 47570
         },
         {
           "text": "that.",
-          "startMs": 65713,
-          "endMs": 66125
+          "startMs": 47570,
+          "endMs": 48210
         },
         {
           "text": "A",
-          "startMs": 67000,
-          "endMs": 67138
+          "startMs": 48610,
+          "endMs": 48729
         },
         {
           "text": "lot",
-          "startMs": 67150,
-          "endMs": 67388
+          "startMs": 48729,
+          "endMs": 48930
         },
         {
           "text": "of",
-          "startMs": 67400,
-          "endMs": 67488
+          "startMs": 48930,
+          "endMs": 49049
         },
         {
           "text": "places",
-          "startMs": 67500,
-          "endMs": 68000
+          "startMs": 49049,
+          "endMs": 49450
         },
         {
           "text": "don't",
-          "startMs": 68013,
-          "endMs": 68275
+          "startMs": 49450,
+          "endMs": 49730
         },
         {
           "text": "take",
-          "startMs": 68288,
-          "endMs": 68488
+          "startMs": 49730,
+          "endMs": 49930
         },
         {
           "text": "it",
-          "startMs": 68500,
-          "endMs": 68613
+          "startMs": 49930,
+          "endMs": 50009
         },
         {
           "text": "seriously.",
-          "startMs": 68625,
-          "endMs": 69350
+          "startMs": 50009,
+          "endMs": 50850
         }
       ]
     },
@@ -923,63 +923,63 @@
       "speakerId": "server",
       "text": "Of course. Better safe than sorry. I'll bring it right out.",
       "key": true,
-      "startMs": 70875,
-      "endMs": 75763,
+      "startMs": 51470,
+      "endMs": 54829,
       "words": [
         {
           "text": "Of",
-          "startMs": 70875,
-          "endMs": 71063
+          "startMs": 51470,
+          "endMs": 51590
         },
         {
           "text": "course.",
-          "startMs": 71075,
-          "endMs": 71625
+          "startMs": 51590,
+          "endMs": 52350
         },
         {
           "text": "Better",
-          "startMs": 72500,
-          "endMs": 72825
+          "startMs": 52390,
+          "endMs": 52630
         },
         {
           "text": "safe",
-          "startMs": 72838,
-          "endMs": 73125
+          "startMs": 52630,
+          "endMs": 52870
         },
         {
           "text": "than",
-          "startMs": 73138,
-          "endMs": 73288
+          "startMs": 52870,
+          "endMs": 53030
         },
         {
           "text": "sorry.",
-          "startMs": 73300,
-          "endMs": 73800
+          "startMs": 53030,
+          "endMs": 53670
         },
         {
           "text": "I'll",
-          "startMs": 74663,
-          "endMs": 74888
+          "startMs": 53829,
+          "endMs": 53950
         },
         {
           "text": "bring",
-          "startMs": 74900,
-          "endMs": 75138
+          "startMs": 53950,
+          "endMs": 54150
         },
         {
           "text": "it",
-          "startMs": 75150,
-          "endMs": 75250
+          "startMs": 54150,
+          "endMs": 54229
         },
         {
           "text": "right",
-          "startMs": 75263,
-          "endMs": 75463
+          "startMs": 54229,
+          "endMs": 54430
         },
         {
           "text": "out.",
-          "startMs": 75475,
-          "endMs": 75763
+          "startMs": 54430,
+          "endMs": 54829
         }
       ]
     }
@@ -1126,5 +1126,5 @@
     "sending-food-back"
   ],
   "nextChallenge": "catering-an-event",
-  "durationMs": 76575
+  "durationMs": 54700
 }

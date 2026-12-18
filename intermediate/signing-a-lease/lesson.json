@@ -8,7 +8,7 @@
   "scene": {
     "description": "A leasing office in an apartment complex."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "renter",
@@ -28,53 +28,53 @@
       "id": "l1",
       "speakerId": "agent",
       "text": "So, you liked the one-bedroom on the third floor?",
-      "startMs": 50,
-      "endMs": 2650,
+      "startMs": 30,
+      "endMs": 2630,
       "words": [
         {
           "text": "So,",
-          "startMs": 50,
-          "endMs": 400
+          "startMs": 30,
+          "endMs": 510
         },
         {
           "text": "you",
-          "startMs": 675,
-          "endMs": 788
+          "startMs": 630,
+          "endMs": 870
         },
         {
           "text": "liked",
-          "startMs": 800,
-          "endMs": 1025
+          "startMs": 870,
+          "endMs": 1110
         },
         {
           "text": "the",
-          "startMs": 1038,
-          "endMs": 1100
+          "startMs": 1110,
+          "endMs": 1230
         },
         {
           "text": "one-bedroom",
-          "startMs": 1113,
-          "endMs": 1675
+          "startMs": 1230,
+          "endMs": 1750
         },
         {
           "text": "on",
-          "startMs": 1688,
-          "endMs": 1788
+          "startMs": 1750,
+          "endMs": 1830
         },
         {
           "text": "the",
-          "startMs": 1800,
-          "endMs": 1863
+          "startMs": 1830,
+          "endMs": 1950
         },
         {
           "text": "third",
-          "startMs": 1875,
-          "endMs": 2150
+          "startMs": 1950,
+          "endMs": 2190
         },
         {
           "text": "floor?",
-          "startMs": 2163,
-          "endMs": 2650
+          "startMs": 2190,
+          "endMs": 2630
         }
       ]
     },
@@ -83,68 +83,68 @@
       "speakerId": "renter",
       "text": "I did. Before I sign anything, though, I have a few questions.",
       "key": true,
-      "startMs": 4175,
-      "endMs": 8950,
+      "startMs": 3180,
+      "endMs": 6780,
       "words": [
         {
           "text": "I",
-          "startMs": 4175,
-          "endMs": 4338
+          "startMs": 3180,
+          "endMs": 3340
         },
         {
           "text": "did.",
-          "startMs": 4350,
-          "endMs": 4763
+          "startMs": 3340,
+          "endMs": 3860
         },
         {
           "text": "Before",
-          "startMs": 5625,
-          "endMs": 6000
+          "startMs": 4020,
+          "endMs": 4460
         },
         {
           "text": "I",
-          "startMs": 6013,
-          "endMs": 6100
+          "startMs": 4460,
+          "endMs": 4500
         },
         {
           "text": "sign",
-          "startMs": 6113,
-          "endMs": 6388
+          "startMs": 4500,
+          "endMs": 4700
         },
         {
           "text": "anything,",
-          "startMs": 6400,
-          "endMs": 6938
+          "startMs": 4700,
+          "endMs": 5060
         },
         {
           "text": "though,",
-          "startMs": 7100,
-          "endMs": 7438
+          "startMs": 5060,
+          "endMs": 5459
         },
         {
           "text": "I",
-          "startMs": 7600,
-          "endMs": 7713
+          "startMs": 5499,
+          "endMs": 5619
         },
         {
           "text": "have",
-          "startMs": 7725,
-          "endMs": 7850
+          "startMs": 5619,
+          "endMs": 5740
         },
         {
           "text": "a",
-          "startMs": 7863,
-          "endMs": 7925
+          "startMs": 5740,
+          "endMs": 5820
         },
         {
           "text": "few",
-          "startMs": 7938,
-          "endMs": 8125
+          "startMs": 5820,
+          "endMs": 5979
         },
         {
           "text": "questions.",
-          "startMs": 8138,
-          "endMs": 8950
+          "startMs": 5979,
+          "endMs": 6780
         }
       ]
     },
@@ -152,83 +152,83 @@
       "id": "l3",
       "speakerId": "agent",
       "text": "Of course. Ask away. It's much better to ask now than to be surprised later.",
-      "startMs": 10463,
-      "endMs": 16388,
+      "startMs": 7380,
+      "endMs": 12500,
       "words": [
         {
           "text": "Of",
-          "startMs": 10463,
-          "endMs": 10650
+          "startMs": 7380,
+          "endMs": 7540
         },
         {
           "text": "course.",
-          "startMs": 10663,
-          "endMs": 11213
+          "startMs": 7540,
+          "endMs": 8260
         },
         {
           "text": "Ask",
-          "startMs": 12088,
-          "endMs": 12388
+          "startMs": 8340,
+          "endMs": 8660
         },
         {
           "text": "away.",
-          "startMs": 12400,
-          "endMs": 12850
+          "startMs": 8660,
+          "endMs": 9260
         },
         {
           "text": "It's",
-          "startMs": 13713,
-          "endMs": 13900
+          "startMs": 9379,
+          "endMs": 9620
         },
         {
           "text": "much",
-          "startMs": 13913,
-          "endMs": 14138
+          "startMs": 9620,
+          "endMs": 9860
         },
         {
           "text": "better",
-          "startMs": 14150,
-          "endMs": 14388
+          "startMs": 9860,
+          "endMs": 10100
         },
         {
           "text": "to",
-          "startMs": 14400,
-          "endMs": 14475
+          "startMs": 10100,
+          "endMs": 10179
         },
         {
           "text": "ask",
-          "startMs": 14488,
-          "endMs": 14813
+          "startMs": 10179,
+          "endMs": 10620
         },
         {
           "text": "now",
-          "startMs": 14825,
-          "endMs": 15025
+          "startMs": 10620,
+          "endMs": 11179
         },
         {
           "text": "than",
-          "startMs": 15038,
-          "endMs": 15175
+          "startMs": 11179,
+          "endMs": 11339
         },
         {
           "text": "to",
-          "startMs": 15188,
-          "endMs": 15263
+          "startMs": 11339,
+          "endMs": 11420
         },
         {
           "text": "be",
-          "startMs": 15275,
-          "endMs": 15413
+          "startMs": 11420,
+          "endMs": 11540
         },
         {
           "text": "surprised",
-          "startMs": 15425,
-          "endMs": 15988
+          "startMs": 11540,
+          "endMs": 12020
         },
         {
           "text": "later.",
-          "startMs": 16000,
-          "endMs": 16388
+          "startMs": 12020,
+          "endMs": 12500
         }
       ]
     },
@@ -237,73 +237,73 @@
       "speakerId": "renter",
       "text": "How much is the security deposit, and when do I get it back?",
       "key": true,
-      "startMs": 17900,
-      "endMs": 20988,
+      "startMs": 13080,
+      "endMs": 16240,
       "words": [
         {
           "text": "How",
-          "startMs": 17900,
-          "endMs": 18088
+          "startMs": 13080,
+          "endMs": 13280
         },
         {
           "text": "much",
-          "startMs": 18100,
-          "endMs": 18288
+          "startMs": 13280,
+          "endMs": 13440
         },
         {
           "text": "is",
-          "startMs": 18300,
-          "endMs": 18388
+          "startMs": 13440,
+          "endMs": 13520
         },
         {
           "text": "the",
-          "startMs": 18400,
-          "endMs": 18500
+          "startMs": 13520,
+          "endMs": 13640
         },
         {
           "text": "security",
-          "startMs": 18513,
-          "endMs": 19000
+          "startMs": 13640,
+          "endMs": 14040
         },
         {
           "text": "deposit,",
-          "startMs": 19013,
-          "endMs": 19613
+          "startMs": 14040,
+          "endMs": 14640
         },
         {
           "text": "and",
-          "startMs": 19813,
-          "endMs": 19900
+          "startMs": 14720,
+          "endMs": 14960
         },
         {
           "text": "when",
-          "startMs": 19913,
-          "endMs": 20063
+          "startMs": 14960,
+          "endMs": 15160
         },
         {
           "text": "do",
-          "startMs": 20075,
-          "endMs": 20175
+          "startMs": 15160,
+          "endMs": 15280
         },
         {
           "text": "I",
-          "startMs": 20188,
-          "endMs": 20263
+          "startMs": 15280,
+          "endMs": 15359
         },
         {
           "text": "get",
-          "startMs": 20275,
-          "endMs": 20438
+          "startMs": 15359,
+          "endMs": 15519
         },
         {
           "text": "it",
-          "startMs": 20450,
-          "endMs": 20525
+          "startMs": 15519,
+          "endMs": 15600
         },
         {
           "text": "back?",
-          "startMs": 20538,
-          "endMs": 20988
+          "startMs": 15600,
+          "endMs": 16240
         }
       ]
     },
@@ -311,103 +311,103 @@
       "id": "l5",
       "speakerId": "agent",
       "text": "It's one month's rent, fifteen hundred. You get it back within thirty days of moving out, minus any damage.",
-      "startMs": 22500,
-      "endMs": 29050,
+      "startMs": 16680,
+      "endMs": 22720,
       "words": [
         {
           "text": "It's",
-          "startMs": 22500,
-          "endMs": 22700
+          "startMs": 16680,
+          "endMs": 16880
         },
         {
           "text": "one",
-          "startMs": 22713,
-          "endMs": 22925
+          "startMs": 16880,
+          "endMs": 17080
         },
         {
           "text": "month's",
-          "startMs": 22938,
-          "endMs": 23225
+          "startMs": 17080,
+          "endMs": 17320
         },
         {
           "text": "rent,",
-          "startMs": 23238,
-          "endMs": 23513
+          "startMs": 17320,
+          "endMs": 17720
         },
         {
           "text": "fifteen",
-          "startMs": 23675,
-          "endMs": 24113
+          "startMs": 17760,
+          "endMs": 18280
         },
         {
           "text": "hundred.",
-          "startMs": 24125,
-          "endMs": 24563
+          "startMs": 18280,
+          "endMs": 18800
         },
         {
           "text": "You",
-          "startMs": 25438,
-          "endMs": 25625
+          "startMs": 18999,
+          "endMs": 19240
         },
         {
           "text": "get",
-          "startMs": 25638,
-          "endMs": 25763
+          "startMs": 19240,
+          "endMs": 19360
         },
         {
           "text": "it",
-          "startMs": 25775,
-          "endMs": 25875
+          "startMs": 19360,
+          "endMs": 19479
         },
         {
           "text": "back",
-          "startMs": 25888,
-          "endMs": 26125
+          "startMs": 19479,
+          "endMs": 19680
         },
         {
           "text": "within",
-          "startMs": 26138,
-          "endMs": 26425
+          "startMs": 19680,
+          "endMs": 19959
         },
         {
           "text": "thirty",
-          "startMs": 26438,
-          "endMs": 26725
+          "startMs": 19959,
+          "endMs": 20280
         },
         {
           "text": "days",
-          "startMs": 26738,
-          "endMs": 27038
+          "startMs": 20280,
+          "endMs": 20519
         },
         {
           "text": "of",
-          "startMs": 27050,
-          "endMs": 27100
+          "startMs": 20519,
+          "endMs": 20599
         },
         {
           "text": "moving",
-          "startMs": 27113,
-          "endMs": 27450
+          "startMs": 20599,
+          "endMs": 20960
         },
         {
           "text": "out,",
-          "startMs": 27463,
-          "endMs": 27713
+          "startMs": 20960,
+          "endMs": 21360
         },
         {
           "text": "minus",
-          "startMs": 27900,
-          "endMs": 28313
+          "startMs": 21520,
+          "endMs": 21920
         },
         {
           "text": "any",
-          "startMs": 28325,
-          "endMs": 28513
+          "startMs": 21920,
+          "endMs": 22120
         },
         {
           "text": "damage.",
-          "startMs": 28525,
-          "endMs": 29050
+          "startMs": 22120,
+          "endMs": 22720
         }
       ]
     },
@@ -415,53 +415,53 @@
       "id": "l6",
       "speakerId": "renter",
       "text": "Got it. Is the lease for a full year?",
-      "startMs": 30563,
-      "endMs": 33375,
+      "startMs": 23320,
+      "endMs": 25800,
       "words": [
         {
           "text": "Got",
-          "startMs": 30563,
-          "endMs": 30825
+          "startMs": 23320,
+          "endMs": 23520
         },
         {
           "text": "it.",
-          "startMs": 30838,
-          "endMs": 31125
+          "startMs": 23520,
+          "endMs": 23720
         },
         {
           "text": "Is",
-          "startMs": 31988,
-          "endMs": 32150
+          "startMs": 23960,
+          "endMs": 24240
         },
         {
           "text": "the",
-          "startMs": 32163,
-          "endMs": 32275
+          "startMs": 24240,
+          "endMs": 24400
         },
         {
           "text": "lease",
-          "startMs": 32288,
-          "endMs": 32538
+          "startMs": 24400,
+          "endMs": 24720
         },
         {
           "text": "for",
-          "startMs": 32550,
-          "endMs": 32675
+          "startMs": 24720,
+          "endMs": 24880
         },
         {
           "text": "a",
-          "startMs": 32688,
-          "endMs": 32738
+          "startMs": 24880,
+          "endMs": 24960
         },
         {
           "text": "full",
-          "startMs": 32750,
-          "endMs": 32975
+          "startMs": 24960,
+          "endMs": 25279
         },
         {
           "text": "year?",
-          "startMs": 32988,
-          "endMs": 33375
+          "startMs": 25279,
+          "endMs": 25800
         }
       ]
     },
@@ -469,93 +469,93 @@
       "id": "l7",
       "speakerId": "agent",
       "text": "Twelve months is standard, but we also have six-month leases for a hundred dollars more a month.",
-      "startMs": 34888,
-      "endMs": 39975,
+      "startMs": 26330,
+      "endMs": 30970,
       "words": [
         {
           "text": "Twelve",
-          "startMs": 34888,
-          "endMs": 35225
+          "startMs": 26330,
+          "endMs": 26570
         },
         {
           "text": "months",
-          "startMs": 35238,
-          "endMs": 35550
+          "startMs": 26570,
+          "endMs": 26850
         },
         {
           "text": "is",
-          "startMs": 35563,
-          "endMs": 35688
+          "startMs": 26850,
+          "endMs": 26930
         },
         {
           "text": "standard,",
-          "startMs": 35700,
-          "endMs": 36175
+          "startMs": 26930,
+          "endMs": 27570
         },
         {
           "text": "but",
-          "startMs": 36388,
-          "endMs": 36538
+          "startMs": 27570,
+          "endMs": 27730
         },
         {
           "text": "we",
-          "startMs": 36550,
-          "endMs": 36688
+          "startMs": 27730,
+          "endMs": 27850
         },
         {
           "text": "also",
-          "startMs": 36700,
-          "endMs": 37063
+          "startMs": 27850,
+          "endMs": 28130
         },
         {
           "text": "have",
-          "startMs": 37075,
-          "endMs": 37325
+          "startMs": 28130,
+          "endMs": 28370
         },
         {
           "text": "six-month",
-          "startMs": 37338,
-          "endMs": 37850
+          "startMs": 28370,
+          "endMs": 28890
         },
         {
           "text": "leases",
-          "startMs": 37863,
-          "endMs": 38263
+          "startMs": 28890,
+          "endMs": 29330
         },
         {
           "text": "for",
-          "startMs": 38275,
-          "endMs": 38438
+          "startMs": 29330,
+          "endMs": 29490
         },
         {
           "text": "a",
-          "startMs": 38450,
-          "endMs": 38488
+          "startMs": 29490,
+          "endMs": 29570
         },
         {
           "text": "hundred",
-          "startMs": 38500,
-          "endMs": 38875
+          "startMs": 29570,
+          "endMs": 29890
         },
         {
           "text": "dollars",
-          "startMs": 38888,
-          "endMs": 39288
+          "startMs": 29890,
+          "endMs": 30249
         },
         {
           "text": "more",
-          "startMs": 39300,
-          "endMs": 39538
+          "startMs": 30249,
+          "endMs": 30490
         },
         {
           "text": "a",
-          "startMs": 39550,
-          "endMs": 39575
+          "startMs": 30490,
+          "endMs": 30530
         },
         {
           "text": "month.",
-          "startMs": 39588,
-          "endMs": 39975
+          "startMs": 30530,
+          "endMs": 30970
         }
       ]
     },
@@ -564,43 +564,43 @@
       "speakerId": "renter",
       "text": "I'll go with twelve. Are utilities included?",
       "key": true,
-      "startMs": 41500,
-      "endMs": 44625,
+      "startMs": 31430,
+      "endMs": 33950,
       "words": [
         {
           "text": "I'll",
-          "startMs": 41500,
-          "endMs": 41675
+          "startMs": 31430,
+          "endMs": 31590
         },
         {
           "text": "go",
-          "startMs": 41688,
-          "endMs": 41813
+          "startMs": 31590,
+          "endMs": 31670
         },
         {
           "text": "with",
-          "startMs": 41825,
-          "endMs": 41975
+          "startMs": 31670,
+          "endMs": 31830
         },
         {
           "text": "twelve.",
-          "startMs": 41988,
-          "endMs": 42500
+          "startMs": 31830,
+          "endMs": 32310
         },
         {
           "text": "Are",
-          "startMs": 43363,
-          "endMs": 43513
+          "startMs": 32670,
+          "endMs": 32910
         },
         {
           "text": "utilities",
-          "startMs": 43525,
-          "endMs": 44063
+          "startMs": 32910,
+          "endMs": 33390
         },
         {
           "text": "included?",
-          "startMs": 44075,
-          "endMs": 44625
+          "startMs": 33390,
+          "endMs": 33950
         }
       ]
     },
@@ -608,63 +608,63 @@
       "id": "l9",
       "speakerId": "agent",
       "text": "Water and trash are included. Electricity and internet are on you.",
-      "startMs": 46138,
-      "endMs": 50688,
+      "startMs": 34530,
+      "endMs": 38570,
       "words": [
         {
           "text": "Water",
-          "startMs": 46138,
-          "endMs": 46588
+          "startMs": 34530,
+          "endMs": 34890
         },
         {
           "text": "and",
-          "startMs": 46600,
-          "endMs": 46700
+          "startMs": 34890,
+          "endMs": 35010
         },
         {
           "text": "trash",
-          "startMs": 46713,
-          "endMs": 47113
+          "startMs": 35010,
+          "endMs": 35370
         },
         {
           "text": "are",
-          "startMs": 47125,
-          "endMs": 47225
+          "startMs": 35370,
+          "endMs": 35490
         },
         {
           "text": "included.",
-          "startMs": 47238,
-          "endMs": 47750
+          "startMs": 35490,
+          "endMs": 36170
         },
         {
           "text": "Electricity",
-          "startMs": 48613,
-          "endMs": 49400
+          "startMs": 36370,
+          "endMs": 37130
         },
         {
           "text": "and",
-          "startMs": 49413,
-          "endMs": 49575
+          "startMs": 37130,
+          "endMs": 37329
         },
         {
           "text": "internet",
-          "startMs": 49588,
-          "endMs": 49988
+          "startMs": 37329,
+          "endMs": 37809
         },
         {
           "text": "are",
-          "startMs": 50000,
-          "endMs": 50125
+          "startMs": 37809,
+          "endMs": 38010
         },
         {
           "text": "on",
-          "startMs": 50138,
-          "endMs": 50338
+          "startMs": 38010,
+          "endMs": 38250
         },
         {
           "text": "you.",
-          "startMs": 50350,
-          "endMs": 50688
+          "startMs": 38250,
+          "endMs": 38570
         }
       ]
     },
@@ -673,53 +673,53 @@
       "speakerId": "renter",
       "text": "And if something breaks, who takes care of it?",
       "key": true,
-      "startMs": 52200,
-      "endMs": 54525,
+      "startMs": 39180,
+      "endMs": 41780,
       "words": [
         {
           "text": "And",
-          "startMs": 52200,
-          "endMs": 52375
+          "startMs": 39180,
+          "endMs": 39340
         },
         {
           "text": "if",
-          "startMs": 52388,
-          "endMs": 52475
+          "startMs": 39340,
+          "endMs": 39420
         },
         {
           "text": "something",
-          "startMs": 52488,
-          "endMs": 52838
+          "startMs": 39420,
+          "endMs": 39860
         },
         {
           "text": "breaks,",
-          "startMs": 52850,
-          "endMs": 53338
+          "startMs": 39860,
+          "endMs": 40540
         },
         {
           "text": "who",
-          "startMs": 53475,
-          "endMs": 53588
+          "startMs": 40740,
+          "endMs": 40940
         },
         {
           "text": "takes",
-          "startMs": 53600,
-          "endMs": 53913
+          "startMs": 40940,
+          "endMs": 41179
         },
         {
           "text": "care",
-          "startMs": 53925,
-          "endMs": 54138
+          "startMs": 41179,
+          "endMs": 41420
         },
         {
           "text": "of",
-          "startMs": 54150,
-          "endMs": 54238
+          "startMs": 41420,
+          "endMs": 41499
         },
         {
           "text": "it?",
-          "startMs": 54250,
-          "endMs": 54525
+          "startMs": 41499,
+          "endMs": 41780
         }
       ]
     },
@@ -727,78 +727,78 @@
       "id": "l11",
       "speakerId": "agent",
       "text": "We do. Just submit a request online, and maintenance usually comes within forty-eight hours.",
-      "startMs": 56038,
-      "endMs": 62150,
+      "startMs": 42330,
+      "endMs": 47090,
       "words": [
         {
           "text": "We",
-          "startMs": 56038,
-          "endMs": 56250
+          "startMs": 42330,
+          "endMs": 42450
         },
         {
           "text": "do.",
-          "startMs": 56263,
-          "endMs": 56675
+          "startMs": 42450,
+          "endMs": 42730
         },
         {
           "text": "Just",
-          "startMs": 57538,
-          "endMs": 57838
+          "startMs": 43050,
+          "endMs": 43290
         },
         {
           "text": "submit",
-          "startMs": 57850,
-          "endMs": 58188
+          "startMs": 43290,
+          "endMs": 43530
         },
         {
           "text": "a",
-          "startMs": 58200,
-          "endMs": 58238
+          "startMs": 43530,
+          "endMs": 43570
         },
         {
           "text": "request",
-          "startMs": 58250,
-          "endMs": 58675
+          "startMs": 43570,
+          "endMs": 43970
         },
         {
           "text": "online,",
-          "startMs": 58688,
-          "endMs": 59238
+          "startMs": 43970,
+          "endMs": 44490
         },
         {
           "text": "and",
-          "startMs": 59450,
-          "endMs": 59600
+          "startMs": 44609,
+          "endMs": 44769
         },
         {
           "text": "maintenance",
-          "startMs": 59613,
-          "endMs": 60050
+          "startMs": 44769,
+          "endMs": 45729
         },
         {
           "text": "usually",
-          "startMs": 60063,
-          "endMs": 60463
+          "startMs": 45729,
+          "endMs": 46010
         },
         {
           "text": "comes",
-          "startMs": 60475,
-          "endMs": 60788
+          "startMs": 46010,
+          "endMs": 46850
         },
         {
           "text": "within",
-          "startMs": 60800,
-          "endMs": 61075
+          "startMs": 47090,
+          "endMs": 47090
         },
         {
           "text": "forty-eight",
-          "startMs": 61088,
-          "endMs": 61575
+          "startMs": 47090,
+          "endMs": 47090
         },
         {
           "text": "hours.",
-          "startMs": 61588,
-          "endMs": 62150
+          "startMs": 47090,
+          "endMs": 47090
         }
       ]
     },
@@ -807,78 +807,78 @@
       "speakerId": "renter",
       "text": "That's good to hear. Can I read the whole lease tonight before I sign?",
       "key": true,
-      "startMs": 63663,
-      "endMs": 67688,
+      "startMs": 47480,
+      "endMs": 51000,
       "words": [
         {
           "text": "That's",
-          "startMs": 63663,
-          "endMs": 63950
+          "startMs": 47480,
+          "endMs": 47720
         },
         {
           "text": "good",
-          "startMs": 63963,
-          "endMs": 64125
+          "startMs": 47720,
+          "endMs": 47920
         },
         {
           "text": "to",
-          "startMs": 64138,
-          "endMs": 64213
+          "startMs": 47920,
+          "endMs": 48000
         },
         {
           "text": "hear.",
-          "startMs": 64225,
-          "endMs": 64638
+          "startMs": 48000,
+          "endMs": 48680
         },
         {
           "text": "Can",
-          "startMs": 65500,
-          "endMs": 65663
+          "startMs": 48760,
+          "endMs": 49000
         },
         {
           "text": "I",
-          "startMs": 65675,
-          "endMs": 65750
+          "startMs": 49000,
+          "endMs": 49080
         },
         {
           "text": "read",
-          "startMs": 65763,
-          "endMs": 65938
+          "startMs": 49080,
+          "endMs": 49280
         },
         {
           "text": "the",
-          "startMs": 65950,
-          "endMs": 66000
+          "startMs": 49280,
+          "endMs": 49400
         },
         {
           "text": "whole",
-          "startMs": 66013,
-          "endMs": 66275
+          "startMs": 49400,
+          "endMs": 49640
         },
         {
           "text": "lease",
-          "startMs": 66288,
-          "endMs": 66488
+          "startMs": 49640,
+          "endMs": 49839
         },
         {
           "text": "tonight",
-          "startMs": 66500,
-          "endMs": 66813
+          "startMs": 49839,
+          "endMs": 50120
         },
         {
           "text": "before",
-          "startMs": 66825,
-          "endMs": 67125
+          "startMs": 50120,
+          "endMs": 50439
         },
         {
           "text": "I",
-          "startMs": 67138,
-          "endMs": 67225
+          "startMs": 50439,
+          "endMs": 50480
         },
         {
           "text": "sign?",
-          "startMs": 67238,
-          "endMs": 67688
+          "startMs": 50480,
+          "endMs": 51000
         }
       ]
     },
@@ -886,63 +886,63 @@
       "id": "l13",
       "speakerId": "agent",
       "text": "Absolutely. Take your time and bring it back tomorrow. No pressure.",
-      "startMs": 69200,
-      "endMs": 74538,
+      "startMs": 51630,
+      "endMs": 56030,
       "words": [
         {
           "text": "Absolutely.",
-          "startMs": 69200,
-          "endMs": 70013
+          "startMs": 51630,
+          "endMs": 52590
         },
         {
           "text": "Take",
-          "startMs": 70863,
-          "endMs": 71050
+          "startMs": 52670,
+          "endMs": 52910
         },
         {
           "text": "your",
-          "startMs": 71063,
-          "endMs": 71175
+          "startMs": 52910,
+          "endMs": 53070
         },
         {
           "text": "time",
-          "startMs": 71188,
-          "endMs": 71513
+          "startMs": 53070,
+          "endMs": 53550
         },
         {
           "text": "and",
-          "startMs": 71525,
-          "endMs": 71625
+          "startMs": 53590,
+          "endMs": 53790
         },
         {
           "text": "bring",
-          "startMs": 71638,
-          "endMs": 71875
+          "startMs": 53790,
+          "endMs": 53989
         },
         {
           "text": "it",
-          "startMs": 71888,
-          "endMs": 71988
+          "startMs": 53989,
+          "endMs": 54069
         },
         {
           "text": "back",
-          "startMs": 72000,
-          "endMs": 72225
+          "startMs": 54069,
+          "endMs": 54230
         },
         {
           "text": "tomorrow.",
-          "startMs": 72238,
-          "endMs": 72813
+          "startMs": 54230,
+          "endMs": 55110
         },
         {
           "text": "No",
-          "startMs": 73675,
-          "endMs": 73950
+          "startMs": 55110,
+          "endMs": 55350
         },
         {
           "text": "pressure.",
-          "startMs": 73963,
-          "endMs": 74538
+          "startMs": 55350,
+          "endMs": 56030
         }
       ]
     }
@@ -1084,5 +1084,5 @@
     "hiring-movers"
   ],
   "nextChallenge": "security-deposit",
-  "durationMs": 75350
+  "durationMs": 55850
 }

@@ -8,7 +8,7 @@
   "scene": {
     "description": "A phone call to a credit card company's support line."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "customer",
@@ -34,98 +34,98 @@
       "id": "l1",
       "speakerId": "agent",
       "text": "Thank you for calling. This is Guy. Can I start with the last four digits of your card?",
-      "startMs": 50,
-      "endMs": 6175,
+      "startMs": 30,
+      "endMs": 4670,
       "words": [
         {
           "text": "Thank",
-          "startMs": 50,
-          "endMs": 363
+          "startMs": 30,
+          "endMs": 230
         },
         {
           "text": "you",
-          "startMs": 375,
-          "endMs": 488
+          "startMs": 230,
+          "endMs": 310
         },
         {
           "text": "for",
-          "startMs": 513,
-          "endMs": 688
+          "startMs": 310,
+          "endMs": 430
         },
         {
           "text": "calling.",
-          "startMs": 713,
-          "endMs": 1188
+          "startMs": 430,
+          "endMs": 1070
         },
         {
           "text": "This",
-          "startMs": 2050,
-          "endMs": 2325
+          "startMs": 1150,
+          "endMs": 1350
         },
         {
           "text": "is",
-          "startMs": 2338,
-          "endMs": 2475
+          "startMs": 1350,
+          "endMs": 1470
         },
         {
           "text": "Guy.",
-          "startMs": 2500,
-          "endMs": 2875
+          "startMs": 1470,
+          "endMs": 1990
         },
         {
           "text": "Can",
-          "startMs": 3750,
-          "endMs": 3925
+          "startMs": 2230,
+          "endMs": 2429
         },
         {
           "text": "I",
-          "startMs": 3950,
-          "endMs": 4013
+          "startMs": 2429,
+          "endMs": 2469
         },
         {
           "text": "start",
-          "startMs": 4025,
-          "endMs": 4350
+          "startMs": 2469,
+          "endMs": 2710
         },
         {
           "text": "with",
-          "startMs": 4375,
-          "endMs": 4513
+          "startMs": 2710,
+          "endMs": 2829
         },
         {
           "text": "the",
-          "startMs": 4538,
-          "endMs": 4638
+          "startMs": 2829,
+          "endMs": 2949
         },
         {
           "text": "last",
-          "startMs": 4663,
-          "endMs": 4950
+          "startMs": 2949,
+          "endMs": 3270
         },
         {
           "text": "four",
-          "startMs": 4975,
-          "endMs": 5163
+          "startMs": 3270,
+          "endMs": 3550
         },
         {
           "text": "digits",
-          "startMs": 5175,
-          "endMs": 5538
+          "startMs": 3550,
+          "endMs": 3909
         },
         {
           "text": "of",
-          "startMs": 5550,
-          "endMs": 5625
+          "startMs": 3909,
+          "endMs": 3989
         },
         {
           "text": "your",
-          "startMs": 5650,
-          "endMs": 5788
+          "startMs": 3989,
+          "endMs": 4150
         },
         {
           "text": "card?",
-          "startMs": 5813,
-          "endMs": 6175
+          "startMs": 4150,
+          "endMs": 4670
         }
       ]
     },
@@ -134,118 +134,118 @@
       "speakerId": "customer",
       "text": "Sure, it's four, four, one, eight. I'm calling because I was charged twice for the same purchase, and I'd like it reversed.",
       "key": true,
-      "startMs": 7700,
-      "endMs": 15888,
+      "startMs": 5130,
+      "endMs": 13169,
       "words": [
         {
           "text": "Sure,",
-          "startMs": 7700,
-          "endMs": 8225
+          "startMs": 5130,
+          "endMs": 5850
         },
         {
           "text": "it's",
-          "startMs": 8338,
-          "endMs": 8525
+          "startMs": 5850,
+          "endMs": 6250
         },
         {
           "text": "four,",
-          "startMs": 8538,
-          "endMs": 8938
+          "startMs": 6250,
+          "endMs": 6850
         },
         {
           "text": "four,",
-          "startMs": 9100,
-          "endMs": 9488
+          "startMs": 6890,
+          "endMs": 7569
         },
         {
           "text": "one,",
-          "startMs": 9675,
-          "endMs": 10013
+          "startMs": 7650,
+          "endMs": 8009
         },
         {
           "text": "eight.",
-          "startMs": 10225,
-          "endMs": 10600
+          "startMs": 8009,
+          "endMs": 8770
         },
         {
           "text": "I'm",
-          "startMs": 11475,
-          "endMs": 11688
+          "startMs": 9210,
+          "endMs": 9410
         },
         {
           "text": "calling",
-          "startMs": 11700,
-          "endMs": 12075
+          "startMs": 9410,
+          "endMs": 9730
         },
         {
           "text": "because",
-          "startMs": 12088,
-          "endMs": 12375
+          "startMs": 9730,
+          "endMs": 9970
         },
         {
           "text": "I",
-          "startMs": 12388,
-          "endMs": 12438
+          "startMs": 9970,
+          "endMs": 10010
         },
         {
           "text": "was",
-          "startMs": 12450,
-          "endMs": 12625
+          "startMs": 10010,
+          "endMs": 10170
         },
         {
           "text": "charged",
-          "startMs": 12638,
-          "endMs": 13100
+          "startMs": 10170,
+          "endMs": 10490
         },
         {
           "text": "twice",
-          "startMs": 13113,
-          "endMs": 13488
+          "startMs": 10490,
+          "endMs": 10930
         },
         {
           "text": "for",
-          "startMs": 13500,
-          "endMs": 13588
+          "startMs": 10930,
+          "endMs": 11050
         },
         {
           "text": "the",
-          "startMs": 13600,
-          "endMs": 13688
+          "startMs": 11050,
+          "endMs": 11170
         },
         {
           "text": "same",
-          "startMs": 13700,
-          "endMs": 13963
+          "startMs": 11170,
+          "endMs": 11410
         },
         {
           "text": "purchase,",
-          "startMs": 13975,
-          "endMs": 14488
+          "startMs": 11410,
+          "endMs": 11930
         },
         {
           "text": "and",
-          "startMs": 14675,
-          "endMs": 14825
+          "startMs": 11930,
+          "endMs": 12130
         },
         {
           "text": "I'd",
-          "startMs": 14838,
-          "endMs": 14963
+          "startMs": 12130,
+          "endMs": 12250
         },
         {
           "text": "like",
-          "startMs": 14975,
-          "endMs": 15175
+          "startMs": 12250,
+          "endMs": 12450
         },
         {
           "text": "it",
-          "startMs": 15188,
-          "endMs": 15263
+          "startMs": 12450,
+          "endMs": 12530
         },
         {
           "text": "reversed.",
-          "startMs": 15275,
-          "endMs": 15888
+          "startMs": 12530,
+          "endMs": 13169
         }
       ]
     },
@@ -253,198 +253,198 @@
       "id": "l3",
       "speakerId": "agent",
       "text": "I'm sorry to hear that. I see two charges of three hundred and twelve dollars from an electronics store on the ninth. One is still pending, so it may drop off on its own within a few days.",
-      "startMs": 17400,
-      "endMs": 28563,
+      "startMs": 13730,
+      "endMs": 22970,
       "words": [
         {
           "text": "I'm",
-          "startMs": 17400,
-          "endMs": 17600
+          "startMs": 13730,
+          "endMs": 13890
         },
         {
           "text": "sorry",
-          "startMs": 17625,
-          "endMs": 17950
+          "startMs": 13890,
+          "endMs": 14290
         },
         {
           "text": "to",
-          "startMs": 17975,
-          "endMs": 18038
+          "startMs": 14290,
+          "endMs": 14370
         },
         {
           "text": "hear",
-          "startMs": 18050,
-          "endMs": 18275
+          "startMs": 14370,
+          "endMs": 14570
         },
         {
           "text": "that.",
-          "startMs": 18300,
-          "endMs": 18625
+          "startMs": 14570,
+          "endMs": 14890
         },
         {
           "text": "I",
-          "startMs": 19488,
-          "endMs": 19650
+          "startMs": 14930,
+          "endMs": 15050
         },
         {
           "text": "see",
-          "startMs": 19663,
-          "endMs": 19825
+          "startMs": 15050,
+          "endMs": 15290
         },
         {
           "text": "two",
-          "startMs": 19850,
-          "endMs": 20050
+          "startMs": 15290,
+          "endMs": 15530
         },
         {
           "text": "charges",
-          "startMs": 20075,
-          "endMs": 20488
+          "startMs": 15530,
+          "endMs": 16009
         },
         {
           "text": "of",
-          "startMs": 20513,
-          "endMs": 20600
+          "startMs": 16009,
+          "endMs": 16210
         },
         {
           "text": "three",
-          "startMs": 20625,
-          "endMs": 20838
+          "startMs": 16210,
+          "endMs": 16410
         },
         {
           "text": "hundred",
-          "startMs": 20863,
-          "endMs": 21175
+          "startMs": 16410,
+          "endMs": 16930
         },
         {
           "text": "and",
-          "startMs": 21200,
-          "endMs": 21288
+          "startMs": 16930,
+          "endMs": 17049
         },
         {
           "text": "twelve",
-          "startMs": 21300,
-          "endMs": 21588
+          "startMs": 17049,
+          "endMs": 17250
         },
         {
           "text": "dollars",
-          "startMs": 21613,
-          "endMs": 22038
+          "startMs": 17250,
+          "endMs": 17689
         },
         {
           "text": "from",
-          "startMs": 22063,
-          "endMs": 22225
+          "startMs": 17689,
+          "endMs": 17850
         },
         {
           "text": "an",
-          "startMs": 22250,
-          "endMs": 22325
+          "startMs": 17850,
+          "endMs": 17930
         },
         {
           "text": "electronics",
-          "startMs": 22350,
-          "endMs": 22963
+          "startMs": 17930,
+          "endMs": 18770
         },
         {
           "text": "store",
-          "startMs": 22988,
-          "endMs": 23263
+          "startMs": 18770,
+          "endMs": 18970
         },
         {
           "text": "on",
-          "startMs": 23288,
-          "endMs": 23363
+          "startMs": 19210,
+          "endMs": 19450
         },
         {
           "text": "the",
-          "startMs": 23375,
-          "endMs": 23450
+          "startMs": 19450,
+          "endMs": 19610
         },
         {
           "text": "ninth.",
-          "startMs": 23463,
-          "endMs": 23850
+          "startMs": 19650,
+          "endMs": 20090
         },
         {
           "text": "One",
-          "startMs": 24738,
-          "endMs": 25000
+          "startMs": 20130,
+          "endMs": 20330
         },
         {
           "text": "is",
-          "startMs": 25025,
-          "endMs": 25138
+          "startMs": 20370,
+          "endMs": 20610
         },
         {
           "text": "still",
-          "startMs": 25163,
-          "endMs": 25413
+          "startMs": 20610,
+          "endMs": 20810
         },
         {
           "text": "pending,",
-          "startMs": 25438,
-          "endMs": 25838
+          "startMs": 20810,
+          "endMs": 21130
         },
         {
           "text": "so",
-          "startMs": 26075,
-          "endMs": 26213
+          "startMs": 21130,
+          "endMs": 21490
         },
         {
           "text": "it",
-          "startMs": 26238,
-          "endMs": 26325
+          "startMs": 21530,
+          "endMs": 21570
         },
         {
           "text": "may",
-          "startMs": 26350,
-          "endMs": 26500
+          "startMs": 21570,
+          "endMs": 21690
         },
         {
           "text": "drop",
-          "startMs": 26513,
-          "endMs": 26800
+          "startMs": 21690,
+          "endMs": 22009
         },
         {
           "text": "off",
-          "startMs": 26813,
-          "endMs": 27013
+          "startMs": 22089,
+          "endMs": 22329
         },
         {
           "text": "on",
-          "startMs": 27038,
-          "endMs": 27150
+          "startMs": 22409,
+          "endMs": 22490
         },
         {
           "text": "its",
-          "startMs": 27175,
-          "endMs": 27325
+          "startMs": 22490,
+          "endMs": 22890
         },
         {
           "text": "own",
-          "startMs": 27350,
-          "endMs": 27550
+          "startMs": 22970,
+          "endMs": 22970
         },
         {
           "text": "within",
-          "startMs": 27563,
-          "endMs": 27838
+          "startMs": 22970,
+          "endMs": 22970
         },
         {
           "text": "a",
-          "startMs": 27863,
-          "endMs": 27913
+          "startMs": 22970,
+          "endMs": 22970
         },
         {
           "text": "few",
-          "startMs": 27925,
-          "endMs": 28113
+          "startMs": 22970,
+          "endMs": 22970
         },
         {
           "text": "days.",
-          "startMs": 28125,
-          "endMs": 28563
+          "startMs": 22970,
+          "endMs": 22970
         }
       ]
     },
@@ -452,138 +452,138 @@
       "id": "l4",
       "speakerId": "customer",
       "text": "I understand that's usually the case, but they both posted on Monday. Neither one is pending on my end. I'm looking at the statement right now.",
-      "startMs": 30088,
-      "endMs": 39400,
+      "startMs": 23530,
+      "endMs": 31809,
       "words": [
         {
           "text": "I",
-          "startMs": 30088,
-          "endMs": 30275
+          "startMs": 23530,
+          "endMs": 23650
         },
         {
           "text": "understand",
-          "startMs": 30288,
-          "endMs": 30925
+          "startMs": 23650,
+          "endMs": 24090
         },
         {
           "text": "that's",
-          "startMs": 30938,
-          "endMs": 31125
+          "startMs": 24090,
+          "endMs": 24330
         },
         {
           "text": "usually",
-          "startMs": 31138,
-          "endMs": 31538
+          "startMs": 24330,
+          "endMs": 24730
         },
         {
           "text": "the",
-          "startMs": 31550,
-          "endMs": 31650
+          "startMs": 24730,
+          "endMs": 24890
         },
         {
           "text": "case,",
-          "startMs": 31663,
-          "endMs": 32100
+          "startMs": 24890,
+          "endMs": 25410
         },
         {
           "text": "but",
-          "startMs": 32263,
-          "endMs": 32388
+          "startMs": 25410,
+          "endMs": 25690
         },
         {
           "text": "they",
-          "startMs": 32400,
-          "endMs": 32525
+          "startMs": 25690,
+          "endMs": 26010
         },
         {
           "text": "both",
-          "startMs": 32538,
-          "endMs": 32825
+          "startMs": 26010,
+          "endMs": 26369
         },
         {
           "text": "posted",
-          "startMs": 32838,
-          "endMs": 33263
+          "startMs": 26369,
+          "endMs": 26770
         },
         {
           "text": "on",
-          "startMs": 33275,
-          "endMs": 33400
+          "startMs": 26770,
+          "endMs": 26929
         },
         {
           "text": "Monday.",
-          "startMs": 33413,
-          "endMs": 33950
+          "startMs": 26929,
+          "endMs": 27610
         },
         {
           "text": "Neither",
-          "startMs": 34825,
-          "endMs": 35275
+          "startMs": 27850,
+          "endMs": 28210
         },
         {
           "text": "one",
-          "startMs": 35288,
-          "endMs": 35488
+          "startMs": 28210,
+          "endMs": 28370
         },
         {
           "text": "is",
-          "startMs": 35500,
-          "endMs": 35613
+          "startMs": 28370,
+          "endMs": 28490
         },
         {
           "text": "pending",
-          "startMs": 35625,
-          "endMs": 36013
+          "startMs": 28490,
+          "endMs": 28770
         },
         {
           "text": "on",
-          "startMs": 36025,
-          "endMs": 36150
+          "startMs": 28770,
+          "endMs": 28890
         },
         {
           "text": "my",
-          "startMs": 36163,
-          "endMs": 36363
+          "startMs": 28890,
+          "endMs": 29130
         },
         {
           "text": "end.",
-          "startMs": 36375,
-          "endMs": 36838
+          "startMs": 29130,
+          "endMs": 29530
         },
         {
           "text": "I'm",
-          "startMs": 37713,
-          "endMs": 37900
+          "startMs": 29970,
+          "endMs": 30130
         },
         {
           "text": "looking",
-          "startMs": 37913,
-          "endMs": 38188
+          "startMs": 30130,
+          "endMs": 30410
         },
         {
           "text": "at",
-          "startMs": 38200,
-          "endMs": 38275
+          "startMs": 30410,
+          "endMs": 30450
         },
         {
           "text": "the",
-          "startMs": 38288,
-          "endMs": 38375
+          "startMs": 30450,
+          "endMs": 30610
         },
         {
           "text": "statement",
-          "startMs": 38388,
-          "endMs": 38813
+          "startMs": 30610,
+          "endMs": 30970
         },
         {
           "text": "right",
-          "startMs": 38825,
-          "endMs": 39025
+          "startMs": 30970,
+          "endMs": 31130
         },
         {
           "text": "now.",
-          "startMs": 39038,
-          "endMs": 39400
+          "startMs": 31130,
+          "endMs": 31809
         }
       ]
     },
@@ -591,148 +591,148 @@
       "id": "l5",
       "speakerId": "agent",
       "text": "Let me take another look. You're right, they've both posted. In that case, our policy is that you contact the merchant first and ask them for a refund.",
-      "startMs": 40913,
-      "endMs": 50488,
+      "startMs": 32230,
+      "endMs": 40990,
       "words": [
         {
           "text": "Let",
-          "startMs": 40913,
-          "endMs": 41125
+          "startMs": 32230,
+          "endMs": 32350
         },
         {
           "text": "me",
-          "startMs": 41138,
-          "endMs": 41263
+          "startMs": 32350,
+          "endMs": 32470
         },
         {
           "text": "take",
-          "startMs": 41288,
-          "endMs": 41538
+          "startMs": 32470,
+          "endMs": 32630
         },
         {
           "text": "another",
-          "startMs": 41550,
-          "endMs": 41925
+          "startMs": 32630,
+          "endMs": 32910
         },
         {
           "text": "look.",
-          "startMs": 41950,
-          "endMs": 42300
+          "startMs": 32910,
+          "endMs": 33670
         },
         {
           "text": "You're",
-          "startMs": 43163,
-          "endMs": 43400
+          "startMs": 33790,
+          "endMs": 34549
         },
         {
           "text": "right,",
-          "startMs": 43425,
-          "endMs": 43700
+          "startMs": 34830,
+          "endMs": 34989
         },
         {
           "text": "they've",
-          "startMs": 43913,
-          "endMs": 44100
+          "startMs": 34989,
+          "endMs": 35270
         },
         {
           "text": "both",
-          "startMs": 44125,
-          "endMs": 44400
+          "startMs": 35270,
+          "endMs": 35390
         },
         {
           "text": "posted.",
-          "startMs": 44425,
-          "endMs": 44938
+          "startMs": 35390,
+          "endMs": 35710
         },
         {
           "text": "In",
-          "startMs": 45813,
-          "endMs": 46000
+          "startMs": 36109,
+          "endMs": 36230
         },
         {
           "text": "that",
-          "startMs": 46025,
-          "endMs": 46200
+          "startMs": 36230,
+          "endMs": 36430
         },
         {
           "text": "case,",
-          "startMs": 46225,
-          "endMs": 46500
+          "startMs": 36430,
+          "endMs": 37030
         },
         {
           "text": "our",
-          "startMs": 46713,
-          "endMs": 46838
+          "startMs": 37070,
+          "endMs": 37270
         },
         {
           "text": "policy",
-          "startMs": 46850,
-          "endMs": 47313
+          "startMs": 37270,
+          "endMs": 37750
         },
         {
           "text": "is",
-          "startMs": 47338,
-          "endMs": 47450
+          "startMs": 37750,
+          "endMs": 37870
         },
         {
           "text": "that",
-          "startMs": 47475,
-          "endMs": 47613
+          "startMs": 37870,
+          "endMs": 37990
         },
         {
           "text": "you",
-          "startMs": 47638,
-          "endMs": 47763
+          "startMs": 37990,
+          "endMs": 38110
         },
         {
           "text": "contact",
-          "startMs": 47788,
-          "endMs": 48263
+          "startMs": 38110,
+          "endMs": 38590
         },
         {
           "text": "the",
-          "startMs": 48275,
-          "endMs": 48350
+          "startMs": 38590,
+          "endMs": 38710
         },
         {
           "text": "merchant",
-          "startMs": 48375,
-          "endMs": 48750
+          "startMs": 38710,
+          "endMs": 39070
         },
         {
           "text": "first",
-          "startMs": 48775,
-          "endMs": 49150
+          "startMs": 39070,
+          "endMs": 39550
         },
         {
           "text": "and",
-          "startMs": 49175,
-          "endMs": 49263
+          "startMs": 39550,
+          "endMs": 39710
         },
         {
           "text": "ask",
-          "startMs": 49288,
-          "endMs": 49488
+          "startMs": 39710,
+          "endMs": 39990
         },
         {
           "text": "them",
-          "startMs": 49513,
-          "endMs": 49663
+          "startMs": 39990,
+          "endMs": 40190
         },
         {
           "text": "for",
-          "startMs": 49688,
-          "endMs": 49850
+          "startMs": 40190,
+          "endMs": 40349
         },
         {
           "text": "a",
-          "startMs": 49863,
-          "endMs": 49925
+          "startMs": 40349,
+          "endMs": 40389
         },
         {
           "text": "refund.",
-          "startMs": 49950,
-          "endMs": 50488
+          "startMs": 40389,
+          "endMs": 40990
         }
       ]
     },
@@ -741,158 +741,158 @@
       "speakerId": "customer",
       "text": "I already did that. I called the store twice and sent an email with my receipt. They told me to talk to my card company. That's why I'm calling you.",
       "key": true,
-      "startMs": 52025,
-      "endMs": 62588,
+      "startMs": 41530,
+      "endMs": 49649,
       "words": [
         {
           "text": "I",
-          "startMs": 52025,
-          "endMs": 52213
+          "startMs": 41530,
+          "endMs": 41650
         },
         {
           "text": "already",
-          "startMs": 52225,
-          "endMs": 52638
+          "startMs": 41650,
+          "endMs": 41930
         },
         {
           "text": "did",
-          "startMs": 52650,
-          "endMs": 52875
+          "startMs": 41930,
+          "endMs": 42090
         },
         {
           "text": "that.",
-          "startMs": 52888,
-          "endMs": 53313
+          "startMs": 42090,
+          "endMs": 42730
         },
         {
           "text": "I",
-          "startMs": 54175,
-          "endMs": 54338
+          "startMs": 42810,
+          "endMs": 43050
         },
         {
           "text": "called",
-          "startMs": 54350,
-          "endMs": 54625
+          "startMs": 43050,
+          "endMs": 43290
         },
         {
           "text": "the",
-          "startMs": 54638,
-          "endMs": 54713
+          "startMs": 43290,
+          "endMs": 43370
         },
         {
           "text": "store",
-          "startMs": 54725,
-          "endMs": 55013
+          "startMs": 43370,
+          "endMs": 43650
         },
         {
           "text": "twice",
-          "startMs": 55025,
-          "endMs": 55463
+          "startMs": 43650,
+          "endMs": 44130
         },
         {
           "text": "and",
-          "startMs": 55475,
-          "endMs": 55700
+          "startMs": 44130,
+          "endMs": 44329
         },
         {
           "text": "sent",
-          "startMs": 55713,
-          "endMs": 55938
+          "startMs": 44329,
+          "endMs": 44530
         },
         {
           "text": "an",
-          "startMs": 55950,
-          "endMs": 56050
+          "startMs": 44530,
+          "endMs": 44650
         },
         {
           "text": "email",
-          "startMs": 56063,
-          "endMs": 56475
+          "startMs": 44650,
+          "endMs": 45010
         },
         {
           "text": "with",
-          "startMs": 56488,
-          "endMs": 56625
+          "startMs": 45010,
+          "endMs": 45170
         },
         {
           "text": "my",
-          "startMs": 56638,
-          "endMs": 56800
+          "startMs": 45170,
+          "endMs": 45329
         },
         {
           "text": "receipt.",
-          "startMs": 56813,
-          "endMs": 57388
+          "startMs": 45329,
+          "endMs": 45930
         },
         {
           "text": "They",
-          "startMs": 58250,
-          "endMs": 58450
+          "startMs": 45970,
+          "endMs": 46370
         },
         {
           "text": "told",
-          "startMs": 58463,
-          "endMs": 58725
+          "startMs": 46370,
+          "endMs": 46610
         },
         {
           "text": "me",
-          "startMs": 58738,
-          "endMs": 58850
+          "startMs": 46610,
+          "endMs": 46690
         },
         {
           "text": "to",
-          "startMs": 58863,
-          "endMs": 58938
+          "startMs": 46690,
+          "endMs": 46770
         },
         {
           "text": "talk",
-          "startMs": 58950,
-          "endMs": 59250
+          "startMs": 46770,
+          "endMs": 47010
         },
         {
           "text": "to",
-          "startMs": 59263,
-          "endMs": 59350
+          "startMs": 47010,
+          "endMs": 47090
         },
         {
           "text": "my",
-          "startMs": 59363,
-          "endMs": 59513
+          "startMs": 47090,
+          "endMs": 47250
         },
         {
           "text": "card",
-          "startMs": 59525,
-          "endMs": 59813
+          "startMs": 47250,
+          "endMs": 47490
         },
         {
           "text": "company.",
-          "startMs": 59825,
-          "endMs": 60363
+          "startMs": 47490,
+          "endMs": 48130
         },
         {
           "text": "That's",
-          "startMs": 61238,
-          "endMs": 61563
+          "startMs": 48250,
+          "endMs": 48570
         },
         {
           "text": "why",
-          "startMs": 61575,
-          "endMs": 61763
+          "startMs": 48570,
+          "endMs": 48730
         },
         {
           "text": "I'm",
-          "startMs": 61775,
-          "endMs": 61913
+          "startMs": 48730,
+          "endMs": 48890
         },
         {
           "text": "calling",
-          "startMs": 61925,
-          "endMs": 62275
+          "startMs": 48890,
+          "endMs": 49250
         },
         {
           "text": "you.",
-          "startMs": 62288,
-          "endMs": 62588
+          "startMs": 49250,
+          "endMs": 49649
         }
       ]
     },
@@ -900,123 +900,123 @@
       "id": "l7",
       "speakerId": "agent",
       "text": "I see. Unfortunately, at my level, all I can do is open a ticket, and that could take a couple of billing cycles.",
-      "startMs": 64113,
-      "endMs": 71300,
+      "startMs": 50180,
+      "endMs": 56100,
       "words": [
         {
           "text": "I",
-          "startMs": 64113,
-          "endMs": 64325
+          "startMs": 50180,
+          "endMs": 50300
         },
         {
           "text": "see.",
-          "startMs": 64350,
-          "endMs": 64863
+          "startMs": 50300,
+          "endMs": 50740
         },
         {
           "text": "Unfortunately,",
-          "startMs": 65738,
-          "endMs": 66538
+          "startMs": 51100,
+          "endMs": 51780
         },
         {
           "text": "at",
-          "startMs": 66713,
-          "endMs": 66825
+          "startMs": 51780,
+          "endMs": 51860
         },
         {
           "text": "my",
-          "startMs": 66850,
-          "endMs": 66975
+          "startMs": 51860,
+          "endMs": 52060
         },
         {
           "text": "level,",
-          "startMs": 67000,
-          "endMs": 67313
+          "startMs": 52060,
+          "endMs": 52579
         },
         {
           "text": "all",
-          "startMs": 67538,
-          "endMs": 67663
+          "startMs": 52619,
+          "endMs": 52860
         },
         {
           "text": "I",
-          "startMs": 67688,
-          "endMs": 67763
+          "startMs": 52860,
+          "endMs": 52939
         },
         {
           "text": "can",
-          "startMs": 67788,
-          "endMs": 67925
+          "startMs": 52939,
+          "endMs": 53059
         },
         {
           "text": "do",
-          "startMs": 67950,
-          "endMs": 68100
+          "startMs": 53059,
+          "endMs": 53220
         },
         {
           "text": "is",
-          "startMs": 68113,
-          "endMs": 68238
+          "startMs": 53220,
+          "endMs": 53340
         },
         {
           "text": "open",
-          "startMs": 68263,
-          "endMs": 68513
+          "startMs": 53340,
+          "endMs": 53539
         },
         {
           "text": "a",
-          "startMs": 68538,
-          "endMs": 68588
+          "startMs": 53539,
+          "endMs": 53579
         },
         {
           "text": "ticket,",
-          "startMs": 68613,
-          "endMs": 68963
+          "startMs": 53579,
+          "endMs": 54099
         },
         {
           "text": "and",
-          "startMs": 69250,
-          "endMs": 69325
+          "startMs": 54180,
+          "endMs": 54340
         },
         {
           "text": "that",
-          "startMs": 69338,
-          "endMs": 69500
+          "startMs": 54340,
+          "endMs": 54500
         },
         {
           "text": "could",
-          "startMs": 69525,
-          "endMs": 69675
+          "startMs": 54500,
+          "endMs": 54660
         },
         {
           "text": "take",
-          "startMs": 69688,
-          "endMs": 69863
+          "startMs": 54660,
+          "endMs": 54820
         },
         {
           "text": "a",
-          "startMs": 69875,
-          "endMs": 69938
+          "startMs": 54820,
+          "endMs": 54860
         },
         {
           "text": "couple",
-          "startMs": 69963,
-          "endMs": 70263
+          "startMs": 54860,
+          "endMs": 55140
         },
         {
           "text": "of",
-          "startMs": 70288,
-          "endMs": 70400
+          "startMs": 55140,
+          "endMs": 55220
         },
         {
           "text": "billing",
-          "startMs": 70425,
-          "endMs": 70738
+          "startMs": 55220,
+          "endMs": 55500
         },
         {
           "text": "cycles.",
-          "startMs": 70763,
-          "endMs": 71300
+          "startMs": 55500,
+          "endMs": 56100
         }
       ]
     },
@@ -1025,148 +1025,148 @@
       "speakerId": "customer",
       "text": "I appreciate you explaining that, but I'm not comfortable waiting two months for a charge that's clearly a mistake. Would it be possible to speak with a supervisor?",
       "key": true,
-      "startMs": 72838,
-      "endMs": 81938,
+      "startMs": 56680,
+      "endMs": 66520,
       "words": [
         {
           "text": "I",
-          "startMs": 72838,
-          "endMs": 73000
+          "startMs": 56680,
+          "endMs": 56840
         },
         {
           "text": "appreciate",
-          "startMs": 73013,
-          "endMs": 73588
+          "startMs": 56840,
+          "endMs": 57320
         },
         {
           "text": "you",
-          "startMs": 73600,
-          "endMs": 73700
+          "startMs": 57320,
+          "endMs": 57480
         },
         {
           "text": "explaining",
-          "startMs": 73713,
-          "endMs": 74275
+          "startMs": 57480,
+          "endMs": 57960
         },
         {
           "text": "that,",
-          "startMs": 74288,
-          "endMs": 74563
+          "startMs": 57960,
+          "endMs": 58560
         },
         {
           "text": "but",
-          "startMs": 74863,
-          "endMs": 75013
+          "startMs": 58560,
+          "endMs": 58959
         },
         {
           "text": "I'm",
-          "startMs": 75025,
-          "endMs": 75138
+          "startMs": 58999,
+          "endMs": 59200
         },
         {
           "text": "not",
-          "startMs": 75150,
-          "endMs": 75375
+          "startMs": 59200,
+          "endMs": 59439
         },
         {
           "text": "comfortable",
-          "startMs": 75388,
-          "endMs": 75913
+          "startMs": 59439,
+          "endMs": 60200
         },
         {
           "text": "waiting",
-          "startMs": 75925,
-          "endMs": 76238
+          "startMs": 60200,
+          "endMs": 60599
         },
         {
           "text": "two",
-          "startMs": 76250,
-          "endMs": 76425
+          "startMs": 60599,
+          "endMs": 61000
         },
         {
           "text": "months",
-          "startMs": 76438,
-          "endMs": 76763
+          "startMs": 61000,
+          "endMs": 61360
         },
         {
           "text": "for",
-          "startMs": 76775,
-          "endMs": 76925
+          "startMs": 61360,
+          "endMs": 61520
         },
         {
           "text": "a",
-          "startMs": 76938,
-          "endMs": 76988
+          "startMs": 61520,
+          "endMs": 61600
         },
         {
           "text": "charge",
-          "startMs": 77000,
-          "endMs": 77438
+          "startMs": 61600,
+          "endMs": 62040
         },
         {
           "text": "that's",
-          "startMs": 77450,
-          "endMs": 77650
+          "startMs": 62040,
+          "endMs": 62320
         },
         {
           "text": "clearly",
-          "startMs": 77663,
-          "endMs": 78038
+          "startMs": 62320,
+          "endMs": 62760
         },
         {
           "text": "a",
-          "startMs": 78050,
-          "endMs": 78088
+          "startMs": 62760,
+          "endMs": 62840
         },
         {
           "text": "mistake.",
-          "startMs": 78100,
-          "endMs": 78713
+          "startMs": 62840,
+          "endMs": 63800
         },
         {
           "text": "Would",
-          "startMs": 79575,
-          "endMs": 79775
+          "startMs": 63920,
+          "endMs": 64160
         },
         {
           "text": "it",
-          "startMs": 79788,
-          "endMs": 79875
+          "startMs": 64160,
+          "endMs": 64240
         },
         {
           "text": "be",
-          "startMs": 79888,
-          "endMs": 80000
+          "startMs": 64240,
+          "endMs": 64360
         },
         {
           "text": "possible",
-          "startMs": 80013,
-          "endMs": 80500
+          "startMs": 64360,
+          "endMs": 64879
         },
         {
           "text": "to",
-          "startMs": 80513,
-          "endMs": 80600
+          "startMs": 64879,
+          "endMs": 65000
         },
         {
           "text": "speak",
-          "startMs": 80613,
-          "endMs": 80925
+          "startMs": 65000,
+          "endMs": 65279
         },
         {
           "text": "with",
-          "startMs": 80938,
-          "endMs": 81063
+          "startMs": 65279,
+          "endMs": 65440
         },
         {
           "text": "a",
-          "startMs": 81075,
-          "endMs": 81138
+          "startMs": 65440,
+          "endMs": 65520
         },
         {
           "text": "supervisor?",
-          "startMs": 81150,
-          "endMs": 81938
+          "startMs": 65520,
+          "endMs": 66520
         }
       ]
     },
@@ -1175,48 +1175,48 @@
       "speakerId": "agent",
       "text": "Of course. Please hold for just a moment.",
       "direction": "friendly",
-      "startMs": 83450,
-      "endMs": 86700,
+      "startMs": 67070,
+      "endMs": 69550,
       "words": [
         {
           "text": "Of",
-          "startMs": 83450,
-          "endMs": 83638
+          "startMs": 67070,
+          "endMs": 67190
         },
         {
           "text": "course.",
-          "startMs": 83650,
-          "endMs": 84350
+          "startMs": 67190,
+          "endMs": 67950
         },
         {
           "text": "Please",
-          "startMs": 85238,
-          "endMs": 85538
+          "startMs": 68110,
+          "endMs": 68470
         },
         {
           "text": "hold",
-          "startMs": 85550,
-          "endMs": 85800
+          "startMs": 68470,
+          "endMs": 68670
         },
         {
           "text": "for",
-          "startMs": 85813,
-          "endMs": 85913
+          "startMs": 68670,
+          "endMs": 68790
         },
         {
           "text": "just",
-          "startMs": 85925,
-          "endMs": 86163
+          "startMs": 68790,
+          "endMs": 69029
         },
         {
           "text": "a",
-          "startMs": 86175,
-          "endMs": 86200
+          "startMs": 69029,
+          "endMs": 69070
         },
         {
           "text": "moment.",
-          "startMs": 86213,
-          "endMs": 86700
+          "startMs": 69070,
+          "endMs": 69550
         }
       ]
     },
@@ -1224,123 +1224,123 @@
       "id": "l10",
       "speakerId": "supervisor",
       "text": "Hi, this is Jenny, one of the supervisors. I've read the notes. I understand you were charged twice and the merchant hasn't helped.",
-      "startMs": 88238,
-      "endMs": 97125,
+      "startMs": 70130,
+      "endMs": 76650,
       "words": [
         {
           "text": "Hi,",
-          "startMs": 88238,
-          "endMs": 88625
+          "startMs": 70130,
+          "endMs": 70490
         },
         {
           "text": "this",
-          "startMs": 88850,
-          "endMs": 89050
+          "startMs": 70490,
+          "endMs": 70690
         },
         {
           "text": "is",
-          "startMs": 89063,
-          "endMs": 89188
+          "startMs": 70690,
+          "endMs": 70810
         },
         {
           "text": "Jenny,",
-          "startMs": 89200,
-          "endMs": 89575
+          "startMs": 70810,
+          "endMs": 71210
         },
         {
           "text": "one",
-          "startMs": 89800,
-          "endMs": 89925
+          "startMs": 71210,
+          "endMs": 71370
         },
         {
           "text": "of",
-          "startMs": 89938,
-          "endMs": 90000
+          "startMs": 71370,
+          "endMs": 71450
         },
         {
           "text": "the",
-          "startMs": 90013,
-          "endMs": 90100
+          "startMs": 71450,
+          "endMs": 71570
         },
         {
           "text": "supervisors.",
-          "startMs": 90113,
-          "endMs": 91088
+          "startMs": 71570,
+          "endMs": 72449
         },
         {
           "text": "I've",
-          "startMs": 91950,
-          "endMs": 92138
+          "startMs": 72569,
+          "endMs": 72810
         },
         {
           "text": "read",
-          "startMs": 92150,
-          "endMs": 92325
+          "startMs": 72810,
+          "endMs": 72929
         },
         {
           "text": "the",
-          "startMs": 92338,
-          "endMs": 92413
+          "startMs": 72929,
+          "endMs": 73049
         },
         {
           "text": "notes.",
-          "startMs": 92425,
-          "endMs": 92950
+          "startMs": 73049,
+          "endMs": 73529
         },
         {
           "text": "I",
-          "startMs": 93813,
-          "endMs": 94000
+          "startMs": 73690,
+          "endMs": 73850
         },
         {
           "text": "understand",
-          "startMs": 94013,
-          "endMs": 94513
+          "startMs": 73850,
+          "endMs": 74330
         },
         {
           "text": "you",
-          "startMs": 94525,
-          "endMs": 94613
+          "startMs": 74330,
+          "endMs": 74450
         },
         {
           "text": "were",
-          "startMs": 94625,
-          "endMs": 94750
+          "startMs": 74450,
+          "endMs": 74570
         },
         {
           "text": "charged",
-          "startMs": 94763,
-          "endMs": 95188
+          "startMs": 74570,
+          "endMs": 74890
         },
         {
           "text": "twice",
-          "startMs": 95200,
-          "endMs": 95650
+          "startMs": 74890,
+          "endMs": 75330
         },
         {
           "text": "and",
-          "startMs": 95663,
-          "endMs": 95850
+          "startMs": 75330,
+          "endMs": 75450
         },
         {
           "text": "the",
-          "startMs": 95863,
-          "endMs": 95938
+          "startMs": 75450,
+          "endMs": 75570
         },
         {
           "text": "merchant",
-          "startMs": 95950,
-          "endMs": 96300
+          "startMs": 75570,
+          "endMs": 75890
         },
         {
           "text": "hasn't",
-          "startMs": 96313,
-          "endMs": 96663
+          "startMs": 75890,
+          "endMs": 76170
         },
         {
           "text": "helped.",
-          "startMs": 96675,
-          "endMs": 97125
+          "startMs": 76170,
+          "endMs": 76650
         }
       ]
     },
@@ -1348,128 +1348,128 @@
       "id": "l11",
       "speakerId": "customer",
       "text": "That's right. I've been a customer for eight years, I've never disputed a charge before, and I have the receipt showing a single purchase.",
-      "startMs": 98638,
-      "endMs": 106825,
+      "startMs": 77230,
+      "endMs": 85070,
       "words": [
         {
           "text": "That's",
-          "startMs": 98638,
-          "endMs": 99000
+          "startMs": 77230,
+          "endMs": 77470
         },
         {
           "text": "right.",
-          "startMs": 99013,
-          "endMs": 99500
+          "startMs": 77470,
+          "endMs": 78030
         },
         {
           "text": "I've",
-          "startMs": 100363,
-          "endMs": 100563
+          "startMs": 78230,
+          "endMs": 78470
         },
         {
           "text": "been",
-          "startMs": 100575,
-          "endMs": 100700
+          "startMs": 78470,
+          "endMs": 78630
         },
         {
           "text": "a",
-          "startMs": 100713,
-          "endMs": 100775
+          "startMs": 78630,
+          "endMs": 78710
         },
         {
           "text": "customer",
-          "startMs": 100788,
-          "endMs": 101288
+          "startMs": 78710,
+          "endMs": 79190
         },
         {
           "text": "for",
-          "startMs": 101300,
-          "endMs": 101513
+          "startMs": 79190,
+          "endMs": 79390
         },
         {
           "text": "eight",
-          "startMs": 101525,
-          "endMs": 101700
+          "startMs": 79430,
+          "endMs": 79669
         },
         {
           "text": "years,",
-          "startMs": 101713,
-          "endMs": 102100
+          "startMs": 79669,
+          "endMs": 80270
         },
         {
           "text": "I've",
-          "startMs": 102300,
-          "endMs": 102438
+          "startMs": 80390,
+          "endMs": 80589
         },
         {
           "text": "never",
-          "startMs": 102450,
-          "endMs": 102738
+          "startMs": 80589,
+          "endMs": 80950
         },
         {
           "text": "disputed",
-          "startMs": 102750,
-          "endMs": 103225
+          "startMs": 80950,
+          "endMs": 81430
         },
         {
           "text": "a",
-          "startMs": 103238,
-          "endMs": 103288
+          "startMs": 81430,
+          "endMs": 81510
         },
         {
           "text": "charge",
-          "startMs": 103300,
-          "endMs": 103688
+          "startMs": 81510,
+          "endMs": 81870
         },
         {
           "text": "before,",
-          "startMs": 103700,
-          "endMs": 104200
+          "startMs": 81870,
+          "endMs": 82630
         },
         {
           "text": "and",
-          "startMs": 104438,
-          "endMs": 104538
+          "startMs": 82630,
+          "endMs": 82990
         },
         {
           "text": "I",
-          "startMs": 104550,
-          "endMs": 104613
+          "startMs": 82990,
+          "endMs": 83030
         },
         {
           "text": "have",
-          "startMs": 104625,
-          "endMs": 104863
+          "startMs": 83030,
+          "endMs": 83270
         },
         {
           "text": "the",
-          "startMs": 104875,
-          "endMs": 104963
+          "startMs": 83270,
+          "endMs": 83390
         },
         {
           "text": "receipt",
-          "startMs": 104975,
-          "endMs": 105388
+          "startMs": 83390,
+          "endMs": 83790
         },
         {
           "text": "showing",
-          "startMs": 105400,
-          "endMs": 105763
+          "startMs": 83790,
+          "endMs": 84110
         },
         {
           "text": "a",
-          "startMs": 105775,
-          "endMs": 105838
+          "startMs": 84110,
+          "endMs": 84150
         },
         {
           "text": "single",
-          "startMs": 105850,
-          "endMs": 106175
+          "startMs": 84150,
+          "endMs": 84470
         },
         {
           "text": "purchase.",
-          "startMs": 106188,
-          "endMs": 106825
+          "startMs": 84470,
+          "endMs": 85070
         }
       ]
     },
@@ -1478,178 +1478,178 @@
       "speakerId": "supervisor",
       "text": "That history helps. Here's what I can do: I'll file a formal dispute and give you a temporary credit for the duplicate charge today, so you're not paying interest on it while we investigate.",
       "key": true,
-      "startMs": 108350,
-      "endMs": 118738,
+      "startMs": 85730,
+      "endMs": 95929,
       "words": [
         {
           "text": "That",
-          "startMs": 108350,
-          "endMs": 108588
+          "startMs": 85730,
+          "endMs": 85930
         },
         {
           "text": "history",
-          "startMs": 108600,
-          "endMs": 108975
+          "startMs": 85930,
+          "endMs": 86370
         },
         {
           "text": "helps.",
-          "startMs": 108988,
-          "endMs": 109525
+          "startMs": 86370,
+          "endMs": 86890
         },
         {
           "text": "Here's",
-          "startMs": 110388,
-          "endMs": 110688
+          "startMs": 87290,
+          "endMs": 87570
         },
         {
           "text": "what",
-          "startMs": 110700,
-          "endMs": 110825
+          "startMs": 87570,
+          "endMs": 87690
         },
         {
           "text": "I",
-          "startMs": 110838,
-          "endMs": 110925
+          "startMs": 87690,
+          "endMs": 87810
         },
         {
           "text": "can",
-          "startMs": 110938,
-          "endMs": 111113
+          "startMs": 87810,
+          "endMs": 87930
         },
         {
           "text": "do:",
-          "startMs": 111125,
-          "endMs": 111475
+          "startMs": 87930,
+          "endMs": 88370
         },
         {
           "text": "I'll",
-          "startMs": 111713,
-          "endMs": 111863
+          "startMs": 88649,
+          "endMs": 88850
         },
         {
           "text": "file",
-          "startMs": 111875,
-          "endMs": 112113
+          "startMs": 88850,
+          "endMs": 89210
         },
         {
           "text": "a",
-          "startMs": 112125,
-          "endMs": 112175
+          "startMs": 89210,
+          "endMs": 89250
         },
         {
           "text": "formal",
-          "startMs": 112188,
-          "endMs": 112500
+          "startMs": 89250,
+          "endMs": 89609
         },
         {
           "text": "dispute",
-          "startMs": 112513,
-          "endMs": 113038
+          "startMs": 89609,
+          "endMs": 90130
         },
         {
           "text": "and",
-          "startMs": 113050,
-          "endMs": 113175
+          "startMs": 90210,
+          "endMs": 90410
         },
         {
           "text": "give",
-          "startMs": 113188,
-          "endMs": 113338
+          "startMs": 90410,
+          "endMs": 90570
         },
         {
           "text": "you",
-          "startMs": 113350,
-          "endMs": 113475
+          "startMs": 90570,
+          "endMs": 90690
         },
         {
           "text": "a",
-          "startMs": 113488,
-          "endMs": 113550
+          "startMs": 90690,
+          "endMs": 90770
         },
         {
           "text": "temporary",
-          "startMs": 113563,
-          "endMs": 114063
+          "startMs": 90770,
+          "endMs": 91290
         },
         {
           "text": "credit",
-          "startMs": 114075,
-          "endMs": 114450
+          "startMs": 91290,
+          "endMs": 91650
         },
         {
           "text": "for",
-          "startMs": 114463,
-          "endMs": 114588
+          "startMs": 91650,
+          "endMs": 91770
         },
         {
           "text": "the",
-          "startMs": 114600,
-          "endMs": 114688
+          "startMs": 91770,
+          "endMs": 91890
         },
         {
           "text": "duplicate",
-          "startMs": 114700,
-          "endMs": 115150
+          "startMs": 91890,
+          "endMs": 92330
         },
         {
           "text": "charge",
-          "startMs": 115163,
-          "endMs": 115500
+          "startMs": 92330,
+          "endMs": 92730
         },
         {
           "text": "today,",
-          "startMs": 115513,
-          "endMs": 115900
+          "startMs": 92730,
+          "endMs": 93410
         },
         {
           "text": "so",
-          "startMs": 116150,
-          "endMs": 116275
+          "startMs": 93410,
+          "endMs": 93570
         },
         {
           "text": "you're",
-          "startMs": 116288,
-          "endMs": 116425
+          "startMs": 93570,
+          "endMs": 93769
         },
         {
           "text": "not",
-          "startMs": 116438,
-          "endMs": 116625
+          "startMs": 93769,
+          "endMs": 93889
         },
         {
           "text": "paying",
-          "startMs": 116638,
-          "endMs": 116913
+          "startMs": 93889,
+          "endMs": 94169
         },
         {
           "text": "interest",
-          "startMs": 116925,
-          "endMs": 117313
+          "startMs": 94169,
+          "endMs": 94610
         },
         {
           "text": "on",
-          "startMs": 117325,
-          "endMs": 117450
+          "startMs": 94610,
+          "endMs": 94730
         },
         {
           "text": "it",
-          "startMs": 117463,
-          "endMs": 117588
+          "startMs": 94730,
+          "endMs": 94849
         },
         {
           "text": "while",
-          "startMs": 117600,
-          "endMs": 117738
+          "startMs": 94849,
+          "endMs": 95009
         },
         {
           "text": "we",
-          "startMs": 117750,
-          "endMs": 117863
+          "startMs": 95009,
+          "endMs": 95130
         },
         {
           "text": "investigate.",
-          "startMs": 117875,
-          "endMs": 118738
+          "startMs": 95130,
+          "endMs": 95929
         }
       ]
     },
@@ -1657,73 +1657,73 @@
       "id": "l13",
       "speakerId": "customer",
       "text": "That would solve the problem for now. What do you need from me?",
-      "startMs": 120250,
-      "endMs": 124038,
+      "startMs": 96430,
+      "endMs": 99910,
       "words": [
         {
           "text": "That",
-          "startMs": 120250,
-          "endMs": 120500
+          "startMs": 96430,
+          "endMs": 96590
         },
         {
           "text": "would",
-          "startMs": 120513,
-          "endMs": 120663
+          "startMs": 96590,
+          "endMs": 96750
         },
         {
           "text": "solve",
-          "startMs": 120675,
-          "endMs": 120963
+          "startMs": 96750,
+          "endMs": 96990
         },
         {
           "text": "the",
-          "startMs": 120975,
-          "endMs": 121063
+          "startMs": 96990,
+          "endMs": 97070
         },
         {
           "text": "problem",
-          "startMs": 121075,
-          "endMs": 121488
+          "startMs": 97070,
+          "endMs": 97470
         },
         {
           "text": "for",
-          "startMs": 121500,
-          "endMs": 121613
+          "startMs": 97470,
+          "endMs": 97590
         },
         {
           "text": "now.",
-          "startMs": 121625,
-          "endMs": 122013
+          "startMs": 97590,
+          "endMs": 98070
         },
         {
           "text": "What",
-          "startMs": 122888,
-          "endMs": 123125
+          "startMs": 98470,
+          "endMs": 98709
         },
         {
           "text": "do",
-          "startMs": 123138,
-          "endMs": 123200
+          "startMs": 98709,
+          "endMs": 98789
         },
         {
           "text": "you",
-          "startMs": 123213,
-          "endMs": 123313
+          "startMs": 98789,
+          "endMs": 98910
         },
         {
           "text": "need",
-          "startMs": 123325,
-          "endMs": 123550
+          "startMs": 98910,
+          "endMs": 99150
         },
         {
           "text": "from",
-          "startMs": 123563,
-          "endMs": 123750
+          "startMs": 99150,
+          "endMs": 99309
         },
         {
           "text": "me?",
-          "startMs": 123763,
-          "endMs": 124038
+          "startMs": 99309,
+          "endMs": 99910
         }
       ]
     },
@@ -1731,158 +1731,158 @@
       "id": "l14",
       "speakerId": "supervisor",
       "text": "Just upload the receipt and the store's email to the dispute page. You'll get a decision within thirty days, and you won't owe anything on that amount in the meantime.",
-      "startMs": 125563,
-      "endMs": 134400,
+      "startMs": 100330,
+      "endMs": 108849,
       "words": [
         {
           "text": "Just",
-          "startMs": 125563,
-          "endMs": 125863
+          "startMs": 100330,
+          "endMs": 100650
         },
         {
           "text": "upload",
-          "startMs": 125875,
-          "endMs": 126163
+          "startMs": 100650,
+          "endMs": 100970
         },
         {
           "text": "the",
-          "startMs": 126175,
-          "endMs": 126250
+          "startMs": 100970,
+          "endMs": 101090
         },
         {
           "text": "receipt",
-          "startMs": 126263,
-          "endMs": 126750
+          "startMs": 101090,
+          "endMs": 101530
         },
         {
           "text": "and",
-          "startMs": 126763,
-          "endMs": 126850
+          "startMs": 101570,
+          "endMs": 101730
         },
         {
           "text": "the",
-          "startMs": 126863,
-          "endMs": 126938
+          "startMs": 101730,
+          "endMs": 101850
         },
         {
           "text": "store's",
-          "startMs": 126950,
-          "endMs": 127275
+          "startMs": 101850,
+          "endMs": 102130
         },
         {
           "text": "email",
-          "startMs": 127288,
-          "endMs": 127663
+          "startMs": 102130,
+          "endMs": 102530
         },
         {
           "text": "to",
-          "startMs": 127675,
-          "endMs": 127763
+          "startMs": 102530,
+          "endMs": 102649
         },
         {
           "text": "the",
-          "startMs": 127775,
-          "endMs": 127863
+          "startMs": 102649,
+          "endMs": 102769
         },
         {
           "text": "dispute",
-          "startMs": 127875,
-          "endMs": 128275
+          "startMs": 102769,
+          "endMs": 103129
         },
         {
           "text": "page.",
-          "startMs": 128288,
-          "endMs": 128838
+          "startMs": 103129,
+          "endMs": 103769
         },
         {
           "text": "You'll",
-          "startMs": 129700,
-          "endMs": 129900
+          "startMs": 103810,
+          "endMs": 104089
         },
         {
           "text": "get",
-          "startMs": 129913,
-          "endMs": 130063
+          "startMs": 104089,
+          "endMs": 104410
         },
         {
           "text": "a",
-          "startMs": 130075,
-          "endMs": 130125
+          "startMs": 104410,
+          "endMs": 104410
         },
         {
           "text": "decision",
-          "startMs": 130138,
-          "endMs": 130613
+          "startMs": 104410,
+          "endMs": 104690
         },
         {
           "text": "within",
-          "startMs": 130625,
-          "endMs": 130900
+          "startMs": 104690,
+          "endMs": 105010
         },
         {
           "text": "thirty",
-          "startMs": 130913,
-          "endMs": 131188
+          "startMs": 105010,
+          "endMs": 105330
         },
         {
           "text": "days,",
-          "startMs": 131200,
-          "endMs": 131675
+          "startMs": 105330,
+          "endMs": 105810
         },
         {
           "text": "and",
-          "startMs": 131863,
-          "endMs": 132000
+          "startMs": 105850,
+          "endMs": 106130
         },
         {
           "text": "you",
-          "startMs": 132013,
-          "endMs": 132100
+          "startMs": 106130,
+          "endMs": 106250
         },
         {
           "text": "won't",
-          "startMs": 132113,
-          "endMs": 132325
+          "startMs": 106250,
+          "endMs": 106490
         },
         {
           "text": "owe",
-          "startMs": 132338,
-          "endMs": 132463
+          "startMs": 106490,
+          "endMs": 106690
         },
         {
           "text": "anything",
-          "startMs": 132475,
-          "endMs": 132925
+          "startMs": 106690,
+          "endMs": 107290
         },
         {
           "text": "on",
-          "startMs": 132938,
-          "endMs": 133050
+          "startMs": 107290,
+          "endMs": 107410
         },
         {
           "text": "that",
-          "startMs": 133063,
-          "endMs": 133238
+          "startMs": 107410,
+          "endMs": 107570
         },
         {
           "text": "amount",
-          "startMs": 133250,
-          "endMs": 133575
+          "startMs": 107570,
+          "endMs": 107850
         },
         {
           "text": "in",
-          "startMs": 133588,
-          "endMs": 133675
+          "startMs": 107850,
+          "endMs": 107930
         },
         {
           "text": "the",
-          "startMs": 133688,
-          "endMs": 133750
+          "startMs": 107930,
+          "endMs": 108050
         },
         {
           "text": "meantime.",
-          "startMs": 133763,
-          "endMs": 134400
+          "startMs": 108050,
+          "endMs": 108849
         }
       ]
     },
@@ -1891,83 +1891,83 @@
       "speakerId": "customer",
       "text": "Thank you, Jenny. I really appreciate you taking the time to sort this out properly.",
       "key": true,
-      "startMs": 135913,
-      "endMs": 141300,
+      "startMs": 109280,
+      "endMs": 113720,
       "words": [
         {
           "text": "Thank",
-          "startMs": 135913,
-          "endMs": 136188
+          "startMs": 109280,
+          "endMs": 109520
         },
         {
           "text": "you,",
-          "startMs": 136200,
-          "endMs": 136413
+          "startMs": 109520,
+          "endMs": 109680
         },
         {
           "text": "Jenny.",
-          "startMs": 136600,
-          "endMs": 137100
+          "startMs": 109680,
+          "endMs": 110320
         },
         {
           "text": "I",
-          "startMs": 137963,
-          "endMs": 138113
+          "startMs": 110440,
+          "endMs": 110640
         },
         {
           "text": "really",
-          "startMs": 138125,
-          "endMs": 138438
+          "startMs": 110640,
+          "endMs": 111000
         },
         {
           "text": "appreciate",
-          "startMs": 138450,
-          "endMs": 139013
+          "startMs": 111000,
+          "endMs": 111480
         },
         {
           "text": "you",
-          "startMs": 139025,
-          "endMs": 139138
+          "startMs": 111480,
+          "endMs": 111639
         },
         {
           "text": "taking",
-          "startMs": 139150,
-          "endMs": 139475
+          "startMs": 111639,
+          "endMs": 111880
         },
         {
           "text": "the",
-          "startMs": 139488,
-          "endMs": 139575
+          "startMs": 111880,
+          "endMs": 112000
         },
         {
           "text": "time",
-          "startMs": 139588,
-          "endMs": 139900
+          "startMs": 112000,
+          "endMs": 112239
         },
         {
           "text": "to",
-          "startMs": 139913,
-          "endMs": 139988
+          "startMs": 112239,
+          "endMs": 112320
         },
         {
           "text": "sort",
-          "startMs": 140000,
-          "endMs": 140288
+          "startMs": 112320,
+          "endMs": 112599
         },
         {
           "text": "this",
-          "startMs": 140300,
-          "endMs": 140475
+          "startMs": 112599,
+          "endMs": 112760
         },
         {
           "text": "out",
-          "startMs": 140488,
-          "endMs": 140675
+          "startMs": 112760,
+          "endMs": 112960
         },
         {
           "text": "properly.",
-          "startMs": 140688,
-          "endMs": 141300
+          "startMs": 112960,
+          "endMs": 113720
         }
       ]
     }
@@ -2140,5 +2140,5 @@
     "salary-negotiation",
     "reservation-mixup"
   ],
-  "durationMs": 142125
+  "durationMs": 113650
 }

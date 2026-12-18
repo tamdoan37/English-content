@@ -8,7 +8,7 @@
   "scene": {
     "description": "The pharmacy counter at the back of a drugstore."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "pharmacist",
@@ -28,48 +28,48 @@
       "id": "l1",
       "speakerId": "pharmacist",
       "text": "Hi, are you picking up or dropping off?",
-      "startMs": 50,
-      "endMs": 2388,
+      "startMs": 30,
+      "endMs": 2230,
       "words": [
         {
           "text": "Hi,",
-          "startMs": 50,
-          "endMs": 400
+          "startMs": 30,
+          "endMs": 470
         },
         {
           "text": "are",
-          "startMs": 663,
-          "endMs": 788
+          "startMs": 630,
+          "endMs": 750
         },
         {
           "text": "you",
-          "startMs": 813,
-          "endMs": 925
+          "startMs": 750,
+          "endMs": 910
         },
         {
           "text": "picking",
-          "startMs": 938,
-          "endMs": 1300
+          "startMs": 910,
+          "endMs": 1230
         },
         {
           "text": "up",
-          "startMs": 1325,
-          "endMs": 1488
+          "startMs": 1230,
+          "endMs": 1390
         },
         {
           "text": "or",
-          "startMs": 1500,
-          "endMs": 1600
+          "startMs": 1390,
+          "endMs": 1470
         },
         {
           "text": "dropping",
-          "startMs": 1613,
-          "endMs": 2013
+          "startMs": 1470,
+          "endMs": 1870
         },
         {
           "text": "off?",
-          "startMs": 2025,
-          "endMs": 2388
+          "startMs": 1870,
+          "endMs": 2230
         }
       ]
     },
@@ -78,63 +78,63 @@
       "speakerId": "patient",
       "text": "Picking up. My doctor said she called it in this morning.",
       "key": true,
-      "startMs": 3925,
-      "endMs": 7700,
+      "startMs": 2780,
+      "endMs": 5619,
       "words": [
         {
           "text": "Picking",
-          "startMs": 3925,
-          "endMs": 4325
+          "startMs": 2780,
+          "endMs": 3140
         },
         {
           "text": "up.",
-          "startMs": 4338,
-          "endMs": 4700
+          "startMs": 3140,
+          "endMs": 3460
         },
         {
           "text": "My",
-          "startMs": 5563,
-          "endMs": 5775
+          "startMs": 3500,
+          "endMs": 3700
         },
         {
           "text": "doctor",
-          "startMs": 5788,
-          "endMs": 6213
+          "startMs": 3700,
+          "endMs": 4100
         },
         {
           "text": "said",
-          "startMs": 6225,
-          "endMs": 6450
+          "startMs": 4100,
+          "endMs": 4260
         },
         {
           "text": "she",
-          "startMs": 6463,
-          "endMs": 6588
+          "startMs": 4260,
+          "endMs": 4420
         },
         {
           "text": "called",
-          "startMs": 6600,
-          "endMs": 6900
+          "startMs": 4420,
+          "endMs": 4700
         },
         {
           "text": "it",
-          "startMs": 6913,
-          "endMs": 6988
+          "startMs": 4700,
+          "endMs": 4779
         },
         {
           "text": "in",
-          "startMs": 7000,
-          "endMs": 7075
+          "startMs": 4779,
+          "endMs": 4860
         },
         {
           "text": "this",
-          "startMs": 7088,
-          "endMs": 7238
+          "startMs": 4860,
+          "endMs": 5059
         },
         {
           "text": "morning.",
-          "startMs": 7250,
-          "endMs": 7700
+          "startMs": 5059,
+          "endMs": 5619
         }
       ]
     },
@@ -142,63 +142,63 @@
       "id": "l3",
       "speakerId": "pharmacist",
       "text": "Okay. Can I get your last name and date of birth?",
-      "startMs": 9213,
-      "endMs": 12875,
+      "startMs": 6180,
+      "endMs": 8700,
       "words": [
         {
           "text": "Okay.",
-          "startMs": 9213,
-          "endMs": 9900
+          "startMs": 6180,
+          "endMs": 6540
         },
         {
           "text": "Can",
-          "startMs": 10763,
-          "endMs": 10938
+          "startMs": 6780,
+          "endMs": 7020
         },
         {
           "text": "I",
-          "startMs": 10963,
-          "endMs": 11038
+          "startMs": 7020,
+          "endMs": 7100
         },
         {
           "text": "get",
-          "startMs": 11063,
-          "endMs": 11225
+          "startMs": 7100,
+          "endMs": 7220
         },
         {
           "text": "your",
-          "startMs": 11250,
-          "endMs": 11388
+          "startMs": 7220,
+          "endMs": 7380
         },
         {
           "text": "last",
-          "startMs": 11413,
-          "endMs": 11725
+          "startMs": 7380,
+          "endMs": 7620
         },
         {
           "text": "name",
-          "startMs": 11750,
-          "endMs": 12000
+          "startMs": 7620,
+          "endMs": 7820
         },
         {
           "text": "and",
-          "startMs": 12025,
-          "endMs": 12113
+          "startMs": 7820,
+          "endMs": 7940
         },
         {
           "text": "date",
-          "startMs": 12138,
-          "endMs": 12338
+          "startMs": 7940,
+          "endMs": 8100
         },
         {
           "text": "of",
-          "startMs": 12350,
-          "endMs": 12463
+          "startMs": 8100,
+          "endMs": 8179
         },
         {
           "text": "birth?",
-          "startMs": 12488,
-          "endMs": 12875
+          "startMs": 8179,
+          "endMs": 8700
         }
       ]
     },
@@ -207,48 +207,48 @@
       "speakerId": "patient",
       "text": "Sure. It's Lopez, L-O-P-E-Z. March fourth, nineteen ninety.",
       "key": true,
-      "startMs": 14413,
-      "endMs": 19650,
+      "startMs": 9130,
+      "endMs": 14010,
       "words": [
         {
           "text": "Sure.",
-          "startMs": 14413,
-          "endMs": 15025
+          "startMs": 9130,
+          "endMs": 9490
         },
         {
           "text": "It's",
-          "startMs": 15888,
-          "endMs": 16125
+          "startMs": 9530,
+          "endMs": 9810
         },
         {
           "text": "Lopez,",
-          "startMs": 16138,
-          "endMs": 16750
+          "startMs": 9810,
+          "endMs": 10330
         },
         {
           "text": "L-O-P-E-Z.",
-          "startMs": 16925,
-          "endMs": 17750
+          "startMs": 10610,
+          "endMs": 11290
         },
         {
           "text": "March",
-          "startMs": 17888,
-          "endMs": 18163
+          "startMs": 11290,
+          "endMs": 11650
         },
         {
           "text": "fourth,",
-          "startMs": 18175,
-          "endMs": 18550
+          "startMs": 12250,
+          "endMs": 13049
         },
         {
           "text": "nineteen",
-          "startMs": 18713,
-          "endMs": 19150
+          "startMs": 13089,
+          "endMs": 13530
         },
         {
           "text": "ninety.",
-          "startMs": 19163,
-          "endMs": 19650
+          "startMs": 13530,
+          "endMs": 14010
         }
       ]
     },
@@ -256,48 +256,48 @@
       "id": "l5",
       "speakerId": "pharmacist",
       "text": "Got it. Have you taken this medication before?",
-      "startMs": 21163,
-      "endMs": 24700,
+      "startMs": 14530,
+      "endMs": 17050,
       "words": [
         {
           "text": "Got",
-          "startMs": 21163,
-          "endMs": 21488
+          "startMs": 14530,
+          "endMs": 14850
         },
         {
           "text": "it.",
-          "startMs": 21500,
-          "endMs": 21775
+          "startMs": 15330,
+          "endMs": 15410
         },
         {
           "text": "Have",
-          "startMs": 22638,
-          "endMs": 22825
+          "startMs": 15410,
+          "endMs": 15570
         },
         {
           "text": "you",
-          "startMs": 22850,
-          "endMs": 22963
+          "startMs": 15570,
+          "endMs": 15690
         },
         {
           "text": "taken",
-          "startMs": 22975,
-          "endMs": 23325
+          "startMs": 15690,
+          "endMs": 15890
         },
         {
           "text": "this",
-          "startMs": 23350,
-          "endMs": 23513
+          "startMs": 15890,
+          "endMs": 16050
         },
         {
           "text": "medication",
-          "startMs": 23538,
-          "endMs": 24150
+          "startMs": 16050,
+          "endMs": 16490
         },
         {
           "text": "before?",
-          "startMs": 24163,
-          "endMs": 24700
+          "startMs": 16490,
+          "endMs": 17050
         }
       ]
     },
@@ -306,68 +306,68 @@
       "speakerId": "patient",
       "text": "No, this is my first time. Should I take it with food?",
       "key": true,
-      "startMs": 26238,
-      "endMs": 30225,
+      "startMs": 17530,
+      "endMs": 21010,
       "words": [
         {
           "text": "No,",
-          "startMs": 26238,
-          "endMs": 26663
+          "startMs": 17530,
+          "endMs": 18210
         },
         {
           "text": "this",
-          "startMs": 26825,
-          "endMs": 27000
+          "startMs": 18210,
+          "endMs": 18410
         },
         {
           "text": "is",
-          "startMs": 27013,
-          "endMs": 27113
+          "startMs": 18410,
+          "endMs": 18490
         },
         {
           "text": "my",
-          "startMs": 27125,
-          "endMs": 27288
+          "startMs": 18490,
+          "endMs": 18690
         },
         {
           "text": "first",
-          "startMs": 27300,
-          "endMs": 27625
+          "startMs": 18690,
+          "endMs": 18930
         },
         {
           "text": "time.",
-          "startMs": 27638,
-          "endMs": 28050
+          "startMs": 18930,
+          "endMs": 19570
         },
         {
           "text": "Should",
-          "startMs": 28913,
-          "endMs": 29150
+          "startMs": 19610,
+          "endMs": 19889
         },
         {
           "text": "I",
-          "startMs": 29163,
-          "endMs": 29238
+          "startMs": 19889,
+          "endMs": 19969
         },
         {
           "text": "take",
-          "startMs": 29250,
-          "endMs": 29513
+          "startMs": 19969,
+          "endMs": 20130
         },
         {
           "text": "it",
-          "startMs": 29525,
-          "endMs": 29613
+          "startMs": 20130,
+          "endMs": 20210
         },
         {
           "text": "with",
-          "startMs": 29625,
-          "endMs": 29775
+          "startMs": 20210,
+          "endMs": 20369
         },
         {
           "text": "food?",
-          "startMs": 29788,
-          "endMs": 30225
+          "startMs": 20369,
+          "endMs": 21010
         }
       ]
     },
@@ -375,98 +375,98 @@
       "id": "l7",
       "speakerId": "pharmacist",
       "text": "Yes, once a day with a meal. It might make you a little drowsy, so be careful driving.",
-      "startMs": 31738,
-      "endMs": 37338,
+      "startMs": 21430,
+      "endMs": 26310,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 31738,
-          "endMs": 32175
+          "startMs": 21430,
+          "endMs": 21870
         },
         {
           "text": "once",
-          "startMs": 32350,
-          "endMs": 32613
+          "startMs": 21910,
+          "endMs": 22150
         },
         {
           "text": "a",
-          "startMs": 32625,
-          "endMs": 32700
+          "startMs": 22150,
+          "endMs": 22230
         },
         {
           "text": "day",
-          "startMs": 32713,
-          "endMs": 32875
+          "startMs": 22230,
+          "endMs": 22430
         },
         {
           "text": "with",
-          "startMs": 32900,
-          "endMs": 33063
+          "startMs": 22430,
+          "endMs": 22590
         },
         {
           "text": "a",
-          "startMs": 33088,
-          "endMs": 33138
+          "startMs": 22590,
+          "endMs": 22670
         },
         {
           "text": "meal.",
-          "startMs": 33163,
-          "endMs": 33563
+          "startMs": 22670,
+          "endMs": 23110
         },
         {
           "text": "It",
-          "startMs": 34438,
-          "endMs": 34600
+          "startMs": 23470,
+          "endMs": 23630
         },
         {
           "text": "might",
-          "startMs": 34625,
-          "endMs": 34838
+          "startMs": 23630,
+          "endMs": 23829
         },
         {
           "text": "make",
-          "startMs": 34850,
-          "endMs": 35038
+          "startMs": 23829,
+          "endMs": 23990
         },
         {
           "text": "you",
-          "startMs": 35063,
-          "endMs": 35163
+          "startMs": 23990,
+          "endMs": 24110
         },
         {
           "text": "a",
-          "startMs": 35188,
-          "endMs": 35250
+          "startMs": 24110,
+          "endMs": 24150
         },
         {
           "text": "little",
-          "startMs": 35275,
-          "endMs": 35513
+          "startMs": 24150,
+          "endMs": 24389
         },
         {
           "text": "drowsy,",
-          "startMs": 35538,
-          "endMs": 35988
+          "startMs": 24389,
+          "endMs": 24990
         },
         {
           "text": "so",
-          "startMs": 36188,
-          "endMs": 36313
+          "startMs": 25030,
+          "endMs": 25269
         },
         {
           "text": "be",
-          "startMs": 36325,
-          "endMs": 36450
+          "startMs": 25269,
+          "endMs": 25389
         },
         {
           "text": "careful",
-          "startMs": 36475,
-          "endMs": 36850
+          "startMs": 25389,
+          "endMs": 25710
         },
         {
           "text": "driving.",
-          "startMs": 36875,
-          "endMs": 37338
+          "startMs": 25710,
+          "endMs": 26310
         }
       ]
     },
@@ -475,63 +475,63 @@
       "speakerId": "patient",
       "text": "Good to know. Is there a generic version? It's cheaper, right?",
       "key": true,
-      "startMs": 38875,
-      "endMs": 44150,
+      "startMs": 26830,
+      "endMs": 30629,
       "words": [
         {
           "text": "Good",
-          "startMs": 38875,
-          "endMs": 39113
+          "startMs": 26830,
+          "endMs": 26990
         },
         {
           "text": "to",
-          "startMs": 39125,
-          "endMs": 39225
+          "startMs": 26990,
+          "endMs": 27070
         },
         {
           "text": "know.",
-          "startMs": 39238,
-          "endMs": 39650
+          "startMs": 27070,
+          "endMs": 27590
         },
         {
           "text": "Is",
-          "startMs": 40513,
-          "endMs": 40713
+          "startMs": 27590,
+          "endMs": 27790
         },
         {
           "text": "there",
-          "startMs": 40725,
-          "endMs": 40925
+          "startMs": 27790,
+          "endMs": 28030
         },
         {
           "text": "a",
-          "startMs": 40938,
-          "endMs": 40988
+          "startMs": 28030,
+          "endMs": 28070
         },
         {
           "text": "generic",
-          "startMs": 41000,
-          "endMs": 41475
+          "startMs": 28070,
+          "endMs": 28550
         },
         {
           "text": "version?",
-          "startMs": 41488,
-          "endMs": 41975
+          "startMs": 28550,
+          "endMs": 29109
         },
         {
           "text": "It's",
-          "startMs": 42838,
-          "endMs": 43113
+          "startMs": 29350,
+          "endMs": 29669
         },
         {
           "text": "cheaper,",
-          "startMs": 43125,
-          "endMs": 43550
+          "startMs": 29669,
+          "endMs": 30030
         },
         {
           "text": "right?",
-          "startMs": 43763,
-          "endMs": 44150
+          "startMs": 30030,
+          "endMs": 30629
         }
       ]
     },
@@ -539,63 +539,63 @@
       "id": "l9",
       "speakerId": "pharmacist",
       "text": "This already is the generic. Your copay comes to ten dollars.",
-      "startMs": 45663,
-      "endMs": 50088,
+      "startMs": 31080,
+      "endMs": 34680,
       "words": [
         {
           "text": "This",
-          "startMs": 45663,
-          "endMs": 45888
+          "startMs": 31080,
+          "endMs": 31320
         },
         {
           "text": "already",
-          "startMs": 45913,
-          "endMs": 46400
+          "startMs": 31320,
+          "endMs": 31640
         },
         {
           "text": "is",
-          "startMs": 46425,
-          "endMs": 46563
+          "startMs": 31640,
+          "endMs": 31760
         },
         {
           "text": "the",
-          "startMs": 46588,
-          "endMs": 46688
+          "startMs": 31760,
+          "endMs": 31880
         },
         {
           "text": "generic.",
-          "startMs": 46713,
-          "endMs": 47288
+          "startMs": 31880,
+          "endMs": 32640
         },
         {
           "text": "Your",
-          "startMs": 48175,
-          "endMs": 48413
+          "startMs": 32720,
+          "endMs": 33000
         },
         {
           "text": "copay",
-          "startMs": 48438,
-          "endMs": 48863
+          "startMs": 33000,
+          "endMs": 33439
         },
         {
           "text": "comes",
-          "startMs": 48888,
-          "endMs": 49163
+          "startMs": 33439,
+          "endMs": 33720
         },
         {
           "text": "to",
-          "startMs": 49188,
-          "endMs": 49275
+          "startMs": 33720,
+          "endMs": 33839
         },
         {
           "text": "ten",
-          "startMs": 49300,
-          "endMs": 49550
+          "startMs": 33839,
+          "endMs": 33999
         },
         {
           "text": "dollars.",
-          "startMs": 49575,
-          "endMs": 50088
+          "startMs": 33999,
+          "endMs": 34680
         }
       ]
     },
@@ -604,33 +604,33 @@
       "speakerId": "patient",
       "text": "Great. Thanks for explaining everything.",
       "direction": "relieved",
-      "startMs": 51625,
-      "endMs": 54800,
+      "startMs": 35230,
+      "endMs": 37750,
       "words": [
         {
           "text": "Great.",
-          "startMs": 51625,
-          "endMs": 52213
+          "startMs": 35230,
+          "endMs": 35790
         },
         {
           "text": "Thanks",
-          "startMs": 53063,
-          "endMs": 53413
+          "startMs": 35990,
+          "endMs": 36350
         },
         {
           "text": "for",
-          "startMs": 53425,
-          "endMs": 53550
+          "startMs": 36350,
+          "endMs": 36470
         },
         {
           "text": "explaining",
-          "startMs": 53563,
-          "endMs": 54175
+          "startMs": 36470,
+          "endMs": 36910
         },
         {
           "text": "everything.",
-          "startMs": 54188,
-          "endMs": 54800
+          "startMs": 36910,
+          "endMs": 37750
         }
       ]
     }
@@ -772,5 +772,5 @@
     "grocery-checkout"
   ],
   "nextChallenge": "caring-for-a-parent",
-  "durationMs": 55625
+  "durationMs": 37550
 }

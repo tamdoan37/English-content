@@ -8,7 +8,7 @@
   "scene": {
     "description": "A fast food drive-thru at lunchtime."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "worker",
@@ -28,48 +28,48 @@
       "id": "l1",
       "speakerId": "worker",
       "text": "Welcome! What can I get for you today?",
-      "startMs": 50,
-      "endMs": 3025,
+      "startMs": 30,
+      "endMs": 2550,
       "words": [
         {
           "text": "Welcome!",
-          "startMs": 50,
-          "endMs": 700
+          "startMs": 30,
+          "endMs": 870
         },
         {
           "text": "What",
-          "startMs": 1550,
-          "endMs": 1800
+          "startMs": 1070,
+          "endMs": 1310
         },
         {
           "text": "can",
-          "startMs": 1813,
-          "endMs": 1950
+          "startMs": 1310,
+          "endMs": 1430
         },
         {
           "text": "I",
-          "startMs": 1963,
-          "endMs": 2050
+          "startMs": 1430,
+          "endMs": 1550
         },
         {
           "text": "get",
-          "startMs": 2063,
-          "endMs": 2275
+          "startMs": 1550,
+          "endMs": 1750
         },
         {
           "text": "for",
-          "startMs": 2288,
-          "endMs": 2413
+          "startMs": 1750,
+          "endMs": 1870
         },
         {
           "text": "you",
-          "startMs": 2425,
-          "endMs": 2538
+          "startMs": 1870,
+          "endMs": 1990
         },
         {
           "text": "today?",
-          "startMs": 2550,
-          "endMs": 3025
+          "startMs": 1990,
+          "endMs": 2550
         }
       ]
     },
@@ -78,53 +78,53 @@
       "speakerId": "driver",
       "text": "Hi. Can I get the number three combo, please?",
       "key": true,
-      "startMs": 4550,
-      "endMs": 8225,
+      "startMs": 3130,
+      "endMs": 5969,
       "words": [
         {
           "text": "Hi.",
-          "startMs": 4550,
-          "endMs": 5000
+          "startMs": 3130,
+          "endMs": 3170
         },
         {
           "text": "Can",
-          "startMs": 5850,
-          "endMs": 6025
+          "startMs": 3170,
+          "endMs": 3370
         },
         {
           "text": "I",
-          "startMs": 6038,
-          "endMs": 6138
+          "startMs": 3370,
+          "endMs": 3410
         },
         {
           "text": "get",
-          "startMs": 6150,
-          "endMs": 6300
+          "startMs": 4010,
+          "endMs": 4330
         },
         {
           "text": "the",
-          "startMs": 6313,
-          "endMs": 6400
+          "startMs": 4330,
+          "endMs": 4450
         },
         {
           "text": "number",
-          "startMs": 6413,
-          "endMs": 6663
+          "startMs": 4450,
+          "endMs": 4690
         },
         {
           "text": "three",
-          "startMs": 6675,
-          "endMs": 6938
+          "startMs": 4690,
+          "endMs": 4930
         },
         {
           "text": "combo,",
-          "startMs": 6950,
-          "endMs": 7463
+          "startMs": 4930,
+          "endMs": 5330
         },
         {
           "text": "please?",
-          "startMs": 7700,
-          "endMs": 8225
+          "startMs": 5330,
+          "endMs": 5969
         }
       ]
     },
@@ -132,53 +132,53 @@
       "id": "l3",
       "speakerId": "worker",
       "text": "Sure. What size would you like, medium or large?",
-      "startMs": 9750,
-      "endMs": 13663,
+      "startMs": 6480,
+      "endMs": 10040,
       "words": [
         {
           "text": "Sure.",
-          "startMs": 9750,
-          "endMs": 10363
+          "startMs": 6480,
+          "endMs": 7160
         },
         {
           "text": "What",
-          "startMs": 11225,
-          "endMs": 11500
+          "startMs": 7400,
+          "endMs": 7680
         },
         {
           "text": "size",
-          "startMs": 11513,
-          "endMs": 11825
+          "startMs": 7680,
+          "endMs": 7960
         },
         {
           "text": "would",
-          "startMs": 11838,
-          "endMs": 11963
+          "startMs": 7960,
+          "endMs": 8120
         },
         {
           "text": "you",
-          "startMs": 11975,
-          "endMs": 12063
+          "startMs": 8120,
+          "endMs": 8240
         },
         {
           "text": "like,",
-          "startMs": 12075,
-          "endMs": 12388
+          "startMs": 8240,
+          "endMs": 8680
         },
         {
           "text": "medium",
-          "startMs": 12563,
-          "endMs": 12988
+          "startMs": 8720,
+          "endMs": 9319
         },
         {
           "text": "or",
-          "startMs": 13000,
-          "endMs": 13113
+          "startMs": 9319,
+          "endMs": 9520
         },
         {
           "text": "large?",
-          "startMs": 13125,
-          "endMs": 13663
+          "startMs": 9520,
+          "endMs": 10040
         }
       ]
     },
@@ -187,33 +187,33 @@
       "speakerId": "driver",
       "text": "Medium, please. With a lemonade.",
       "key": true,
-      "startMs": 15188,
-      "endMs": 18275,
+      "startMs": 10680,
+      "endMs": 12800,
       "words": [
         {
           "text": "Medium,",
-          "startMs": 15188,
-          "endMs": 15738
+          "startMs": 10680,
+          "endMs": 11080
         },
         {
           "text": "please.",
-          "startMs": 15950,
-          "endMs": 16500
+          "startMs": 11080,
+          "endMs": 11680
         },
         {
           "text": "With",
-          "startMs": 17350,
-          "endMs": 17550
+          "startMs": 11880,
+          "endMs": 12080
         },
         {
           "text": "a",
-          "startMs": 17563,
-          "endMs": 17625
+          "startMs": 12080,
+          "endMs": 12120
         },
         {
           "text": "lemonade.",
-          "startMs": 17638,
-          "endMs": 18275
+          "startMs": 12120,
+          "endMs": 12800
         }
       ]
     },
@@ -221,33 +221,33 @@
       "id": "l5",
       "speakerId": "worker",
       "text": "Any sauce for your fries?",
-      "startMs": 19788,
-      "endMs": 21225,
+      "startMs": 13230,
+      "endMs": 14510,
       "words": [
         {
           "text": "Any",
-          "startMs": 19788,
-          "endMs": 20050
+          "startMs": 13230,
+          "endMs": 13510
         },
         {
           "text": "sauce",
-          "startMs": 20063,
-          "endMs": 20400
+          "startMs": 13510,
+          "endMs": 13790
         },
         {
           "text": "for",
-          "startMs": 20413,
-          "endMs": 20525
+          "startMs": 13790,
+          "endMs": 13870
         },
         {
           "text": "your",
-          "startMs": 20538,
-          "endMs": 20675
+          "startMs": 13870,
+          "endMs": 14030
         },
         {
           "text": "fries?",
-          "startMs": 20688,
-          "endMs": 21225
+          "startMs": 14030,
+          "endMs": 14510
         }
       ]
     },
@@ -255,48 +255,48 @@
       "id": "l6",
       "speakerId": "driver",
       "text": "Can I get ketchup and one barbecue sauce?",
-      "startMs": 22738,
-      "endMs": 25050,
+      "startMs": 15600,
+      "endMs": 17720,
       "words": [
         {
           "text": "Can",
-          "startMs": 22738,
-          "endMs": 22913
+          "startMs": 15600,
+          "endMs": 15760
         },
         {
           "text": "I",
-          "startMs": 22925,
-          "endMs": 23025
+          "startMs": 15760,
+          "endMs": 15840
         },
         {
           "text": "get",
-          "startMs": 23038,
-          "endMs": 23225
+          "startMs": 15840,
+          "endMs": 16000
         },
         {
           "text": "ketchup",
-          "startMs": 23238,
-          "endMs": 23625
+          "startMs": 16000,
+          "endMs": 16520
         },
         {
           "text": "and",
-          "startMs": 23638,
-          "endMs": 23800
+          "startMs": 16520,
+          "endMs": 16680
         },
         {
           "text": "one",
-          "startMs": 23813,
-          "endMs": 24050
+          "startMs": 16680,
+          "endMs": 16920
         },
         {
           "text": "barbecue",
-          "startMs": 24063,
-          "endMs": 24500
+          "startMs": 16920,
+          "endMs": 17400
         },
         {
           "text": "sauce?",
-          "startMs": 24513,
-          "endMs": 25050
+          "startMs": 17400,
+          "endMs": 17720
         }
       ]
     },
@@ -304,33 +304,33 @@
       "id": "l7",
       "speakerId": "worker",
       "text": "You got it. Anything else?",
-      "startMs": 26575,
-      "endMs": 29088,
+      "startMs": 18500,
+      "endMs": 20340,
       "words": [
         {
           "text": "You",
-          "startMs": 26575,
-          "endMs": 26763
+          "startMs": 18500,
+          "endMs": 18700
         },
         {
           "text": "got",
-          "startMs": 26775,
-          "endMs": 27038
+          "startMs": 18700,
+          "endMs": 18900
         },
         {
           "text": "it.",
-          "startMs": 27050,
-          "endMs": 27325
+          "startMs": 18900,
+          "endMs": 19220
         },
         {
           "text": "Anything",
-          "startMs": 28200,
-          "endMs": 28638
+          "startMs": 19540,
+          "endMs": 19980
         },
         {
           "text": "else?",
-          "startMs": 28650,
-          "endMs": 29088
+          "startMs": 19980,
+          "endMs": 20340
         }
       ]
     },
@@ -339,28 +339,28 @@
       "speakerId": "driver",
       "text": "No, that's it. Thanks.",
       "key": true,
-      "startMs": 30600,
-      "endMs": 33213,
+      "startMs": 20950,
+      "endMs": 22790,
       "words": [
         {
           "text": "No,",
-          "startMs": 30600,
-          "endMs": 31038
+          "startMs": 20950,
+          "endMs": 21390
         },
         {
           "text": "that's",
-          "startMs": 31263,
-          "endMs": 31588
+          "startMs": 21390,
+          "endMs": 21710
         },
         {
           "text": "it.",
-          "startMs": 31600,
-          "endMs": 31800
+          "startMs": 21710,
+          "endMs": 22030
         },
         {
           "text": "Thanks.",
-          "startMs": 32663,
-          "endMs": 33213
+          "startMs": 22190,
+          "endMs": 22790
         }
       ]
     },
@@ -368,113 +368,113 @@
       "id": "l9",
       "speakerId": "worker",
       "text": "Okay, one number three combo, medium, with a lemonade. Your total is nine forty-five. Please pull up to the second window.",
-      "startMs": 34713,
-      "endMs": 43750,
+      "startMs": 23400,
+      "endMs": 31360,
       "words": [
         {
           "text": "Okay,",
-          "startMs": 34713,
-          "endMs": 35163
+          "startMs": 23400,
+          "endMs": 23840
         },
         {
           "text": "one",
-          "startMs": 35363,
-          "endMs": 35563
+          "startMs": 24080,
+          "endMs": 24360
         },
         {
           "text": "number",
-          "startMs": 35575,
-          "endMs": 35850
+          "startMs": 24360,
+          "endMs": 24600
         },
         {
           "text": "three",
-          "startMs": 35863,
-          "endMs": 36113
+          "startMs": 24600,
+          "endMs": 24800
         },
         {
           "text": "combo,",
-          "startMs": 36125,
-          "endMs": 36613
+          "startMs": 24800,
+          "endMs": 25360
         },
         {
           "text": "medium,",
-          "startMs": 36825,
-          "endMs": 37250
+          "startMs": 25440,
+          "endMs": 26040
         },
         {
           "text": "with",
-          "startMs": 37438,
-          "endMs": 37588
+          "startMs": 26080,
+          "endMs": 26239
         },
         {
           "text": "a",
-          "startMs": 37600,
-          "endMs": 37663
+          "startMs": 26239,
+          "endMs": 26279
         },
         {
           "text": "lemonade.",
-          "startMs": 37675,
-          "endMs": 38300
+          "startMs": 26279,
+          "endMs": 27040
         },
         {
           "text": "Your",
-          "startMs": 39163,
-          "endMs": 39363
+          "startMs": 27080,
+          "endMs": 27359
         },
         {
           "text": "total",
-          "startMs": 39375,
-          "endMs": 39763
+          "startMs": 27359,
+          "endMs": 27800
         },
         {
           "text": "is",
-          "startMs": 39775,
-          "endMs": 39900
+          "startMs": 27800,
+          "endMs": 28080
         },
         {
           "text": "nine",
-          "startMs": 39913,
-          "endMs": 40213
+          "startMs": 28080,
+          "endMs": 28600
         },
         {
           "text": "forty-five.",
-          "startMs": 40225,
-          "endMs": 41050
+          "startMs": 28600,
+          "endMs": 29320
         },
         {
           "text": "Please",
-          "startMs": 41913,
-          "endMs": 42250
+          "startMs": 29320,
+          "endMs": 29680
         },
         {
           "text": "pull",
-          "startMs": 42263,
-          "endMs": 42463
+          "startMs": 29760,
+          "endMs": 29960
         },
         {
           "text": "up",
-          "startMs": 42475,
-          "endMs": 42638
+          "startMs": 30000,
+          "endMs": 30320
         },
         {
           "text": "to",
-          "startMs": 42650,
-          "endMs": 42738
+          "startMs": 30320,
+          "endMs": 30440
         },
         {
           "text": "the",
-          "startMs": 42750,
-          "endMs": 42875
+          "startMs": 30440,
+          "endMs": 30560
         },
         {
           "text": "second",
-          "startMs": 42888,
-          "endMs": 43238
+          "startMs": 30560,
+          "endMs": 30840
         },
         {
           "text": "window.",
-          "startMs": 43250,
-          "endMs": 43750
+          "startMs": 30840,
+          "endMs": 31360
         }
       ]
     },
@@ -482,43 +482,43 @@
       "id": "l10",
       "speakerId": "worker",
       "text": "Here's your food. Have a great day!",
-      "startMs": 45263,
-      "endMs": 48100,
+      "startMs": 31850,
+      "endMs": 33730,
       "words": [
         {
           "text": "Here's",
-          "startMs": 45263,
-          "endMs": 45575
+          "startMs": 31850,
+          "endMs": 32130
         },
         {
           "text": "your",
-          "startMs": 45588,
-          "endMs": 45713
+          "startMs": 32130,
+          "endMs": 32250
         },
         {
           "text": "food.",
-          "startMs": 45725,
-          "endMs": 46163
+          "startMs": 32250,
+          "endMs": 32610
         },
         {
           "text": "Have",
-          "startMs": 47025,
-          "endMs": 47238
+          "startMs": 32610,
+          "endMs": 32890
         },
         {
           "text": "a",
-          "startMs": 47250,
-          "endMs": 47325
+          "startMs": 32890,
+          "endMs": 32930
         },
         {
           "text": "great",
-          "startMs": 47338,
-          "endMs": 47638
+          "startMs": 32930,
+          "endMs": 33170
         },
         {
           "text": "day!",
-          "startMs": 47650,
-          "endMs": 48100
+          "startMs": 33170,
+          "endMs": 33730
         }
       ]
     },
@@ -527,53 +527,53 @@
       "speakerId": "driver",
       "text": "Thanks. Sorry, can I get some extra napkins too?",
       "key": true,
-      "startMs": 49625,
-      "endMs": 53563,
+      "startMs": 34220,
+      "endMs": 37700,
       "words": [
         {
           "text": "Thanks.",
-          "startMs": 49625,
-          "endMs": 50175
+          "startMs": 34220,
+          "endMs": 34780
         },
         {
           "text": "Sorry,",
-          "startMs": 51025,
-          "endMs": 51575
+          "startMs": 35260,
+          "endMs": 35900
         },
         {
           "text": "can",
-          "startMs": 51775,
-          "endMs": 51925
+          "startMs": 35900,
+          "endMs": 36100
         },
         {
           "text": "I",
-          "startMs": 51938,
-          "endMs": 52038
+          "startMs": 36100,
+          "endMs": 36140
         },
         {
           "text": "get",
-          "startMs": 52050,
-          "endMs": 52200
+          "startMs": 36140,
+          "endMs": 36300
         },
         {
           "text": "some",
-          "startMs": 52213,
-          "endMs": 52375
+          "startMs": 36300,
+          "endMs": 36460
         },
         {
           "text": "extra",
-          "startMs": 52388,
-          "endMs": 52688
+          "startMs": 36460,
+          "endMs": 36700
         },
         {
           "text": "napkins",
-          "startMs": 52700,
-          "endMs": 53200
+          "startMs": 36700,
+          "endMs": 37139
         },
         {
           "text": "too?",
-          "startMs": 53213,
-          "endMs": 53563
+          "startMs": 37139,
+          "endMs": 37700
         }
       ]
     },
@@ -581,38 +581,38 @@
       "id": "l12",
       "speakerId": "worker",
       "text": "Of course. Here you go. Enjoy!",
-      "startMs": 55088,
-      "endMs": 59063,
+      "startMs": 38170,
+      "endMs": 40609,
       "words": [
         {
           "text": "Of",
-          "startMs": 55088,
-          "endMs": 55275
+          "startMs": 38170,
+          "endMs": 38330
         },
         {
           "text": "course.",
-          "startMs": 55288,
-          "endMs": 55863
+          "startMs": 38330,
+          "endMs": 38970
         },
         {
           "text": "Here",
-          "startMs": 56725,
-          "endMs": 56988
+          "startMs": 39090,
+          "endMs": 39330
         },
         {
           "text": "you",
-          "startMs": 57000,
-          "endMs": 57113
+          "startMs": 39330,
+          "endMs": 39410
         },
         {
           "text": "go.",
-          "startMs": 57125,
-          "endMs": 57500
+          "startMs": 39410,
+          "endMs": 39970
         },
         {
           "text": "Enjoy!",
-          "startMs": 58375,
-          "endMs": 59063
+          "startMs": 40010,
+          "endMs": 40609
         }
       ]
     }
@@ -749,5 +749,5 @@
     "table-for-two"
   ],
   "nextChallenge": "sending-food-back",
-  "durationMs": 59875
+  "durationMs": 40640
 }

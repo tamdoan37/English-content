@@ -8,7 +8,7 @@
   "scene": {
     "description": "The front desk of a neighborhood gym."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "visitor",
@@ -28,38 +28,38 @@
       "id": "l1",
       "speakerId": "staff",
       "text": "Hi, welcome! Can I help you?",
-      "startMs": 50,
-      "endMs": 2938,
+      "startMs": 30,
+      "endMs": 2389,
       "words": [
         {
           "text": "Hi,",
-          "startMs": 50,
-          "endMs": 400
+          "startMs": 30,
+          "endMs": 430
         },
         {
           "text": "welcome!",
-          "startMs": 688,
-          "endMs": 1225
+          "startMs": 550,
+          "endMs": 1190
         },
         {
           "text": "Can",
-          "startMs": 2088,
-          "endMs": 2263
+          "startMs": 1550,
+          "endMs": 1750
         },
         {
           "text": "I",
-          "startMs": 2275,
-          "endMs": 2388
+          "startMs": 1750,
+          "endMs": 1790
         },
         {
           "text": "help",
-          "startMs": 2400,
-          "endMs": 2625
+          "startMs": 1790,
+          "endMs": 1990
         },
         {
           "text": "you?",
-          "startMs": 2638,
-          "endMs": 2938
+          "startMs": 1990,
+          "endMs": 2389
         }
       ]
     },
@@ -68,58 +68,58 @@
       "speakerId": "visitor",
       "text": "Hi. I'm thinking about joining. How much is a membership?",
       "key": true,
-      "startMs": 4463,
-      "endMs": 9525,
+      "startMs": 2880,
+      "endMs": 6960,
       "words": [
         {
           "text": "Hi.",
-          "startMs": 4463,
-          "endMs": 5038
+          "startMs": 2880,
+          "endMs": 3320
         },
         {
           "text": "I'm",
-          "startMs": 5900,
-          "endMs": 6113
+          "startMs": 3840,
+          "endMs": 3960
         },
         {
           "text": "thinking",
-          "startMs": 6125,
-          "endMs": 6488
+          "startMs": 4040,
+          "endMs": 4400
         },
         {
           "text": "about",
-          "startMs": 6500,
-          "endMs": 6788
+          "startMs": 4400,
+          "endMs": 4720
         },
         {
           "text": "joining.",
-          "startMs": 6800,
-          "endMs": 7300
+          "startMs": 4720,
+          "endMs": 5360
         },
         {
           "text": "How",
-          "startMs": 8163,
-          "endMs": 8388
+          "startMs": 5600,
+          "endMs": 5839
         },
         {
           "text": "much",
-          "startMs": 8400,
-          "endMs": 8625
+          "startMs": 5839,
+          "endMs": 6080
         },
         {
           "text": "is",
-          "startMs": 8638,
-          "endMs": 8738
+          "startMs": 6080,
+          "endMs": 6159
         },
         {
           "text": "a",
-          "startMs": 8750,
-          "endMs": 8800
+          "startMs": 6159,
+          "endMs": 6239
         },
         {
           "text": "membership?",
-          "startMs": 8813,
-          "endMs": 9525
+          "startMs": 6239,
+          "endMs": 6960
         }
       ]
     },
@@ -127,73 +127,73 @@
       "id": "l3",
       "speakerId": "staff",
       "text": "It's thirty dollars a month. There's no contract, so you can cancel anytime.",
-      "startMs": 11038,
-      "endMs": 16100,
+      "startMs": 7430,
+      "endMs": 11189,
       "words": [
         {
           "text": "It's",
-          "startMs": 11038,
-          "endMs": 11288
+          "startMs": 7430,
+          "endMs": 7630
         },
         {
           "text": "thirty",
-          "startMs": 11300,
-          "endMs": 11563
+          "startMs": 7630,
+          "endMs": 7830
         },
         {
           "text": "dollars",
-          "startMs": 11575,
-          "endMs": 11963
+          "startMs": 7830,
+          "endMs": 8110
         },
         {
           "text": "a",
-          "startMs": 11975,
-          "endMs": 12025
+          "startMs": 8110,
+          "endMs": 8150
         },
         {
           "text": "month.",
-          "startMs": 12038,
-          "endMs": 12438
+          "startMs": 8150,
+          "endMs": 8630
         },
         {
           "text": "There's",
-          "startMs": 13300,
-          "endMs": 13563
+          "startMs": 8710,
+          "endMs": 8990
         },
         {
           "text": "no",
-          "startMs": 13575,
-          "endMs": 13738
+          "startMs": 8990,
+          "endMs": 9110
         },
         {
           "text": "contract,",
-          "startMs": 13750,
-          "endMs": 14350
+          "startMs": 9110,
+          "endMs": 9789
         },
         {
           "text": "so",
-          "startMs": 14513,
-          "endMs": 14650
+          "startMs": 9829,
+          "endMs": 9990
         },
         {
           "text": "you",
-          "startMs": 14663,
-          "endMs": 14800
+          "startMs": 9990,
+          "endMs": 10110
         },
         {
           "text": "can",
-          "startMs": 14813,
-          "endMs": 14950
+          "startMs": 10110,
+          "endMs": 10229
         },
         {
           "text": "cancel",
-          "startMs": 14963,
-          "endMs": 15400
+          "startMs": 10229,
+          "endMs": 10590
         },
         {
           "text": "anytime.",
-          "startMs": 15413,
-          "endMs": 16100
+          "startMs": 10590,
+          "endMs": 11189
         }
       ]
     },
@@ -202,28 +202,28 @@
       "speakerId": "visitor",
       "text": "What are your hours?",
       "key": true,
-      "startMs": 17613,
-      "endMs": 18675,
+      "startMs": 11730,
+      "endMs": 12850,
       "words": [
         {
           "text": "What",
-          "startMs": 17613,
-          "endMs": 17850
+          "startMs": 11730,
+          "endMs": 11930
         },
         {
           "text": "are",
-          "startMs": 17863,
-          "endMs": 17925
+          "startMs": 11930,
+          "endMs": 12010
         },
         {
           "text": "your",
-          "startMs": 17938,
-          "endMs": 18125
+          "startMs": 12010,
+          "endMs": 12170
         },
         {
           "text": "hours?",
-          "startMs": 18138,
-          "endMs": 18675
+          "startMs": 12170,
+          "endMs": 12850
         }
       ]
     },
@@ -231,73 +231,73 @@
       "id": "l5",
       "speakerId": "staff",
       "text": "We're open from five in the morning to eleven at night, every day.",
-      "startMs": 20188,
-      "endMs": 23625,
+      "startMs": 14100,
+      "endMs": 17260,
       "words": [
         {
           "text": "We're",
-          "startMs": 20188,
-          "endMs": 20413
+          "startMs": 14100,
+          "endMs": 14340
         },
         {
           "text": "open",
-          "startMs": 20425,
-          "endMs": 20675
+          "startMs": 14340,
+          "endMs": 14540
         },
         {
           "text": "from",
-          "startMs": 20688,
-          "endMs": 20863
+          "startMs": 14540,
+          "endMs": 14740
         },
         {
           "text": "five",
-          "startMs": 20875,
-          "endMs": 21250
+          "startMs": 14740,
+          "endMs": 15060
         },
         {
           "text": "in",
-          "startMs": 21263,
-          "endMs": 21313
+          "startMs": 15060,
+          "endMs": 15140
         },
         {
           "text": "the",
-          "startMs": 21325,
-          "endMs": 21388
+          "startMs": 15140,
+          "endMs": 15260
         },
         {
           "text": "morning",
-          "startMs": 21400,
-          "endMs": 21750
+          "startMs": 15260,
+          "endMs": 15620
         },
         {
           "text": "to",
-          "startMs": 21763,
-          "endMs": 21888
+          "startMs": 15620,
+          "endMs": 15780
         },
         {
           "text": "eleven",
-          "startMs": 21900,
-          "endMs": 22313
+          "startMs": 15780,
+          "endMs": 16099
         },
         {
           "text": "at",
-          "startMs": 22325,
-          "endMs": 22425
+          "startMs": 16099,
+          "endMs": 16220
         },
         {
           "text": "night,",
-          "startMs": 22438,
-          "endMs": 22750
+          "startMs": 16220,
+          "endMs": 16459
         },
         {
           "text": "every",
-          "startMs": 23000,
-          "endMs": 23225
+          "startMs": 16459,
+          "endMs": 16820
         },
         {
           "text": "day.",
-          "startMs": 23238,
-          "endMs": 23625
+          "startMs": 16820,
+          "endMs": 17260
         }
       ]
     },
@@ -305,43 +305,43 @@
       "id": "l6",
       "speakerId": "visitor",
       "text": "Great. Do you have classes, like yoga?",
-      "startMs": 25150,
-      "endMs": 28488,
+      "startMs": 17800,
+      "endMs": 20599,
       "words": [
         {
           "text": "Great.",
-          "startMs": 25150,
-          "endMs": 25738
+          "startMs": 17800,
+          "endMs": 18520
         },
         {
           "text": "Do",
-          "startMs": 26588,
-          "endMs": 26738
+          "startMs": 18600,
+          "endMs": 18760
         },
         {
           "text": "you",
-          "startMs": 26750,
-          "endMs": 26850
+          "startMs": 18760,
+          "endMs": 18880
         },
         {
           "text": "have",
-          "startMs": 26863,
-          "endMs": 27075
+          "startMs": 18880,
+          "endMs": 19080
         },
         {
           "text": "classes,",
-          "startMs": 27088,
-          "endMs": 27638
+          "startMs": 19080,
+          "endMs": 19720
         },
         {
           "text": "like",
-          "startMs": 27788,
-          "endMs": 28000
+          "startMs": 19720,
+          "endMs": 19960
         },
         {
           "text": "yoga?",
-          "startMs": 28013,
-          "endMs": 28488
+          "startMs": 19960,
+          "endMs": 20599
         }
       ]
     },
@@ -349,78 +349,78 @@
       "id": "l7",
       "speakerId": "staff",
       "text": "Yes, yoga is on Tuesday and Thursday evenings. Classes are free with a membership.",
-      "startMs": 30000,
-      "endMs": 35575,
+      "startMs": 21100,
+      "endMs": 25500,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 30000,
-          "endMs": 30450
+          "startMs": 21100,
+          "endMs": 21580
         },
         {
           "text": "yoga",
-          "startMs": 30638,
-          "endMs": 30963
+          "startMs": 21580,
+          "endMs": 21900
         },
         {
           "text": "is",
-          "startMs": 30975,
-          "endMs": 31125
+          "startMs": 21900,
+          "endMs": 22100
         },
         {
           "text": "on",
-          "startMs": 31138,
-          "endMs": 31275
+          "startMs": 22100,
+          "endMs": 22220
         },
         {
           "text": "Tuesday",
-          "startMs": 31288,
-          "endMs": 31750
+          "startMs": 22220,
+          "endMs": 22620
         },
         {
           "text": "and",
-          "startMs": 31763,
-          "endMs": 31888
+          "startMs": 22620,
+          "endMs": 22700
         },
         {
           "text": "Thursday",
-          "startMs": 31900,
-          "endMs": 32313
+          "startMs": 22700,
+          "endMs": 23099
         },
         {
           "text": "evenings.",
-          "startMs": 32325,
-          "endMs": 32938
+          "startMs": 23099,
+          "endMs": 23740
         },
         {
           "text": "Classes",
-          "startMs": 33813,
-          "endMs": 34313
+          "startMs": 23859,
+          "endMs": 24300
         },
         {
           "text": "are",
-          "startMs": 34325,
-          "endMs": 34413
+          "startMs": 24300,
+          "endMs": 24419
         },
         {
           "text": "free",
-          "startMs": 34425,
-          "endMs": 34713
+          "startMs": 24419,
+          "endMs": 24660
         },
         {
           "text": "with",
-          "startMs": 34725,
-          "endMs": 34888
+          "startMs": 24660,
+          "endMs": 24820
         },
         {
           "text": "a",
-          "startMs": 34900,
-          "endMs": 34950
+          "startMs": 24820,
+          "endMs": 24859
         },
         {
           "text": "membership.",
-          "startMs": 34963,
-          "endMs": 35575
+          "startMs": 24859,
+          "endMs": 25500
         }
       ]
     },
@@ -429,53 +429,53 @@
       "speakerId": "visitor",
       "text": "Nice. Can I try it before I sign up?",
       "key": true,
-      "startMs": 37088,
-      "endMs": 40375,
+      "startMs": 26000,
+      "endMs": 28520,
       "words": [
         {
           "text": "Nice.",
-          "startMs": 37088,
-          "endMs": 37763
+          "startMs": 26000,
+          "endMs": 26640
         },
         {
           "text": "Can",
-          "startMs": 38613,
-          "endMs": 38788
+          "startMs": 26920,
+          "endMs": 27120
         },
         {
           "text": "I",
-          "startMs": 38800,
-          "endMs": 38875
+          "startMs": 27120,
+          "endMs": 27200
         },
         {
           "text": "try",
-          "startMs": 38888,
-          "endMs": 39188
+          "startMs": 27200,
+          "endMs": 27480
         },
         {
           "text": "it",
-          "startMs": 39200,
-          "endMs": 39325
+          "startMs": 27480,
+          "endMs": 27560
         },
         {
           "text": "before",
-          "startMs": 39338,
-          "endMs": 39638
+          "startMs": 27560,
+          "endMs": 27920
         },
         {
           "text": "I",
-          "startMs": 39650,
-          "endMs": 39738
+          "startMs": 27920,
+          "endMs": 27960
         },
         {
           "text": "sign",
-          "startMs": 39750,
-          "endMs": 40050
+          "startMs": 27960,
+          "endMs": 28160
         },
         {
           "text": "up?",
-          "startMs": 40063,
-          "endMs": 40375
+          "startMs": 28160,
+          "endMs": 28520
         }
       ]
     },
@@ -483,83 +483,83 @@
       "id": "l9",
       "speakerId": "staff",
       "text": "Sure, you can get a free day pass today. Do you want a quick tour?",
-      "startMs": 41900,
-      "endMs": 46238,
+      "startMs": 29000,
+      "endMs": 32480,
       "words": [
         {
           "text": "Sure,",
-          "startMs": 41900,
-          "endMs": 42313
+          "startMs": 29000,
+          "endMs": 29600
         },
         {
           "text": "you",
-          "startMs": 42550,
-          "endMs": 42650
+          "startMs": 29600,
+          "endMs": 29760
         },
         {
           "text": "can",
-          "startMs": 42663,
-          "endMs": 42763
+          "startMs": 29760,
+          "endMs": 29880
         },
         {
           "text": "get",
-          "startMs": 42775,
-          "endMs": 42888
+          "startMs": 29880,
+          "endMs": 30040
         },
         {
           "text": "a",
-          "startMs": 42900,
-          "endMs": 42950
+          "startMs": 30040,
+          "endMs": 30080
         },
         {
           "text": "free",
-          "startMs": 42963,
-          "endMs": 43200
+          "startMs": 30080,
+          "endMs": 30280
         },
         {
           "text": "day",
-          "startMs": 43213,
-          "endMs": 43375
+          "startMs": 30280,
+          "endMs": 30440
         },
         {
           "text": "pass",
-          "startMs": 43388,
-          "endMs": 43688
+          "startMs": 30440,
+          "endMs": 30720
         },
         {
           "text": "today.",
-          "startMs": 43700,
-          "endMs": 44125
+          "startMs": 30720,
+          "endMs": 31279
         },
         {
           "text": "Do",
-          "startMs": 44988,
-          "endMs": 45125
+          "startMs": 31399,
+          "endMs": 31560
         },
         {
           "text": "you",
-          "startMs": 45138,
-          "endMs": 45263
+          "startMs": 31560,
+          "endMs": 31680
         },
         {
           "text": "want",
-          "startMs": 45275,
-          "endMs": 45463
+          "startMs": 31680,
+          "endMs": 31839
         },
         {
           "text": "a",
-          "startMs": 45475,
-          "endMs": 45525
+          "startMs": 31839,
+          "endMs": 31879
         },
         {
           "text": "quick",
-          "startMs": 45538,
-          "endMs": 45800
+          "startMs": 31879,
+          "endMs": 32080
         },
         {
           "text": "tour?",
-          "startMs": 45813,
-          "endMs": 46238
+          "startMs": 32080,
+          "endMs": 32480
         }
       ]
     },
@@ -568,38 +568,38 @@
       "speakerId": "visitor",
       "text": "Yes, please. That would be great.",
       "key": true,
-      "startMs": 47763,
-      "endMs": 50850,
+      "startMs": 33050,
+      "endMs": 34970,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 47763,
-          "endMs": 48225
+          "startMs": 33050,
+          "endMs": 33410
         },
         {
           "text": "please.",
-          "startMs": 48363,
-          "endMs": 48925
+          "startMs": 33410,
+          "endMs": 34010
         },
         {
           "text": "That",
-          "startMs": 49788,
-          "endMs": 50063
+          "startMs": 34090,
+          "endMs": 34290
         },
         {
           "text": "would",
-          "startMs": 50075,
-          "endMs": 50188
+          "startMs": 34290,
+          "endMs": 34490
         },
         {
           "text": "be",
-          "startMs": 50200,
-          "endMs": 50313
+          "startMs": 34490,
+          "endMs": 34570
         },
         {
           "text": "great.",
-          "startMs": 50325,
-          "endMs": 50850
+          "startMs": 34570,
+          "endMs": 34970
         }
       ]
     },
@@ -607,83 +607,83 @@
       "id": "l11",
       "speakerId": "staff",
       "text": "Follow me. The weights are over here, and the locker rooms are in the back.",
-      "startMs": 52363,
-      "endMs": 56938,
+      "startMs": 35550,
+      "endMs": 39670,
       "words": [
         {
           "text": "Follow",
-          "startMs": 52363,
-          "endMs": 52775
+          "startMs": 35550,
+          "endMs": 35910
         },
         {
           "text": "me.",
-          "startMs": 52788,
-          "endMs": 53163
+          "startMs": 35910,
+          "endMs": 36270
         },
         {
           "text": "The",
-          "startMs": 54038,
-          "endMs": 54188
+          "startMs": 36630,
+          "endMs": 36830
         },
         {
           "text": "weights",
-          "startMs": 54200,
-          "endMs": 54450
+          "startMs": 36830,
+          "endMs": 37110
         },
         {
           "text": "are",
-          "startMs": 54463,
-          "endMs": 54550
+          "startMs": 37110,
+          "endMs": 37230
         },
         {
           "text": "over",
-          "startMs": 54563,
-          "endMs": 54775
+          "startMs": 37230,
+          "endMs": 37470
         },
         {
           "text": "here,",
-          "startMs": 54788,
-          "endMs": 55163
+          "startMs": 37470,
+          "endMs": 37989
         },
         {
           "text": "and",
-          "startMs": 55400,
-          "endMs": 55488
+          "startMs": 37989,
+          "endMs": 38150
         },
         {
           "text": "the",
-          "startMs": 55500,
-          "endMs": 55600
+          "startMs": 38150,
+          "endMs": 38270
         },
         {
           "text": "locker",
-          "startMs": 55613,
-          "endMs": 55938
+          "startMs": 38270,
+          "endMs": 38550
         },
         {
           "text": "rooms",
-          "startMs": 55950,
-          "endMs": 56213
+          "startMs": 38550,
+          "endMs": 38790
         },
         {
           "text": "are",
-          "startMs": 56225,
-          "endMs": 56338
+          "startMs": 38790,
+          "endMs": 38909
         },
         {
           "text": "in",
-          "startMs": 56350,
-          "endMs": 56413
+          "startMs": 38909,
+          "endMs": 38989
         },
         {
           "text": "the",
-          "startMs": 56425,
-          "endMs": 56500
+          "startMs": 38989,
+          "endMs": 39110
         },
         {
           "text": "back.",
-          "startMs": 56513,
-          "endMs": 56938
+          "startMs": 39110,
+          "endMs": 39670
         }
       ]
     },
@@ -692,63 +692,63 @@
       "speakerId": "visitor",
       "text": "This looks good. I think I'll sign up after my workout.",
       "key": true,
-      "startMs": 58463,
-      "endMs": 62450,
+      "startMs": 40150,
+      "endMs": 43190,
       "words": [
         {
           "text": "This",
-          "startMs": 58463,
-          "endMs": 58738
+          "startMs": 40150,
+          "endMs": 40350
         },
         {
           "text": "looks",
-          "startMs": 58750,
-          "endMs": 59038
+          "startMs": 40350,
+          "endMs": 40550
         },
         {
           "text": "good.",
-          "startMs": 59050,
-          "endMs": 59463
+          "startMs": 40550,
+          "endMs": 41070
         },
         {
           "text": "I",
-          "startMs": 60325,
-          "endMs": 60475
+          "startMs": 41350,
+          "endMs": 41470
         },
         {
           "text": "think",
-          "startMs": 60488,
-          "endMs": 60750
+          "startMs": 41470,
+          "endMs": 41670
         },
         {
           "text": "I'll",
-          "startMs": 60763,
-          "endMs": 60875
+          "startMs": 41670,
+          "endMs": 41830
         },
         {
           "text": "sign",
-          "startMs": 60888,
-          "endMs": 61163
+          "startMs": 41830,
+          "endMs": 42030
         },
         {
           "text": "up",
-          "startMs": 61175,
-          "endMs": 61325
+          "startMs": 42030,
+          "endMs": 42149
         },
         {
           "text": "after",
-          "startMs": 61338,
-          "endMs": 61625
+          "startMs": 42149,
+          "endMs": 42390
         },
         {
           "text": "my",
-          "startMs": 61638,
-          "endMs": 61775
+          "startMs": 42390,
+          "endMs": 42509
         },
         {
           "text": "workout.",
-          "startMs": 61788,
-          "endMs": 62450
+          "startMs": 42509,
+          "endMs": 43190
         }
       ]
     }
@@ -885,5 +885,5 @@
     "dog-park"
   ],
   "nextChallenge": "phone-plan-upgrade",
-  "durationMs": 63263
+  "durationMs": 43070
 }

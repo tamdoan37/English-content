@@ -8,7 +8,7 @@
   "scene": {
     "description": "A friendly neighborhood restaurant on a Friday night."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "host",
@@ -28,43 +28,43 @@
       "id": "l1",
       "speakerId": "host",
       "text": "Good evening! How many in your party?",
-      "startMs": 50,
-      "endMs": 2725,
+      "startMs": 30,
+      "endMs": 2550,
       "words": [
         {
           "text": "Good",
-          "startMs": 50,
-          "endMs": 238
+          "startMs": 30,
+          "endMs": 310
         },
         {
           "text": "evening!",
-          "startMs": 250,
-          "endMs": 713
+          "startMs": 310,
+          "endMs": 1230
         },
         {
           "text": "How",
-          "startMs": 1575,
-          "endMs": 1750
+          "startMs": 1270,
+          "endMs": 1510
         },
         {
           "text": "many",
-          "startMs": 1763,
-          "endMs": 2000
+          "startMs": 1510,
+          "endMs": 1750
         },
         {
           "text": "in",
-          "startMs": 2013,
-          "endMs": 2100
+          "startMs": 1750,
+          "endMs": 1830
         },
         {
           "text": "your",
-          "startMs": 2113,
-          "endMs": 2225
+          "startMs": 1830,
+          "endMs": 1990
         },
         {
           "text": "party?",
-          "startMs": 2238,
-          "endMs": 2725
+          "startMs": 1990,
+          "endMs": 2550
         }
       ]
     },
@@ -73,48 +73,48 @@
       "speakerId": "guest",
       "text": "Just two, please. Do you have a table?",
       "key": true,
-      "startMs": 4238,
-      "endMs": 7475,
+      "startMs": 3080,
+      "endMs": 6240,
       "words": [
         {
           "text": "Just",
-          "startMs": 4238,
-          "endMs": 4500
+          "startMs": 3080,
+          "endMs": 3320
         },
         {
           "text": "two,",
-          "startMs": 4525,
-          "endMs": 4750
+          "startMs": 3320,
+          "endMs": 3880
         },
         {
           "text": "please.",
-          "startMs": 4963,
-          "endMs": 5500
+          "startMs": 4120,
+          "endMs": 4760
         },
         {
           "text": "Do",
-          "startMs": 6388,
-          "endMs": 6525
+          "startMs": 5320,
+          "endMs": 5479
         },
         {
           "text": "you",
-          "startMs": 6538,
-          "endMs": 6675
+          "startMs": 5479,
+          "endMs": 5560
         },
         {
           "text": "have",
-          "startMs": 6688,
-          "endMs": 6863
+          "startMs": 5560,
+          "endMs": 5720
         },
         {
           "text": "a",
-          "startMs": 6875,
-          "endMs": 6950
+          "startMs": 5720,
+          "endMs": 5760
         },
         {
           "text": "table?",
-          "startMs": 6975,
-          "endMs": 7475
+          "startMs": 5760,
+          "endMs": 6240
         }
       ]
     },
@@ -122,58 +122,58 @@
       "id": "l3",
       "speakerId": "host",
       "text": "There's a short wait, about ten minutes. Is that okay?",
-      "startMs": 9000,
-      "endMs": 12988,
+      "startMs": 6780,
+      "endMs": 10500,
       "words": [
         {
           "text": "There's",
-          "startMs": 9000,
-          "endMs": 9238
+          "startMs": 6780,
+          "endMs": 7060
         },
         {
           "text": "a",
-          "startMs": 9250,
-          "endMs": 9300
+          "startMs": 7060,
+          "endMs": 7100
         },
         {
           "text": "short",
-          "startMs": 9313,
-          "endMs": 9625
+          "startMs": 7100,
+          "endMs": 7460
         },
         {
           "text": "wait,",
-          "startMs": 9638,
-          "endMs": 10000
+          "startMs": 7460,
+          "endMs": 7860
         },
         {
           "text": "about",
-          "startMs": 10188,
-          "endMs": 10450
+          "startMs": 7980,
+          "endMs": 8380
         },
         {
           "text": "ten",
-          "startMs": 10463,
-          "endMs": 10675
+          "startMs": 8380,
+          "endMs": 8740
         },
         {
           "text": "minutes.",
-          "startMs": 10688,
-          "endMs": 11238
+          "startMs": 8740,
+          "endMs": 9300
         },
         {
           "text": "Is",
-          "startMs": 12100,
-          "endMs": 12288
+          "startMs": 9619,
+          "endMs": 9860
         },
         {
           "text": "that",
-          "startMs": 12300,
-          "endMs": 12488
+          "startMs": 9860,
+          "endMs": 9980
         },
         {
           "text": "okay?",
-          "startMs": 12500,
-          "endMs": 12988
+          "startMs": 9980,
+          "endMs": 10500
         }
       ]
     },
@@ -182,43 +182,43 @@
       "speakerId": "guest",
       "text": "That's fine. We'll wait at the bar.",
       "key": true,
-      "startMs": 14500,
-      "endMs": 17450,
+      "startMs": 11030,
+      "endMs": 12790,
       "words": [
         {
           "text": "That's",
-          "startMs": 14500,
-          "endMs": 14838
+          "startMs": 11030,
+          "endMs": 11270
         },
         {
           "text": "fine.",
-          "startMs": 14850,
-          "endMs": 15275
+          "startMs": 11270,
+          "endMs": 11710
         },
         {
           "text": "We'll",
-          "startMs": 16138,
-          "endMs": 16488
+          "startMs": 11910,
+          "endMs": 12070
         },
         {
           "text": "wait",
-          "startMs": 16513,
-          "endMs": 16725
+          "startMs": 12070,
+          "endMs": 12230
         },
         {
           "text": "at",
-          "startMs": 16750,
-          "endMs": 16838
+          "startMs": 12230,
+          "endMs": 12310
         },
         {
           "text": "the",
-          "startMs": 16863,
-          "endMs": 16975
+          "startMs": 12310,
+          "endMs": 12430
         },
         {
           "text": "bar.",
-          "startMs": 16988,
-          "endMs": 17450
+          "startMs": 12430,
+          "endMs": 12790
         }
       ]
     },
@@ -226,83 +226,83 @@
       "id": "l5",
       "speakerId": "host",
       "text": "Your table is ready. Follow me. Can I start you off with something to drink?",
-      "startMs": 18988,
-      "endMs": 24513,
+      "startMs": 13400,
+      "endMs": 17840,
       "words": [
         {
           "text": "Your",
-          "startMs": 18988,
-          "endMs": 19200
+          "startMs": 13400,
+          "endMs": 13640
         },
         {
           "text": "table",
-          "startMs": 19213,
-          "endMs": 19588
+          "startMs": 13640,
+          "endMs": 13920
         },
         {
           "text": "is",
-          "startMs": 19600,
-          "endMs": 19738
+          "startMs": 13920,
+          "endMs": 14040
         },
         {
           "text": "ready.",
-          "startMs": 19750,
-          "endMs": 20175
+          "startMs": 14040,
+          "endMs": 14600
         },
         {
           "text": "Follow",
-          "startMs": 21038,
-          "endMs": 21425
+          "startMs": 14800,
+          "endMs": 15200
         },
         {
           "text": "me.",
-          "startMs": 21438,
-          "endMs": 21775
+          "startMs": 15200,
+          "endMs": 15560
         },
         {
           "text": "Can",
-          "startMs": 22638,
-          "endMs": 22800
+          "startMs": 15960,
+          "endMs": 16159
         },
         {
           "text": "I",
-          "startMs": 22813,
-          "endMs": 22875
+          "startMs": 16159,
+          "endMs": 16239
         },
         {
           "text": "start",
-          "startMs": 22888,
-          "endMs": 23188
+          "startMs": 16239,
+          "endMs": 16480
         },
         {
           "text": "you",
-          "startMs": 23200,
-          "endMs": 23313
+          "startMs": 16480,
+          "endMs": 16640
         },
         {
           "text": "off",
-          "startMs": 23325,
-          "endMs": 23488
+          "startMs": 16640,
+          "endMs": 16759
         },
         {
           "text": "with",
-          "startMs": 23500,
-          "endMs": 23600
+          "startMs": 16759,
+          "endMs": 16880
         },
         {
           "text": "something",
-          "startMs": 23613,
-          "endMs": 23925
+          "startMs": 16880,
+          "endMs": 17239
         },
         {
           "text": "to",
-          "startMs": 23938,
-          "endMs": 24025
+          "startMs": 17239,
+          "endMs": 17319
         },
         {
           "text": "drink?",
-          "startMs": 24038,
-          "endMs": 24513
+          "startMs": 17319,
+          "endMs": 17840
         }
       ]
     },
@@ -311,93 +311,93 @@
       "speakerId": "guest",
       "text": "Two iced teas, please. And could we get the chicken pasta and a large salad to share?",
       "key": true,
-      "startMs": 26025,
-      "endMs": 31600,
+      "startMs": 18300,
+      "endMs": 22740,
       "words": [
         {
           "text": "Two",
-          "startMs": 26025,
-          "endMs": 26238
+          "startMs": 18300,
+          "endMs": 18540
         },
         {
           "text": "iced",
-          "startMs": 26263,
-          "endMs": 26475
+          "startMs": 18540,
+          "endMs": 18700
         },
         {
           "text": "teas,",
-          "startMs": 26500,
-          "endMs": 26900
+          "startMs": 18700,
+          "endMs": 19060
         },
         {
           "text": "please.",
-          "startMs": 27075,
-          "endMs": 27575
+          "startMs": 19060,
+          "endMs": 19780
         },
         {
           "text": "And",
-          "startMs": 28463,
-          "endMs": 28638
+          "startMs": 19860,
+          "endMs": 20020
         },
         {
           "text": "could",
-          "startMs": 28663,
-          "endMs": 28838
+          "startMs": 20020,
+          "endMs": 20140
         },
         {
           "text": "we",
-          "startMs": 28863,
-          "endMs": 28975
+          "startMs": 20140,
+          "endMs": 20220
         },
         {
           "text": "get",
-          "startMs": 29000,
-          "endMs": 29150
+          "startMs": 20220,
+          "endMs": 20340
         },
         {
           "text": "the",
-          "startMs": 29175,
-          "endMs": 29275
+          "startMs": 20340,
+          "endMs": 20460
         },
         {
           "text": "chicken",
-          "startMs": 29288,
-          "endMs": 29650
+          "startMs": 20460,
+          "endMs": 20780
         },
         {
           "text": "pasta",
-          "startMs": 29675,
-          "endMs": 30100
+          "startMs": 20780,
+          "endMs": 21059
         },
         {
           "text": "and",
-          "startMs": 30125,
-          "endMs": 30250
+          "startMs": 21059,
+          "endMs": 21259
         },
         {
           "text": "a",
-          "startMs": 30275,
-          "endMs": 30325
+          "startMs": 21259,
+          "endMs": 21340
         },
         {
           "text": "large",
-          "startMs": 30338,
-          "endMs": 30650
+          "startMs": 21340,
+          "endMs": 21619
         },
         {
           "text": "salad",
-          "startMs": 30675,
-          "endMs": 31025
+          "startMs": 21619,
+          "endMs": 21980
         },
         {
           "text": "to",
-          "startMs": 31050,
-          "endMs": 31125
+          "startMs": 21980,
+          "endMs": 22059
         },
         {
           "text": "share?",
-          "startMs": 31138,
-          "endMs": 31600
+          "startMs": 22059,
+          "endMs": 22740
         }
       ]
     },
@@ -405,48 +405,48 @@
       "id": "l7",
       "speakerId": "host",
       "text": "Great choices. I'll put that in for you.",
-      "startMs": 33125,
-      "endMs": 36225,
+      "startMs": 23150,
+      "endMs": 25509,
       "words": [
         {
           "text": "Great",
-          "startMs": 33125,
-          "endMs": 33413
+          "startMs": 23150,
+          "endMs": 23390
         },
         {
           "text": "choices.",
-          "startMs": 33425,
-          "endMs": 34138
+          "startMs": 23390,
+          "endMs": 24110
         },
         {
           "text": "I'll",
-          "startMs": 35000,
-          "endMs": 35150
+          "startMs": 24270,
+          "endMs": 24430
         },
         {
           "text": "put",
-          "startMs": 35163,
-          "endMs": 35363
+          "startMs": 24430,
+          "endMs": 24590
         },
         {
           "text": "that",
-          "startMs": 35375,
-          "endMs": 35563
+          "startMs": 24590,
+          "endMs": 24790
         },
         {
           "text": "in",
-          "startMs": 35575,
-          "endMs": 35700
+          "startMs": 24790,
+          "endMs": 24910
         },
         {
           "text": "for",
-          "startMs": 35713,
-          "endMs": 35875
+          "startMs": 24910,
+          "endMs": 25030
         },
         {
           "text": "you.",
-          "startMs": 35888,
-          "endMs": 36225
+          "startMs": 25030,
+          "endMs": 25509
         }
       ]
     },
@@ -455,53 +455,53 @@
       "speakerId": "guest",
       "text": "Everything was delicious. Could we get the check, please?",
       "key": true,
-      "startMs": 37738,
-      "endMs": 41713,
+      "startMs": 26000,
+      "endMs": 29160,
       "words": [
         {
           "text": "Everything",
-          "startMs": 37738,
-          "endMs": 38288
+          "startMs": 26000,
+          "endMs": 26480
         },
         {
           "text": "was",
-          "startMs": 38313,
-          "endMs": 38500
+          "startMs": 26480,
+          "endMs": 26640
         },
         {
           "text": "delicious.",
-          "startMs": 38525,
-          "endMs": 39188
+          "startMs": 26640,
+          "endMs": 27480
         },
         {
           "text": "Could",
-          "startMs": 40050,
-          "endMs": 40238
+          "startMs": 27760,
+          "endMs": 27999
         },
         {
           "text": "we",
-          "startMs": 40263,
-          "endMs": 40375
+          "startMs": 27999,
+          "endMs": 28080
         },
         {
           "text": "get",
-          "startMs": 40400,
-          "endMs": 40575
+          "startMs": 28080,
+          "endMs": 28160
         },
         {
           "text": "the",
-          "startMs": 40600,
-          "endMs": 40700
+          "startMs": 28160,
+          "endMs": 28319
         },
         {
           "text": "check,",
-          "startMs": 40713,
-          "endMs": 41075
+          "startMs": 28319,
+          "endMs": 28600
         },
         {
           "text": "please?",
-          "startMs": 41238,
-          "endMs": 41713
+          "startMs": 28600,
+          "endMs": 29160
         }
       ]
     },
@@ -509,53 +509,53 @@
       "id": "l9",
       "speakerId": "host",
       "text": "Of course. Would you like it together or separate?",
-      "startMs": 43250,
-      "endMs": 46625,
+      "startMs": 29740,
+      "endMs": 32619,
       "words": [
         {
           "text": "Of",
-          "startMs": 43250,
-          "endMs": 43413
+          "startMs": 29740,
+          "endMs": 29860
         },
         {
           "text": "course.",
-          "startMs": 43425,
-          "endMs": 44013
+          "startMs": 29860,
+          "endMs": 30500
         },
         {
           "text": "Would",
-          "startMs": 44875,
-          "endMs": 45038
+          "startMs": 30860,
+          "endMs": 31060
         },
         {
           "text": "you",
-          "startMs": 45050,
-          "endMs": 45163
+          "startMs": 31060,
+          "endMs": 31180
         },
         {
           "text": "like",
-          "startMs": 45175,
-          "endMs": 45375
+          "startMs": 31180,
+          "endMs": 31340
         },
         {
           "text": "it",
-          "startMs": 45388,
-          "endMs": 45475
+          "startMs": 31340,
+          "endMs": 31420
         },
         {
           "text": "together",
-          "startMs": 45488,
-          "endMs": 45925
+          "startMs": 31420,
+          "endMs": 31900
         },
         {
           "text": "or",
-          "startMs": 45938,
-          "endMs": 46050
+          "startMs": 31900,
+          "endMs": 32139
         },
         {
           "text": "separate?",
-          "startMs": 46063,
-          "endMs": 46625
+          "startMs": 32139,
+          "endMs": 32619
         }
       ]
     },
@@ -564,43 +564,43 @@
       "speakerId": "guest",
       "text": "Together is fine. I'll pay by card.",
       "key": true,
-      "startMs": 48138,
-      "endMs": 51275,
+      "startMs": 33200,
+      "endMs": 35400,
       "words": [
         {
           "text": "Together",
-          "startMs": 48138,
-          "endMs": 48638
+          "startMs": 33200,
+          "endMs": 33600
         },
         {
           "text": "is",
-          "startMs": 48663,
-          "endMs": 48775
+          "startMs": 33600,
+          "endMs": 33680
         },
         {
           "text": "fine.",
-          "startMs": 48800,
-          "endMs": 49200
+          "startMs": 33680,
+          "endMs": 34200
         },
         {
           "text": "I'll",
-          "startMs": 50088,
-          "endMs": 50363
+          "startMs": 34480,
+          "endMs": 34640
         },
         {
           "text": "pay",
-          "startMs": 50375,
-          "endMs": 50575
+          "startMs": 34640,
+          "endMs": 34800
         },
         {
           "text": "by",
-          "startMs": 50588,
-          "endMs": 50763
+          "startMs": 34800,
+          "endMs": 34960
         },
         {
           "text": "card.",
-          "startMs": 50788,
-          "endMs": 51275
+          "startMs": 34960,
+          "endMs": 35400
         }
       ]
     },
@@ -608,53 +608,53 @@
       "id": "l11",
       "speakerId": "host",
       "text": "Perfect. Thanks for coming in. Have a good night!",
-      "startMs": 52813,
-      "endMs": 57213,
+      "startMs": 35950,
+      "endMs": 38430,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 52813,
-          "endMs": 53475
+          "startMs": 35950,
+          "endMs": 36310
         },
         {
           "text": "Thanks",
-          "startMs": 54338,
-          "endMs": 54650
+          "startMs": 36310,
+          "endMs": 36950
         },
         {
           "text": "for",
-          "startMs": 54663,
-          "endMs": 54800
+          "startMs": 36950,
+          "endMs": 37070
         },
         {
           "text": "coming",
-          "startMs": 54813,
-          "endMs": 55150
+          "startMs": 37070,
+          "endMs": 37350
         },
         {
           "text": "in.",
-          "startMs": 55163,
-          "endMs": 55450
+          "startMs": 37350,
+          "endMs": 37630
         },
         {
           "text": "Have",
-          "startMs": 56313,
-          "endMs": 56488
+          "startMs": 37670,
+          "endMs": 37870
         },
         {
           "text": "a",
-          "startMs": 56500,
-          "endMs": 56563
+          "startMs": 37870,
+          "endMs": 37910
         },
         {
           "text": "good",
-          "startMs": 56575,
-          "endMs": 56750
+          "startMs": 37910,
+          "endMs": 38070
         },
         {
           "text": "night!",
-          "startMs": 56763,
-          "endMs": 57213
+          "startMs": 38070,
+          "endMs": 38430
         }
       ]
     }
@@ -791,5 +791,5 @@
     "pizza-by-phone"
   ],
   "nextChallenge": "splitting-the-bill",
-  "durationMs": 58025
+  "durationMs": 38370
 }
