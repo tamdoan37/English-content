@@ -1,0 +1,2052 @@
+{
+  "id": "stolen-identity",
+  "title": "Someone Used My Name",
+  "level": "advanced",
+  "topicId": "emergencies-safety",
+  "summary": "A stranger opened a credit card in her name; getting it closed and protecting herself.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "A phone call from a home office, with a surprising letter on the desk."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "caller",
+      "name": "Ingrid",
+      "voice": "en-US-JennyNeural",
+      "role": "Caller"
+    },
+    {
+      "id": "agent",
+      "name": "Andre",
+      "voice": "en-US-DavisNeural",
+      "role": "Fraud Specialist"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Card services, fraud department. This is Andre. How can I help you today?",
+      "startMs": 30,
+      "endMs": 5630,
+      "words": [
+        {
+          "text": "Card",
+          "startMs": 30,
+          "endMs": 470
+        },
+        {
+          "text": "services,",
+          "startMs": 470,
+          "endMs": 1310
+        },
+        {
+          "text": "fraud",
+          "startMs": 1350,
+          "endMs": 1830
+        },
+        {
+          "text": "department.",
+          "startMs": 1830,
+          "endMs": 2750
+        },
+        {
+          "text": "This",
+          "startMs": 2869,
+          "endMs": 3190
+        },
+        {
+          "text": "is",
+          "startMs": 3190,
+          "endMs": 3309
+        },
+        {
+          "text": "Andre.",
+          "startMs": 3309,
+          "endMs": 3909
+        },
+        {
+          "text": "How",
+          "startMs": 4070,
+          "endMs": 4350
+        },
+        {
+          "text": "can",
+          "startMs": 4350,
+          "endMs": 4510
+        },
+        {
+          "text": "I",
+          "startMs": 4510,
+          "endMs": 4590
+        },
+        {
+          "text": "help",
+          "startMs": 4590,
+          "endMs": 4790
+        },
+        {
+          "text": "you",
+          "startMs": 4790,
+          "endMs": 4950
+        },
+        {
+          "text": "today?",
+          "startMs": 4950,
+          "endMs": 5630
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "caller",
+      "text": "Hi. I got a bill this morning for a credit card I never opened. Someone's been using my name.",
+      "key": true,
+      "startMs": 5550,
+      "endMs": 10870,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 5550,
+          "endMs": 5950
+        },
+        {
+          "text": "I",
+          "startMs": 6150,
+          "endMs": 6310
+        },
+        {
+          "text": "got",
+          "startMs": 6310,
+          "endMs": 6470
+        },
+        {
+          "text": "a",
+          "startMs": 6470,
+          "endMs": 6510
+        },
+        {
+          "text": "bill",
+          "startMs": 6510,
+          "endMs": 6670
+        },
+        {
+          "text": "this",
+          "startMs": 6670,
+          "endMs": 6870
+        },
+        {
+          "text": "morning",
+          "startMs": 6870,
+          "endMs": 7150
+        },
+        {
+          "text": "for",
+          "startMs": 7150,
+          "endMs": 7310
+        },
+        {
+          "text": "a",
+          "startMs": 7310,
+          "endMs": 7350
+        },
+        {
+          "text": "credit",
+          "startMs": 7350,
+          "endMs": 7590
+        },
+        {
+          "text": "card",
+          "startMs": 7590,
+          "endMs": 7909
+        },
+        {
+          "text": "I",
+          "startMs": 7909,
+          "endMs": 8070
+        },
+        {
+          "text": "never",
+          "startMs": 8070,
+          "endMs": 8469
+        },
+        {
+          "text": "opened.",
+          "startMs": 8469,
+          "endMs": 9070
+        },
+        {
+          "text": "Someone's",
+          "startMs": 9270,
+          "endMs": 9750
+        },
+        {
+          "text": "been",
+          "startMs": 9750,
+          "endMs": 9910
+        },
+        {
+          "text": "using",
+          "startMs": 9910,
+          "endMs": 10150
+        },
+        {
+          "text": "my",
+          "startMs": 10150,
+          "endMs": 10270
+        },
+        {
+          "text": "name.",
+          "startMs": 10270,
+          "endMs": 10870
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "I'm sorry to hear that. Let's get to the bottom of it. Can you read me the reference number at the top of the letter?",
+      "startMs": 10830,
+      "endMs": 18070,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 10830,
+          "endMs": 11110
+        },
+        {
+          "text": "sorry",
+          "startMs": 11110,
+          "endMs": 11510
+        },
+        {
+          "text": "to",
+          "startMs": 11510,
+          "endMs": 11670
+        },
+        {
+          "text": "hear",
+          "startMs": 11670,
+          "endMs": 11910
+        },
+        {
+          "text": "that.",
+          "startMs": 11910,
+          "endMs": 12550
+        },
+        {
+          "text": "Let's",
+          "startMs": 12630,
+          "endMs": 13029
+        },
+        {
+          "text": "get",
+          "startMs": 13029,
+          "endMs": 13189
+        },
+        {
+          "text": "to",
+          "startMs": 13189,
+          "endMs": 13310
+        },
+        {
+          "text": "the",
+          "startMs": 13310,
+          "endMs": 13470
+        },
+        {
+          "text": "bottom",
+          "startMs": 13470,
+          "endMs": 13790
+        },
+        {
+          "text": "of",
+          "startMs": 13790,
+          "endMs": 13910
+        },
+        {
+          "text": "it.",
+          "startMs": 13910,
+          "endMs": 14270
+        },
+        {
+          "text": "Can",
+          "startMs": 14589,
+          "endMs": 14830
+        },
+        {
+          "text": "you",
+          "startMs": 14830,
+          "endMs": 15030
+        },
+        {
+          "text": "read",
+          "startMs": 15030,
+          "endMs": 15350
+        },
+        {
+          "text": "me",
+          "startMs": 15350,
+          "endMs": 15470
+        },
+        {
+          "text": "the",
+          "startMs": 15470,
+          "endMs": 15630
+        },
+        {
+          "text": "reference",
+          "startMs": 15630,
+          "endMs": 16190
+        },
+        {
+          "text": "number",
+          "startMs": 16190,
+          "endMs": 16630
+        },
+        {
+          "text": "at",
+          "startMs": 16630,
+          "endMs": 16750
+        },
+        {
+          "text": "the",
+          "startMs": 16750,
+          "endMs": 16950
+        },
+        {
+          "text": "top",
+          "startMs": 16950,
+          "endMs": 17310
+        },
+        {
+          "text": "of",
+          "startMs": 17310,
+          "endMs": 17430
+        },
+        {
+          "text": "the",
+          "startMs": 17430,
+          "endMs": 17550
+        },
+        {
+          "text": "letter?",
+          "startMs": 17550,
+          "endMs": 18070
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "caller",
+      "text": "Sure. It's K as in \"king\", four, four, nine, one. It says I owe eighteen hundred dollars.",
+      "startMs": 18110,
+      "endMs": 27830,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 18110,
+          "endMs": 18950
+        },
+        {
+          "text": "It's",
+          "startMs": 19030,
+          "endMs": 19590
+        },
+        {
+          "text": "K",
+          "startMs": 19590,
+          "endMs": 20030
+        },
+        {
+          "text": "as",
+          "startMs": 20030,
+          "endMs": 20310
+        },
+        {
+          "text": "in",
+          "startMs": 20310,
+          "endMs": 20590
+        },
+        {
+          "text": "\"king\",",
+          "startMs": 20590,
+          "endMs": 21350
+        },
+        {
+          "text": "four,",
+          "startMs": 21389,
+          "endMs": 22350
+        },
+        {
+          "text": "four,",
+          "startMs": 22430,
+          "endMs": 23270
+        },
+        {
+          "text": "nine,",
+          "startMs": 23310,
+          "endMs": 24030
+        },
+        {
+          "text": "one.",
+          "startMs": 24070,
+          "endMs": 24830
+        },
+        {
+          "text": "It",
+          "startMs": 25030,
+          "endMs": 25270
+        },
+        {
+          "text": "says",
+          "startMs": 25270,
+          "endMs": 25590
+        },
+        {
+          "text": "I",
+          "startMs": 25590,
+          "endMs": 25910
+        },
+        {
+          "text": "owe",
+          "startMs": 25950,
+          "endMs": 26350
+        },
+        {
+          "text": "eighteen",
+          "startMs": 26389,
+          "endMs": 26830
+        },
+        {
+          "text": "hundred",
+          "startMs": 26830,
+          "endMs": 27110
+        },
+        {
+          "text": "dollars.",
+          "startMs": 27110,
+          "endMs": 27830
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Thank you. I see an account opened online on March third, with a mailing address in Ohio. Have you ever lived there?",
+      "startMs": 27923,
+      "endMs": 36042,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 27923,
+          "endMs": 28323
+        },
+        {
+          "text": "you.",
+          "startMs": 28323,
+          "endMs": 29043
+        },
+        {
+          "text": "I",
+          "startMs": 29043,
+          "endMs": 29283
+        },
+        {
+          "text": "see",
+          "startMs": 29283,
+          "endMs": 29523
+        },
+        {
+          "text": "an",
+          "startMs": 29523,
+          "endMs": 29603
+        },
+        {
+          "text": "account",
+          "startMs": 29603,
+          "endMs": 30043
+        },
+        {
+          "text": "opened",
+          "startMs": 30043,
+          "endMs": 30483
+        },
+        {
+          "text": "online",
+          "startMs": 30483,
+          "endMs": 31083
+        },
+        {
+          "text": "on",
+          "startMs": 31083,
+          "endMs": 31242
+        },
+        {
+          "text": "March",
+          "startMs": 31242,
+          "endMs": 31642
+        },
+        {
+          "text": "third,",
+          "startMs": 31642,
+          "endMs": 32243
+        },
+        {
+          "text": "with",
+          "startMs": 32283,
+          "endMs": 32523
+        },
+        {
+          "text": "a",
+          "startMs": 32523,
+          "endMs": 32563
+        },
+        {
+          "text": "mailing",
+          "startMs": 32563,
+          "endMs": 32963
+        },
+        {
+          "text": "address",
+          "startMs": 32963,
+          "endMs": 33363
+        },
+        {
+          "text": "in",
+          "startMs": 33363,
+          "endMs": 33443
+        },
+        {
+          "text": "Ohio.",
+          "startMs": 33443,
+          "endMs": 34403
+        },
+        {
+          "text": "Have",
+          "startMs": 34403,
+          "endMs": 34683
+        },
+        {
+          "text": "you",
+          "startMs": 34683,
+          "endMs": 34843
+        },
+        {
+          "text": "ever",
+          "startMs": 34843,
+          "endMs": 35163
+        },
+        {
+          "text": "lived",
+          "startMs": 35163,
+          "endMs": 35443
+        },
+        {
+          "text": "there?",
+          "startMs": 35443,
+          "endMs": 36042
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "caller",
+      "text": "Never. I've been at the same address for nine years, and I can prove it.",
+      "key": true,
+      "startMs": 35923,
+      "endMs": 41163,
+      "words": [
+        {
+          "text": "Never.",
+          "startMs": 35923,
+          "endMs": 36723
+        },
+        {
+          "text": "I've",
+          "startMs": 36763,
+          "endMs": 37163
+        },
+        {
+          "text": "been",
+          "startMs": 37163,
+          "endMs": 37363
+        },
+        {
+          "text": "at",
+          "startMs": 37363,
+          "endMs": 37403
+        },
+        {
+          "text": "the",
+          "startMs": 37403,
+          "endMs": 37563
+        },
+        {
+          "text": "same",
+          "startMs": 37563,
+          "endMs": 37883
+        },
+        {
+          "text": "address",
+          "startMs": 37883,
+          "endMs": 38282
+        },
+        {
+          "text": "for",
+          "startMs": 38282,
+          "endMs": 38483
+        },
+        {
+          "text": "nine",
+          "startMs": 38483,
+          "endMs": 38923
+        },
+        {
+          "text": "years,",
+          "startMs": 38923,
+          "endMs": 39443
+        },
+        {
+          "text": "and",
+          "startMs": 39443,
+          "endMs": 40003
+        },
+        {
+          "text": "I",
+          "startMs": 40083,
+          "endMs": 40243
+        },
+        {
+          "text": "can",
+          "startMs": 40243,
+          "endMs": 40483
+        },
+        {
+          "text": "prove",
+          "startMs": 40483,
+          "endMs": 40883
+        },
+        {
+          "text": "it.",
+          "startMs": 40883,
+          "endMs": 41163
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "That helps a lot. I'm closing the account right now. You won't be responsible for these charges once we've finished our investigation.",
+      "startMs": 41337,
+      "endMs": 50497,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 41337,
+          "endMs": 41737
+        },
+        {
+          "text": "helps",
+          "startMs": 41737,
+          "endMs": 42097
+        },
+        {
+          "text": "a",
+          "startMs": 42097,
+          "endMs": 42257
+        },
+        {
+          "text": "lot.",
+          "startMs": 42257,
+          "endMs": 43057
+        },
+        {
+          "text": "I'm",
+          "startMs": 43297,
+          "endMs": 43616
+        },
+        {
+          "text": "closing",
+          "startMs": 43616,
+          "endMs": 44056
+        },
+        {
+          "text": "the",
+          "startMs": 44056,
+          "endMs": 44176
+        },
+        {
+          "text": "account",
+          "startMs": 44176,
+          "endMs": 44616
+        },
+        {
+          "text": "right",
+          "startMs": 44616,
+          "endMs": 44977
+        },
+        {
+          "text": "now.",
+          "startMs": 44977,
+          "endMs": 45577
+        },
+        {
+          "text": "You",
+          "startMs": 45577,
+          "endMs": 45977
+        },
+        {
+          "text": "won't",
+          "startMs": 45977,
+          "endMs": 46257
+        },
+        {
+          "text": "be",
+          "startMs": 46257,
+          "endMs": 46377
+        },
+        {
+          "text": "responsible",
+          "startMs": 46377,
+          "endMs": 47097
+        },
+        {
+          "text": "for",
+          "startMs": 47097,
+          "endMs": 47217
+        },
+        {
+          "text": "these",
+          "startMs": 47217,
+          "endMs": 47417
+        },
+        {
+          "text": "charges",
+          "startMs": 47417,
+          "endMs": 48097
+        },
+        {
+          "text": "once",
+          "startMs": 48217,
+          "endMs": 48657
+        },
+        {
+          "text": "we've",
+          "startMs": 48657,
+          "endMs": 48857
+        },
+        {
+          "text": "finished",
+          "startMs": 48857,
+          "endMs": 49336
+        },
+        {
+          "text": "our",
+          "startMs": 49336,
+          "endMs": 49536
+        },
+        {
+          "text": "investigation.",
+          "startMs": 49536,
+          "endMs": 50497
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "caller",
+      "text": "When you say \"once we've finished\", what does that mean exactly? Do I have to pay anything in the meantime?",
+      "key": true,
+      "startMs": 50537,
+      "endMs": 56257,
+      "words": [
+        {
+          "text": "When",
+          "startMs": 50537,
+          "endMs": 50737
+        },
+        {
+          "text": "you",
+          "startMs": 50737,
+          "endMs": 50857
+        },
+        {
+          "text": "say",
+          "startMs": 50857,
+          "endMs": 51177
+        },
+        {
+          "text": "\"once",
+          "startMs": 51177,
+          "endMs": 51497
+        },
+        {
+          "text": "we've",
+          "startMs": 51497,
+          "endMs": 51697
+        },
+        {
+          "text": "finished\",",
+          "startMs": 51697,
+          "endMs": 52577
+        },
+        {
+          "text": "what",
+          "startMs": 52816,
+          "endMs": 53017
+        },
+        {
+          "text": "does",
+          "startMs": 53017,
+          "endMs": 53177
+        },
+        {
+          "text": "that",
+          "startMs": 53177,
+          "endMs": 53336
+        },
+        {
+          "text": "mean",
+          "startMs": 53336,
+          "endMs": 53617
+        },
+        {
+          "text": "exactly?",
+          "startMs": 53617,
+          "endMs": 54456
+        },
+        {
+          "text": "Do",
+          "startMs": 54456,
+          "endMs": 54657
+        },
+        {
+          "text": "I",
+          "startMs": 54657,
+          "endMs": 54697
+        },
+        {
+          "text": "have",
+          "startMs": 54697,
+          "endMs": 54857
+        },
+        {
+          "text": "to",
+          "startMs": 54857,
+          "endMs": 54977
+        },
+        {
+          "text": "pay",
+          "startMs": 54977,
+          "endMs": 55377
+        },
+        {
+          "text": "anything",
+          "startMs": 55377,
+          "endMs": 55897
+        },
+        {
+          "text": "in",
+          "startMs": 55897,
+          "endMs": 55977
+        },
+        {
+          "text": "the",
+          "startMs": 55977,
+          "endMs": 56257
+        },
+        {
+          "text": "meantime?",
+          "startMs": 56257,
+          "endMs": 56257
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "No, please don't pay any of it. I'm marking the balance as disputed. You'll get a letter confirming that within ten days.",
+      "startMs": 56177,
+      "endMs": 64136,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 56177,
+          "endMs": 56857
+        },
+        {
+          "text": "please",
+          "startMs": 56897,
+          "endMs": 57377
+        },
+        {
+          "text": "don't",
+          "startMs": 57377,
+          "endMs": 57657
+        },
+        {
+          "text": "pay",
+          "startMs": 57657,
+          "endMs": 57897
+        },
+        {
+          "text": "any",
+          "startMs": 57937,
+          "endMs": 58217
+        },
+        {
+          "text": "of",
+          "startMs": 58217,
+          "endMs": 58337
+        },
+        {
+          "text": "it.",
+          "startMs": 58337,
+          "endMs": 58697
+        },
+        {
+          "text": "I'm",
+          "startMs": 58737,
+          "endMs": 58976
+        },
+        {
+          "text": "marking",
+          "startMs": 58976,
+          "endMs": 59337
+        },
+        {
+          "text": "the",
+          "startMs": 59337,
+          "endMs": 59496
+        },
+        {
+          "text": "balance",
+          "startMs": 59496,
+          "endMs": 59936
+        },
+        {
+          "text": "as",
+          "startMs": 59936,
+          "endMs": 60096
+        },
+        {
+          "text": "disputed.",
+          "startMs": 60096,
+          "endMs": 61017
+        },
+        {
+          "text": "You'll",
+          "startMs": 61057,
+          "endMs": 61417
+        },
+        {
+          "text": "get",
+          "startMs": 61417,
+          "endMs": 61537
+        },
+        {
+          "text": "a",
+          "startMs": 61537,
+          "endMs": 61617
+        },
+        {
+          "text": "letter",
+          "startMs": 61617,
+          "endMs": 61937
+        },
+        {
+          "text": "confirming",
+          "startMs": 61937,
+          "endMs": 62617
+        },
+        {
+          "text": "that",
+          "startMs": 62617,
+          "endMs": 62777
+        },
+        {
+          "text": "within",
+          "startMs": 62777,
+          "endMs": 63137
+        },
+        {
+          "text": "ten",
+          "startMs": 63137,
+          "endMs": 63497
+        },
+        {
+          "text": "days.",
+          "startMs": 63497,
+          "endMs": 64136
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "caller",
+      "text": "I'd like that in an email today as well, please. And could I have your name and a case number?",
+      "key": true,
+      "startMs": 64217,
+      "endMs": 68977,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 64217,
+          "endMs": 64377
+        },
+        {
+          "text": "like",
+          "startMs": 64377,
+          "endMs": 64497
+        },
+        {
+          "text": "that",
+          "startMs": 64497,
+          "endMs": 64657
+        },
+        {
+          "text": "in",
+          "startMs": 64657,
+          "endMs": 64777
+        },
+        {
+          "text": "an",
+          "startMs": 64777,
+          "endMs": 64857
+        },
+        {
+          "text": "email",
+          "startMs": 64857,
+          "endMs": 65177
+        },
+        {
+          "text": "today",
+          "startMs": 65177,
+          "endMs": 65417
+        },
+        {
+          "text": "as",
+          "startMs": 65417,
+          "endMs": 65537
+        },
+        {
+          "text": "well,",
+          "startMs": 65537,
+          "endMs": 65777
+        },
+        {
+          "text": "please.",
+          "startMs": 65777,
+          "endMs": 66417
+        },
+        {
+          "text": "And",
+          "startMs": 66496,
+          "endMs": 67056
+        },
+        {
+          "text": "could",
+          "startMs": 67056,
+          "endMs": 67257
+        },
+        {
+          "text": "I",
+          "startMs": 67257,
+          "endMs": 67297
+        },
+        {
+          "text": "have",
+          "startMs": 67297,
+          "endMs": 67417
+        },
+        {
+          "text": "your",
+          "startMs": 67417,
+          "endMs": 67616
+        },
+        {
+          "text": "name",
+          "startMs": 67616,
+          "endMs": 67897
+        },
+        {
+          "text": "and",
+          "startMs": 67897,
+          "endMs": 68016
+        },
+        {
+          "text": "a",
+          "startMs": 68016,
+          "endMs": 68056
+        },
+        {
+          "text": "case",
+          "startMs": 68056,
+          "endMs": 68377
+        },
+        {
+          "text": "number?",
+          "startMs": 68377,
+          "endMs": 68977
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "Of course. It's Andre, and your case number is seven, zero, two, five. I'd also suggest a fraud alert on your credit report. You only have to contact one credit bureau, and they'll notify the other two.",
+      "startMs": 69003,
+      "endMs": 82843,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 69003,
+          "endMs": 69163
+        },
+        {
+          "text": "course.",
+          "startMs": 69163,
+          "endMs": 69963
+        },
+        {
+          "text": "It's",
+          "startMs": 70083,
+          "endMs": 70363
+        },
+        {
+          "text": "Andre,",
+          "startMs": 70363,
+          "endMs": 70923
+        },
+        {
+          "text": "and",
+          "startMs": 70923,
+          "endMs": 71322
+        },
+        {
+          "text": "your",
+          "startMs": 71322,
+          "endMs": 71642
+        },
+        {
+          "text": "case",
+          "startMs": 71642,
+          "endMs": 71963
+        },
+        {
+          "text": "number",
+          "startMs": 71963,
+          "endMs": 72282
+        },
+        {
+          "text": "is",
+          "startMs": 72282,
+          "endMs": 72363
+        },
+        {
+          "text": "seven,",
+          "startMs": 72363,
+          "endMs": 72883
+        },
+        {
+          "text": "zero,",
+          "startMs": 72883,
+          "endMs": 73283
+        },
+        {
+          "text": "two,",
+          "startMs": 73283,
+          "endMs": 73603
+        },
+        {
+          "text": "five.",
+          "startMs": 73603,
+          "endMs": 74483
+        },
+        {
+          "text": "I'd",
+          "startMs": 74523,
+          "endMs": 74683
+        },
+        {
+          "text": "also",
+          "startMs": 74683,
+          "endMs": 75123
+        },
+        {
+          "text": "suggest",
+          "startMs": 75123,
+          "endMs": 75643
+        },
+        {
+          "text": "a",
+          "startMs": 75643,
+          "endMs": 75723
+        },
+        {
+          "text": "fraud",
+          "startMs": 75723,
+          "endMs": 76203
+        },
+        {
+          "text": "alert",
+          "startMs": 76203,
+          "endMs": 76483
+        },
+        {
+          "text": "on",
+          "startMs": 76483,
+          "endMs": 76603
+        },
+        {
+          "text": "your",
+          "startMs": 76603,
+          "endMs": 76763
+        },
+        {
+          "text": "credit",
+          "startMs": 76763,
+          "endMs": 77123
+        },
+        {
+          "text": "report.",
+          "startMs": 77123,
+          "endMs": 77922
+        },
+        {
+          "text": "You",
+          "startMs": 78123,
+          "endMs": 78363
+        },
+        {
+          "text": "only",
+          "startMs": 78363,
+          "endMs": 78643
+        },
+        {
+          "text": "have",
+          "startMs": 78643,
+          "endMs": 78843
+        },
+        {
+          "text": "to",
+          "startMs": 78843,
+          "endMs": 78922
+        },
+        {
+          "text": "contact",
+          "startMs": 78922,
+          "endMs": 79482
+        },
+        {
+          "text": "one",
+          "startMs": 79482,
+          "endMs": 79883
+        },
+        {
+          "text": "credit",
+          "startMs": 79883,
+          "endMs": 80242
+        },
+        {
+          "text": "bureau,",
+          "startMs": 80242,
+          "endMs": 80643
+        },
+        {
+          "text": "and",
+          "startMs": 80963,
+          "endMs": 81162
+        },
+        {
+          "text": "they'll",
+          "startMs": 81162,
+          "endMs": 81443
+        },
+        {
+          "text": "notify",
+          "startMs": 81443,
+          "endMs": 81883
+        },
+        {
+          "text": "the",
+          "startMs": 81883,
+          "endMs": 82043
+        },
+        {
+          "text": "other",
+          "startMs": 82043,
+          "endMs": 82242
+        },
+        {
+          "text": "two.",
+          "startMs": 82242,
+          "endMs": 82843
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "caller",
+      "text": "Is that the same as a credit freeze? A friend told me to get one of those.",
+      "startMs": 82723,
+      "endMs": 86843,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 82723,
+          "endMs": 82963
+        },
+        {
+          "text": "that",
+          "startMs": 82963,
+          "endMs": 83163
+        },
+        {
+          "text": "the",
+          "startMs": 83163,
+          "endMs": 83283
+        },
+        {
+          "text": "same",
+          "startMs": 83283,
+          "endMs": 83563
+        },
+        {
+          "text": "as",
+          "startMs": 83563,
+          "endMs": 83683
+        },
+        {
+          "text": "a",
+          "startMs": 83683,
+          "endMs": 83763
+        },
+        {
+          "text": "credit",
+          "startMs": 83763,
+          "endMs": 84163
+        },
+        {
+          "text": "freeze?",
+          "startMs": 84163,
+          "endMs": 84843
+        },
+        {
+          "text": "A",
+          "startMs": 84963,
+          "endMs": 85122
+        },
+        {
+          "text": "friend",
+          "startMs": 85122,
+          "endMs": 85443
+        },
+        {
+          "text": "told",
+          "startMs": 85443,
+          "endMs": 85642
+        },
+        {
+          "text": "me",
+          "startMs": 85642,
+          "endMs": 85763
+        },
+        {
+          "text": "to",
+          "startMs": 85763,
+          "endMs": 85843
+        },
+        {
+          "text": "get",
+          "startMs": 85843,
+          "endMs": 85963
+        },
+        {
+          "text": "one",
+          "startMs": 85963,
+          "endMs": 86082
+        },
+        {
+          "text": "of",
+          "startMs": 86082,
+          "endMs": 86162
+        },
+        {
+          "text": "those.",
+          "startMs": 86162,
+          "endMs": 86843
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "Good question. No, it isn't. An alert tells lenders to double-check that it's really you. A freeze stops new accounts altogether, but you have to ask all three bureaus separately. Both are free.",
+      "startMs": 86763,
+      "endMs": 99483,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 86763,
+          "endMs": 87123
+        },
+        {
+          "text": "question.",
+          "startMs": 87123,
+          "endMs": 87843
+        },
+        {
+          "text": "No,",
+          "startMs": 87963,
+          "endMs": 88643
+        },
+        {
+          "text": "it",
+          "startMs": 88643,
+          "endMs": 88843
+        },
+        {
+          "text": "isn't.",
+          "startMs": 88843,
+          "endMs": 89403
+        },
+        {
+          "text": "An",
+          "startMs": 89562,
+          "endMs": 89723
+        },
+        {
+          "text": "alert",
+          "startMs": 89723,
+          "endMs": 90082
+        },
+        {
+          "text": "tells",
+          "startMs": 90082,
+          "endMs": 90363
+        },
+        {
+          "text": "lenders",
+          "startMs": 90363,
+          "endMs": 90763
+        },
+        {
+          "text": "to",
+          "startMs": 90763,
+          "endMs": 90923
+        },
+        {
+          "text": "double-check",
+          "startMs": 90923,
+          "endMs": 91563
+        },
+        {
+          "text": "that",
+          "startMs": 91563,
+          "endMs": 91763
+        },
+        {
+          "text": "it's",
+          "startMs": 91763,
+          "endMs": 91923
+        },
+        {
+          "text": "really",
+          "startMs": 91923,
+          "endMs": 92323
+        },
+        {
+          "text": "you.",
+          "startMs": 92323,
+          "endMs": 93003
+        },
+        {
+          "text": "A",
+          "startMs": 93083,
+          "endMs": 93283
+        },
+        {
+          "text": "freeze",
+          "startMs": 93283,
+          "endMs": 93643
+        },
+        {
+          "text": "stops",
+          "startMs": 93643,
+          "endMs": 94003
+        },
+        {
+          "text": "new",
+          "startMs": 94003,
+          "endMs": 94203
+        },
+        {
+          "text": "accounts",
+          "startMs": 94203,
+          "endMs": 94683
+        },
+        {
+          "text": "altogether,",
+          "startMs": 94722,
+          "endMs": 95643
+        },
+        {
+          "text": "but",
+          "startMs": 95643,
+          "endMs": 95842
+        },
+        {
+          "text": "you",
+          "startMs": 95842,
+          "endMs": 95963
+        },
+        {
+          "text": "have",
+          "startMs": 95963,
+          "endMs": 96162
+        },
+        {
+          "text": "to",
+          "startMs": 96162,
+          "endMs": 96283
+        },
+        {
+          "text": "ask",
+          "startMs": 96283,
+          "endMs": 96563
+        },
+        {
+          "text": "all",
+          "startMs": 96563,
+          "endMs": 96842
+        },
+        {
+          "text": "three",
+          "startMs": 96842,
+          "endMs": 97082
+        },
+        {
+          "text": "bureaus",
+          "startMs": 97082,
+          "endMs": 97483
+        },
+        {
+          "text": "separately.",
+          "startMs": 97483,
+          "endMs": 98242
+        },
+        {
+          "text": "Both",
+          "startMs": 98283,
+          "endMs": 98683
+        },
+        {
+          "text": "are",
+          "startMs": 98683,
+          "endMs": 98883
+        },
+        {
+          "text": "free.",
+          "startMs": 98883,
+          "endMs": 99483
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "caller",
+      "text": "Okay. I'll do the freeze, then. I don't want to go through this twice.",
+      "direction": "sighing",
+      "startMs": 99523,
+      "endMs": 103243,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 99523,
+          "endMs": 100003
+        },
+        {
+          "text": "I'll",
+          "startMs": 100323,
+          "endMs": 100483
+        },
+        {
+          "text": "do",
+          "startMs": 100483,
+          "endMs": 100563
+        },
+        {
+          "text": "the",
+          "startMs": 100563,
+          "endMs": 100683
+        },
+        {
+          "text": "freeze,",
+          "startMs": 100683,
+          "endMs": 100923
+        },
+        {
+          "text": "then.",
+          "startMs": 100923,
+          "endMs": 101323
+        },
+        {
+          "text": "I",
+          "startMs": 101563,
+          "endMs": 101643
+        },
+        {
+          "text": "don't",
+          "startMs": 101643,
+          "endMs": 101842
+        },
+        {
+          "text": "want",
+          "startMs": 101842,
+          "endMs": 102003
+        },
+        {
+          "text": "to",
+          "startMs": 102003,
+          "endMs": 102083
+        },
+        {
+          "text": "go",
+          "startMs": 102083,
+          "endMs": 102203
+        },
+        {
+          "text": "through",
+          "startMs": 102203,
+          "endMs": 102442
+        },
+        {
+          "text": "this",
+          "startMs": 102442,
+          "endMs": 102603
+        },
+        {
+          "text": "twice.",
+          "startMs": 102603,
+          "endMs": 103243
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "agent",
+      "text": "I don't blame you. Report it at IdentityTheft dot gov, too. They'll give you a recovery plan, step by step.",
+      "startMs": 103163,
+      "endMs": 110123,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 103163,
+          "endMs": 103403
+        },
+        {
+          "text": "don't",
+          "startMs": 103403,
+          "endMs": 103683
+        },
+        {
+          "text": "blame",
+          "startMs": 103683,
+          "endMs": 104003
+        },
+        {
+          "text": "you.",
+          "startMs": 104003,
+          "endMs": 104363
+        },
+        {
+          "text": "Report",
+          "startMs": 104363,
+          "endMs": 104803
+        },
+        {
+          "text": "it",
+          "startMs": 104803,
+          "endMs": 104923
+        },
+        {
+          "text": "at",
+          "startMs": 104923,
+          "endMs": 105043
+        },
+        {
+          "text": "IdentityTheft",
+          "startMs": 105043,
+          "endMs": 105882
+        },
+        {
+          "text": "dot",
+          "startMs": 105882,
+          "endMs": 106123
+        },
+        {
+          "text": "gov,",
+          "startMs": 106123,
+          "endMs": 106323
+        },
+        {
+          "text": "too.",
+          "startMs": 106363,
+          "endMs": 106962
+        },
+        {
+          "text": "They'll",
+          "startMs": 107002,
+          "endMs": 107283
+        },
+        {
+          "text": "give",
+          "startMs": 107283,
+          "endMs": 107483
+        },
+        {
+          "text": "you",
+          "startMs": 107483,
+          "endMs": 107643
+        },
+        {
+          "text": "a",
+          "startMs": 107643,
+          "endMs": 107683
+        },
+        {
+          "text": "recovery",
+          "startMs": 107683,
+          "endMs": 108323
+        },
+        {
+          "text": "plan,",
+          "startMs": 108323,
+          "endMs": 108763
+        },
+        {
+          "text": "step",
+          "startMs": 108803,
+          "endMs": 109283
+        },
+        {
+          "text": "by",
+          "startMs": 109283,
+          "endMs": 109483
+        },
+        {
+          "text": "step.",
+          "startMs": 109483,
+          "endMs": 110123
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "caller",
+      "text": "Let me read that back to you. You're closing the account, I pay nothing, and I'll have an email by tonight.",
+      "key": true,
+      "startMs": 110003,
+      "endMs": 115323,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 110003,
+          "endMs": 110123
+        },
+        {
+          "text": "me",
+          "startMs": 110123,
+          "endMs": 110243
+        },
+        {
+          "text": "read",
+          "startMs": 110243,
+          "endMs": 110363
+        },
+        {
+          "text": "that",
+          "startMs": 110363,
+          "endMs": 110523
+        },
+        {
+          "text": "back",
+          "startMs": 110523,
+          "endMs": 110723
+        },
+        {
+          "text": "to",
+          "startMs": 110723,
+          "endMs": 111323
+        },
+        {
+          "text": "you.",
+          "startMs": 111443,
+          "endMs": 111523
+        },
+        {
+          "text": "You're",
+          "startMs": 111523,
+          "endMs": 111763
+        },
+        {
+          "text": "closing",
+          "startMs": 111763,
+          "endMs": 112043
+        },
+        {
+          "text": "the",
+          "startMs": 112043,
+          "endMs": 112163
+        },
+        {
+          "text": "account,",
+          "startMs": 112163,
+          "endMs": 112643
+        },
+        {
+          "text": "I",
+          "startMs": 112683,
+          "endMs": 112842
+        },
+        {
+          "text": "pay",
+          "startMs": 112842,
+          "endMs": 113043
+        },
+        {
+          "text": "nothing,",
+          "startMs": 113043,
+          "endMs": 113762
+        },
+        {
+          "text": "and",
+          "startMs": 113762,
+          "endMs": 113922
+        },
+        {
+          "text": "I'll",
+          "startMs": 113922,
+          "endMs": 114083
+        },
+        {
+          "text": "have",
+          "startMs": 114083,
+          "endMs": 114243
+        },
+        {
+          "text": "an",
+          "startMs": 114243,
+          "endMs": 114323
+        },
+        {
+          "text": "email",
+          "startMs": 114323,
+          "endMs": 114603
+        },
+        {
+          "text": "by",
+          "startMs": 114603,
+          "endMs": 114763
+        },
+        {
+          "text": "tonight.",
+          "startMs": 114763,
+          "endMs": 115323
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a serious problem in order",
+    "Ask what a vague answer really means",
+    "Confirm what was agreed before hanging up"
+  ],
+  "preListening": [
+    "How could a stranger use someone else's name or number?",
+    "What records would you keep after an important phone call?"
+  ],
+  "opinions": [
+    "Companies should do more to check who is opening an account.",
+    "It's reasonable to ask for everything in writing.",
+    "People share too much personal information online."
+  ],
+  "vocabulary": [
+    {
+      "term": "owe",
+      "meaning": "Need to pay money to someone.",
+      "example": "It says I owe eighteen hundred dollars.",
+      "kind": "word"
+    },
+    {
+      "term": "responsible for",
+      "meaning": "Required to pay or deal with something.",
+      "example": "You won't be responsible for these charges once we've finished our investigation.",
+      "kind": "phrase"
+    },
+    {
+      "term": "investigation",
+      "meaning": "A careful search for the facts.",
+      "example": "You won't be responsible for these charges once we've finished our investigation.",
+      "kind": "word"
+    },
+    {
+      "term": "balance",
+      "meaning": "The total amount owed on an account.",
+      "example": "I'm marking the balance as disputed.",
+      "kind": "word"
+    },
+    {
+      "term": "disputed",
+      "meaning": "Officially questioned because it may not be correct.",
+      "example": "I'm marking the balance as disputed.",
+      "kind": "word"
+    },
+    {
+      "term": "case number",
+      "meaning": "A number that identifies your problem or report.",
+      "example": "And could I have your name and a case number?",
+      "kind": "phrase"
+    },
+    {
+      "term": "fraud alert",
+      "meaning": "A note that tells lenders to check your identity carefully.",
+      "example": "I'd also suggest a fraud alert on your credit report.",
+      "kind": "phrase"
+    },
+    {
+      "term": "credit bureau",
+      "meaning": "A company that keeps records of how people borrow and pay.",
+      "example": "You only have to contact one credit bureau, and they'll notify the other two.",
+      "kind": "phrase"
+    },
+    {
+      "term": "lenders",
+      "meaning": "Banks and companies that lend money.",
+      "example": "An alert tells lenders to double-check that it's really you.",
+      "kind": "word"
+    },
+    {
+      "term": "credit freeze",
+      "meaning": "A block that stops new accounts from being opened in your name.",
+      "example": "Is that the same as a credit freeze?",
+      "kind": "phrase"
+    },
+    {
+      "term": "get to the bottom of",
+      "meaning": "Find the real cause of a problem.",
+      "example": "Let's get to the bottom of it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "in the meantime",
+      "meaning": "Until then.",
+      "example": "Do I have to pay anything in the meantime?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How did Ingrid find out?",
+      "choices": [
+        "The police called her",
+        "Her card stopped working",
+        "A friend in Ohio told her",
+        "She got a bill for a card she never opened"
+      ],
+      "answer": 3,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What does she say to show the account isn't hers?",
+      "choices": [
+        "She's lived at the same address for nine years",
+        "She has never had a credit card",
+        "She doesn't use the internet",
+        "She was traveling in March"
+      ],
+      "answer": 0,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What should she do about the bill for now?",
+      "choices": [
+        "Pay half",
+        "Not pay any of it",
+        "Pay it and ask for the money back",
+        "Send it to Ohio"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What does a credit freeze do?",
+      "choices": [
+        "Closes all her cards",
+        "Notifies the police",
+        "Stops new accounts from being opened",
+        "Lowers her bills"
+      ],
+      "answer": 2,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "An agent says, \"You won't be responsible once we've finished.\" You want details. What do you ask?",
+      "choices": [
+        "Fine, just hurry up.",
+        "What does that mean exactly? Do I have to pay anything in the meantime?",
+        "Why did you open an account in my name?"
+      ],
+      "answer": 1,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Names, numbers, dates",
+      "body": "In any dispute, write down who you spoke to, the case number and the date. Asking for it in writing is normal, not rude.",
+      "lineId": "l10"
+    },
+    {
+      "title": "Alert or freeze?",
+      "body": "In the US, one credit bureau passes a fraud alert to the other two, but a freeze must be requested from each bureau. Both are free.",
+      "lineId": "l13"
+    },
+    {
+      "title": "Read it back",
+      "body": "Repeating the agreement at the end of a call catches misunderstandings while you still have the person on the line.",
+      "lineId": "l16"
+    }
+  ],
+  "postListening": [
+    "Practice reading back an agreement: \"Let me read that back to you…\"",
+    "Ask for something in writing: \"I'd like that in an email today as well, please.\""
+  ],
+  "retell": {
+    "prompt": "Explain to your brother what happened and what you did.",
+    "keyPoints": [
+      "a bill for a card she never opened",
+      "don't pay any of it",
+      "a credit freeze with all three bureaus",
+      "the case number and an email"
+    ]
+  },
+  "investigation": [
+    "Read the first steps on IdentityTheft.gov or a similar official site in your country.",
+    "Find out how to check your own credit report for free."
+  ],
+  "related": [
+    "billing-dispute",
+    "scam-call"
+  ],
+  "durationMs": 115173
+}

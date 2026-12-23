@@ -1,0 +1,1183 @@
+{
+  "id": "first-credit-card",
+  "title": "My First Credit Card",
+  "level": "intermediate",
+  "topicId": "money-services",
+  "summary": "A young customer asks good questions before signing up for a card.",
+  "sceneKey": "bank_teller",
+  "scene": {
+    "description": "A desk at a bank branch, with a small pile of forms."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "banker",
+      "name": "Denise",
+      "voice": "en-US-AriaNeural",
+      "role": "Banker"
+    },
+    {
+      "id": "customer",
+      "name": "Kofi",
+      "voice": "en-US-DavisNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "banker",
+      "text": "So, this card has no yearly fee, and your limit would be five hundred dollars.",
+      "startMs": 70,
+      "endMs": 5110,
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 70,
+          "endMs": 630
+        },
+        {
+          "text": "this",
+          "startMs": 670,
+          "endMs": 990
+        },
+        {
+          "text": "card",
+          "startMs": 990,
+          "endMs": 1350
+        },
+        {
+          "text": "has",
+          "startMs": 1350,
+          "endMs": 1550
+        },
+        {
+          "text": "no",
+          "startMs": 1550,
+          "endMs": 1870
+        },
+        {
+          "text": "yearly",
+          "startMs": 1870,
+          "endMs": 2270
+        },
+        {
+          "text": "fee,",
+          "startMs": 2270,
+          "endMs": 2789
+        },
+        {
+          "text": "and",
+          "startMs": 2869,
+          "endMs": 3150
+        },
+        {
+          "text": "your",
+          "startMs": 3150,
+          "endMs": 3349
+        },
+        {
+          "text": "limit",
+          "startMs": 3349,
+          "endMs": 3670
+        },
+        {
+          "text": "would",
+          "startMs": 3670,
+          "endMs": 3869
+        },
+        {
+          "text": "be",
+          "startMs": 3869,
+          "endMs": 4030
+        },
+        {
+          "text": "five",
+          "startMs": 4030,
+          "endMs": 4350
+        },
+        {
+          "text": "hundred",
+          "startMs": 4350,
+          "endMs": 4590
+        },
+        {
+          "text": "dollars.",
+          "startMs": 4590,
+          "endMs": 5110
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "What does the limit mean, exactly? Is that per month?",
+      "key": true,
+      "startMs": 5820,
+      "endMs": 9740,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 5820,
+          "endMs": 6140
+        },
+        {
+          "text": "does",
+          "startMs": 6140,
+          "endMs": 6300
+        },
+        {
+          "text": "the",
+          "startMs": 6300,
+          "endMs": 6460
+        },
+        {
+          "text": "limit",
+          "startMs": 6460,
+          "endMs": 6820
+        },
+        {
+          "text": "mean,",
+          "startMs": 6820,
+          "endMs": 7180
+        },
+        {
+          "text": "exactly?",
+          "startMs": 7180,
+          "endMs": 8139
+        },
+        {
+          "text": "Is",
+          "startMs": 8340,
+          "endMs": 8579
+        },
+        {
+          "text": "that",
+          "startMs": 8579,
+          "endMs": 8780
+        },
+        {
+          "text": "per",
+          "startMs": 8780,
+          "endMs": 8940
+        },
+        {
+          "text": "month?",
+          "startMs": 8940,
+          "endMs": 9740
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "banker",
+      "text": "It's the most you can owe at one time. Once you pay some back, you can use it again.",
+      "startMs": 10210,
+      "endMs": 15770,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 10210,
+          "endMs": 10490
+        },
+        {
+          "text": "the",
+          "startMs": 10490,
+          "endMs": 10650
+        },
+        {
+          "text": "most",
+          "startMs": 10650,
+          "endMs": 10970
+        },
+        {
+          "text": "you",
+          "startMs": 10970,
+          "endMs": 11090
+        },
+        {
+          "text": "can",
+          "startMs": 11090,
+          "endMs": 11290
+        },
+        {
+          "text": "owe",
+          "startMs": 11290,
+          "endMs": 11570
+        },
+        {
+          "text": "at",
+          "startMs": 11570,
+          "endMs": 11730
+        },
+        {
+          "text": "one",
+          "startMs": 11730,
+          "endMs": 12130
+        },
+        {
+          "text": "time.",
+          "startMs": 12130,
+          "endMs": 13009
+        },
+        {
+          "text": "Once",
+          "startMs": 13170,
+          "endMs": 13529
+        },
+        {
+          "text": "you",
+          "startMs": 13529,
+          "endMs": 13650
+        },
+        {
+          "text": "pay",
+          "startMs": 13650,
+          "endMs": 13850
+        },
+        {
+          "text": "some",
+          "startMs": 13850,
+          "endMs": 14049
+        },
+        {
+          "text": "back,",
+          "startMs": 14049,
+          "endMs": 14610
+        },
+        {
+          "text": "you",
+          "startMs": 14610,
+          "endMs": 14770
+        },
+        {
+          "text": "can",
+          "startMs": 14770,
+          "endMs": 14970
+        },
+        {
+          "text": "use",
+          "startMs": 14970,
+          "endMs": 15170
+        },
+        {
+          "text": "it",
+          "startMs": 15170,
+          "endMs": 15250
+        },
+        {
+          "text": "again.",
+          "startMs": 15250,
+          "endMs": 15770
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Okay. And what about interest? My uncle told me horror stories.",
+      "startMs": 16320,
+      "endMs": 21360,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 16320,
+          "endMs": 17000
+        },
+        {
+          "text": "And",
+          "startMs": 17200,
+          "endMs": 17400
+        },
+        {
+          "text": "what",
+          "startMs": 17400,
+          "endMs": 17640
+        },
+        {
+          "text": "about",
+          "startMs": 17640,
+          "endMs": 18000
+        },
+        {
+          "text": "interest?",
+          "startMs": 18000,
+          "endMs": 18920
+        },
+        {
+          "text": "My",
+          "startMs": 18960,
+          "endMs": 19279
+        },
+        {
+          "text": "uncle",
+          "startMs": 19279,
+          "endMs": 19679
+        },
+        {
+          "text": "told",
+          "startMs": 19679,
+          "endMs": 19960
+        },
+        {
+          "text": "me",
+          "startMs": 19960,
+          "endMs": 20119
+        },
+        {
+          "text": "horror",
+          "startMs": 20119,
+          "endMs": 20600
+        },
+        {
+          "text": "stories.",
+          "startMs": 20600,
+          "endMs": 21360
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "banker",
+      "text": "Uncles usually do. If you pay the full balance by the due date, you won't pay interest on your purchases.",
+      "direction": "laughing",
+      "startMs": 21990,
+      "endMs": 28870,
+      "words": [
+        {
+          "text": "Uncles",
+          "startMs": 21990,
+          "endMs": 22550
+        },
+        {
+          "text": "usually",
+          "startMs": 22550,
+          "endMs": 23110
+        },
+        {
+          "text": "do.",
+          "startMs": 23110,
+          "endMs": 23750
+        },
+        {
+          "text": "If",
+          "startMs": 23790,
+          "endMs": 24070
+        },
+        {
+          "text": "you",
+          "startMs": 24070,
+          "endMs": 24229
+        },
+        {
+          "text": "pay",
+          "startMs": 24229,
+          "endMs": 24430
+        },
+        {
+          "text": "the",
+          "startMs": 24430,
+          "endMs": 24550
+        },
+        {
+          "text": "full",
+          "startMs": 24550,
+          "endMs": 24869
+        },
+        {
+          "text": "balance",
+          "startMs": 24869,
+          "endMs": 25309
+        },
+        {
+          "text": "by",
+          "startMs": 25309,
+          "endMs": 25470
+        },
+        {
+          "text": "the",
+          "startMs": 25470,
+          "endMs": 25590
+        },
+        {
+          "text": "due",
+          "startMs": 25590,
+          "endMs": 25829
+        },
+        {
+          "text": "date,",
+          "startMs": 25829,
+          "endMs": 26350
+        },
+        {
+          "text": "you",
+          "startMs": 26390,
+          "endMs": 26670
+        },
+        {
+          "text": "won't",
+          "startMs": 26670,
+          "endMs": 27030
+        },
+        {
+          "text": "pay",
+          "startMs": 27030,
+          "endMs": 27270
+        },
+        {
+          "text": "interest",
+          "startMs": 27270,
+          "endMs": 27830
+        },
+        {
+          "text": "on",
+          "startMs": 27830,
+          "endMs": 27950
+        },
+        {
+          "text": "your",
+          "startMs": 27950,
+          "endMs": 28110
+        },
+        {
+          "text": "purchases.",
+          "startMs": 28110,
+          "endMs": 28870
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "And if I only pay the minimum?",
+      "key": true,
+      "startMs": 29580,
+      "endMs": 31700,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 29580,
+          "endMs": 29780
+        },
+        {
+          "text": "if",
+          "startMs": 29780,
+          "endMs": 29900
+        },
+        {
+          "text": "I",
+          "startMs": 29900,
+          "endMs": 30100
+        },
+        {
+          "text": "only",
+          "startMs": 30140,
+          "endMs": 30540
+        },
+        {
+          "text": "pay",
+          "startMs": 30540,
+          "endMs": 30740
+        },
+        {
+          "text": "the",
+          "startMs": 30740,
+          "endMs": 30860
+        },
+        {
+          "text": "minimum?",
+          "startMs": 30860,
+          "endMs": 31700
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "banker",
+      "text": "Then you'll pay interest on what's left, and at twenty-four percent, it adds up fast.",
+      "startMs": 32410,
+      "endMs": 37730,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 32410,
+          "endMs": 32770
+        },
+        {
+          "text": "you'll",
+          "startMs": 32770,
+          "endMs": 33010
+        },
+        {
+          "text": "pay",
+          "startMs": 33010,
+          "endMs": 33210
+        },
+        {
+          "text": "interest",
+          "startMs": 33210,
+          "endMs": 33690
+        },
+        {
+          "text": "on",
+          "startMs": 33690,
+          "endMs": 33850
+        },
+        {
+          "text": "what's",
+          "startMs": 33850,
+          "endMs": 34090
+        },
+        {
+          "text": "left,",
+          "startMs": 34090,
+          "endMs": 34730
+        },
+        {
+          "text": "and",
+          "startMs": 34730,
+          "endMs": 34969
+        },
+        {
+          "text": "at",
+          "startMs": 34969,
+          "endMs": 35089
+        },
+        {
+          "text": "twenty-four",
+          "startMs": 35089,
+          "endMs": 35649
+        },
+        {
+          "text": "percent,",
+          "startMs": 35649,
+          "endMs": 36370
+        },
+        {
+          "text": "it",
+          "startMs": 36410,
+          "endMs": 36650
+        },
+        {
+          "text": "adds",
+          "startMs": 36650,
+          "endMs": 36970
+        },
+        {
+          "text": "up",
+          "startMs": 36970,
+          "endMs": 37090
+        },
+        {
+          "text": "fast.",
+          "startMs": 37090,
+          "endMs": 37730
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "So the minimum keeps me out of trouble, but it isn't really a good deal.",
+      "startMs": 38440,
+      "endMs": 42800,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 38440,
+          "endMs": 38720
+        },
+        {
+          "text": "the",
+          "startMs": 38720,
+          "endMs": 38840
+        },
+        {
+          "text": "minimum",
+          "startMs": 38840,
+          "endMs": 39280
+        },
+        {
+          "text": "keeps",
+          "startMs": 39280,
+          "endMs": 39600
+        },
+        {
+          "text": "me",
+          "startMs": 39600,
+          "endMs": 39720
+        },
+        {
+          "text": "out",
+          "startMs": 39720,
+          "endMs": 39840
+        },
+        {
+          "text": "of",
+          "startMs": 39840,
+          "endMs": 39960
+        },
+        {
+          "text": "trouble,",
+          "startMs": 39960,
+          "endMs": 40719
+        },
+        {
+          "text": "but",
+          "startMs": 40719,
+          "endMs": 41000
+        },
+        {
+          "text": "it",
+          "startMs": 41000,
+          "endMs": 41119
+        },
+        {
+          "text": "isn't",
+          "startMs": 41119,
+          "endMs": 41480
+        },
+        {
+          "text": "really",
+          "startMs": 41480,
+          "endMs": 41880
+        },
+        {
+          "text": "a",
+          "startMs": 41880,
+          "endMs": 42000
+        },
+        {
+          "text": "good",
+          "startMs": 42000,
+          "endMs": 42199
+        },
+        {
+          "text": "deal.",
+          "startMs": 42199,
+          "endMs": 42800
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "banker",
+      "text": "Exactly. It saves you from a late fee, but not from interest.",
+      "startMs": 43630,
+      "endMs": 48030,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 43630,
+          "endMs": 44630
+        },
+        {
+          "text": "It",
+          "startMs": 44630,
+          "endMs": 44870
+        },
+        {
+          "text": "saves",
+          "startMs": 44870,
+          "endMs": 45270
+        },
+        {
+          "text": "you",
+          "startMs": 45270,
+          "endMs": 45389
+        },
+        {
+          "text": "from",
+          "startMs": 45389,
+          "endMs": 45590
+        },
+        {
+          "text": "a",
+          "startMs": 45590,
+          "endMs": 45669
+        },
+        {
+          "text": "late",
+          "startMs": 45669,
+          "endMs": 45990
+        },
+        {
+          "text": "fee,",
+          "startMs": 45990,
+          "endMs": 46470
+        },
+        {
+          "text": "but",
+          "startMs": 46550,
+          "endMs": 46789
+        },
+        {
+          "text": "not",
+          "startMs": 46789,
+          "endMs": 47070
+        },
+        {
+          "text": "from",
+          "startMs": 47070,
+          "endMs": 47269
+        },
+        {
+          "text": "interest.",
+          "startMs": 47269,
+          "endMs": 48030
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Is there anything else I should watch out for?",
+      "key": true,
+      "startMs": 48540,
+      "endMs": 51220,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 48540,
+          "endMs": 48780
+        },
+        {
+          "text": "there",
+          "startMs": 48780,
+          "endMs": 49100
+        },
+        {
+          "text": "anything",
+          "startMs": 49100,
+          "endMs": 49500
+        },
+        {
+          "text": "else",
+          "startMs": 49500,
+          "endMs": 49820
+        },
+        {
+          "text": "I",
+          "startMs": 49820,
+          "endMs": 49860
+        },
+        {
+          "text": "should",
+          "startMs": 49860,
+          "endMs": 50100
+        },
+        {
+          "text": "watch",
+          "startMs": 50100,
+          "endMs": 50420
+        },
+        {
+          "text": "out",
+          "startMs": 50420,
+          "endMs": 50620
+        },
+        {
+          "text": "for?",
+          "startMs": 50620,
+          "endMs": 51220
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "banker",
+      "text": "Cash advances. If you use the card to take out cash, the interest usually starts the same day.",
+      "startMs": 51730,
+      "endMs": 58610,
+      "words": [
+        {
+          "text": "Cash",
+          "startMs": 51730,
+          "endMs": 52170
+        },
+        {
+          "text": "advances.",
+          "startMs": 52170,
+          "endMs": 53050
+        },
+        {
+          "text": "If",
+          "startMs": 53130,
+          "endMs": 53410
+        },
+        {
+          "text": "you",
+          "startMs": 53410,
+          "endMs": 53610
+        },
+        {
+          "text": "use",
+          "startMs": 53610,
+          "endMs": 53930
+        },
+        {
+          "text": "the",
+          "startMs": 53930,
+          "endMs": 54089
+        },
+        {
+          "text": "card",
+          "startMs": 54089,
+          "endMs": 54410
+        },
+        {
+          "text": "to",
+          "startMs": 54410,
+          "endMs": 54529
+        },
+        {
+          "text": "take",
+          "startMs": 54529,
+          "endMs": 54810
+        },
+        {
+          "text": "out",
+          "startMs": 54810,
+          "endMs": 54969
+        },
+        {
+          "text": "cash,",
+          "startMs": 54969,
+          "endMs": 55770
+        },
+        {
+          "text": "the",
+          "startMs": 55770,
+          "endMs": 56010
+        },
+        {
+          "text": "interest",
+          "startMs": 56010,
+          "endMs": 56490
+        },
+        {
+          "text": "usually",
+          "startMs": 56490,
+          "endMs": 56970
+        },
+        {
+          "text": "starts",
+          "startMs": 56970,
+          "endMs": 57370
+        },
+        {
+          "text": "the",
+          "startMs": 57370,
+          "endMs": 57530
+        },
+        {
+          "text": "same",
+          "startMs": 57530,
+          "endMs": 57890
+        },
+        {
+          "text": "day.",
+          "startMs": 57890,
+          "endMs": 58610
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Good to know. Could I take the terms home and read them first?",
+      "key": true,
+      "startMs": 59120,
+      "endMs": 63320,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 59120,
+          "endMs": 59520
+        },
+        {
+          "text": "to",
+          "startMs": 59520,
+          "endMs": 59600
+        },
+        {
+          "text": "know.",
+          "startMs": 59600,
+          "endMs": 60320
+        },
+        {
+          "text": "Could",
+          "startMs": 60400,
+          "endMs": 60720
+        },
+        {
+          "text": "I",
+          "startMs": 60720,
+          "endMs": 60840
+        },
+        {
+          "text": "take",
+          "startMs": 60840,
+          "endMs": 61120
+        },
+        {
+          "text": "the",
+          "startMs": 61120,
+          "endMs": 61240
+        },
+        {
+          "text": "terms",
+          "startMs": 61240,
+          "endMs": 61640
+        },
+        {
+          "text": "home",
+          "startMs": 61640,
+          "endMs": 62040
+        },
+        {
+          "text": "and",
+          "startMs": 62040,
+          "endMs": 62200
+        },
+        {
+          "text": "read",
+          "startMs": 62200,
+          "endMs": 62439
+        },
+        {
+          "text": "them",
+          "startMs": 62439,
+          "endMs": 62600
+        },
+        {
+          "text": "first?",
+          "startMs": 62600,
+          "endMs": 63320
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "banker",
+      "text": "Please do. I wish everyone asked me that.",
+      "startMs": 64110,
+      "endMs": 67670,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 64110,
+          "endMs": 64590
+        },
+        {
+          "text": "do.",
+          "startMs": 64590,
+          "endMs": 65230
+        },
+        {
+          "text": "I",
+          "startMs": 65430,
+          "endMs": 65630
+        },
+        {
+          "text": "wish",
+          "startMs": 65630,
+          "endMs": 65990
+        },
+        {
+          "text": "everyone",
+          "startMs": 65990,
+          "endMs": 66550
+        },
+        {
+          "text": "asked",
+          "startMs": 66550,
+          "endMs": 66869
+        },
+        {
+          "text": "me",
+          "startMs": 66869,
+          "endMs": 66989
+        },
+        {
+          "text": "that.",
+          "startMs": 66989,
+          "endMs": 67670
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask what a money word means",
+    "Compare what happens if you do A or B",
+    "Ask for time before you sign"
+  ],
+  "preListening": [
+    "What did your family teach you about borrowing money?",
+    "What questions would you ask about a new card?"
+  ],
+  "opinions": [
+    "Young people shouldn't have credit cards.",
+    "Banks explain things clearly.",
+    "It's better to save than to borrow."
+  ],
+  "vocabulary": [
+    {
+      "term": "fee",
+      "meaning": "Money you pay for a service.",
+      "example": "So, this card has no yearly fee, and your limit would be five hundred dollars.",
+      "kind": "word"
+    },
+    {
+      "term": "limit",
+      "meaning": "The most that is allowed.",
+      "example": "So, this card has no yearly fee, and your limit would be five hundred dollars.",
+      "kind": "word"
+    },
+    {
+      "term": "owe",
+      "meaning": "Need to pay money back.",
+      "example": "It's the most you can owe at one time.",
+      "kind": "word"
+    },
+    {
+      "term": "interest",
+      "meaning": "Extra money you pay for borrowing.",
+      "example": "And what about interest?",
+      "kind": "word"
+    },
+    {
+      "term": "balance",
+      "meaning": "The amount you still have to pay.",
+      "example": "If you pay the full balance by the due date, you won't pay interest on your purchases.",
+      "kind": "word"
+    },
+    {
+      "term": "minimum",
+      "meaning": "The smallest amount allowed.",
+      "example": "And if I only pay the minimum?",
+      "kind": "word"
+    },
+    {
+      "term": "cash advances",
+      "meaning": "Cash you borrow by using a credit card.",
+      "example": "Cash advances.",
+      "kind": "phrase"
+    },
+    {
+      "term": "terms",
+      "meaning": "The rules of an agreement.",
+      "example": "Could I take the terms home and read them first?",
+      "kind": "word"
+    },
+    {
+      "term": "adds up",
+      "meaning": "Grows into a large amount over time.",
+      "example": "It adds up fast.",
+      "kind": "idiom"
+    },
+    {
+      "term": "watch out for",
+      "meaning": "Be careful about.",
+      "example": "Is there anything else I should watch out for?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is a credit limit?",
+      "choices": [
+        "The yearly cost",
+        "The most you can owe at one time",
+        "The number of cards you can have",
+        "The money the bank gives you"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "How can Kofi avoid interest on purchases?",
+      "choices": [
+        "Pay the minimum",
+        "Use cash advances",
+        "Pay the full balance on time",
+        "Call his uncle"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What does Denise warn him about?",
+      "choices": [
+        "Buying food",
+        "Reading the terms",
+        "Paying early",
+        "Taking out cash with the card"
+      ],
+      "answer": 3,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "What does Kofi decide to do?",
+      "choices": [
+        "Read the terms at home",
+        "Sign right away",
+        "Ask for a higher limit",
+        "Try another bank"
+      ],
+      "answer": 0,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "A banker has explained the main points. You want to know about hidden problems. What do you ask?",
+      "choices": [
+        "Where do I sign?",
+        "Is there anything else I should watch out for?",
+        "Can I have two?"
+      ],
+      "answer": 1,
+      "lineId": "l10",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Full balance or minimum?",
+      "body": "Paying the minimum on time avoids a late fee. Paying the full balance on time is what usually avoids interest.",
+      "lineId": "l9"
+    },
+    {
+      "title": "You can take your time",
+      "body": "\"Could I take this home and read it first?\" is a normal request before you sign anything.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Explain \"interest\" to someone in your own words.",
+    "Practice: \"What does that mean, exactly?\""
+  ],
+  "retell": {
+    "prompt": "Tell your uncle what you learned at the bank.",
+    "keyPoints": [
+      "five-hundred-dollar limit",
+      "pay the full balance",
+      "the minimum still means interest",
+      "reading the terms first"
+    ]
+  },
+  "investigation": [
+    "Find the interest rate in one credit card offer.",
+    "Read a government page about credit cards."
+  ],
+  "related": [
+    "bank-account",
+    "signing-a-lease"
+  ],
+  "nextChallenge": "mortgage-meeting",
+  "durationMs": 67720
+}

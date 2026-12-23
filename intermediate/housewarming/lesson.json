@@ -1,0 +1,1279 @@
+{
+  "id": "housewarming",
+  "title": "Let Me Show You Around",
+  "level": "intermediate",
+  "topicId": "celebrations",
+  "summary": "A proud new homeowner gives a friend a tour, including the strange parts.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A small old house with moving boxes, bare walls and one very nice lamp."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "host",
+      "name": "Dominic",
+      "voice": "en-US-DavisNeural",
+      "role": "Host"
+    },
+    {
+      "id": "guest",
+      "name": "Saoirse",
+      "voice": "en-US-JennyNeural",
+      "role": "Guest"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "host",
+      "text": "You found us! Come in, come in. Don't mind the boxes.",
+      "direction": "excited",
+      "startMs": 70,
+      "endMs": 5306,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 70,
+          "endMs": 430
+        },
+        {
+          "text": "found",
+          "startMs": 430,
+          "endMs": 830
+        },
+        {
+          "text": "us!",
+          "startMs": 830,
+          "endMs": 1550
+        },
+        {
+          "text": "Come",
+          "startMs": 1483,
+          "endMs": 1923
+        },
+        {
+          "text": "in,",
+          "startMs": 1923,
+          "endMs": 2363
+        },
+        {
+          "text": "come",
+          "startMs": 2603,
+          "endMs": 3003
+        },
+        {
+          "text": "in.",
+          "startMs": 3003,
+          "endMs": 3563
+        },
+        {
+          "text": "Don't",
+          "startMs": 3786,
+          "endMs": 4146
+        },
+        {
+          "text": "mind",
+          "startMs": 4146,
+          "endMs": 4386
+        },
+        {
+          "text": "the",
+          "startMs": 4386,
+          "endMs": 4546
+        },
+        {
+          "text": "boxes.",
+          "startMs": 4546,
+          "endMs": 5306
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guest",
+      "text": "Oh, Dominic, congratulations! I love the big windows. Here, I brought you a plant.",
+      "key": true,
+      "startMs": 5940,
+      "endMs": 11860,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 5940,
+          "endMs": 6340
+        },
+        {
+          "text": "Dominic,",
+          "startMs": 6340,
+          "endMs": 6860
+        },
+        {
+          "text": "congratulations!",
+          "startMs": 6860,
+          "endMs": 8259
+        },
+        {
+          "text": "I",
+          "startMs": 8339,
+          "endMs": 8500
+        },
+        {
+          "text": "love",
+          "startMs": 8500,
+          "endMs": 8859
+        },
+        {
+          "text": "the",
+          "startMs": 8859,
+          "endMs": 8980
+        },
+        {
+          "text": "big",
+          "startMs": 8980,
+          "endMs": 9180
+        },
+        {
+          "text": "windows.",
+          "startMs": 9180,
+          "endMs": 9859
+        },
+        {
+          "text": "Here,",
+          "startMs": 10060,
+          "endMs": 10700
+        },
+        {
+          "text": "I",
+          "startMs": 10700,
+          "endMs": 10820
+        },
+        {
+          "text": "brought",
+          "startMs": 10820,
+          "endMs": 11100
+        },
+        {
+          "text": "you",
+          "startMs": 11100,
+          "endMs": 11220
+        },
+        {
+          "text": "a",
+          "startMs": 11220,
+          "endMs": 11300
+        },
+        {
+          "text": "plant.",
+          "startMs": 11300,
+          "endMs": 11860
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "host",
+      "text": "Thank you! It's the first living thing in the house besides me. Do you want the tour?",
+      "startMs": 12437,
+      "endMs": 18317,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 12437,
+          "endMs": 12797
+        },
+        {
+          "text": "you!",
+          "startMs": 12797,
+          "endMs": 13357
+        },
+        {
+          "text": "It's",
+          "startMs": 13357,
+          "endMs": 13677
+        },
+        {
+          "text": "the",
+          "startMs": 13677,
+          "endMs": 13837
+        },
+        {
+          "text": "first",
+          "startMs": 13837,
+          "endMs": 14317
+        },
+        {
+          "text": "living",
+          "startMs": 14317,
+          "endMs": 14676
+        },
+        {
+          "text": "thing",
+          "startMs": 14676,
+          "endMs": 14957
+        },
+        {
+          "text": "in",
+          "startMs": 14957,
+          "endMs": 15037
+        },
+        {
+          "text": "the",
+          "startMs": 15037,
+          "endMs": 15196
+        },
+        {
+          "text": "house",
+          "startMs": 15196,
+          "endMs": 15597
+        },
+        {
+          "text": "besides",
+          "startMs": 15597,
+          "endMs": 16077
+        },
+        {
+          "text": "me.",
+          "startMs": 16077,
+          "endMs": 16717
+        },
+        {
+          "text": "Do",
+          "startMs": 16877,
+          "endMs": 17157
+        },
+        {
+          "text": "you",
+          "startMs": 17157,
+          "endMs": 17277
+        },
+        {
+          "text": "want",
+          "startMs": 17277,
+          "endMs": 17517
+        },
+        {
+          "text": "the",
+          "startMs": 17517,
+          "endMs": 17637
+        },
+        {
+          "text": "tour?",
+          "startMs": 17637,
+          "endMs": 18317
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guest",
+      "text": "Of course. Should I take off my shoes?",
+      "startMs": 18827,
+      "endMs": 21307,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 18827,
+          "endMs": 18987
+        },
+        {
+          "text": "course.",
+          "startMs": 18987,
+          "endMs": 19587
+        },
+        {
+          "text": "Should",
+          "startMs": 19827,
+          "endMs": 20147
+        },
+        {
+          "text": "I",
+          "startMs": 20147,
+          "endMs": 20187
+        },
+        {
+          "text": "take",
+          "startMs": 20187,
+          "endMs": 20427
+        },
+        {
+          "text": "off",
+          "startMs": 20427,
+          "endMs": 20547
+        },
+        {
+          "text": "my",
+          "startMs": 20547,
+          "endMs": 20707
+        },
+        {
+          "text": "shoes?",
+          "startMs": 20707,
+          "endMs": 21307
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "host",
+      "text": "If you don't mind. So, this is the living room. When we bought it, the walls were orange.",
+      "startMs": 21950,
+      "endMs": 28070,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 21950,
+          "endMs": 22150
+        },
+        {
+          "text": "you",
+          "startMs": 22150,
+          "endMs": 22310
+        },
+        {
+          "text": "don't",
+          "startMs": 22310,
+          "endMs": 22590
+        },
+        {
+          "text": "mind.",
+          "startMs": 22590,
+          "endMs": 23150
+        },
+        {
+          "text": "So,",
+          "startMs": 23190,
+          "endMs": 23710
+        },
+        {
+          "text": "this",
+          "startMs": 23750,
+          "endMs": 24030
+        },
+        {
+          "text": "is",
+          "startMs": 24030,
+          "endMs": 24110
+        },
+        {
+          "text": "the",
+          "startMs": 24110,
+          "endMs": 24269
+        },
+        {
+          "text": "living",
+          "startMs": 24269,
+          "endMs": 24590
+        },
+        {
+          "text": "room.",
+          "startMs": 24590,
+          "endMs": 25150
+        },
+        {
+          "text": "When",
+          "startMs": 25229,
+          "endMs": 25470
+        },
+        {
+          "text": "we",
+          "startMs": 25470,
+          "endMs": 25630
+        },
+        {
+          "text": "bought",
+          "startMs": 25630,
+          "endMs": 25910
+        },
+        {
+          "text": "it,",
+          "startMs": 25910,
+          "endMs": 26270
+        },
+        {
+          "text": "the",
+          "startMs": 26310,
+          "endMs": 26510
+        },
+        {
+          "text": "walls",
+          "startMs": 26510,
+          "endMs": 27030
+        },
+        {
+          "text": "were",
+          "startMs": 27030,
+          "endMs": 27270
+        },
+        {
+          "text": "orange.",
+          "startMs": 27270,
+          "endMs": 28070
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guest",
+      "text": "All of them?",
+      "direction": "laughing",
+      "startMs": 28620,
+      "endMs": 29340,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 28620,
+          "endMs": 28860
+        },
+        {
+          "text": "of",
+          "startMs": 28860,
+          "endMs": 28940
+        },
+        {
+          "text": "them?",
+          "startMs": 28940,
+          "endMs": 29340
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "host",
+      "text": "Even the ceiling. It was like living inside a pumpkin. It took us four coats of paint.",
+      "startMs": 30050,
+      "endMs": 35970,
+      "words": [
+        {
+          "text": "Even",
+          "startMs": 30050,
+          "endMs": 30370
+        },
+        {
+          "text": "the",
+          "startMs": 30370,
+          "endMs": 30570
+        },
+        {
+          "text": "ceiling.",
+          "startMs": 30570,
+          "endMs": 31290
+        },
+        {
+          "text": "It",
+          "startMs": 31290,
+          "endMs": 31490
+        },
+        {
+          "text": "was",
+          "startMs": 31490,
+          "endMs": 31650
+        },
+        {
+          "text": "like",
+          "startMs": 31650,
+          "endMs": 31969
+        },
+        {
+          "text": "living",
+          "startMs": 31969,
+          "endMs": 32450
+        },
+        {
+          "text": "inside",
+          "startMs": 32450,
+          "endMs": 32929
+        },
+        {
+          "text": "a",
+          "startMs": 32929,
+          "endMs": 33010
+        },
+        {
+          "text": "pumpkin.",
+          "startMs": 33010,
+          "endMs": 33809
+        },
+        {
+          "text": "It",
+          "startMs": 33849,
+          "endMs": 34130
+        },
+        {
+          "text": "took",
+          "startMs": 34130,
+          "endMs": 34330
+        },
+        {
+          "text": "us",
+          "startMs": 34330,
+          "endMs": 34490
+        },
+        {
+          "text": "four",
+          "startMs": 34490,
+          "endMs": 34890
+        },
+        {
+          "text": "coats",
+          "startMs": 34890,
+          "endMs": 35250
+        },
+        {
+          "text": "of",
+          "startMs": 35250,
+          "endMs": 35370
+        },
+        {
+          "text": "paint.",
+          "startMs": 35370,
+          "endMs": 35970
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guest",
+      "text": "Well, you'd never know. It feels so calm now. What's behind that little door?",
+      "key": true,
+      "startMs": 36520,
+      "endMs": 42880,
+      "words": [
+        {
+          "text": "Well,",
+          "startMs": 36520,
+          "endMs": 37280
+        },
+        {
+          "text": "you'd",
+          "startMs": 37440,
+          "endMs": 37720
+        },
+        {
+          "text": "never",
+          "startMs": 37720,
+          "endMs": 38040
+        },
+        {
+          "text": "know.",
+          "startMs": 38040,
+          "endMs": 38720
+        },
+        {
+          "text": "It",
+          "startMs": 39000,
+          "endMs": 39160
+        },
+        {
+          "text": "feels",
+          "startMs": 39160,
+          "endMs": 39479
+        },
+        {
+          "text": "so",
+          "startMs": 39479,
+          "endMs": 39799
+        },
+        {
+          "text": "calm",
+          "startMs": 39799,
+          "endMs": 40160
+        },
+        {
+          "text": "now.",
+          "startMs": 40160,
+          "endMs": 40800
+        },
+        {
+          "text": "What's",
+          "startMs": 41280,
+          "endMs": 41600
+        },
+        {
+          "text": "behind",
+          "startMs": 41600,
+          "endMs": 41880
+        },
+        {
+          "text": "that",
+          "startMs": 41880,
+          "endMs": 42080
+        },
+        {
+          "text": "little",
+          "startMs": 42080,
+          "endMs": 42320
+        },
+        {
+          "text": "door?",
+          "startMs": 42320,
+          "endMs": 42880
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "host",
+      "text": "Nobody knows. It doesn't open, and it isn't on the plans. I've decided it's where the ghosts keep their coats.",
+      "startMs": 43377,
+      "endMs": 51177,
+      "words": [
+        {
+          "text": "Nobody",
+          "startMs": 43377,
+          "endMs": 43977
+        },
+        {
+          "text": "knows.",
+          "startMs": 43977,
+          "endMs": 44697
+        },
+        {
+          "text": "It",
+          "startMs": 44737,
+          "endMs": 44977
+        },
+        {
+          "text": "doesn't",
+          "startMs": 44977,
+          "endMs": 45297
+        },
+        {
+          "text": "open,",
+          "startMs": 45297,
+          "endMs": 45817
+        },
+        {
+          "text": "and",
+          "startMs": 45857,
+          "endMs": 46136
+        },
+        {
+          "text": "it",
+          "startMs": 46136,
+          "endMs": 46256
+        },
+        {
+          "text": "isn't",
+          "startMs": 46256,
+          "endMs": 46616
+        },
+        {
+          "text": "on",
+          "startMs": 46616,
+          "endMs": 46857
+        },
+        {
+          "text": "the",
+          "startMs": 46857,
+          "endMs": 46977
+        },
+        {
+          "text": "plans.",
+          "startMs": 46977,
+          "endMs": 47817
+        },
+        {
+          "text": "I've",
+          "startMs": 48097,
+          "endMs": 48417
+        },
+        {
+          "text": "decided",
+          "startMs": 48417,
+          "endMs": 48977
+        },
+        {
+          "text": "it's",
+          "startMs": 48977,
+          "endMs": 49177
+        },
+        {
+          "text": "where",
+          "startMs": 49177,
+          "endMs": 49417
+        },
+        {
+          "text": "the",
+          "startMs": 49417,
+          "endMs": 49577
+        },
+        {
+          "text": "ghosts",
+          "startMs": 49577,
+          "endMs": 50097
+        },
+        {
+          "text": "keep",
+          "startMs": 50097,
+          "endMs": 50337
+        },
+        {
+          "text": "their",
+          "startMs": 50337,
+          "endMs": 50537
+        },
+        {
+          "text": "coats.",
+          "startMs": 50537,
+          "endMs": 51177
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guest",
+      "text": "I'd be so curious! Did the last owners say anything about it?",
+      "key": true,
+      "startMs": 51727,
+      "endMs": 55847,
+      "words": [
+        {
+          "text": "I'd",
+          "startMs": 51727,
+          "endMs": 51967
+        },
+        {
+          "text": "be",
+          "startMs": 51967,
+          "endMs": 52087
+        },
+        {
+          "text": "so",
+          "startMs": 52087,
+          "endMs": 52647
+        },
+        {
+          "text": "curious!",
+          "startMs": 52647,
+          "endMs": 53527
+        },
+        {
+          "text": "Did",
+          "startMs": 53687,
+          "endMs": 53887
+        },
+        {
+          "text": "the",
+          "startMs": 53887,
+          "endMs": 54006
+        },
+        {
+          "text": "last",
+          "startMs": 54006,
+          "endMs": 54287
+        },
+        {
+          "text": "owners",
+          "startMs": 54287,
+          "endMs": 54566
+        },
+        {
+          "text": "say",
+          "startMs": 54566,
+          "endMs": 54807
+        },
+        {
+          "text": "anything",
+          "startMs": 54807,
+          "endMs": 55126
+        },
+        {
+          "text": "about",
+          "startMs": 55126,
+          "endMs": 55407
+        },
+        {
+          "text": "it?",
+          "startMs": 55407,
+          "endMs": 55847
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "host",
+      "text": "They said, \"Good luck with the door.\" That was all.",
+      "startMs": 56357,
+      "endMs": 60397,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 56357,
+          "endMs": 56597
+        },
+        {
+          "text": "said,",
+          "startMs": 56597,
+          "endMs": 57197
+        },
+        {
+          "text": "\"Good",
+          "startMs": 57237,
+          "endMs": 57677
+        },
+        {
+          "text": "luck",
+          "startMs": 57677,
+          "endMs": 57997
+        },
+        {
+          "text": "with",
+          "startMs": 57997,
+          "endMs": 58157
+        },
+        {
+          "text": "the",
+          "startMs": 58157,
+          "endMs": 58317
+        },
+        {
+          "text": "door.\"",
+          "startMs": 58317,
+          "endMs": 59036
+        },
+        {
+          "text": "That",
+          "startMs": 59156,
+          "endMs": 59517
+        },
+        {
+          "text": "was",
+          "startMs": 59517,
+          "endMs": 59676
+        },
+        {
+          "text": "all.",
+          "startMs": 59676,
+          "endMs": 60397
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "guest",
+      "text": "Now I'll be thinking about it all night. Show me the kitchen before I get scared.",
+      "startMs": 60907,
+      "endMs": 65027,
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 60907,
+          "endMs": 61267
+        },
+        {
+          "text": "I'll",
+          "startMs": 61267,
+          "endMs": 61427
+        },
+        {
+          "text": "be",
+          "startMs": 61427,
+          "endMs": 61507
+        },
+        {
+          "text": "thinking",
+          "startMs": 61507,
+          "endMs": 61827
+        },
+        {
+          "text": "about",
+          "startMs": 61827,
+          "endMs": 62027
+        },
+        {
+          "text": "it",
+          "startMs": 62027,
+          "endMs": 62187
+        },
+        {
+          "text": "all",
+          "startMs": 62187,
+          "endMs": 62347
+        },
+        {
+          "text": "night.",
+          "startMs": 62347,
+          "endMs": 63067
+        },
+        {
+          "text": "Show",
+          "startMs": 63107,
+          "endMs": 63427
+        },
+        {
+          "text": "me",
+          "startMs": 63427,
+          "endMs": 63547
+        },
+        {
+          "text": "the",
+          "startMs": 63547,
+          "endMs": 63666
+        },
+        {
+          "text": "kitchen",
+          "startMs": 63666,
+          "endMs": 63987
+        },
+        {
+          "text": "before",
+          "startMs": 63987,
+          "endMs": 64306
+        },
+        {
+          "text": "I",
+          "startMs": 64306,
+          "endMs": 64346
+        },
+        {
+          "text": "get",
+          "startMs": 64346,
+          "endMs": 64507
+        },
+        {
+          "text": "scared.",
+          "startMs": 64507,
+          "endMs": 65027
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "host",
+      "text": "This is my favorite room. It's tiny, but the sun comes in every morning.",
+      "startMs": 65670,
+      "endMs": 70990,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 65670,
+          "endMs": 66110
+        },
+        {
+          "text": "is",
+          "startMs": 66110,
+          "endMs": 66270
+        },
+        {
+          "text": "my",
+          "startMs": 66270,
+          "endMs": 66510
+        },
+        {
+          "text": "favorite",
+          "startMs": 66510,
+          "endMs": 67030
+        },
+        {
+          "text": "room.",
+          "startMs": 67030,
+          "endMs": 67589
+        },
+        {
+          "text": "It's",
+          "startMs": 67589,
+          "endMs": 67869
+        },
+        {
+          "text": "tiny,",
+          "startMs": 67869,
+          "endMs": 68469
+        },
+        {
+          "text": "but",
+          "startMs": 68509,
+          "endMs": 68710
+        },
+        {
+          "text": "the",
+          "startMs": 68710,
+          "endMs": 68869
+        },
+        {
+          "text": "sun",
+          "startMs": 68869,
+          "endMs": 69190
+        },
+        {
+          "text": "comes",
+          "startMs": 69190,
+          "endMs": 69549
+        },
+        {
+          "text": "in",
+          "startMs": 69549,
+          "endMs": 69830
+        },
+        {
+          "text": "every",
+          "startMs": 69830,
+          "endMs": 70270
+        },
+        {
+          "text": "morning.",
+          "startMs": 70270,
+          "endMs": 70990
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "guest",
+      "text": "It really suits you. I can already picture the dinners you're going to have here.",
+      "key": true,
+      "direction": "warm",
+      "startMs": 71500,
+      "endMs": 75620,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 71500,
+          "endMs": 71700
+        },
+        {
+          "text": "really",
+          "startMs": 71700,
+          "endMs": 71940
+        },
+        {
+          "text": "suits",
+          "startMs": 71940,
+          "endMs": 72220
+        },
+        {
+          "text": "you.",
+          "startMs": 72220,
+          "endMs": 72780
+        },
+        {
+          "text": "I",
+          "startMs": 73140,
+          "endMs": 73300
+        },
+        {
+          "text": "can",
+          "startMs": 73300,
+          "endMs": 73460
+        },
+        {
+          "text": "already",
+          "startMs": 73460,
+          "endMs": 73740
+        },
+        {
+          "text": "picture",
+          "startMs": 73740,
+          "endMs": 74100
+        },
+        {
+          "text": "the",
+          "startMs": 74100,
+          "endMs": 74220
+        },
+        {
+          "text": "dinners",
+          "startMs": 74220,
+          "endMs": 74779
+        },
+        {
+          "text": "you're",
+          "startMs": 75020,
+          "endMs": 75620
+        },
+        {
+          "text": "going",
+          "startMs": 75620,
+          "endMs": 75620
+        },
+        {
+          "text": "to",
+          "startMs": 75620,
+          "endMs": 75620
+        },
+        {
+          "text": "have",
+          "startMs": 75620,
+          "endMs": 75620
+        },
+        {
+          "text": "here.",
+          "startMs": 75620,
+          "endMs": 75620
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Compliment a new home",
+    "Show interest with questions",
+    "Tell the story of a place"
+  ],
+  "preListening": [
+    "What do guests bring to a new home in your culture?",
+    "What's the strangest thing about your home?"
+  ],
+  "opinions": [
+    "Small homes are more comfortable than big ones.",
+    "Guests should always take off their shoes.",
+    "An old house has more personality than a new one."
+  ],
+  "vocabulary": [
+    {
+      "term": "tour",
+      "meaning": "A walk around a place to see it.",
+      "example": "Do you want the tour?",
+      "kind": "word"
+    },
+    {
+      "term": "ceiling",
+      "meaning": "The top part of a room, above your head.",
+      "example": "Even the ceiling.",
+      "kind": "word"
+    },
+    {
+      "term": "coats of paint",
+      "meaning": "Layers of paint on a wall.",
+      "example": "It took us four coats of paint.",
+      "kind": "phrase"
+    },
+    {
+      "term": "plans",
+      "meaning": "Drawings that show the rooms of a building.",
+      "example": "It doesn't open, and it isn't on the plans.",
+      "kind": "word"
+    },
+    {
+      "term": "owners",
+      "meaning": "People who a house or thing belongs to.",
+      "example": "Did the last owners say anything about it?",
+      "kind": "word"
+    },
+    {
+      "term": "curious",
+      "meaning": "Wanting to know something.",
+      "example": "I'd be so curious!",
+      "kind": "word"
+    },
+    {
+      "term": "tiny",
+      "meaning": "Very small.",
+      "example": "It's tiny, but the sun comes in every morning.",
+      "kind": "word"
+    },
+    {
+      "term": "suits",
+      "meaning": "Is right for a person.",
+      "example": "It really suits you.",
+      "kind": "word"
+    },
+    {
+      "term": "Don't mind",
+      "meaning": "Please ignore; don't worry about.",
+      "example": "Don't mind the boxes.",
+      "kind": "idiom"
+    },
+    {
+      "term": "you'd never know",
+      "meaning": "Nobody could guess from looking.",
+      "example": "Well, you'd never know.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What gift does Saoirse bring?",
+      "choices": [
+        "A lamp",
+        "A cake",
+        "A painting",
+        "A plant"
+      ],
+      "answer": 3,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What color were the walls before?",
+      "choices": [
+        "Orange",
+        "White",
+        "Green",
+        "Yellow"
+      ],
+      "answer": 0,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What is strange about the little door?",
+      "choices": [
+        "It's in the ceiling",
+        "It doesn't open",
+        "It's very new",
+        "It leads outside"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Why does Dominic love the kitchen?",
+      "choices": [
+        "It's very large",
+        "It has a secret door",
+        "It gets morning sun",
+        "It's painted orange"
+      ],
+      "answer": 2,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "A friend shows you a favorite room. What's a warm thing to say?",
+      "choices": [
+        "It's smaller than mine.",
+        "How much did you pay?",
+        "It really suits you. I love the light in here."
+      ],
+      "answer": 2,
+      "lineId": "l13",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Compliments that go deeper",
+      "body": "Naming one detail (\"I love the big windows\") or saying \"It really suits you\" sounds more honest than \"It's nice.\"",
+      "lineId": "l14"
+    },
+    {
+      "title": "Shoes on or off?",
+      "body": "Homes in the US are different. \"Should I take off my shoes?\" is always a good question at the door.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Give a short tour of your home, room by room.",
+    "Practice three compliments with one detail in each."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about Dominic's house.",
+    "keyPoints": [
+      "big windows and moving boxes",
+      "the walls were orange",
+      "a door that doesn't open",
+      "a tiny, sunny kitchen"
+    ]
+  },
+  "investigation": [
+    "Find a video tour of a small home in English.",
+    "Learn five words for parts of a room."
+  ],
+  "related": [
+    "wedding-small-talk",
+    "neighbor-small-talk"
+  ],
+  "nextChallenge": "wedding-toast",
+  "durationMs": 75470
+}

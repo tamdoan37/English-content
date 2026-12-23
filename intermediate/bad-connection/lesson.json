@@ -1,0 +1,1080 @@
+{
+  "id": "bad-connection",
+  "title": "You're Breaking Up",
+  "level": "intermediate",
+  "topicId": "phone-online",
+  "summary": "A work call keeps cutting out, and three coworkers find a way to finish.",
+  "sceneKey": "meeting_room",
+  "scene": {
+    "description": "An online meeting with one coworker calling from a train."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "lead",
+      "name": "Monica",
+      "voice": "en-US-AriaNeural",
+      "role": "Team Lead"
+    },
+    {
+      "id": "remote",
+      "name": "Raj",
+      "voice": "en-US-GuyNeural",
+      "role": "Coworker on a Train"
+    },
+    {
+      "id": "colleague",
+      "name": "Beth",
+      "voice": "en-US-JennyNeural",
+      "role": "Coworker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "lead",
+      "text": "Raj, you're up. How did the client meeting go?",
+      "startMs": 30,
+      "endMs": 3510,
+      "words": [
+        {
+          "text": "Raj,",
+          "startMs": 30,
+          "endMs": 310
+        },
+        {
+          "text": "you're",
+          "startMs": 310,
+          "endMs": 750
+        },
+        {
+          "text": "up.",
+          "startMs": 790,
+          "endMs": 1510
+        },
+        {
+          "text": "How",
+          "startMs": 1590,
+          "endMs": 1870
+        },
+        {
+          "text": "did",
+          "startMs": 1870,
+          "endMs": 1990
+        },
+        {
+          "text": "the",
+          "startMs": 1990,
+          "endMs": 2110
+        },
+        {
+          "text": "client",
+          "startMs": 2110,
+          "endMs": 2510
+        },
+        {
+          "text": "meeting",
+          "startMs": 2510,
+          "endMs": 2829
+        },
+        {
+          "text": "go?",
+          "startMs": 2829,
+          "endMs": 3510
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "remote",
+      "text": "It went really well, much better than last time. They loved the design, but they want us to change the…",
+      "startMs": 3940,
+      "endMs": 9660,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 3940,
+          "endMs": 4060
+        },
+        {
+          "text": "went",
+          "startMs": 4060,
+          "endMs": 4260
+        },
+        {
+          "text": "really",
+          "startMs": 4260,
+          "endMs": 4500
+        },
+        {
+          "text": "well,",
+          "startMs": 4500,
+          "endMs": 5020
+        },
+        {
+          "text": "much",
+          "startMs": 5100,
+          "endMs": 5380
+        },
+        {
+          "text": "better",
+          "startMs": 5380,
+          "endMs": 5580
+        },
+        {
+          "text": "than",
+          "startMs": 5580,
+          "endMs": 5740
+        },
+        {
+          "text": "last",
+          "startMs": 5740,
+          "endMs": 5980
+        },
+        {
+          "text": "time.",
+          "startMs": 5980,
+          "endMs": 6779
+        },
+        {
+          "text": "They",
+          "startMs": 6779,
+          "endMs": 6980
+        },
+        {
+          "text": "loved",
+          "startMs": 6980,
+          "endMs": 7180
+        },
+        {
+          "text": "the",
+          "startMs": 7180,
+          "endMs": 7299
+        },
+        {
+          "text": "design,",
+          "startMs": 7299,
+          "endMs": 7859
+        },
+        {
+          "text": "but",
+          "startMs": 7940,
+          "endMs": 8140
+        },
+        {
+          "text": "they",
+          "startMs": 8140,
+          "endMs": 8300
+        },
+        {
+          "text": "want",
+          "startMs": 8300,
+          "endMs": 8500
+        },
+        {
+          "text": "us",
+          "startMs": 8500,
+          "endMs": 8580
+        },
+        {
+          "text": "to",
+          "startMs": 8580,
+          "endMs": 8700
+        },
+        {
+          "text": "change",
+          "startMs": 8700,
+          "endMs": 9180
+        },
+        {
+          "text": "the…",
+          "startMs": 9180,
+          "endMs": 9660
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "colleague",
+      "text": "Sorry, Raj, you're breaking up. They want us to change the what?",
+      "key": true,
+      "startMs": 10090,
+      "endMs": 13570,
+      "words": [
+        {
+          "text": "Sorry,",
+          "startMs": 10090,
+          "endMs": 10410
+        },
+        {
+          "text": "Raj,",
+          "startMs": 10410,
+          "endMs": 10530
+        },
+        {
+          "text": "you're",
+          "startMs": 10530,
+          "endMs": 11010
+        },
+        {
+          "text": "breaking",
+          "startMs": 11210,
+          "endMs": 11570
+        },
+        {
+          "text": "up.",
+          "startMs": 11570,
+          "endMs": 12089
+        },
+        {
+          "text": "They",
+          "startMs": 12210,
+          "endMs": 12409
+        },
+        {
+          "text": "want",
+          "startMs": 12409,
+          "endMs": 12610
+        },
+        {
+          "text": "us",
+          "startMs": 12610,
+          "endMs": 12690
+        },
+        {
+          "text": "to",
+          "startMs": 12690,
+          "endMs": 12849
+        },
+        {
+          "text": "change",
+          "startMs": 12849,
+          "endMs": 13130
+        },
+        {
+          "text": "the",
+          "startMs": 13130,
+          "endMs": 13290
+        },
+        {
+          "text": "what?",
+          "startMs": 13290,
+          "endMs": 13570
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "remote",
+      "text": "The launch date. They'd like to move it to the fifteenth.",
+      "startMs": 14107,
+      "endMs": 16627,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 14107,
+          "endMs": 14227
+        },
+        {
+          "text": "launch",
+          "startMs": 14227,
+          "endMs": 14467
+        },
+        {
+          "text": "date.",
+          "startMs": 14467,
+          "endMs": 14907
+        },
+        {
+          "text": "They'd",
+          "startMs": 15027,
+          "endMs": 15267
+        },
+        {
+          "text": "like",
+          "startMs": 15267,
+          "endMs": 15427
+        },
+        {
+          "text": "to",
+          "startMs": 15427,
+          "endMs": 15547
+        },
+        {
+          "text": "move",
+          "startMs": 15547,
+          "endMs": 15747
+        },
+        {
+          "text": "it",
+          "startMs": 15747,
+          "endMs": 15827
+        },
+        {
+          "text": "to",
+          "startMs": 15827,
+          "endMs": 15907
+        },
+        {
+          "text": "the",
+          "startMs": 15907,
+          "endMs": 16027
+        },
+        {
+          "text": "fifteenth.",
+          "startMs": 16027,
+          "endMs": 16627
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "lead",
+      "text": "Did you say fifteenth or fiftieth? I mean, fifth?",
+      "key": true,
+      "startMs": 17230,
+      "endMs": 20870,
+      "words": [
+        {
+          "text": "Did",
+          "startMs": 17230,
+          "endMs": 17470
+        },
+        {
+          "text": "you",
+          "startMs": 17470,
+          "endMs": 17630
+        },
+        {
+          "text": "say",
+          "startMs": 17630,
+          "endMs": 17870
+        },
+        {
+          "text": "fifteenth",
+          "startMs": 17870,
+          "endMs": 18470
+        },
+        {
+          "text": "or",
+          "startMs": 18470,
+          "endMs": 18750
+        },
+        {
+          "text": "fiftieth?",
+          "startMs": 18750,
+          "endMs": 19549
+        },
+        {
+          "text": "I",
+          "startMs": 19670,
+          "endMs": 19750
+        },
+        {
+          "text": "mean,",
+          "startMs": 19750,
+          "endMs": 20230
+        },
+        {
+          "text": "fifth?",
+          "startMs": 20230,
+          "endMs": 20870
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "remote",
+      "text": "Fifteenth. One five. Can you hear me now?",
+      "direction": "laughing",
+      "startMs": 21540,
+      "endMs": 24339,
+      "words": [
+        {
+          "text": "Fifteenth.",
+          "startMs": 21540,
+          "endMs": 22180
+        },
+        {
+          "text": "One",
+          "startMs": 22340,
+          "endMs": 22580
+        },
+        {
+          "text": "five.",
+          "startMs": 22580,
+          "endMs": 23380
+        },
+        {
+          "text": "Can",
+          "startMs": 23380,
+          "endMs": 23580
+        },
+        {
+          "text": "you",
+          "startMs": 23580,
+          "endMs": 23700
+        },
+        {
+          "text": "hear",
+          "startMs": 23700,
+          "endMs": 23859
+        },
+        {
+          "text": "me",
+          "startMs": 23859,
+          "endMs": 23939
+        },
+        {
+          "text": "now?",
+          "startMs": 23939,
+          "endMs": 24339
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "colleague",
+      "text": "Loud and clear. Wait, now you're frozen.",
+      "startMs": 24850,
+      "endMs": 28169,
+      "words": [
+        {
+          "text": "Loud",
+          "startMs": 24850,
+          "endMs": 25250
+        },
+        {
+          "text": "and",
+          "startMs": 25250,
+          "endMs": 25370
+        },
+        {
+          "text": "clear.",
+          "startMs": 25370,
+          "endMs": 26090
+        },
+        {
+          "text": "Wait,",
+          "startMs": 26250,
+          "endMs": 26690
+        },
+        {
+          "text": "now",
+          "startMs": 26970,
+          "endMs": 27289
+        },
+        {
+          "text": "you're",
+          "startMs": 27289,
+          "endMs": 27530
+        },
+        {
+          "text": "frozen.",
+          "startMs": 27530,
+          "endMs": 28169
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "lead",
+      "text": "Raj, if you can hear us, try turning off your video.",
+      "key": true,
+      "startMs": 28813,
+      "endMs": 32213,
+      "words": [
+        {
+          "text": "Raj,",
+          "startMs": 28813,
+          "endMs": 29333
+        },
+        {
+          "text": "if",
+          "startMs": 29333,
+          "endMs": 29533
+        },
+        {
+          "text": "you",
+          "startMs": 29533,
+          "endMs": 29653
+        },
+        {
+          "text": "can",
+          "startMs": 29653,
+          "endMs": 29813
+        },
+        {
+          "text": "hear",
+          "startMs": 29813,
+          "endMs": 30053
+        },
+        {
+          "text": "us,",
+          "startMs": 30053,
+          "endMs": 30493
+        },
+        {
+          "text": "try",
+          "startMs": 30613,
+          "endMs": 31012
+        },
+        {
+          "text": "turning",
+          "startMs": 31012,
+          "endMs": 31373
+        },
+        {
+          "text": "off",
+          "startMs": 31373,
+          "endMs": 31492
+        },
+        {
+          "text": "your",
+          "startMs": 31492,
+          "endMs": 31652
+        },
+        {
+          "text": "video.",
+          "startMs": 31652,
+          "endMs": 32213
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "remote",
+      "text": "Is this any better? I'm on a train, so we may lose each other in a tunnel.",
+      "startMs": 32803,
+      "endMs": 37363,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 32803,
+          "endMs": 32963
+        },
+        {
+          "text": "this",
+          "startMs": 32963,
+          "endMs": 33123
+        },
+        {
+          "text": "any",
+          "startMs": 33123,
+          "endMs": 33323
+        },
+        {
+          "text": "better?",
+          "startMs": 33323,
+          "endMs": 33883
+        },
+        {
+          "text": "I'm",
+          "startMs": 34163,
+          "endMs": 34323
+        },
+        {
+          "text": "on",
+          "startMs": 34323,
+          "endMs": 34443
+        },
+        {
+          "text": "a",
+          "startMs": 34443,
+          "endMs": 34483
+        },
+        {
+          "text": "train,",
+          "startMs": 34483,
+          "endMs": 35082
+        },
+        {
+          "text": "so",
+          "startMs": 35323,
+          "endMs": 35642
+        },
+        {
+          "text": "we",
+          "startMs": 35642,
+          "endMs": 35803
+        },
+        {
+          "text": "may",
+          "startMs": 35803,
+          "endMs": 36003
+        },
+        {
+          "text": "lose",
+          "startMs": 36003,
+          "endMs": 36323
+        },
+        {
+          "text": "each",
+          "startMs": 36323,
+          "endMs": 36483
+        },
+        {
+          "text": "other",
+          "startMs": 36483,
+          "endMs": 36682
+        },
+        {
+          "text": "in",
+          "startMs": 36682,
+          "endMs": 36762
+        },
+        {
+          "text": "a",
+          "startMs": 36762,
+          "endMs": 36803
+        },
+        {
+          "text": "tunnel.",
+          "startMs": 36803,
+          "endMs": 37363
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "colleague",
+      "text": "Much better. Let me make sure I've got this. They like the design, and the new date is the fifteenth.",
+      "key": true,
+      "startMs": 37887,
+      "endMs": 44207,
+      "words": [
+        {
+          "text": "Much",
+          "startMs": 37887,
+          "endMs": 38207
+        },
+        {
+          "text": "better.",
+          "startMs": 38207,
+          "endMs": 38807
+        },
+        {
+          "text": "Let",
+          "startMs": 39127,
+          "endMs": 39287
+        },
+        {
+          "text": "me",
+          "startMs": 39287,
+          "endMs": 39367
+        },
+        {
+          "text": "make",
+          "startMs": 39367,
+          "endMs": 39567
+        },
+        {
+          "text": "sure",
+          "startMs": 39567,
+          "endMs": 39727
+        },
+        {
+          "text": "I've",
+          "startMs": 39727,
+          "endMs": 39886
+        },
+        {
+          "text": "got",
+          "startMs": 39886,
+          "endMs": 40047
+        },
+        {
+          "text": "this.",
+          "startMs": 40047,
+          "endMs": 40607
+        },
+        {
+          "text": "They",
+          "startMs": 40967,
+          "endMs": 41206
+        },
+        {
+          "text": "like",
+          "startMs": 41206,
+          "endMs": 41407
+        },
+        {
+          "text": "the",
+          "startMs": 41407,
+          "endMs": 41527
+        },
+        {
+          "text": "design,",
+          "startMs": 41527,
+          "endMs": 42207
+        },
+        {
+          "text": "and",
+          "startMs": 42247,
+          "endMs": 42447
+        },
+        {
+          "text": "the",
+          "startMs": 42447,
+          "endMs": 42567
+        },
+        {
+          "text": "new",
+          "startMs": 42567,
+          "endMs": 42727
+        },
+        {
+          "text": "date",
+          "startMs": 42727,
+          "endMs": 43007
+        },
+        {
+          "text": "is",
+          "startMs": 43007,
+          "endMs": 43367
+        },
+        {
+          "text": "the",
+          "startMs": 43367,
+          "endMs": 43487
+        },
+        {
+          "text": "fifteenth.",
+          "startMs": 43487,
+          "endMs": 44207
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "remote",
+      "text": "Exactly. And they need our answer by the end of the…",
+      "startMs": 44703,
+      "endMs": 47542,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 44703,
+          "endMs": 45623
+        },
+        {
+          "text": "And",
+          "startMs": 45663,
+          "endMs": 45823
+        },
+        {
+          "text": "they",
+          "startMs": 45823,
+          "endMs": 45983
+        },
+        {
+          "text": "need",
+          "startMs": 45983,
+          "endMs": 46183
+        },
+        {
+          "text": "our",
+          "startMs": 46183,
+          "endMs": 46343
+        },
+        {
+          "text": "answer",
+          "startMs": 46343,
+          "endMs": 46702
+        },
+        {
+          "text": "by",
+          "startMs": 46702,
+          "endMs": 46823
+        },
+        {
+          "text": "the",
+          "startMs": 46823,
+          "endMs": 46982
+        },
+        {
+          "text": "end",
+          "startMs": 46982,
+          "endMs": 47142
+        },
+        {
+          "text": "of",
+          "startMs": 47142,
+          "endMs": 47223
+        },
+        {
+          "text": "the…",
+          "startMs": 47223,
+          "endMs": 47542
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "lead",
+      "text": "Raj? I think we lost him.",
+      "startMs": 48040,
+      "endMs": 50440,
+      "words": [
+        {
+          "text": "Raj?",
+          "startMs": 48040,
+          "endMs": 48520
+        },
+        {
+          "text": "I",
+          "startMs": 49000,
+          "endMs": 49160
+        },
+        {
+          "text": "think",
+          "startMs": 49160,
+          "endMs": 49440
+        },
+        {
+          "text": "we",
+          "startMs": 49440,
+          "endMs": 49600
+        },
+        {
+          "text": "lost",
+          "startMs": 49600,
+          "endMs": 50000
+        },
+        {
+          "text": "him.",
+          "startMs": 50000,
+          "endMs": 50440
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "colleague",
+      "text": "I'll text him: \"By the end of the what?\"",
+      "key": true,
+      "startMs": 50950,
+      "endMs": 53150,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 50950,
+          "endMs": 51110
+        },
+        {
+          "text": "text",
+          "startMs": 51110,
+          "endMs": 51390
+        },
+        {
+          "text": "him:",
+          "startMs": 51390,
+          "endMs": 51750
+        },
+        {
+          "text": "\"By",
+          "startMs": 52030,
+          "endMs": 52270
+        },
+        {
+          "text": "the",
+          "startMs": 52270,
+          "endMs": 52390
+        },
+        {
+          "text": "end",
+          "startMs": 52390,
+          "endMs": 52470
+        },
+        {
+          "text": "of",
+          "startMs": 52470,
+          "endMs": 52550
+        },
+        {
+          "text": "the",
+          "startMs": 52550,
+          "endMs": 52670
+        },
+        {
+          "text": "what?\"",
+          "startMs": 52670,
+          "endMs": 53150
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Say exactly what you missed",
+    "Check numbers and dates",
+    "Sum up what you heard"
+  ],
+  "preListening": [
+    "What makes online meetings difficult?",
+    "What do you do when you miss part of a sentence?"
+  ],
+  "opinions": [
+    "Cameras should stay on in meetings.",
+    "Most meetings could be an email.",
+    "It's embarrassing to ask people to repeat things."
+  ],
+  "vocabulary": [
+    {
+      "term": "client",
+      "meaning": "A person or company that pays for your work.",
+      "example": "How did the client meeting go?",
+      "kind": "word"
+    },
+    {
+      "term": "breaking up",
+      "meaning": "(Of a call) losing sound again and again.",
+      "example": "Sorry, Raj, you're breaking up.",
+      "kind": "phrase"
+    },
+    {
+      "term": "launch",
+      "meaning": "When a new product or website begins.",
+      "example": "The launch date.",
+      "kind": "word"
+    },
+    {
+      "term": "move it to",
+      "meaning": "Change the date to.",
+      "example": "They'd like to move it to the fifteenth.",
+      "kind": "phrase"
+    },
+    {
+      "term": "frozen",
+      "meaning": "Not moving on the screen.",
+      "example": "Wait, now you're frozen.",
+      "kind": "word"
+    },
+    {
+      "term": "turning off",
+      "meaning": "Stopping a machine or function.",
+      "example": "Raj, if you can hear us, try turning off your video.",
+      "kind": "phrase"
+    },
+    {
+      "term": "tunnel",
+      "meaning": "A road or track that goes underground or through a mountain.",
+      "example": "I'm on a train, so we may lose each other in a tunnel.",
+      "kind": "word"
+    },
+    {
+      "term": "make sure",
+      "meaning": "Check that something is right.",
+      "example": "Let me make sure I've got this.",
+      "kind": "phrase"
+    },
+    {
+      "term": "you're up",
+      "meaning": "It's your turn.",
+      "example": "Raj, you're up.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Loud and clear",
+      "meaning": "Very easy to hear.",
+      "example": "Loud and clear.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does the client want to change?",
+      "choices": [
+        "The launch date",
+        "The design",
+        "The price",
+        "The team"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What is the new date?",
+      "choices": [
+        "The fifth",
+        "The fifteenth",
+        "The fiftieth",
+        "The fourteenth"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What does Monica suggest?",
+      "choices": [
+        "Calling tomorrow",
+        "Getting off the train",
+        "Turning off his video",
+        "Using a new phone"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "What does Beth do at the end?",
+      "choices": [
+        "Calls the client",
+        "Ends the meeting",
+        "Changes the date",
+        "Texts Raj a question"
+      ],
+      "answer": 3,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "Someone's voice cuts out in the middle of a sentence. What do you ask?",
+      "choices": [
+        "Please speak better English.",
+        "Sorry, you're breaking up. They want us to change the what?",
+        "I agree with everything."
+      ],
+      "answer": 1,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Repeat, then add \"what?\"",
+      "body": "\"They want us to change the what?\" shows exactly which word you missed, so the speaker repeats only that part.",
+      "lineId": "l3"
+    },
+    {
+      "title": "Fifteen or fifty?",
+      "body": "These numbers sound alike on a bad line. Say the digits, \"one five\" or \"five zero\", to be sure.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Practice asking for one missing word: \"You need the what?\" \"We're meeting where?\"",
+    "Sum up a conversation: \"Let me make sure I've got this…\""
+  ],
+  "retell": {
+    "prompt": "Tell a coworker what happened in the meeting.",
+    "keyPoints": [
+      "client loved the design",
+      "new launch date is the fifteenth",
+      "Raj was on a train",
+      "we lost him"
+    ]
+  },
+  "investigation": [
+    "In your next call, sum up one point in your own words.",
+    "Listen for number pairs like thirteen and thirty in a video."
+  ],
+  "related": [
+    "project-standup",
+    "scheduling-a-meeting"
+  ],
+  "nextChallenge": "ai-at-work",
+  "durationMs": 53053
+}

@@ -1,0 +1,1123 @@
+{
+  "id": "tax-help",
+  "title": "Free Tax Help",
+  "level": "intermediate",
+  "topicId": "money-services",
+  "summary": "A volunteer at the library helps a taxpayer with a simple return.",
+  "sceneKey": "library_stacks",
+  "scene": {
+    "description": "A table in the back of a library, covered with neat piles of paper."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "volunteer",
+      "name": "Mrs. Abrams",
+      "voice": "en-US-JennyNeural",
+      "role": "Tax Volunteer"
+    },
+    {
+      "id": "taxpayer",
+      "name": "Rafael",
+      "voice": "en-US-GuyNeural",
+      "role": "Taxpayer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "volunteer",
+      "text": "Hi, Rafael. Have you ever filed a tax return before?",
+      "startMs": 30,
+      "endMs": 3190,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 30,
+          "endMs": 270
+        },
+        {
+          "text": "Rafael.",
+          "startMs": 270,
+          "endMs": 990
+        },
+        {
+          "text": "Have",
+          "startMs": 1070,
+          "endMs": 1310
+        },
+        {
+          "text": "you",
+          "startMs": 1310,
+          "endMs": 1430
+        },
+        {
+          "text": "ever",
+          "startMs": 1430,
+          "endMs": 1590
+        },
+        {
+          "text": "filed",
+          "startMs": 1590,
+          "endMs": 1990
+        },
+        {
+          "text": "a",
+          "startMs": 1990,
+          "endMs": 2029
+        },
+        {
+          "text": "tax",
+          "startMs": 2029,
+          "endMs": 2309
+        },
+        {
+          "text": "return",
+          "startMs": 2309,
+          "endMs": 2630
+        },
+        {
+          "text": "before?",
+          "startMs": 2630,
+          "endMs": 3190
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "taxpayer",
+      "text": "Never by myself. My brother used to do mine, but he moved away.",
+      "key": true,
+      "startMs": 3780,
+      "endMs": 7500,
+      "words": [
+        {
+          "text": "Never",
+          "startMs": 3780,
+          "endMs": 4140
+        },
+        {
+          "text": "by",
+          "startMs": 4140,
+          "endMs": 4260
+        },
+        {
+          "text": "myself.",
+          "startMs": 4260,
+          "endMs": 5140
+        },
+        {
+          "text": "My",
+          "startMs": 5140,
+          "endMs": 5380
+        },
+        {
+          "text": "brother",
+          "startMs": 5380,
+          "endMs": 5700
+        },
+        {
+          "text": "used",
+          "startMs": 5700,
+          "endMs": 5860
+        },
+        {
+          "text": "to",
+          "startMs": 5860,
+          "endMs": 5940
+        },
+        {
+          "text": "do",
+          "startMs": 5940,
+          "endMs": 6099
+        },
+        {
+          "text": "mine,",
+          "startMs": 6099,
+          "endMs": 6420
+        },
+        {
+          "text": "but",
+          "startMs": 6460,
+          "endMs": 6619
+        },
+        {
+          "text": "he",
+          "startMs": 6619,
+          "endMs": 6699
+        },
+        {
+          "text": "moved",
+          "startMs": 6699,
+          "endMs": 6940
+        },
+        {
+          "text": "away.",
+          "startMs": 6940,
+          "endMs": 7500
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "volunteer",
+      "text": "Well, you're in good hands. Did you bring your photo ID and your Social Security card?",
+      "startMs": 7930,
+      "endMs": 13250,
+      "words": [
+        {
+          "text": "Well,",
+          "startMs": 7930,
+          "endMs": 8570
+        },
+        {
+          "text": "you're",
+          "startMs": 8610,
+          "endMs": 8930
+        },
+        {
+          "text": "in",
+          "startMs": 8930,
+          "endMs": 9010
+        },
+        {
+          "text": "good",
+          "startMs": 9010,
+          "endMs": 9170
+        },
+        {
+          "text": "hands.",
+          "startMs": 9170,
+          "endMs": 9770
+        },
+        {
+          "text": "Did",
+          "startMs": 10130,
+          "endMs": 10289
+        },
+        {
+          "text": "you",
+          "startMs": 10289,
+          "endMs": 10410
+        },
+        {
+          "text": "bring",
+          "startMs": 10410,
+          "endMs": 10610
+        },
+        {
+          "text": "your",
+          "startMs": 10610,
+          "endMs": 10769
+        },
+        {
+          "text": "photo",
+          "startMs": 10769,
+          "endMs": 11130
+        },
+        {
+          "text": "ID",
+          "startMs": 11130,
+          "endMs": 11530
+        },
+        {
+          "text": "and",
+          "startMs": 11530,
+          "endMs": 11729
+        },
+        {
+          "text": "your",
+          "startMs": 11729,
+          "endMs": 11889
+        },
+        {
+          "text": "Social",
+          "startMs": 11889,
+          "endMs": 12210
+        },
+        {
+          "text": "Security",
+          "startMs": 12210,
+          "endMs": 12650
+        },
+        {
+          "text": "card?",
+          "startMs": 12650,
+          "endMs": 13250
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "taxpayer",
+      "text": "Yes, and these forms from work. I had two jobs last year, so there are two of them.",
+      "key": true,
+      "startMs": 13680,
+      "endMs": 18640,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 13680,
+          "endMs": 14160
+        },
+        {
+          "text": "and",
+          "startMs": 14160,
+          "endMs": 14360
+        },
+        {
+          "text": "these",
+          "startMs": 14360,
+          "endMs": 14640
+        },
+        {
+          "text": "forms",
+          "startMs": 14640,
+          "endMs": 14920
+        },
+        {
+          "text": "from",
+          "startMs": 14920,
+          "endMs": 15120
+        },
+        {
+          "text": "work.",
+          "startMs": 15120,
+          "endMs": 15800
+        },
+        {
+          "text": "I",
+          "startMs": 15840,
+          "endMs": 15959
+        },
+        {
+          "text": "had",
+          "startMs": 15959,
+          "endMs": 16160
+        },
+        {
+          "text": "two",
+          "startMs": 16160,
+          "endMs": 16320
+        },
+        {
+          "text": "jobs",
+          "startMs": 16320,
+          "endMs": 16680
+        },
+        {
+          "text": "last",
+          "startMs": 16680,
+          "endMs": 16959
+        },
+        {
+          "text": "year,",
+          "startMs": 16959,
+          "endMs": 17320
+        },
+        {
+          "text": "so",
+          "startMs": 17360,
+          "endMs": 17720
+        },
+        {
+          "text": "there",
+          "startMs": 17720,
+          "endMs": 17920
+        },
+        {
+          "text": "are",
+          "startMs": 17920,
+          "endMs": 18040
+        },
+        {
+          "text": "two",
+          "startMs": 18040,
+          "endMs": 18160
+        },
+        {
+          "text": "of",
+          "startMs": 18160,
+          "endMs": 18240
+        },
+        {
+          "text": "them.",
+          "startMs": 18240,
+          "endMs": 18640
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "volunteer",
+      "text": "Perfect. A lot of people forget the second one. Did you live with anyone last year?",
+      "startMs": 19163,
+      "endMs": 23723,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 19163,
+          "endMs": 19843
+        },
+        {
+          "text": "A",
+          "startMs": 20163,
+          "endMs": 20363
+        },
+        {
+          "text": "lot",
+          "startMs": 20363,
+          "endMs": 20523
+        },
+        {
+          "text": "of",
+          "startMs": 20523,
+          "endMs": 20603
+        },
+        {
+          "text": "people",
+          "startMs": 20603,
+          "endMs": 20923
+        },
+        {
+          "text": "forget",
+          "startMs": 20923,
+          "endMs": 21162
+        },
+        {
+          "text": "the",
+          "startMs": 21162,
+          "endMs": 21323
+        },
+        {
+          "text": "second",
+          "startMs": 21323,
+          "endMs": 21643
+        },
+        {
+          "text": "one.",
+          "startMs": 21643,
+          "endMs": 22163
+        },
+        {
+          "text": "Did",
+          "startMs": 22203,
+          "endMs": 22403
+        },
+        {
+          "text": "you",
+          "startMs": 22403,
+          "endMs": 22522
+        },
+        {
+          "text": "live",
+          "startMs": 22522,
+          "endMs": 22683
+        },
+        {
+          "text": "with",
+          "startMs": 22683,
+          "endMs": 22843
+        },
+        {
+          "text": "anyone",
+          "startMs": 22843,
+          "endMs": 23122
+        },
+        {
+          "text": "last",
+          "startMs": 23122,
+          "endMs": 23403
+        },
+        {
+          "text": "year?",
+          "startMs": 23403,
+          "endMs": 23723
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "taxpayer",
+      "text": "My daughter. She's six. Her birthday is in October, if that matters.",
+      "key": true,
+      "startMs": 24247,
+      "endMs": 28527,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 24247,
+          "endMs": 24407
+        },
+        {
+          "text": "daughter.",
+          "startMs": 24407,
+          "endMs": 25007
+        },
+        {
+          "text": "She's",
+          "startMs": 25047,
+          "endMs": 25367
+        },
+        {
+          "text": "six.",
+          "startMs": 25367,
+          "endMs": 25967
+        },
+        {
+          "text": "Her",
+          "startMs": 26207,
+          "endMs": 26367
+        },
+        {
+          "text": "birthday",
+          "startMs": 26367,
+          "endMs": 26727
+        },
+        {
+          "text": "is",
+          "startMs": 26727,
+          "endMs": 26847
+        },
+        {
+          "text": "in",
+          "startMs": 26847,
+          "endMs": 26927
+        },
+        {
+          "text": "October,",
+          "startMs": 26927,
+          "endMs": 27566
+        },
+        {
+          "text": "if",
+          "startMs": 27566,
+          "endMs": 27767
+        },
+        {
+          "text": "that",
+          "startMs": 27767,
+          "endMs": 27927
+        },
+        {
+          "text": "matters.",
+          "startMs": 27927,
+          "endMs": 28527
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "volunteer",
+      "text": "It does. Children can make a big difference. Did you bring her card, too?",
+      "startMs": 29063,
+      "endMs": 34503,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 29063,
+          "endMs": 29223
+        },
+        {
+          "text": "does.",
+          "startMs": 29223,
+          "endMs": 29863
+        },
+        {
+          "text": "Children",
+          "startMs": 30063,
+          "endMs": 30583
+        },
+        {
+          "text": "can",
+          "startMs": 30583,
+          "endMs": 30983
+        },
+        {
+          "text": "make",
+          "startMs": 30983,
+          "endMs": 31223
+        },
+        {
+          "text": "a",
+          "startMs": 31223,
+          "endMs": 31382
+        },
+        {
+          "text": "big",
+          "startMs": 31382,
+          "endMs": 31703
+        },
+        {
+          "text": "difference.",
+          "startMs": 31703,
+          "endMs": 32462
+        },
+        {
+          "text": "Did",
+          "startMs": 33063,
+          "endMs": 33263
+        },
+        {
+          "text": "you",
+          "startMs": 33263,
+          "endMs": 33383
+        },
+        {
+          "text": "bring",
+          "startMs": 33383,
+          "endMs": 33583
+        },
+        {
+          "text": "her",
+          "startMs": 33583,
+          "endMs": 33703
+        },
+        {
+          "text": "card,",
+          "startMs": 33703,
+          "endMs": 34063
+        },
+        {
+          "text": "too?",
+          "startMs": 34063,
+          "endMs": 34503
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "taxpayer",
+      "text": "Oh. No, I left it at home. Do I have to start over?",
+      "direction": "hesitating",
+      "startMs": 35940,
+      "endMs": 39260,
+      "words": [
+        {
+          "text": "Oh.",
+          "startMs": 35940,
+          "endMs": 36020
+        },
+        {
+          "text": "No,",
+          "startMs": 36380,
+          "endMs": 37020
+        },
+        {
+          "text": "I",
+          "startMs": 37020,
+          "endMs": 37140
+        },
+        {
+          "text": "left",
+          "startMs": 37140,
+          "endMs": 37380
+        },
+        {
+          "text": "it",
+          "startMs": 37380,
+          "endMs": 37460
+        },
+        {
+          "text": "at",
+          "startMs": 37460,
+          "endMs": 37540
+        },
+        {
+          "text": "home.",
+          "startMs": 37540,
+          "endMs": 38139
+        },
+        {
+          "text": "Do",
+          "startMs": 38260,
+          "endMs": 38380
+        },
+        {
+          "text": "I",
+          "startMs": 38380,
+          "endMs": 38420
+        },
+        {
+          "text": "have",
+          "startMs": 38420,
+          "endMs": 38579
+        },
+        {
+          "text": "to",
+          "startMs": 38579,
+          "endMs": 38659
+        },
+        {
+          "text": "start",
+          "startMs": 38659,
+          "endMs": 38900
+        },
+        {
+          "text": "over?",
+          "startMs": 38900,
+          "endMs": 39260
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "volunteer",
+      "text": "Not at all. We'll do what we can today, and you can come back with it on Thursday.",
+      "startMs": 39797,
+      "endMs": 43917,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 39797,
+          "endMs": 40077
+        },
+        {
+          "text": "at",
+          "startMs": 40077,
+          "endMs": 40157
+        },
+        {
+          "text": "all.",
+          "startMs": 40157,
+          "endMs": 40517
+        },
+        {
+          "text": "We'll",
+          "startMs": 40797,
+          "endMs": 40997
+        },
+        {
+          "text": "do",
+          "startMs": 40997,
+          "endMs": 41077
+        },
+        {
+          "text": "what",
+          "startMs": 41077,
+          "endMs": 41237
+        },
+        {
+          "text": "we",
+          "startMs": 41237,
+          "endMs": 41317
+        },
+        {
+          "text": "can",
+          "startMs": 41317,
+          "endMs": 41517
+        },
+        {
+          "text": "today,",
+          "startMs": 41517,
+          "endMs": 41957
+        },
+        {
+          "text": "and",
+          "startMs": 41957,
+          "endMs": 42236
+        },
+        {
+          "text": "you",
+          "startMs": 42236,
+          "endMs": 42397
+        },
+        {
+          "text": "can",
+          "startMs": 42397,
+          "endMs": 42556
+        },
+        {
+          "text": "come",
+          "startMs": 42556,
+          "endMs": 42716
+        },
+        {
+          "text": "back",
+          "startMs": 42716,
+          "endMs": 42917
+        },
+        {
+          "text": "with",
+          "startMs": 42917,
+          "endMs": 43076
+        },
+        {
+          "text": "it",
+          "startMs": 43076,
+          "endMs": 43156
+        },
+        {
+          "text": "on",
+          "startMs": 43156,
+          "endMs": 43317
+        },
+        {
+          "text": "Thursday.",
+          "startMs": 43317,
+          "endMs": 43917
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "taxpayer",
+      "text": "Thank you. How much do I owe you for this?",
+      "key": true,
+      "startMs": 44480,
+      "endMs": 47000,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 44480,
+          "endMs": 44760
+        },
+        {
+          "text": "you.",
+          "startMs": 44760,
+          "endMs": 45040
+        },
+        {
+          "text": "How",
+          "startMs": 45280,
+          "endMs": 45480
+        },
+        {
+          "text": "much",
+          "startMs": 45480,
+          "endMs": 45640
+        },
+        {
+          "text": "do",
+          "startMs": 45640,
+          "endMs": 45800
+        },
+        {
+          "text": "I",
+          "startMs": 45800,
+          "endMs": 45920
+        },
+        {
+          "text": "owe",
+          "startMs": 45920,
+          "endMs": 46080
+        },
+        {
+          "text": "you",
+          "startMs": 46080,
+          "endMs": 46240
+        },
+        {
+          "text": "for",
+          "startMs": 46240,
+          "endMs": 46360
+        },
+        {
+          "text": "this?",
+          "startMs": 46360,
+          "endMs": 47000
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "volunteer",
+      "text": "Nothing. It's completely free. And it looks like you may be getting a refund.",
+      "startMs": 47430,
+      "endMs": 51750,
+      "words": [
+        {
+          "text": "Nothing.",
+          "startMs": 47430,
+          "endMs": 48190
+        },
+        {
+          "text": "It's",
+          "startMs": 48190,
+          "endMs": 48470
+        },
+        {
+          "text": "completely",
+          "startMs": 48470,
+          "endMs": 49070
+        },
+        {
+          "text": "free.",
+          "startMs": 49070,
+          "endMs": 49630
+        },
+        {
+          "text": "And",
+          "startMs": 49630,
+          "endMs": 49789
+        },
+        {
+          "text": "it",
+          "startMs": 49789,
+          "endMs": 49910
+        },
+        {
+          "text": "looks",
+          "startMs": 49910,
+          "endMs": 50110
+        },
+        {
+          "text": "like",
+          "startMs": 50110,
+          "endMs": 50309
+        },
+        {
+          "text": "you",
+          "startMs": 50309,
+          "endMs": 50430
+        },
+        {
+          "text": "may",
+          "startMs": 50430,
+          "endMs": 50670
+        },
+        {
+          "text": "be",
+          "startMs": 50670,
+          "endMs": 50789
+        },
+        {
+          "text": "getting",
+          "startMs": 50789,
+          "endMs": 51070
+        },
+        {
+          "text": "a",
+          "startMs": 51070,
+          "endMs": 51150
+        },
+        {
+          "text": "refund.",
+          "startMs": 51150,
+          "endMs": 51750
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "taxpayer",
+      "text": "Really? In that case, my daughter is getting a bicycle!",
+      "direction": "excited",
+      "startMs": 52247,
+      "endMs": 55086,
+      "words": [
+        {
+          "text": "Really?",
+          "startMs": 52247,
+          "endMs": 52847
+        },
+        {
+          "text": "In",
+          "startMs": 52887,
+          "endMs": 53087
+        },
+        {
+          "text": "that",
+          "startMs": 53087,
+          "endMs": 53287
+        },
+        {
+          "text": "case,",
+          "startMs": 53287,
+          "endMs": 53607
+        },
+        {
+          "text": "my",
+          "startMs": 53607,
+          "endMs": 53767
+        },
+        {
+          "text": "daughter",
+          "startMs": 53767,
+          "endMs": 54047
+        },
+        {
+          "text": "is",
+          "startMs": 54047,
+          "endMs": 54127
+        },
+        {
+          "text": "getting",
+          "startMs": 54127,
+          "endMs": 54407
+        },
+        {
+          "text": "a",
+          "startMs": 54407,
+          "endMs": 54447
+        },
+        {
+          "text": "bicycle!",
+          "startMs": 54447,
+          "endMs": 55086
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe your work and family situation",
+    "Say what you brought and what you forgot",
+    "Ask about cost"
+  ],
+  "preListening": [
+    "Who helps you with difficult papers?",
+    "What papers do you keep in a safe place?"
+  ],
+  "opinions": [
+    "Everyone should learn how to do their own taxes.",
+    "Official forms are too hard to read.",
+    "Volunteers are as good as paid experts."
+  ],
+  "vocabulary": [
+    {
+      "term": "filed",
+      "meaning": "Sent official papers to an office.",
+      "example": "Have you ever filed a tax return before?",
+      "kind": "word"
+    },
+    {
+      "term": "tax return",
+      "meaning": "The form that shows how much you earned and what tax you owe.",
+      "example": "Have you ever filed a tax return before?",
+      "kind": "phrase"
+    },
+    {
+      "term": "forms",
+      "meaning": "Official papers with information or questions.",
+      "example": "Yes, and these forms from work.",
+      "kind": "word"
+    },
+    {
+      "term": "matters",
+      "meaning": "Is important.",
+      "example": "Her birthday is in October, if that matters.",
+      "kind": "word"
+    },
+    {
+      "term": "owe",
+      "meaning": "Need to pay someone.",
+      "example": "How much do I owe you for this?",
+      "kind": "word"
+    },
+    {
+      "term": "refund",
+      "meaning": "Money that is given back to you.",
+      "example": "And it looks like you may be getting a refund.",
+      "kind": "word"
+    },
+    {
+      "term": "in good hands",
+      "meaning": "With someone who will take good care of you.",
+      "example": "Well, you're in good hands.",
+      "kind": "idiom"
+    },
+    {
+      "term": "start over",
+      "meaning": "Begin again from the beginning.",
+      "example": "Do I have to start over?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why does Rafael have two forms?",
+      "choices": [
+        "He had two jobs",
+        "He has two children",
+        "One is a copy",
+        "One is his brother's"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What did he forget?",
+      "choices": [
+        "His photo ID",
+        "His daughter's card",
+        "His work forms",
+        "His own card"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "When can he come back?",
+      "choices": [
+        "On Tuesday",
+        "In October",
+        "On Thursday",
+        "Next year"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "How much does the help cost?",
+      "choices": [
+        "A small fee",
+        "Part of the refund",
+        "Sixty dollars",
+        "Nothing"
+      ],
+      "answer": 3,
+      "lineId": "l11"
+    },
+    {
+      "id": "q5",
+      "question": "A volunteer asks for a paper that you left at home. What do you say?",
+      "choices": [
+        "I left it at home. Can I come back with it?",
+        "I don't like paper.",
+        "It's six years old."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Free help is real",
+      "body": "In the US, trained volunteers prepare simple tax returns for free for many people, often in libraries and community centers. The IRS website lists places and what to bring.",
+      "lineId": "l11"
+    },
+    {
+      "title": "Offer extra details",
+      "body": "\"If that matters\" lets you give information without knowing whether it's important.",
+      "lineId": "l6"
+    }
+  ],
+  "postListening": [
+    "Make a list out loud: \"I brought my… but I forgot my…\"",
+    "Ask three questions that start with \"Do I have to…?\""
+  ],
+  "retell": {
+    "prompt": "Tell your brother how it went.",
+    "keyPoints": [
+      "two jobs, two forms",
+      "forgot my daughter's card",
+      "coming back on Thursday",
+      "maybe a refund"
+    ]
+  },
+  "investigation": [
+    "Look for free tax help or another free service at a library near you.",
+    "Learn the words on one official form."
+  ],
+  "related": [
+    "dmv-renewal",
+    "lost-and-found"
+  ],
+  "nextChallenge": "benefits-appeal",
+  "durationMs": 55017
+}

@@ -1,0 +1,1115 @@
+{
+  "id": "phone-menu-maze",
+  "title": "Press One for English",
+  "level": "intermediate",
+  "topicId": "phone-online",
+  "summary": "A recorded menu, a wrong department and, finally, a helpful person.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A phone call to an electric company from a kitchen table."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "system",
+      "name": "Automated Voice",
+      "voice": "en-US-JennyNeural",
+      "role": "Phone System"
+    },
+    {
+      "id": "caller",
+      "name": "Tomas",
+      "voice": "en-US-GuyNeural",
+      "role": "Caller"
+    },
+    {
+      "id": "rep",
+      "name": "Keisha",
+      "voice": "en-US-AriaNeural",
+      "role": "Representative"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "system",
+      "text": "Thank you for calling City Electric. For billing, press one. To report an outage, press two. For all other questions, please stay on the line.",
+      "startMs": 30,
+      "endMs": 8549,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 30,
+          "endMs": 230
+        },
+        {
+          "text": "you",
+          "startMs": 230,
+          "endMs": 350
+        },
+        {
+          "text": "for",
+          "startMs": 350,
+          "endMs": 470
+        },
+        {
+          "text": "calling",
+          "startMs": 470,
+          "endMs": 830
+        },
+        {
+          "text": "City",
+          "startMs": 830,
+          "endMs": 1110
+        },
+        {
+          "text": "Electric.",
+          "startMs": 1110,
+          "endMs": 1910
+        },
+        {
+          "text": "For",
+          "startMs": 1910,
+          "endMs": 2150
+        },
+        {
+          "text": "billing,",
+          "startMs": 2150,
+          "endMs": 2710
+        },
+        {
+          "text": "press",
+          "startMs": 2710,
+          "endMs": 3030
+        },
+        {
+          "text": "one.",
+          "startMs": 3030,
+          "endMs": 3590
+        },
+        {
+          "text": "To",
+          "startMs": 3670,
+          "endMs": 3829
+        },
+        {
+          "text": "report",
+          "startMs": 3829,
+          "endMs": 4150
+        },
+        {
+          "text": "an",
+          "startMs": 4150,
+          "endMs": 4230
+        },
+        {
+          "text": "outage,",
+          "startMs": 4230,
+          "endMs": 4790
+        },
+        {
+          "text": "press",
+          "startMs": 4830,
+          "endMs": 5150
+        },
+        {
+          "text": "two.",
+          "startMs": 5150,
+          "endMs": 5670
+        },
+        {
+          "text": "For",
+          "startMs": 5910,
+          "endMs": 6150
+        },
+        {
+          "text": "all",
+          "startMs": 6150,
+          "endMs": 6390
+        },
+        {
+          "text": "other",
+          "startMs": 6390,
+          "endMs": 6590
+        },
+        {
+          "text": "questions,",
+          "startMs": 6590,
+          "endMs": 7310
+        },
+        {
+          "text": "please",
+          "startMs": 7390,
+          "endMs": 7710
+        },
+        {
+          "text": "stay",
+          "startMs": 7710,
+          "endMs": 7870
+        },
+        {
+          "text": "on",
+          "startMs": 7870,
+          "endMs": 7950
+        },
+        {
+          "text": "the",
+          "startMs": 7950,
+          "endMs": 8069
+        },
+        {
+          "text": "line.",
+          "startMs": 8069,
+          "endMs": 8549
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "caller",
+      "text": "Billing, I guess. One.",
+      "direction": "sighing",
+      "startMs": 8980,
+      "endMs": 10860,
+      "words": [
+        {
+          "text": "Billing,",
+          "startMs": 8980,
+          "endMs": 9380
+        },
+        {
+          "text": "I",
+          "startMs": 9380,
+          "endMs": 9500
+        },
+        {
+          "text": "guess.",
+          "startMs": 9500,
+          "endMs": 10060
+        },
+        {
+          "text": "One.",
+          "startMs": 10340,
+          "endMs": 10860
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "system",
+      "text": "Please say or enter your account number, followed by the pound key.",
+      "startMs": 11397,
+      "endMs": 15077,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 11397,
+          "endMs": 11677
+        },
+        {
+          "text": "say",
+          "startMs": 11677,
+          "endMs": 12117
+        },
+        {
+          "text": "or",
+          "startMs": 12117,
+          "endMs": 12357
+        },
+        {
+          "text": "enter",
+          "startMs": 12357,
+          "endMs": 12677
+        },
+        {
+          "text": "your",
+          "startMs": 12677,
+          "endMs": 12837
+        },
+        {
+          "text": "account",
+          "startMs": 12837,
+          "endMs": 13117
+        },
+        {
+          "text": "number,",
+          "startMs": 13117,
+          "endMs": 13637
+        },
+        {
+          "text": "followed",
+          "startMs": 13676,
+          "endMs": 14077
+        },
+        {
+          "text": "by",
+          "startMs": 14077,
+          "endMs": 14196
+        },
+        {
+          "text": "the",
+          "startMs": 14196,
+          "endMs": 14356
+        },
+        {
+          "text": "pound",
+          "startMs": 14356,
+          "endMs": 14637
+        },
+        {
+          "text": "key.",
+          "startMs": 14637,
+          "endMs": 15077
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "caller",
+      "text": "Representative. I'd like to speak to a representative, please.",
+      "key": true,
+      "startMs": 15680,
+      "endMs": 18840,
+      "words": [
+        {
+          "text": "Representative.",
+          "startMs": 15680,
+          "endMs": 16720
+        },
+        {
+          "text": "I'd",
+          "startMs": 16800,
+          "endMs": 16920
+        },
+        {
+          "text": "like",
+          "startMs": 16920,
+          "endMs": 17080
+        },
+        {
+          "text": "to",
+          "startMs": 17080,
+          "endMs": 17160
+        },
+        {
+          "text": "speak",
+          "startMs": 17160,
+          "endMs": 17400
+        },
+        {
+          "text": "to",
+          "startMs": 17400,
+          "endMs": 17560
+        },
+        {
+          "text": "a",
+          "startMs": 17560,
+          "endMs": 17600
+        },
+        {
+          "text": "representative,",
+          "startMs": 17600,
+          "endMs": 18360
+        },
+        {
+          "text": "please.",
+          "startMs": 18360,
+          "endMs": 18840
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "system",
+      "text": "I'm sorry, I didn't get that.",
+      "startMs": 19430,
+      "endMs": 21670,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 19430,
+          "endMs": 19710
+        },
+        {
+          "text": "sorry,",
+          "startMs": 19710,
+          "endMs": 20550
+        },
+        {
+          "text": "I",
+          "startMs": 20670,
+          "endMs": 20830
+        },
+        {
+          "text": "didn't",
+          "startMs": 20830,
+          "endMs": 21070
+        },
+        {
+          "text": "get",
+          "startMs": 21070,
+          "endMs": 21230
+        },
+        {
+          "text": "that.",
+          "startMs": 21230,
+          "endMs": 21670
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "caller",
+      "text": "Representative! A real person, please!",
+      "key": true,
+      "direction": "frustrated",
+      "startMs": 22247,
+      "endMs": 25046,
+      "words": [
+        {
+          "text": "Representative!",
+          "startMs": 22247,
+          "endMs": 23207
+        },
+        {
+          "text": "A",
+          "startMs": 23367,
+          "endMs": 23567
+        },
+        {
+          "text": "real",
+          "startMs": 23567,
+          "endMs": 23887
+        },
+        {
+          "text": "person,",
+          "startMs": 23887,
+          "endMs": 24367
+        },
+        {
+          "text": "please!",
+          "startMs": 24367,
+          "endMs": 25046
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "rep",
+      "text": "Hi, this is Keisha. Thanks for holding. How can I help?",
+      "startMs": 25637,
+      "endMs": 30357,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 25637,
+          "endMs": 26517
+        },
+        {
+          "text": "this",
+          "startMs": 26517,
+          "endMs": 26797
+        },
+        {
+          "text": "is",
+          "startMs": 26797,
+          "endMs": 26917
+        },
+        {
+          "text": "Keisha.",
+          "startMs": 26917,
+          "endMs": 27557
+        },
+        {
+          "text": "Thanks",
+          "startMs": 27956,
+          "endMs": 28356
+        },
+        {
+          "text": "for",
+          "startMs": 28356,
+          "endMs": 28516
+        },
+        {
+          "text": "holding.",
+          "startMs": 28516,
+          "endMs": 29237
+        },
+        {
+          "text": "How",
+          "startMs": 29277,
+          "endMs": 29556
+        },
+        {
+          "text": "can",
+          "startMs": 29556,
+          "endMs": 29717
+        },
+        {
+          "text": "I",
+          "startMs": 29717,
+          "endMs": 29797
+        },
+        {
+          "text": "help?",
+          "startMs": 29797,
+          "endMs": 30357
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "caller",
+      "text": "Oh, finally, a real person! I was charged twice this month, and I'd like to get it sorted out.",
+      "key": true,
+      "startMs": 30867,
+      "endMs": 36307,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 30867,
+          "endMs": 31187
+        },
+        {
+          "text": "finally,",
+          "startMs": 31187,
+          "endMs": 31987
+        },
+        {
+          "text": "a",
+          "startMs": 32027,
+          "endMs": 32147
+        },
+        {
+          "text": "real",
+          "startMs": 32147,
+          "endMs": 32587
+        },
+        {
+          "text": "person!",
+          "startMs": 32587,
+          "endMs": 33186
+        },
+        {
+          "text": "I",
+          "startMs": 33306,
+          "endMs": 33427
+        },
+        {
+          "text": "was",
+          "startMs": 33427,
+          "endMs": 33587
+        },
+        {
+          "text": "charged",
+          "startMs": 33587,
+          "endMs": 33867
+        },
+        {
+          "text": "twice",
+          "startMs": 33867,
+          "endMs": 34186
+        },
+        {
+          "text": "this",
+          "startMs": 34186,
+          "endMs": 34427
+        },
+        {
+          "text": "month,",
+          "startMs": 34427,
+          "endMs": 34867
+        },
+        {
+          "text": "and",
+          "startMs": 34867,
+          "endMs": 35027
+        },
+        {
+          "text": "I'd",
+          "startMs": 35027,
+          "endMs": 35147
+        },
+        {
+          "text": "like",
+          "startMs": 35147,
+          "endMs": 35307
+        },
+        {
+          "text": "to",
+          "startMs": 35307,
+          "endMs": 35387
+        },
+        {
+          "text": "get",
+          "startMs": 35387,
+          "endMs": 35507
+        },
+        {
+          "text": "it",
+          "startMs": 35507,
+          "endMs": 35587
+        },
+        {
+          "text": "sorted",
+          "startMs": 35587,
+          "endMs": 35947
+        },
+        {
+          "text": "out.",
+          "startMs": 35947,
+          "endMs": 36307
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "rep",
+      "text": "I'm sorry about that. I'm in new accounts, though. Let me transfer you to billing.",
+      "startMs": 37003,
+      "endMs": 42283,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 37003,
+          "endMs": 37243
+        },
+        {
+          "text": "sorry",
+          "startMs": 37243,
+          "endMs": 37683
+        },
+        {
+          "text": "about",
+          "startMs": 37683,
+          "endMs": 37963
+        },
+        {
+          "text": "that.",
+          "startMs": 37963,
+          "endMs": 38603
+        },
+        {
+          "text": "I'm",
+          "startMs": 38683,
+          "endMs": 38923
+        },
+        {
+          "text": "in",
+          "startMs": 38923,
+          "endMs": 39003
+        },
+        {
+          "text": "new",
+          "startMs": 39003,
+          "endMs": 39242
+        },
+        {
+          "text": "accounts,",
+          "startMs": 39242,
+          "endMs": 39722
+        },
+        {
+          "text": "though.",
+          "startMs": 39722,
+          "endMs": 40282
+        },
+        {
+          "text": "Let",
+          "startMs": 40563,
+          "endMs": 40802
+        },
+        {
+          "text": "me",
+          "startMs": 40802,
+          "endMs": 40923
+        },
+        {
+          "text": "transfer",
+          "startMs": 40923,
+          "endMs": 41403
+        },
+        {
+          "text": "you",
+          "startMs": 41403,
+          "endMs": 41523
+        },
+        {
+          "text": "to",
+          "startMs": 41523,
+          "endMs": 41643
+        },
+        {
+          "text": "billing.",
+          "startMs": 41643,
+          "endMs": 42283
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "caller",
+      "text": "Wait, please don't hang up. Could you give me the direct number in case we get cut off?",
+      "key": true,
+      "startMs": 42793,
+      "endMs": 46913,
+      "words": [
+        {
+          "text": "Wait,",
+          "startMs": 42793,
+          "endMs": 43113
+        },
+        {
+          "text": "please",
+          "startMs": 43273,
+          "endMs": 43593
+        },
+        {
+          "text": "don't",
+          "startMs": 43593,
+          "endMs": 43793
+        },
+        {
+          "text": "hang",
+          "startMs": 43793,
+          "endMs": 43993
+        },
+        {
+          "text": "up.",
+          "startMs": 43993,
+          "endMs": 44393
+        },
+        {
+          "text": "Could",
+          "startMs": 44393,
+          "endMs": 44593
+        },
+        {
+          "text": "you",
+          "startMs": 44593,
+          "endMs": 44713
+        },
+        {
+          "text": "give",
+          "startMs": 44713,
+          "endMs": 44873
+        },
+        {
+          "text": "me",
+          "startMs": 44873,
+          "endMs": 44953
+        },
+        {
+          "text": "the",
+          "startMs": 44953,
+          "endMs": 45072
+        },
+        {
+          "text": "direct",
+          "startMs": 45072,
+          "endMs": 45353
+        },
+        {
+          "text": "number",
+          "startMs": 45353,
+          "endMs": 45712
+        },
+        {
+          "text": "in",
+          "startMs": 45712,
+          "endMs": 45833
+        },
+        {
+          "text": "case",
+          "startMs": 45833,
+          "endMs": 46072
+        },
+        {
+          "text": "we",
+          "startMs": 46072,
+          "endMs": 46192
+        },
+        {
+          "text": "get",
+          "startMs": 46192,
+          "endMs": 46313
+        },
+        {
+          "text": "cut",
+          "startMs": 46313,
+          "endMs": 46473
+        },
+        {
+          "text": "off?",
+          "startMs": 46473,
+          "endMs": 46913
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "rep",
+      "text": "Sure, good idea. It's five-five-five, zero-one-nine-zero, extension twelve.",
+      "startMs": 47517,
+      "endMs": 54797,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 47517,
+          "endMs": 48237
+        },
+        {
+          "text": "good",
+          "startMs": 48277,
+          "endMs": 48517
+        },
+        {
+          "text": "idea.",
+          "startMs": 48517,
+          "endMs": 49357
+        },
+        {
+          "text": "It's",
+          "startMs": 49357,
+          "endMs": 49756
+        },
+        {
+          "text": "five-five-five,",
+          "startMs": 49756,
+          "endMs": 51276
+        },
+        {
+          "text": "zero-one-nine-zero,",
+          "startMs": 51517,
+          "endMs": 53037
+        },
+        {
+          "text": "extension",
+          "startMs": 53277,
+          "endMs": 54037
+        },
+        {
+          "text": "twelve.",
+          "startMs": 54037,
+          "endMs": 54797
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "caller",
+      "text": "Extension twelve. And could you tell them what it's about, so I don't have to start over?",
+      "startMs": 55307,
+      "endMs": 59427,
+      "words": [
+        {
+          "text": "Extension",
+          "startMs": 55307,
+          "endMs": 55787
+        },
+        {
+          "text": "twelve.",
+          "startMs": 55787,
+          "endMs": 56427
+        },
+        {
+          "text": "And",
+          "startMs": 56707,
+          "endMs": 56827
+        },
+        {
+          "text": "could",
+          "startMs": 56827,
+          "endMs": 57027
+        },
+        {
+          "text": "you",
+          "startMs": 57027,
+          "endMs": 57147
+        },
+        {
+          "text": "tell",
+          "startMs": 57147,
+          "endMs": 57306
+        },
+        {
+          "text": "them",
+          "startMs": 57306,
+          "endMs": 57467
+        },
+        {
+          "text": "what",
+          "startMs": 57467,
+          "endMs": 57626
+        },
+        {
+          "text": "it's",
+          "startMs": 57626,
+          "endMs": 57787
+        },
+        {
+          "text": "about,",
+          "startMs": 57787,
+          "endMs": 58066
+        },
+        {
+          "text": "so",
+          "startMs": 58106,
+          "endMs": 58266
+        },
+        {
+          "text": "I",
+          "startMs": 58266,
+          "endMs": 58307
+        },
+        {
+          "text": "don't",
+          "startMs": 58307,
+          "endMs": 58507
+        },
+        {
+          "text": "have",
+          "startMs": 58507,
+          "endMs": 58666
+        },
+        {
+          "text": "to",
+          "startMs": 58666,
+          "endMs": 58746
+        },
+        {
+          "text": "start",
+          "startMs": 58746,
+          "endMs": 58987
+        },
+        {
+          "text": "over?",
+          "startMs": 58987,
+          "endMs": 59427
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "rep",
+      "text": "Absolutely. I'll stay on until someone picks up.",
+      "startMs": 60270,
+      "endMs": 63789,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 60270,
+          "endMs": 61310
+        },
+        {
+          "text": "I'll",
+          "startMs": 61430,
+          "endMs": 61670
+        },
+        {
+          "text": "stay",
+          "startMs": 61670,
+          "endMs": 61950
+        },
+        {
+          "text": "on",
+          "startMs": 61950,
+          "endMs": 62269
+        },
+        {
+          "text": "until",
+          "startMs": 62269,
+          "endMs": 62550
+        },
+        {
+          "text": "someone",
+          "startMs": 62550,
+          "endMs": 62990
+        },
+        {
+          "text": "picks",
+          "startMs": 62990,
+          "endMs": 63269
+        },
+        {
+          "text": "up.",
+          "startMs": 63269,
+          "endMs": 63789
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Get through a phone menu",
+    "Ask for a direct number",
+    "Ask an agent to pass on your story"
+  ],
+  "preListening": [
+    "How do you feel about phone menus?",
+    "What could go wrong when a call is transferred?"
+  ],
+  "opinions": [
+    "Companies should answer every call with a real person.",
+    "Waiting on the phone is a waste of time.",
+    "It's okay to call back and hope for a different agent."
+  ],
+  "vocabulary": [
+    {
+      "term": "billing",
+      "meaning": "The department that deals with payments.",
+      "example": "For billing, press one.",
+      "kind": "word"
+    },
+    {
+      "term": "outage",
+      "meaning": "A time when there's no electricity or service.",
+      "example": "To report an outage, press two.",
+      "kind": "word"
+    },
+    {
+      "term": "pound key",
+      "meaning": "The # button on a phone.",
+      "example": "Please say or enter your account number, followed by the pound key.",
+      "kind": "phrase"
+    },
+    {
+      "term": "representative",
+      "meaning": "A person who speaks for a company.",
+      "example": "Representative.",
+      "kind": "word"
+    },
+    {
+      "term": "charged",
+      "meaning": "Asked to pay.",
+      "example": "I was charged twice this month, and I'd like to get it sorted out.",
+      "kind": "word"
+    },
+    {
+      "term": "transfer",
+      "meaning": "Move your call to another person.",
+      "example": "Let me transfer you to billing.",
+      "kind": "word"
+    },
+    {
+      "term": "extension",
+      "meaning": "An extra number for one person's phone in a company.",
+      "example": "It's five-five-five, zero-one-nine-zero, extension twelve.",
+      "kind": "word"
+    },
+    {
+      "term": "start over",
+      "meaning": "Begin again from the beginning.",
+      "example": "And could you tell them what it's about, so I don't have to start over?",
+      "kind": "phrase"
+    },
+    {
+      "term": "get cut off",
+      "meaning": "Lose the phone connection suddenly.",
+      "example": "Could you give me the direct number in case we get cut off?",
+      "kind": "idiom"
+    },
+    {
+      "term": "get it sorted out",
+      "meaning": "Fix a problem completely.",
+      "example": "I was charged twice this month, and I'd like to get it sorted out.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is Tomas calling?",
+      "choices": [
+        "His lights are off",
+        "He's moving",
+        "He wants a new account",
+        "He was charged twice"
+      ],
+      "answer": 3,
+      "lineId": "l8"
+    },
+    {
+      "id": "q2",
+      "question": "Why can't Keisha fix the problem herself?",
+      "choices": [
+        "She works in a different department",
+        "It's her first day",
+        "The system is down",
+        "She can't hear him"
+      ],
+      "answer": 0,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "What does Tomas ask for in case the call ends?",
+      "choices": [
+        "Her last name",
+        "The direct number",
+        "An email",
+        "A discount"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What does Keisha promise?",
+      "choices": [
+        "To call him tomorrow",
+        "To cancel the bill",
+        "To stay until someone answers",
+        "To send a letter"
+      ],
+      "answer": 2,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "An agent says, \"Let me transfer you.\" You're worried about losing the call. What do you ask?",
+      "choices": [
+        "Why do you hate me?",
+        "Could you give me the direct number in case we get cut off?",
+        "Press one, please."
+      ],
+      "answer": 1,
+      "lineId": "l9",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Getting to a person",
+      "body": "On many US phone systems, saying \"representative\" or pressing zero takes you to a person. It doesn't always work, so stay patient.",
+      "lineId": "l4"
+    },
+    {
+      "title": "Avoid repeating yourself",
+      "body": "Asking an agent to explain your problem to the next person is called a \"warm transfer\". It's a fair request.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Practice asking: \"Could you give me the direct number in case we get cut off?\"",
+    "Explain a billing problem in one sentence."
+  ],
+  "retell": {
+    "prompt": "Tell your roommate about your phone call.",
+    "keyPoints": [
+      "charged twice",
+      "asked for a representative",
+      "the wrong department",
+      "direct number, extension twelve"
+    ]
+  },
+  "investigation": [
+    "Call a company's phone menu and write down the choices you hear.",
+    "Find the customer service number on one of your bills."
+  ],
+  "related": [
+    "wrong-delivery",
+    "bank-account"
+  ],
+  "nextChallenge": "stolen-identity",
+  "durationMs": 63720
+}

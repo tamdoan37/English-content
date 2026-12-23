@@ -1,0 +1,796 @@
+{
+  "id": "say-that-again",
+  "title": "Could You Say That Again?",
+  "level": "beginner",
+  "topicId": "speaking-up",
+  "summary": "A receptionist speaks very fast, and a visitor politely slows them down.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "The front desk of a tall office building at lunchtime."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "visitor",
+      "name": "Ivan",
+      "voice": "en-US-GuyNeural",
+      "role": "Visitor"
+    },
+    {
+      "id": "desk",
+      "name": "Shauna",
+      "voice": "en-US-AriaNeural",
+      "role": "Receptionist"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "desk",
+      "text": "Hi, sign in here, take a badge, and it's the fourth floor, second door on the left.",
+      "startMs": 110,
+      "endMs": 6030,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 110,
+          "endMs": 750
+        },
+        {
+          "text": "sign",
+          "startMs": 750,
+          "endMs": 1270
+        },
+        {
+          "text": "in",
+          "startMs": 1270,
+          "endMs": 1390
+        },
+        {
+          "text": "here,",
+          "startMs": 1390,
+          "endMs": 2070
+        },
+        {
+          "text": "take",
+          "startMs": 2070,
+          "endMs": 2349
+        },
+        {
+          "text": "a",
+          "startMs": 2349,
+          "endMs": 2429
+        },
+        {
+          "text": "badge,",
+          "startMs": 2429,
+          "endMs": 2949
+        },
+        {
+          "text": "and",
+          "startMs": 2949,
+          "endMs": 3230
+        },
+        {
+          "text": "it's",
+          "startMs": 3230,
+          "endMs": 3389
+        },
+        {
+          "text": "the",
+          "startMs": 3389,
+          "endMs": 3550
+        },
+        {
+          "text": "fourth",
+          "startMs": 3550,
+          "endMs": 3949
+        },
+        {
+          "text": "floor,",
+          "startMs": 3949,
+          "endMs": 4430
+        },
+        {
+          "text": "second",
+          "startMs": 4470,
+          "endMs": 4950
+        },
+        {
+          "text": "door",
+          "startMs": 4950,
+          "endMs": 5190
+        },
+        {
+          "text": "on",
+          "startMs": 5190,
+          "endMs": 5270
+        },
+        {
+          "text": "the",
+          "startMs": 5270,
+          "endMs": 5430
+        },
+        {
+          "text": "left.",
+          "startMs": 5430,
+          "endMs": 6030
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "visitor",
+      "text": "I'm sorry, could you say that again more slowly?",
+      "key": true,
+      "startMs": 6580,
+      "endMs": 9339,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 6580,
+          "endMs": 6740
+        },
+        {
+          "text": "sorry,",
+          "startMs": 6740,
+          "endMs": 7420
+        },
+        {
+          "text": "could",
+          "startMs": 7460,
+          "endMs": 7700
+        },
+        {
+          "text": "you",
+          "startMs": 7700,
+          "endMs": 7820
+        },
+        {
+          "text": "say",
+          "startMs": 7820,
+          "endMs": 7980
+        },
+        {
+          "text": "that",
+          "startMs": 7980,
+          "endMs": 8140
+        },
+        {
+          "text": "again",
+          "startMs": 8140,
+          "endMs": 8460
+        },
+        {
+          "text": "more",
+          "startMs": 8460,
+          "endMs": 8660
+        },
+        {
+          "text": "slowly?",
+          "startMs": 8660,
+          "endMs": 9339
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "desk",
+      "text": "Oh, sure! First, write your name here.",
+      "startMs": 9957,
+      "endMs": 12957,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 9957,
+          "endMs": 10237
+        },
+        {
+          "text": "sure!",
+          "startMs": 10237,
+          "endMs": 10957
+        },
+        {
+          "text": "First,",
+          "startMs": 10957,
+          "endMs": 11677
+        },
+        {
+          "text": "write",
+          "startMs": 11757,
+          "endMs": 12037
+        },
+        {
+          "text": "your",
+          "startMs": 12037,
+          "endMs": 12236
+        },
+        {
+          "text": "name",
+          "startMs": 12236,
+          "endMs": 12477
+        },
+        {
+          "text": "here.",
+          "startMs": 12477,
+          "endMs": 12957
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "visitor",
+      "text": "My name here. Okay. And then?",
+      "startMs": 13547,
+      "endMs": 16187,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 13547,
+          "endMs": 13747
+        },
+        {
+          "text": "name",
+          "startMs": 13747,
+          "endMs": 13947
+        },
+        {
+          "text": "here.",
+          "startMs": 13947,
+          "endMs": 14507
+        },
+        {
+          "text": "Okay.",
+          "startMs": 14587,
+          "endMs": 15067
+        },
+        {
+          "text": "And",
+          "startMs": 15427,
+          "endMs": 15707
+        },
+        {
+          "text": "then?",
+          "startMs": 15707,
+          "endMs": 16187
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "desk",
+      "text": "Take a badge. Then go to the fourth floor.",
+      "startMs": 16843,
+      "endMs": 19923,
+      "words": [
+        {
+          "text": "Take",
+          "startMs": 16843,
+          "endMs": 17163
+        },
+        {
+          "text": "a",
+          "startMs": 17163,
+          "endMs": 17243
+        },
+        {
+          "text": "badge.",
+          "startMs": 17243,
+          "endMs": 17843
+        },
+        {
+          "text": "Then",
+          "startMs": 18083,
+          "endMs": 18443
+        },
+        {
+          "text": "go",
+          "startMs": 18443,
+          "endMs": 18603
+        },
+        {
+          "text": "to",
+          "startMs": 18603,
+          "endMs": 18723
+        },
+        {
+          "text": "the",
+          "startMs": 18723,
+          "endMs": 18883
+        },
+        {
+          "text": "fourth",
+          "startMs": 18883,
+          "endMs": 19323
+        },
+        {
+          "text": "floor.",
+          "startMs": 19323,
+          "endMs": 19923
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "visitor",
+      "text": "Did you say the fourth or the fifth?",
+      "key": true,
+      "startMs": 20513,
+      "endMs": 21873,
+      "words": [
+        {
+          "text": "Did",
+          "startMs": 20513,
+          "endMs": 20633
+        },
+        {
+          "text": "you",
+          "startMs": 20633,
+          "endMs": 20753
+        },
+        {
+          "text": "say",
+          "startMs": 20753,
+          "endMs": 20833
+        },
+        {
+          "text": "the",
+          "startMs": 20833,
+          "endMs": 20993
+        },
+        {
+          "text": "fourth",
+          "startMs": 20993,
+          "endMs": 21273
+        },
+        {
+          "text": "or",
+          "startMs": 21273,
+          "endMs": 21353
+        },
+        {
+          "text": "the",
+          "startMs": 21353,
+          "endMs": 21473
+        },
+        {
+          "text": "fifth?",
+          "startMs": 21473,
+          "endMs": 21873
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "desk",
+      "text": "The fourth. It's the second door on the left.",
+      "startMs": 23043,
+      "endMs": 26043,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 23043,
+          "endMs": 23243
+        },
+        {
+          "text": "fourth.",
+          "startMs": 23243,
+          "endMs": 24003
+        },
+        {
+          "text": "It's",
+          "startMs": 24003,
+          "endMs": 24323
+        },
+        {
+          "text": "the",
+          "startMs": 24323,
+          "endMs": 24443
+        },
+        {
+          "text": "second",
+          "startMs": 24443,
+          "endMs": 24882
+        },
+        {
+          "text": "door",
+          "startMs": 24882,
+          "endMs": 25202
+        },
+        {
+          "text": "on",
+          "startMs": 25202,
+          "endMs": 25322
+        },
+        {
+          "text": "the",
+          "startMs": 25322,
+          "endMs": 25443
+        },
+        {
+          "text": "left.",
+          "startMs": 25443,
+          "endMs": 26043
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "visitor",
+      "text": "Fourth floor, second door on the left. Is that right?",
+      "key": true,
+      "startMs": 26633,
+      "endMs": 30113,
+      "words": [
+        {
+          "text": "Fourth",
+          "startMs": 26633,
+          "endMs": 26873
+        },
+        {
+          "text": "floor,",
+          "startMs": 26873,
+          "endMs": 27513
+        },
+        {
+          "text": "second",
+          "startMs": 27753,
+          "endMs": 28113
+        },
+        {
+          "text": "door",
+          "startMs": 28113,
+          "endMs": 28273
+        },
+        {
+          "text": "on",
+          "startMs": 28273,
+          "endMs": 28353
+        },
+        {
+          "text": "the",
+          "startMs": 28353,
+          "endMs": 28473
+        },
+        {
+          "text": "left.",
+          "startMs": 28473,
+          "endMs": 28952
+        },
+        {
+          "text": "Is",
+          "startMs": 29313,
+          "endMs": 29432
+        },
+        {
+          "text": "that",
+          "startMs": 29432,
+          "endMs": 29592
+        },
+        {
+          "text": "right?",
+          "startMs": 29592,
+          "endMs": 30113
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "desk",
+      "text": "That's right! I'm sorry, I always talk too fast.",
+      "startMs": 30637,
+      "endMs": 34637,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 30637,
+          "endMs": 30917
+        },
+        {
+          "text": "right!",
+          "startMs": 30917,
+          "endMs": 31477
+        },
+        {
+          "text": "I'm",
+          "startMs": 31597,
+          "endMs": 31757
+        },
+        {
+          "text": "sorry,",
+          "startMs": 31757,
+          "endMs": 32637
+        },
+        {
+          "text": "I",
+          "startMs": 32757,
+          "endMs": 32997
+        },
+        {
+          "text": "always",
+          "startMs": 32997,
+          "endMs": 33436
+        },
+        {
+          "text": "talk",
+          "startMs": 33436,
+          "endMs": 33757
+        },
+        {
+          "text": "too",
+          "startMs": 33757,
+          "endMs": 33956
+        },
+        {
+          "text": "fast.",
+          "startMs": 33956,
+          "endMs": 34637
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "visitor",
+      "text": "No problem. My English is good, but my ears are slow!",
+      "key": true,
+      "startMs": 35227,
+      "endMs": 39026,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 35227,
+          "endMs": 35427
+        },
+        {
+          "text": "problem.",
+          "startMs": 35427,
+          "endMs": 36147
+        },
+        {
+          "text": "My",
+          "startMs": 36307,
+          "endMs": 36507
+        },
+        {
+          "text": "English",
+          "startMs": 36507,
+          "endMs": 36867
+        },
+        {
+          "text": "is",
+          "startMs": 36867,
+          "endMs": 36987
+        },
+        {
+          "text": "good,",
+          "startMs": 36987,
+          "endMs": 37626
+        },
+        {
+          "text": "but",
+          "startMs": 37626,
+          "endMs": 37827
+        },
+        {
+          "text": "my",
+          "startMs": 37827,
+          "endMs": 38026
+        },
+        {
+          "text": "ears",
+          "startMs": 38026,
+          "endMs": 38307
+        },
+        {
+          "text": "are",
+          "startMs": 38307,
+          "endMs": 38387
+        },
+        {
+          "text": "slow!",
+          "startMs": 38387,
+          "endMs": 39026
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "desk",
+      "text": "Your English is great. Have a good meeting!",
+      "direction": "laughing",
+      "startMs": 39550,
+      "endMs": 42909,
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 39550,
+          "endMs": 39870
+        },
+        {
+          "text": "English",
+          "startMs": 39870,
+          "endMs": 40390
+        },
+        {
+          "text": "is",
+          "startMs": 40390,
+          "endMs": 40590
+        },
+        {
+          "text": "great.",
+          "startMs": 40590,
+          "endMs": 41350
+        },
+        {
+          "text": "Have",
+          "startMs": 41390,
+          "endMs": 41750
+        },
+        {
+          "text": "a",
+          "startMs": 41750,
+          "endMs": 41869
+        },
+        {
+          "text": "good",
+          "startMs": 41869,
+          "endMs": 42190
+        },
+        {
+          "text": "meeting!",
+          "startMs": 42190,
+          "endMs": 42909
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask someone to slow down",
+    "Check one detail",
+    "Repeat information to be sure"
+  ],
+  "preListening": [
+    "When do people speak too fast for you?",
+    "What do you do when you don't understand?"
+  ],
+  "opinions": [
+    "It's better to ask again than to guess.",
+    "People should speak slowly to visitors.",
+    "Asking someone to repeat is embarrassing."
+  ],
+  "vocabulary": [
+    {
+      "term": "sign in",
+      "meaning": "Write your name when you arrive.",
+      "example": "Hi, sign in here, take a badge, and it's the fourth floor, second door on the left.",
+      "kind": "phrase"
+    },
+    {
+      "term": "badge",
+      "meaning": "A small card that shows you are a visitor or worker.",
+      "example": "Hi, sign in here, take a badge, and it's the fourth floor, second door on the left.",
+      "kind": "word"
+    },
+    {
+      "term": "floor",
+      "meaning": "One level of a building.",
+      "example": "Hi, sign in here, take a badge, and it's the fourth floor, second door on the left.",
+      "kind": "word"
+    },
+    {
+      "term": "more slowly",
+      "meaning": "Not so fast.",
+      "example": "I'm sorry, could you say that again more slowly?",
+      "kind": "phrase"
+    },
+    {
+      "term": "on the left",
+      "meaning": "On the side opposite the right.",
+      "example": "Hi, sign in here, take a badge, and it's the fourth floor, second door on the left.",
+      "kind": "phrase"
+    },
+    {
+      "term": "meeting",
+      "meaning": "A time when people come together to talk.",
+      "example": "Have a good meeting!",
+      "kind": "word"
+    },
+    {
+      "term": "No problem",
+      "meaning": "It's okay; don't worry.",
+      "example": "No problem.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Is that right?",
+      "meaning": "Did I understand correctly?",
+      "example": "Is that right?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Which floor does Ivan need?",
+      "choices": [
+        "The fifth",
+        "The second",
+        "The fourth",
+        "The first"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q2",
+      "question": "What does he do first?",
+      "choices": [
+        "Take a badge",
+        "Open a door",
+        "Call his boss",
+        "Write his name"
+      ],
+      "answer": 3,
+      "lineId": "l3"
+    },
+    {
+      "id": "q3",
+      "question": "Why is Shauna sorry?",
+      "choices": [
+        "She talks too fast",
+        "She lost the badge",
+        "She is late",
+        "She gave the wrong floor"
+      ],
+      "answer": 0,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Someone gives you directions much too fast. What do you say?",
+      "choices": [
+        "I'm sorry, could you say that again more slowly?",
+        "Yes, yes, thank you. Goodbye.",
+        "You speak badly."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Ask about one part",
+      "body": "You don't need to hear everything again. \"Did you say the fourth or the fifth?\" gets a quick, clear answer.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Say it back",
+      "body": "Repeating the information is the best way to check it. Native speakers do this every day.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Practice asking: \"Could you say that again more slowly?\" three times, with a smile.",
+    "Ask a friend for directions and repeat them back."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you found the right office.",
+    "keyPoints": [
+      "she talked too fast",
+      "say that again more slowly",
+      "fourth floor",
+      "second door on the left"
+    ]
+  },
+  "investigation": [
+    "Ask someone to repeat something in English this week.",
+    "Listen to a fast speaker online and write down three words you hear."
+  ],
+  "related": [
+    "asking-for-directions",
+    "asking-the-teacher"
+  ],
+  "nextChallenge": "where-are-you-from",
+  "durationMs": 42760
+}

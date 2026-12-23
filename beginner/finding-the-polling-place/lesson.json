@@ -1,0 +1,760 @@
+{
+  "id": "finding-the-polling-place",
+  "title": "Where Do I Vote?",
+  "level": "beginner",
+  "topicId": "money-services",
+  "summary": "A first-time voter goes to the wrong building and gets directions.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "Outside a school on voting day, with a line at the door."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "voter",
+      "name": "Amara",
+      "voice": "en-US-JennyNeural",
+      "role": "Voter"
+    },
+    {
+      "id": "worker",
+      "name": "Walt",
+      "voice": "en-US-GuyNeural",
+      "role": "Poll Worker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "voter",
+      "text": "Excuse me. Is this where I vote?",
+      "key": true,
+      "startMs": 30,
+      "endMs": 2510,
+      "words": [
+        {
+          "text": "Excuse",
+          "startMs": 30,
+          "endMs": 550
+        },
+        {
+          "text": "me.",
+          "startMs": 550,
+          "endMs": 1230
+        },
+        {
+          "text": "Is",
+          "startMs": 1350,
+          "endMs": 1550
+        },
+        {
+          "text": "this",
+          "startMs": 1550,
+          "endMs": 1710
+        },
+        {
+          "text": "where",
+          "startMs": 1710,
+          "endMs": 1910
+        },
+        {
+          "text": "I",
+          "startMs": 1910,
+          "endMs": 2029
+        },
+        {
+          "text": "vote?",
+          "startMs": 2029,
+          "endMs": 2510
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "worker",
+      "text": "It might be. What street do you live on?",
+      "startMs": 3020,
+      "endMs": 5440,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 3020,
+          "endMs": 3100
+        },
+        {
+          "text": "might",
+          "startMs": 3100,
+          "endMs": 3420
+        },
+        {
+          "text": "be.",
+          "startMs": 3420,
+          "endMs": 3620
+        },
+        {
+          "text": "What",
+          "startMs": 3900,
+          "endMs": 4380
+        },
+        {
+          "text": "street",
+          "startMs": 4380,
+          "endMs": 4460
+        },
+        {
+          "text": "do",
+          "startMs": 4460,
+          "endMs": 4580
+        },
+        {
+          "text": "you",
+          "startMs": 4580,
+          "endMs": 4820
+        },
+        {
+          "text": "live",
+          "startMs": 4820,
+          "endMs": 5140
+        },
+        {
+          "text": "on?",
+          "startMs": 5140,
+          "endMs": 5440
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "voter",
+      "text": "Cedar Avenue. I'm a first-time voter!",
+      "startMs": 5663,
+      "endMs": 8802,
+      "words": [
+        {
+          "text": "Cedar",
+          "startMs": 5663,
+          "endMs": 6743
+        },
+        {
+          "text": "Avenue.",
+          "startMs": 6903,
+          "endMs": 7103
+        },
+        {
+          "text": "I'm",
+          "startMs": 7103,
+          "endMs": 7223
+        },
+        {
+          "text": "a",
+          "startMs": 7223,
+          "endMs": 7903
+        },
+        {
+          "text": "first-time",
+          "startMs": 7903,
+          "endMs": 8502
+        },
+        {
+          "text": "voter!",
+          "startMs": 8502,
+          "endMs": 8802
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "worker",
+      "text": "Wonderful! Let me look. Ah, you vote at the library.",
+      "direction": "friendly",
+      "startMs": 9053,
+      "endMs": 13453,
+      "words": [
+        {
+          "text": "Wonderful!",
+          "startMs": 9053,
+          "endMs": 9853
+        },
+        {
+          "text": "Let",
+          "startMs": 9973,
+          "endMs": 10133
+        },
+        {
+          "text": "me",
+          "startMs": 10133,
+          "endMs": 10293
+        },
+        {
+          "text": "look.",
+          "startMs": 10293,
+          "endMs": 11053
+        },
+        {
+          "text": "Ah,",
+          "startMs": 11693,
+          "endMs": 11892
+        },
+        {
+          "text": "you",
+          "startMs": 11892,
+          "endMs": 12213
+        },
+        {
+          "text": "vote",
+          "startMs": 12213,
+          "endMs": 12452
+        },
+        {
+          "text": "at",
+          "startMs": 12452,
+          "endMs": 12533
+        },
+        {
+          "text": "the",
+          "startMs": 12533,
+          "endMs": 12693
+        },
+        {
+          "text": "library.",
+          "startMs": 12693,
+          "endMs": 13453
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "voter",
+      "text": "Oh no. Is it far from here?",
+      "key": true,
+      "startMs": 14083,
+      "endMs": 16483,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 14083,
+          "endMs": 14163
+        },
+        {
+          "text": "no.",
+          "startMs": 14163,
+          "endMs": 14843
+        },
+        {
+          "text": "Is",
+          "startMs": 15123,
+          "endMs": 15363
+        },
+        {
+          "text": "it",
+          "startMs": 15363,
+          "endMs": 15483
+        },
+        {
+          "text": "far",
+          "startMs": 15483,
+          "endMs": 15763
+        },
+        {
+          "text": "from",
+          "startMs": 15763,
+          "endMs": 15962
+        },
+        {
+          "text": "here?",
+          "startMs": 15962,
+          "endMs": 16483
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "worker",
+      "text": "No, it's two blocks away. Turn left at the bank.",
+      "startMs": 16913,
+      "endMs": 20393,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 16913,
+          "endMs": 17593
+        },
+        {
+          "text": "it's",
+          "startMs": 17633,
+          "endMs": 17913
+        },
+        {
+          "text": "two",
+          "startMs": 17913,
+          "endMs": 18073
+        },
+        {
+          "text": "blocks",
+          "startMs": 18073,
+          "endMs": 18393
+        },
+        {
+          "text": "away.",
+          "startMs": 18393,
+          "endMs": 18953
+        },
+        {
+          "text": "Turn",
+          "startMs": 19192,
+          "endMs": 19473
+        },
+        {
+          "text": "left",
+          "startMs": 19473,
+          "endMs": 19712
+        },
+        {
+          "text": "at",
+          "startMs": 19712,
+          "endMs": 19792
+        },
+        {
+          "text": "the",
+          "startMs": 19792,
+          "endMs": 19913
+        },
+        {
+          "text": "bank.",
+          "startMs": 19913,
+          "endMs": 20393
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "voter",
+      "text": "What time does it close?",
+      "key": true,
+      "startMs": 20797,
+      "endMs": 21717,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 20797,
+          "endMs": 20997
+        },
+        {
+          "text": "time",
+          "startMs": 20997,
+          "endMs": 21117
+        },
+        {
+          "text": "does",
+          "startMs": 21117,
+          "endMs": 21277
+        },
+        {
+          "text": "it",
+          "startMs": 21277,
+          "endMs": 21357
+        },
+        {
+          "text": "close?",
+          "startMs": 21357,
+          "endMs": 21717
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "worker",
+      "text": "At eight tonight. You have lots of time.",
+      "startMs": 23167,
+      "endMs": 25367,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 23167,
+          "endMs": 23327
+        },
+        {
+          "text": "eight",
+          "startMs": 23327,
+          "endMs": 23487
+        },
+        {
+          "text": "tonight.",
+          "startMs": 23487,
+          "endMs": 24087
+        },
+        {
+          "text": "You",
+          "startMs": 24167,
+          "endMs": 24407
+        },
+        {
+          "text": "have",
+          "startMs": 24407,
+          "endMs": 24567
+        },
+        {
+          "text": "lots",
+          "startMs": 24567,
+          "endMs": 24807
+        },
+        {
+          "text": "of",
+          "startMs": 24807,
+          "endMs": 24927
+        },
+        {
+          "text": "time.",
+          "startMs": 24927,
+          "endMs": 25367
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "voter",
+      "text": "Do I need to bring my ID?",
+      "key": true,
+      "startMs": 25850,
+      "endMs": 27170,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 25850,
+          "endMs": 26010
+        },
+        {
+          "text": "I",
+          "startMs": 26010,
+          "endMs": 26050
+        },
+        {
+          "text": "need",
+          "startMs": 26050,
+          "endMs": 26210
+        },
+        {
+          "text": "to",
+          "startMs": 26210,
+          "endMs": 26290
+        },
+        {
+          "text": "bring",
+          "startMs": 26290,
+          "endMs": 26490
+        },
+        {
+          "text": "my",
+          "startMs": 26490,
+          "endMs": 26650
+        },
+        {
+          "text": "ID?",
+          "startMs": 26650,
+          "endMs": 27170
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "worker",
+      "text": "Here, yes. The rules are different in each state.",
+      "startMs": 28260,
+      "endMs": 31700,
+      "words": [
+        {
+          "text": "Here,",
+          "startMs": 28260,
+          "endMs": 28700
+        },
+        {
+          "text": "yes.",
+          "startMs": 28860,
+          "endMs": 29500
+        },
+        {
+          "text": "The",
+          "startMs": 29780,
+          "endMs": 29940
+        },
+        {
+          "text": "rules",
+          "startMs": 29940,
+          "endMs": 30260
+        },
+        {
+          "text": "are",
+          "startMs": 30260,
+          "endMs": 30380
+        },
+        {
+          "text": "different",
+          "startMs": 30380,
+          "endMs": 30780
+        },
+        {
+          "text": "in",
+          "startMs": 30780,
+          "endMs": 30900
+        },
+        {
+          "text": "each",
+          "startMs": 30900,
+          "endMs": 31139
+        },
+        {
+          "text": "state.",
+          "startMs": 31139,
+          "endMs": 31700
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "voter",
+      "text": "Okay. Left at the bank, then two blocks?",
+      "startMs": 32103,
+      "endMs": 34623,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 32103,
+          "endMs": 32543
+        },
+        {
+          "text": "Left",
+          "startMs": 32583,
+          "endMs": 32903
+        },
+        {
+          "text": "at",
+          "startMs": 32903,
+          "endMs": 32983
+        },
+        {
+          "text": "the",
+          "startMs": 32983,
+          "endMs": 33103
+        },
+        {
+          "text": "bank,",
+          "startMs": 33103,
+          "endMs": 33543
+        },
+        {
+          "text": "then",
+          "startMs": 33583,
+          "endMs": 33903
+        },
+        {
+          "text": "two",
+          "startMs": 33903,
+          "endMs": 34102
+        },
+        {
+          "text": "blocks?",
+          "startMs": 34102,
+          "endMs": 34623
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "worker",
+      "text": "That's it. Don't forget to get your sticker!",
+      "startMs": 35187,
+      "endMs": 37067,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 35187,
+          "endMs": 35467
+        },
+        {
+          "text": "it.",
+          "startMs": 35467,
+          "endMs": 35667
+        },
+        {
+          "text": "Don't",
+          "startMs": 35827,
+          "endMs": 36067
+        },
+        {
+          "text": "forget",
+          "startMs": 36067,
+          "endMs": 36307
+        },
+        {
+          "text": "to",
+          "startMs": 36307,
+          "endMs": 36387
+        },
+        {
+          "text": "get",
+          "startMs": 36387,
+          "endMs": 36507
+        },
+        {
+          "text": "your",
+          "startMs": 36507,
+          "endMs": 36667
+        },
+        {
+          "text": "sticker!",
+          "startMs": 36667,
+          "endMs": 37067
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask if you're in the right place",
+    "Ask about hours and ID",
+    "Repeat directions to check them"
+  ],
+  "preListening": [
+    "How do people vote in your country?",
+    "Have you ever gone to the wrong building?"
+  ],
+  "opinions": [
+    "Voting day should be a holiday.",
+    "Everyone who can vote should vote.",
+    "Voting online would be better."
+  ],
+  "vocabulary": [
+    {
+      "term": "vote",
+      "meaning": "Choose a person or an idea in an election.",
+      "example": "Is this where I vote?",
+      "kind": "word"
+    },
+    {
+      "term": "library",
+      "meaning": "A building where you can borrow books.",
+      "example": "Ah, you vote at the library.",
+      "kind": "word"
+    },
+    {
+      "term": "blocks",
+      "meaning": "The parts of a city between streets.",
+      "example": "No, it's two blocks away.",
+      "kind": "word"
+    },
+    {
+      "term": "rules",
+      "meaning": "What you must or must not do.",
+      "example": "The rules are different in each state.",
+      "kind": "word"
+    },
+    {
+      "term": "state",
+      "meaning": "One of the fifty parts of the US.",
+      "example": "The rules are different in each state.",
+      "kind": "word"
+    },
+    {
+      "term": "sticker",
+      "meaning": "A small paper picture that sticks to things.",
+      "example": "Don't forget to get your sticker!",
+      "kind": "word"
+    },
+    {
+      "term": "That's it",
+      "meaning": "That's correct.",
+      "example": "That's it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "lots of time",
+      "meaning": "More than enough time.",
+      "example": "You have lots of time.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where does Amara vote?",
+      "choices": [
+        "At the library",
+        "At the school",
+        "At the bank",
+        "At city hall"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What time does voting end?",
+      "choices": [
+        "At two",
+        "At eight",
+        "At noon",
+        "At ten"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What does Walt say about ID rules?",
+      "choices": [
+        "Nobody needs ID",
+        "They are the same everywhere",
+        "They change from state to state",
+        "ID costs money"
+      ],
+      "answer": 2,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "Someone gives you directions. You want to check them. What do you say?",
+      "choices": [
+        "I don't like banks.",
+        "What's your name?",
+        "Left at the bank, then two blocks?"
+      ],
+      "answer": 2,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Check before you go",
+      "body": "Voting places, hours and ID rules depend on your state and your address. Your state or local election office has the correct information.",
+      "lineId": "l10"
+    },
+    {
+      "title": "The sticker",
+      "body": "Many voters get a small \"I Voted\" sticker and wear it all day.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Practice: \"Excuse me. Is this where I…?\" with three endings.",
+    "Ask for directions and repeat them back."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you found the right place.",
+    "keyPoints": [
+      "the school was the wrong building",
+      "vote at the library",
+      "left at the bank",
+      "open until eight"
+    ]
+  },
+  "investigation": [
+    "Find out what hours your library or city office is open.",
+    "Learn three English words about elections."
+  ],
+  "related": [
+    "asking-for-directions",
+    "change-of-address"
+  ],
+  "nextChallenge": "citizenship-interview",
+  "durationMs": 37023
+}

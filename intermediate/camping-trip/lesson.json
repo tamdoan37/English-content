@@ -1,0 +1,1229 @@
+{
+  "id": "camping-trip",
+  "title": "Do We Need the Blender?",
+  "level": "intermediate",
+  "topicId": "nature-pets",
+  "summary": "A first-time camper packs far too much for one night outdoors.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A living room floor covered with bags, pans, pillows and one kitchen blender."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "expert",
+      "name": "Rosa",
+      "voice": "en-US-JennyNeural",
+      "role": "Experienced Camper"
+    },
+    {
+      "id": "beginner",
+      "name": "Calvin",
+      "voice": "en-US-DavisNeural",
+      "role": "First-Time Camper"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "expert",
+      "text": "Calvin, we're going for one night. Why are there four suitcases?",
+      "startMs": 30,
+      "endMs": 4150,
+      "words": [
+        {
+          "text": "Calvin,",
+          "startMs": 30,
+          "endMs": 550
+        },
+        {
+          "text": "we're",
+          "startMs": 750,
+          "endMs": 990
+        },
+        {
+          "text": "going",
+          "startMs": 990,
+          "endMs": 1270
+        },
+        {
+          "text": "for",
+          "startMs": 1270,
+          "endMs": 1430
+        },
+        {
+          "text": "one",
+          "startMs": 1430,
+          "endMs": 1630
+        },
+        {
+          "text": "night.",
+          "startMs": 1630,
+          "endMs": 2150
+        },
+        {
+          "text": "Why",
+          "startMs": 2349,
+          "endMs": 2590
+        },
+        {
+          "text": "are",
+          "startMs": 2590,
+          "endMs": 2710
+        },
+        {
+          "text": "there",
+          "startMs": 2710,
+          "endMs": 2909
+        },
+        {
+          "text": "four",
+          "startMs": 2909,
+          "endMs": 3270
+        },
+        {
+          "text": "suitcases?",
+          "startMs": 3270,
+          "endMs": 4150
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "beginner",
+      "text": "I've never camped before, and I wanted to be ready for anything.",
+      "key": true,
+      "startMs": 4753,
+      "endMs": 8833,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 4753,
+          "endMs": 5073
+        },
+        {
+          "text": "never",
+          "startMs": 5073,
+          "endMs": 5513
+        },
+        {
+          "text": "camped",
+          "startMs": 5513,
+          "endMs": 5873
+        },
+        {
+          "text": "before,",
+          "startMs": 5873,
+          "endMs": 6593
+        },
+        {
+          "text": "and",
+          "startMs": 6593,
+          "endMs": 6833
+        },
+        {
+          "text": "I",
+          "startMs": 6833,
+          "endMs": 6953
+        },
+        {
+          "text": "wanted",
+          "startMs": 6953,
+          "endMs": 7313
+        },
+        {
+          "text": "to",
+          "startMs": 7313,
+          "endMs": 7433
+        },
+        {
+          "text": "be",
+          "startMs": 7433,
+          "endMs": 7592
+        },
+        {
+          "text": "ready",
+          "startMs": 7592,
+          "endMs": 7913
+        },
+        {
+          "text": "for",
+          "startMs": 7913,
+          "endMs": 8072
+        },
+        {
+          "text": "anything.",
+          "startMs": 8072,
+          "endMs": 8833
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "expert",
+      "text": "Okay, let's go through it together. A blender? Where would you plug it in?",
+      "startMs": 9423,
+      "endMs": 13503,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 9423,
+          "endMs": 9863
+        },
+        {
+          "text": "let's",
+          "startMs": 9863,
+          "endMs": 10143
+        },
+        {
+          "text": "go",
+          "startMs": 10143,
+          "endMs": 10223
+        },
+        {
+          "text": "through",
+          "startMs": 10223,
+          "endMs": 10503
+        },
+        {
+          "text": "it",
+          "startMs": 10503,
+          "endMs": 10583
+        },
+        {
+          "text": "together.",
+          "startMs": 10583,
+          "endMs": 11223
+        },
+        {
+          "text": "A",
+          "startMs": 11303,
+          "endMs": 11463
+        },
+        {
+          "text": "blender?",
+          "startMs": 11463,
+          "endMs": 12143
+        },
+        {
+          "text": "Where",
+          "startMs": 12342,
+          "endMs": 12583
+        },
+        {
+          "text": "would",
+          "startMs": 12583,
+          "endMs": 12782
+        },
+        {
+          "text": "you",
+          "startMs": 12782,
+          "endMs": 12903
+        },
+        {
+          "text": "plug",
+          "startMs": 12903,
+          "endMs": 13063
+        },
+        {
+          "text": "it",
+          "startMs": 13063,
+          "endMs": 13143
+        },
+        {
+          "text": "in?",
+          "startMs": 13143,
+          "endMs": 13503
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "beginner",
+      "text": "A tree? Fine, the blender can stay here.",
+      "direction": "hesitating",
+      "startMs": 14887,
+      "endMs": 18606,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 14887,
+          "endMs": 15047
+        },
+        {
+          "text": "tree?",
+          "startMs": 15047,
+          "endMs": 15807
+        },
+        {
+          "text": "Fine,",
+          "startMs": 15887,
+          "endMs": 16767
+        },
+        {
+          "text": "the",
+          "startMs": 16806,
+          "endMs": 17007
+        },
+        {
+          "text": "blender",
+          "startMs": 17007,
+          "endMs": 17527
+        },
+        {
+          "text": "can",
+          "startMs": 17527,
+          "endMs": 17646
+        },
+        {
+          "text": "stay",
+          "startMs": 17646,
+          "endMs": 18007
+        },
+        {
+          "text": "here.",
+          "startMs": 18007,
+          "endMs": 18606
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "expert",
+      "text": "Let's make two piles: things we need and things that are nice to have.",
+      "key": true,
+      "startMs": 19197,
+      "endMs": 22677,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 19197,
+          "endMs": 19437
+        },
+        {
+          "text": "make",
+          "startMs": 19437,
+          "endMs": 19557
+        },
+        {
+          "text": "two",
+          "startMs": 19557,
+          "endMs": 19757
+        },
+        {
+          "text": "piles:",
+          "startMs": 19757,
+          "endMs": 20277
+        },
+        {
+          "text": "things",
+          "startMs": 20437,
+          "endMs": 20677
+        },
+        {
+          "text": "we",
+          "startMs": 20677,
+          "endMs": 20837
+        },
+        {
+          "text": "need",
+          "startMs": 20837,
+          "endMs": 21196
+        },
+        {
+          "text": "and",
+          "startMs": 21196,
+          "endMs": 21516
+        },
+        {
+          "text": "things",
+          "startMs": 21516,
+          "endMs": 21757
+        },
+        {
+          "text": "that",
+          "startMs": 21757,
+          "endMs": 21917
+        },
+        {
+          "text": "are",
+          "startMs": 21917,
+          "endMs": 22036
+        },
+        {
+          "text": "nice",
+          "startMs": 22036,
+          "endMs": 22237
+        },
+        {
+          "text": "to",
+          "startMs": 22237,
+          "endMs": 22357
+        },
+        {
+          "text": "have.",
+          "startMs": 22357,
+          "endMs": 22677
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "beginner",
+      "text": "A tent, sleeping bags and a flashlight. Those are needs, right?",
+      "startMs": 23293,
+      "endMs": 27773,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 23293,
+          "endMs": 23413
+        },
+        {
+          "text": "tent,",
+          "startMs": 23413,
+          "endMs": 24013
+        },
+        {
+          "text": "sleeping",
+          "startMs": 24053,
+          "endMs": 24613
+        },
+        {
+          "text": "bags",
+          "startMs": 24613,
+          "endMs": 24973
+        },
+        {
+          "text": "and",
+          "startMs": 24973,
+          "endMs": 25173
+        },
+        {
+          "text": "a",
+          "startMs": 25173,
+          "endMs": 25253
+        },
+        {
+          "text": "flashlight.",
+          "startMs": 25253,
+          "endMs": 26132
+        },
+        {
+          "text": "Those",
+          "startMs": 26373,
+          "endMs": 26693
+        },
+        {
+          "text": "are",
+          "startMs": 26693,
+          "endMs": 26813
+        },
+        {
+          "text": "needs,",
+          "startMs": 26813,
+          "endMs": 27333
+        },
+        {
+          "text": "right?",
+          "startMs": 27333,
+          "endMs": 27773
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "expert",
+      "text": "Right. Plus water, food, warm clothes and a first aid kit.",
+      "startMs": 28403,
+      "endMs": 32963,
+      "words": [
+        {
+          "text": "Right.",
+          "startMs": 28403,
+          "endMs": 29003
+        },
+        {
+          "text": "Plus",
+          "startMs": 29003,
+          "endMs": 29363
+        },
+        {
+          "text": "water,",
+          "startMs": 29363,
+          "endMs": 30123
+        },
+        {
+          "text": "food,",
+          "startMs": 30163,
+          "endMs": 30923
+        },
+        {
+          "text": "warm",
+          "startMs": 31003,
+          "endMs": 31362
+        },
+        {
+          "text": "clothes",
+          "startMs": 31362,
+          "endMs": 31842
+        },
+        {
+          "text": "and",
+          "startMs": 31842,
+          "endMs": 32003
+        },
+        {
+          "text": "a",
+          "startMs": 32003,
+          "endMs": 32043
+        },
+        {
+          "text": "first",
+          "startMs": 32043,
+          "endMs": 32362
+        },
+        {
+          "text": "aid",
+          "startMs": 32403,
+          "endMs": 32563
+        },
+        {
+          "text": "kit.",
+          "startMs": 32563,
+          "endMs": 32963
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "beginner",
+      "text": "It's going to be eighty degrees! Do I really need a jacket?",
+      "key": true,
+      "startMs": 33527,
+      "endMs": 37567,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 33527,
+          "endMs": 33847
+        },
+        {
+          "text": "going",
+          "startMs": 33847,
+          "endMs": 34127
+        },
+        {
+          "text": "to",
+          "startMs": 34127,
+          "endMs": 34287
+        },
+        {
+          "text": "be",
+          "startMs": 34287,
+          "endMs": 34367
+        },
+        {
+          "text": "eighty",
+          "startMs": 34367,
+          "endMs": 34887
+        },
+        {
+          "text": "degrees!",
+          "startMs": 34887,
+          "endMs": 35806
+        },
+        {
+          "text": "Do",
+          "startMs": 35967,
+          "endMs": 36167
+        },
+        {
+          "text": "I",
+          "startMs": 36167,
+          "endMs": 36286
+        },
+        {
+          "text": "really",
+          "startMs": 36286,
+          "endMs": 36647
+        },
+        {
+          "text": "need",
+          "startMs": 36647,
+          "endMs": 36846
+        },
+        {
+          "text": "a",
+          "startMs": 36846,
+          "endMs": 36886
+        },
+        {
+          "text": "jacket?",
+          "startMs": 36886,
+          "endMs": 37567
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "expert",
+      "text": "During the day, no. But it gets cold as soon as the sun goes down.",
+      "startMs": 38277,
+      "endMs": 42357,
+      "words": [
+        {
+          "text": "During",
+          "startMs": 38277,
+          "endMs": 38517
+        },
+        {
+          "text": "the",
+          "startMs": 38517,
+          "endMs": 38637
+        },
+        {
+          "text": "day,",
+          "startMs": 38637,
+          "endMs": 39237
+        },
+        {
+          "text": "no.",
+          "startMs": 39357,
+          "endMs": 40037
+        },
+        {
+          "text": "But",
+          "startMs": 40117,
+          "endMs": 40317
+        },
+        {
+          "text": "it",
+          "startMs": 40317,
+          "endMs": 40397
+        },
+        {
+          "text": "gets",
+          "startMs": 40397,
+          "endMs": 40636
+        },
+        {
+          "text": "cold",
+          "startMs": 40636,
+          "endMs": 41036
+        },
+        {
+          "text": "as",
+          "startMs": 41036,
+          "endMs": 41116
+        },
+        {
+          "text": "soon",
+          "startMs": 41116,
+          "endMs": 41317
+        },
+        {
+          "text": "as",
+          "startMs": 41317,
+          "endMs": 41397
+        },
+        {
+          "text": "the",
+          "startMs": 41397,
+          "endMs": 41517
+        },
+        {
+          "text": "sun",
+          "startMs": 41517,
+          "endMs": 41716
+        },
+        {
+          "text": "goes",
+          "startMs": 41716,
+          "endMs": 41957
+        },
+        {
+          "text": "down.",
+          "startMs": 41957,
+          "endMs": 42357
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "beginner",
+      "text": "Okay, jacket. What about my pillow? I can't sleep without it.",
+      "startMs": 43000,
+      "endMs": 47560,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 43000,
+          "endMs": 43480
+        },
+        {
+          "text": "jacket.",
+          "startMs": 43480,
+          "endMs": 44160
+        },
+        {
+          "text": "What",
+          "startMs": 44200,
+          "endMs": 44480
+        },
+        {
+          "text": "about",
+          "startMs": 44480,
+          "endMs": 44720
+        },
+        {
+          "text": "my",
+          "startMs": 44720,
+          "endMs": 44920
+        },
+        {
+          "text": "pillow?",
+          "startMs": 44920,
+          "endMs": 45560
+        },
+        {
+          "text": "I",
+          "startMs": 45680,
+          "endMs": 45960
+        },
+        {
+          "text": "can't",
+          "startMs": 45960,
+          "endMs": 46399
+        },
+        {
+          "text": "sleep",
+          "startMs": 46399,
+          "endMs": 46799
+        },
+        {
+          "text": "without",
+          "startMs": 46799,
+          "endMs": 47200
+        },
+        {
+          "text": "it.",
+          "startMs": 47200,
+          "endMs": 47560
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "expert",
+      "text": "That can come. It doesn't weigh much. Three pairs of shoes can't.",
+      "startMs": 48230,
+      "endMs": 51989,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 48230,
+          "endMs": 48430
+        },
+        {
+          "text": "can",
+          "startMs": 48430,
+          "endMs": 48590
+        },
+        {
+          "text": "come.",
+          "startMs": 48590,
+          "endMs": 48990
+        },
+        {
+          "text": "It",
+          "startMs": 49310,
+          "endMs": 49470
+        },
+        {
+          "text": "doesn't",
+          "startMs": 49470,
+          "endMs": 49750
+        },
+        {
+          "text": "weigh",
+          "startMs": 49750,
+          "endMs": 49950
+        },
+        {
+          "text": "much.",
+          "startMs": 49950,
+          "endMs": 50549
+        },
+        {
+          "text": "Three",
+          "startMs": 50589,
+          "endMs": 50870
+        },
+        {
+          "text": "pairs",
+          "startMs": 50870,
+          "endMs": 51149
+        },
+        {
+          "text": "of",
+          "startMs": 51149,
+          "endMs": 51230
+        },
+        {
+          "text": "shoes",
+          "startMs": 51230,
+          "endMs": 51549
+        },
+        {
+          "text": "can't.",
+          "startMs": 51549,
+          "endMs": 51989
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "beginner",
+      "text": "And what do we do about bears? I've been reading about bears all week.",
+      "key": true,
+      "startMs": 52593,
+      "endMs": 57513,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 52593,
+          "endMs": 52873
+        },
+        {
+          "text": "what",
+          "startMs": 52873,
+          "endMs": 53193
+        },
+        {
+          "text": "do",
+          "startMs": 53193,
+          "endMs": 53273
+        },
+        {
+          "text": "we",
+          "startMs": 53273,
+          "endMs": 53433
+        },
+        {
+          "text": "do",
+          "startMs": 53433,
+          "endMs": 53593
+        },
+        {
+          "text": "about",
+          "startMs": 53593,
+          "endMs": 53913
+        },
+        {
+          "text": "bears?",
+          "startMs": 53913,
+          "endMs": 54593
+        },
+        {
+          "text": "I've",
+          "startMs": 55033,
+          "endMs": 55272
+        },
+        {
+          "text": "been",
+          "startMs": 55272,
+          "endMs": 55432
+        },
+        {
+          "text": "reading",
+          "startMs": 55432,
+          "endMs": 55792
+        },
+        {
+          "text": "about",
+          "startMs": 55792,
+          "endMs": 56073
+        },
+        {
+          "text": "bears",
+          "startMs": 56073,
+          "endMs": 56513
+        },
+        {
+          "text": "all",
+          "startMs": 56513,
+          "endMs": 56873
+        },
+        {
+          "text": "week.",
+          "startMs": 56873,
+          "endMs": 57513
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "expert",
+      "text": "We lock our food in the metal box at the campsite, and we never keep snacks in the tent.",
+      "key": true,
+      "startMs": 57943,
+      "endMs": 62503,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 57943,
+          "endMs": 58143
+        },
+        {
+          "text": "lock",
+          "startMs": 58143,
+          "endMs": 58303
+        },
+        {
+          "text": "our",
+          "startMs": 58303,
+          "endMs": 58463
+        },
+        {
+          "text": "food",
+          "startMs": 58463,
+          "endMs": 58703
+        },
+        {
+          "text": "in",
+          "startMs": 58703,
+          "endMs": 58783
+        },
+        {
+          "text": "the",
+          "startMs": 58783,
+          "endMs": 58903
+        },
+        {
+          "text": "metal",
+          "startMs": 58903,
+          "endMs": 59183
+        },
+        {
+          "text": "box",
+          "startMs": 59183,
+          "endMs": 59463
+        },
+        {
+          "text": "at",
+          "startMs": 59463,
+          "endMs": 59543
+        },
+        {
+          "text": "the",
+          "startMs": 59543,
+          "endMs": 59663
+        },
+        {
+          "text": "campsite,",
+          "startMs": 59663,
+          "endMs": 60463
+        },
+        {
+          "text": "and",
+          "startMs": 60463,
+          "endMs": 60663
+        },
+        {
+          "text": "we",
+          "startMs": 60663,
+          "endMs": 60862
+        },
+        {
+          "text": "never",
+          "startMs": 60862,
+          "endMs": 61262
+        },
+        {
+          "text": "keep",
+          "startMs": 61262,
+          "endMs": 61463
+        },
+        {
+          "text": "snacks",
+          "startMs": 61463,
+          "endMs": 61862
+        },
+        {
+          "text": "in",
+          "startMs": 61862,
+          "endMs": 61943
+        },
+        {
+          "text": "the",
+          "startMs": 61943,
+          "endMs": 62063
+        },
+        {
+          "text": "tent.",
+          "startMs": 62063,
+          "endMs": 62503
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "beginner",
+      "text": "No snacks in the tent. In that case, I'll eat them all in the car.",
+      "direction": "relieved",
+      "startMs": 63107,
+      "endMs": 67787,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 63107,
+          "endMs": 63427
+        },
+        {
+          "text": "snacks",
+          "startMs": 63427,
+          "endMs": 63867
+        },
+        {
+          "text": "in",
+          "startMs": 63867,
+          "endMs": 63947
+        },
+        {
+          "text": "the",
+          "startMs": 63947,
+          "endMs": 64067
+        },
+        {
+          "text": "tent.",
+          "startMs": 64067,
+          "endMs": 64587
+        },
+        {
+          "text": "In",
+          "startMs": 64667,
+          "endMs": 64947
+        },
+        {
+          "text": "that",
+          "startMs": 64947,
+          "endMs": 65147
+        },
+        {
+          "text": "case,",
+          "startMs": 65147,
+          "endMs": 65707
+        },
+        {
+          "text": "I'll",
+          "startMs": 65747,
+          "endMs": 66027
+        },
+        {
+          "text": "eat",
+          "startMs": 66027,
+          "endMs": 66187
+        },
+        {
+          "text": "them",
+          "startMs": 66187,
+          "endMs": 66466
+        },
+        {
+          "text": "all",
+          "startMs": 66466,
+          "endMs": 66866
+        },
+        {
+          "text": "in",
+          "startMs": 66866,
+          "endMs": 66946
+        },
+        {
+          "text": "the",
+          "startMs": 66946,
+          "endMs": 67067
+        },
+        {
+          "text": "car.",
+          "startMs": 67067,
+          "endMs": 67787
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Decide what is necessary",
+    "Suggest leaving something behind",
+    "Ask about safety"
+  ],
+  "preListening": [
+    "Do you like sleeping outdoors?",
+    "What can't you travel without?"
+  ],
+  "opinions": [
+    "Camping is more relaxing than a hotel.",
+    "It's better to pack too much than too little.",
+    "Everyone should spend a night without a phone."
+  ],
+  "vocabulary": [
+    {
+      "term": "suitcases",
+      "meaning": "Large bags for travel.",
+      "example": "Why are there four suitcases?",
+      "kind": "word"
+    },
+    {
+      "term": "blender",
+      "meaning": "A kitchen machine that mixes food.",
+      "example": "A blender?",
+      "kind": "word"
+    },
+    {
+      "term": "piles",
+      "meaning": "Things lying on top of each other.",
+      "example": "Let's make two piles: things we need and things that are nice to have.",
+      "kind": "word"
+    },
+    {
+      "term": "tent",
+      "meaning": "A small shelter made of cloth.",
+      "example": "A tent, sleeping bags and a flashlight.",
+      "kind": "word"
+    },
+    {
+      "term": "flashlight",
+      "meaning": "A small light you carry.",
+      "example": "A tent, sleeping bags and a flashlight.",
+      "kind": "word"
+    },
+    {
+      "term": "first aid kit",
+      "meaning": "A box of things for treating small injuries.",
+      "example": "Plus water, food, warm clothes and a first aid kit.",
+      "kind": "phrase"
+    },
+    {
+      "term": "weigh",
+      "meaning": "Have a certain heaviness.",
+      "example": "It doesn't weigh much.",
+      "kind": "word"
+    },
+    {
+      "term": "campsite",
+      "meaning": "A place where people camp.",
+      "example": "We lock our food in the metal box at the campsite, and we never keep snacks in the tent.",
+      "kind": "word"
+    },
+    {
+      "term": "go through",
+      "meaning": "Look at things one by one.",
+      "example": "Let's go through it together.",
+      "kind": "idiom"
+    },
+    {
+      "term": "plug it in",
+      "meaning": "Connect it to electricity.",
+      "example": "Where would you plug it in?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How long is the trip?",
+      "choices": [
+        "One week",
+        "Four nights",
+        "Two days and a half",
+        "One night"
+      ],
+      "answer": 3,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "What is Rosa's plan for packing?",
+      "choices": [
+        "Two piles, needs and extras",
+        "Buy smaller bags",
+        "Take everything",
+        "Leave the tent"
+      ],
+      "answer": 0,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Why does Calvin need a jacket?",
+      "choices": [
+        "It's going to rain",
+        "It gets cold after sunset",
+        "It keeps bears away",
+        "It's winter"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Where should food go at the campsite?",
+      "choices": [
+        "In the tent",
+        "Under a pillow",
+        "In a locked metal box",
+        "In a tree"
+      ],
+      "answer": 2,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "A friend packs something you clearly don't need. What do you say kindly?",
+      "choices": [
+        "You've ruined the trip.",
+        "Bring two of them.",
+        "It's nice to have, but do we need it?"
+      ],
+      "answer": 2,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Need or nice to have?",
+      "body": "\"Nice to have\" is a useful phrase at home and at work. It means something is good but not necessary.",
+      "lineId": "l5"
+    },
+    {
+      "title": "Food and wild animals",
+      "body": "Park rules differ, but many ask campers to keep food in a locked box or a car, and never in a tent. Check the rules when you arrive.",
+      "lineId": "l13"
+    }
+  ],
+  "postListening": [
+    "Pack for one night out loud: \"I need…\" and \"It would be nice to have…\"",
+    "Persuade a friend to leave three things at home."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you packed for the trip.",
+    "keyPoints": [
+      "four suitcases for one night",
+      "the blender stayed home",
+      "a jacket for the cold night",
+      "food in a metal box"
+    ]
+  },
+  "investigation": [
+    "Find a packing list for camping and learn five new words.",
+    "Look up the food rules at one national park."
+  ],
+  "related": [
+    "weekend-plans",
+    "hiring-movers"
+  ],
+  "nextChallenge": "community-garden-plan",
+  "durationMs": 67717
+}

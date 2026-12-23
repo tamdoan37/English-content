@@ -1,0 +1,1866 @@
+{
+  "id": "dog-bite-dispute",
+  "title": "He's Never Done That Before",
+  "level": "advanced",
+  "topicId": "nature-pets",
+  "summary": "One dog bites another at the park, and the two owners see it very differently.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "A dog park gate, moments after a fight between a small dog and a large one."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "small",
+      "name": "Annette",
+      "voice": "en-US-AriaNeural",
+      "role": "Owner of the Small Dog"
+    },
+    {
+      "id": "big",
+      "name": "Rodrigo",
+      "voice": "en-US-GuyNeural",
+      "role": "Owner of the Large Dog"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "small",
+      "text": "Get your dog! Please, get him away from her! She's bleeding!",
+      "direction": "frustrated",
+      "startMs": 70,
+      "endMs": 4790,
+      "words": [
+        {
+          "text": "Get",
+          "startMs": 70,
+          "endMs": 430
+        },
+        {
+          "text": "your",
+          "startMs": 430,
+          "endMs": 630
+        },
+        {
+          "text": "dog!",
+          "startMs": 630,
+          "endMs": 1310
+        },
+        {
+          "text": "Please,",
+          "startMs": 1310,
+          "endMs": 2110
+        },
+        {
+          "text": "get",
+          "startMs": 2110,
+          "endMs": 2389
+        },
+        {
+          "text": "him",
+          "startMs": 2389,
+          "endMs": 2550
+        },
+        {
+          "text": "away",
+          "startMs": 2550,
+          "endMs": 2829
+        },
+        {
+          "text": "from",
+          "startMs": 2829,
+          "endMs": 3030
+        },
+        {
+          "text": "her!",
+          "startMs": 3030,
+          "endMs": 3510
+        },
+        {
+          "text": "She's",
+          "startMs": 3510,
+          "endMs": 3989
+        },
+        {
+          "text": "bleeding!",
+          "startMs": 3989,
+          "endMs": 4790
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "big",
+      "text": "I've got him, I've got him. Duke, sit! I'm so sorry. He's never done that before.",
+      "startMs": 4830,
+      "endMs": 10550,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 4830,
+          "endMs": 5030
+        },
+        {
+          "text": "got",
+          "startMs": 5030,
+          "endMs": 5230
+        },
+        {
+          "text": "him,",
+          "startMs": 5230,
+          "endMs": 5510
+        },
+        {
+          "text": "I've",
+          "startMs": 6070,
+          "endMs": 6230
+        },
+        {
+          "text": "got",
+          "startMs": 6230,
+          "endMs": 6470
+        },
+        {
+          "text": "him.",
+          "startMs": 6470,
+          "endMs": 6829
+        },
+        {
+          "text": "Duke,",
+          "startMs": 7030,
+          "endMs": 7350
+        },
+        {
+          "text": "sit!",
+          "startMs": 7390,
+          "endMs": 7910
+        },
+        {
+          "text": "I'm",
+          "startMs": 7950,
+          "endMs": 8109
+        },
+        {
+          "text": "so",
+          "startMs": 8109,
+          "endMs": 8350
+        },
+        {
+          "text": "sorry.",
+          "startMs": 8350,
+          "endMs": 8990
+        },
+        {
+          "text": "He's",
+          "startMs": 8990,
+          "endMs": 9270
+        },
+        {
+          "text": "never",
+          "startMs": 9270,
+          "endMs": 9510
+        },
+        {
+          "text": "done",
+          "startMs": 9510,
+          "endMs": 9710
+        },
+        {
+          "text": "that",
+          "startMs": 9710,
+          "endMs": 9870
+        },
+        {
+          "text": "before.",
+          "startMs": 9870,
+          "endMs": 10550
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "small",
+      "text": "Well, he's done it now. Look at her ear. Why wasn't he on a leash?",
+      "key": true,
+      "startMs": 10470,
+      "endMs": 15510,
+      "words": [
+        {
+          "text": "Well,",
+          "startMs": 10470,
+          "endMs": 10830
+        },
+        {
+          "text": "he's",
+          "startMs": 10830,
+          "endMs": 11110
+        },
+        {
+          "text": "done",
+          "startMs": 11110,
+          "endMs": 11350
+        },
+        {
+          "text": "it",
+          "startMs": 11350,
+          "endMs": 11470
+        },
+        {
+          "text": "now.",
+          "startMs": 11470,
+          "endMs": 12270
+        },
+        {
+          "text": "Look",
+          "startMs": 12350,
+          "endMs": 12630
+        },
+        {
+          "text": "at",
+          "startMs": 12630,
+          "endMs": 12709
+        },
+        {
+          "text": "her",
+          "startMs": 12709,
+          "endMs": 12910
+        },
+        {
+          "text": "ear.",
+          "startMs": 12910,
+          "endMs": 13630
+        },
+        {
+          "text": "Why",
+          "startMs": 13670,
+          "endMs": 14070
+        },
+        {
+          "text": "wasn't",
+          "startMs": 14070,
+          "endMs": 14389
+        },
+        {
+          "text": "he",
+          "startMs": 14389,
+          "endMs": 14510
+        },
+        {
+          "text": "on",
+          "startMs": 14510,
+          "endMs": 14630
+        },
+        {
+          "text": "a",
+          "startMs": 14630,
+          "endMs": 14710
+        },
+        {
+          "text": "leash?",
+          "startMs": 14710,
+          "endMs": 15510
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "big",
+      "text": "This is the off-leash side. And, in fairness, your dog ran up and grabbed his ball.",
+      "startMs": 15390,
+      "endMs": 20430,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 15390,
+          "endMs": 15590
+        },
+        {
+          "text": "is",
+          "startMs": 15590,
+          "endMs": 15670
+        },
+        {
+          "text": "the",
+          "startMs": 15670,
+          "endMs": 15790
+        },
+        {
+          "text": "off-leash",
+          "startMs": 15790,
+          "endMs": 16310
+        },
+        {
+          "text": "side.",
+          "startMs": 16310,
+          "endMs": 16910
+        },
+        {
+          "text": "And,",
+          "startMs": 17150,
+          "endMs": 17389
+        },
+        {
+          "text": "in",
+          "startMs": 17389,
+          "endMs": 17510
+        },
+        {
+          "text": "fairness,",
+          "startMs": 17510,
+          "endMs": 18229
+        },
+        {
+          "text": "your",
+          "startMs": 18309,
+          "endMs": 18550
+        },
+        {
+          "text": "dog",
+          "startMs": 18550,
+          "endMs": 18829
+        },
+        {
+          "text": "ran",
+          "startMs": 18829,
+          "endMs": 19149
+        },
+        {
+          "text": "up",
+          "startMs": 19149,
+          "endMs": 19309
+        },
+        {
+          "text": "and",
+          "startMs": 19309,
+          "endMs": 19430
+        },
+        {
+          "text": "grabbed",
+          "startMs": 19430,
+          "endMs": 19750
+        },
+        {
+          "text": "his",
+          "startMs": 19750,
+          "endMs": 19870
+        },
+        {
+          "text": "ball.",
+          "startMs": 19870,
+          "endMs": 20430
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "small",
+      "text": "She weighs nine pounds! She wanted to play. He had her whole head in his mouth.",
+      "startMs": 20363,
+      "endMs": 26683,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 20363,
+          "endMs": 20763
+        },
+        {
+          "text": "weighs",
+          "startMs": 20763,
+          "endMs": 21163
+        },
+        {
+          "text": "nine",
+          "startMs": 21163,
+          "endMs": 21683
+        },
+        {
+          "text": "pounds!",
+          "startMs": 21683,
+          "endMs": 22363
+        },
+        {
+          "text": "She",
+          "startMs": 22523,
+          "endMs": 22963
+        },
+        {
+          "text": "wanted",
+          "startMs": 22963,
+          "endMs": 23242
+        },
+        {
+          "text": "to",
+          "startMs": 23242,
+          "endMs": 23403
+        },
+        {
+          "text": "play.",
+          "startMs": 23403,
+          "endMs": 24122
+        },
+        {
+          "text": "He",
+          "startMs": 24162,
+          "endMs": 24523
+        },
+        {
+          "text": "had",
+          "startMs": 24523,
+          "endMs": 24723
+        },
+        {
+          "text": "her",
+          "startMs": 24723,
+          "endMs": 24883
+        },
+        {
+          "text": "whole",
+          "startMs": 24883,
+          "endMs": 25243
+        },
+        {
+          "text": "head",
+          "startMs": 25243,
+          "endMs": 25563
+        },
+        {
+          "text": "in",
+          "startMs": 25563,
+          "endMs": 25723
+        },
+        {
+          "text": "his",
+          "startMs": 25723,
+          "endMs": 25923
+        },
+        {
+          "text": "mouth.",
+          "startMs": 25923,
+          "endMs": 26683
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "big",
+      "text": "You're right, and I'm not trying to excuse it. Let's look after her first and argue later. Did he get you, too? Your hand is bleeding.",
+      "key": true,
+      "startMs": 26643,
+      "endMs": 34283,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 26643,
+          "endMs": 26883
+        },
+        {
+          "text": "right,",
+          "startMs": 26883,
+          "endMs": 27283
+        },
+        {
+          "text": "and",
+          "startMs": 27323,
+          "endMs": 27523
+        },
+        {
+          "text": "I'm",
+          "startMs": 27523,
+          "endMs": 27643
+        },
+        {
+          "text": "not",
+          "startMs": 27643,
+          "endMs": 27803
+        },
+        {
+          "text": "trying",
+          "startMs": 27803,
+          "endMs": 28123
+        },
+        {
+          "text": "to",
+          "startMs": 28123,
+          "endMs": 28243
+        },
+        {
+          "text": "excuse",
+          "startMs": 28243,
+          "endMs": 28723
+        },
+        {
+          "text": "it.",
+          "startMs": 28723,
+          "endMs": 28962
+        },
+        {
+          "text": "Let's",
+          "startMs": 29082,
+          "endMs": 29363
+        },
+        {
+          "text": "look",
+          "startMs": 29363,
+          "endMs": 29522
+        },
+        {
+          "text": "after",
+          "startMs": 29522,
+          "endMs": 29843
+        },
+        {
+          "text": "her",
+          "startMs": 29843,
+          "endMs": 30002
+        },
+        {
+          "text": "first",
+          "startMs": 30002,
+          "endMs": 30562
+        },
+        {
+          "text": "and",
+          "startMs": 30562,
+          "endMs": 30763
+        },
+        {
+          "text": "argue",
+          "startMs": 30763,
+          "endMs": 31083
+        },
+        {
+          "text": "later.",
+          "startMs": 31083,
+          "endMs": 31723
+        },
+        {
+          "text": "Did",
+          "startMs": 31883,
+          "endMs": 32083
+        },
+        {
+          "text": "he",
+          "startMs": 32083,
+          "endMs": 32163
+        },
+        {
+          "text": "get",
+          "startMs": 32163,
+          "endMs": 32363
+        },
+        {
+          "text": "you,",
+          "startMs": 32363,
+          "endMs": 32523
+        },
+        {
+          "text": "too?",
+          "startMs": 32523,
+          "endMs": 33043
+        },
+        {
+          "text": "Your",
+          "startMs": 33163,
+          "endMs": 33403
+        },
+        {
+          "text": "hand",
+          "startMs": 33403,
+          "endMs": 33643
+        },
+        {
+          "text": "is",
+          "startMs": 33643,
+          "endMs": 33763
+        },
+        {
+          "text": "bleeding.",
+          "startMs": 33763,
+          "endMs": 34283
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "small",
+      "text": "Oh. I didn't even feel that. I must have put my hand between them.",
+      "direction": "surprised",
+      "startMs": 34283,
+      "endMs": 39003,
+      "words": [
+        {
+          "text": "Oh.",
+          "startMs": 34283,
+          "endMs": 35003
+        },
+        {
+          "text": "I",
+          "startMs": 35003,
+          "endMs": 35243
+        },
+        {
+          "text": "didn't",
+          "startMs": 35243,
+          "endMs": 35563
+        },
+        {
+          "text": "even",
+          "startMs": 35563,
+          "endMs": 35803
+        },
+        {
+          "text": "feel",
+          "startMs": 35803,
+          "endMs": 36123
+        },
+        {
+          "text": "that.",
+          "startMs": 36123,
+          "endMs": 36763
+        },
+        {
+          "text": "I",
+          "startMs": 36803,
+          "endMs": 37002
+        },
+        {
+          "text": "must",
+          "startMs": 37002,
+          "endMs": 37323
+        },
+        {
+          "text": "have",
+          "startMs": 37323,
+          "endMs": 37483
+        },
+        {
+          "text": "put",
+          "startMs": 37483,
+          "endMs": 37602
+        },
+        {
+          "text": "my",
+          "startMs": 37602,
+          "endMs": 37763
+        },
+        {
+          "text": "hand",
+          "startMs": 37763,
+          "endMs": 38082
+        },
+        {
+          "text": "between",
+          "startMs": 38082,
+          "endMs": 38563
+        },
+        {
+          "text": "them.",
+          "startMs": 38563,
+          "endMs": 39003
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "big",
+      "text": "Then you should wash that right away with soap and water, and have a doctor look at it. There's a sink by the gate.",
+      "startMs": 38963,
+      "endMs": 44563,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 38963,
+          "endMs": 39123
+        },
+        {
+          "text": "you",
+          "startMs": 39123,
+          "endMs": 39203
+        },
+        {
+          "text": "should",
+          "startMs": 39203,
+          "endMs": 39443
+        },
+        {
+          "text": "wash",
+          "startMs": 39443,
+          "endMs": 39683
+        },
+        {
+          "text": "that",
+          "startMs": 39683,
+          "endMs": 39923
+        },
+        {
+          "text": "right",
+          "startMs": 39923,
+          "endMs": 40163
+        },
+        {
+          "text": "away",
+          "startMs": 40163,
+          "endMs": 40403
+        },
+        {
+          "text": "with",
+          "startMs": 40403,
+          "endMs": 40563
+        },
+        {
+          "text": "soap",
+          "startMs": 40563,
+          "endMs": 40843
+        },
+        {
+          "text": "and",
+          "startMs": 40843,
+          "endMs": 40962
+        },
+        {
+          "text": "water,",
+          "startMs": 40962,
+          "endMs": 41483
+        },
+        {
+          "text": "and",
+          "startMs": 41523,
+          "endMs": 41722
+        },
+        {
+          "text": "have",
+          "startMs": 41722,
+          "endMs": 41882
+        },
+        {
+          "text": "a",
+          "startMs": 41882,
+          "endMs": 41963
+        },
+        {
+          "text": "doctor",
+          "startMs": 41963,
+          "endMs": 42362
+        },
+        {
+          "text": "look",
+          "startMs": 42362,
+          "endMs": 42563
+        },
+        {
+          "text": "at",
+          "startMs": 42563,
+          "endMs": 42722
+        },
+        {
+          "text": "it.",
+          "startMs": 42722,
+          "endMs": 42963
+        },
+        {
+          "text": "There's",
+          "startMs": 43123,
+          "endMs": 43403
+        },
+        {
+          "text": "a",
+          "startMs": 43403,
+          "endMs": 43443
+        },
+        {
+          "text": "sink",
+          "startMs": 43443,
+          "endMs": 43803
+        },
+        {
+          "text": "by",
+          "startMs": 43803,
+          "endMs": 43923
+        },
+        {
+          "text": "the",
+          "startMs": 43923,
+          "endMs": 44043
+        },
+        {
+          "text": "gate.",
+          "startMs": 44043,
+          "endMs": 44563
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "small",
+      "text": "I will. But I need to know something first. Has he had his rabies shot?",
+      "key": true,
+      "startMs": 44643,
+      "endMs": 50403,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 44643,
+          "endMs": 44883
+        },
+        {
+          "text": "will.",
+          "startMs": 44883,
+          "endMs": 45683
+        },
+        {
+          "text": "But",
+          "startMs": 45883,
+          "endMs": 46123
+        },
+        {
+          "text": "I",
+          "startMs": 46123,
+          "endMs": 46243
+        },
+        {
+          "text": "need",
+          "startMs": 46243,
+          "endMs": 46562
+        },
+        {
+          "text": "to",
+          "startMs": 46562,
+          "endMs": 46723
+        },
+        {
+          "text": "know",
+          "startMs": 46723,
+          "endMs": 46962
+        },
+        {
+          "text": "something",
+          "startMs": 46962,
+          "endMs": 47402
+        },
+        {
+          "text": "first.",
+          "startMs": 47402,
+          "endMs": 48362
+        },
+        {
+          "text": "Has",
+          "startMs": 48482,
+          "endMs": 48803
+        },
+        {
+          "text": "he",
+          "startMs": 48803,
+          "endMs": 49003
+        },
+        {
+          "text": "had",
+          "startMs": 49003,
+          "endMs": 49163
+        },
+        {
+          "text": "his",
+          "startMs": 49163,
+          "endMs": 49363
+        },
+        {
+          "text": "rabies",
+          "startMs": 49363,
+          "endMs": 49803
+        },
+        {
+          "text": "shot?",
+          "startMs": 49803,
+          "endMs": 50403
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "big",
+      "text": "Yes, in April. I can show you the record on my phone. Here, take a picture of it, and of my license, too.",
+      "startMs": 50403,
+      "endMs": 56763,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 50403,
+          "endMs": 51003
+        },
+        {
+          "text": "in",
+          "startMs": 51003,
+          "endMs": 51083
+        },
+        {
+          "text": "April.",
+          "startMs": 51083,
+          "endMs": 51763
+        },
+        {
+          "text": "I",
+          "startMs": 52003,
+          "endMs": 52163
+        },
+        {
+          "text": "can",
+          "startMs": 52163,
+          "endMs": 52323
+        },
+        {
+          "text": "show",
+          "startMs": 52323,
+          "endMs": 52483
+        },
+        {
+          "text": "you",
+          "startMs": 52483,
+          "endMs": 52603
+        },
+        {
+          "text": "the",
+          "startMs": 52603,
+          "endMs": 52722
+        },
+        {
+          "text": "record",
+          "startMs": 52722,
+          "endMs": 53003
+        },
+        {
+          "text": "on",
+          "startMs": 53003,
+          "endMs": 53083
+        },
+        {
+          "text": "my",
+          "startMs": 53083,
+          "endMs": 53242
+        },
+        {
+          "text": "phone.",
+          "startMs": 53242,
+          "endMs": 53682
+        },
+        {
+          "text": "Here,",
+          "startMs": 53762,
+          "endMs": 54322
+        },
+        {
+          "text": "take",
+          "startMs": 54362,
+          "endMs": 54563
+        },
+        {
+          "text": "a",
+          "startMs": 54563,
+          "endMs": 54643
+        },
+        {
+          "text": "picture",
+          "startMs": 54643,
+          "endMs": 54963
+        },
+        {
+          "text": "of",
+          "startMs": 54963,
+          "endMs": 55083
+        },
+        {
+          "text": "it,",
+          "startMs": 55083,
+          "endMs": 55283
+        },
+        {
+          "text": "and",
+          "startMs": 55363,
+          "endMs": 55563
+        },
+        {
+          "text": "of",
+          "startMs": 55563,
+          "endMs": 55683
+        },
+        {
+          "text": "my",
+          "startMs": 55683,
+          "endMs": 55843
+        },
+        {
+          "text": "license,",
+          "startMs": 55843,
+          "endMs": 56283
+        },
+        {
+          "text": "too.",
+          "startMs": 56283,
+          "endMs": 56763
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "small",
+      "text": "Thank you. I'm going straight to the vet from here. This is going to cost me hundreds of dollars.",
+      "startMs": 56923,
+      "endMs": 63683,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 56923,
+          "endMs": 57323
+        },
+        {
+          "text": "you.",
+          "startMs": 57323,
+          "endMs": 58043
+        },
+        {
+          "text": "I'm",
+          "startMs": 58043,
+          "endMs": 58283
+        },
+        {
+          "text": "going",
+          "startMs": 58283,
+          "endMs": 58563
+        },
+        {
+          "text": "straight",
+          "startMs": 58563,
+          "endMs": 59162
+        },
+        {
+          "text": "to",
+          "startMs": 59162,
+          "endMs": 59242
+        },
+        {
+          "text": "the",
+          "startMs": 59242,
+          "endMs": 59403
+        },
+        {
+          "text": "vet",
+          "startMs": 59403,
+          "endMs": 59682
+        },
+        {
+          "text": "from",
+          "startMs": 59682,
+          "endMs": 59883
+        },
+        {
+          "text": "here.",
+          "startMs": 59883,
+          "endMs": 60762
+        },
+        {
+          "text": "This",
+          "startMs": 60843,
+          "endMs": 61163
+        },
+        {
+          "text": "is",
+          "startMs": 61163,
+          "endMs": 61283
+        },
+        {
+          "text": "going",
+          "startMs": 61283,
+          "endMs": 61523
+        },
+        {
+          "text": "to",
+          "startMs": 61523,
+          "endMs": 61643
+        },
+        {
+          "text": "cost",
+          "startMs": 61643,
+          "endMs": 62003
+        },
+        {
+          "text": "me",
+          "startMs": 62003,
+          "endMs": 62163
+        },
+        {
+          "text": "hundreds",
+          "startMs": 62163,
+          "endMs": 62803
+        },
+        {
+          "text": "of",
+          "startMs": 62803,
+          "endMs": 62923
+        },
+        {
+          "text": "dollars.",
+          "startMs": 62923,
+          "endMs": 63683
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "big",
+      "text": "Look, I think they both played a part. But my dog did the damage. Send me the vet bill, and I'll pay it.",
+      "direction": "hesitating",
+      "startMs": 64383,
+      "endMs": 70103,
+      "words": [
+        {
+          "text": "Look,",
+          "startMs": 64383,
+          "endMs": 64983
+        },
+        {
+          "text": "I",
+          "startMs": 64983,
+          "endMs": 65143
+        },
+        {
+          "text": "think",
+          "startMs": 65143,
+          "endMs": 65383
+        },
+        {
+          "text": "they",
+          "startMs": 65383,
+          "endMs": 65543
+        },
+        {
+          "text": "both",
+          "startMs": 65543,
+          "endMs": 65863
+        },
+        {
+          "text": "played",
+          "startMs": 65863,
+          "endMs": 66103
+        },
+        {
+          "text": "a",
+          "startMs": 66103,
+          "endMs": 66143
+        },
+        {
+          "text": "part.",
+          "startMs": 66143,
+          "endMs": 66662
+        },
+        {
+          "text": "But",
+          "startMs": 66702,
+          "endMs": 66903
+        },
+        {
+          "text": "my",
+          "startMs": 66903,
+          "endMs": 67063
+        },
+        {
+          "text": "dog",
+          "startMs": 67063,
+          "endMs": 67342
+        },
+        {
+          "text": "did",
+          "startMs": 67342,
+          "endMs": 67503
+        },
+        {
+          "text": "the",
+          "startMs": 67503,
+          "endMs": 67623
+        },
+        {
+          "text": "damage.",
+          "startMs": 67623,
+          "endMs": 68262
+        },
+        {
+          "text": "Send",
+          "startMs": 68302,
+          "endMs": 68583
+        },
+        {
+          "text": "me",
+          "startMs": 68583,
+          "endMs": 68703
+        },
+        {
+          "text": "the",
+          "startMs": 68703,
+          "endMs": 68823
+        },
+        {
+          "text": "vet",
+          "startMs": 68823,
+          "endMs": 69063
+        },
+        {
+          "text": "bill,",
+          "startMs": 69063,
+          "endMs": 69543
+        },
+        {
+          "text": "and",
+          "startMs": 69743,
+          "endMs": 70103
+        },
+        {
+          "text": "I'll",
+          "startMs": 70103,
+          "endMs": 70103
+        },
+        {
+          "text": "pay",
+          "startMs": 70103,
+          "endMs": 70103
+        },
+        {
+          "text": "it.",
+          "startMs": 70103,
+          "endMs": 70103
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "small",
+      "text": "All of it? Because I don't want to be chasing you for this in a month.",
+      "key": true,
+      "startMs": 70183,
+      "endMs": 74343,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 70183,
+          "endMs": 70423
+        },
+        {
+          "text": "of",
+          "startMs": 70423,
+          "endMs": 70583
+        },
+        {
+          "text": "it?",
+          "startMs": 70583,
+          "endMs": 71063
+        },
+        {
+          "text": "Because",
+          "startMs": 71103,
+          "endMs": 71543
+        },
+        {
+          "text": "I",
+          "startMs": 71543,
+          "endMs": 71663
+        },
+        {
+          "text": "don't",
+          "startMs": 71663,
+          "endMs": 71823
+        },
+        {
+          "text": "want",
+          "startMs": 71823,
+          "endMs": 71982
+        },
+        {
+          "text": "to",
+          "startMs": 71982,
+          "endMs": 72063
+        },
+        {
+          "text": "be",
+          "startMs": 72063,
+          "endMs": 72183
+        },
+        {
+          "text": "chasing",
+          "startMs": 72183,
+          "endMs": 72663
+        },
+        {
+          "text": "you",
+          "startMs": 72663,
+          "endMs": 72902
+        },
+        {
+          "text": "for",
+          "startMs": 72902,
+          "endMs": 73063
+        },
+        {
+          "text": "this",
+          "startMs": 73063,
+          "endMs": 73302
+        },
+        {
+          "text": "in",
+          "startMs": 73302,
+          "endMs": 73382
+        },
+        {
+          "text": "a",
+          "startMs": 73382,
+          "endMs": 73463
+        },
+        {
+          "text": "month.",
+          "startMs": 73463,
+          "endMs": 74343
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "big",
+      "text": "All of it. I'll put that in a text right now, so you have it in writing.",
+      "startMs": 74223,
+      "endMs": 77582,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 74223,
+          "endMs": 74423
+        },
+        {
+          "text": "of",
+          "startMs": 74423,
+          "endMs": 74543
+        },
+        {
+          "text": "it.",
+          "startMs": 74543,
+          "endMs": 74823
+        },
+        {
+          "text": "I'll",
+          "startMs": 75063,
+          "endMs": 75223
+        },
+        {
+          "text": "put",
+          "startMs": 75223,
+          "endMs": 75383
+        },
+        {
+          "text": "that",
+          "startMs": 75383,
+          "endMs": 75543
+        },
+        {
+          "text": "in",
+          "startMs": 75543,
+          "endMs": 75623
+        },
+        {
+          "text": "a",
+          "startMs": 75623,
+          "endMs": 75663
+        },
+        {
+          "text": "text",
+          "startMs": 75663,
+          "endMs": 76023
+        },
+        {
+          "text": "right",
+          "startMs": 76023,
+          "endMs": 76222
+        },
+        {
+          "text": "now,",
+          "startMs": 76222,
+          "endMs": 76502
+        },
+        {
+          "text": "so",
+          "startMs": 76502,
+          "endMs": 76622
+        },
+        {
+          "text": "you",
+          "startMs": 76622,
+          "endMs": 76783
+        },
+        {
+          "text": "have",
+          "startMs": 76783,
+          "endMs": 76982
+        },
+        {
+          "text": "it",
+          "startMs": 76982,
+          "endMs": 77062
+        },
+        {
+          "text": "in",
+          "startMs": 77062,
+          "endMs": 77142
+        },
+        {
+          "text": "writing.",
+          "startMs": 77142,
+          "endMs": 77582
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "small",
+      "text": "I appreciate that. I do still have to report it, since a person was bitten. I'm not doing it to punish you.",
+      "key": true,
+      "startMs": 77717,
+      "endMs": 84437,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 77717,
+          "endMs": 77837
+        },
+        {
+          "text": "appreciate",
+          "startMs": 77837,
+          "endMs": 78517
+        },
+        {
+          "text": "that.",
+          "startMs": 78517,
+          "endMs": 79077
+        },
+        {
+          "text": "I",
+          "startMs": 79157,
+          "endMs": 79357
+        },
+        {
+          "text": "do",
+          "startMs": 79357,
+          "endMs": 79597
+        },
+        {
+          "text": "still",
+          "startMs": 79597,
+          "endMs": 79916
+        },
+        {
+          "text": "have",
+          "startMs": 79916,
+          "endMs": 80077
+        },
+        {
+          "text": "to",
+          "startMs": 80077,
+          "endMs": 80157
+        },
+        {
+          "text": "report",
+          "startMs": 80157,
+          "endMs": 80516
+        },
+        {
+          "text": "it,",
+          "startMs": 80516,
+          "endMs": 80836
+        },
+        {
+          "text": "since",
+          "startMs": 80916,
+          "endMs": 81197
+        },
+        {
+          "text": "a",
+          "startMs": 81197,
+          "endMs": 81237
+        },
+        {
+          "text": "person",
+          "startMs": 81237,
+          "endMs": 81677
+        },
+        {
+          "text": "was",
+          "startMs": 81677,
+          "endMs": 81997
+        },
+        {
+          "text": "bitten.",
+          "startMs": 81997,
+          "endMs": 82477
+        },
+        {
+          "text": "I'm",
+          "startMs": 82717,
+          "endMs": 82997
+        },
+        {
+          "text": "not",
+          "startMs": 82997,
+          "endMs": 83277
+        },
+        {
+          "text": "doing",
+          "startMs": 83277,
+          "endMs": 83517
+        },
+        {
+          "text": "it",
+          "startMs": 83517,
+          "endMs": 83597
+        },
+        {
+          "text": "to",
+          "startMs": 83597,
+          "endMs": 83717
+        },
+        {
+          "text": "punish",
+          "startMs": 83717,
+          "endMs": 84077
+        },
+        {
+          "text": "you.",
+          "startMs": 84077,
+          "endMs": 84437
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "big",
+      "text": "I know. I'd do the same. And he won't be back here without a trainer and a muzzle. I hope she's okay. What's her name?",
+      "direction": "sighing",
+      "startMs": 84517,
+      "endMs": 90877,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 84517,
+          "endMs": 84637
+        },
+        {
+          "text": "know.",
+          "startMs": 84637,
+          "endMs": 85277
+        },
+        {
+          "text": "I'd",
+          "startMs": 85317,
+          "endMs": 85557
+        },
+        {
+          "text": "do",
+          "startMs": 85557,
+          "endMs": 85637
+        },
+        {
+          "text": "the",
+          "startMs": 85637,
+          "endMs": 85757
+        },
+        {
+          "text": "same.",
+          "startMs": 85757,
+          "endMs": 86397
+        },
+        {
+          "text": "And",
+          "startMs": 86397,
+          "endMs": 86597
+        },
+        {
+          "text": "he",
+          "startMs": 86597,
+          "endMs": 86677
+        },
+        {
+          "text": "won't",
+          "startMs": 86677,
+          "endMs": 86876
+        },
+        {
+          "text": "be",
+          "startMs": 86876,
+          "endMs": 86956
+        },
+        {
+          "text": "back",
+          "startMs": 86956,
+          "endMs": 87197
+        },
+        {
+          "text": "here",
+          "startMs": 87197,
+          "endMs": 87356
+        },
+        {
+          "text": "without",
+          "startMs": 87356,
+          "endMs": 87637
+        },
+        {
+          "text": "a",
+          "startMs": 87637,
+          "endMs": 87677
+        },
+        {
+          "text": "trainer",
+          "startMs": 87677,
+          "endMs": 88037
+        },
+        {
+          "text": "and",
+          "startMs": 88037,
+          "endMs": 88157
+        },
+        {
+          "text": "a",
+          "startMs": 88157,
+          "endMs": 88197
+        },
+        {
+          "text": "muzzle.",
+          "startMs": 88197,
+          "endMs": 88557
+        },
+        {
+          "text": "I",
+          "startMs": 88837,
+          "endMs": 88957
+        },
+        {
+          "text": "hope",
+          "startMs": 88957,
+          "endMs": 89157
+        },
+        {
+          "text": "she's",
+          "startMs": 89157,
+          "endMs": 89357
+        },
+        {
+          "text": "okay.",
+          "startMs": 89357,
+          "endMs": 89757
+        },
+        {
+          "text": "What's",
+          "startMs": 90117,
+          "endMs": 90397
+        },
+        {
+          "text": "her",
+          "startMs": 90397,
+          "endMs": 90517
+        },
+        {
+          "text": "name?",
+          "startMs": 90517,
+          "endMs": 90877
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Stay clear in an upsetting moment",
+    "Exchange important information",
+    "Agree on a fair solution"
+  ],
+  "preListening": [
+    "Should small and large dogs play together?",
+    "What would you do if two dogs started to fight?"
+  ],
+  "opinions": [
+    "The owner is always responsible for a dog.",
+    "A dog that bites once will bite again.",
+    "Reporting a bite is unkind."
+  ],
+  "vocabulary": [
+    {
+      "term": "bleeding",
+      "meaning": "Losing blood.",
+      "example": "She's bleeding!",
+      "kind": "word"
+    },
+    {
+      "term": "leash",
+      "meaning": "A rope or strap for holding a dog.",
+      "example": "Why wasn't he on a leash?",
+      "kind": "word"
+    },
+    {
+      "term": "grabbed",
+      "meaning": "Took something suddenly.",
+      "example": "And, in fairness, your dog ran up and grabbed his ball.",
+      "kind": "word"
+    },
+    {
+      "term": "excuse",
+      "meaning": "Give a reason to make something seem less bad.",
+      "example": "You're right, and I'm not trying to excuse it.",
+      "kind": "word"
+    },
+    {
+      "term": "rabies",
+      "meaning": "A deadly disease that animals can pass to people.",
+      "example": "Has he had his rabies shot?",
+      "kind": "word"
+    },
+    {
+      "term": "license",
+      "meaning": "An official card, such as the one that lets you drive.",
+      "example": "Here, take a picture of it, and of my license, too.",
+      "kind": "word"
+    },
+    {
+      "term": "damage",
+      "meaning": "Harm.",
+      "example": "But my dog did the damage.",
+      "kind": "word"
+    },
+    {
+      "term": "chasing",
+      "meaning": "Running after; trying hard to get something from.",
+      "example": "Because I don't want to be chasing you for this in a month.",
+      "kind": "word"
+    },
+    {
+      "term": "report",
+      "meaning": "Tell an office about something officially.",
+      "example": "I do still have to report it, since a person was bitten.",
+      "kind": "word"
+    },
+    {
+      "term": "punish",
+      "meaning": "Make someone suffer for doing something bad.",
+      "example": "I'm not doing it to punish you.",
+      "kind": "word"
+    },
+    {
+      "term": "muzzle",
+      "meaning": "A cover that stops a dog from biting.",
+      "example": "And he won't be back here without a trainer and a muzzle.",
+      "kind": "word"
+    },
+    {
+      "term": "in fairness",
+      "meaning": "Used to add something true about the other side.",
+      "example": "And, in fairness, your dog ran up and grabbed his ball.",
+      "kind": "idiom"
+    },
+    {
+      "term": "played a part",
+      "meaning": "Was one of the reasons for something.",
+      "example": "Look, I think they both played a part.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Rodrigo say Annette's dog did?",
+      "choices": [
+        "Bit his dog first",
+        "Took his dog's ball",
+        "Barked all day",
+        "Ran out of the gate"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What does he tell Annette to do about her hand?",
+      "choices": [
+        "Ignore it",
+        "Put ice on it",
+        "Wash it and see a doctor",
+        "Go home and rest"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "How does Rodrigo offer to make things right?",
+      "choices": [
+        "He'll pay half",
+        "He'll buy her a new dog",
+        "He'll leave town",
+        "He'll pay the whole vet bill"
+      ],
+      "answer": 3,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "Why will Annette report the bite?",
+      "choices": [
+        "Because a person was bitten",
+        "To punish Rodrigo",
+        "To get money",
+        "Because the vet told her to"
+      ],
+      "answer": 0,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "Someone offers to pay for damage. You want to be sure. What do you say?",
+      "choices": [
+        "I don't believe a word you say.",
+        "Thank you. Could you put that in writing?",
+        "Forget about it. Goodbye."
+      ],
+      "answer": 1,
+      "lineId": "l12",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "After a dog bite",
+      "body": "Health officials advise washing a bite well with soap and water, and seeing a doctor, even for a small wound. Ask for proof of the dog's rabies shot.",
+      "lineId": "l8"
+    },
+    {
+      "title": "Care first, blame later",
+      "body": "\"Let's look after her first and argue later\" cools down the moment and shows responsibility.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Saying \"but my dog did the damage\"",
+      "body": "Rodrigo gives his view and still accepts responsibility. The second half of the sentence is the part people remember.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Practice: \"In fairness, …\" to add a point for the other side.",
+    "Ask someone to confirm a promise in writing."
+  ],
+  "retell": {
+    "prompt": "Tell your family what happened at the dog park.",
+    "keyPoints": [
+      "the big dog bit her ear",
+      "my hand was bleeding, too",
+      "he had his rabies shot in April",
+      "he'll pay the whole vet bill"
+    ]
+  },
+  "investigation": [
+    "Find the rules at a dog park near you.",
+    "Learn how to report an animal bite where you live."
+  ],
+  "related": [
+    "insurance-adjuster",
+    "community-garden-plan"
+  ],
+  "durationMs": 90753
+}

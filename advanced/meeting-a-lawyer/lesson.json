@@ -1,0 +1,2062 @@
+{
+  "id": "meeting-a-lawyer",
+  "title": "Before You Sign",
+  "level": "advanced",
+  "topicId": "money-services",
+  "summary": "A baker meets a lawyer about a contract that looks too good.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "A tidy law office above a flower shop."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "lawyer",
+      "name": "Ms. Tran",
+      "voice": "en-US-JennyNeural",
+      "role": "Lawyer"
+    },
+    {
+      "id": "baker",
+      "name": "Gabriel",
+      "voice": "en-US-GuyNeural",
+      "role": "Bakery Owner"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "lawyer",
+      "text": "Come in, Gabriel. Before we start, this first half hour is free, and nothing you tell me leaves this room. So, what's going on?",
+      "startMs": 30,
+      "endMs": 8590,
+      "words": [
+        {
+          "text": "Come",
+          "startMs": 30,
+          "endMs": 310
+        },
+        {
+          "text": "in,",
+          "startMs": 310,
+          "endMs": 430
+        },
+        {
+          "text": "Gabriel.",
+          "startMs": 430,
+          "endMs": 1150
+        },
+        {
+          "text": "Before",
+          "startMs": 1310,
+          "endMs": 1630
+        },
+        {
+          "text": "we",
+          "startMs": 1630,
+          "endMs": 1750
+        },
+        {
+          "text": "start,",
+          "startMs": 1750,
+          "endMs": 2150
+        },
+        {
+          "text": "this",
+          "startMs": 2309,
+          "endMs": 2590
+        },
+        {
+          "text": "first",
+          "startMs": 2590,
+          "endMs": 2909
+        },
+        {
+          "text": "half",
+          "startMs": 2909,
+          "endMs": 3070
+        },
+        {
+          "text": "hour",
+          "startMs": 3070,
+          "endMs": 3389
+        },
+        {
+          "text": "is",
+          "startMs": 3389,
+          "endMs": 3590
+        },
+        {
+          "text": "free,",
+          "startMs": 3590,
+          "endMs": 4310
+        },
+        {
+          "text": "and",
+          "startMs": 4310,
+          "endMs": 4870
+        },
+        {
+          "text": "nothing",
+          "startMs": 4870,
+          "endMs": 5390
+        },
+        {
+          "text": "you",
+          "startMs": 5390,
+          "endMs": 5550
+        },
+        {
+          "text": "tell",
+          "startMs": 5550,
+          "endMs": 5790
+        },
+        {
+          "text": "me",
+          "startMs": 5790,
+          "endMs": 5950
+        },
+        {
+          "text": "leaves",
+          "startMs": 5950,
+          "endMs": 6190
+        },
+        {
+          "text": "this",
+          "startMs": 6190,
+          "endMs": 6430
+        },
+        {
+          "text": "room.",
+          "startMs": 6430,
+          "endMs": 7030
+        },
+        {
+          "text": "So,",
+          "startMs": 7110,
+          "endMs": 7710
+        },
+        {
+          "text": "what's",
+          "startMs": 7710,
+          "endMs": 7990
+        },
+        {
+          "text": "going",
+          "startMs": 7990,
+          "endMs": 8229
+        },
+        {
+          "text": "on?",
+          "startMs": 8229,
+          "endMs": 8590
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "baker",
+      "text": "Thanks for seeing me. A grocery chain wants to sell my bread in forty stores. They sent me this contract, and they want it signed by Friday.",
+      "key": true,
+      "startMs": 8563,
+      "endMs": 15443,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 8563,
+          "endMs": 8803
+        },
+        {
+          "text": "for",
+          "startMs": 8803,
+          "endMs": 8923
+        },
+        {
+          "text": "seeing",
+          "startMs": 8923,
+          "endMs": 9243
+        },
+        {
+          "text": "me.",
+          "startMs": 9243,
+          "endMs": 9563
+        },
+        {
+          "text": "A",
+          "startMs": 9643,
+          "endMs": 9803
+        },
+        {
+          "text": "grocery",
+          "startMs": 9803,
+          "endMs": 10163
+        },
+        {
+          "text": "chain",
+          "startMs": 10163,
+          "endMs": 10403
+        },
+        {
+          "text": "wants",
+          "startMs": 10403,
+          "endMs": 10603
+        },
+        {
+          "text": "to",
+          "startMs": 10603,
+          "endMs": 10683
+        },
+        {
+          "text": "sell",
+          "startMs": 10683,
+          "endMs": 10922
+        },
+        {
+          "text": "my",
+          "startMs": 10922,
+          "endMs": 11083
+        },
+        {
+          "text": "bread",
+          "startMs": 11083,
+          "endMs": 11322
+        },
+        {
+          "text": "in",
+          "startMs": 11322,
+          "endMs": 11442
+        },
+        {
+          "text": "forty",
+          "startMs": 11442,
+          "endMs": 11763
+        },
+        {
+          "text": "stores.",
+          "startMs": 11763,
+          "endMs": 12322
+        },
+        {
+          "text": "They",
+          "startMs": 12563,
+          "endMs": 12763
+        },
+        {
+          "text": "sent",
+          "startMs": 12763,
+          "endMs": 12923
+        },
+        {
+          "text": "me",
+          "startMs": 12923,
+          "endMs": 13003
+        },
+        {
+          "text": "this",
+          "startMs": 13003,
+          "endMs": 13163
+        },
+        {
+          "text": "contract,",
+          "startMs": 13163,
+          "endMs": 13843
+        },
+        {
+          "text": "and",
+          "startMs": 13883,
+          "endMs": 14003
+        },
+        {
+          "text": "they",
+          "startMs": 14003,
+          "endMs": 14163
+        },
+        {
+          "text": "want",
+          "startMs": 14163,
+          "endMs": 14323
+        },
+        {
+          "text": "it",
+          "startMs": 14323,
+          "endMs": 14403
+        },
+        {
+          "text": "signed",
+          "startMs": 14403,
+          "endMs": 14683
+        },
+        {
+          "text": "by",
+          "startMs": 14683,
+          "endMs": 14803
+        },
+        {
+          "text": "Friday.",
+          "startMs": 14803,
+          "endMs": 15443
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "lawyer",
+      "text": "That's exciting. It's also fast. Have you agreed to anything yet, on the phone or in an email?",
+      "startMs": 15403,
+      "endMs": 21083,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 15403,
+          "endMs": 15643
+        },
+        {
+          "text": "exciting.",
+          "startMs": 15643,
+          "endMs": 16483
+        },
+        {
+          "text": "It's",
+          "startMs": 16483,
+          "endMs": 16723
+        },
+        {
+          "text": "also",
+          "startMs": 16723,
+          "endMs": 17003
+        },
+        {
+          "text": "fast.",
+          "startMs": 17003,
+          "endMs": 17883
+        },
+        {
+          "text": "Have",
+          "startMs": 17883,
+          "endMs": 18122
+        },
+        {
+          "text": "you",
+          "startMs": 18122,
+          "endMs": 18242
+        },
+        {
+          "text": "agreed",
+          "startMs": 18242,
+          "endMs": 18483
+        },
+        {
+          "text": "to",
+          "startMs": 18483,
+          "endMs": 18563
+        },
+        {
+          "text": "anything",
+          "startMs": 18563,
+          "endMs": 19043
+        },
+        {
+          "text": "yet,",
+          "startMs": 19043,
+          "endMs": 19322
+        },
+        {
+          "text": "on",
+          "startMs": 19363,
+          "endMs": 19523
+        },
+        {
+          "text": "the",
+          "startMs": 19523,
+          "endMs": 19643
+        },
+        {
+          "text": "phone",
+          "startMs": 19643,
+          "endMs": 20083
+        },
+        {
+          "text": "or",
+          "startMs": 20083,
+          "endMs": 20363
+        },
+        {
+          "text": "in",
+          "startMs": 20363,
+          "endMs": 20443
+        },
+        {
+          "text": "an",
+          "startMs": 20443,
+          "endMs": 20563
+        },
+        {
+          "text": "email?",
+          "startMs": 20563,
+          "endMs": 21083
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "baker",
+      "text": "No. I said that I was interested and that I needed time to read it. All nineteen pages of it.",
+      "startMs": 21097,
+      "endMs": 26057,
+      "words": [
+        {
+          "text": "No.",
+          "startMs": 21097,
+          "endMs": 21617
+        },
+        {
+          "text": "I",
+          "startMs": 21777,
+          "endMs": 21897
+        },
+        {
+          "text": "said",
+          "startMs": 21897,
+          "endMs": 22177
+        },
+        {
+          "text": "that",
+          "startMs": 22177,
+          "endMs": 22337
+        },
+        {
+          "text": "I",
+          "startMs": 22337,
+          "endMs": 22377
+        },
+        {
+          "text": "was",
+          "startMs": 22377,
+          "endMs": 22497
+        },
+        {
+          "text": "interested",
+          "startMs": 22497,
+          "endMs": 23137
+        },
+        {
+          "text": "and",
+          "startMs": 23177,
+          "endMs": 23297
+        },
+        {
+          "text": "that",
+          "startMs": 23297,
+          "endMs": 23456
+        },
+        {
+          "text": "I",
+          "startMs": 23456,
+          "endMs": 23496
+        },
+        {
+          "text": "needed",
+          "startMs": 23496,
+          "endMs": 23737
+        },
+        {
+          "text": "time",
+          "startMs": 23737,
+          "endMs": 23936
+        },
+        {
+          "text": "to",
+          "startMs": 23936,
+          "endMs": 24056
+        },
+        {
+          "text": "read",
+          "startMs": 24056,
+          "endMs": 24257
+        },
+        {
+          "text": "it.",
+          "startMs": 24257,
+          "endMs": 24496
+        },
+        {
+          "text": "All",
+          "startMs": 24657,
+          "endMs": 24817
+        },
+        {
+          "text": "nineteen",
+          "startMs": 24817,
+          "endMs": 25297
+        },
+        {
+          "text": "pages",
+          "startMs": 25297,
+          "endMs": 25697
+        },
+        {
+          "text": "of",
+          "startMs": 25697,
+          "endMs": 25817
+        },
+        {
+          "text": "it.",
+          "startMs": 25817,
+          "endMs": 26057
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "lawyer",
+      "text": "Good. You'd be surprised how many people come to me after they've signed. What worries you the most?",
+      "startMs": 26030,
+      "endMs": 31990,
+      "words": [
+        {
+          "text": "Good.",
+          "startMs": 26030,
+          "endMs": 26670
+        },
+        {
+          "text": "You'd",
+          "startMs": 26870,
+          "endMs": 27070
+        },
+        {
+          "text": "be",
+          "startMs": 27070,
+          "endMs": 27190
+        },
+        {
+          "text": "surprised",
+          "startMs": 27190,
+          "endMs": 27710
+        },
+        {
+          "text": "how",
+          "startMs": 27710,
+          "endMs": 27870
+        },
+        {
+          "text": "many",
+          "startMs": 27870,
+          "endMs": 28070
+        },
+        {
+          "text": "people",
+          "startMs": 28070,
+          "endMs": 28389
+        },
+        {
+          "text": "come",
+          "startMs": 28389,
+          "endMs": 28630
+        },
+        {
+          "text": "to",
+          "startMs": 28630,
+          "endMs": 28750
+        },
+        {
+          "text": "me",
+          "startMs": 28750,
+          "endMs": 28869
+        },
+        {
+          "text": "after",
+          "startMs": 28869,
+          "endMs": 29150
+        },
+        {
+          "text": "they've",
+          "startMs": 29150,
+          "endMs": 29429
+        },
+        {
+          "text": "signed.",
+          "startMs": 29429,
+          "endMs": 30030
+        },
+        {
+          "text": "What",
+          "startMs": 30510,
+          "endMs": 30790
+        },
+        {
+          "text": "worries",
+          "startMs": 30790,
+          "endMs": 31150
+        },
+        {
+          "text": "you",
+          "startMs": 31150,
+          "endMs": 31270
+        },
+        {
+          "text": "the",
+          "startMs": 31270,
+          "endMs": 31390
+        },
+        {
+          "text": "most?",
+          "startMs": 31390,
+          "endMs": 31990
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "baker",
+      "text": "Page eleven. If I'm reading it right, I couldn't sell to anyone else for three years. Is that normal?",
+      "key": true,
+      "startMs": 32030,
+      "endMs": 37710,
+      "words": [
+        {
+          "text": "Page",
+          "startMs": 32030,
+          "endMs": 32230
+        },
+        {
+          "text": "eleven.",
+          "startMs": 32230,
+          "endMs": 32790
+        },
+        {
+          "text": "If",
+          "startMs": 33070,
+          "endMs": 33310
+        },
+        {
+          "text": "I'm",
+          "startMs": 33310,
+          "endMs": 33430
+        },
+        {
+          "text": "reading",
+          "startMs": 33430,
+          "endMs": 33710
+        },
+        {
+          "text": "it",
+          "startMs": 33710,
+          "endMs": 33790
+        },
+        {
+          "text": "right,",
+          "startMs": 33790,
+          "endMs": 34150
+        },
+        {
+          "text": "I",
+          "startMs": 34190,
+          "endMs": 34349
+        },
+        {
+          "text": "couldn't",
+          "startMs": 34349,
+          "endMs": 34710
+        },
+        {
+          "text": "sell",
+          "startMs": 34710,
+          "endMs": 34949
+        },
+        {
+          "text": "to",
+          "startMs": 34949,
+          "endMs": 35030
+        },
+        {
+          "text": "anyone",
+          "startMs": 35030,
+          "endMs": 35469
+        },
+        {
+          "text": "else",
+          "startMs": 35469,
+          "endMs": 35670
+        },
+        {
+          "text": "for",
+          "startMs": 35670,
+          "endMs": 35829
+        },
+        {
+          "text": "three",
+          "startMs": 35829,
+          "endMs": 36150
+        },
+        {
+          "text": "years.",
+          "startMs": 36150,
+          "endMs": 36670
+        },
+        {
+          "text": "Is",
+          "startMs": 36870,
+          "endMs": 37030
+        },
+        {
+          "text": "that",
+          "startMs": 37030,
+          "endMs": 37230
+        },
+        {
+          "text": "normal?",
+          "startMs": 37230,
+          "endMs": 37710
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "lawyer",
+      "text": "It's common to ask for it, but that doesn't mean you have to accept it. What share of your sales comes from other customers now?",
+      "startMs": 37630,
+      "endMs": 43990,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 37630,
+          "endMs": 37870
+        },
+        {
+          "text": "common",
+          "startMs": 37870,
+          "endMs": 38150
+        },
+        {
+          "text": "to",
+          "startMs": 38150,
+          "endMs": 38230
+        },
+        {
+          "text": "ask",
+          "startMs": 38230,
+          "endMs": 38510
+        },
+        {
+          "text": "for",
+          "startMs": 38510,
+          "endMs": 38710
+        },
+        {
+          "text": "it,",
+          "startMs": 38710,
+          "endMs": 38830
+        },
+        {
+          "text": "but",
+          "startMs": 38830,
+          "endMs": 39030
+        },
+        {
+          "text": "that",
+          "startMs": 39030,
+          "endMs": 40230
+        },
+        {
+          "text": "doesn't",
+          "startMs": 40230,
+          "endMs": 40909
+        },
+        {
+          "text": "mean",
+          "startMs": 41150,
+          "endMs": 41429
+        },
+        {
+          "text": "you",
+          "startMs": 41429,
+          "endMs": 41870
+        },
+        {
+          "text": "have",
+          "startMs": 41870,
+          "endMs": 42350
+        },
+        {
+          "text": "to",
+          "startMs": 42470,
+          "endMs": 42870
+        },
+        {
+          "text": "accept",
+          "startMs": 42910,
+          "endMs": 43510
+        },
+        {
+          "text": "it.",
+          "startMs": 43550,
+          "endMs": 43630
+        },
+        {
+          "text": "What",
+          "startMs": 43630,
+          "endMs": 43990
+        },
+        {
+          "text": "share",
+          "startMs": 43990,
+          "endMs": 43990
+        },
+        {
+          "text": "of",
+          "startMs": 43990,
+          "endMs": 43990
+        },
+        {
+          "text": "your",
+          "startMs": 43990,
+          "endMs": 43990
+        },
+        {
+          "text": "sales",
+          "startMs": 43990,
+          "endMs": 43990
+        },
+        {
+          "text": "comes",
+          "startMs": 43990,
+          "endMs": 43990
+        },
+        {
+          "text": "from",
+          "startMs": 43990,
+          "endMs": 43990
+        },
+        {
+          "text": "other",
+          "startMs": 43990,
+          "endMs": 43990
+        },
+        {
+          "text": "customers",
+          "startMs": 43990,
+          "endMs": 43990
+        },
+        {
+          "text": "now?",
+          "startMs": 43990,
+          "endMs": 43990
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "baker",
+      "text": "About sixty percent. Restaurants, mostly. If I lost them and the chain dropped me, I'd be finished.",
+      "startMs": 43897,
+      "endMs": 49937,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 43897,
+          "endMs": 44217
+        },
+        {
+          "text": "sixty",
+          "startMs": 44217,
+          "endMs": 44537
+        },
+        {
+          "text": "percent.",
+          "startMs": 44537,
+          "endMs": 45217
+        },
+        {
+          "text": "Restaurants,",
+          "startMs": 45377,
+          "endMs": 46057
+        },
+        {
+          "text": "mostly.",
+          "startMs": 46057,
+          "endMs": 46736
+        },
+        {
+          "text": "If",
+          "startMs": 46856,
+          "endMs": 47097
+        },
+        {
+          "text": "I",
+          "startMs": 47097,
+          "endMs": 47216
+        },
+        {
+          "text": "lost",
+          "startMs": 47216,
+          "endMs": 47497
+        },
+        {
+          "text": "them",
+          "startMs": 47497,
+          "endMs": 47856
+        },
+        {
+          "text": "and",
+          "startMs": 47856,
+          "endMs": 47977
+        },
+        {
+          "text": "the",
+          "startMs": 47977,
+          "endMs": 48097
+        },
+        {
+          "text": "chain",
+          "startMs": 48097,
+          "endMs": 48377
+        },
+        {
+          "text": "dropped",
+          "startMs": 48377,
+          "endMs": 48697
+        },
+        {
+          "text": "me,",
+          "startMs": 48697,
+          "endMs": 49017
+        },
+        {
+          "text": "I'd",
+          "startMs": 49057,
+          "endMs": 49257
+        },
+        {
+          "text": "be",
+          "startMs": 49257,
+          "endMs": 49377
+        },
+        {
+          "text": "finished.",
+          "startMs": 49377,
+          "endMs": 49937
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "lawyer",
+      "text": "And they could drop you. Look at page fourteen. They can end the agreement with thirty days' notice, and you can't.",
+      "startMs": 49937,
+      "endMs": 56257,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 49937,
+          "endMs": 50177
+        },
+        {
+          "text": "they",
+          "startMs": 50177,
+          "endMs": 50337
+        },
+        {
+          "text": "could",
+          "startMs": 50337,
+          "endMs": 50537
+        },
+        {
+          "text": "drop",
+          "startMs": 50537,
+          "endMs": 50777
+        },
+        {
+          "text": "you.",
+          "startMs": 50777,
+          "endMs": 51217
+        },
+        {
+          "text": "Look",
+          "startMs": 51297,
+          "endMs": 51537
+        },
+        {
+          "text": "at",
+          "startMs": 51537,
+          "endMs": 51617
+        },
+        {
+          "text": "page",
+          "startMs": 51617,
+          "endMs": 51896
+        },
+        {
+          "text": "fourteen.",
+          "startMs": 51896,
+          "endMs": 52617
+        },
+        {
+          "text": "They",
+          "startMs": 52656,
+          "endMs": 52856
+        },
+        {
+          "text": "can",
+          "startMs": 52856,
+          "endMs": 53057
+        },
+        {
+          "text": "end",
+          "startMs": 53097,
+          "endMs": 53296
+        },
+        {
+          "text": "the",
+          "startMs": 53296,
+          "endMs": 53457
+        },
+        {
+          "text": "agreement",
+          "startMs": 53457,
+          "endMs": 53897
+        },
+        {
+          "text": "with",
+          "startMs": 53897,
+          "endMs": 54177
+        },
+        {
+          "text": "thirty",
+          "startMs": 54177,
+          "endMs": 54537
+        },
+        {
+          "text": "days'",
+          "startMs": 54537,
+          "endMs": 54817
+        },
+        {
+          "text": "notice,",
+          "startMs": 54817,
+          "endMs": 55337
+        },
+        {
+          "text": "and",
+          "startMs": 55417,
+          "endMs": 55657
+        },
+        {
+          "text": "you",
+          "startMs": 55657,
+          "endMs": 55777
+        },
+        {
+          "text": "can't.",
+          "startMs": 55777,
+          "endMs": 56257
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "baker",
+      "text": "So I'd be tied to them, but they wouldn't be tied to me. I completely missed that.",
+      "direction": "sighing",
+      "startMs": 56297,
+      "endMs": 60857,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 56297,
+          "endMs": 56537
+        },
+        {
+          "text": "I'd",
+          "startMs": 56537,
+          "endMs": 56657
+        },
+        {
+          "text": "be",
+          "startMs": 56657,
+          "endMs": 56777
+        },
+        {
+          "text": "tied",
+          "startMs": 56777,
+          "endMs": 57057
+        },
+        {
+          "text": "to",
+          "startMs": 57057,
+          "endMs": 57137
+        },
+        {
+          "text": "them,",
+          "startMs": 57137,
+          "endMs": 57737
+        },
+        {
+          "text": "but",
+          "startMs": 57817,
+          "endMs": 57897
+        },
+        {
+          "text": "they",
+          "startMs": 57897,
+          "endMs": 58057
+        },
+        {
+          "text": "wouldn't",
+          "startMs": 58057,
+          "endMs": 58377
+        },
+        {
+          "text": "be",
+          "startMs": 58377,
+          "endMs": 58457
+        },
+        {
+          "text": "tied",
+          "startMs": 58457,
+          "endMs": 58656
+        },
+        {
+          "text": "to",
+          "startMs": 58656,
+          "endMs": 58777
+        },
+        {
+          "text": "me.",
+          "startMs": 58777,
+          "endMs": 59377
+        },
+        {
+          "text": "I",
+          "startMs": 59457,
+          "endMs": 59656
+        },
+        {
+          "text": "completely",
+          "startMs": 59656,
+          "endMs": 60216
+        },
+        {
+          "text": "missed",
+          "startMs": 60216,
+          "endMs": 60457
+        },
+        {
+          "text": "that.",
+          "startMs": 60457,
+          "endMs": 60857
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "lawyer",
+      "text": "It's written so that you'd miss it. Now, I can't promise they'll change it, but both of those points are worth pushing back on.",
+      "startMs": 60830,
+      "endMs": 67710,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 60830,
+          "endMs": 61030
+        },
+        {
+          "text": "written",
+          "startMs": 61030,
+          "endMs": 61310
+        },
+        {
+          "text": "so",
+          "startMs": 61310,
+          "endMs": 61390
+        },
+        {
+          "text": "that",
+          "startMs": 61390,
+          "endMs": 61550
+        },
+        {
+          "text": "you'd",
+          "startMs": 61550,
+          "endMs": 61750
+        },
+        {
+          "text": "miss",
+          "startMs": 61750,
+          "endMs": 61990
+        },
+        {
+          "text": "it.",
+          "startMs": 61990,
+          "endMs": 62230
+        },
+        {
+          "text": "Now,",
+          "startMs": 62470,
+          "endMs": 63189
+        },
+        {
+          "text": "I",
+          "startMs": 63269,
+          "endMs": 63430
+        },
+        {
+          "text": "can't",
+          "startMs": 63430,
+          "endMs": 63709
+        },
+        {
+          "text": "promise",
+          "startMs": 63709,
+          "endMs": 64070
+        },
+        {
+          "text": "they'll",
+          "startMs": 64070,
+          "endMs": 64350
+        },
+        {
+          "text": "change",
+          "startMs": 64350,
+          "endMs": 64749
+        },
+        {
+          "text": "it,",
+          "startMs": 64749,
+          "endMs": 64910
+        },
+        {
+          "text": "but",
+          "startMs": 65150,
+          "endMs": 65510
+        },
+        {
+          "text": "both",
+          "startMs": 65510,
+          "endMs": 65750
+        },
+        {
+          "text": "of",
+          "startMs": 65750,
+          "endMs": 65830
+        },
+        {
+          "text": "those",
+          "startMs": 65830,
+          "endMs": 66070
+        },
+        {
+          "text": "points",
+          "startMs": 66070,
+          "endMs": 66350
+        },
+        {
+          "text": "are",
+          "startMs": 66350,
+          "endMs": 66470
+        },
+        {
+          "text": "worth",
+          "startMs": 66470,
+          "endMs": 66750
+        },
+        {
+          "text": "pushing",
+          "startMs": 66750,
+          "endMs": 67070
+        },
+        {
+          "text": "back",
+          "startMs": 67070,
+          "endMs": 67270
+        },
+        {
+          "text": "on.",
+          "startMs": 67270,
+          "endMs": 67710
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "baker",
+      "text": "Realistically, what are the chances? And what would it cost me to have you do it?",
+      "key": true,
+      "startMs": 67630,
+      "endMs": 71750,
+      "words": [
+        {
+          "text": "Realistically,",
+          "startMs": 67630,
+          "endMs": 68630
+        },
+        {
+          "text": "what",
+          "startMs": 68670,
+          "endMs": 68830
+        },
+        {
+          "text": "are",
+          "startMs": 68830,
+          "endMs": 68950
+        },
+        {
+          "text": "the",
+          "startMs": 68950,
+          "endMs": 69070
+        },
+        {
+          "text": "chances?",
+          "startMs": 69070,
+          "endMs": 69790
+        },
+        {
+          "text": "And",
+          "startMs": 69909,
+          "endMs": 70110
+        },
+        {
+          "text": "what",
+          "startMs": 70110,
+          "endMs": 70310
+        },
+        {
+          "text": "would",
+          "startMs": 70310,
+          "endMs": 70509
+        },
+        {
+          "text": "it",
+          "startMs": 70509,
+          "endMs": 70589
+        },
+        {
+          "text": "cost",
+          "startMs": 70589,
+          "endMs": 70830
+        },
+        {
+          "text": "me",
+          "startMs": 70830,
+          "endMs": 70949
+        },
+        {
+          "text": "to",
+          "startMs": 70949,
+          "endMs": 71029
+        },
+        {
+          "text": "have",
+          "startMs": 71029,
+          "endMs": 71230
+        },
+        {
+          "text": "you",
+          "startMs": 71230,
+          "endMs": 71350
+        },
+        {
+          "text": "do",
+          "startMs": 71350,
+          "endMs": 71509
+        },
+        {
+          "text": "it?",
+          "startMs": 71509,
+          "endMs": 71750
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "lawyer",
+      "text": "Fair questions. They came to you, so you have some power here. As for me, I'd charge a flat fee of nine hundred to review it and write to them.",
+      "startMs": 71803,
+      "endMs": 80563,
+      "words": [
+        {
+          "text": "Fair",
+          "startMs": 71803,
+          "endMs": 71963
+        },
+        {
+          "text": "questions.",
+          "startMs": 71963,
+          "endMs": 72763
+        },
+        {
+          "text": "They",
+          "startMs": 72883,
+          "endMs": 73163
+        },
+        {
+          "text": "came",
+          "startMs": 73163,
+          "endMs": 73403
+        },
+        {
+          "text": "to",
+          "startMs": 73403,
+          "endMs": 73483
+        },
+        {
+          "text": "you,",
+          "startMs": 73483,
+          "endMs": 73803
+        },
+        {
+          "text": "so",
+          "startMs": 73803,
+          "endMs": 74162
+        },
+        {
+          "text": "you",
+          "startMs": 74162,
+          "endMs": 74323
+        },
+        {
+          "text": "have",
+          "startMs": 74323,
+          "endMs": 74522
+        },
+        {
+          "text": "some",
+          "startMs": 74522,
+          "endMs": 74682
+        },
+        {
+          "text": "power",
+          "startMs": 74682,
+          "endMs": 75003
+        },
+        {
+          "text": "here.",
+          "startMs": 75003,
+          "endMs": 75722
+        },
+        {
+          "text": "As",
+          "startMs": 75843,
+          "endMs": 76083
+        },
+        {
+          "text": "for",
+          "startMs": 76083,
+          "endMs": 76203
+        },
+        {
+          "text": "me,",
+          "startMs": 76203,
+          "endMs": 76603
+        },
+        {
+          "text": "I'd",
+          "startMs": 76643,
+          "endMs": 76883
+        },
+        {
+          "text": "charge",
+          "startMs": 76883,
+          "endMs": 77163
+        },
+        {
+          "text": "a",
+          "startMs": 77163,
+          "endMs": 77203
+        },
+        {
+          "text": "flat",
+          "startMs": 77203,
+          "endMs": 77563
+        },
+        {
+          "text": "fee",
+          "startMs": 77563,
+          "endMs": 77803
+        },
+        {
+          "text": "of",
+          "startMs": 77803,
+          "endMs": 77923
+        },
+        {
+          "text": "nine",
+          "startMs": 77923,
+          "endMs": 78203
+        },
+        {
+          "text": "hundred",
+          "startMs": 78203,
+          "endMs": 78643
+        },
+        {
+          "text": "to",
+          "startMs": 78643,
+          "endMs": 78763
+        },
+        {
+          "text": "review",
+          "startMs": 78763,
+          "endMs": 79123
+        },
+        {
+          "text": "it",
+          "startMs": 79123,
+          "endMs": 79323
+        },
+        {
+          "text": "and",
+          "startMs": 79323,
+          "endMs": 79683
+        },
+        {
+          "text": "write",
+          "startMs": 79683,
+          "endMs": 79882
+        },
+        {
+          "text": "to",
+          "startMs": 79882,
+          "endMs": 80042
+        },
+        {
+          "text": "them.",
+          "startMs": 80042,
+          "endMs": 80563
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "baker",
+      "text": "And if they come back with more changes? Is that included, or does the clock start running?",
+      "key": true,
+      "startMs": 80563,
+      "endMs": 84963,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 80563,
+          "endMs": 80683
+        },
+        {
+          "text": "if",
+          "startMs": 80683,
+          "endMs": 80803
+        },
+        {
+          "text": "they",
+          "startMs": 80803,
+          "endMs": 80963
+        },
+        {
+          "text": "come",
+          "startMs": 80963,
+          "endMs": 81163
+        },
+        {
+          "text": "back",
+          "startMs": 81163,
+          "endMs": 81403
+        },
+        {
+          "text": "with",
+          "startMs": 81403,
+          "endMs": 81563
+        },
+        {
+          "text": "more",
+          "startMs": 81563,
+          "endMs": 81803
+        },
+        {
+          "text": "changes?",
+          "startMs": 81803,
+          "endMs": 82403
+        },
+        {
+          "text": "Is",
+          "startMs": 82603,
+          "endMs": 82803
+        },
+        {
+          "text": "that",
+          "startMs": 82803,
+          "endMs": 83002
+        },
+        {
+          "text": "included,",
+          "startMs": 83002,
+          "endMs": 83603
+        },
+        {
+          "text": "or",
+          "startMs": 83643,
+          "endMs": 83723
+        },
+        {
+          "text": "does",
+          "startMs": 83723,
+          "endMs": 83882
+        },
+        {
+          "text": "the",
+          "startMs": 83882,
+          "endMs": 84002
+        },
+        {
+          "text": "clock",
+          "startMs": 84002,
+          "endMs": 84283
+        },
+        {
+          "text": "start",
+          "startMs": 84283,
+          "endMs": 84522
+        },
+        {
+          "text": "running?",
+          "startMs": 84522,
+          "endMs": 84963
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "lawyer",
+      "text": "One more round is included. After that, it's by the hour, and I'd ask you before I did anything. I'll put all of that in writing.",
+      "startMs": 84963,
+      "endMs": 92443,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 84963,
+          "endMs": 85203
+        },
+        {
+          "text": "more",
+          "startMs": 85203,
+          "endMs": 85363
+        },
+        {
+          "text": "round",
+          "startMs": 85363,
+          "endMs": 85603
+        },
+        {
+          "text": "is",
+          "startMs": 85603,
+          "endMs": 85683
+        },
+        {
+          "text": "included.",
+          "startMs": 85683,
+          "endMs": 86363
+        },
+        {
+          "text": "After",
+          "startMs": 86523,
+          "endMs": 86843
+        },
+        {
+          "text": "that,",
+          "startMs": 86843,
+          "endMs": 87282
+        },
+        {
+          "text": "it's",
+          "startMs": 87282,
+          "endMs": 87643
+        },
+        {
+          "text": "by",
+          "startMs": 87643,
+          "endMs": 87922
+        },
+        {
+          "text": "the",
+          "startMs": 87922,
+          "endMs": 88083
+        },
+        {
+          "text": "hour,",
+          "startMs": 88083,
+          "endMs": 88563
+        },
+        {
+          "text": "and",
+          "startMs": 88603,
+          "endMs": 88963
+        },
+        {
+          "text": "I'd",
+          "startMs": 88963,
+          "endMs": 89123
+        },
+        {
+          "text": "ask",
+          "startMs": 89123,
+          "endMs": 89363
+        },
+        {
+          "text": "you",
+          "startMs": 89363,
+          "endMs": 89483
+        },
+        {
+          "text": "before",
+          "startMs": 89483,
+          "endMs": 89843
+        },
+        {
+          "text": "I",
+          "startMs": 89843,
+          "endMs": 89883
+        },
+        {
+          "text": "did",
+          "startMs": 89883,
+          "endMs": 90043
+        },
+        {
+          "text": "anything.",
+          "startMs": 90043,
+          "endMs": 90843
+        },
+        {
+          "text": "I'll",
+          "startMs": 90883,
+          "endMs": 91123
+        },
+        {
+          "text": "put",
+          "startMs": 91123,
+          "endMs": 91283
+        },
+        {
+          "text": "all",
+          "startMs": 91283,
+          "endMs": 91483
+        },
+        {
+          "text": "of",
+          "startMs": 91483,
+          "endMs": 91603
+        },
+        {
+          "text": "that",
+          "startMs": 91603,
+          "endMs": 91803
+        },
+        {
+          "text": "in",
+          "startMs": 91803,
+          "endMs": 91883
+        },
+        {
+          "text": "writing.",
+          "startMs": 91883,
+          "endMs": 92443
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "baker",
+      "text": "So I should read your contract before I sign it, too. I'll take it home, and next time, I'll bring bread.",
+      "direction": "laughing",
+      "startMs": 92430,
+      "endMs": 97790,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 92430,
+          "endMs": 92670
+        },
+        {
+          "text": "I",
+          "startMs": 92670,
+          "endMs": 92750
+        },
+        {
+          "text": "should",
+          "startMs": 92750,
+          "endMs": 93030
+        },
+        {
+          "text": "read",
+          "startMs": 93030,
+          "endMs": 93190
+        },
+        {
+          "text": "your",
+          "startMs": 93190,
+          "endMs": 93350
+        },
+        {
+          "text": "contract",
+          "startMs": 93350,
+          "endMs": 93830
+        },
+        {
+          "text": "before",
+          "startMs": 93830,
+          "endMs": 94150
+        },
+        {
+          "text": "I",
+          "startMs": 94150,
+          "endMs": 94190
+        },
+        {
+          "text": "sign",
+          "startMs": 94190,
+          "endMs": 94470
+        },
+        {
+          "text": "it,",
+          "startMs": 94470,
+          "endMs": 94550
+        },
+        {
+          "text": "too.",
+          "startMs": 94550,
+          "endMs": 94990
+        },
+        {
+          "text": "I'll",
+          "startMs": 95150,
+          "endMs": 95309
+        },
+        {
+          "text": "take",
+          "startMs": 95309,
+          "endMs": 95470
+        },
+        {
+          "text": "it",
+          "startMs": 95470,
+          "endMs": 95590
+        },
+        {
+          "text": "home,",
+          "startMs": 95590,
+          "endMs": 96070
+        },
+        {
+          "text": "and",
+          "startMs": 96070,
+          "endMs": 96229
+        },
+        {
+          "text": "next",
+          "startMs": 96229,
+          "endMs": 96470
+        },
+        {
+          "text": "time,",
+          "startMs": 96470,
+          "endMs": 96950
+        },
+        {
+          "text": "I'll",
+          "startMs": 96990,
+          "endMs": 97150
+        },
+        {
+          "text": "bring",
+          "startMs": 97150,
+          "endMs": 97350
+        },
+        {
+          "text": "bread.",
+          "startMs": 97350,
+          "endMs": 97790
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a legal worry clearly",
+    "Ask about fees and chances",
+    "Check your understanding of a contract"
+  ],
+  "preListening": [
+    "Do you read contracts before you sign them?",
+    "When would you ask a lawyer for help?"
+  ],
+  "opinions": [
+    "A small business should always say yes to a big customer.",
+    "Lawyers cost too much.",
+    "If someone wants you to hurry, you should slow down."
+  ],
+  "vocabulary": [
+    {
+      "term": "chain",
+      "meaning": "A group of stores owned by one company.",
+      "example": "A grocery chain wants to sell my bread in forty stores.",
+      "kind": "word"
+    },
+    {
+      "term": "contract",
+      "meaning": "A legal agreement.",
+      "example": "They sent me this contract, and they want it signed by Friday.",
+      "kind": "word"
+    },
+    {
+      "term": "common",
+      "meaning": "Happening often.",
+      "example": "It's common to ask for it, but that doesn't mean you have to accept it.",
+      "kind": "word"
+    },
+    {
+      "term": "share",
+      "meaning": "One part of a whole.",
+      "example": "What share of your sales comes from other customers now?",
+      "kind": "word"
+    },
+    {
+      "term": "dropped",
+      "meaning": "Stopped working with someone.",
+      "example": "If I lost them and the chain dropped me, I'd be finished.",
+      "kind": "word"
+    },
+    {
+      "term": "notice",
+      "meaning": "A warning given before something happens.",
+      "example": "They can end the agreement with thirty days' notice, and you can't.",
+      "kind": "word"
+    },
+    {
+      "term": "realistically",
+      "meaning": "Thinking about what is really possible.",
+      "example": "Realistically, what are the chances?",
+      "kind": "word"
+    },
+    {
+      "term": "charge",
+      "meaning": "Ask for money for a service.",
+      "example": "As for me, I'd charge a flat fee of nine hundred to review it and write to them.",
+      "kind": "word"
+    },
+    {
+      "term": "flat fee",
+      "meaning": "One price for the whole job.",
+      "example": "As for me, I'd charge a flat fee of nine hundred to review it and write to them.",
+      "kind": "phrase"
+    },
+    {
+      "term": "included",
+      "meaning": "Part of the price.",
+      "example": "Is that included, or does the clock start running?",
+      "kind": "word"
+    },
+    {
+      "term": "tied to",
+      "meaning": "Not free to leave.",
+      "example": "I'd be tied to them.",
+      "kind": "idiom"
+    },
+    {
+      "term": "pushing back on",
+      "meaning": "Refusing to accept something without a discussion.",
+      "example": "Those points are worth pushing back on.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What worries Gabriel about page eleven?",
+      "choices": [
+        "He would have to move",
+        "The price is too low",
+        "He'd have to bake at night",
+        "He couldn't sell to anyone else"
+      ],
+      "answer": 3,
+      "lineId": "l6"
+    },
+    {
+      "id": "q2",
+      "question": "What is unfair about page fourteen?",
+      "choices": [
+        "Only the chain can end the agreement",
+        "The pay is late",
+        "It has no date",
+        "It is missing a page"
+      ],
+      "answer": 0,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "How would Ms. Tran charge for the first job?",
+      "choices": [
+        "By the hour",
+        "One flat fee",
+        "A share of the sales",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q4",
+      "question": "What happens after one more round of changes?",
+      "choices": [
+        "She stops working",
+        "It stays free",
+        "She charges by the hour",
+        "The contract ends"
+      ],
+      "answer": 2,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "A professional tells you a price. You want to know about extra costs. What do you ask?",
+      "choices": [
+        "Why are you so expensive?",
+        "Is that included, or would it cost more?",
+        "Can I pay you in bread?"
+      ],
+      "answer": 1,
+      "lineId": "l13",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"If I'm reading it right\"",
+      "body": "This phrase lets you check your understanding of a difficult text without sounding unsure of yourself.",
+      "lineId": "l6"
+    },
+    {
+      "title": "\"The clock starts running\"",
+      "body": "Many lawyers charge by the hour. Ask what is included, what costs extra and who decides, and get it in writing.",
+      "lineId": "l14"
+    }
+  ],
+  "postListening": [
+    "Practice: \"If I'm reading it right, …\" with a sentence from a real form.",
+    "Ask three questions about a fee."
+  ],
+  "retell": {
+    "prompt": "Tell your business partner about the meeting.",
+    "keyPoints": [
+      "forty stores",
+      "no other customers for three years",
+      "they can leave in thirty days",
+      "flat fee of nine hundred"
+    ]
+  },
+  "investigation": [
+    "Find a place that gives free legal advice in your area.",
+    "Read the cancellation part of an agreement you already have."
+  ],
+  "related": [
+    "first-home",
+    "food-truck-pitch"
+  ],
+  "durationMs": 97733
+}

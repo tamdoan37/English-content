@@ -1,0 +1,839 @@
+{
+  "id": "buying-a-bus-pass",
+  "title": "Day Pass or Monthly Pass?",
+  "level": "beginner",
+  "topicId": "getting-around",
+  "summary": "A worker compares prices before buying a bus pass.",
+  "sceneKey": "ticket_booth",
+  "scene": {
+    "description": "A ticket window at a bus station."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Renee",
+      "voice": "en-US-JennyNeural",
+      "role": "Ticket Clerk"
+    },
+    {
+      "id": "rider",
+      "name": "Bashir",
+      "voice": "en-US-DavisNeural",
+      "role": "Rider"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "rider",
+      "text": "Hi. I'd like to buy a bus pass, please.",
+      "key": true,
+      "startMs": 70,
+      "endMs": 3389,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 70,
+          "endMs": 870
+        },
+        {
+          "text": "I'd",
+          "startMs": 1030,
+          "endMs": 1310
+        },
+        {
+          "text": "like",
+          "startMs": 1310,
+          "endMs": 1470
+        },
+        {
+          "text": "to",
+          "startMs": 1470,
+          "endMs": 1590
+        },
+        {
+          "text": "buy",
+          "startMs": 1590,
+          "endMs": 1830
+        },
+        {
+          "text": "a",
+          "startMs": 1830,
+          "endMs": 1950
+        },
+        {
+          "text": "bus",
+          "startMs": 1950,
+          "endMs": 2349
+        },
+        {
+          "text": "pass,",
+          "startMs": 2349,
+          "endMs": 2710
+        },
+        {
+          "text": "please.",
+          "startMs": 2710,
+          "endMs": 3389
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "clerk",
+      "text": "Sure. Do you want a day pass or a monthly pass?",
+      "startMs": 3940,
+      "endMs": 7100,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 3940,
+          "endMs": 4660
+        },
+        {
+          "text": "Do",
+          "startMs": 4740,
+          "endMs": 4820
+        },
+        {
+          "text": "you",
+          "startMs": 4820,
+          "endMs": 4940
+        },
+        {
+          "text": "want",
+          "startMs": 4940,
+          "endMs": 5100
+        },
+        {
+          "text": "a",
+          "startMs": 5100,
+          "endMs": 5180
+        },
+        {
+          "text": "day",
+          "startMs": 5180,
+          "endMs": 5420
+        },
+        {
+          "text": "pass",
+          "startMs": 5420,
+          "endMs": 5860
+        },
+        {
+          "text": "or",
+          "startMs": 5860,
+          "endMs": 6259
+        },
+        {
+          "text": "a",
+          "startMs": 6259,
+          "endMs": 6339
+        },
+        {
+          "text": "monthly",
+          "startMs": 6339,
+          "endMs": 6779
+        },
+        {
+          "text": "pass?",
+          "startMs": 6779,
+          "endMs": 7100
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "rider",
+      "text": "What's the difference in price?",
+      "key": true,
+      "startMs": 7730,
+      "endMs": 9730,
+      "words": [
+        {
+          "text": "What's",
+          "startMs": 7730,
+          "endMs": 8090
+        },
+        {
+          "text": "the",
+          "startMs": 8090,
+          "endMs": 8250
+        },
+        {
+          "text": "difference",
+          "startMs": 8250,
+          "endMs": 8730
+        },
+        {
+          "text": "in",
+          "startMs": 8730,
+          "endMs": 8930
+        },
+        {
+          "text": "price?",
+          "startMs": 8930,
+          "endMs": 9730
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "clerk",
+      "text": "A day pass is five dollars. A monthly pass is sixty.",
+      "startMs": 10240,
+      "endMs": 14079,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 10240,
+          "endMs": 10360
+        },
+        {
+          "text": "day",
+          "startMs": 10360,
+          "endMs": 10600
+        },
+        {
+          "text": "pass",
+          "startMs": 10600,
+          "endMs": 11000
+        },
+        {
+          "text": "is",
+          "startMs": 11000,
+          "endMs": 11360
+        },
+        {
+          "text": "five",
+          "startMs": 11360,
+          "endMs": 11640
+        },
+        {
+          "text": "dollars.",
+          "startMs": 11640,
+          "endMs": 12360
+        },
+        {
+          "text": "A",
+          "startMs": 12440,
+          "endMs": 12519
+        },
+        {
+          "text": "monthly",
+          "startMs": 12519,
+          "endMs": 12880
+        },
+        {
+          "text": "pass",
+          "startMs": 12880,
+          "endMs": 13240
+        },
+        {
+          "text": "is",
+          "startMs": 13240,
+          "endMs": 13519
+        },
+        {
+          "text": "sixty.",
+          "startMs": 13519,
+          "endMs": 14079
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "rider",
+      "text": "Hmm. I take the bus to work five days a week.",
+      "startMs": 15697,
+      "endMs": 18697,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 15697,
+          "endMs": 15817
+        },
+        {
+          "text": "I",
+          "startMs": 15817,
+          "endMs": 16057
+        },
+        {
+          "text": "take",
+          "startMs": 16057,
+          "endMs": 16297
+        },
+        {
+          "text": "the",
+          "startMs": 16297,
+          "endMs": 16417
+        },
+        {
+          "text": "bus",
+          "startMs": 16417,
+          "endMs": 16656
+        },
+        {
+          "text": "to",
+          "startMs": 16656,
+          "endMs": 16857
+        },
+        {
+          "text": "work",
+          "startMs": 16857,
+          "endMs": 17217
+        },
+        {
+          "text": "five",
+          "startMs": 17217,
+          "endMs": 17616
+        },
+        {
+          "text": "days",
+          "startMs": 17616,
+          "endMs": 17897
+        },
+        {
+          "text": "a",
+          "startMs": 17897,
+          "endMs": 18016
+        },
+        {
+          "text": "week.",
+          "startMs": 18016,
+          "endMs": 18697
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "clerk",
+      "text": "Then the monthly pass is cheaper for you.",
+      "startMs": 19127,
+      "endMs": 21327,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 19127,
+          "endMs": 19367
+        },
+        {
+          "text": "the",
+          "startMs": 19367,
+          "endMs": 19487
+        },
+        {
+          "text": "monthly",
+          "startMs": 19487,
+          "endMs": 19807
+        },
+        {
+          "text": "pass",
+          "startMs": 19807,
+          "endMs": 20167
+        },
+        {
+          "text": "is",
+          "startMs": 20167,
+          "endMs": 20487
+        },
+        {
+          "text": "cheaper",
+          "startMs": 20487,
+          "endMs": 20807
+        },
+        {
+          "text": "for",
+          "startMs": 20807,
+          "endMs": 20927
+        },
+        {
+          "text": "you.",
+          "startMs": 20927,
+          "endMs": 21327
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "rider",
+      "text": "Can I use it on weekends, too?",
+      "key": true,
+      "startMs": 21810,
+      "endMs": 24010,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 21810,
+          "endMs": 22090
+        },
+        {
+          "text": "I",
+          "startMs": 22090,
+          "endMs": 22210
+        },
+        {
+          "text": "use",
+          "startMs": 22210,
+          "endMs": 22530
+        },
+        {
+          "text": "it",
+          "startMs": 22530,
+          "endMs": 22650
+        },
+        {
+          "text": "on",
+          "startMs": 22650,
+          "endMs": 22810
+        },
+        {
+          "text": "weekends,",
+          "startMs": 22810,
+          "endMs": 23450
+        },
+        {
+          "text": "too?",
+          "startMs": 23450,
+          "endMs": 24010
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "clerk",
+      "text": "Yes, any day, any time. And you can use it on the train.",
+      "startMs": 24600,
+      "endMs": 29160,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 24600,
+          "endMs": 25200
+        },
+        {
+          "text": "any",
+          "startMs": 25400,
+          "endMs": 25800
+        },
+        {
+          "text": "day,",
+          "startMs": 25800,
+          "endMs": 26360
+        },
+        {
+          "text": "any",
+          "startMs": 26520,
+          "endMs": 26879
+        },
+        {
+          "text": "time.",
+          "startMs": 26879,
+          "endMs": 27600
+        },
+        {
+          "text": "And",
+          "startMs": 27600,
+          "endMs": 27999
+        },
+        {
+          "text": "you",
+          "startMs": 27999,
+          "endMs": 28120
+        },
+        {
+          "text": "can",
+          "startMs": 28120,
+          "endMs": 28240
+        },
+        {
+          "text": "use",
+          "startMs": 28240,
+          "endMs": 28399
+        },
+        {
+          "text": "it",
+          "startMs": 28399,
+          "endMs": 28479
+        },
+        {
+          "text": "on",
+          "startMs": 28479,
+          "endMs": 28559
+        },
+        {
+          "text": "the",
+          "startMs": 28559,
+          "endMs": 28680
+        },
+        {
+          "text": "train.",
+          "startMs": 28680,
+          "endMs": 29160
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "rider",
+      "text": "Really? That's a good deal. I'll take the monthly pass.",
+      "startMs": 29763,
+      "endMs": 34003,
+      "words": [
+        {
+          "text": "Really?",
+          "startMs": 29763,
+          "endMs": 30563
+        },
+        {
+          "text": "That's",
+          "startMs": 30563,
+          "endMs": 30963
+        },
+        {
+          "text": "a",
+          "startMs": 30963,
+          "endMs": 31123
+        },
+        {
+          "text": "good",
+          "startMs": 31123,
+          "endMs": 31363
+        },
+        {
+          "text": "deal.",
+          "startMs": 31363,
+          "endMs": 32082
+        },
+        {
+          "text": "I'll",
+          "startMs": 32163,
+          "endMs": 32442
+        },
+        {
+          "text": "take",
+          "startMs": 32442,
+          "endMs": 32683
+        },
+        {
+          "text": "the",
+          "startMs": 32683,
+          "endMs": 32803
+        },
+        {
+          "text": "monthly",
+          "startMs": 32803,
+          "endMs": 33323
+        },
+        {
+          "text": "pass.",
+          "startMs": 33323,
+          "endMs": 34003
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "clerk",
+      "text": "Okay. That's sixty dollars. It starts today.",
+      "startMs": 34633,
+      "endMs": 38432,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 34633,
+          "endMs": 35153
+        },
+        {
+          "text": "That's",
+          "startMs": 35553,
+          "endMs": 35873
+        },
+        {
+          "text": "sixty",
+          "startMs": 35873,
+          "endMs": 36393
+        },
+        {
+          "text": "dollars.",
+          "startMs": 36393,
+          "endMs": 37113
+        },
+        {
+          "text": "It",
+          "startMs": 37193,
+          "endMs": 37472
+        },
+        {
+          "text": "starts",
+          "startMs": 37472,
+          "endMs": 37793
+        },
+        {
+          "text": "today.",
+          "startMs": 37793,
+          "endMs": 38432
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "rider",
+      "text": "Do I show it to the driver?",
+      "key": true,
+      "startMs": 38957,
+      "endMs": 40797,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 38957,
+          "endMs": 39237
+        },
+        {
+          "text": "I",
+          "startMs": 39237,
+          "endMs": 39317
+        },
+        {
+          "text": "show",
+          "startMs": 39317,
+          "endMs": 39597
+        },
+        {
+          "text": "it",
+          "startMs": 39597,
+          "endMs": 39677
+        },
+        {
+          "text": "to",
+          "startMs": 39677,
+          "endMs": 39797
+        },
+        {
+          "text": "the",
+          "startMs": 39797,
+          "endMs": 39917
+        },
+        {
+          "text": "driver?",
+          "startMs": 39917,
+          "endMs": 40797
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "clerk",
+      "text": "No, just tap it on the machine. Listen for the beep!",
+      "startMs": 41307,
+      "endMs": 45146,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 41307,
+          "endMs": 41827
+        },
+        {
+          "text": "just",
+          "startMs": 41827,
+          "endMs": 42107
+        },
+        {
+          "text": "tap",
+          "startMs": 42107,
+          "endMs": 42507
+        },
+        {
+          "text": "it",
+          "startMs": 42507,
+          "endMs": 42587
+        },
+        {
+          "text": "on",
+          "startMs": 42587,
+          "endMs": 42667
+        },
+        {
+          "text": "the",
+          "startMs": 42667,
+          "endMs": 42787
+        },
+        {
+          "text": "machine.",
+          "startMs": 42787,
+          "endMs": 43427
+        },
+        {
+          "text": "Listen",
+          "startMs": 43867,
+          "endMs": 44347
+        },
+        {
+          "text": "for",
+          "startMs": 44347,
+          "endMs": 44507
+        },
+        {
+          "text": "the",
+          "startMs": 44507,
+          "endMs": 44626
+        },
+        {
+          "text": "beep!",
+          "startMs": 44626,
+          "endMs": 45146
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for a pass or ticket",
+    "Compare two prices",
+    "Ask how something works"
+  ],
+  "preListening": [
+    "How much does the bus cost where you live?",
+    "Do you buy things for a day, a week or a month?"
+  ],
+  "opinions": [
+    "The bus should be free.",
+    "Paying once a month is easier.",
+    "It's too hard to compare prices."
+  ],
+  "vocabulary": [
+    {
+      "term": "pass",
+      "meaning": "A card that lets you ride many times.",
+      "example": "I'd like to buy a bus pass, please.",
+      "kind": "word"
+    },
+    {
+      "term": "monthly",
+      "meaning": "For one month, or every month.",
+      "example": "Do you want a day pass or a monthly pass?",
+      "kind": "word"
+    },
+    {
+      "term": "difference",
+      "meaning": "The way two things are not the same.",
+      "example": "What's the difference in price?",
+      "kind": "word"
+    },
+    {
+      "term": "cheaper",
+      "meaning": "Costing less money.",
+      "example": "Then the monthly pass is cheaper for you.",
+      "kind": "word"
+    },
+    {
+      "term": "weekends",
+      "meaning": "Saturdays and Sundays.",
+      "example": "Can I use it on weekends, too?",
+      "kind": "word"
+    },
+    {
+      "term": "tap",
+      "meaning": "Touch something quickly and lightly.",
+      "example": "No, just tap it on the machine.",
+      "kind": "word"
+    },
+    {
+      "term": "a good deal",
+      "meaning": "A good price for what you get.",
+      "example": "That's a good deal.",
+      "kind": "idiom"
+    },
+    {
+      "term": "I'll take",
+      "meaning": "I want to buy this one.",
+      "example": "I'll take the monthly pass.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much is a day pass?",
+      "choices": [
+        "Six dollars",
+        "Fifteen dollars",
+        "Sixty dollars",
+        "Five dollars"
+      ],
+      "answer": 3,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Why does Bashir take the bus?",
+      "choices": [
+        "To go to work",
+        "To visit friends",
+        "To go shopping",
+        "To go to school"
+      ],
+      "answer": 0,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What does he do with the pass on the bus?",
+      "choices": [
+        "Give it to the driver",
+        "Tap it on the machine",
+        "Sign it",
+        "Leave it at home"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "A clerk asks, \"Do you want a day pass or a monthly pass?\" You're not sure. What do you say?",
+      "choices": [
+        "Yes, please.",
+        "I don't like Mondays.",
+        "What's the difference in price?"
+      ],
+      "answer": 2,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"I'll take…\"",
+      "body": "When you decide to buy something, say \"I'll take the monthly pass\" or \"I'll take this one.\"",
+      "lineId": "l9"
+    },
+    {
+      "title": "Do the math",
+      "body": "Five dollars a day, five days a week, is about a hundred dollars a month. Asking about prices can save you money.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Practice: \"What's the difference in price?\"",
+    "Compare two things you buy using \"cheaper\"."
+  ],
+  "retell": {
+    "prompt": "Tell a coworker about your new pass.",
+    "keyPoints": [
+      "five dollars a day or sixty a month",
+      "cheaper for work",
+      "good on weekends and trains",
+      "tap it on the machine"
+    ]
+  },
+  "investigation": [
+    "Find the price of a monthly bus pass in a city you like.",
+    "Learn how to pay for a ride in that city."
+  ],
+  "related": [
+    "train-ticket",
+    "movie-tickets"
+  ],
+  "nextChallenge": "car-insurance-quote",
+  "durationMs": 45143
+}

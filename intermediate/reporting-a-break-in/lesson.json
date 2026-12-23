@@ -1,0 +1,1165 @@
+{
+  "id": "reporting-a-break-in",
+  "title": "Reporting a Break-In",
+  "level": "intermediate",
+  "topicId": "emergencies-safety",
+  "summary": "Telling a police officer what happened, what's missing and what's still there.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A living room with an open window and drawers on the floor."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "officer",
+      "name": "Dana",
+      "voice": "en-US-JennyNeural",
+      "role": "Police Officer"
+    },
+    {
+      "id": "resident",
+      "name": "Theo",
+      "voice": "en-US-DavisNeural",
+      "role": "Resident"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "officer",
+      "text": "I'm Officer Dana Reyes. You called about a break-in? Is anyone else in the house?",
+      "startMs": 30,
+      "endMs": 4790,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 30,
+          "endMs": 230
+        },
+        {
+          "text": "Officer",
+          "startMs": 230,
+          "endMs": 630
+        },
+        {
+          "text": "Dana",
+          "startMs": 630,
+          "endMs": 910
+        },
+        {
+          "text": "Reyes.",
+          "startMs": 910,
+          "endMs": 1510
+        },
+        {
+          "text": "You",
+          "startMs": 1830,
+          "endMs": 2070
+        },
+        {
+          "text": "called",
+          "startMs": 2070,
+          "endMs": 2349
+        },
+        {
+          "text": "about",
+          "startMs": 2349,
+          "endMs": 2550
+        },
+        {
+          "text": "a",
+          "startMs": 2550,
+          "endMs": 2590
+        },
+        {
+          "text": "break-in?",
+          "startMs": 2590,
+          "endMs": 3110
+        },
+        {
+          "text": "Is",
+          "startMs": 3429,
+          "endMs": 3590
+        },
+        {
+          "text": "anyone",
+          "startMs": 3590,
+          "endMs": 3909
+        },
+        {
+          "text": "else",
+          "startMs": 3909,
+          "endMs": 4070
+        },
+        {
+          "text": "in",
+          "startMs": 4070,
+          "endMs": 4150
+        },
+        {
+          "text": "the",
+          "startMs": 4150,
+          "endMs": 4270
+        },
+        {
+          "text": "house?",
+          "startMs": 4270,
+          "endMs": 4790
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "resident",
+      "text": "No, I waited outside until you got here, just like the dispatcher told me.",
+      "key": true,
+      "startMs": 5327,
+      "endMs": 10967,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 5327,
+          "endMs": 6127
+        },
+        {
+          "text": "I",
+          "startMs": 6167,
+          "endMs": 6447
+        },
+        {
+          "text": "waited",
+          "startMs": 6447,
+          "endMs": 6807
+        },
+        {
+          "text": "outside",
+          "startMs": 6807,
+          "endMs": 7447
+        },
+        {
+          "text": "until",
+          "startMs": 7447,
+          "endMs": 7767
+        },
+        {
+          "text": "you",
+          "startMs": 7767,
+          "endMs": 7967
+        },
+        {
+          "text": "got",
+          "startMs": 7967,
+          "endMs": 8247
+        },
+        {
+          "text": "here,",
+          "startMs": 8247,
+          "endMs": 8847
+        },
+        {
+          "text": "just",
+          "startMs": 8887,
+          "endMs": 9367
+        },
+        {
+          "text": "like",
+          "startMs": 9367,
+          "endMs": 9527
+        },
+        {
+          "text": "the",
+          "startMs": 9527,
+          "endMs": 9647
+        },
+        {
+          "text": "dispatcher",
+          "startMs": 9647,
+          "endMs": 10207
+        },
+        {
+          "text": "told",
+          "startMs": 10207,
+          "endMs": 10447
+        },
+        {
+          "text": "me.",
+          "startMs": 10447,
+          "endMs": 10967
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "officer",
+      "text": "That was smart. Walk me through what happened.",
+      "startMs": 11477,
+      "endMs": 14276,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 11477,
+          "endMs": 11677
+        },
+        {
+          "text": "was",
+          "startMs": 11677,
+          "endMs": 11797
+        },
+        {
+          "text": "smart.",
+          "startMs": 11797,
+          "endMs": 12397
+        },
+        {
+          "text": "Walk",
+          "startMs": 12757,
+          "endMs": 13117
+        },
+        {
+          "text": "me",
+          "startMs": 13117,
+          "endMs": 13197
+        },
+        {
+          "text": "through",
+          "startMs": 13197,
+          "endMs": 13476
+        },
+        {
+          "text": "what",
+          "startMs": 13476,
+          "endMs": 13637
+        },
+        {
+          "text": "happened.",
+          "startMs": 13637,
+          "endMs": 14276
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "resident",
+      "text": "I left for work at eight. When I got home around six, the back window was wide open.",
+      "key": true,
+      "startMs": 14907,
+      "endMs": 21027,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 14907,
+          "endMs": 15147
+        },
+        {
+          "text": "left",
+          "startMs": 15147,
+          "endMs": 15507
+        },
+        {
+          "text": "for",
+          "startMs": 15507,
+          "endMs": 15667
+        },
+        {
+          "text": "work",
+          "startMs": 15667,
+          "endMs": 15987
+        },
+        {
+          "text": "at",
+          "startMs": 15987,
+          "endMs": 16147
+        },
+        {
+          "text": "eight.",
+          "startMs": 16147,
+          "endMs": 16707
+        },
+        {
+          "text": "When",
+          "startMs": 16747,
+          "endMs": 16947
+        },
+        {
+          "text": "I",
+          "startMs": 16947,
+          "endMs": 17067
+        },
+        {
+          "text": "got",
+          "startMs": 17067,
+          "endMs": 17266
+        },
+        {
+          "text": "home",
+          "startMs": 17266,
+          "endMs": 17547
+        },
+        {
+          "text": "around",
+          "startMs": 17547,
+          "endMs": 17867
+        },
+        {
+          "text": "six,",
+          "startMs": 17867,
+          "endMs": 18666
+        },
+        {
+          "text": "the",
+          "startMs": 18706,
+          "endMs": 18907
+        },
+        {
+          "text": "back",
+          "startMs": 18907,
+          "endMs": 19227
+        },
+        {
+          "text": "window",
+          "startMs": 19227,
+          "endMs": 19627
+        },
+        {
+          "text": "was",
+          "startMs": 19627,
+          "endMs": 19867
+        },
+        {
+          "text": "wide",
+          "startMs": 19867,
+          "endMs": 20427
+        },
+        {
+          "text": "open.",
+          "startMs": 20427,
+          "endMs": 21027
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "officer",
+      "text": "Had you locked it this morning?",
+      "startMs": 21537,
+      "endMs": 22777,
+      "words": [
+        {
+          "text": "Had",
+          "startMs": 21537,
+          "endMs": 21737
+        },
+        {
+          "text": "you",
+          "startMs": 21737,
+          "endMs": 21817
+        },
+        {
+          "text": "locked",
+          "startMs": 21817,
+          "endMs": 22057
+        },
+        {
+          "text": "it",
+          "startMs": 22057,
+          "endMs": 22137
+        },
+        {
+          "text": "this",
+          "startMs": 22137,
+          "endMs": 22297
+        },
+        {
+          "text": "morning?",
+          "startMs": 22297,
+          "endMs": 22777
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "resident",
+      "text": "I thought I had. To be honest, I'm not a hundred percent sure.",
+      "direction": "hesitating",
+      "startMs": 24607,
+      "endMs": 29367,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 24607,
+          "endMs": 24887
+        },
+        {
+          "text": "thought",
+          "startMs": 24887,
+          "endMs": 25167
+        },
+        {
+          "text": "I",
+          "startMs": 25167,
+          "endMs": 25247
+        },
+        {
+          "text": "had.",
+          "startMs": 25247,
+          "endMs": 25967
+        },
+        {
+          "text": "To",
+          "startMs": 26007,
+          "endMs": 26207
+        },
+        {
+          "text": "be",
+          "startMs": 26207,
+          "endMs": 26367
+        },
+        {
+          "text": "honest,",
+          "startMs": 26367,
+          "endMs": 27087
+        },
+        {
+          "text": "I'm",
+          "startMs": 27087,
+          "endMs": 27446
+        },
+        {
+          "text": "not",
+          "startMs": 27446,
+          "endMs": 27727
+        },
+        {
+          "text": "a",
+          "startMs": 27727,
+          "endMs": 27807
+        },
+        {
+          "text": "hundred",
+          "startMs": 27807,
+          "endMs": 28127
+        },
+        {
+          "text": "percent",
+          "startMs": 28127,
+          "endMs": 28526
+        },
+        {
+          "text": "sure.",
+          "startMs": 28526,
+          "endMs": 29367
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "officer",
+      "text": "That's all right. What's missing, as far as you can tell?",
+      "startMs": 29797,
+      "endMs": 33196,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 29797,
+          "endMs": 30037
+        },
+        {
+          "text": "all",
+          "startMs": 30037,
+          "endMs": 30157
+        },
+        {
+          "text": "right.",
+          "startMs": 30157,
+          "endMs": 30637
+        },
+        {
+          "text": "What's",
+          "startMs": 30957,
+          "endMs": 31277
+        },
+        {
+          "text": "missing,",
+          "startMs": 31277,
+          "endMs": 31997
+        },
+        {
+          "text": "as",
+          "startMs": 32037,
+          "endMs": 32236
+        },
+        {
+          "text": "far",
+          "startMs": 32236,
+          "endMs": 32397
+        },
+        {
+          "text": "as",
+          "startMs": 32397,
+          "endMs": 32477
+        },
+        {
+          "text": "you",
+          "startMs": 32477,
+          "endMs": 32596
+        },
+        {
+          "text": "can",
+          "startMs": 32596,
+          "endMs": 32756
+        },
+        {
+          "text": "tell?",
+          "startMs": 32756,
+          "endMs": 33196
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "resident",
+      "text": "My laptop, a camera and some cash. It was about two hundred dollars.",
+      "key": true,
+      "startMs": 33760,
+      "endMs": 38720,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 33760,
+          "endMs": 34080
+        },
+        {
+          "text": "laptop,",
+          "startMs": 34080,
+          "endMs": 34840
+        },
+        {
+          "text": "a",
+          "startMs": 34840,
+          "endMs": 34960
+        },
+        {
+          "text": "camera",
+          "startMs": 34960,
+          "endMs": 35400
+        },
+        {
+          "text": "and",
+          "startMs": 35400,
+          "endMs": 35679
+        },
+        {
+          "text": "some",
+          "startMs": 35679,
+          "endMs": 35920
+        },
+        {
+          "text": "cash.",
+          "startMs": 35920,
+          "endMs": 36840
+        },
+        {
+          "text": "It",
+          "startMs": 36840,
+          "endMs": 37079
+        },
+        {
+          "text": "was",
+          "startMs": 37079,
+          "endMs": 37200
+        },
+        {
+          "text": "about",
+          "startMs": 37200,
+          "endMs": 37479
+        },
+        {
+          "text": "two",
+          "startMs": 37479,
+          "endMs": 37800
+        },
+        {
+          "text": "hundred",
+          "startMs": 37800,
+          "endMs": 38080
+        },
+        {
+          "text": "dollars.",
+          "startMs": 38080,
+          "endMs": 38720
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "officer",
+      "text": "Do you have the serial number for the laptop?",
+      "startMs": 39270,
+      "endMs": 41150,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 39270,
+          "endMs": 39350
+        },
+        {
+          "text": "you",
+          "startMs": 39350,
+          "endMs": 39470
+        },
+        {
+          "text": "have",
+          "startMs": 39470,
+          "endMs": 39630
+        },
+        {
+          "text": "the",
+          "startMs": 39630,
+          "endMs": 39750
+        },
+        {
+          "text": "serial",
+          "startMs": 39750,
+          "endMs": 39990
+        },
+        {
+          "text": "number",
+          "startMs": 39990,
+          "endMs": 40270
+        },
+        {
+          "text": "for",
+          "startMs": 40270,
+          "endMs": 40390
+        },
+        {
+          "text": "the",
+          "startMs": 40390,
+          "endMs": 40510
+        },
+        {
+          "text": "laptop?",
+          "startMs": 40510,
+          "endMs": 41150
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "resident",
+      "text": "It might be on the receipt. I can look it up and email it to you.",
+      "startMs": 41760,
+      "endMs": 46080,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 41760,
+          "endMs": 42000
+        },
+        {
+          "text": "might",
+          "startMs": 42000,
+          "endMs": 42280
+        },
+        {
+          "text": "be",
+          "startMs": 42280,
+          "endMs": 42400
+        },
+        {
+          "text": "on",
+          "startMs": 42400,
+          "endMs": 42560
+        },
+        {
+          "text": "the",
+          "startMs": 42560,
+          "endMs": 42680
+        },
+        {
+          "text": "receipt.",
+          "startMs": 42680,
+          "endMs": 43400
+        },
+        {
+          "text": "I",
+          "startMs": 43480,
+          "endMs": 43680
+        },
+        {
+          "text": "can",
+          "startMs": 43680,
+          "endMs": 43800
+        },
+        {
+          "text": "look",
+          "startMs": 43800,
+          "endMs": 44039
+        },
+        {
+          "text": "it",
+          "startMs": 44039,
+          "endMs": 44120
+        },
+        {
+          "text": "up",
+          "startMs": 44120,
+          "endMs": 44360
+        },
+        {
+          "text": "and",
+          "startMs": 44360,
+          "endMs": 44640
+        },
+        {
+          "text": "email",
+          "startMs": 44640,
+          "endMs": 45120
+        },
+        {
+          "text": "it",
+          "startMs": 45120,
+          "endMs": 45240
+        },
+        {
+          "text": "to",
+          "startMs": 45240,
+          "endMs": 45479
+        },
+        {
+          "text": "you.",
+          "startMs": 45479,
+          "endMs": 46080
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "officer",
+      "text": "Please do. Did any of your neighbors see anything?",
+      "startMs": 46510,
+      "endMs": 49349,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 46510,
+          "endMs": 46750
+        },
+        {
+          "text": "do.",
+          "startMs": 46750,
+          "endMs": 47150
+        },
+        {
+          "text": "Did",
+          "startMs": 47470,
+          "endMs": 47670
+        },
+        {
+          "text": "any",
+          "startMs": 47670,
+          "endMs": 47830
+        },
+        {
+          "text": "of",
+          "startMs": 47830,
+          "endMs": 47910
+        },
+        {
+          "text": "your",
+          "startMs": 47910,
+          "endMs": 48030
+        },
+        {
+          "text": "neighbors",
+          "startMs": 48030,
+          "endMs": 48430
+        },
+        {
+          "text": "see",
+          "startMs": 48430,
+          "endMs": 48710
+        },
+        {
+          "text": "anything?",
+          "startMs": 48710,
+          "endMs": 49349
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "resident",
+      "text": "The woman next door said she noticed a white van around noon. Strangely, they left my guitar behind.",
+      "key": true,
+      "startMs": 49940,
+      "endMs": 56860,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 49940,
+          "endMs": 50180
+        },
+        {
+          "text": "woman",
+          "startMs": 50180,
+          "endMs": 50500
+        },
+        {
+          "text": "next",
+          "startMs": 50500,
+          "endMs": 50860
+        },
+        {
+          "text": "door",
+          "startMs": 50860,
+          "endMs": 51100
+        },
+        {
+          "text": "said",
+          "startMs": 51100,
+          "endMs": 51620
+        },
+        {
+          "text": "she",
+          "startMs": 51660,
+          "endMs": 52020
+        },
+        {
+          "text": "noticed",
+          "startMs": 52020,
+          "endMs": 52380
+        },
+        {
+          "text": "a",
+          "startMs": 52380,
+          "endMs": 52540
+        },
+        {
+          "text": "white",
+          "startMs": 52540,
+          "endMs": 52900
+        },
+        {
+          "text": "van",
+          "startMs": 52900,
+          "endMs": 53299
+        },
+        {
+          "text": "around",
+          "startMs": 53299,
+          "endMs": 53659
+        },
+        {
+          "text": "noon.",
+          "startMs": 53659,
+          "endMs": 54220
+        },
+        {
+          "text": "Strangely,",
+          "startMs": 54380,
+          "endMs": 55100
+        },
+        {
+          "text": "they",
+          "startMs": 55100,
+          "endMs": 55300
+        },
+        {
+          "text": "left",
+          "startMs": 55300,
+          "endMs": 55620
+        },
+        {
+          "text": "my",
+          "startMs": 55620,
+          "endMs": 55780
+        },
+        {
+          "text": "guitar",
+          "startMs": 55780,
+          "endMs": 56220
+        },
+        {
+          "text": "behind.",
+          "startMs": 56220,
+          "endMs": 56860
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "officer",
+      "text": "Good to know. Don't touch the window until we've checked it for fingerprints.",
+      "startMs": 57450,
+      "endMs": 61209,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 57450,
+          "endMs": 57650
+        },
+        {
+          "text": "to",
+          "startMs": 57650,
+          "endMs": 57730
+        },
+        {
+          "text": "know.",
+          "startMs": 57730,
+          "endMs": 58450
+        },
+        {
+          "text": "Don't",
+          "startMs": 58490,
+          "endMs": 58850
+        },
+        {
+          "text": "touch",
+          "startMs": 58970,
+          "endMs": 59130
+        },
+        {
+          "text": "the",
+          "startMs": 59130,
+          "endMs": 59250
+        },
+        {
+          "text": "window",
+          "startMs": 59250,
+          "endMs": 59490
+        },
+        {
+          "text": "until",
+          "startMs": 59490,
+          "endMs": 59729
+        },
+        {
+          "text": "we've",
+          "startMs": 59729,
+          "endMs": 59930
+        },
+        {
+          "text": "checked",
+          "startMs": 59930,
+          "endMs": 60249
+        },
+        {
+          "text": "it",
+          "startMs": 60249,
+          "endMs": 60329
+        },
+        {
+          "text": "for",
+          "startMs": 60329,
+          "endMs": 60450
+        },
+        {
+          "text": "fingerprints.",
+          "startMs": 60450,
+          "endMs": 61209
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "resident",
+      "text": "Of course. What happens after that?",
+      "startMs": 61947,
+      "endMs": 64507,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 61947,
+          "endMs": 62147
+        },
+        {
+          "text": "course.",
+          "startMs": 62147,
+          "endMs": 62867
+        },
+        {
+          "text": "What",
+          "startMs": 62907,
+          "endMs": 63227
+        },
+        {
+          "text": "happens",
+          "startMs": 63227,
+          "endMs": 63667
+        },
+        {
+          "text": "after",
+          "startMs": 63667,
+          "endMs": 63947
+        },
+        {
+          "text": "that?",
+          "startMs": 63947,
+          "endMs": 64507
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Tell a story in the right order",
+    "List what's missing",
+    "Say when you're not sure"
+  ],
+  "preListening": [
+    "How can you tell that someone has been in your home?",
+    "What would you check first?"
+  ],
+  "opinions": [
+    "Everyone should keep a list of serial numbers.",
+    "Neighbors should watch out for each other.",
+    "Losing photos is worse than losing money."
+  ],
+  "vocabulary": [
+    {
+      "term": "break-in",
+      "meaning": "When someone enters a building illegally, often to steal.",
+      "example": "You called about a break-in?",
+      "kind": "word"
+    },
+    {
+      "term": "missing",
+      "meaning": "Not where it should be.",
+      "example": "What's missing, as far as you can tell?",
+      "kind": "word"
+    },
+    {
+      "term": "cash",
+      "meaning": "Paper money and coins.",
+      "example": "My laptop, a camera and some cash.",
+      "kind": "word"
+    },
+    {
+      "term": "serial number",
+      "meaning": "A special number that identifies one machine.",
+      "example": "Do you have the serial number for the laptop?",
+      "kind": "phrase"
+    },
+    {
+      "term": "receipt",
+      "meaning": "A paper or email that shows what you bought.",
+      "example": "It might be on the receipt.",
+      "kind": "word"
+    },
+    {
+      "term": "noticed",
+      "meaning": "Saw something and paid attention to it.",
+      "example": "The woman next door said she noticed a white van around noon.",
+      "kind": "word"
+    },
+    {
+      "term": "left my guitar behind",
+      "meaning": "Didn't take the guitar.",
+      "example": "Strangely, they left my guitar behind.",
+      "kind": "phrase"
+    },
+    {
+      "term": "fingerprints",
+      "meaning": "Marks your fingers leave on things you touch.",
+      "example": "Don't touch the window until we've checked it for fingerprints.",
+      "kind": "word"
+    },
+    {
+      "term": "walk me through",
+      "meaning": "Explain it to me step by step.",
+      "example": "Walk me through what happened.",
+      "kind": "idiom"
+    },
+    {
+      "term": "as far as you can tell",
+      "meaning": "From what you know right now.",
+      "example": "What's missing, as far as you can tell?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why did Theo wait outside?",
+      "choices": [
+        "The dispatcher told him to",
+        "He lost his key",
+        "He was talking to a neighbor",
+        "It was too hot inside"
+      ],
+      "answer": 0,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What is Theo unsure about?",
+      "choices": [
+        "What time he left",
+        "Whether he locked the window",
+        "Where he works",
+        "How much cash he had"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What did the neighbor see?",
+      "choices": [
+        "A man with a guitar",
+        "A broken door",
+        "A white van",
+        "A police car"
+      ],
+      "answer": 2,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "The officer says, \"Walk me through what happened.\" How do you begin?",
+      "choices": [
+        "I'd like to buy a new laptop.",
+        "Walk that way, please.",
+        "I left for work at eight. When I got home, the window was open."
+      ],
+      "answer": 2,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "It's okay not to be sure",
+      "body": "When you talk to police, say what you know and what you don't. \"I'm not a hundred percent sure\" is better than a guess.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Don't go in",
+      "body": "If you find signs of a break-in, wait somewhere safe and call the police before going inside.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Describe your morning in order, using \"when\", \"around\" and \"until\".",
+    "Practice being honest: \"To be honest, I'm not a hundred percent sure.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the break-in.",
+    "keyPoints": [
+      "the back window was open",
+      "laptop, camera and cash are missing",
+      "neighbor noticed a white van",
+      "they left the guitar"
+    ]
+  },
+  "investigation": [
+    "Find the serial number on your phone or laptop and save it somewhere safe.",
+    "Look up two ways to make windows safer."
+  ],
+  "related": [
+    "lost-and-found",
+    "apartment-maintenance"
+  ],
+  "nextChallenge": "witness-statement",
+  "durationMs": 64477
+}

@@ -1,0 +1,846 @@
+{
+  "id": "trick-or-treat",
+  "title": "Trick or Treat!",
+  "level": "beginner",
+  "topicId": "celebrations",
+  "summary": "Children in costumes visit, and a new neighbor learns what to say.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "A front door with a pumpkin and a big bowl of candy."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "neighbor",
+      "name": "Ravi",
+      "voice": "en-US-DavisNeural",
+      "role": "New Neighbor"
+    },
+    {
+      "id": "mom",
+      "name": "Shelby",
+      "voice": "en-US-JennyNeural",
+      "role": "Mother"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "mom",
+      "text": "Trick or treat! Hi! These are my kids, Max and Zoe.",
+      "startMs": 30,
+      "endMs": 4350,
+      "words": [
+        {
+          "text": "Trick",
+          "startMs": 30,
+          "endMs": 310
+        },
+        {
+          "text": "or",
+          "startMs": 310,
+          "endMs": 470
+        },
+        {
+          "text": "treat!",
+          "startMs": 470,
+          "endMs": 1070
+        },
+        {
+          "text": "Hi!",
+          "startMs": 1310,
+          "endMs": 2070
+        },
+        {
+          "text": "These",
+          "startMs": 2230,
+          "endMs": 2469
+        },
+        {
+          "text": "are",
+          "startMs": 2469,
+          "endMs": 2590
+        },
+        {
+          "text": "my",
+          "startMs": 2590,
+          "endMs": 2750
+        },
+        {
+          "text": "kids,",
+          "startMs": 2750,
+          "endMs": 3230
+        },
+        {
+          "text": "Max",
+          "startMs": 3230,
+          "endMs": 3670
+        },
+        {
+          "text": "and",
+          "startMs": 3670,
+          "endMs": 3909
+        },
+        {
+          "text": "Zoe.",
+          "startMs": 3909,
+          "endMs": 4350
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "neighbor",
+      "text": "Hello! Come in, come in. Would they like some dinner?",
+      "key": true,
+      "startMs": 5020,
+      "endMs": 9689,
+      "words": [
+        {
+          "text": "Hello!",
+          "startMs": 5020,
+          "endMs": 5900
+        },
+        {
+          "text": "Come",
+          "startMs": 5835,
+          "endMs": 6195
+        },
+        {
+          "text": "in,",
+          "startMs": 6195,
+          "endMs": 6755
+        },
+        {
+          "text": "come",
+          "startMs": 6955,
+          "endMs": 7395
+        },
+        {
+          "text": "in.",
+          "startMs": 7395,
+          "endMs": 7835
+        },
+        {
+          "text": "Would",
+          "startMs": 7969,
+          "endMs": 8249
+        },
+        {
+          "text": "they",
+          "startMs": 8249,
+          "endMs": 8449
+        },
+        {
+          "text": "like",
+          "startMs": 8449,
+          "endMs": 8769
+        },
+        {
+          "text": "some",
+          "startMs": 8769,
+          "endMs": 9049
+        },
+        {
+          "text": "dinner?",
+          "startMs": 9049,
+          "endMs": 9689
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "mom",
+      "text": "Oh, that's so kind! They only want candy.",
+      "direction": "laughing",
+      "startMs": 10330,
+      "endMs": 13689,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 10330,
+          "endMs": 10490
+        },
+        {
+          "text": "that's",
+          "startMs": 10490,
+          "endMs": 10810
+        },
+        {
+          "text": "so",
+          "startMs": 10810,
+          "endMs": 11130
+        },
+        {
+          "text": "kind!",
+          "startMs": 11130,
+          "endMs": 12170
+        },
+        {
+          "text": "They",
+          "startMs": 12170,
+          "endMs": 12410
+        },
+        {
+          "text": "only",
+          "startMs": 12410,
+          "endMs": 12649
+        },
+        {
+          "text": "want",
+          "startMs": 12649,
+          "endMs": 12890
+        },
+        {
+          "text": "candy.",
+          "startMs": 12890,
+          "endMs": 13689
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "neighbor",
+      "text": "Candy? For free? I'm sorry, this is my first Halloween.",
+      "startMs": 14347,
+      "endMs": 18987,
+      "words": [
+        {
+          "text": "Candy?",
+          "startMs": 14347,
+          "endMs": 15187
+        },
+        {
+          "text": "For",
+          "startMs": 15227,
+          "endMs": 15507
+        },
+        {
+          "text": "free?",
+          "startMs": 15507,
+          "endMs": 16347
+        },
+        {
+          "text": "I'm",
+          "startMs": 16467,
+          "endMs": 16706
+        },
+        {
+          "text": "sorry,",
+          "startMs": 16706,
+          "endMs": 17347
+        },
+        {
+          "text": "this",
+          "startMs": 17387,
+          "endMs": 17546
+        },
+        {
+          "text": "is",
+          "startMs": 17546,
+          "endMs": 17666
+        },
+        {
+          "text": "my",
+          "startMs": 17666,
+          "endMs": 17867
+        },
+        {
+          "text": "first",
+          "startMs": 17867,
+          "endMs": 18226
+        },
+        {
+          "text": "Halloween.",
+          "startMs": 18226,
+          "endMs": 18987
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "mom",
+      "text": "Really? It's easy. They say, \"Trick or treat,\" and you give them candy.",
+      "startMs": 19617,
+      "endMs": 23697,
+      "words": [
+        {
+          "text": "Really?",
+          "startMs": 19617,
+          "endMs": 20257
+        },
+        {
+          "text": "It's",
+          "startMs": 20337,
+          "endMs": 20617
+        },
+        {
+          "text": "easy.",
+          "startMs": 20617,
+          "endMs": 21097
+        },
+        {
+          "text": "They",
+          "startMs": 21177,
+          "endMs": 21377
+        },
+        {
+          "text": "say,",
+          "startMs": 21377,
+          "endMs": 21657
+        },
+        {
+          "text": "\"Trick",
+          "startMs": 21657,
+          "endMs": 21857
+        },
+        {
+          "text": "or",
+          "startMs": 21857,
+          "endMs": 21936
+        },
+        {
+          "text": "treat,\"",
+          "startMs": 21936,
+          "endMs": 22337
+        },
+        {
+          "text": "and",
+          "startMs": 22337,
+          "endMs": 22657
+        },
+        {
+          "text": "you",
+          "startMs": 22657,
+          "endMs": 22737
+        },
+        {
+          "text": "give",
+          "startMs": 22737,
+          "endMs": 22896
+        },
+        {
+          "text": "them",
+          "startMs": 22896,
+          "endMs": 23097
+        },
+        {
+          "text": "candy.",
+          "startMs": 23097,
+          "endMs": 23697
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "neighbor",
+      "text": "I see! Well, I have a whole bowl. How many can they take?",
+      "key": true,
+      "startMs": 24287,
+      "endMs": 29567,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 24287,
+          "endMs": 24607
+        },
+        {
+          "text": "see!",
+          "startMs": 24607,
+          "endMs": 25327
+        },
+        {
+          "text": "Well,",
+          "startMs": 25687,
+          "endMs": 26207
+        },
+        {
+          "text": "I",
+          "startMs": 26247,
+          "endMs": 26407
+        },
+        {
+          "text": "have",
+          "startMs": 26407,
+          "endMs": 26606
+        },
+        {
+          "text": "a",
+          "startMs": 26606,
+          "endMs": 26727
+        },
+        {
+          "text": "whole",
+          "startMs": 26727,
+          "endMs": 27086
+        },
+        {
+          "text": "bowl.",
+          "startMs": 27086,
+          "endMs": 27807
+        },
+        {
+          "text": "How",
+          "startMs": 27887,
+          "endMs": 28207
+        },
+        {
+          "text": "many",
+          "startMs": 28207,
+          "endMs": 28487
+        },
+        {
+          "text": "can",
+          "startMs": 28487,
+          "endMs": 28647
+        },
+        {
+          "text": "they",
+          "startMs": 28647,
+          "endMs": 28807
+        },
+        {
+          "text": "take?",
+          "startMs": 28807,
+          "endMs": 29567
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "mom",
+      "text": "One or two each is fine.",
+      "startMs": 29997,
+      "endMs": 31357,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 29997,
+          "endMs": 30237
+        },
+        {
+          "text": "or",
+          "startMs": 30237,
+          "endMs": 30317
+        },
+        {
+          "text": "two",
+          "startMs": 30317,
+          "endMs": 30517
+        },
+        {
+          "text": "each",
+          "startMs": 30517,
+          "endMs": 30717
+        },
+        {
+          "text": "is",
+          "startMs": 30717,
+          "endMs": 30837
+        },
+        {
+          "text": "fine.",
+          "startMs": 30837,
+          "endMs": 31357
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "neighbor",
+      "text": "Here you go. I love your costumes! What are you, Zoe?",
+      "key": true,
+      "startMs": 32407,
+      "endMs": 37207,
+      "words": [
+        {
+          "text": "Here",
+          "startMs": 32407,
+          "endMs": 32767
+        },
+        {
+          "text": "you",
+          "startMs": 32767,
+          "endMs": 32887
+        },
+        {
+          "text": "go.",
+          "startMs": 32887,
+          "endMs": 33647
+        },
+        {
+          "text": "I",
+          "startMs": 33927,
+          "endMs": 34207
+        },
+        {
+          "text": "love",
+          "startMs": 34207,
+          "endMs": 34806
+        },
+        {
+          "text": "your",
+          "startMs": 34806,
+          "endMs": 35087
+        },
+        {
+          "text": "costumes!",
+          "startMs": 35087,
+          "endMs": 35967
+        },
+        {
+          "text": "What",
+          "startMs": 36126,
+          "endMs": 36407
+        },
+        {
+          "text": "are",
+          "startMs": 36407,
+          "endMs": 36607
+        },
+        {
+          "text": "you,",
+          "startMs": 36607,
+          "endMs": 36767
+        },
+        {
+          "text": "Zoe?",
+          "startMs": 36767,
+          "endMs": 37207
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "mom",
+      "text": "She's a banana. And Max is a very sleepy dragon.",
+      "startMs": 37877,
+      "endMs": 41957,
+      "words": [
+        {
+          "text": "She's",
+          "startMs": 37877,
+          "endMs": 38197
+        },
+        {
+          "text": "a",
+          "startMs": 38197,
+          "endMs": 38237
+        },
+        {
+          "text": "banana.",
+          "startMs": 38237,
+          "endMs": 38597
+        },
+        {
+          "text": "And",
+          "startMs": 38597,
+          "endMs": 39357
+        },
+        {
+          "text": "Max",
+          "startMs": 39357,
+          "endMs": 39876
+        },
+        {
+          "text": "is",
+          "startMs": 39876,
+          "endMs": 40236
+        },
+        {
+          "text": "a",
+          "startMs": 40236,
+          "endMs": 40397
+        },
+        {
+          "text": "very",
+          "startMs": 40397,
+          "endMs": 40836
+        },
+        {
+          "text": "sleepy",
+          "startMs": 40836,
+          "endMs": 41236
+        },
+        {
+          "text": "dragon.",
+          "startMs": 41236,
+          "endMs": 41957
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "neighbor",
+      "text": "A banana! That's my favorite fruit.",
+      "direction": "laughing",
+      "startMs": 42707,
+      "endMs": 45507,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 42707,
+          "endMs": 42747
+        },
+        {
+          "text": "banana!",
+          "startMs": 42747,
+          "endMs": 43707
+        },
+        {
+          "text": "That's",
+          "startMs": 43747,
+          "endMs": 44187
+        },
+        {
+          "text": "my",
+          "startMs": 44187,
+          "endMs": 44426
+        },
+        {
+          "text": "favorite",
+          "startMs": 44426,
+          "endMs": 44907
+        },
+        {
+          "text": "fruit.",
+          "startMs": 44907,
+          "endMs": 45507
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "mom",
+      "text": "You're good at this! More kids will come soon.",
+      "startMs": 46097,
+      "endMs": 49097,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 46097,
+          "endMs": 46377
+        },
+        {
+          "text": "good",
+          "startMs": 46377,
+          "endMs": 46577
+        },
+        {
+          "text": "at",
+          "startMs": 46577,
+          "endMs": 46657
+        },
+        {
+          "text": "this!",
+          "startMs": 46657,
+          "endMs": 47257
+        },
+        {
+          "text": "More",
+          "startMs": 47577,
+          "endMs": 47857
+        },
+        {
+          "text": "kids",
+          "startMs": 47857,
+          "endMs": 48057
+        },
+        {
+          "text": "will",
+          "startMs": 48057,
+          "endMs": 48217
+        },
+        {
+          "text": "come",
+          "startMs": 48217,
+          "endMs": 48456
+        },
+        {
+          "text": "soon.",
+          "startMs": 48456,
+          "endMs": 49097
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "neighbor",
+      "text": "I'm ready. Happy Halloween!",
+      "key": true,
+      "startMs": 49793,
+      "endMs": 52032,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 49793,
+          "endMs": 50033
+        },
+        {
+          "text": "ready.",
+          "startMs": 50033,
+          "endMs": 50633
+        },
+        {
+          "text": "Happy",
+          "startMs": 50673,
+          "endMs": 51193
+        },
+        {
+          "text": "Halloween!",
+          "startMs": 51193,
+          "endMs": 52032
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Greet people at your door",
+    "Say something nice about a costume",
+    "Learn a holiday custom"
+  ],
+  "preListening": [
+    "Do people wear costumes for a holiday in your country?",
+    "What candy did you love as a child?"
+  ],
+  "opinions": [
+    "Halloween is only for children.",
+    "Too much candy is a bad idea.",
+    "It's nice to meet neighbors this way."
+  ],
+  "vocabulary": [
+    {
+      "term": "candy",
+      "meaning": "Small sweet things to eat.",
+      "example": "They only want candy.",
+      "kind": "word"
+    },
+    {
+      "term": "free",
+      "meaning": "Costing no money.",
+      "example": "For free?",
+      "kind": "word"
+    },
+    {
+      "term": "bowl",
+      "meaning": "A deep round dish.",
+      "example": "Well, I have a whole bowl.",
+      "kind": "word"
+    },
+    {
+      "term": "costumes",
+      "meaning": "Special clothes that make you look like something else.",
+      "example": "I love your costumes!",
+      "kind": "word"
+    },
+    {
+      "term": "dragon",
+      "meaning": "A big animal in stories that can breathe fire.",
+      "example": "And Max is a very sleepy dragon.",
+      "kind": "word"
+    },
+    {
+      "term": "sleepy",
+      "meaning": "Ready to sleep.",
+      "example": "And Max is a very sleepy dragon.",
+      "kind": "word"
+    },
+    {
+      "term": "Trick or treat",
+      "meaning": "What children say at the door on Halloween to ask for candy.",
+      "example": "Trick or treat!",
+      "kind": "idiom"
+    },
+    {
+      "term": "good at",
+      "meaning": "Able to do something well.",
+      "example": "You're good at this!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Ravi offer first?",
+      "choices": [
+        "Candy",
+        "Dinner",
+        "A costume",
+        "A pumpkin"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How many candies can each child take?",
+      "choices": [
+        "Three or four",
+        "The whole bowl",
+        "One or two",
+        "None"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What is Zoe's costume?",
+      "choices": [
+        "A dragon",
+        "A pumpkin",
+        "A cat",
+        "A banana"
+      ],
+      "answer": 3,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You open the door on Halloween. A child says, \"Trick or treat!\" What do you say?",
+      "choices": [
+        "Here you go. I love your costume!",
+        "No, thank you. I'm full.",
+        "See you at work."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "How Halloween works",
+      "body": "On October 31, many children in the US visit homes in their area. A light by the door usually means \"You can come here.\"",
+      "lineId": "l5"
+    },
+    {
+      "title": "Easy things to say",
+      "body": "\"I love your costume!\" and \"What are you?\" are the two most useful sentences of the night.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Practice: \"I love your costume! What are you?\"",
+    "Explain Halloween in two sentences."
+  ],
+  "retell": {
+    "prompt": "Tell your family about your first Halloween.",
+    "keyPoints": [
+      "two kids at the door",
+      "offered them dinner",
+      "a banana and a dragon",
+      "one or two candies each"
+    ]
+  },
+  "investigation": [
+    "Look at pictures of funny Halloween costumes and name five.",
+    "Find out if your neighborhood has a holiday for children."
+  ],
+  "related": [
+    "nice-to-meet-you",
+    "borrowing-a-ladder"
+  ],
+  "nextChallenge": "explaining-your-holiday",
+  "durationMs": 52083
+}

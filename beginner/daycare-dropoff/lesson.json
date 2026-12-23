@@ -1,0 +1,841 @@
+{
+  "id": "daycare-dropoff",
+  "title": "First Day at Daycare",
+  "level": "beginner",
+  "topicId": "family-kids",
+  "summary": "A mother and a teacher talk about lunch, naps and pickup time.",
+  "sceneKey": "classroom",
+  "scene": {
+    "description": "A bright daycare room with small chairs, early in the morning."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "teacher",
+      "name": "Joanna",
+      "voice": "en-US-JennyNeural",
+      "role": "Daycare Teacher"
+    },
+    {
+      "id": "mother",
+      "name": "Fatima",
+      "voice": "en-US-AriaNeural",
+      "role": "Mother"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "teacher",
+      "text": "Good morning! You must be Fatima. And this is Yusuf?",
+      "startMs": 30,
+      "endMs": 4470,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 30,
+          "endMs": 230
+        },
+        {
+          "text": "morning!",
+          "startMs": 230,
+          "endMs": 990
+        },
+        {
+          "text": "You",
+          "startMs": 1230,
+          "endMs": 1430
+        },
+        {
+          "text": "must",
+          "startMs": 1430,
+          "endMs": 1750
+        },
+        {
+          "text": "be",
+          "startMs": 1750,
+          "endMs": 1950
+        },
+        {
+          "text": "Fatima.",
+          "startMs": 1950,
+          "endMs": 2670
+        },
+        {
+          "text": "And",
+          "startMs": 2949,
+          "endMs": 3270
+        },
+        {
+          "text": "this",
+          "startMs": 3270,
+          "endMs": 3630
+        },
+        {
+          "text": "is",
+          "startMs": 3630,
+          "endMs": 3829
+        },
+        {
+          "text": "Yusuf?",
+          "startMs": 3829,
+          "endMs": 4470
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "mother",
+      "text": "Yes. It's his first day. I think I'm more nervous than he is.",
+      "startMs": 5180,
+      "endMs": 10020,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 5180,
+          "endMs": 5940
+        },
+        {
+          "text": "It's",
+          "startMs": 5980,
+          "endMs": 6300
+        },
+        {
+          "text": "his",
+          "startMs": 6300,
+          "endMs": 6500
+        },
+        {
+          "text": "first",
+          "startMs": 6500,
+          "endMs": 6940
+        },
+        {
+          "text": "day.",
+          "startMs": 6940,
+          "endMs": 7660
+        },
+        {
+          "text": "I",
+          "startMs": 7819,
+          "endMs": 7980
+        },
+        {
+          "text": "think",
+          "startMs": 7980,
+          "endMs": 8259
+        },
+        {
+          "text": "I'm",
+          "startMs": 8259,
+          "endMs": 8419
+        },
+        {
+          "text": "more",
+          "startMs": 8419,
+          "endMs": 8620
+        },
+        {
+          "text": "nervous",
+          "startMs": 8620,
+          "endMs": 9100
+        },
+        {
+          "text": "than",
+          "startMs": 9100,
+          "endMs": 9300
+        },
+        {
+          "text": "he",
+          "startMs": 9300,
+          "endMs": 9580
+        },
+        {
+          "text": "is.",
+          "startMs": 9580,
+          "endMs": 10020
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "teacher",
+      "text": "That's normal. Does he take a nap?",
+      "direction": "smiling",
+      "startMs": 10730,
+      "endMs": 12610,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 10730,
+          "endMs": 10970
+        },
+        {
+          "text": "normal.",
+          "startMs": 10970,
+          "endMs": 11490
+        },
+        {
+          "text": "Does",
+          "startMs": 11690,
+          "endMs": 11890
+        },
+        {
+          "text": "he",
+          "startMs": 11890,
+          "endMs": 11970
+        },
+        {
+          "text": "take",
+          "startMs": 11970,
+          "endMs": 12170
+        },
+        {
+          "text": "a",
+          "startMs": 12170,
+          "endMs": 12250
+        },
+        {
+          "text": "nap?",
+          "startMs": 12250,
+          "endMs": 12610
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "mother",
+      "text": "Yes, at one o'clock. He sleeps with this blue blanket.",
+      "key": true,
+      "startMs": 13227,
+      "endMs": 17507,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 13227,
+          "endMs": 13827
+        },
+        {
+          "text": "at",
+          "startMs": 13867,
+          "endMs": 14067
+        },
+        {
+          "text": "one",
+          "startMs": 14067,
+          "endMs": 14307
+        },
+        {
+          "text": "o'clock.",
+          "startMs": 14307,
+          "endMs": 15227
+        },
+        {
+          "text": "He",
+          "startMs": 15347,
+          "endMs": 15586
+        },
+        {
+          "text": "sleeps",
+          "startMs": 15586,
+          "endMs": 15986
+        },
+        {
+          "text": "with",
+          "startMs": 15986,
+          "endMs": 16147
+        },
+        {
+          "text": "this",
+          "startMs": 16147,
+          "endMs": 16387
+        },
+        {
+          "text": "blue",
+          "startMs": 16387,
+          "endMs": 16747
+        },
+        {
+          "text": "blanket.",
+          "startMs": 16747,
+          "endMs": 17507
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "teacher",
+      "text": "Good. And does he eat everything?",
+      "startMs": 18017,
+      "endMs": 21137,
+      "words": [
+        {
+          "text": "Good.",
+          "startMs": 18017,
+          "endMs": 18457
+        },
+        {
+          "text": "And",
+          "startMs": 18617,
+          "endMs": 19377
+        },
+        {
+          "text": "does",
+          "startMs": 19417,
+          "endMs": 19777
+        },
+        {
+          "text": "he",
+          "startMs": 19777,
+          "endMs": 19897
+        },
+        {
+          "text": "eat",
+          "startMs": 19897,
+          "endMs": 20336
+        },
+        {
+          "text": "everything?",
+          "startMs": 20336,
+          "endMs": 21137
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "mother",
+      "text": "Almost. But he can't have nuts. He's allergic.",
+      "key": true,
+      "startMs": 21793,
+      "endMs": 25353,
+      "words": [
+        {
+          "text": "Almost.",
+          "startMs": 21793,
+          "endMs": 22513
+        },
+        {
+          "text": "But",
+          "startMs": 22553,
+          "endMs": 22753
+        },
+        {
+          "text": "he",
+          "startMs": 22753,
+          "endMs": 22913
+        },
+        {
+          "text": "can't",
+          "startMs": 22913,
+          "endMs": 23233
+        },
+        {
+          "text": "have",
+          "startMs": 23233,
+          "endMs": 23433
+        },
+        {
+          "text": "nuts.",
+          "startMs": 23433,
+          "endMs": 23992
+        },
+        {
+          "text": "He's",
+          "startMs": 24153,
+          "endMs": 24512
+        },
+        {
+          "text": "allergic.",
+          "startMs": 24512,
+          "endMs": 25353
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "teacher",
+      "text": "No nuts. I'll write that down right now. Who will pick him up?",
+      "startMs": 25863,
+      "endMs": 29583,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 25863,
+          "endMs": 26103
+        },
+        {
+          "text": "nuts.",
+          "startMs": 26103,
+          "endMs": 26663
+        },
+        {
+          "text": "I'll",
+          "startMs": 26863,
+          "endMs": 27023
+        },
+        {
+          "text": "write",
+          "startMs": 27023,
+          "endMs": 27263
+        },
+        {
+          "text": "that",
+          "startMs": 27263,
+          "endMs": 27423
+        },
+        {
+          "text": "down",
+          "startMs": 27423,
+          "endMs": 27703
+        },
+        {
+          "text": "right",
+          "startMs": 27703,
+          "endMs": 27903
+        },
+        {
+          "text": "now.",
+          "startMs": 27903,
+          "endMs": 28543
+        },
+        {
+          "text": "Who",
+          "startMs": 28583,
+          "endMs": 28742
+        },
+        {
+          "text": "will",
+          "startMs": 28742,
+          "endMs": 28903
+        },
+        {
+          "text": "pick",
+          "startMs": 28903,
+          "endMs": 29063
+        },
+        {
+          "text": "him",
+          "startMs": 29063,
+          "endMs": 29182
+        },
+        {
+          "text": "up?",
+          "startMs": 29182,
+          "endMs": 29583
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "mother",
+      "text": "My husband, at five thirty. His name is Karim.",
+      "key": true,
+      "startMs": 30173,
+      "endMs": 33812,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 30173,
+          "endMs": 30373
+        },
+        {
+          "text": "husband,",
+          "startMs": 30373,
+          "endMs": 31053
+        },
+        {
+          "text": "at",
+          "startMs": 31133,
+          "endMs": 31333
+        },
+        {
+          "text": "five",
+          "startMs": 31333,
+          "endMs": 31773
+        },
+        {
+          "text": "thirty.",
+          "startMs": 31773,
+          "endMs": 32412
+        },
+        {
+          "text": "His",
+          "startMs": 32493,
+          "endMs": 32733
+        },
+        {
+          "text": "name",
+          "startMs": 32733,
+          "endMs": 33053
+        },
+        {
+          "text": "is",
+          "startMs": 33053,
+          "endMs": 33173
+        },
+        {
+          "text": "Karim.",
+          "startMs": 33173,
+          "endMs": 33812
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "teacher",
+      "text": "Okay. He needs to bring his ID the first time.",
+      "startMs": 34403,
+      "endMs": 37242,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 34403,
+          "endMs": 34843
+        },
+        {
+          "text": "He",
+          "startMs": 35243,
+          "endMs": 35443
+        },
+        {
+          "text": "needs",
+          "startMs": 35443,
+          "endMs": 35683
+        },
+        {
+          "text": "to",
+          "startMs": 35683,
+          "endMs": 35763
+        },
+        {
+          "text": "bring",
+          "startMs": 35763,
+          "endMs": 35923
+        },
+        {
+          "text": "his",
+          "startMs": 35923,
+          "endMs": 36043
+        },
+        {
+          "text": "ID",
+          "startMs": 36043,
+          "endMs": 36323
+        },
+        {
+          "text": "the",
+          "startMs": 36323,
+          "endMs": 36483
+        },
+        {
+          "text": "first",
+          "startMs": 36483,
+          "endMs": 36722
+        },
+        {
+          "text": "time.",
+          "startMs": 36722,
+          "endMs": 37242
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "mother",
+      "text": "I'll tell him. Can I call you at lunchtime?",
+      "key": true,
+      "startMs": 37993,
+      "endMs": 41233,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 37993,
+          "endMs": 38193
+        },
+        {
+          "text": "tell",
+          "startMs": 38193,
+          "endMs": 38473
+        },
+        {
+          "text": "him.",
+          "startMs": 38473,
+          "endMs": 39033
+        },
+        {
+          "text": "Can",
+          "startMs": 39193,
+          "endMs": 39473
+        },
+        {
+          "text": "I",
+          "startMs": 39473,
+          "endMs": 39633
+        },
+        {
+          "text": "call",
+          "startMs": 39633,
+          "endMs": 40032
+        },
+        {
+          "text": "you",
+          "startMs": 40032,
+          "endMs": 40273
+        },
+        {
+          "text": "at",
+          "startMs": 40273,
+          "endMs": 40353
+        },
+        {
+          "text": "lunchtime?",
+          "startMs": 40353,
+          "endMs": 41233
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "teacher",
+      "text": "Of course. Look, he's already playing with the trucks!",
+      "startMs": 41783,
+      "endMs": 45182,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 41783,
+          "endMs": 41943
+        },
+        {
+          "text": "course.",
+          "startMs": 41943,
+          "endMs": 42743
+        },
+        {
+          "text": "Look,",
+          "startMs": 42823,
+          "endMs": 43383
+        },
+        {
+          "text": "he's",
+          "startMs": 43383,
+          "endMs": 43663
+        },
+        {
+          "text": "already",
+          "startMs": 43663,
+          "endMs": 43943
+        },
+        {
+          "text": "playing",
+          "startMs": 43943,
+          "endMs": 44223
+        },
+        {
+          "text": "with",
+          "startMs": 44223,
+          "endMs": 44383
+        },
+        {
+          "text": "the",
+          "startMs": 44383,
+          "endMs": 44502
+        },
+        {
+          "text": "trucks!",
+          "startMs": 44502,
+          "endMs": 45182
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "mother",
+      "text": "He didn't even say goodbye to me!",
+      "direction": "laughing",
+      "startMs": 45800,
+      "endMs": 47960,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 45800,
+          "endMs": 45920
+        },
+        {
+          "text": "didn't",
+          "startMs": 45920,
+          "endMs": 46360
+        },
+        {
+          "text": "even",
+          "startMs": 46360,
+          "endMs": 46640
+        },
+        {
+          "text": "say",
+          "startMs": 46640,
+          "endMs": 46960
+        },
+        {
+          "text": "goodbye",
+          "startMs": 46960,
+          "endMs": 47360
+        },
+        {
+          "text": "to",
+          "startMs": 47360,
+          "endMs": 47440
+        },
+        {
+          "text": "me!",
+          "startMs": 47440,
+          "endMs": 47960
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a child's daily habits",
+    "Tell someone about an allergy",
+    "Say who is coming and when"
+  ],
+  "preListening": [
+    "How do children feel on their first day? How do parents feel?",
+    "What should a teacher know about a new child?"
+  ],
+  "opinions": [
+    "The first day is harder for parents than for children.",
+    "Children should start daycare early.",
+    "Naps are good for adults, too."
+  ],
+  "vocabulary": [
+    {
+      "term": "nervous",
+      "meaning": "A little worried or afraid.",
+      "example": "I think I'm more nervous than he is.",
+      "kind": "word"
+    },
+    {
+      "term": "nap",
+      "meaning": "A short sleep during the day.",
+      "example": "Does he take a nap?",
+      "kind": "word"
+    },
+    {
+      "term": "blanket",
+      "meaning": "A warm, soft cover for sleeping.",
+      "example": "He sleeps with this blue blanket.",
+      "kind": "word"
+    },
+    {
+      "term": "allergic",
+      "meaning": "Getting sick from a certain food or thing.",
+      "example": "He's allergic.",
+      "kind": "word"
+    },
+    {
+      "term": "pick him up",
+      "meaning": "Go and get him.",
+      "example": "Who will pick him up?",
+      "kind": "phrase"
+    },
+    {
+      "term": "trucks",
+      "meaning": "Large vehicles; here, toys.",
+      "example": "Look, he's already playing with the trucks!",
+      "kind": "word"
+    },
+    {
+      "term": "write that down",
+      "meaning": "Put it on paper so you don't forget.",
+      "example": "I'll write that down right now.",
+      "kind": "idiom"
+    },
+    {
+      "term": "right now",
+      "meaning": "Immediately.",
+      "example": "I'll write that down right now.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Yusuf sleep with?",
+      "choices": [
+        "A toy truck",
+        "A blue blanket",
+        "A pillow",
+        "A teddy bear"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What can't Yusuf eat?",
+      "choices": [
+        "Milk",
+        "Eggs",
+        "Nuts",
+        "Fruit"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "Who will pick him up?",
+      "choices": [
+        "His mother",
+        "His teacher",
+        "His grandmother",
+        "His father"
+      ],
+      "answer": 3,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "The teacher asks, \"Who will pick him up?\" What do you say?",
+      "choices": [
+        "My husband, at five thirty.",
+        "He likes the blue blanket.",
+        "He can pick up his toys."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Why ID?",
+      "body": "Daycares usually only let a child go home with people on a list. Give the names early and ask everyone to bring ID.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Describe a child's day, or your own, with three times: \"At one o'clock…\"",
+    "Practice telling someone about a food someone can't eat."
+  ],
+  "retell": {
+    "prompt": "Call your husband and tell him about the first morning.",
+    "keyPoints": [
+      "nap at one o'clock",
+      "blue blanket",
+      "can't have nuts",
+      "bring your ID"
+    ]
+  },
+  "investigation": [
+    "Look at a daycare website in English and find its hours.",
+    "Ask a parent how their child's first day went."
+  ],
+  "related": [
+    "talking-about-family",
+    "clinic-check-in"
+  ],
+  "nextChallenge": "hiring-a-babysitter",
+  "durationMs": 47810
+}

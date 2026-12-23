@@ -1,0 +1,740 @@
+{
+  "id": "choosing-a-gift",
+  "title": "A Gift for My Sister",
+  "level": "beginner",
+  "topicId": "celebrations",
+  "summary": "A store clerk helps a brother find a birthday present.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A small gift shop with candles, scarves and cards."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Paige",
+      "voice": "en-US-JennyNeural",
+      "role": "Store Clerk"
+    },
+    {
+      "id": "customer",
+      "name": "Arturo",
+      "voice": "en-US-DavisNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "clerk",
+      "text": "Hi there! Are you looking for something special?",
+      "startMs": 70,
+      "endMs": 2869,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 70,
+          "endMs": 150
+        },
+        {
+          "text": "there!",
+          "startMs": 150,
+          "endMs": 790
+        },
+        {
+          "text": "Are",
+          "startMs": 950,
+          "endMs": 1110
+        },
+        {
+          "text": "you",
+          "startMs": 1110,
+          "endMs": 1230
+        },
+        {
+          "text": "looking",
+          "startMs": 1230,
+          "endMs": 1510
+        },
+        {
+          "text": "for",
+          "startMs": 1510,
+          "endMs": 1630
+        },
+        {
+          "text": "something",
+          "startMs": 1630,
+          "endMs": 1990
+        },
+        {
+          "text": "special?",
+          "startMs": 1990,
+          "endMs": 2869
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Yes. I need a birthday gift for my sister.",
+      "key": true,
+      "startMs": 3287,
+      "endMs": 6727,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 3287,
+          "endMs": 4127
+        },
+        {
+          "text": "I",
+          "startMs": 4167,
+          "endMs": 4407
+        },
+        {
+          "text": "need",
+          "startMs": 4407,
+          "endMs": 4767
+        },
+        {
+          "text": "a",
+          "startMs": 4767,
+          "endMs": 4887
+        },
+        {
+          "text": "birthday",
+          "startMs": 4887,
+          "endMs": 5407
+        },
+        {
+          "text": "gift",
+          "startMs": 5407,
+          "endMs": 5727
+        },
+        {
+          "text": "for",
+          "startMs": 5727,
+          "endMs": 5847
+        },
+        {
+          "text": "my",
+          "startMs": 5847,
+          "endMs": 6046
+        },
+        {
+          "text": "sister.",
+          "startMs": 6046,
+          "endMs": 6727
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "clerk",
+      "text": "How nice! What does she like?",
+      "startMs": 7397,
+      "endMs": 9837,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 7397,
+          "endMs": 7597
+        },
+        {
+          "text": "nice!",
+          "startMs": 7597,
+          "endMs": 8757
+        },
+        {
+          "text": "What",
+          "startMs": 8877,
+          "endMs": 9077
+        },
+        {
+          "text": "does",
+          "startMs": 9077,
+          "endMs": 9237
+        },
+        {
+          "text": "she",
+          "startMs": 9237,
+          "endMs": 9357
+        },
+        {
+          "text": "like?",
+          "startMs": 9357,
+          "endMs": 9837
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "She likes cooking, and she loves the color yellow.",
+      "key": true,
+      "startMs": 10680,
+      "endMs": 14000,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 10680,
+          "endMs": 10960
+        },
+        {
+          "text": "likes",
+          "startMs": 10960,
+          "endMs": 11280
+        },
+        {
+          "text": "cooking,",
+          "startMs": 11280,
+          "endMs": 11800
+        },
+        {
+          "text": "and",
+          "startMs": 11800,
+          "endMs": 12000
+        },
+        {
+          "text": "she",
+          "startMs": 12000,
+          "endMs": 12240
+        },
+        {
+          "text": "loves",
+          "startMs": 12240,
+          "endMs": 12719
+        },
+        {
+          "text": "the",
+          "startMs": 12719,
+          "endMs": 12880
+        },
+        {
+          "text": "color",
+          "startMs": 12880,
+          "endMs": 13319
+        },
+        {
+          "text": "yellow.",
+          "startMs": 13319,
+          "endMs": 14000
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "clerk",
+      "text": "Okay. How much would you like to spend?",
+      "startMs": 14670,
+      "endMs": 16790,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 14670,
+          "endMs": 14990
+        },
+        {
+          "text": "How",
+          "startMs": 15470,
+          "endMs": 15590
+        },
+        {
+          "text": "much",
+          "startMs": 15590,
+          "endMs": 15750
+        },
+        {
+          "text": "would",
+          "startMs": 15750,
+          "endMs": 15950
+        },
+        {
+          "text": "you",
+          "startMs": 15950,
+          "endMs": 16070
+        },
+        {
+          "text": "like",
+          "startMs": 16070,
+          "endMs": 16190
+        },
+        {
+          "text": "to",
+          "startMs": 16190,
+          "endMs": 16270
+        },
+        {
+          "text": "spend?",
+          "startMs": 16270,
+          "endMs": 16790
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "Around twenty-five dollars.",
+      "key": true,
+      "startMs": 17473,
+      "endMs": 19473,
+      "words": [
+        {
+          "text": "Around",
+          "startMs": 17473,
+          "endMs": 17913
+        },
+        {
+          "text": "twenty-five",
+          "startMs": 17913,
+          "endMs": 18833
+        },
+        {
+          "text": "dollars.",
+          "startMs": 18833,
+          "endMs": 19473
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "clerk",
+      "text": "How about this yellow apron? It's twenty-two.",
+      "startMs": 20103,
+      "endMs": 22783,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 20103,
+          "endMs": 20223
+        },
+        {
+          "text": "about",
+          "startMs": 20223,
+          "endMs": 20423
+        },
+        {
+          "text": "this",
+          "startMs": 20423,
+          "endMs": 20663
+        },
+        {
+          "text": "yellow",
+          "startMs": 20663,
+          "endMs": 20983
+        },
+        {
+          "text": "apron?",
+          "startMs": 20983,
+          "endMs": 21663
+        },
+        {
+          "text": "It's",
+          "startMs": 21743,
+          "endMs": 22023
+        },
+        {
+          "text": "twenty-two.",
+          "startMs": 22023,
+          "endMs": 22783
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "It's pretty, but she has five aprons already.",
+      "startMs": 23493,
+      "endMs": 26892,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 23493,
+          "endMs": 23813
+        },
+        {
+          "text": "pretty,",
+          "startMs": 23813,
+          "endMs": 24413
+        },
+        {
+          "text": "but",
+          "startMs": 24413,
+          "endMs": 24693
+        },
+        {
+          "text": "she",
+          "startMs": 24693,
+          "endMs": 24973
+        },
+        {
+          "text": "has",
+          "startMs": 24973,
+          "endMs": 25213
+        },
+        {
+          "text": "five",
+          "startMs": 25213,
+          "endMs": 25693
+        },
+        {
+          "text": "aprons",
+          "startMs": 25693,
+          "endMs": 26093
+        },
+        {
+          "text": "already.",
+          "startMs": 26093,
+          "endMs": 26892
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "clerk",
+      "text": "I see! Then maybe this little cookbook? It's all soups.",
+      "direction": "laughing",
+      "startMs": 27443,
+      "endMs": 32883,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 27443,
+          "endMs": 27643
+        },
+        {
+          "text": "see!",
+          "startMs": 27643,
+          "endMs": 28523
+        },
+        {
+          "text": "Then",
+          "startMs": 28803,
+          "endMs": 29083
+        },
+        {
+          "text": "maybe",
+          "startMs": 29083,
+          "endMs": 29563
+        },
+        {
+          "text": "this",
+          "startMs": 29563,
+          "endMs": 29842
+        },
+        {
+          "text": "little",
+          "startMs": 29842,
+          "endMs": 30242
+        },
+        {
+          "text": "cookbook?",
+          "startMs": 30242,
+          "endMs": 31163
+        },
+        {
+          "text": "It's",
+          "startMs": 31242,
+          "endMs": 31683
+        },
+        {
+          "text": "all",
+          "startMs": 31683,
+          "endMs": 32083
+        },
+        {
+          "text": "soups.",
+          "startMs": 32083,
+          "endMs": 32883
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Oh, she makes soup every Sunday! That's perfect.",
+      "startMs": 33620,
+      "endMs": 37259,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 33620,
+          "endMs": 34060
+        },
+        {
+          "text": "she",
+          "startMs": 34060,
+          "endMs": 34260
+        },
+        {
+          "text": "makes",
+          "startMs": 34260,
+          "endMs": 34500
+        },
+        {
+          "text": "soup",
+          "startMs": 34500,
+          "endMs": 34860
+        },
+        {
+          "text": "every",
+          "startMs": 34900,
+          "endMs": 35300
+        },
+        {
+          "text": "Sunday!",
+          "startMs": 35300,
+          "endMs": 36060
+        },
+        {
+          "text": "That's",
+          "startMs": 36100,
+          "endMs": 36460
+        },
+        {
+          "text": "perfect.",
+          "startMs": 36460,
+          "endMs": 37259
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "clerk",
+      "text": "Wonderful. Would you like me to wrap it?",
+      "startMs": 37890,
+      "endMs": 40370,
+      "words": [
+        {
+          "text": "Wonderful.",
+          "startMs": 37890,
+          "endMs": 38930
+        },
+        {
+          "text": "Would",
+          "startMs": 39170,
+          "endMs": 39450
+        },
+        {
+          "text": "you",
+          "startMs": 39450,
+          "endMs": 39570
+        },
+        {
+          "text": "like",
+          "startMs": 39570,
+          "endMs": 39730
+        },
+        {
+          "text": "me",
+          "startMs": 39730,
+          "endMs": 39810
+        },
+        {
+          "text": "to",
+          "startMs": 39810,
+          "endMs": 39890
+        },
+        {
+          "text": "wrap",
+          "startMs": 39890,
+          "endMs": 40129
+        },
+        {
+          "text": "it?",
+          "startMs": 40129,
+          "endMs": 40370
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Yes, please. I'm terrible at wrapping!",
+      "key": true,
+      "startMs": 40973,
+      "endMs": 44413,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 40973,
+          "endMs": 41573
+        },
+        {
+          "text": "please.",
+          "startMs": 41573,
+          "endMs": 42373
+        },
+        {
+          "text": "I'm",
+          "startMs": 42453,
+          "endMs": 42773
+        },
+        {
+          "text": "terrible",
+          "startMs": 42773,
+          "endMs": 43453
+        },
+        {
+          "text": "at",
+          "startMs": 43453,
+          "endMs": 43573
+        },
+        {
+          "text": "wrapping!",
+          "startMs": 43573,
+          "endMs": 44413
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Say who a gift is for",
+    "Talk about what someone likes",
+    "Give a price range"
+  ],
+  "preListening": [
+    "Who is hard to buy gifts for?",
+    "What's the best gift you ever got?"
+  ],
+  "opinions": [
+    "Homemade gifts are the best.",
+    "Money is a good gift.",
+    "The wrapping is as important as the gift."
+  ],
+  "vocabulary": [
+    {
+      "term": "gift",
+      "meaning": "Something you give to a person; a present.",
+      "example": "I need a birthday gift for my sister.",
+      "kind": "word"
+    },
+    {
+      "term": "spend",
+      "meaning": "Use money to buy something.",
+      "example": "How much would you like to spend?",
+      "kind": "word"
+    },
+    {
+      "term": "apron",
+      "meaning": "Something you wear over your clothes when you cook.",
+      "example": "How about this yellow apron?",
+      "kind": "word"
+    },
+    {
+      "term": "cookbook",
+      "meaning": "A book that tells you how to make food.",
+      "example": "Then maybe this little cookbook?",
+      "kind": "word"
+    },
+    {
+      "term": "wrap",
+      "meaning": "Cover a gift with paper.",
+      "example": "Would you like me to wrap it?",
+      "kind": "word"
+    },
+    {
+      "term": "special",
+      "meaning": "Different from usual, in a good way.",
+      "example": "Are you looking for something special?",
+      "kind": "word"
+    },
+    {
+      "term": "How about",
+      "meaning": "Used to suggest something.",
+      "example": "How about this yellow apron?",
+      "kind": "idiom"
+    },
+    {
+      "term": "terrible at",
+      "meaning": "Not good at doing something.",
+      "example": "I'm terrible at wrapping!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Arturo's sister like?",
+      "choices": [
+        "Cooking and yellow",
+        "Reading and blue",
+        "Candles and tea",
+        "Dancing and red"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't he buy the apron?",
+      "choices": [
+        "It's too expensive",
+        "She already has five",
+        "It's the wrong color",
+        "It's too small"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What does he buy?",
+      "choices": [
+        "A yellow apron",
+        "A scarf",
+        "A cookbook about soups",
+        "A birthday card"
+      ],
+      "answer": 2,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A clerk asks, \"How much would you like to spend?\" What do you say?",
+      "choices": [
+        "Around twenty-five dollars.",
+        "I like to spend time with her.",
+        "At five o'clock."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Around\" helps",
+      "body": "\"Around twenty-five dollars\" gives the clerk an idea without an exact number.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Say no nicely",
+      "body": "\"It's pretty, but…\" is a kind way to say that something isn't right.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Describe someone you know: \"She likes…, and she loves…\"",
+    "Ask a friend: \"How about…?\" with three gift ideas."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you found the gift.",
+    "keyPoints": [
+      "sister likes cooking and yellow",
+      "about twenty-five dollars",
+      "she has five aprons",
+      "a soup cookbook"
+    ]
+  },
+  "investigation": [
+    "Look at an online gift shop and choose something for a friend.",
+    "Learn five words for gifts."
+  ],
+  "related": [
+    "finding-a-product",
+    "shoe-store"
+  ],
+  "nextChallenge": "baby-shower",
+  "durationMs": 44263
+}

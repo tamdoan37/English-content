@@ -1,0 +1,1776 @@
+{
+  "id": "rude-remark",
+  "title": "That's Not Okay",
+  "level": "advanced",
+  "topicId": "speaking-up",
+  "summary": "A customer mocks an employee's English; she answers calmly, and a coworker steps in.",
+  "sceneKey": "grocery_aisle",
+  "scene": {
+    "description": "The checkout area of a hardware store on a crowded Saturday."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Mr. Pratt",
+      "voice": "en-US-GuyNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "clerk",
+      "name": "Lucia",
+      "voice": "en-US-JennyNeural",
+      "role": "Store Employee"
+    },
+    {
+      "id": "coworker",
+      "name": "Darnell",
+      "voice": "en-US-DavisNeural",
+      "role": "Coworker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "clerk",
+      "text": "Good afternoon. That comes to forty-six twenty. Would you like the longer warranty on the drill?",
+      "startMs": 30,
+      "endMs": 5470,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 30,
+          "endMs": 190
+        },
+        {
+          "text": "afternoon.",
+          "startMs": 190,
+          "endMs": 950
+        },
+        {
+          "text": "That",
+          "startMs": 990,
+          "endMs": 1230
+        },
+        {
+          "text": "comes",
+          "startMs": 1230,
+          "endMs": 1550
+        },
+        {
+          "text": "to",
+          "startMs": 1550,
+          "endMs": 1830
+        },
+        {
+          "text": "forty-six",
+          "startMs": 1830,
+          "endMs": 2510
+        },
+        {
+          "text": "twenty.",
+          "startMs": 2510,
+          "endMs": 3110
+        },
+        {
+          "text": "Would",
+          "startMs": 3270,
+          "endMs": 3469
+        },
+        {
+          "text": "you",
+          "startMs": 3469,
+          "endMs": 3590
+        },
+        {
+          "text": "like",
+          "startMs": 3590,
+          "endMs": 3829
+        },
+        {
+          "text": "the",
+          "startMs": 3829,
+          "endMs": 3989
+        },
+        {
+          "text": "longer",
+          "startMs": 3989,
+          "endMs": 4390
+        },
+        {
+          "text": "warranty",
+          "startMs": 4390,
+          "endMs": 4870
+        },
+        {
+          "text": "on",
+          "startMs": 4870,
+          "endMs": 5030
+        },
+        {
+          "text": "the",
+          "startMs": 5030,
+          "endMs": 5150
+        },
+        {
+          "text": "drill?",
+          "startMs": 5150,
+          "endMs": 5470
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "The what? I can't understand a word you're saying. Is there somebody here who speaks English?",
+      "startMs": 5497,
+      "endMs": 11217,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 5497,
+          "endMs": 5657
+        },
+        {
+          "text": "what?",
+          "startMs": 5657,
+          "endMs": 5897
+        },
+        {
+          "text": "I",
+          "startMs": 6417,
+          "endMs": 6577
+        },
+        {
+          "text": "can't",
+          "startMs": 6577,
+          "endMs": 6897
+        },
+        {
+          "text": "understand",
+          "startMs": 6897,
+          "endMs": 7377
+        },
+        {
+          "text": "a",
+          "startMs": 7377,
+          "endMs": 7457
+        },
+        {
+          "text": "word",
+          "startMs": 7457,
+          "endMs": 7737
+        },
+        {
+          "text": "you're",
+          "startMs": 7737,
+          "endMs": 7977
+        },
+        {
+          "text": "saying.",
+          "startMs": 7977,
+          "endMs": 8456
+        },
+        {
+          "text": "Is",
+          "startMs": 8697,
+          "endMs": 8896
+        },
+        {
+          "text": "there",
+          "startMs": 8896,
+          "endMs": 9097
+        },
+        {
+          "text": "somebody",
+          "startMs": 9097,
+          "endMs": 9497
+        },
+        {
+          "text": "here",
+          "startMs": 9497,
+          "endMs": 9817
+        },
+        {
+          "text": "who",
+          "startMs": 9817,
+          "endMs": 9977
+        },
+        {
+          "text": "speaks",
+          "startMs": 9977,
+          "endMs": 10417
+        },
+        {
+          "text": "English?",
+          "startMs": 10417,
+          "endMs": 11217
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "clerk",
+      "text": "I'm speaking English, sir. I'd be happy to repeat it. Would you like the longer warranty on the drill?",
+      "key": true,
+      "startMs": 11097,
+      "endMs": 16537,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 11097,
+          "endMs": 11297
+        },
+        {
+          "text": "speaking",
+          "startMs": 11297,
+          "endMs": 11657
+        },
+        {
+          "text": "English,",
+          "startMs": 11657,
+          "endMs": 12017
+        },
+        {
+          "text": "sir.",
+          "startMs": 12017,
+          "endMs": 12657
+        },
+        {
+          "text": "I'd",
+          "startMs": 12777,
+          "endMs": 12977
+        },
+        {
+          "text": "be",
+          "startMs": 12977,
+          "endMs": 13096
+        },
+        {
+          "text": "happy",
+          "startMs": 13096,
+          "endMs": 13337
+        },
+        {
+          "text": "to",
+          "startMs": 13337,
+          "endMs": 13416
+        },
+        {
+          "text": "repeat",
+          "startMs": 13416,
+          "endMs": 14056
+        },
+        {
+          "text": "it.",
+          "startMs": 14056,
+          "endMs": 14137
+        },
+        {
+          "text": "Would",
+          "startMs": 14577,
+          "endMs": 14777
+        },
+        {
+          "text": "you",
+          "startMs": 14777,
+          "endMs": 14896
+        },
+        {
+          "text": "like",
+          "startMs": 14896,
+          "endMs": 15056
+        },
+        {
+          "text": "the",
+          "startMs": 15056,
+          "endMs": 15177
+        },
+        {
+          "text": "longer",
+          "startMs": 15177,
+          "endMs": 15497
+        },
+        {
+          "text": "warranty",
+          "startMs": 15497,
+          "endMs": 15897
+        },
+        {
+          "text": "on",
+          "startMs": 15897,
+          "endMs": 16017
+        },
+        {
+          "text": "the",
+          "startMs": 16017,
+          "endMs": 16137
+        },
+        {
+          "text": "drill?",
+          "startMs": 16137,
+          "endMs": 16537
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "You people should learn the language before you take a job like this.",
+      "direction": "frustrated",
+      "startMs": 16603,
+      "endMs": 19683,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 16603,
+          "endMs": 16763
+        },
+        {
+          "text": "people",
+          "startMs": 16763,
+          "endMs": 17003
+        },
+        {
+          "text": "should",
+          "startMs": 17003,
+          "endMs": 17243
+        },
+        {
+          "text": "learn",
+          "startMs": 17243,
+          "endMs": 17443
+        },
+        {
+          "text": "the",
+          "startMs": 17443,
+          "endMs": 17563
+        },
+        {
+          "text": "language",
+          "startMs": 17563,
+          "endMs": 17923
+        },
+        {
+          "text": "before",
+          "startMs": 17923,
+          "endMs": 18283
+        },
+        {
+          "text": "you",
+          "startMs": 18283,
+          "endMs": 18403
+        },
+        {
+          "text": "take",
+          "startMs": 18403,
+          "endMs": 18603
+        },
+        {
+          "text": "a",
+          "startMs": 18603,
+          "endMs": 18643
+        },
+        {
+          "text": "job",
+          "startMs": 18643,
+          "endMs": 18882
+        },
+        {
+          "text": "like",
+          "startMs": 18882,
+          "endMs": 19123
+        },
+        {
+          "text": "this.",
+          "startMs": 19123,
+          "endMs": 19683
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "clerk",
+      "text": "I do speak it, and two others. I'm here to help you, but I need you to speak to me respectfully.",
+      "key": true,
+      "startMs": 19630,
+      "endMs": 25790,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 19630,
+          "endMs": 19790
+        },
+        {
+          "text": "do",
+          "startMs": 19790,
+          "endMs": 19950
+        },
+        {
+          "text": "speak",
+          "startMs": 19950,
+          "endMs": 20270
+        },
+        {
+          "text": "it,",
+          "startMs": 20270,
+          "endMs": 20550
+        },
+        {
+          "text": "and",
+          "startMs": 20590,
+          "endMs": 20910
+        },
+        {
+          "text": "two",
+          "startMs": 20910,
+          "endMs": 21030
+        },
+        {
+          "text": "others.",
+          "startMs": 21030,
+          "endMs": 21710
+        },
+        {
+          "text": "I'm",
+          "startMs": 22150,
+          "endMs": 22350
+        },
+        {
+          "text": "here",
+          "startMs": 22350,
+          "endMs": 22509
+        },
+        {
+          "text": "to",
+          "startMs": 22509,
+          "endMs": 22589
+        },
+        {
+          "text": "help",
+          "startMs": 22589,
+          "endMs": 22830
+        },
+        {
+          "text": "you,",
+          "startMs": 22830,
+          "endMs": 23150
+        },
+        {
+          "text": "but",
+          "startMs": 23150,
+          "endMs": 23710
+        },
+        {
+          "text": "I",
+          "startMs": 23750,
+          "endMs": 23910
+        },
+        {
+          "text": "need",
+          "startMs": 23910,
+          "endMs": 24110
+        },
+        {
+          "text": "you",
+          "startMs": 24110,
+          "endMs": 24230
+        },
+        {
+          "text": "to",
+          "startMs": 24230,
+          "endMs": 24310
+        },
+        {
+          "text": "speak",
+          "startMs": 24310,
+          "endMs": 24630
+        },
+        {
+          "text": "to",
+          "startMs": 24630,
+          "endMs": 24750
+        },
+        {
+          "text": "me",
+          "startMs": 24750,
+          "endMs": 24870
+        },
+        {
+          "text": "respectfully.",
+          "startMs": 24870,
+          "endMs": 25790
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "coworker",
+      "text": "Hi there. Is everything okay, Lucia?",
+      "key": true,
+      "startMs": 26043,
+      "endMs": 28883,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 26043,
+          "endMs": 26283
+        },
+        {
+          "text": "there.",
+          "startMs": 26283,
+          "endMs": 26883
+        },
+        {
+          "text": "Is",
+          "startMs": 26883,
+          "endMs": 27163
+        },
+        {
+          "text": "everything",
+          "startMs": 27163,
+          "endMs": 27643
+        },
+        {
+          "text": "okay,",
+          "startMs": 27643,
+          "endMs": 28042
+        },
+        {
+          "text": "Lucia?",
+          "startMs": 28042,
+          "endMs": 28883
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "clerk",
+      "text": "This gentleman has a question about the warranty. I was just explaining it to him, and I'd like to finish.",
+      "startMs": 28883,
+      "endMs": 34203,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 28883,
+          "endMs": 29123
+        },
+        {
+          "text": "gentleman",
+          "startMs": 29123,
+          "endMs": 29483
+        },
+        {
+          "text": "has",
+          "startMs": 29483,
+          "endMs": 29603
+        },
+        {
+          "text": "a",
+          "startMs": 29603,
+          "endMs": 29683
+        },
+        {
+          "text": "question",
+          "startMs": 29683,
+          "endMs": 30003
+        },
+        {
+          "text": "about",
+          "startMs": 30003,
+          "endMs": 30203
+        },
+        {
+          "text": "the",
+          "startMs": 30203,
+          "endMs": 30323
+        },
+        {
+          "text": "warranty.",
+          "startMs": 30323,
+          "endMs": 31043
+        },
+        {
+          "text": "I",
+          "startMs": 31162,
+          "endMs": 31282
+        },
+        {
+          "text": "was",
+          "startMs": 31282,
+          "endMs": 31443
+        },
+        {
+          "text": "just",
+          "startMs": 31443,
+          "endMs": 31642
+        },
+        {
+          "text": "explaining",
+          "startMs": 31642,
+          "endMs": 32123
+        },
+        {
+          "text": "it",
+          "startMs": 32123,
+          "endMs": 32202
+        },
+        {
+          "text": "to",
+          "startMs": 32202,
+          "endMs": 32322
+        },
+        {
+          "text": "him,",
+          "startMs": 32322,
+          "endMs": 32682
+        },
+        {
+          "text": "and",
+          "startMs": 32682,
+          "endMs": 32923
+        },
+        {
+          "text": "I'd",
+          "startMs": 32923,
+          "endMs": 33163
+        },
+        {
+          "text": "like",
+          "startMs": 33163,
+          "endMs": 33363
+        },
+        {
+          "text": "to",
+          "startMs": 33363,
+          "endMs": 33443
+        },
+        {
+          "text": "finish.",
+          "startMs": 33443,
+          "endMs": 34203
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Finally, somebody else. Can you tell me what she's trying to say?",
+      "startMs": 34083,
+      "endMs": 38483,
+      "words": [
+        {
+          "text": "Finally,",
+          "startMs": 34083,
+          "endMs": 34883
+        },
+        {
+          "text": "somebody",
+          "startMs": 35003,
+          "endMs": 35603
+        },
+        {
+          "text": "else.",
+          "startMs": 35603,
+          "endMs": 36043
+        },
+        {
+          "text": "Can",
+          "startMs": 36763,
+          "endMs": 36962
+        },
+        {
+          "text": "you",
+          "startMs": 36962,
+          "endMs": 37083
+        },
+        {
+          "text": "tell",
+          "startMs": 37083,
+          "endMs": 37203
+        },
+        {
+          "text": "me",
+          "startMs": 37203,
+          "endMs": 37283
+        },
+        {
+          "text": "what",
+          "startMs": 37283,
+          "endMs": 37442
+        },
+        {
+          "text": "she's",
+          "startMs": 37442,
+          "endMs": 37643
+        },
+        {
+          "text": "trying",
+          "startMs": 37643,
+          "endMs": 37882
+        },
+        {
+          "text": "to",
+          "startMs": 37882,
+          "endMs": 37962
+        },
+        {
+          "text": "say?",
+          "startMs": 37962,
+          "endMs": 38483
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "coworker",
+      "text": "She said it very clearly. And, sir, that's not how we talk to anyone in this store. Lucia knows more about drills than I do.",
+      "startMs": 38630,
+      "endMs": 47270,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 38630,
+          "endMs": 38990
+        },
+        {
+          "text": "said",
+          "startMs": 38990,
+          "endMs": 39190
+        },
+        {
+          "text": "it",
+          "startMs": 39190,
+          "endMs": 39310
+        },
+        {
+          "text": "very",
+          "startMs": 39310,
+          "endMs": 39750
+        },
+        {
+          "text": "clearly.",
+          "startMs": 39750,
+          "endMs": 40550
+        },
+        {
+          "text": "And,",
+          "startMs": 40550,
+          "endMs": 41070
+        },
+        {
+          "text": "sir,",
+          "startMs": 41109,
+          "endMs": 41629
+        },
+        {
+          "text": "that's",
+          "startMs": 41669,
+          "endMs": 41990
+        },
+        {
+          "text": "not",
+          "startMs": 41990,
+          "endMs": 42309
+        },
+        {
+          "text": "how",
+          "startMs": 42309,
+          "endMs": 42470
+        },
+        {
+          "text": "we",
+          "startMs": 42470,
+          "endMs": 42590
+        },
+        {
+          "text": "talk",
+          "startMs": 42590,
+          "endMs": 42870
+        },
+        {
+          "text": "to",
+          "startMs": 42870,
+          "endMs": 43030
+        },
+        {
+          "text": "anyone",
+          "startMs": 43070,
+          "endMs": 43510
+        },
+        {
+          "text": "in",
+          "startMs": 43510,
+          "endMs": 43590
+        },
+        {
+          "text": "this",
+          "startMs": 43590,
+          "endMs": 43750
+        },
+        {
+          "text": "store.",
+          "startMs": 43750,
+          "endMs": 44550
+        },
+        {
+          "text": "Lucia",
+          "startMs": 44630,
+          "endMs": 45110
+        },
+        {
+          "text": "knows",
+          "startMs": 45110,
+          "endMs": 45430
+        },
+        {
+          "text": "more",
+          "startMs": 45430,
+          "endMs": 45710
+        },
+        {
+          "text": "about",
+          "startMs": 45710,
+          "endMs": 45990
+        },
+        {
+          "text": "drills",
+          "startMs": 45990,
+          "endMs": 46349
+        },
+        {
+          "text": "than",
+          "startMs": 46349,
+          "endMs": 46549
+        },
+        {
+          "text": "I",
+          "startMs": 46549,
+          "endMs": 46830
+        },
+        {
+          "text": "do.",
+          "startMs": 46830,
+          "endMs": 47270
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "I didn't mean anything by it. It's been a long day, that's all.",
+      "direction": "hesitating",
+      "startMs": 48010,
+      "endMs": 51449,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 48010,
+          "endMs": 48050
+        },
+        {
+          "text": "didn't",
+          "startMs": 48050,
+          "endMs": 48330
+        },
+        {
+          "text": "mean",
+          "startMs": 48330,
+          "endMs": 48490
+        },
+        {
+          "text": "anything",
+          "startMs": 48490,
+          "endMs": 48930
+        },
+        {
+          "text": "by",
+          "startMs": 48930,
+          "endMs": 49170
+        },
+        {
+          "text": "it.",
+          "startMs": 49170,
+          "endMs": 49450
+        },
+        {
+          "text": "It's",
+          "startMs": 49450,
+          "endMs": 49690
+        },
+        {
+          "text": "been",
+          "startMs": 49690,
+          "endMs": 49850
+        },
+        {
+          "text": "a",
+          "startMs": 49850,
+          "endMs": 49890
+        },
+        {
+          "text": "long",
+          "startMs": 49890,
+          "endMs": 50210
+        },
+        {
+          "text": "day,",
+          "startMs": 50210,
+          "endMs": 50650
+        },
+        {
+          "text": "that's",
+          "startMs": 50690,
+          "endMs": 51010
+        },
+        {
+          "text": "all.",
+          "startMs": 51010,
+          "endMs": 51449
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "clerk",
+      "text": "I understand long days. The warranty is nine dollars, and it covers the motor for three years. If it breaks, you bring it back, and we replace it. For a drill this size, I'd take it.",
+      "key": true,
+      "startMs": 51343,
+      "endMs": 63063,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 51343,
+          "endMs": 51503
+        },
+        {
+          "text": "understand",
+          "startMs": 51503,
+          "endMs": 52063
+        },
+        {
+          "text": "long",
+          "startMs": 52063,
+          "endMs": 52303
+        },
+        {
+          "text": "days.",
+          "startMs": 52303,
+          "endMs": 52903
+        },
+        {
+          "text": "The",
+          "startMs": 53103,
+          "endMs": 53342
+        },
+        {
+          "text": "warranty",
+          "startMs": 53342,
+          "endMs": 53823
+        },
+        {
+          "text": "is",
+          "startMs": 53823,
+          "endMs": 53983
+        },
+        {
+          "text": "nine",
+          "startMs": 53983,
+          "endMs": 54262
+        },
+        {
+          "text": "dollars,",
+          "startMs": 54262,
+          "endMs": 54782
+        },
+        {
+          "text": "and",
+          "startMs": 54782,
+          "endMs": 55063
+        },
+        {
+          "text": "it",
+          "startMs": 55063,
+          "endMs": 55182
+        },
+        {
+          "text": "covers",
+          "startMs": 55182,
+          "endMs": 55503
+        },
+        {
+          "text": "the",
+          "startMs": 55503,
+          "endMs": 55623
+        },
+        {
+          "text": "motor",
+          "startMs": 55623,
+          "endMs": 55943
+        },
+        {
+          "text": "for",
+          "startMs": 55943,
+          "endMs": 56063
+        },
+        {
+          "text": "three",
+          "startMs": 56063,
+          "endMs": 56343
+        },
+        {
+          "text": "years.",
+          "startMs": 56343,
+          "endMs": 56903
+        },
+        {
+          "text": "If",
+          "startMs": 57183,
+          "endMs": 57383
+        },
+        {
+          "text": "it",
+          "startMs": 57383,
+          "endMs": 57503
+        },
+        {
+          "text": "breaks,",
+          "startMs": 57503,
+          "endMs": 58103
+        },
+        {
+          "text": "you",
+          "startMs": 58143,
+          "endMs": 58343
+        },
+        {
+          "text": "bring",
+          "startMs": 58343,
+          "endMs": 58543
+        },
+        {
+          "text": "it",
+          "startMs": 58543,
+          "endMs": 58623
+        },
+        {
+          "text": "back,",
+          "startMs": 58623,
+          "endMs": 59183
+        },
+        {
+          "text": "and",
+          "startMs": 59183,
+          "endMs": 59342
+        },
+        {
+          "text": "we",
+          "startMs": 59342,
+          "endMs": 59462
+        },
+        {
+          "text": "replace",
+          "startMs": 59462,
+          "endMs": 59903
+        },
+        {
+          "text": "it.",
+          "startMs": 59903,
+          "endMs": 60223
+        },
+        {
+          "text": "For",
+          "startMs": 60663,
+          "endMs": 60903
+        },
+        {
+          "text": "a",
+          "startMs": 60903,
+          "endMs": 60942
+        },
+        {
+          "text": "drill",
+          "startMs": 60942,
+          "endMs": 61183
+        },
+        {
+          "text": "this",
+          "startMs": 61183,
+          "endMs": 61343
+        },
+        {
+          "text": "size,",
+          "startMs": 61343,
+          "endMs": 62063
+        },
+        {
+          "text": "I'd",
+          "startMs": 62183,
+          "endMs": 62462
+        },
+        {
+          "text": "take",
+          "startMs": 62462,
+          "endMs": 62702
+        },
+        {
+          "text": "it.",
+          "startMs": 62702,
+          "endMs": 63063
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Fine. Okay. I'll take it. And I shouldn't have said that.",
+      "startMs": 62943,
+      "endMs": 65902,
+      "words": [
+        {
+          "text": "Fine.",
+          "startMs": 62943,
+          "endMs": 63343
+        },
+        {
+          "text": "Okay.",
+          "startMs": 63543,
+          "endMs": 64023
+        },
+        {
+          "text": "I'll",
+          "startMs": 64143,
+          "endMs": 64303
+        },
+        {
+          "text": "take",
+          "startMs": 64303,
+          "endMs": 64583
+        },
+        {
+          "text": "it.",
+          "startMs": 64583,
+          "endMs": 64703
+        },
+        {
+          "text": "And",
+          "startMs": 64823,
+          "endMs": 65023
+        },
+        {
+          "text": "I",
+          "startMs": 65023,
+          "endMs": 65063
+        },
+        {
+          "text": "shouldn't",
+          "startMs": 65063,
+          "endMs": 65663
+        },
+        {
+          "text": "have",
+          "startMs": 65663,
+          "endMs": 65902
+        },
+        {
+          "text": "said",
+          "startMs": 65902,
+          "endMs": 65902
+        },
+        {
+          "text": "that.",
+          "startMs": 65902,
+          "endMs": 65902
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "clerk",
+      "text": "Thank you for saying so. Here's your receipt. The return date is at the bottom.",
+      "startMs": 65877,
+      "endMs": 70277,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 65877,
+          "endMs": 66117
+        },
+        {
+          "text": "you",
+          "startMs": 66117,
+          "endMs": 66237
+        },
+        {
+          "text": "for",
+          "startMs": 66237,
+          "endMs": 66397
+        },
+        {
+          "text": "saying",
+          "startMs": 66397,
+          "endMs": 66637
+        },
+        {
+          "text": "so.",
+          "startMs": 66637,
+          "endMs": 67237
+        },
+        {
+          "text": "Here's",
+          "startMs": 67237,
+          "endMs": 67597
+        },
+        {
+          "text": "your",
+          "startMs": 67597,
+          "endMs": 67757
+        },
+        {
+          "text": "receipt.",
+          "startMs": 67757,
+          "endMs": 68236
+        },
+        {
+          "text": "The",
+          "startMs": 68517,
+          "endMs": 68716
+        },
+        {
+          "text": "return",
+          "startMs": 68716,
+          "endMs": 69037
+        },
+        {
+          "text": "date",
+          "startMs": 69037,
+          "endMs": 69276
+        },
+        {
+          "text": "is",
+          "startMs": 69276,
+          "endMs": 69397
+        },
+        {
+          "text": "at",
+          "startMs": 69397,
+          "endMs": 69477
+        },
+        {
+          "text": "the",
+          "startMs": 69477,
+          "endMs": 69636
+        },
+        {
+          "text": "bottom.",
+          "startMs": 69636,
+          "endMs": 70277
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "coworker",
+      "text": "You handled that better than I would have. Are you all right?",
+      "direction": "warm",
+      "startMs": 70183,
+      "endMs": 73743,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 70183,
+          "endMs": 70463
+        },
+        {
+          "text": "handled",
+          "startMs": 70463,
+          "endMs": 70823
+        },
+        {
+          "text": "that",
+          "startMs": 70823,
+          "endMs": 71103
+        },
+        {
+          "text": "better",
+          "startMs": 71103,
+          "endMs": 71423
+        },
+        {
+          "text": "than",
+          "startMs": 71423,
+          "endMs": 71583
+        },
+        {
+          "text": "I",
+          "startMs": 71583,
+          "endMs": 71743
+        },
+        {
+          "text": "would",
+          "startMs": 71743,
+          "endMs": 71943
+        },
+        {
+          "text": "have.",
+          "startMs": 71943,
+          "endMs": 72703
+        },
+        {
+          "text": "Are",
+          "startMs": 72743,
+          "endMs": 72942
+        },
+        {
+          "text": "you",
+          "startMs": 72942,
+          "endMs": 73062
+        },
+        {
+          "text": "all",
+          "startMs": 73062,
+          "endMs": 73263
+        },
+        {
+          "text": "right?",
+          "startMs": 73263,
+          "endMs": 73743
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "clerk",
+      "text": "Give me a minute, and I will be. It still stings, even when you know it isn't about you.",
+      "key": true,
+      "direction": "sighing",
+      "startMs": 73743,
+      "endMs": 80103,
+      "words": [
+        {
+          "text": "Give",
+          "startMs": 73743,
+          "endMs": 73943
+        },
+        {
+          "text": "me",
+          "startMs": 73943,
+          "endMs": 74063
+        },
+        {
+          "text": "a",
+          "startMs": 74063,
+          "endMs": 74103
+        },
+        {
+          "text": "minute,",
+          "startMs": 74103,
+          "endMs": 74623
+        },
+        {
+          "text": "and",
+          "startMs": 74703,
+          "endMs": 75063
+        },
+        {
+          "text": "I",
+          "startMs": 75063,
+          "endMs": 75183
+        },
+        {
+          "text": "will",
+          "startMs": 75183,
+          "endMs": 75503
+        },
+        {
+          "text": "be.",
+          "startMs": 75503,
+          "endMs": 75943
+        },
+        {
+          "text": "It",
+          "startMs": 76502,
+          "endMs": 76662
+        },
+        {
+          "text": "still",
+          "startMs": 76662,
+          "endMs": 77022
+        },
+        {
+          "text": "stings,",
+          "startMs": 77022,
+          "endMs": 77783
+        },
+        {
+          "text": "even",
+          "startMs": 77943,
+          "endMs": 78303
+        },
+        {
+          "text": "when",
+          "startMs": 78303,
+          "endMs": 78463
+        },
+        {
+          "text": "you",
+          "startMs": 78463,
+          "endMs": 78583
+        },
+        {
+          "text": "know",
+          "startMs": 78583,
+          "endMs": 78863
+        },
+        {
+          "text": "it",
+          "startMs": 78863,
+          "endMs": 78943
+        },
+        {
+          "text": "isn't",
+          "startMs": 78943,
+          "endMs": 79223
+        },
+        {
+          "text": "about",
+          "startMs": 79223,
+          "endMs": 79543
+        },
+        {
+          "text": "you.",
+          "startMs": 79543,
+          "endMs": 80103
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "coworker",
+      "text": "Of course it does. Take a break, and I'll cover the register. And if it's any comfort, I couldn't even order lunch in a second language.",
+      "startMs": 80090,
+      "endMs": 89369,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 80090,
+          "endMs": 80330
+        },
+        {
+          "text": "course",
+          "startMs": 80330,
+          "endMs": 80770
+        },
+        {
+          "text": "it",
+          "startMs": 80770,
+          "endMs": 80850
+        },
+        {
+          "text": "does.",
+          "startMs": 80850,
+          "endMs": 81530
+        },
+        {
+          "text": "Take",
+          "startMs": 81890,
+          "endMs": 82210
+        },
+        {
+          "text": "a",
+          "startMs": 82210,
+          "endMs": 82289
+        },
+        {
+          "text": "break,",
+          "startMs": 82289,
+          "endMs": 82849
+        },
+        {
+          "text": "and",
+          "startMs": 82889,
+          "endMs": 83170
+        },
+        {
+          "text": "I'll",
+          "startMs": 83170,
+          "endMs": 83329
+        },
+        {
+          "text": "cover",
+          "startMs": 83329,
+          "endMs": 83690
+        },
+        {
+          "text": "the",
+          "startMs": 83690,
+          "endMs": 83809
+        },
+        {
+          "text": "register.",
+          "startMs": 83809,
+          "endMs": 84690
+        },
+        {
+          "text": "And",
+          "startMs": 84810,
+          "endMs": 85090
+        },
+        {
+          "text": "if",
+          "startMs": 85090,
+          "endMs": 85170
+        },
+        {
+          "text": "it's",
+          "startMs": 85170,
+          "endMs": 85330
+        },
+        {
+          "text": "any",
+          "startMs": 85330,
+          "endMs": 85570
+        },
+        {
+          "text": "comfort,",
+          "startMs": 85570,
+          "endMs": 86250
+        },
+        {
+          "text": "I",
+          "startMs": 86410,
+          "endMs": 86610
+        },
+        {
+          "text": "couldn't",
+          "startMs": 86610,
+          "endMs": 87010
+        },
+        {
+          "text": "even",
+          "startMs": 87010,
+          "endMs": 87170
+        },
+        {
+          "text": "order",
+          "startMs": 87170,
+          "endMs": 87490
+        },
+        {
+          "text": "lunch",
+          "startMs": 87490,
+          "endMs": 87890
+        },
+        {
+          "text": "in",
+          "startMs": 87890,
+          "endMs": 88009
+        },
+        {
+          "text": "a",
+          "startMs": 88009,
+          "endMs": 88089
+        },
+        {
+          "text": "second",
+          "startMs": 88089,
+          "endMs": 88529
+        },
+        {
+          "text": "language.",
+          "startMs": 88529,
+          "endMs": 89369
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Answer disrespect calmly",
+    "Set a clear boundary",
+    "Support someone without taking over"
+  ],
+  "preListening": [
+    "What would you do if you saw someone being treated rudely?",
+    "What helps you stay calm when a person is unkind?"
+  ],
+  "opinions": [
+    "The customer is always right.",
+    "It's better to ignore rude people.",
+    "Speaking with an accent means you know more than one language."
+  ],
+  "vocabulary": [
+    {
+      "term": "warranty",
+      "meaning": "A promise to fix or replace something for a certain time.",
+      "example": "Would you like the longer warranty on the drill?",
+      "kind": "word"
+    },
+    {
+      "term": "drill",
+      "meaning": "A tool for making holes.",
+      "example": "Would you like the longer warranty on the drill?",
+      "kind": "word"
+    },
+    {
+      "term": "respectfully",
+      "meaning": "In a polite way that shows someone matters.",
+      "example": "I'm here to help you, but I need you to speak to me respectfully.",
+      "kind": "word"
+    },
+    {
+      "term": "gentleman",
+      "meaning": "A polite word for a man.",
+      "example": "This gentleman has a question about the warranty.",
+      "kind": "word"
+    },
+    {
+      "term": "motor",
+      "meaning": "The part of a machine that makes it move.",
+      "example": "The warranty is nine dollars, and it covers the motor for three years.",
+      "kind": "word"
+    },
+    {
+      "term": "receipt",
+      "meaning": "A paper that shows what you paid.",
+      "example": "Here's your receipt.",
+      "kind": "word"
+    },
+    {
+      "term": "handled",
+      "meaning": "Dealt with a situation.",
+      "example": "You handled that better than I would have.",
+      "kind": "word"
+    },
+    {
+      "term": "stings",
+      "meaning": "Hurts your feelings.",
+      "example": "It still stings, even when you know it isn't about you.",
+      "kind": "word"
+    },
+    {
+      "term": "cover",
+      "meaning": "Do someone's job for a short time.",
+      "example": "I'll cover the register.",
+      "kind": "word"
+    },
+    {
+      "term": "comfort",
+      "meaning": "Something that makes you feel better.",
+      "example": "And if it's any comfort, I couldn't even order lunch in a second language.",
+      "kind": "word"
+    },
+    {
+      "term": "I didn't mean anything by it",
+      "meaning": "I wasn't trying to hurt you.",
+      "example": "I didn't mean anything by it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "You people",
+      "meaning": "A phrase for a whole group that usually sounds insulting.",
+      "example": "You people should learn the language.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Lucia do after the first rude comment?",
+      "choices": [
+        "Calmly repeats her question",
+        "Calls the police",
+        "Leaves the register",
+        "Asks him to go away"
+      ],
+      "answer": 0,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What does she ask the customer to do?",
+      "choices": [
+        "Learn another language",
+        "Speak to her respectfully",
+        "Buy a cheaper drill",
+        "Talk to her boss"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "How does Darnell support her?",
+      "choices": [
+        "He takes over the sale",
+        "He translates for her",
+        "He says she was clear and knows drills well",
+        "He laughs with the customer"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "How does Lucia feel afterward?",
+      "choices": [
+        "Proud and excited",
+        "Angry with Darnell",
+        "Afraid to go home",
+        "Hurt, but she'll be fine"
+      ],
+      "answer": 3,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "Someone at work makes a rude comment about how you speak. What's a calm, strong reply?",
+      "choices": [
+        "You're right. I'm sorry I came to work.",
+        "Your face is worse than my English.",
+        "I'm here to help you, but I need you to speak to me respectfully."
+      ],
+      "answer": 2,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "A boundary, not a fight",
+      "body": "\"I'm here to help you, but I need you to…\" says what you will do and what you expect. You don't have to defend your English.",
+      "lineId": "l5"
+    },
+    {
+      "title": "How to be a good coworker",
+      "body": "Darnell doesn't take over. He repeats that she's right and lets her finish the sale.",
+      "lineId": "l9"
+    },
+    {
+      "title": "It's okay if it hurts",
+      "body": "Staying calm doesn't mean you feel nothing. Taking a short break is a strong choice, not a weak one.",
+      "lineId": "l15"
+    }
+  ],
+  "postListening": [
+    "Say this slowly and firmly: \"I need you to speak to me respectfully.\"",
+    "Practice supporting a friend: \"She said it very clearly.\""
+  ],
+  "retell": {
+    "prompt": "Tell someone at home what happened at work.",
+    "keyPoints": [
+      "couldn't understand me",
+      "speak to me respectfully",
+      "Darnell stepped in",
+      "took a break afterward"
+    ]
+  },
+  "investigation": [
+    "Find out what your workplace or school says about respect.",
+    "Read a short interview with someone who speaks three languages."
+  ],
+  "related": [
+    "concert-ticket-problem",
+    "performance-review"
+  ],
+  "durationMs": 89340
+}

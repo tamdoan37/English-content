@@ -1,0 +1,771 @@
+{
+  "id": "calling-911",
+  "title": "Calling 911",
+  "level": "beginner",
+  "topicId": "emergencies-safety",
+  "summary": "A neighbor has fallen on the stairs; answering the dispatcher's questions.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "The stairway of a small apartment building in the evening."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "caller",
+      "name": "Nadia",
+      "voice": "en-US-AriaNeural",
+      "role": "Caller"
+    },
+    {
+      "id": "dispatcher",
+      "name": "Marcus",
+      "voice": "en-US-DavisNeural",
+      "role": "911 Dispatcher"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "dispatcher",
+      "text": "Nine-one-one. Where is your emergency?",
+      "startMs": 110,
+      "endMs": 3670,
+      "words": [
+        {
+          "text": "Nine-one-one.",
+          "startMs": 110,
+          "endMs": 990
+        },
+        {
+          "text": "Where",
+          "startMs": 990,
+          "endMs": 1590
+        },
+        {
+          "text": "is",
+          "startMs": 2270,
+          "endMs": 2429
+        },
+        {
+          "text": "your",
+          "startMs": 2429,
+          "endMs": 2590
+        },
+        {
+          "text": "emergency?",
+          "startMs": 2590,
+          "endMs": 3670
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "caller",
+      "text": "Forty-two Maple Street, apartment three.",
+      "key": true,
+      "startMs": 4300,
+      "endMs": 7399,
+      "words": [
+        {
+          "text": "Forty-two",
+          "startMs": 4300,
+          "endMs": 5020
+        },
+        {
+          "text": "Maple",
+          "startMs": 5020,
+          "endMs": 5980
+        },
+        {
+          "text": "Street,",
+          "startMs": 6020,
+          "endMs": 6579
+        },
+        {
+          "text": "apartment",
+          "startMs": 6579,
+          "endMs": 7099
+        },
+        {
+          "text": "three.",
+          "startMs": 7099,
+          "endMs": 7399
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "dispatcher",
+      "text": "Okay. Tell me what happened.",
+      "startMs": 7730,
+      "endMs": 9530,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 7730,
+          "endMs": 8290
+        },
+        {
+          "text": "Tell",
+          "startMs": 8370,
+          "endMs": 8650
+        },
+        {
+          "text": "me",
+          "startMs": 8650,
+          "endMs": 8770
+        },
+        {
+          "text": "what",
+          "startMs": 8770,
+          "endMs": 8930
+        },
+        {
+          "text": "happened.",
+          "startMs": 8930,
+          "endMs": 9530
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "caller",
+      "text": "My neighbor fell on the stairs. She can't get up.",
+      "key": true,
+      "startMs": 10320,
+      "endMs": 13879,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 10320,
+          "endMs": 10560
+        },
+        {
+          "text": "neighbor",
+          "startMs": 10560,
+          "endMs": 10920
+        },
+        {
+          "text": "fell",
+          "startMs": 10920,
+          "endMs": 11280
+        },
+        {
+          "text": "on",
+          "startMs": 11280,
+          "endMs": 11360
+        },
+        {
+          "text": "the",
+          "startMs": 11360,
+          "endMs": 11480
+        },
+        {
+          "text": "stairs.",
+          "startMs": 11480,
+          "endMs": 12200
+        },
+        {
+          "text": "She",
+          "startMs": 12280,
+          "endMs": 12720
+        },
+        {
+          "text": "can't",
+          "startMs": 12720,
+          "endMs": 13120
+        },
+        {
+          "text": "get",
+          "startMs": 13120,
+          "endMs": 13280
+        },
+        {
+          "text": "up.",
+          "startMs": 13280,
+          "endMs": 13879
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "dispatcher",
+      "text": "Is she awake? Is she breathing?",
+      "startMs": 14470,
+      "endMs": 17229,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 14470,
+          "endMs": 14670
+        },
+        {
+          "text": "she",
+          "startMs": 14670,
+          "endMs": 14910
+        },
+        {
+          "text": "awake?",
+          "startMs": 14910,
+          "endMs": 15750
+        },
+        {
+          "text": "Is",
+          "startMs": 15750,
+          "endMs": 15990
+        },
+        {
+          "text": "she",
+          "startMs": 15990,
+          "endMs": 16230
+        },
+        {
+          "text": "breathing?",
+          "startMs": 16230,
+          "endMs": 17229
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "caller",
+      "text": "Yes, she's awake. She says her hip hurts a lot.",
+      "key": true,
+      "startMs": 17780,
+      "endMs": 21419,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 17780,
+          "endMs": 18340
+        },
+        {
+          "text": "she's",
+          "startMs": 18380,
+          "endMs": 18700
+        },
+        {
+          "text": "awake.",
+          "startMs": 18700,
+          "endMs": 19380
+        },
+        {
+          "text": "She",
+          "startMs": 19420,
+          "endMs": 19740
+        },
+        {
+          "text": "says",
+          "startMs": 19740,
+          "endMs": 19979
+        },
+        {
+          "text": "her",
+          "startMs": 19979,
+          "endMs": 20140
+        },
+        {
+          "text": "hip",
+          "startMs": 20140,
+          "endMs": 20380
+        },
+        {
+          "text": "hurts",
+          "startMs": 20380,
+          "endMs": 20660
+        },
+        {
+          "text": "a",
+          "startMs": 20660,
+          "endMs": 20780
+        },
+        {
+          "text": "lot.",
+          "startMs": 20780,
+          "endMs": 21419
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "dispatcher",
+      "text": "Please don't move her. Did you say apartment three or thirteen?",
+      "startMs": 22130,
+      "endMs": 27650,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 22130,
+          "endMs": 22810
+        },
+        {
+          "text": "don't",
+          "startMs": 22810,
+          "endMs": 23090
+        },
+        {
+          "text": "move",
+          "startMs": 23090,
+          "endMs": 23410
+        },
+        {
+          "text": "her.",
+          "startMs": 23410,
+          "endMs": 24049
+        },
+        {
+          "text": "Did",
+          "startMs": 24049,
+          "endMs": 24329
+        },
+        {
+          "text": "you",
+          "startMs": 24329,
+          "endMs": 24489
+        },
+        {
+          "text": "say",
+          "startMs": 24489,
+          "endMs": 24770
+        },
+        {
+          "text": "apartment",
+          "startMs": 24770,
+          "endMs": 25409
+        },
+        {
+          "text": "three",
+          "startMs": 25409,
+          "endMs": 26009
+        },
+        {
+          "text": "or",
+          "startMs": 26009,
+          "endMs": 26570
+        },
+        {
+          "text": "thirteen?",
+          "startMs": 26610,
+          "endMs": 27650
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "caller",
+      "text": "Three. It's on the first floor.",
+      "key": true,
+      "startMs": 28360,
+      "endMs": 30640,
+      "words": [
+        {
+          "text": "Three.",
+          "startMs": 28360,
+          "endMs": 29040
+        },
+        {
+          "text": "It's",
+          "startMs": 29040,
+          "endMs": 29280
+        },
+        {
+          "text": "on",
+          "startMs": 29280,
+          "endMs": 29480
+        },
+        {
+          "text": "the",
+          "startMs": 29480,
+          "endMs": 29600
+        },
+        {
+          "text": "first",
+          "startMs": 29600,
+          "endMs": 30000
+        },
+        {
+          "text": "floor.",
+          "startMs": 30000,
+          "endMs": 30640
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "dispatcher",
+      "text": "Got it. Help is on the way. How old is she?",
+      "startMs": 31230,
+      "endMs": 35430,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 31230,
+          "endMs": 31510
+        },
+        {
+          "text": "it.",
+          "startMs": 31510,
+          "endMs": 31870
+        },
+        {
+          "text": "Help",
+          "startMs": 32070,
+          "endMs": 32590
+        },
+        {
+          "text": "is",
+          "startMs": 32590,
+          "endMs": 32790
+        },
+        {
+          "text": "on",
+          "startMs": 32790,
+          "endMs": 33149
+        },
+        {
+          "text": "the",
+          "startMs": 33149,
+          "endMs": 33310
+        },
+        {
+          "text": "way.",
+          "startMs": 33310,
+          "endMs": 33989
+        },
+        {
+          "text": "How",
+          "startMs": 34069,
+          "endMs": 34429
+        },
+        {
+          "text": "old",
+          "startMs": 34429,
+          "endMs": 34790
+        },
+        {
+          "text": "is",
+          "startMs": 34790,
+          "endMs": 34870
+        },
+        {
+          "text": "she?",
+          "startMs": 34870,
+          "endMs": 35430
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "caller",
+      "text": "I'm not sure. Maybe around seventy.",
+      "startMs": 36020,
+      "endMs": 38739,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 36020,
+          "endMs": 36220
+        },
+        {
+          "text": "not",
+          "startMs": 36220,
+          "endMs": 36420
+        },
+        {
+          "text": "sure.",
+          "startMs": 36420,
+          "endMs": 37180
+        },
+        {
+          "text": "Maybe",
+          "startMs": 37180,
+          "endMs": 37540
+        },
+        {
+          "text": "around",
+          "startMs": 37540,
+          "endMs": 37900
+        },
+        {
+          "text": "seventy.",
+          "startMs": 37900,
+          "endMs": 38739
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "dispatcher",
+      "text": "You're doing great. Keep her warm, and stay on the line with me.",
+      "startMs": 39330,
+      "endMs": 44050,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 39330,
+          "endMs": 39730
+        },
+        {
+          "text": "doing",
+          "startMs": 39730,
+          "endMs": 40050
+        },
+        {
+          "text": "great.",
+          "startMs": 40050,
+          "endMs": 40810
+        },
+        {
+          "text": "Keep",
+          "startMs": 40890,
+          "endMs": 41210
+        },
+        {
+          "text": "her",
+          "startMs": 41210,
+          "endMs": 41370
+        },
+        {
+          "text": "warm,",
+          "startMs": 41370,
+          "endMs": 41930
+        },
+        {
+          "text": "and",
+          "startMs": 41970,
+          "endMs": 42209
+        },
+        {
+          "text": "stay",
+          "startMs": 42209,
+          "endMs": 42609
+        },
+        {
+          "text": "on",
+          "startMs": 42609,
+          "endMs": 42689
+        },
+        {
+          "text": "the",
+          "startMs": 42689,
+          "endMs": 42810
+        },
+        {
+          "text": "line",
+          "startMs": 42810,
+          "endMs": 43129
+        },
+        {
+          "text": "with",
+          "startMs": 43129,
+          "endMs": 43330
+        },
+        {
+          "text": "me.",
+          "startMs": 43330,
+          "endMs": 44050
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "caller",
+      "text": "Okay. Oh, I can hear the siren now!",
+      "direction": "relieved",
+      "startMs": 44480,
+      "endMs": 47960,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 44480,
+          "endMs": 45440
+        },
+        {
+          "text": "Oh,",
+          "startMs": 45640,
+          "endMs": 46040
+        },
+        {
+          "text": "I",
+          "startMs": 46080,
+          "endMs": 46280
+        },
+        {
+          "text": "can",
+          "startMs": 46280,
+          "endMs": 46440
+        },
+        {
+          "text": "hear",
+          "startMs": 46440,
+          "endMs": 46799
+        },
+        {
+          "text": "the",
+          "startMs": 46799,
+          "endMs": 46919
+        },
+        {
+          "text": "siren",
+          "startMs": 46919,
+          "endMs": 47319
+        },
+        {
+          "text": "now!",
+          "startMs": 47319,
+          "endMs": 47960
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Give an address clearly in an emergency",
+    "Say what happened in short sentences",
+    "Answer simple health questions"
+  ],
+  "preListening": [
+    "What is the emergency number where you live?",
+    "What would the person on the phone need to know first?"
+  ],
+  "opinions": [
+    "Short answers are best in an emergency.",
+    "Everyone should practice an emergency call once.",
+    "It's easy to stay calm when someone needs help."
+  ],
+  "vocabulary": [
+    {
+      "term": "emergency",
+      "meaning": "A sudden, dangerous situation that needs help right away.",
+      "example": "Where is your emergency?",
+      "kind": "word"
+    },
+    {
+      "term": "fell",
+      "meaning": "Went down to the ground by accident (past of \"fall\").",
+      "example": "My neighbor fell on the stairs.",
+      "kind": "word"
+    },
+    {
+      "term": "awake",
+      "meaning": "Not sleeping; able to see and answer.",
+      "example": "Is she awake?",
+      "kind": "word"
+    },
+    {
+      "term": "breathing",
+      "meaning": "Taking air in and out.",
+      "example": "Is she breathing?",
+      "kind": "word"
+    },
+    {
+      "term": "hip",
+      "meaning": "The part of the body where your leg joins your body.",
+      "example": "She says her hip hurts a lot.",
+      "kind": "word"
+    },
+    {
+      "term": "siren",
+      "meaning": "The loud sound an ambulance or police car makes.",
+      "example": "Oh, I can hear the siren now!",
+      "kind": "word"
+    },
+    {
+      "term": "on the way",
+      "meaning": "Coming now.",
+      "example": "Help is on the way.",
+      "kind": "idiom"
+    },
+    {
+      "term": "stay on the line",
+      "meaning": "Don't hang up the phone.",
+      "example": "Keep her warm, and stay on the line with me.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where is the emergency?",
+      "choices": [
+        "24 Maple Street",
+        "42 Main Street",
+        "A hospital",
+        "42 Maple Street"
+      ],
+      "answer": 3,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What hurts?",
+      "choices": [
+        "Her hip",
+        "Her head",
+        "Her arm",
+        "Her back"
+      ],
+      "answer": 0,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What should Nadia do while she waits?",
+      "choices": [
+        "Help her neighbor stand up",
+        "Keep her neighbor warm and stay on the phone",
+        "Drive to the hospital",
+        "Hang up and go outside"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "The dispatcher asks, \"Where is your emergency?\" What do you say first?",
+      "choices": [
+        "It started ten minutes ago.",
+        "My name is Nadia, and I'm fine.",
+        "Forty-two Maple Street, apartment three."
+      ],
+      "answer": 2,
+      "lineId": "l1",
+      "kind": "response",
+      "explanation": "Help can't come until they know where you are, so the address comes first."
+    }
+  ],
+  "notes": [
+    {
+      "title": "Say the location first",
+      "body": "Give the street address and apartment number before anything else. If the call drops, help still knows where to go.",
+      "lineId": "l1"
+    },
+    {
+      "title": "Don't hang up",
+      "body": "Stay on the phone until the dispatcher tells you to hang up. They may give you instructions while you wait.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Say your full address out loud, slowly, two times.",
+    "Practice this sentence with a new problem: \"My neighbor fell. She can't get up.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you helped your neighbor.",
+    "keyPoints": [
+      "neighbor fell on the stairs",
+      "her hip hurts",
+      "don't move her",
+      "help is on the way"
+    ]
+  },
+  "investigation": [
+    "Find out which emergency numbers people use in two other countries.",
+    "Write your address and an emergency contact on a card near your door."
+  ],
+  "related": [
+    "doctor-appointment-call",
+    "asking-for-directions"
+  ],
+  "nextChallenge": "emergency-room-intake",
+  "durationMs": 47970
+}

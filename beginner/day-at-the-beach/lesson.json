@@ -1,0 +1,800 @@
+{
+  "id": "day-at-the-beach",
+  "title": "Don't Forget the Sunscreen",
+  "level": "beginner",
+  "topicId": "nature-pets",
+  "summary": "Two friends plan a safe, sunny day at the beach.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "A sunny beach with a lifeguard chair and a red cooler."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "a",
+      "name": "Corinne",
+      "voice": "en-US-AriaNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "b",
+      "name": "Tyrell",
+      "voice": "en-US-DavisNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "a",
+      "text": "What a beautiful day! Let's go in the water!",
+      "startMs": 310,
+      "endMs": 4150,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 310,
+          "endMs": 670
+        },
+        {
+          "text": "a",
+          "startMs": 670,
+          "endMs": 870
+        },
+        {
+          "text": "beautiful",
+          "startMs": 870,
+          "endMs": 1590
+        },
+        {
+          "text": "day!",
+          "startMs": 1590,
+          "endMs": 2270
+        },
+        {
+          "text": "Let's",
+          "startMs": 2510,
+          "endMs": 2909
+        },
+        {
+          "text": "go",
+          "startMs": 2909,
+          "endMs": 3150
+        },
+        {
+          "text": "in",
+          "startMs": 3150,
+          "endMs": 3230
+        },
+        {
+          "text": "the",
+          "startMs": 3230,
+          "endMs": 3349
+        },
+        {
+          "text": "water!",
+          "startMs": 3349,
+          "endMs": 4150
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "b",
+      "text": "Wait! Did you put on sunscreen?",
+      "key": true,
+      "startMs": 4660,
+      "endMs": 7060,
+      "words": [
+        {
+          "text": "Wait!",
+          "startMs": 4660,
+          "endMs": 5420
+        },
+        {
+          "text": "Did",
+          "startMs": 5500,
+          "endMs": 5700
+        },
+        {
+          "text": "you",
+          "startMs": 5700,
+          "endMs": 5860
+        },
+        {
+          "text": "put",
+          "startMs": 5860,
+          "endMs": 6020
+        },
+        {
+          "text": "on",
+          "startMs": 6020,
+          "endMs": 6180
+        },
+        {
+          "text": "sunscreen?",
+          "startMs": 6180,
+          "endMs": 7060
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "a",
+      "text": "Oh, right. I always forget my nose. Can you pass it to me?",
+      "startMs": 7810,
+      "endMs": 11970,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 7810,
+          "endMs": 8170
+        },
+        {
+          "text": "right.",
+          "startMs": 8170,
+          "endMs": 8850
+        },
+        {
+          "text": "I",
+          "startMs": 8850,
+          "endMs": 9090
+        },
+        {
+          "text": "always",
+          "startMs": 9090,
+          "endMs": 9490
+        },
+        {
+          "text": "forget",
+          "startMs": 9490,
+          "endMs": 9810
+        },
+        {
+          "text": "my",
+          "startMs": 9810,
+          "endMs": 9929
+        },
+        {
+          "text": "nose.",
+          "startMs": 9929,
+          "endMs": 10409
+        },
+        {
+          "text": "Can",
+          "startMs": 10610,
+          "endMs": 10810
+        },
+        {
+          "text": "you",
+          "startMs": 10810,
+          "endMs": 10929
+        },
+        {
+          "text": "pass",
+          "startMs": 10929,
+          "endMs": 11210
+        },
+        {
+          "text": "it",
+          "startMs": 11210,
+          "endMs": 11290
+        },
+        {
+          "text": "to",
+          "startMs": 11290,
+          "endMs": 11409
+        },
+        {
+          "text": "me?",
+          "startMs": 11409,
+          "endMs": 11970
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "b",
+      "text": "Here. Now, where do you want to sit?",
+      "startMs": 12440,
+      "endMs": 15960,
+      "words": [
+        {
+          "text": "Here.",
+          "startMs": 12440,
+          "endMs": 13360
+        },
+        {
+          "text": "Now,",
+          "startMs": 13640,
+          "endMs": 14080
+        },
+        {
+          "text": "where",
+          "startMs": 14080,
+          "endMs": 14920
+        },
+        {
+          "text": "do",
+          "startMs": 14920,
+          "endMs": 15000
+        },
+        {
+          "text": "you",
+          "startMs": 15000,
+          "endMs": 15120
+        },
+        {
+          "text": "want",
+          "startMs": 15120,
+          "endMs": 15319
+        },
+        {
+          "text": "to",
+          "startMs": 15319,
+          "endMs": 15400
+        },
+        {
+          "text": "sit?",
+          "startMs": 15400,
+          "endMs": 15960
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "a",
+      "text": "Let's sit near the lifeguard. It's safer.",
+      "key": true,
+      "startMs": 16790,
+      "endMs": 19469,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 16790,
+          "endMs": 17110
+        },
+        {
+          "text": "sit",
+          "startMs": 17110,
+          "endMs": 17270
+        },
+        {
+          "text": "near",
+          "startMs": 17270,
+          "endMs": 17510
+        },
+        {
+          "text": "the",
+          "startMs": 17510,
+          "endMs": 17630
+        },
+        {
+          "text": "lifeguard.",
+          "startMs": 17630,
+          "endMs": 18470
+        },
+        {
+          "text": "It's",
+          "startMs": 18510,
+          "endMs": 18830
+        },
+        {
+          "text": "safer.",
+          "startMs": 18830,
+          "endMs": 19469
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "b",
+      "text": "Good idea. Look, there's a green flag. We can swim.",
+      "startMs": 20140,
+      "endMs": 24780,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 20140,
+          "endMs": 20460
+        },
+        {
+          "text": "idea.",
+          "startMs": 20460,
+          "endMs": 21220
+        },
+        {
+          "text": "Look,",
+          "startMs": 21300,
+          "endMs": 21900
+        },
+        {
+          "text": "there's",
+          "startMs": 21940,
+          "endMs": 22300
+        },
+        {
+          "text": "a",
+          "startMs": 22300,
+          "endMs": 22379
+        },
+        {
+          "text": "green",
+          "startMs": 22379,
+          "endMs": 22819
+        },
+        {
+          "text": "flag.",
+          "startMs": 22819,
+          "endMs": 23499
+        },
+        {
+          "text": "We",
+          "startMs": 23540,
+          "endMs": 23859
+        },
+        {
+          "text": "can",
+          "startMs": 23859,
+          "endMs": 24019
+        },
+        {
+          "text": "swim.",
+          "startMs": 24019,
+          "endMs": 24780
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "a",
+      "text": "What does a red flag mean?",
+      "startMs": 25530,
+      "endMs": 27330,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 25530,
+          "endMs": 25730
+        },
+        {
+          "text": "does",
+          "startMs": 25730,
+          "endMs": 25930
+        },
+        {
+          "text": "a",
+          "startMs": 25930,
+          "endMs": 26010
+        },
+        {
+          "text": "red",
+          "startMs": 26010,
+          "endMs": 26330
+        },
+        {
+          "text": "flag",
+          "startMs": 26330,
+          "endMs": 26730
+        },
+        {
+          "text": "mean?",
+          "startMs": 26730,
+          "endMs": 27330
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "b",
+      "text": "It means it's dangerous. Don't go in the water.",
+      "key": true,
+      "startMs": 28040,
+      "endMs": 31599,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 28040,
+          "endMs": 28240
+        },
+        {
+          "text": "means",
+          "startMs": 28240,
+          "endMs": 28720
+        },
+        {
+          "text": "it's",
+          "startMs": 28760,
+          "endMs": 29080
+        },
+        {
+          "text": "dangerous.",
+          "startMs": 29120,
+          "endMs": 29960
+        },
+        {
+          "text": "Don't",
+          "startMs": 30159,
+          "endMs": 30559
+        },
+        {
+          "text": "go",
+          "startMs": 30559,
+          "endMs": 30759
+        },
+        {
+          "text": "in",
+          "startMs": 30759,
+          "endMs": 30880
+        },
+        {
+          "text": "the",
+          "startMs": 30880,
+          "endMs": 31000
+        },
+        {
+          "text": "water.",
+          "startMs": 31000,
+          "endMs": 31599
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "a",
+      "text": "Good to know. Are you hungry?",
+      "startMs": 32150,
+      "endMs": 34509,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 32150,
+          "endMs": 32550
+        },
+        {
+          "text": "to",
+          "startMs": 32550,
+          "endMs": 32710
+        },
+        {
+          "text": "know.",
+          "startMs": 32710,
+          "endMs": 33310
+        },
+        {
+          "text": "Are",
+          "startMs": 33350,
+          "endMs": 33510
+        },
+        {
+          "text": "you",
+          "startMs": 33510,
+          "endMs": 33710
+        },
+        {
+          "text": "hungry?",
+          "startMs": 33710,
+          "endMs": 34509
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "b",
+      "text": "I'm always hungry. I brought sandwiches and cold water.",
+      "direction": "laughing",
+      "startMs": 35100,
+      "endMs": 39820,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 35100,
+          "endMs": 35420
+        },
+        {
+          "text": "always",
+          "startMs": 35420,
+          "endMs": 36020
+        },
+        {
+          "text": "hungry.",
+          "startMs": 36020,
+          "endMs": 36860
+        },
+        {
+          "text": "I",
+          "startMs": 36980,
+          "endMs": 37300
+        },
+        {
+          "text": "brought",
+          "startMs": 37300,
+          "endMs": 37620
+        },
+        {
+          "text": "sandwiches",
+          "startMs": 37620,
+          "endMs": 38419
+        },
+        {
+          "text": "and",
+          "startMs": 38419,
+          "endMs": 38700
+        },
+        {
+          "text": "cold",
+          "startMs": 38700,
+          "endMs": 39100
+        },
+        {
+          "text": "water.",
+          "startMs": 39100,
+          "endMs": 39820
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "a",
+      "text": "Great! How about we swim first and eat at noon?",
+      "key": true,
+      "startMs": 40490,
+      "endMs": 43769,
+      "words": [
+        {
+          "text": "Great!",
+          "startMs": 40490,
+          "endMs": 41290
+        },
+        {
+          "text": "How",
+          "startMs": 41290,
+          "endMs": 41650
+        },
+        {
+          "text": "about",
+          "startMs": 41650,
+          "endMs": 41890
+        },
+        {
+          "text": "we",
+          "startMs": 41890,
+          "endMs": 42010
+        },
+        {
+          "text": "swim",
+          "startMs": 42010,
+          "endMs": 42329
+        },
+        {
+          "text": "first",
+          "startMs": 42329,
+          "endMs": 42769
+        },
+        {
+          "text": "and",
+          "startMs": 42769,
+          "endMs": 42930
+        },
+        {
+          "text": "eat",
+          "startMs": 42930,
+          "endMs": 43089
+        },
+        {
+          "text": "at",
+          "startMs": 43089,
+          "endMs": 43209
+        },
+        {
+          "text": "noon?",
+          "startMs": 43209,
+          "endMs": 43769
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "b",
+      "text": "Okay, but watch the birds. They love my sandwiches!",
+      "startMs": 44440,
+      "endMs": 48359,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 44440,
+          "endMs": 45040
+        },
+        {
+          "text": "but",
+          "startMs": 45040,
+          "endMs": 45240
+        },
+        {
+          "text": "watch",
+          "startMs": 45240,
+          "endMs": 45680
+        },
+        {
+          "text": "the",
+          "startMs": 45680,
+          "endMs": 45800
+        },
+        {
+          "text": "birds.",
+          "startMs": 45800,
+          "endMs": 46520
+        },
+        {
+          "text": "They",
+          "startMs": 46600,
+          "endMs": 46920
+        },
+        {
+          "text": "love",
+          "startMs": 46920,
+          "endMs": 47319
+        },
+        {
+          "text": "my",
+          "startMs": 47319,
+          "endMs": 47480
+        },
+        {
+          "text": "sandwiches!",
+          "startMs": 47480,
+          "endMs": 48359
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Remind a friend about something",
+    "Make a suggestion with \"let's\"",
+    "Ask what a sign means"
+  ],
+  "preListening": [
+    "Do you like the beach? Why or why not?",
+    "What do you take with you on a sunny day?"
+  ],
+  "opinions": [
+    "The beach is better than the mountains.",
+    "You should never swim alone.",
+    "Birds should get some of the lunch."
+  ],
+  "vocabulary": [
+    {
+      "term": "sunscreen",
+      "meaning": "A cream that protects your skin from the sun.",
+      "example": "Did you put on sunscreen?",
+      "kind": "word"
+    },
+    {
+      "term": "lifeguard",
+      "meaning": "A person who helps swimmers stay safe.",
+      "example": "Let's sit near the lifeguard.",
+      "kind": "word"
+    },
+    {
+      "term": "safer",
+      "meaning": "Less dangerous.",
+      "example": "It's safer.",
+      "kind": "word"
+    },
+    {
+      "term": "flag",
+      "meaning": "A piece of colored cloth that gives a message.",
+      "example": "Look, there's a green flag.",
+      "kind": "word"
+    },
+    {
+      "term": "dangerous",
+      "meaning": "Able to hurt you.",
+      "example": "It means it's dangerous.",
+      "kind": "word"
+    },
+    {
+      "term": "sandwiches",
+      "meaning": "Bread with food inside.",
+      "example": "I brought sandwiches and cold water.",
+      "kind": "word"
+    },
+    {
+      "term": "Good to know",
+      "meaning": "That's useful information.",
+      "example": "Good to know.",
+      "kind": "idiom"
+    },
+    {
+      "term": "What a",
+      "meaning": "Used to show a strong feeling about something.",
+      "example": "What a beautiful day!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Tyrell ask about first?",
+      "choices": [
+        "Lunch",
+        "The birds",
+        "The water",
+        "Sunscreen"
+      ],
+      "answer": 3,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Where does Corinne want to sit?",
+      "choices": [
+        "Near the lifeguard",
+        "Under a tree",
+        "Near the car",
+        "In the water"
+      ],
+      "answer": 0,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What does the red flag mean?",
+      "choices": [
+        "Lunch is ready",
+        "It's dangerous to swim",
+        "Swimming is free",
+        "The beach is closed forever"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "A friend is running to the water without sunscreen. What do you say?",
+      "choices": [
+        "Goodbye! See you next year.",
+        "I don't like sandwiches.",
+        "Wait! Did you put on sunscreen?"
+      ],
+      "answer": 2,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Ask about the flags",
+      "body": "Many US beaches use green for calm water and red for danger, but colors can differ. Read the sign or ask the lifeguard.",
+      "lineId": "l8"
+    },
+    {
+      "title": "If the water pulls you out",
+      "body": "Stay calm and don't fight it. Swim to the side, along the beach, and then back in. Wave and call for help if you need it.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Make three suggestions with \"Let's…\"",
+    "Practice reminders: \"Did you…?\" and \"Don't forget the…\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your day at the beach.",
+    "keyPoints": [
+      "sunscreen first",
+      "sat near the lifeguard",
+      "green flag for swimming",
+      "sandwiches at noon"
+    ]
+  },
+  "investigation": [
+    "Look up the flag colors for one beach.",
+    "Watch a short video about beach safety."
+  ],
+  "related": [
+    "dog-park",
+    "favorite-music"
+  ],
+  "nextChallenge": "camping-trip",
+  "durationMs": 48450
+}

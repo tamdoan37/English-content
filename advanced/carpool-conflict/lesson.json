@@ -1,0 +1,1774 @@
+{
+  "id": "carpool-conflict",
+  "title": "Ten Minutes Late Again",
+  "level": "advanced",
+  "topicId": "getting-around",
+  "summary": "A carpool driver finally tells a friendly coworker that the lateness has to stop.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "A parked car outside an apartment building, just after seven in the morning."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "driver",
+      "name": "Ingrid",
+      "voice": "en-US-JennyNeural",
+      "role": "Driver"
+    },
+    {
+      "id": "late",
+      "name": "Dante",
+      "voice": "en-US-DavisNeural",
+      "role": "Late Rider"
+    },
+    {
+      "id": "rider",
+      "name": "Sunil",
+      "voice": "en-US-GuyNeural",
+      "role": "Other Rider"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "late",
+      "text": "Morning! Sorry, sorry. I couldn't find my other shoe. Did I miss anything?",
+      "startMs": 150,
+      "endMs": 6230,
+      "words": [
+        {
+          "text": "Morning!",
+          "startMs": 150,
+          "endMs": 1190
+        },
+        {
+          "text": "Sorry,",
+          "startMs": 1310,
+          "endMs": 2070
+        },
+        {
+          "text": "sorry.",
+          "startMs": 2110,
+          "endMs": 2789
+        },
+        {
+          "text": "I",
+          "startMs": 2829,
+          "endMs": 2989
+        },
+        {
+          "text": "couldn't",
+          "startMs": 2989,
+          "endMs": 3389
+        },
+        {
+          "text": "find",
+          "startMs": 3389,
+          "endMs": 3590
+        },
+        {
+          "text": "my",
+          "startMs": 3590,
+          "endMs": 3789
+        },
+        {
+          "text": "other",
+          "startMs": 3789,
+          "endMs": 3989
+        },
+        {
+          "text": "shoe.",
+          "startMs": 3989,
+          "endMs": 4670
+        },
+        {
+          "text": "Did",
+          "startMs": 4790,
+          "endMs": 5030
+        },
+        {
+          "text": "I",
+          "startMs": 5030,
+          "endMs": 5150
+        },
+        {
+          "text": "miss",
+          "startMs": 5150,
+          "endMs": 5510
+        },
+        {
+          "text": "anything?",
+          "startMs": 5510,
+          "endMs": 6230
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "rider",
+      "text": "Just the sunrise.",
+      "startMs": 6190,
+      "endMs": 7390,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 6190,
+          "endMs": 6430
+        },
+        {
+          "text": "the",
+          "startMs": 6430,
+          "endMs": 6590
+        },
+        {
+          "text": "sunrise.",
+          "startMs": 6590,
+          "endMs": 7390
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "driver",
+      "text": "Dante, before I start the car, can we talk about something? I'd rather say it than keep being annoyed about it.",
+      "key": true,
+      "startMs": 8010,
+      "endMs": 15770,
+      "words": [
+        {
+          "text": "Dante,",
+          "startMs": 8010,
+          "endMs": 8650
+        },
+        {
+          "text": "before",
+          "startMs": 8690,
+          "endMs": 9330
+        },
+        {
+          "text": "I",
+          "startMs": 9330,
+          "endMs": 9370
+        },
+        {
+          "text": "start",
+          "startMs": 9370,
+          "endMs": 9610
+        },
+        {
+          "text": "the",
+          "startMs": 9610,
+          "endMs": 9730
+        },
+        {
+          "text": "car,",
+          "startMs": 9730,
+          "endMs": 10530
+        },
+        {
+          "text": "can",
+          "startMs": 10650,
+          "endMs": 10889
+        },
+        {
+          "text": "we",
+          "startMs": 10889,
+          "endMs": 11010
+        },
+        {
+          "text": "talk",
+          "startMs": 11010,
+          "endMs": 11250
+        },
+        {
+          "text": "about",
+          "startMs": 11250,
+          "endMs": 11530
+        },
+        {
+          "text": "something?",
+          "startMs": 11530,
+          "endMs": 12490
+        },
+        {
+          "text": "I'd",
+          "startMs": 12690,
+          "endMs": 12890
+        },
+        {
+          "text": "rather",
+          "startMs": 12890,
+          "endMs": 13210
+        },
+        {
+          "text": "say",
+          "startMs": 13210,
+          "endMs": 13650
+        },
+        {
+          "text": "it",
+          "startMs": 13650,
+          "endMs": 13730
+        },
+        {
+          "text": "than",
+          "startMs": 13730,
+          "endMs": 14090
+        },
+        {
+          "text": "keep",
+          "startMs": 14090,
+          "endMs": 14410
+        },
+        {
+          "text": "being",
+          "startMs": 14410,
+          "endMs": 14650
+        },
+        {
+          "text": "annoyed",
+          "startMs": 14650,
+          "endMs": 15090
+        },
+        {
+          "text": "about",
+          "startMs": 15090,
+          "endMs": 15410
+        },
+        {
+          "text": "it.",
+          "startMs": 15410,
+          "endMs": 15770
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "late",
+      "text": "Uh-oh. That's your serious voice. What did I do?",
+      "direction": "hesitating",
+      "startMs": 16883,
+      "endMs": 20563,
+      "words": [
+        {
+          "text": "Uh-oh.",
+          "startMs": 16883,
+          "endMs": 17123
+        },
+        {
+          "text": "That's",
+          "startMs": 17403,
+          "endMs": 17843
+        },
+        {
+          "text": "your",
+          "startMs": 17843,
+          "endMs": 18043
+        },
+        {
+          "text": "serious",
+          "startMs": 18043,
+          "endMs": 18683
+        },
+        {
+          "text": "voice.",
+          "startMs": 18683,
+          "endMs": 19443
+        },
+        {
+          "text": "What",
+          "startMs": 19483,
+          "endMs": 19802
+        },
+        {
+          "text": "did",
+          "startMs": 19802,
+          "endMs": 19923
+        },
+        {
+          "text": "I",
+          "startMs": 19923,
+          "endMs": 20043
+        },
+        {
+          "text": "do?",
+          "startMs": 20043,
+          "endMs": 20563
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "driver",
+      "text": "This is the third time this week that we've waited ten minutes. I like riding with you, but when we leave late, I walk into my meeting late.",
+      "key": true,
+      "startMs": 20603,
+      "endMs": 28203,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 20603,
+          "endMs": 20843
+        },
+        {
+          "text": "is",
+          "startMs": 20843,
+          "endMs": 21003
+        },
+        {
+          "text": "the",
+          "startMs": 21003,
+          "endMs": 21163
+        },
+        {
+          "text": "third",
+          "startMs": 21163,
+          "endMs": 21603
+        },
+        {
+          "text": "time",
+          "startMs": 21603,
+          "endMs": 21923
+        },
+        {
+          "text": "this",
+          "startMs": 21923,
+          "endMs": 22123
+        },
+        {
+          "text": "week",
+          "startMs": 22123,
+          "endMs": 22363
+        },
+        {
+          "text": "that",
+          "startMs": 22363,
+          "endMs": 22523
+        },
+        {
+          "text": "we've",
+          "startMs": 22523,
+          "endMs": 22723
+        },
+        {
+          "text": "waited",
+          "startMs": 22723,
+          "endMs": 23002
+        },
+        {
+          "text": "ten",
+          "startMs": 23002,
+          "endMs": 23323
+        },
+        {
+          "text": "minutes.",
+          "startMs": 23323,
+          "endMs": 23882
+        },
+        {
+          "text": "I",
+          "startMs": 24163,
+          "endMs": 24362
+        },
+        {
+          "text": "like",
+          "startMs": 24362,
+          "endMs": 24603
+        },
+        {
+          "text": "riding",
+          "startMs": 24603,
+          "endMs": 24883
+        },
+        {
+          "text": "with",
+          "startMs": 24883,
+          "endMs": 25043
+        },
+        {
+          "text": "you,",
+          "startMs": 25043,
+          "endMs": 25283
+        },
+        {
+          "text": "but",
+          "startMs": 25283,
+          "endMs": 25483
+        },
+        {
+          "text": "when",
+          "startMs": 25483,
+          "endMs": 25643
+        },
+        {
+          "text": "we",
+          "startMs": 25643,
+          "endMs": 25763
+        },
+        {
+          "text": "leave",
+          "startMs": 25763,
+          "endMs": 26043
+        },
+        {
+          "text": "late,",
+          "startMs": 26043,
+          "endMs": 26563
+        },
+        {
+          "text": "I",
+          "startMs": 26603,
+          "endMs": 26763
+        },
+        {
+          "text": "walk",
+          "startMs": 26763,
+          "endMs": 27003
+        },
+        {
+          "text": "into",
+          "startMs": 27003,
+          "endMs": 27203
+        },
+        {
+          "text": "my",
+          "startMs": 27203,
+          "endMs": 27363
+        },
+        {
+          "text": "meeting",
+          "startMs": 27363,
+          "endMs": 27723
+        },
+        {
+          "text": "late.",
+          "startMs": 27723,
+          "endMs": 28203
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "late",
+      "text": "Come on, it's only ten minutes. The traffic is worse than I am.",
+      "startMs": 28150,
+      "endMs": 33070,
+      "words": [
+        {
+          "text": "Come",
+          "startMs": 28150,
+          "endMs": 28550
+        },
+        {
+          "text": "on,",
+          "startMs": 28550,
+          "endMs": 28990
+        },
+        {
+          "text": "it's",
+          "startMs": 29070,
+          "endMs": 29310
+        },
+        {
+          "text": "only",
+          "startMs": 29310,
+          "endMs": 29710
+        },
+        {
+          "text": "ten",
+          "startMs": 29710,
+          "endMs": 30069
+        },
+        {
+          "text": "minutes.",
+          "startMs": 30069,
+          "endMs": 30829
+        },
+        {
+          "text": "The",
+          "startMs": 30909,
+          "endMs": 31070
+        },
+        {
+          "text": "traffic",
+          "startMs": 31070,
+          "endMs": 31630
+        },
+        {
+          "text": "is",
+          "startMs": 31630,
+          "endMs": 31790
+        },
+        {
+          "text": "worse",
+          "startMs": 31790,
+          "endMs": 32150
+        },
+        {
+          "text": "than",
+          "startMs": 32150,
+          "endMs": 32310
+        },
+        {
+          "text": "I",
+          "startMs": 32310,
+          "endMs": 32510
+        },
+        {
+          "text": "am.",
+          "startMs": 32510,
+          "endMs": 33070
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "rider",
+      "text": "Actually, it isn't. If we leave at seven, it takes half an hour. If we leave at ten past, it takes fifty minutes. I've been keeping track.",
+      "startMs": 32950,
+      "endMs": 40590,
+      "words": [
+        {
+          "text": "Actually,",
+          "startMs": 32950,
+          "endMs": 33550
+        },
+        {
+          "text": "it",
+          "startMs": 33550,
+          "endMs": 33710
+        },
+        {
+          "text": "isn't.",
+          "startMs": 33710,
+          "endMs": 34150
+        },
+        {
+          "text": "If",
+          "startMs": 34270,
+          "endMs": 34510
+        },
+        {
+          "text": "we",
+          "startMs": 34510,
+          "endMs": 34630
+        },
+        {
+          "text": "leave",
+          "startMs": 34630,
+          "endMs": 34830
+        },
+        {
+          "text": "at",
+          "startMs": 34830,
+          "endMs": 34910
+        },
+        {
+          "text": "seven,",
+          "startMs": 34910,
+          "endMs": 35430
+        },
+        {
+          "text": "it",
+          "startMs": 35430,
+          "endMs": 35550
+        },
+        {
+          "text": "takes",
+          "startMs": 35550,
+          "endMs": 35829
+        },
+        {
+          "text": "half",
+          "startMs": 35829,
+          "endMs": 36030
+        },
+        {
+          "text": "an",
+          "startMs": 36030,
+          "endMs": 36110
+        },
+        {
+          "text": "hour.",
+          "startMs": 36110,
+          "endMs": 36630
+        },
+        {
+          "text": "If",
+          "startMs": 36709,
+          "endMs": 36869
+        },
+        {
+          "text": "we",
+          "startMs": 36869,
+          "endMs": 36990
+        },
+        {
+          "text": "leave",
+          "startMs": 36990,
+          "endMs": 37190
+        },
+        {
+          "text": "at",
+          "startMs": 37190,
+          "endMs": 37270
+        },
+        {
+          "text": "ten",
+          "startMs": 37270,
+          "endMs": 37510
+        },
+        {
+          "text": "past,",
+          "startMs": 37510,
+          "endMs": 38070
+        },
+        {
+          "text": "it",
+          "startMs": 38070,
+          "endMs": 38190
+        },
+        {
+          "text": "takes",
+          "startMs": 38190,
+          "endMs": 38430
+        },
+        {
+          "text": "fifty",
+          "startMs": 38430,
+          "endMs": 38750
+        },
+        {
+          "text": "minutes.",
+          "startMs": 38750,
+          "endMs": 39270
+        },
+        {
+          "text": "I've",
+          "startMs": 39390,
+          "endMs": 39550
+        },
+        {
+          "text": "been",
+          "startMs": 39550,
+          "endMs": 39710
+        },
+        {
+          "text": "keeping",
+          "startMs": 39710,
+          "endMs": 40030
+        },
+        {
+          "text": "track.",
+          "startMs": 40030,
+          "endMs": 40590
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "late",
+      "text": "Seriously? Twenty extra minutes? I had no idea it made that much of a difference.",
+      "direction": "surprised",
+      "startMs": 40457,
+      "endMs": 45817,
+      "words": [
+        {
+          "text": "Seriously?",
+          "startMs": 40457,
+          "endMs": 41537
+        },
+        {
+          "text": "Twenty",
+          "startMs": 41537,
+          "endMs": 42017
+        },
+        {
+          "text": "extra",
+          "startMs": 42017,
+          "endMs": 42377
+        },
+        {
+          "text": "minutes?",
+          "startMs": 42377,
+          "endMs": 42977
+        },
+        {
+          "text": "I",
+          "startMs": 43097,
+          "endMs": 43256
+        },
+        {
+          "text": "had",
+          "startMs": 43256,
+          "endMs": 43497
+        },
+        {
+          "text": "no",
+          "startMs": 43497,
+          "endMs": 43897
+        },
+        {
+          "text": "idea",
+          "startMs": 43897,
+          "endMs": 44176
+        },
+        {
+          "text": "it",
+          "startMs": 44176,
+          "endMs": 44296
+        },
+        {
+          "text": "made",
+          "startMs": 44296,
+          "endMs": 44537
+        },
+        {
+          "text": "that",
+          "startMs": 44537,
+          "endMs": 44737
+        },
+        {
+          "text": "much",
+          "startMs": 44737,
+          "endMs": 44897
+        },
+        {
+          "text": "of",
+          "startMs": 44897,
+          "endMs": 44977
+        },
+        {
+          "text": "a",
+          "startMs": 44977,
+          "endMs": 45097
+        },
+        {
+          "text": "difference.",
+          "startMs": 45097,
+          "endMs": 45817
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "driver",
+      "text": "I should have told you sooner. I kept saying, \"No problem,\" and it was a problem. That part's on me.",
+      "startMs": 45857,
+      "endMs": 54136,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 45857,
+          "endMs": 46057
+        },
+        {
+          "text": "should",
+          "startMs": 46057,
+          "endMs": 46257
+        },
+        {
+          "text": "have",
+          "startMs": 46257,
+          "endMs": 46417
+        },
+        {
+          "text": "told",
+          "startMs": 46417,
+          "endMs": 46577
+        },
+        {
+          "text": "you",
+          "startMs": 46577,
+          "endMs": 46697
+        },
+        {
+          "text": "sooner.",
+          "startMs": 46697,
+          "endMs": 47417
+        },
+        {
+          "text": "I",
+          "startMs": 47577,
+          "endMs": 47697
+        },
+        {
+          "text": "kept",
+          "startMs": 47697,
+          "endMs": 47897
+        },
+        {
+          "text": "saying,",
+          "startMs": 47897,
+          "endMs": 48537
+        },
+        {
+          "text": "\"No",
+          "startMs": 48577,
+          "endMs": 48857
+        },
+        {
+          "text": "problem,\"",
+          "startMs": 48857,
+          "endMs": 49616
+        },
+        {
+          "text": "and",
+          "startMs": 49616,
+          "endMs": 50497
+        },
+        {
+          "text": "it",
+          "startMs": 50617,
+          "endMs": 50897
+        },
+        {
+          "text": "was",
+          "startMs": 50897,
+          "endMs": 51617
+        },
+        {
+          "text": "a",
+          "startMs": 51897,
+          "endMs": 52017
+        },
+        {
+          "text": "problem.",
+          "startMs": 52017,
+          "endMs": 52777
+        },
+        {
+          "text": "That",
+          "startMs": 53057,
+          "endMs": 53257
+        },
+        {
+          "text": "part's",
+          "startMs": 53257,
+          "endMs": 53537
+        },
+        {
+          "text": "on",
+          "startMs": 53537,
+          "endMs": 53737
+        },
+        {
+          "text": "me.",
+          "startMs": 53737,
+          "endMs": 54136
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "late",
+      "text": "No, I'm glad you said something. I guess I thought that if it really bothered you, you'd leave without me.",
+      "startMs": 54163,
+      "endMs": 60803,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 54163,
+          "endMs": 54723
+        },
+        {
+          "text": "I'm",
+          "startMs": 54723,
+          "endMs": 55003
+        },
+        {
+          "text": "glad",
+          "startMs": 55003,
+          "endMs": 55443
+        },
+        {
+          "text": "you",
+          "startMs": 55443,
+          "endMs": 55563
+        },
+        {
+          "text": "said",
+          "startMs": 55563,
+          "endMs": 55883
+        },
+        {
+          "text": "something.",
+          "startMs": 55883,
+          "endMs": 56643
+        },
+        {
+          "text": "I",
+          "startMs": 56643,
+          "endMs": 56843
+        },
+        {
+          "text": "guess",
+          "startMs": 56843,
+          "endMs": 57082
+        },
+        {
+          "text": "I",
+          "startMs": 57082,
+          "endMs": 57163
+        },
+        {
+          "text": "thought",
+          "startMs": 57163,
+          "endMs": 57522
+        },
+        {
+          "text": "that",
+          "startMs": 57522,
+          "endMs": 57723
+        },
+        {
+          "text": "if",
+          "startMs": 57723,
+          "endMs": 57882
+        },
+        {
+          "text": "it",
+          "startMs": 57882,
+          "endMs": 58042
+        },
+        {
+          "text": "really",
+          "startMs": 58042,
+          "endMs": 58443
+        },
+        {
+          "text": "bothered",
+          "startMs": 58443,
+          "endMs": 58883
+        },
+        {
+          "text": "you,",
+          "startMs": 58883,
+          "endMs": 59283
+        },
+        {
+          "text": "you'd",
+          "startMs": 59283,
+          "endMs": 59643
+        },
+        {
+          "text": "leave",
+          "startMs": 59643,
+          "endMs": 59923
+        },
+        {
+          "text": "without",
+          "startMs": 59923,
+          "endMs": 60363
+        },
+        {
+          "text": "me.",
+          "startMs": 60363,
+          "endMs": 60803
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "driver",
+      "text": "I don't want to leave without you. But maybe we need a rule, so it isn't personal. What if we wait two minutes, and then we go?",
+      "key": true,
+      "startMs": 60763,
+      "endMs": 68403,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 60763,
+          "endMs": 60883
+        },
+        {
+          "text": "don't",
+          "startMs": 60883,
+          "endMs": 61043
+        },
+        {
+          "text": "want",
+          "startMs": 61043,
+          "endMs": 61203
+        },
+        {
+          "text": "to",
+          "startMs": 61203,
+          "endMs": 61283
+        },
+        {
+          "text": "leave",
+          "startMs": 61283,
+          "endMs": 61483
+        },
+        {
+          "text": "without",
+          "startMs": 61483,
+          "endMs": 61763
+        },
+        {
+          "text": "you.",
+          "startMs": 61763,
+          "endMs": 62323
+        },
+        {
+          "text": "But",
+          "startMs": 62403,
+          "endMs": 62683
+        },
+        {
+          "text": "maybe",
+          "startMs": 62683,
+          "endMs": 63003
+        },
+        {
+          "text": "we",
+          "startMs": 63003,
+          "endMs": 63122
+        },
+        {
+          "text": "need",
+          "startMs": 63122,
+          "endMs": 63283
+        },
+        {
+          "text": "a",
+          "startMs": 63283,
+          "endMs": 63363
+        },
+        {
+          "text": "rule,",
+          "startMs": 63363,
+          "endMs": 63883
+        },
+        {
+          "text": "so",
+          "startMs": 63883,
+          "endMs": 64202
+        },
+        {
+          "text": "it",
+          "startMs": 64202,
+          "endMs": 64323
+        },
+        {
+          "text": "isn't",
+          "startMs": 64323,
+          "endMs": 64562
+        },
+        {
+          "text": "personal.",
+          "startMs": 64562,
+          "endMs": 65363
+        },
+        {
+          "text": "What",
+          "startMs": 65763,
+          "endMs": 65963
+        },
+        {
+          "text": "if",
+          "startMs": 65963,
+          "endMs": 66083
+        },
+        {
+          "text": "we",
+          "startMs": 66083,
+          "endMs": 66163
+        },
+        {
+          "text": "wait",
+          "startMs": 66163,
+          "endMs": 66403
+        },
+        {
+          "text": "two",
+          "startMs": 66403,
+          "endMs": 66723
+        },
+        {
+          "text": "minutes,",
+          "startMs": 66723,
+          "endMs": 67363
+        },
+        {
+          "text": "and",
+          "startMs": 67403,
+          "endMs": 67603
+        },
+        {
+          "text": "then",
+          "startMs": 67603,
+          "endMs": 67763
+        },
+        {
+          "text": "we",
+          "startMs": 67763,
+          "endMs": 67923
+        },
+        {
+          "text": "go?",
+          "startMs": 67923,
+          "endMs": 68403
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "rider",
+      "text": "That works for me. And it should be the same for all of us. I overslept in March.",
+      "startMs": 68363,
+      "endMs": 72803,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 68363,
+          "endMs": 68523
+        },
+        {
+          "text": "works",
+          "startMs": 68523,
+          "endMs": 68723
+        },
+        {
+          "text": "for",
+          "startMs": 68723,
+          "endMs": 68883
+        },
+        {
+          "text": "me.",
+          "startMs": 68883,
+          "endMs": 69403
+        },
+        {
+          "text": "And",
+          "startMs": 69443,
+          "endMs": 69643
+        },
+        {
+          "text": "it",
+          "startMs": 69643,
+          "endMs": 69763
+        },
+        {
+          "text": "should",
+          "startMs": 69763,
+          "endMs": 69963
+        },
+        {
+          "text": "be",
+          "startMs": 69963,
+          "endMs": 70043
+        },
+        {
+          "text": "the",
+          "startMs": 70043,
+          "endMs": 70163
+        },
+        {
+          "text": "same",
+          "startMs": 70163,
+          "endMs": 70443
+        },
+        {
+          "text": "for",
+          "startMs": 70443,
+          "endMs": 70603
+        },
+        {
+          "text": "all",
+          "startMs": 70603,
+          "endMs": 70762
+        },
+        {
+          "text": "of",
+          "startMs": 70762,
+          "endMs": 70883
+        },
+        {
+          "text": "us.",
+          "startMs": 70883,
+          "endMs": 71242
+        },
+        {
+          "text": "I",
+          "startMs": 71363,
+          "endMs": 71523
+        },
+        {
+          "text": "overslept",
+          "startMs": 71523,
+          "endMs": 72083
+        },
+        {
+          "text": "in",
+          "startMs": 72083,
+          "endMs": 72162
+        },
+        {
+          "text": "March.",
+          "startMs": 72162,
+          "endMs": 72803
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "late",
+      "text": "Two minutes. Ouch. Okay, but can one of you text me when you're turning onto my street?",
+      "startMs": 72843,
+      "endMs": 78683,
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 72843,
+          "endMs": 73163
+        },
+        {
+          "text": "minutes.",
+          "startMs": 73163,
+          "endMs": 73723
+        },
+        {
+          "text": "Ouch.",
+          "startMs": 73763,
+          "endMs": 74483
+        },
+        {
+          "text": "Okay,",
+          "startMs": 74523,
+          "endMs": 75082
+        },
+        {
+          "text": "but",
+          "startMs": 75162,
+          "endMs": 75602
+        },
+        {
+          "text": "can",
+          "startMs": 75602,
+          "endMs": 75883
+        },
+        {
+          "text": "one",
+          "startMs": 75883,
+          "endMs": 76162
+        },
+        {
+          "text": "of",
+          "startMs": 76162,
+          "endMs": 76283
+        },
+        {
+          "text": "you",
+          "startMs": 76283,
+          "endMs": 76443
+        },
+        {
+          "text": "text",
+          "startMs": 76443,
+          "endMs": 76843
+        },
+        {
+          "text": "me",
+          "startMs": 76843,
+          "endMs": 77003
+        },
+        {
+          "text": "when",
+          "startMs": 77003,
+          "endMs": 77163
+        },
+        {
+          "text": "you're",
+          "startMs": 77163,
+          "endMs": 77363
+        },
+        {
+          "text": "turning",
+          "startMs": 77363,
+          "endMs": 77643
+        },
+        {
+          "text": "onto",
+          "startMs": 77643,
+          "endMs": 77923
+        },
+        {
+          "text": "my",
+          "startMs": 77923,
+          "endMs": 78083
+        },
+        {
+          "text": "street?",
+          "startMs": 78083,
+          "endMs": 78683
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "driver",
+      "text": "I can do that at a red light, if Sunil types. It's not my job to wake you up, though.",
+      "startMs": 78683,
+      "endMs": 83643,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 78683,
+          "endMs": 78843
+        },
+        {
+          "text": "can",
+          "startMs": 78843,
+          "endMs": 78963
+        },
+        {
+          "text": "do",
+          "startMs": 78963,
+          "endMs": 79123
+        },
+        {
+          "text": "that",
+          "startMs": 79123,
+          "endMs": 79283
+        },
+        {
+          "text": "at",
+          "startMs": 79283,
+          "endMs": 79403
+        },
+        {
+          "text": "a",
+          "startMs": 79403,
+          "endMs": 79483
+        },
+        {
+          "text": "red",
+          "startMs": 79483,
+          "endMs": 79683
+        },
+        {
+          "text": "light,",
+          "startMs": 79683,
+          "endMs": 80083
+        },
+        {
+          "text": "if",
+          "startMs": 80123,
+          "endMs": 80283
+        },
+        {
+          "text": "Sunil",
+          "startMs": 80283,
+          "endMs": 80643
+        },
+        {
+          "text": "types.",
+          "startMs": 80643,
+          "endMs": 81243
+        },
+        {
+          "text": "It's",
+          "startMs": 81602,
+          "endMs": 81883
+        },
+        {
+          "text": "not",
+          "startMs": 81883,
+          "endMs": 82082
+        },
+        {
+          "text": "my",
+          "startMs": 82082,
+          "endMs": 82243
+        },
+        {
+          "text": "job",
+          "startMs": 82243,
+          "endMs": 82522
+        },
+        {
+          "text": "to",
+          "startMs": 82522,
+          "endMs": 82642
+        },
+        {
+          "text": "wake",
+          "startMs": 82642,
+          "endMs": 82843
+        },
+        {
+          "text": "you",
+          "startMs": 82843,
+          "endMs": 82963
+        },
+        {
+          "text": "up,",
+          "startMs": 82963,
+          "endMs": 83163
+        },
+        {
+          "text": "though.",
+          "startMs": 83163,
+          "endMs": 83643
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "late",
+      "text": "Understood. And if I miss the car, I'll take the bus and bring donuts for everybody.",
+      "direction": "laughing",
+      "startMs": 83657,
+      "endMs": 89817,
+      "words": [
+        {
+          "text": "Understood.",
+          "startMs": 83657,
+          "endMs": 84777
+        },
+        {
+          "text": "And",
+          "startMs": 84777,
+          "endMs": 85177
+        },
+        {
+          "text": "if",
+          "startMs": 85177,
+          "endMs": 85297
+        },
+        {
+          "text": "I",
+          "startMs": 85297,
+          "endMs": 85417
+        },
+        {
+          "text": "miss",
+          "startMs": 85417,
+          "endMs": 85737
+        },
+        {
+          "text": "the",
+          "startMs": 85737,
+          "endMs": 85857
+        },
+        {
+          "text": "car,",
+          "startMs": 85857,
+          "endMs": 86576
+        },
+        {
+          "text": "I'll",
+          "startMs": 86617,
+          "endMs": 86817
+        },
+        {
+          "text": "take",
+          "startMs": 86817,
+          "endMs": 87097
+        },
+        {
+          "text": "the",
+          "startMs": 87097,
+          "endMs": 87257
+        },
+        {
+          "text": "bus",
+          "startMs": 87257,
+          "endMs": 87576
+        },
+        {
+          "text": "and",
+          "startMs": 87576,
+          "endMs": 87777
+        },
+        {
+          "text": "bring",
+          "startMs": 87777,
+          "endMs": 88137
+        },
+        {
+          "text": "donuts",
+          "startMs": 88137,
+          "endMs": 88697
+        },
+        {
+          "text": "for",
+          "startMs": 88697,
+          "endMs": 88897
+        },
+        {
+          "text": "everybody.",
+          "startMs": 88897,
+          "endMs": 89817
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "driver",
+      "text": "Deal. Now put your seat belt on. And, Dante, you're wearing two different shoes.",
+      "key": true,
+      "direction": "warm",
+      "startMs": 89857,
+      "endMs": 94577,
+      "words": [
+        {
+          "text": "Deal.",
+          "startMs": 89857,
+          "endMs": 90257
+        },
+        {
+          "text": "Now",
+          "startMs": 90577,
+          "endMs": 90777
+        },
+        {
+          "text": "put",
+          "startMs": 90777,
+          "endMs": 90897
+        },
+        {
+          "text": "your",
+          "startMs": 90897,
+          "endMs": 91057
+        },
+        {
+          "text": "seat",
+          "startMs": 91057,
+          "endMs": 91257
+        },
+        {
+          "text": "belt",
+          "startMs": 91257,
+          "endMs": 91417
+        },
+        {
+          "text": "on.",
+          "startMs": 91417,
+          "endMs": 91856
+        },
+        {
+          "text": "And,",
+          "startMs": 91856,
+          "endMs": 92337
+        },
+        {
+          "text": "Dante,",
+          "startMs": 92337,
+          "endMs": 92816
+        },
+        {
+          "text": "you're",
+          "startMs": 92816,
+          "endMs": 93216
+        },
+        {
+          "text": "wearing",
+          "startMs": 93216,
+          "endMs": 93537
+        },
+        {
+          "text": "two",
+          "startMs": 93537,
+          "endMs": 93736
+        },
+        {
+          "text": "different",
+          "startMs": 93736,
+          "endMs": 94097
+        },
+        {
+          "text": "shoes.",
+          "startMs": 94097,
+          "endMs": 94577
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Raise a problem kindly",
+    "Explain the effect of someone's behavior",
+    "Agree on a fair rule"
+  ],
+  "preListening": [
+    "How do you feel when people are late?",
+    "When is it hard to tell a friend about a problem?"
+  ],
+  "opinions": [
+    "Ten minutes late isn't really late.",
+    "Friends should accept each other's bad habits.",
+    "It's better to say something early."
+  ],
+  "vocabulary": [
+    {
+      "term": "annoyed",
+      "meaning": "A little angry.",
+      "example": "I'd rather say it than keep being annoyed about it.",
+      "kind": "word"
+    },
+    {
+      "term": "serious",
+      "meaning": "Not joking.",
+      "example": "That's your serious voice.",
+      "kind": "word"
+    },
+    {
+      "term": "traffic",
+      "meaning": "All the cars moving on a road.",
+      "example": "The traffic is worse than I am.",
+      "kind": "word"
+    },
+    {
+      "term": "keeping track",
+      "meaning": "Writing down or remembering information over time.",
+      "example": "I've been keeping track.",
+      "kind": "phrase"
+    },
+    {
+      "term": "bothered",
+      "meaning": "Made someone feel unhappy or annoyed.",
+      "example": "I guess I thought that if it really bothered you, you'd leave without me.",
+      "kind": "word"
+    },
+    {
+      "term": "personal",
+      "meaning": "About one particular person and their feelings.",
+      "example": "But maybe we need a rule, so it isn't personal.",
+      "kind": "word"
+    },
+    {
+      "term": "overslept",
+      "meaning": "Slept longer than planned.",
+      "example": "I overslept in March.",
+      "kind": "word"
+    },
+    {
+      "term": "types",
+      "meaning": "Writes on a phone or computer.",
+      "example": "I can do that at a red light, if Sunil types.",
+      "kind": "word"
+    },
+    {
+      "term": "Understood",
+      "meaning": "I know what you mean and I accept it.",
+      "example": "Understood.",
+      "kind": "word"
+    },
+    {
+      "term": "on me",
+      "meaning": "My fault or my responsibility.",
+      "example": "That part's on me.",
+      "kind": "idiom"
+    },
+    {
+      "term": "made that much of a difference",
+      "meaning": "Changed the result so much.",
+      "example": "I had no idea it made that much of a difference.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is Ingrid upset about the lateness?",
+      "choices": [
+        "She dislikes Dante",
+        "She gets to her meeting late",
+        "She has to pay more for gas",
+        "Her car is old"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "What has Sunil noticed?",
+      "choices": [
+        "Traffic is always the same",
+        "Dante is never late",
+        "Leaving ten minutes late adds twenty minutes",
+        "The bus is faster"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What does Ingrid admit?",
+      "choices": [
+        "She was also late",
+        "She likes waiting",
+        "She forgot to call",
+        "She should have spoken up sooner"
+      ],
+      "answer": 3,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What rule do they agree on?",
+      "choices": [
+        "They wait only two minutes",
+        "Dante must drive",
+        "They leave at half past seven",
+        "Nobody can eat in the car"
+      ],
+      "answer": 0,
+      "lineId": "l11"
+    },
+    {
+      "id": "q5",
+      "question": "Someone laughs off a problem that matters to you. What do you say?",
+      "choices": [
+        "You're the worst person I know.",
+        "Never mind. It's no problem at all.",
+        "I like riding with you, but when we leave late, I'm late for my meeting."
+      ],
+      "answer": 2,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Fact, feeling, effect",
+      "body": "Ingrid says what happens (\"the third time this week\"), keeps it warm (\"I like riding with you\") and explains the effect. She doesn't say \"You're always late.\"",
+      "lineId": "l5"
+    },
+    {
+      "title": "Own your part",
+      "body": "Saying \"I should have told you sooner\" makes it easier for the other person to listen.",
+      "lineId": "l9"
+    },
+    {
+      "title": "A rule isn't an insult",
+      "body": "\"So it isn't personal\" shows that the rule is for everybody.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Practice: \"I like…, but when…, I…\" about a small problem.",
+    "Suggest a rule for your home or work with \"What if we…?\""
+  ],
+  "retell": {
+    "prompt": "Tell a coworker how the carpool solved its problem.",
+    "keyPoints": [
+      "third time this week",
+      "twenty extra minutes in traffic",
+      "wait two minutes, then go",
+      "donuts if he misses the car"
+    ]
+  },
+  "investigation": [
+    "Ask three people how late is \"late\" for work, for dinner and for a party.",
+    "Find out if there is a carpool or shared ride where you live."
+  ],
+  "related": [
+    "roommate-conflict",
+    "lent-money"
+  ],
+  "durationMs": 94493
+}

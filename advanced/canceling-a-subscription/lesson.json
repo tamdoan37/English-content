@@ -1,0 +1,1805 @@
+{
+  "id": "canceling-a-subscription",
+  "title": "No, Thank You, Just Cancel It",
+  "level": "advanced",
+  "topicId": "phone-online",
+  "summary": "An agent keeps offering deals, and the customer keeps politely saying no.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A phone call to a gym-at-home video service."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "customer",
+      "name": "Leila",
+      "voice": "en-US-AriaNeural",
+      "role": "Customer"
+    },
+    {
+      "id": "agent",
+      "name": "Brandon",
+      "voice": "en-US-GuyNeural",
+      "role": "Retention Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Thanks for calling FitStream! This is Brandon. What can I do for you on this beautiful day?",
+      "direction": "friendly",
+      "startMs": 30,
+      "endMs": 4430,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 30,
+          "endMs": 270
+        },
+        {
+          "text": "for",
+          "startMs": 270,
+          "endMs": 390
+        },
+        {
+          "text": "calling",
+          "startMs": 390,
+          "endMs": 670
+        },
+        {
+          "text": "FitStream!",
+          "startMs": 670,
+          "endMs": 1350
+        },
+        {
+          "text": "This",
+          "startMs": 1390,
+          "endMs": 1630
+        },
+        {
+          "text": "is",
+          "startMs": 1630,
+          "endMs": 1710
+        },
+        {
+          "text": "Brandon.",
+          "startMs": 1710,
+          "endMs": 2110
+        },
+        {
+          "text": "What",
+          "startMs": 2309,
+          "endMs": 2550
+        },
+        {
+          "text": "can",
+          "startMs": 2550,
+          "endMs": 2670
+        },
+        {
+          "text": "I",
+          "startMs": 2670,
+          "endMs": 2750
+        },
+        {
+          "text": "do",
+          "startMs": 2750,
+          "endMs": 2909
+        },
+        {
+          "text": "for",
+          "startMs": 2909,
+          "endMs": 3110
+        },
+        {
+          "text": "you",
+          "startMs": 3110,
+          "endMs": 3230
+        },
+        {
+          "text": "on",
+          "startMs": 3230,
+          "endMs": 3309
+        },
+        {
+          "text": "this",
+          "startMs": 3309,
+          "endMs": 3510
+        },
+        {
+          "text": "beautiful",
+          "startMs": 3510,
+          "endMs": 3949
+        },
+        {
+          "text": "day?",
+          "startMs": 3949,
+          "endMs": 4430
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Hi, Brandon. I'd like to cancel my subscription, please.",
+      "key": true,
+      "startMs": 4710,
+      "endMs": 8150,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 4710,
+          "endMs": 4990
+        },
+        {
+          "text": "Brandon.",
+          "startMs": 4990,
+          "endMs": 5670
+        },
+        {
+          "text": "I'd",
+          "startMs": 5790,
+          "endMs": 6030
+        },
+        {
+          "text": "like",
+          "startMs": 6030,
+          "endMs": 6230
+        },
+        {
+          "text": "to",
+          "startMs": 6230,
+          "endMs": 6350
+        },
+        {
+          "text": "cancel",
+          "startMs": 6350,
+          "endMs": 6709
+        },
+        {
+          "text": "my",
+          "startMs": 6709,
+          "endMs": 6869
+        },
+        {
+          "text": "subscription,",
+          "startMs": 6869,
+          "endMs": 7510
+        },
+        {
+          "text": "please.",
+          "startMs": 7510,
+          "endMs": 8150
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Oh, I'm sorry to hear that! Before we do anything, can I ask what's behind your decision?",
+      "startMs": 8110,
+      "endMs": 12990,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 8110,
+          "endMs": 8430
+        },
+        {
+          "text": "I'm",
+          "startMs": 8670,
+          "endMs": 8830
+        },
+        {
+          "text": "sorry",
+          "startMs": 8830,
+          "endMs": 9190
+        },
+        {
+          "text": "to",
+          "startMs": 9190,
+          "endMs": 9270
+        },
+        {
+          "text": "hear",
+          "startMs": 9270,
+          "endMs": 9510
+        },
+        {
+          "text": "that!",
+          "startMs": 9510,
+          "endMs": 9990
+        },
+        {
+          "text": "Before",
+          "startMs": 10070,
+          "endMs": 10429
+        },
+        {
+          "text": "we",
+          "startMs": 10429,
+          "endMs": 10550
+        },
+        {
+          "text": "do",
+          "startMs": 10550,
+          "endMs": 10710
+        },
+        {
+          "text": "anything,",
+          "startMs": 10710,
+          "endMs": 11270
+        },
+        {
+          "text": "can",
+          "startMs": 11270,
+          "endMs": 11469
+        },
+        {
+          "text": "I",
+          "startMs": 11469,
+          "endMs": 11550
+        },
+        {
+          "text": "ask",
+          "startMs": 11550,
+          "endMs": 11789
+        },
+        {
+          "text": "what's",
+          "startMs": 11789,
+          "endMs": 12030
+        },
+        {
+          "text": "behind",
+          "startMs": 12030,
+          "endMs": 12270
+        },
+        {
+          "text": "your",
+          "startMs": 12270,
+          "endMs": 12430
+        },
+        {
+          "text": "decision?",
+          "startMs": 12430,
+          "endMs": 12990
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Nothing's wrong with it. I just don't use it enough. I've opened the app twice since April.",
+      "startMs": 13137,
+      "endMs": 18817,
+      "words": [
+        {
+          "text": "Nothing's",
+          "startMs": 13137,
+          "endMs": 13657
+        },
+        {
+          "text": "wrong",
+          "startMs": 13657,
+          "endMs": 13897
+        },
+        {
+          "text": "with",
+          "startMs": 13897,
+          "endMs": 14097
+        },
+        {
+          "text": "it.",
+          "startMs": 14097,
+          "endMs": 14577
+        },
+        {
+          "text": "I",
+          "startMs": 14657,
+          "endMs": 14857
+        },
+        {
+          "text": "just",
+          "startMs": 14857,
+          "endMs": 15257
+        },
+        {
+          "text": "don't",
+          "startMs": 15257,
+          "endMs": 15456
+        },
+        {
+          "text": "use",
+          "startMs": 15456,
+          "endMs": 15697
+        },
+        {
+          "text": "it",
+          "startMs": 15697,
+          "endMs": 15777
+        },
+        {
+          "text": "enough.",
+          "startMs": 15777,
+          "endMs": 16536
+        },
+        {
+          "text": "I've",
+          "startMs": 16577,
+          "endMs": 16817
+        },
+        {
+          "text": "opened",
+          "startMs": 16817,
+          "endMs": 17137
+        },
+        {
+          "text": "the",
+          "startMs": 17137,
+          "endMs": 17297
+        },
+        {
+          "text": "app",
+          "startMs": 17297,
+          "endMs": 17457
+        },
+        {
+          "text": "twice",
+          "startMs": 17457,
+          "endMs": 17937
+        },
+        {
+          "text": "since",
+          "startMs": 17937,
+          "endMs": 18177
+        },
+        {
+          "text": "April.",
+          "startMs": 18177,
+          "endMs": 18817
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "I totally get it. Life gets busy. What if I gave you three months at half price? That way, you could ease back into it.",
+      "startMs": 18857,
+      "endMs": 25497,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 18857,
+          "endMs": 18977
+        },
+        {
+          "text": "totally",
+          "startMs": 18977,
+          "endMs": 19377
+        },
+        {
+          "text": "get",
+          "startMs": 19377,
+          "endMs": 19577
+        },
+        {
+          "text": "it.",
+          "startMs": 19577,
+          "endMs": 19817
+        },
+        {
+          "text": "Life",
+          "startMs": 19977,
+          "endMs": 20257
+        },
+        {
+          "text": "gets",
+          "startMs": 20257,
+          "endMs": 20497
+        },
+        {
+          "text": "busy.",
+          "startMs": 20497,
+          "endMs": 20977
+        },
+        {
+          "text": "What",
+          "startMs": 21136,
+          "endMs": 21337
+        },
+        {
+          "text": "if",
+          "startMs": 21337,
+          "endMs": 21457
+        },
+        {
+          "text": "I",
+          "startMs": 21457,
+          "endMs": 21537
+        },
+        {
+          "text": "gave",
+          "startMs": 21537,
+          "endMs": 21776
+        },
+        {
+          "text": "you",
+          "startMs": 21776,
+          "endMs": 21977
+        },
+        {
+          "text": "three",
+          "startMs": 21977,
+          "endMs": 22296
+        },
+        {
+          "text": "months",
+          "startMs": 22296,
+          "endMs": 22616
+        },
+        {
+          "text": "at",
+          "startMs": 22616,
+          "endMs": 22696
+        },
+        {
+          "text": "half",
+          "startMs": 22696,
+          "endMs": 22937
+        },
+        {
+          "text": "price?",
+          "startMs": 22937,
+          "endMs": 23617
+        },
+        {
+          "text": "That",
+          "startMs": 23617,
+          "endMs": 23897
+        },
+        {
+          "text": "way,",
+          "startMs": 23897,
+          "endMs": 24097
+        },
+        {
+          "text": "you",
+          "startMs": 24097,
+          "endMs": 24297
+        },
+        {
+          "text": "could",
+          "startMs": 24297,
+          "endMs": 24497
+        },
+        {
+          "text": "ease",
+          "startMs": 24497,
+          "endMs": 24697
+        },
+        {
+          "text": "back",
+          "startMs": 24697,
+          "endMs": 24977
+        },
+        {
+          "text": "into",
+          "startMs": 24977,
+          "endMs": 25257
+        },
+        {
+          "text": "it.",
+          "startMs": 25257,
+          "endMs": 25497
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "I appreciate the offer, but my mind's made up. I'd like to cancel today.",
+      "key": true,
+      "startMs": 25603,
+      "endMs": 30923,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 25603,
+          "endMs": 25843
+        },
+        {
+          "text": "appreciate",
+          "startMs": 25843,
+          "endMs": 26563
+        },
+        {
+          "text": "the",
+          "startMs": 26563,
+          "endMs": 26763
+        },
+        {
+          "text": "offer,",
+          "startMs": 26763,
+          "endMs": 27443
+        },
+        {
+          "text": "but",
+          "startMs": 27443,
+          "endMs": 27683
+        },
+        {
+          "text": "my",
+          "startMs": 27683,
+          "endMs": 27882
+        },
+        {
+          "text": "mind's",
+          "startMs": 27882,
+          "endMs": 28362
+        },
+        {
+          "text": "made",
+          "startMs": 28362,
+          "endMs": 28563
+        },
+        {
+          "text": "up.",
+          "startMs": 28563,
+          "endMs": 29083
+        },
+        {
+          "text": "I'd",
+          "startMs": 29362,
+          "endMs": 29603
+        },
+        {
+          "text": "like",
+          "startMs": 29603,
+          "endMs": 29803
+        },
+        {
+          "text": "to",
+          "startMs": 29803,
+          "endMs": 29923
+        },
+        {
+          "text": "cancel",
+          "startMs": 29923,
+          "endMs": 30323
+        },
+        {
+          "text": "today.",
+          "startMs": 30323,
+          "endMs": 30923
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "Fair enough. A lot of people don't realize they can also pause. You'd pay nothing until January, and then it would simply start again.",
+      "startMs": 30883,
+      "endMs": 38403,
+      "words": [
+        {
+          "text": "Fair",
+          "startMs": 30883,
+          "endMs": 31083
+        },
+        {
+          "text": "enough.",
+          "startMs": 31083,
+          "endMs": 31603
+        },
+        {
+          "text": "A",
+          "startMs": 31843,
+          "endMs": 31963
+        },
+        {
+          "text": "lot",
+          "startMs": 31963,
+          "endMs": 32123
+        },
+        {
+          "text": "of",
+          "startMs": 32123,
+          "endMs": 32203
+        },
+        {
+          "text": "people",
+          "startMs": 32203,
+          "endMs": 32443
+        },
+        {
+          "text": "don't",
+          "startMs": 32443,
+          "endMs": 32683
+        },
+        {
+          "text": "realize",
+          "startMs": 32683,
+          "endMs": 33123
+        },
+        {
+          "text": "they",
+          "startMs": 33123,
+          "endMs": 33282
+        },
+        {
+          "text": "can",
+          "startMs": 33282,
+          "endMs": 33403
+        },
+        {
+          "text": "also",
+          "startMs": 33403,
+          "endMs": 33802
+        },
+        {
+          "text": "pause.",
+          "startMs": 33802,
+          "endMs": 34563
+        },
+        {
+          "text": "You'd",
+          "startMs": 34682,
+          "endMs": 35003
+        },
+        {
+          "text": "pay",
+          "startMs": 35003,
+          "endMs": 35123
+        },
+        {
+          "text": "nothing",
+          "startMs": 35123,
+          "endMs": 35563
+        },
+        {
+          "text": "until",
+          "startMs": 35563,
+          "endMs": 35803
+        },
+        {
+          "text": "January,",
+          "startMs": 35803,
+          "endMs": 36643
+        },
+        {
+          "text": "and",
+          "startMs": 36683,
+          "endMs": 36883
+        },
+        {
+          "text": "then",
+          "startMs": 36883,
+          "endMs": 37043
+        },
+        {
+          "text": "it",
+          "startMs": 37043,
+          "endMs": 37123
+        },
+        {
+          "text": "would",
+          "startMs": 37123,
+          "endMs": 37283
+        },
+        {
+          "text": "simply",
+          "startMs": 37283,
+          "endMs": 37603
+        },
+        {
+          "text": "start",
+          "startMs": 37603,
+          "endMs": 37923
+        },
+        {
+          "text": "again.",
+          "startMs": 37923,
+          "endMs": 38403
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "That's exactly what I'm trying to avoid. If I pause it, I'll forget, and I'll be charged in January.",
+      "key": true,
+      "startMs": 38550,
+      "endMs": 45310,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 38550,
+          "endMs": 38790
+        },
+        {
+          "text": "exactly",
+          "startMs": 38790,
+          "endMs": 39390
+        },
+        {
+          "text": "what",
+          "startMs": 39390,
+          "endMs": 39550
+        },
+        {
+          "text": "I'm",
+          "startMs": 39550,
+          "endMs": 39670
+        },
+        {
+          "text": "trying",
+          "startMs": 39670,
+          "endMs": 39990
+        },
+        {
+          "text": "to",
+          "startMs": 39990,
+          "endMs": 40150
+        },
+        {
+          "text": "avoid.",
+          "startMs": 40150,
+          "endMs": 40870
+        },
+        {
+          "text": "If",
+          "startMs": 41030,
+          "endMs": 41350
+        },
+        {
+          "text": "I",
+          "startMs": 41350,
+          "endMs": 41510
+        },
+        {
+          "text": "pause",
+          "startMs": 41510,
+          "endMs": 41910
+        },
+        {
+          "text": "it,",
+          "startMs": 41910,
+          "endMs": 42149
+        },
+        {
+          "text": "I'll",
+          "startMs": 42189,
+          "endMs": 42350
+        },
+        {
+          "text": "forget,",
+          "startMs": 42350,
+          "endMs": 43070
+        },
+        {
+          "text": "and",
+          "startMs": 43110,
+          "endMs": 43350
+        },
+        {
+          "text": "I'll",
+          "startMs": 43350,
+          "endMs": 43510
+        },
+        {
+          "text": "be",
+          "startMs": 43510,
+          "endMs": 43590
+        },
+        {
+          "text": "charged",
+          "startMs": 43590,
+          "endMs": 44110
+        },
+        {
+          "text": "in",
+          "startMs": 44110,
+          "endMs": 44310
+        },
+        {
+          "text": "January.",
+          "startMs": 44310,
+          "endMs": 45310
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Ha, you know yourself well. Okay, last thing, I promise. I can add your whole family for free.",
+      "direction": "laughing",
+      "startMs": 45230,
+      "endMs": 51270,
+      "words": [
+        {
+          "text": "Ha,",
+          "startMs": 45230,
+          "endMs": 45310
+        },
+        {
+          "text": "you",
+          "startMs": 45630,
+          "endMs": 45750
+        },
+        {
+          "text": "know",
+          "startMs": 45750,
+          "endMs": 45950
+        },
+        {
+          "text": "yourself",
+          "startMs": 45950,
+          "endMs": 46390
+        },
+        {
+          "text": "well.",
+          "startMs": 46390,
+          "endMs": 46830
+        },
+        {
+          "text": "Okay,",
+          "startMs": 46990,
+          "endMs": 47430
+        },
+        {
+          "text": "last",
+          "startMs": 47509,
+          "endMs": 47910
+        },
+        {
+          "text": "thing,",
+          "startMs": 47910,
+          "endMs": 48310
+        },
+        {
+          "text": "I",
+          "startMs": 48350,
+          "endMs": 48470
+        },
+        {
+          "text": "promise.",
+          "startMs": 48470,
+          "endMs": 49029
+        },
+        {
+          "text": "I",
+          "startMs": 49270,
+          "endMs": 49390
+        },
+        {
+          "text": "can",
+          "startMs": 49390,
+          "endMs": 49550
+        },
+        {
+          "text": "add",
+          "startMs": 49550,
+          "endMs": 49670
+        },
+        {
+          "text": "your",
+          "startMs": 49670,
+          "endMs": 49830
+        },
+        {
+          "text": "whole",
+          "startMs": 49830,
+          "endMs": 50070
+        },
+        {
+          "text": "family",
+          "startMs": 50070,
+          "endMs": 50510
+        },
+        {
+          "text": "for",
+          "startMs": 50510,
+          "endMs": 50670
+        },
+        {
+          "text": "free.",
+          "startMs": 50670,
+          "endMs": 51270
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "My whole family is one goldfish. Brandon, I know you're just doing your job, and you're very good at it. But the answer is still no.",
+      "direction": "laughing",
+      "startMs": 51257,
+      "endMs": 59616,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 51257,
+          "endMs": 51537
+        },
+        {
+          "text": "whole",
+          "startMs": 51537,
+          "endMs": 51817
+        },
+        {
+          "text": "family",
+          "startMs": 51817,
+          "endMs": 52257
+        },
+        {
+          "text": "is",
+          "startMs": 52257,
+          "endMs": 52417
+        },
+        {
+          "text": "one",
+          "startMs": 52417,
+          "endMs": 52657
+        },
+        {
+          "text": "goldfish.",
+          "startMs": 52657,
+          "endMs": 53617
+        },
+        {
+          "text": "Brandon,",
+          "startMs": 53697,
+          "endMs": 54297
+        },
+        {
+          "text": "I",
+          "startMs": 54337,
+          "endMs": 54456
+        },
+        {
+          "text": "know",
+          "startMs": 54456,
+          "endMs": 54777
+        },
+        {
+          "text": "you're",
+          "startMs": 54777,
+          "endMs": 55016
+        },
+        {
+          "text": "just",
+          "startMs": 55016,
+          "endMs": 55177
+        },
+        {
+          "text": "doing",
+          "startMs": 55177,
+          "endMs": 55457
+        },
+        {
+          "text": "your",
+          "startMs": 55457,
+          "endMs": 55617
+        },
+        {
+          "text": "job,",
+          "startMs": 55617,
+          "endMs": 56177
+        },
+        {
+          "text": "and",
+          "startMs": 56177,
+          "endMs": 56337
+        },
+        {
+          "text": "you're",
+          "startMs": 56337,
+          "endMs": 56577
+        },
+        {
+          "text": "very",
+          "startMs": 56577,
+          "endMs": 56897
+        },
+        {
+          "text": "good",
+          "startMs": 56897,
+          "endMs": 57097
+        },
+        {
+          "text": "at",
+          "startMs": 57097,
+          "endMs": 57257
+        },
+        {
+          "text": "it.",
+          "startMs": 57257,
+          "endMs": 57697
+        },
+        {
+          "text": "But",
+          "startMs": 57737,
+          "endMs": 57977
+        },
+        {
+          "text": "the",
+          "startMs": 57977,
+          "endMs": 58137
+        },
+        {
+          "text": "answer",
+          "startMs": 58137,
+          "endMs": 58497
+        },
+        {
+          "text": "is",
+          "startMs": 58497,
+          "endMs": 58577
+        },
+        {
+          "text": "still",
+          "startMs": 58577,
+          "endMs": 59096
+        },
+        {
+          "text": "no.",
+          "startMs": 59096,
+          "endMs": 59616
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "All right, all right. I'll process that for you now. Your access will end on the thirtieth.",
+      "startMs": 59657,
+      "endMs": 64857,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 59657,
+          "endMs": 59857
+        },
+        {
+          "text": "right,",
+          "startMs": 59857,
+          "endMs": 60337
+        },
+        {
+          "text": "all",
+          "startMs": 60417,
+          "endMs": 60617
+        },
+        {
+          "text": "right.",
+          "startMs": 60617,
+          "endMs": 61137
+        },
+        {
+          "text": "I'll",
+          "startMs": 61217,
+          "endMs": 61377
+        },
+        {
+          "text": "process",
+          "startMs": 61377,
+          "endMs": 61817
+        },
+        {
+          "text": "that",
+          "startMs": 61817,
+          "endMs": 62056
+        },
+        {
+          "text": "for",
+          "startMs": 62056,
+          "endMs": 62217
+        },
+        {
+          "text": "you",
+          "startMs": 62217,
+          "endMs": 62337
+        },
+        {
+          "text": "now.",
+          "startMs": 62337,
+          "endMs": 62817
+        },
+        {
+          "text": "Your",
+          "startMs": 62857,
+          "endMs": 63137
+        },
+        {
+          "text": "access",
+          "startMs": 63137,
+          "endMs": 63536
+        },
+        {
+          "text": "will",
+          "startMs": 63536,
+          "endMs": 63737
+        },
+        {
+          "text": "end",
+          "startMs": 63737,
+          "endMs": 64017
+        },
+        {
+          "text": "on",
+          "startMs": 64017,
+          "endMs": 64217
+        },
+        {
+          "text": "the",
+          "startMs": 64217,
+          "endMs": 64377
+        },
+        {
+          "text": "thirtieth.",
+          "startMs": 64377,
+          "endMs": 64857
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Will I be billed again between now and then? And is there a cancellation fee?",
+      "key": true,
+      "startMs": 65110,
+      "endMs": 69870,
+      "words": [
+        {
+          "text": "Will",
+          "startMs": 65110,
+          "endMs": 65390
+        },
+        {
+          "text": "I",
+          "startMs": 65390,
+          "endMs": 65510
+        },
+        {
+          "text": "be",
+          "startMs": 65510,
+          "endMs": 65670
+        },
+        {
+          "text": "billed",
+          "startMs": 65670,
+          "endMs": 65990
+        },
+        {
+          "text": "again",
+          "startMs": 65990,
+          "endMs": 66390
+        },
+        {
+          "text": "between",
+          "startMs": 66390,
+          "endMs": 66750
+        },
+        {
+          "text": "now",
+          "startMs": 66750,
+          "endMs": 67150
+        },
+        {
+          "text": "and",
+          "startMs": 67150,
+          "endMs": 67269
+        },
+        {
+          "text": "then?",
+          "startMs": 67269,
+          "endMs": 67789
+        },
+        {
+          "text": "And",
+          "startMs": 68150,
+          "endMs": 68309
+        },
+        {
+          "text": "is",
+          "startMs": 68309,
+          "endMs": 68429
+        },
+        {
+          "text": "there",
+          "startMs": 68429,
+          "endMs": 68630
+        },
+        {
+          "text": "a",
+          "startMs": 68630,
+          "endMs": 68670
+        },
+        {
+          "text": "cancellation",
+          "startMs": 68670,
+          "endMs": 69430
+        },
+        {
+          "text": "fee?",
+          "startMs": 69430,
+          "endMs": 69870
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "You're paid up through the end of the month, so there won't be any more charges. Technically, there's a fifteen-dollar fee if you leave within the first year. But you've been with us for thirteen months, so you're in the clear.",
+      "startMs": 69950,
+      "endMs": 79510,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 69950,
+          "endMs": 70190
+        },
+        {
+          "text": "paid",
+          "startMs": 70190,
+          "endMs": 70310
+        },
+        {
+          "text": "up",
+          "startMs": 70310,
+          "endMs": 70510
+        },
+        {
+          "text": "through",
+          "startMs": 70510,
+          "endMs": 71510
+        },
+        {
+          "text": "the",
+          "startMs": 71510,
+          "endMs": 71790
+        },
+        {
+          "text": "end",
+          "startMs": 71790,
+          "endMs": 72190
+        },
+        {
+          "text": "of",
+          "startMs": 72190,
+          "endMs": 72269
+        },
+        {
+          "text": "the",
+          "startMs": 72269,
+          "endMs": 72510
+        },
+        {
+          "text": "month,",
+          "startMs": 72550,
+          "endMs": 72749
+        },
+        {
+          "text": "so",
+          "startMs": 72749,
+          "endMs": 72990
+        },
+        {
+          "text": "there",
+          "startMs": 73190,
+          "endMs": 75390
+        },
+        {
+          "text": "won't",
+          "startMs": 75390,
+          "endMs": 75710
+        },
+        {
+          "text": "be",
+          "startMs": 75710,
+          "endMs": 75870
+        },
+        {
+          "text": "any",
+          "startMs": 75990,
+          "endMs": 76270
+        },
+        {
+          "text": "more",
+          "startMs": 76270,
+          "endMs": 76510
+        },
+        {
+          "text": "charges.",
+          "startMs": 76670,
+          "endMs": 76950
+        },
+        {
+          "text": "Technically,",
+          "startMs": 76950,
+          "endMs": 77430
+        },
+        {
+          "text": "there's",
+          "startMs": 77510,
+          "endMs": 78590
+        },
+        {
+          "text": "a",
+          "startMs": 78590,
+          "endMs": 78629
+        },
+        {
+          "text": "fifteen-dollar",
+          "startMs": 78629,
+          "endMs": 79229
+        },
+        {
+          "text": "fee",
+          "startMs": 79229,
+          "endMs": 79350
+        },
+        {
+          "text": "if",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "you",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "leave",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "within",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "the",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "first",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "year.",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "But",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "you've",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "been",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "with",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "us",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "for",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "thirteen",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "months,",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "so",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "you're",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "in",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "the",
+          "startMs": 79510,
+          "endMs": 79510
+        },
+        {
+          "text": "clear.",
+          "startMs": 79510,
+          "endMs": 79510
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "That's a nice surprise. Could you email me the confirmation while I'm still on the line? I like to have things in writing.",
+      "key": true,
+      "startMs": 79497,
+      "endMs": 86977,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 79497,
+          "endMs": 79817
+        },
+        {
+          "text": "a",
+          "startMs": 79817,
+          "endMs": 79857
+        },
+        {
+          "text": "nice",
+          "startMs": 79857,
+          "endMs": 80177
+        },
+        {
+          "text": "surprise.",
+          "startMs": 80177,
+          "endMs": 81017
+        },
+        {
+          "text": "Could",
+          "startMs": 81137,
+          "endMs": 81377
+        },
+        {
+          "text": "you",
+          "startMs": 81377,
+          "endMs": 81617
+        },
+        {
+          "text": "email",
+          "startMs": 81617,
+          "endMs": 81937
+        },
+        {
+          "text": "me",
+          "startMs": 81937,
+          "endMs": 82097
+        },
+        {
+          "text": "the",
+          "startMs": 82097,
+          "endMs": 82216
+        },
+        {
+          "text": "confirmation",
+          "startMs": 82216,
+          "endMs": 83176
+        },
+        {
+          "text": "while",
+          "startMs": 83176,
+          "endMs": 83417
+        },
+        {
+          "text": "I'm",
+          "startMs": 83417,
+          "endMs": 83537
+        },
+        {
+          "text": "still",
+          "startMs": 83537,
+          "endMs": 84057
+        },
+        {
+          "text": "on",
+          "startMs": 84057,
+          "endMs": 84217
+        },
+        {
+          "text": "the",
+          "startMs": 84217,
+          "endMs": 84337
+        },
+        {
+          "text": "line?",
+          "startMs": 84337,
+          "endMs": 84857
+        },
+        {
+          "text": "I",
+          "startMs": 85297,
+          "endMs": 85457
+        },
+        {
+          "text": "like",
+          "startMs": 85457,
+          "endMs": 85657
+        },
+        {
+          "text": "to",
+          "startMs": 85657,
+          "endMs": 85777
+        },
+        {
+          "text": "have",
+          "startMs": 85777,
+          "endMs": 85977
+        },
+        {
+          "text": "things",
+          "startMs": 85977,
+          "endMs": 86217
+        },
+        {
+          "text": "in",
+          "startMs": 86217,
+          "endMs": 86297
+        },
+        {
+          "text": "writing.",
+          "startMs": 86297,
+          "endMs": 86977
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "agent",
+      "text": "Sent. Say hello to the goldfish for me.",
+      "startMs": 86857,
+      "endMs": 89377,
+      "words": [
+        {
+          "text": "Sent.",
+          "startMs": 86857,
+          "endMs": 87377
+        },
+        {
+          "text": "Say",
+          "startMs": 87697,
+          "endMs": 87937
+        },
+        {
+          "text": "hello",
+          "startMs": 87937,
+          "endMs": 88177
+        },
+        {
+          "text": "to",
+          "startMs": 88177,
+          "endMs": 88257
+        },
+        {
+          "text": "the",
+          "startMs": 88257,
+          "endMs": 88377
+        },
+        {
+          "text": "goldfish",
+          "startMs": 88377,
+          "endMs": 88856
+        },
+        {
+          "text": "for",
+          "startMs": 88856,
+          "endMs": 89017
+        },
+        {
+          "text": "me.",
+          "startMs": 89017,
+          "endMs": 89377
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Refuse several offers politely",
+    "Ask about hidden costs",
+    "Get confirmation before you hang up"
+  ],
+  "preListening": [
+    "What subscriptions do you pay for but rarely use?",
+    "Why is it sometimes hard to say no on the phone?"
+  ],
+  "opinions": [
+    "Canceling should be as easy as signing up.",
+    "Agents who keep offering deals are being rude.",
+    "People should check their subscriptions every month."
+  ],
+  "vocabulary": [
+    {
+      "term": "cancel",
+      "meaning": "Stop a service or plan.",
+      "example": "I'd like to cancel my subscription, please.",
+      "kind": "word"
+    },
+    {
+      "term": "subscription",
+      "meaning": "Regular payments for a service.",
+      "example": "I'd like to cancel my subscription, please.",
+      "kind": "word"
+    },
+    {
+      "term": "decision",
+      "meaning": "A choice you've made.",
+      "example": "Before we do anything, can I ask what's behind your decision?",
+      "kind": "word"
+    },
+    {
+      "term": "ease back into",
+      "meaning": "Start again slowly.",
+      "example": "That way, you could ease back into it.",
+      "kind": "phrase"
+    },
+    {
+      "term": "realize",
+      "meaning": "Know or understand.",
+      "example": "A lot of people don't realize they can also pause.",
+      "kind": "word"
+    },
+    {
+      "term": "pause",
+      "meaning": "Stop for a short time.",
+      "example": "A lot of people don't realize they can also pause.",
+      "kind": "word"
+    },
+    {
+      "term": "avoid",
+      "meaning": "Try not to let something happen.",
+      "example": "That's exactly what I'm trying to avoid.",
+      "kind": "word"
+    },
+    {
+      "term": "process",
+      "meaning": "Do the official steps for something.",
+      "example": "I'll process that for you now.",
+      "kind": "word"
+    },
+    {
+      "term": "billed",
+      "meaning": "Asked to pay.",
+      "example": "Will I be billed again between now and then?",
+      "kind": "word"
+    },
+    {
+      "term": "cancellation fee",
+      "meaning": "Money you pay for ending a service early.",
+      "example": "And is there a cancellation fee?",
+      "kind": "phrase"
+    },
+    {
+      "term": "my mind's made up",
+      "meaning": "I've decided, and I won't change it.",
+      "example": "I appreciate the offer, but my mind's made up.",
+      "kind": "idiom"
+    },
+    {
+      "term": "in the clear",
+      "meaning": "Free from a problem, payment or blame.",
+      "example": "But you've been with us for thirteen months, so you're in the clear.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why does Leila want to cancel?",
+      "choices": [
+        "It's too difficult",
+        "She's moving away",
+        "She hardly uses it",
+        "Her family dislikes it"
+      ],
+      "answer": 2,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't she want to pause?",
+      "choices": [
+        "Pausing costs more",
+        "She wants half price",
+        "January is too soon to exercise",
+        "She'd forget and be charged later"
+      ],
+      "answer": 3,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "Why is there no cancellation fee?",
+      "choices": [
+        "She has been a customer for over a year",
+        "Brandon likes her goldfish",
+        "She paid it in April",
+        "The app is broken"
+      ],
+      "answer": 0,
+      "lineId": "l13"
+    },
+    {
+      "id": "q4",
+      "question": "What does she ask for before hanging up?",
+      "choices": [
+        "A new password",
+        "An email confirmation",
+        "A manager",
+        "A free month"
+      ],
+      "answer": 1,
+      "lineId": "l14"
+    },
+    {
+      "id": "q5",
+      "question": "An agent offers you half price to stay. You've already decided to leave. What do you say?",
+      "choices": [
+        "I appreciate the offer, but my mind's made up.",
+        "Maybe. Call me every day.",
+        "How dare you!"
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Thank, refuse, repeat",
+      "body": "\"I appreciate the offer, but…\" followed by the same request works better than new reasons. Every new reason gives the agent something to solve.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Get the proof first",
+      "body": "Ask for the confirmation email before you hang up. If you're charged later, you'll have what you need.",
+      "lineId": "l14"
+    }
+  ],
+  "postListening": [
+    "Practice refusing three offers in a row, starting with \"I appreciate the offer, but…\".",
+    "Ask about costs: \"Will I be billed again between now and then?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you finally canceled.",
+    "keyPoints": [
+      "only opened the app twice",
+      "half price for three months",
+      "forget and be charged in January",
+      "no cancellation fee"
+    ]
+  },
+  "investigation": [
+    "List your subscriptions and decide which one you'd cancel.",
+    "Read the cancellation rules of one service you use."
+  ],
+  "related": [
+    "warranty-claim",
+    "billing-dispute"
+  ],
+  "durationMs": 89227
+}

@@ -1,0 +1,1775 @@
+{
+  "id": "ai-at-work",
+  "title": "Should We Use AI for This?",
+  "level": "advanced",
+  "topicId": "phone-online",
+  "summary": "Three coworkers disagree about using an AI tool, then agree on some ground rules.",
+  "sceneKey": "meeting_room",
+  "scene": {
+    "description": "A small meeting room at a company that writes travel guides."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "manager",
+      "name": "Helen",
+      "voice": "en-US-JennyNeural",
+      "role": "Manager"
+    },
+    {
+      "id": "writer",
+      "name": "Dev",
+      "voice": "en-US-GuyNeural",
+      "role": "Writer"
+    },
+    {
+      "id": "editor",
+      "name": "Nora",
+      "voice": "en-US-AriaNeural",
+      "role": "Editor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "manager",
+      "text": "Okay, last item. Dev wants to start using an AI tool to draft our city guides. Dev, make your case.",
+      "startMs": 30,
+      "endMs": 7990,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 30,
+          "endMs": 510
+        },
+        {
+          "text": "last",
+          "startMs": 630,
+          "endMs": 1030
+        },
+        {
+          "text": "item.",
+          "startMs": 1030,
+          "endMs": 1550
+        },
+        {
+          "text": "Dev",
+          "startMs": 1910,
+          "endMs": 2309
+        },
+        {
+          "text": "wants",
+          "startMs": 2309,
+          "endMs": 2510
+        },
+        {
+          "text": "to",
+          "startMs": 2510,
+          "endMs": 2630
+        },
+        {
+          "text": "start",
+          "startMs": 2630,
+          "endMs": 2909
+        },
+        {
+          "text": "using",
+          "startMs": 2909,
+          "endMs": 3230
+        },
+        {
+          "text": "an",
+          "startMs": 3230,
+          "endMs": 3349
+        },
+        {
+          "text": "AI",
+          "startMs": 3349,
+          "endMs": 3750
+        },
+        {
+          "text": "tool",
+          "startMs": 3750,
+          "endMs": 4110
+        },
+        {
+          "text": "to",
+          "startMs": 4110,
+          "endMs": 4230
+        },
+        {
+          "text": "draft",
+          "startMs": 4230,
+          "endMs": 4550
+        },
+        {
+          "text": "our",
+          "startMs": 4550,
+          "endMs": 4710
+        },
+        {
+          "text": "city",
+          "startMs": 4710,
+          "endMs": 4990
+        },
+        {
+          "text": "guides.",
+          "startMs": 4990,
+          "endMs": 5590
+        },
+        {
+          "text": "Dev,",
+          "startMs": 5990,
+          "endMs": 6270
+        },
+        {
+          "text": "make",
+          "startMs": 6270,
+          "endMs": 6790
+        },
+        {
+          "text": "your",
+          "startMs": 7030,
+          "endMs": 7270
+        },
+        {
+          "text": "case.",
+          "startMs": 7270,
+          "endMs": 7990
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "writer",
+      "text": "I tried it on the Lisbon guide. The first draft took ten minutes instead of two days. I'm not saying we should publish that draft, just start from it.",
+      "key": true,
+      "startMs": 7897,
+      "endMs": 15777,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 7897,
+          "endMs": 7977
+        },
+        {
+          "text": "tried",
+          "startMs": 7977,
+          "endMs": 8257
+        },
+        {
+          "text": "it",
+          "startMs": 8257,
+          "endMs": 8337
+        },
+        {
+          "text": "on",
+          "startMs": 8337,
+          "endMs": 8417
+        },
+        {
+          "text": "the",
+          "startMs": 8417,
+          "endMs": 8537
+        },
+        {
+          "text": "Lisbon",
+          "startMs": 8537,
+          "endMs": 8857
+        },
+        {
+          "text": "guide.",
+          "startMs": 8857,
+          "endMs": 9377
+        },
+        {
+          "text": "The",
+          "startMs": 9617,
+          "endMs": 9817
+        },
+        {
+          "text": "first",
+          "startMs": 9817,
+          "endMs": 10097
+        },
+        {
+          "text": "draft",
+          "startMs": 10097,
+          "endMs": 10377
+        },
+        {
+          "text": "took",
+          "startMs": 10377,
+          "endMs": 10577
+        },
+        {
+          "text": "ten",
+          "startMs": 10577,
+          "endMs": 10856
+        },
+        {
+          "text": "minutes",
+          "startMs": 10856,
+          "endMs": 11296
+        },
+        {
+          "text": "instead",
+          "startMs": 11296,
+          "endMs": 11656
+        },
+        {
+          "text": "of",
+          "startMs": 11656,
+          "endMs": 11776
+        },
+        {
+          "text": "two",
+          "startMs": 11776,
+          "endMs": 11977
+        },
+        {
+          "text": "days.",
+          "startMs": 11977,
+          "endMs": 12417
+        },
+        {
+          "text": "I'm",
+          "startMs": 12737,
+          "endMs": 12857
+        },
+        {
+          "text": "not",
+          "startMs": 12857,
+          "endMs": 13097
+        },
+        {
+          "text": "saying",
+          "startMs": 13097,
+          "endMs": 13337
+        },
+        {
+          "text": "we",
+          "startMs": 13337,
+          "endMs": 13417
+        },
+        {
+          "text": "should",
+          "startMs": 13417,
+          "endMs": 13657
+        },
+        {
+          "text": "publish",
+          "startMs": 13657,
+          "endMs": 13977
+        },
+        {
+          "text": "that",
+          "startMs": 13977,
+          "endMs": 14217
+        },
+        {
+          "text": "draft,",
+          "startMs": 14217,
+          "endMs": 14657
+        },
+        {
+          "text": "just",
+          "startMs": 14737,
+          "endMs": 15017
+        },
+        {
+          "text": "start",
+          "startMs": 15017,
+          "endMs": 15257
+        },
+        {
+          "text": "from",
+          "startMs": 15257,
+          "endMs": 15497
+        },
+        {
+          "text": "it.",
+          "startMs": 15497,
+          "endMs": 15777
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "editor",
+      "text": "I read it, and I'll admit it was smooth. But it also recommended a restaurant that closed in twenty nineteen.",
+      "startMs": 15803,
+      "endMs": 23323,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 15803,
+          "endMs": 16043
+        },
+        {
+          "text": "read",
+          "startMs": 16043,
+          "endMs": 16323
+        },
+        {
+          "text": "it,",
+          "startMs": 16323,
+          "endMs": 16483
+        },
+        {
+          "text": "and",
+          "startMs": 16483,
+          "endMs": 16923
+        },
+        {
+          "text": "I'll",
+          "startMs": 16923,
+          "endMs": 17203
+        },
+        {
+          "text": "admit",
+          "startMs": 17203,
+          "endMs": 17603
+        },
+        {
+          "text": "it",
+          "startMs": 17603,
+          "endMs": 17762
+        },
+        {
+          "text": "was",
+          "startMs": 17762,
+          "endMs": 17883
+        },
+        {
+          "text": "smooth.",
+          "startMs": 17883,
+          "endMs": 18843
+        },
+        {
+          "text": "But",
+          "startMs": 18843,
+          "endMs": 19082
+        },
+        {
+          "text": "it",
+          "startMs": 19082,
+          "endMs": 19202
+        },
+        {
+          "text": "also",
+          "startMs": 19202,
+          "endMs": 19642
+        },
+        {
+          "text": "recommended",
+          "startMs": 19642,
+          "endMs": 20243
+        },
+        {
+          "text": "a",
+          "startMs": 20243,
+          "endMs": 20323
+        },
+        {
+          "text": "restaurant",
+          "startMs": 20323,
+          "endMs": 20963
+        },
+        {
+          "text": "that",
+          "startMs": 20963,
+          "endMs": 21123
+        },
+        {
+          "text": "closed",
+          "startMs": 21123,
+          "endMs": 21603
+        },
+        {
+          "text": "in",
+          "startMs": 21603,
+          "endMs": 21963
+        },
+        {
+          "text": "twenty",
+          "startMs": 21963,
+          "endMs": 22323
+        },
+        {
+          "text": "nineteen.",
+          "startMs": 22323,
+          "endMs": 23323
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "writer",
+      "text": "Fair point. I should have caught that. Still, we've printed mistakes of our own.",
+      "startMs": 23203,
+      "endMs": 27042,
+      "words": [
+        {
+          "text": "Fair",
+          "startMs": 23203,
+          "endMs": 23403
+        },
+        {
+          "text": "point.",
+          "startMs": 23403,
+          "endMs": 23803
+        },
+        {
+          "text": "I",
+          "startMs": 23883,
+          "endMs": 23963
+        },
+        {
+          "text": "should",
+          "startMs": 23963,
+          "endMs": 24483
+        },
+        {
+          "text": "have",
+          "startMs": 24483,
+          "endMs": 24723
+        },
+        {
+          "text": "caught",
+          "startMs": 24723,
+          "endMs": 24963
+        },
+        {
+          "text": "that.",
+          "startMs": 24963,
+          "endMs": 25123
+        },
+        {
+          "text": "Still,",
+          "startMs": 25123,
+          "endMs": 25602
+        },
+        {
+          "text": "we've",
+          "startMs": 25602,
+          "endMs": 25843
+        },
+        {
+          "text": "printed",
+          "startMs": 25843,
+          "endMs": 26122
+        },
+        {
+          "text": "mistakes",
+          "startMs": 26122,
+          "endMs": 26522
+        },
+        {
+          "text": "of",
+          "startMs": 26522,
+          "endMs": 26642
+        },
+        {
+          "text": "our",
+          "startMs": 26642,
+          "endMs": 26803
+        },
+        {
+          "text": "own.",
+          "startMs": 26803,
+          "endMs": 27042
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "editor",
+      "text": "Sure, but we can explain where ours come from. With this, nobody knows. That's what worries me.",
+      "key": true,
+      "startMs": 27110,
+      "endMs": 34070,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 27110,
+          "endMs": 27990
+        },
+        {
+          "text": "but",
+          "startMs": 27990,
+          "endMs": 28230
+        },
+        {
+          "text": "we",
+          "startMs": 28230,
+          "endMs": 28350
+        },
+        {
+          "text": "can",
+          "startMs": 28350,
+          "endMs": 28470
+        },
+        {
+          "text": "explain",
+          "startMs": 28470,
+          "endMs": 28910
+        },
+        {
+          "text": "where",
+          "startMs": 28910,
+          "endMs": 29110
+        },
+        {
+          "text": "ours",
+          "startMs": 29110,
+          "endMs": 29349
+        },
+        {
+          "text": "come",
+          "startMs": 29349,
+          "endMs": 29670
+        },
+        {
+          "text": "from.",
+          "startMs": 29670,
+          "endMs": 30230
+        },
+        {
+          "text": "With",
+          "startMs": 30310,
+          "endMs": 30550
+        },
+        {
+          "text": "this,",
+          "startMs": 30550,
+          "endMs": 31110
+        },
+        {
+          "text": "nobody",
+          "startMs": 31190,
+          "endMs": 31830
+        },
+        {
+          "text": "knows.",
+          "startMs": 31830,
+          "endMs": 32510
+        },
+        {
+          "text": "That's",
+          "startMs": 32670,
+          "endMs": 32990
+        },
+        {
+          "text": "what",
+          "startMs": 32990,
+          "endMs": 33150
+        },
+        {
+          "text": "worries",
+          "startMs": 33150,
+          "endMs": 33590
+        },
+        {
+          "text": "me.",
+          "startMs": 33590,
+          "endMs": 34070
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "manager",
+      "text": "Let me play devil's advocate. If our competitors do this and we don't, won't we fall behind?",
+      "startMs": 34030,
+      "endMs": 39470,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 34030,
+          "endMs": 34190
+        },
+        {
+          "text": "me",
+          "startMs": 34190,
+          "endMs": 34310
+        },
+        {
+          "text": "play",
+          "startMs": 34310,
+          "endMs": 34550
+        },
+        {
+          "text": "devil's",
+          "startMs": 34550,
+          "endMs": 34870
+        },
+        {
+          "text": "advocate.",
+          "startMs": 34870,
+          "endMs": 35670
+        },
+        {
+          "text": "If",
+          "startMs": 35830,
+          "endMs": 36070
+        },
+        {
+          "text": "our",
+          "startMs": 36070,
+          "endMs": 36190
+        },
+        {
+          "text": "competitors",
+          "startMs": 36190,
+          "endMs": 36829
+        },
+        {
+          "text": "do",
+          "startMs": 36829,
+          "endMs": 36949
+        },
+        {
+          "text": "this",
+          "startMs": 36949,
+          "endMs": 37190
+        },
+        {
+          "text": "and",
+          "startMs": 37190,
+          "endMs": 37309
+        },
+        {
+          "text": "we",
+          "startMs": 37309,
+          "endMs": 37469
+        },
+        {
+          "text": "don't,",
+          "startMs": 37469,
+          "endMs": 37909
+        },
+        {
+          "text": "won't",
+          "startMs": 38430,
+          "endMs": 38670
+        },
+        {
+          "text": "we",
+          "startMs": 38670,
+          "endMs": 38790
+        },
+        {
+          "text": "fall",
+          "startMs": 38790,
+          "endMs": 38990
+        },
+        {
+          "text": "behind?",
+          "startMs": 38990,
+          "endMs": 39470
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "editor",
+      "text": "Maybe. But why do people buy our guides? Because someone actually ate there. If we lose that, what's left?",
+      "key": true,
+      "startMs": 39577,
+      "endMs": 47337,
+      "words": [
+        {
+          "text": "Maybe.",
+          "startMs": 39577,
+          "endMs": 40497
+        },
+        {
+          "text": "But",
+          "startMs": 40537,
+          "endMs": 40857
+        },
+        {
+          "text": "why",
+          "startMs": 40857,
+          "endMs": 41177
+        },
+        {
+          "text": "do",
+          "startMs": 41177,
+          "endMs": 41297
+        },
+        {
+          "text": "people",
+          "startMs": 41297,
+          "endMs": 41657
+        },
+        {
+          "text": "buy",
+          "startMs": 41657,
+          "endMs": 41856
+        },
+        {
+          "text": "our",
+          "startMs": 41856,
+          "endMs": 42017
+        },
+        {
+          "text": "guides?",
+          "startMs": 42017,
+          "endMs": 42697
+        },
+        {
+          "text": "Because",
+          "startMs": 42977,
+          "endMs": 43336
+        },
+        {
+          "text": "someone",
+          "startMs": 43336,
+          "endMs": 43737
+        },
+        {
+          "text": "actually",
+          "startMs": 43737,
+          "endMs": 44297
+        },
+        {
+          "text": "ate",
+          "startMs": 44297,
+          "endMs": 44457
+        },
+        {
+          "text": "there.",
+          "startMs": 44457,
+          "endMs": 45177
+        },
+        {
+          "text": "If",
+          "startMs": 45177,
+          "endMs": 45417
+        },
+        {
+          "text": "we",
+          "startMs": 45417,
+          "endMs": 45537
+        },
+        {
+          "text": "lose",
+          "startMs": 45537,
+          "endMs": 45857
+        },
+        {
+          "text": "that,",
+          "startMs": 45857,
+          "endMs": 46297
+        },
+        {
+          "text": "what's",
+          "startMs": 46337,
+          "endMs": 46697
+        },
+        {
+          "text": "left?",
+          "startMs": 46697,
+          "endMs": 47337
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "writer",
+      "text": "I see where you're coming from. I'd never want to replace the visits. Honestly, I hoped this would free up more time for them.",
+      "direction": "hesitating",
+      "startMs": 47957,
+      "endMs": 54117,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 47957,
+          "endMs": 48077
+        },
+        {
+          "text": "see",
+          "startMs": 48077,
+          "endMs": 48237
+        },
+        {
+          "text": "where",
+          "startMs": 48237,
+          "endMs": 48437
+        },
+        {
+          "text": "you're",
+          "startMs": 48437,
+          "endMs": 48677
+        },
+        {
+          "text": "coming",
+          "startMs": 48677,
+          "endMs": 48917
+        },
+        {
+          "text": "from.",
+          "startMs": 48917,
+          "endMs": 49397
+        },
+        {
+          "text": "I'd",
+          "startMs": 49517,
+          "endMs": 49677
+        },
+        {
+          "text": "never",
+          "startMs": 49677,
+          "endMs": 49917
+        },
+        {
+          "text": "want",
+          "startMs": 49917,
+          "endMs": 50077
+        },
+        {
+          "text": "to",
+          "startMs": 50077,
+          "endMs": 50157
+        },
+        {
+          "text": "replace",
+          "startMs": 50157,
+          "endMs": 50477
+        },
+        {
+          "text": "the",
+          "startMs": 50477,
+          "endMs": 50597
+        },
+        {
+          "text": "visits.",
+          "startMs": 50597,
+          "endMs": 51236
+        },
+        {
+          "text": "Honestly,",
+          "startMs": 51437,
+          "endMs": 52197
+        },
+        {
+          "text": "I",
+          "startMs": 52237,
+          "endMs": 52397
+        },
+        {
+          "text": "hoped",
+          "startMs": 52397,
+          "endMs": 52597
+        },
+        {
+          "text": "this",
+          "startMs": 52597,
+          "endMs": 52717
+        },
+        {
+          "text": "would",
+          "startMs": 52717,
+          "endMs": 52917
+        },
+        {
+          "text": "free",
+          "startMs": 52917,
+          "endMs": 53077
+        },
+        {
+          "text": "up",
+          "startMs": 53077,
+          "endMs": 53197
+        },
+        {
+          "text": "more",
+          "startMs": 53197,
+          "endMs": 53397
+        },
+        {
+          "text": "time",
+          "startMs": 53397,
+          "endMs": 53637
+        },
+        {
+          "text": "for",
+          "startMs": 53637,
+          "endMs": 53757
+        },
+        {
+          "text": "them.",
+          "startMs": 53757,
+          "endMs": 54117
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "manager",
+      "text": "Okay, I think you're closer than you sound. So is there a version of this you could both live with?",
+      "startMs": 54090,
+      "endMs": 59170,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 54090,
+          "endMs": 54610
+        },
+        {
+          "text": "I",
+          "startMs": 54650,
+          "endMs": 54810
+        },
+        {
+          "text": "think",
+          "startMs": 54810,
+          "endMs": 55050
+        },
+        {
+          "text": "you're",
+          "startMs": 55050,
+          "endMs": 55290
+        },
+        {
+          "text": "closer",
+          "startMs": 55290,
+          "endMs": 55570
+        },
+        {
+          "text": "than",
+          "startMs": 55570,
+          "endMs": 55730
+        },
+        {
+          "text": "you",
+          "startMs": 55730,
+          "endMs": 55850
+        },
+        {
+          "text": "sound.",
+          "startMs": 55850,
+          "endMs": 56449
+        },
+        {
+          "text": "So",
+          "startMs": 56529,
+          "endMs": 57049
+        },
+        {
+          "text": "is",
+          "startMs": 57049,
+          "endMs": 57210
+        },
+        {
+          "text": "there",
+          "startMs": 57210,
+          "endMs": 57449
+        },
+        {
+          "text": "a",
+          "startMs": 57449,
+          "endMs": 57489
+        },
+        {
+          "text": "version",
+          "startMs": 57489,
+          "endMs": 57810
+        },
+        {
+          "text": "of",
+          "startMs": 57810,
+          "endMs": 57889
+        },
+        {
+          "text": "this",
+          "startMs": 57889,
+          "endMs": 58090
+        },
+        {
+          "text": "you",
+          "startMs": 58090,
+          "endMs": 58210
+        },
+        {
+          "text": "could",
+          "startMs": 58210,
+          "endMs": 58410
+        },
+        {
+          "text": "both",
+          "startMs": 58410,
+          "endMs": 58690
+        },
+        {
+          "text": "live",
+          "startMs": 58690,
+          "endMs": 58890
+        },
+        {
+          "text": "with?",
+          "startMs": 58890,
+          "endMs": 59170
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "editor",
+      "text": "Possibly. I'd be fine with using it for outlines and background, as long as a person checks every fact.",
+      "startMs": 59157,
+      "endMs": 65957,
+      "words": [
+        {
+          "text": "Possibly.",
+          "startMs": 59157,
+          "endMs": 60037
+        },
+        {
+          "text": "I'd",
+          "startMs": 60077,
+          "endMs": 60357
+        },
+        {
+          "text": "be",
+          "startMs": 60357,
+          "endMs": 60437
+        },
+        {
+          "text": "fine",
+          "startMs": 60437,
+          "endMs": 60717
+        },
+        {
+          "text": "with",
+          "startMs": 60717,
+          "endMs": 60957
+        },
+        {
+          "text": "using",
+          "startMs": 60957,
+          "endMs": 61237
+        },
+        {
+          "text": "it",
+          "startMs": 61237,
+          "endMs": 61317
+        },
+        {
+          "text": "for",
+          "startMs": 61317,
+          "endMs": 61476
+        },
+        {
+          "text": "outlines",
+          "startMs": 61476,
+          "endMs": 62036
+        },
+        {
+          "text": "and",
+          "startMs": 62036,
+          "endMs": 62277
+        },
+        {
+          "text": "background,",
+          "startMs": 62277,
+          "endMs": 63076
+        },
+        {
+          "text": "as",
+          "startMs": 63116,
+          "endMs": 63477
+        },
+        {
+          "text": "long",
+          "startMs": 63477,
+          "endMs": 63837
+        },
+        {
+          "text": "as",
+          "startMs": 63837,
+          "endMs": 63957
+        },
+        {
+          "text": "a",
+          "startMs": 63957,
+          "endMs": 64037
+        },
+        {
+          "text": "person",
+          "startMs": 64037,
+          "endMs": 64477
+        },
+        {
+          "text": "checks",
+          "startMs": 64477,
+          "endMs": 64877
+        },
+        {
+          "text": "every",
+          "startMs": 64877,
+          "endMs": 65277
+        },
+        {
+          "text": "fact.",
+          "startMs": 65277,
+          "endMs": 65957
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "writer",
+      "text": "I can agree to that. What if we also keep a list of everything we've checked, with a name next to it?",
+      "key": true,
+      "startMs": 65957,
+      "endMs": 71677,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 65957,
+          "endMs": 66077
+        },
+        {
+          "text": "can",
+          "startMs": 66077,
+          "endMs": 66237
+        },
+        {
+          "text": "agree",
+          "startMs": 66237,
+          "endMs": 66477
+        },
+        {
+          "text": "to",
+          "startMs": 66477,
+          "endMs": 66557
+        },
+        {
+          "text": "that.",
+          "startMs": 66557,
+          "endMs": 67197
+        },
+        {
+          "text": "What",
+          "startMs": 67237,
+          "endMs": 67477
+        },
+        {
+          "text": "if",
+          "startMs": 67477,
+          "endMs": 67557
+        },
+        {
+          "text": "we",
+          "startMs": 67557,
+          "endMs": 67717
+        },
+        {
+          "text": "also",
+          "startMs": 67717,
+          "endMs": 68117
+        },
+        {
+          "text": "keep",
+          "startMs": 68117,
+          "endMs": 68316
+        },
+        {
+          "text": "a",
+          "startMs": 68316,
+          "endMs": 68396
+        },
+        {
+          "text": "list",
+          "startMs": 68396,
+          "endMs": 68677
+        },
+        {
+          "text": "of",
+          "startMs": 68677,
+          "endMs": 68836
+        },
+        {
+          "text": "everything",
+          "startMs": 68836,
+          "endMs": 69477
+        },
+        {
+          "text": "we've",
+          "startMs": 69477,
+          "endMs": 69716
+        },
+        {
+          "text": "checked,",
+          "startMs": 69716,
+          "endMs": 70237
+        },
+        {
+          "text": "with",
+          "startMs": 70437,
+          "endMs": 70677
+        },
+        {
+          "text": "a",
+          "startMs": 70677,
+          "endMs": 70717
+        },
+        {
+          "text": "name",
+          "startMs": 70717,
+          "endMs": 71077
+        },
+        {
+          "text": "next",
+          "startMs": 71077,
+          "endMs": 71357
+        },
+        {
+          "text": "to",
+          "startMs": 71357,
+          "endMs": 71517
+        },
+        {
+          "text": "it?",
+          "startMs": 71517,
+          "endMs": 71677
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "editor",
+      "text": "Now you're talking. And no reviews. If it says \"delicious\", a human being tasted it.",
+      "startMs": 71970,
+      "endMs": 78170,
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 71970,
+          "endMs": 72250
+        },
+        {
+          "text": "you're",
+          "startMs": 72250,
+          "endMs": 72490
+        },
+        {
+          "text": "talking.",
+          "startMs": 72490,
+          "endMs": 73250
+        },
+        {
+          "text": "And",
+          "startMs": 73250,
+          "endMs": 73610
+        },
+        {
+          "text": "no",
+          "startMs": 73610,
+          "endMs": 73850
+        },
+        {
+          "text": "reviews.",
+          "startMs": 73850,
+          "endMs": 74609
+        },
+        {
+          "text": "If",
+          "startMs": 74730,
+          "endMs": 75009
+        },
+        {
+          "text": "it",
+          "startMs": 75009,
+          "endMs": 75089
+        },
+        {
+          "text": "says",
+          "startMs": 75089,
+          "endMs": 75410
+        },
+        {
+          "text": "\"delicious\",",
+          "startMs": 75410,
+          "endMs": 76250
+        },
+        {
+          "text": "a",
+          "startMs": 76330,
+          "endMs": 76530
+        },
+        {
+          "text": "human",
+          "startMs": 76530,
+          "endMs": 77010
+        },
+        {
+          "text": "being",
+          "startMs": 77010,
+          "endMs": 77370
+        },
+        {
+          "text": "tasted",
+          "startMs": 77370,
+          "endMs": 77810
+        },
+        {
+          "text": "it.",
+          "startMs": 77810,
+          "endMs": 78170
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "manager",
+      "text": "I'm putting that on a poster. What about private information?",
+      "direction": "laughing",
+      "startMs": 78170,
+      "endMs": 81890,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 78170,
+          "endMs": 78370
+        },
+        {
+          "text": "putting",
+          "startMs": 78370,
+          "endMs": 78610
+        },
+        {
+          "text": "that",
+          "startMs": 78610,
+          "endMs": 78770
+        },
+        {
+          "text": "on",
+          "startMs": 78770,
+          "endMs": 78850
+        },
+        {
+          "text": "a",
+          "startMs": 78850,
+          "endMs": 78970
+        },
+        {
+          "text": "poster.",
+          "startMs": 78970,
+          "endMs": 79770
+        },
+        {
+          "text": "What",
+          "startMs": 80210,
+          "endMs": 80410
+        },
+        {
+          "text": "about",
+          "startMs": 80410,
+          "endMs": 80650
+        },
+        {
+          "text": "private",
+          "startMs": 80650,
+          "endMs": 81009
+        },
+        {
+          "text": "information?",
+          "startMs": 81009,
+          "endMs": 81890
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "writer",
+      "text": "Nothing about customers goes into the tool. We don't know where it ends up.",
+      "startMs": 81770,
+      "endMs": 85490,
+      "words": [
+        {
+          "text": "Nothing",
+          "startMs": 81770,
+          "endMs": 82130
+        },
+        {
+          "text": "about",
+          "startMs": 82130,
+          "endMs": 82370
+        },
+        {
+          "text": "customers",
+          "startMs": 82370,
+          "endMs": 82890
+        },
+        {
+          "text": "goes",
+          "startMs": 82890,
+          "endMs": 83130
+        },
+        {
+          "text": "into",
+          "startMs": 83130,
+          "endMs": 83290
+        },
+        {
+          "text": "the",
+          "startMs": 83290,
+          "endMs": 83410
+        },
+        {
+          "text": "tool.",
+          "startMs": 83410,
+          "endMs": 83970
+        },
+        {
+          "text": "We",
+          "startMs": 84010,
+          "endMs": 84169
+        },
+        {
+          "text": "don't",
+          "startMs": 84169,
+          "endMs": 84370
+        },
+        {
+          "text": "know",
+          "startMs": 84370,
+          "endMs": 84529
+        },
+        {
+          "text": "where",
+          "startMs": 84529,
+          "endMs": 84770
+        },
+        {
+          "text": "it",
+          "startMs": 84770,
+          "endMs": 84810
+        },
+        {
+          "text": "ends",
+          "startMs": 84810,
+          "endMs": 85010
+        },
+        {
+          "text": "up.",
+          "startMs": 85010,
+          "endMs": 85490
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "manager",
+      "text": "Good. Let's try it on two guides and look at the results in a month. If it doesn't save time, we'll drop it.",
+      "key": true,
+      "startMs": 85370,
+      "endMs": 91410,
+      "words": [
+        {
+          "text": "Good.",
+          "startMs": 85370,
+          "endMs": 85610
+        },
+        {
+          "text": "Let's",
+          "startMs": 86050,
+          "endMs": 86370
+        },
+        {
+          "text": "try",
+          "startMs": 86370,
+          "endMs": 86570
+        },
+        {
+          "text": "it",
+          "startMs": 86570,
+          "endMs": 86650
+        },
+        {
+          "text": "on",
+          "startMs": 86650,
+          "endMs": 86810
+        },
+        {
+          "text": "two",
+          "startMs": 86810,
+          "endMs": 87050
+        },
+        {
+          "text": "guides",
+          "startMs": 87050,
+          "endMs": 87490
+        },
+        {
+          "text": "and",
+          "startMs": 87490,
+          "endMs": 87689
+        },
+        {
+          "text": "look",
+          "startMs": 87689,
+          "endMs": 87850
+        },
+        {
+          "text": "at",
+          "startMs": 87850,
+          "endMs": 87930
+        },
+        {
+          "text": "the",
+          "startMs": 87930,
+          "endMs": 88050
+        },
+        {
+          "text": "results",
+          "startMs": 88050,
+          "endMs": 88370
+        },
+        {
+          "text": "in",
+          "startMs": 88370,
+          "endMs": 88490
+        },
+        {
+          "text": "a",
+          "startMs": 88490,
+          "endMs": 88530
+        },
+        {
+          "text": "month.",
+          "startMs": 88530,
+          "endMs": 89169
+        },
+        {
+          "text": "If",
+          "startMs": 89169,
+          "endMs": 89450
+        },
+        {
+          "text": "it",
+          "startMs": 89450,
+          "endMs": 89530
+        },
+        {
+          "text": "doesn't",
+          "startMs": 89530,
+          "endMs": 89810
+        },
+        {
+          "text": "save",
+          "startMs": 89810,
+          "endMs": 90010
+        },
+        {
+          "text": "time,",
+          "startMs": 90010,
+          "endMs": 90570
+        },
+        {
+          "text": "we'll",
+          "startMs": 90570,
+          "endMs": 90770
+        },
+        {
+          "text": "drop",
+          "startMs": 90770,
+          "endMs": 91010
+        },
+        {
+          "text": "it.",
+          "startMs": 91010,
+          "endMs": 91410
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Present an idea and its limits",
+    "Disagree with reasons, not feelings",
+    "Reach a compromise with clear rules"
+  ],
+  "preListening": [
+    "Have you used an AI tool? What was it good or bad at?",
+    "Which jobs should always be done by a person?"
+  ],
+  "opinions": [
+    "Companies should tell customers when they use AI.",
+    "AI will create more jobs than it takes away.",
+    "Work that's done faster is usually worse."
+  ],
+  "vocabulary": [
+    {
+      "term": "draft",
+      "meaning": "An early version of a piece of writing.",
+      "example": "Dev wants to start using an AI tool to draft our city guides.",
+      "kind": "word"
+    },
+    {
+      "term": "publish",
+      "meaning": "Print or put online for people to read.",
+      "example": "I'm not saying we should publish that draft, just start from it.",
+      "kind": "word"
+    },
+    {
+      "term": "recommended",
+      "meaning": "Said that something was good and worth trying.",
+      "example": "But it also recommended a restaurant that closed in twenty nineteen.",
+      "kind": "word"
+    },
+    {
+      "term": "caught",
+      "meaning": "Noticed (a mistake).",
+      "example": "I should have caught that.",
+      "kind": "word"
+    },
+    {
+      "term": "competitors",
+      "meaning": "Other companies that sell the same kind of thing.",
+      "example": "If our competitors do this and we don't, won't we fall behind?",
+      "kind": "word"
+    },
+    {
+      "term": "fall behind",
+      "meaning": "Become slower or less successful than others.",
+      "example": "If our competitors do this and we don't, won't we fall behind?",
+      "kind": "phrase"
+    },
+    {
+      "term": "replace",
+      "meaning": "Take the place of.",
+      "example": "I'd never want to replace the visits.",
+      "kind": "word"
+    },
+    {
+      "term": "free up",
+      "meaning": "Make time or space available.",
+      "example": "Honestly, I hoped this would free up more time for them.",
+      "kind": "phrase"
+    },
+    {
+      "term": "outlines",
+      "meaning": "Short plans that show the main points.",
+      "example": "I'd be fine with using it for outlines and background, as long as a person checks every fact.",
+      "kind": "word"
+    },
+    {
+      "term": "as long as",
+      "meaning": "Only if.",
+      "example": "I'd be fine with using it for outlines and background, as long as a person checks every fact.",
+      "kind": "phrase"
+    },
+    {
+      "term": "play devil's advocate",
+      "meaning": "Argue the other side to test an idea.",
+      "example": "Let me play devil's advocate.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Now you're talking",
+      "meaning": "That's a much better idea!",
+      "example": "Now you're talking.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What mistake did the AI draft contain?",
+      "choices": [
+        "A restaurant that had closed",
+        "A wrong map",
+        "The wrong city",
+        "A bad photo"
+      ],
+      "answer": 0,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "Why does Nora think people buy their guides?",
+      "choices": [
+        "They are cheap",
+        "A real person has been there",
+        "They are published quickly",
+        "They have no mistakes"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "How is Nora willing to use the tool?",
+      "choices": [
+        "For restaurant reviews",
+        "For everything",
+        "For outlines, if people check the facts",
+        "Only for Lisbon"
+      ],
+      "answer": 2,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What do they decide to do?",
+      "choices": [
+        "Use it for all guides now",
+        "Never use it",
+        "Hire more writers",
+        "Test it on two guides for a month"
+      ],
+      "answer": 3,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "A coworker explains a worry about your idea. You want to show that you understand. What do you say?",
+      "choices": [
+        "I see where you're coming from.",
+        "You came from Lisbon.",
+        "That's not my problem."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Playing devil's advocate",
+      "body": "Saying this first tells people you're testing the idea, not attacking it. It keeps the discussion friendly.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Looking for common ground",
+      "body": "\"Is there a version of this you could both live with?\" is a useful question when two people are stuck.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Play devil's advocate: argue against something you actually like.",
+    "Practice a compromise: \"I'd be fine with… as long as…\""
+  ],
+  "retell": {
+    "prompt": "Sum up the meeting for a coworker who missed it.",
+    "keyPoints": [
+      "Dev wants to use AI for drafts",
+      "a restaurant that had closed",
+      "a person checks every fact",
+      "try it on two guides for a month"
+    ]
+  },
+  "investigation": [
+    "Ask an AI tool about your hometown and check two of its facts.",
+    "Read a company's rules about AI, or write three of your own."
+  ],
+  "related": [
+    "debate-practice",
+    "client-pitch"
+  ],
+  "durationMs": 91207
+}

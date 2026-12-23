@@ -1,0 +1,1942 @@
+{
+  "id": "insurance-adjuster",
+  "title": "Two Sides of the Same Accident",
+  "level": "advanced",
+  "topicId": "getting-around",
+  "summary": "An insurance adjuster questions a driver whose story doesn't match the other driver's.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A home office with a phone on speaker and photos spread across the desk."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "adjuster",
+      "name": "Ms. Reyes",
+      "voice": "en-US-AriaNeural",
+      "role": "Insurance Adjuster"
+    },
+    {
+      "id": "driver",
+      "name": "Olu",
+      "voice": "en-US-DavisNeural",
+      "role": "Driver"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "adjuster",
+      "text": "Thanks for making time, Mr. Bello. I should mention that this call is being recorded. In your own words, what happened on the ninth?",
+      "startMs": 150,
+      "endMs": 7670,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 150,
+          "endMs": 470
+        },
+        {
+          "text": "for",
+          "startMs": 470,
+          "endMs": 590
+        },
+        {
+          "text": "making",
+          "startMs": 590,
+          "endMs": 910
+        },
+        {
+          "text": "time,",
+          "startMs": 910,
+          "endMs": 1350
+        },
+        {
+          "text": "Mr.",
+          "startMs": 1390,
+          "endMs": 1550
+        },
+        {
+          "text": "Bello.",
+          "startMs": 1550,
+          "endMs": 2190
+        },
+        {
+          "text": "I",
+          "startMs": 2230,
+          "endMs": 2389
+        },
+        {
+          "text": "should",
+          "startMs": 2389,
+          "endMs": 2710
+        },
+        {
+          "text": "mention",
+          "startMs": 2710,
+          "endMs": 3110
+        },
+        {
+          "text": "that",
+          "startMs": 3110,
+          "endMs": 3270
+        },
+        {
+          "text": "this",
+          "startMs": 3270,
+          "endMs": 3590
+        },
+        {
+          "text": "call",
+          "startMs": 3590,
+          "endMs": 3909
+        },
+        {
+          "text": "is",
+          "startMs": 3909,
+          "endMs": 3989
+        },
+        {
+          "text": "being",
+          "startMs": 3989,
+          "endMs": 4270
+        },
+        {
+          "text": "recorded.",
+          "startMs": 4270,
+          "endMs": 4950
+        },
+        {
+          "text": "In",
+          "startMs": 5150,
+          "endMs": 5350
+        },
+        {
+          "text": "your",
+          "startMs": 5350,
+          "endMs": 5550
+        },
+        {
+          "text": "own",
+          "startMs": 5550,
+          "endMs": 5790
+        },
+        {
+          "text": "words,",
+          "startMs": 5790,
+          "endMs": 6270
+        },
+        {
+          "text": "what",
+          "startMs": 6270,
+          "endMs": 6510
+        },
+        {
+          "text": "happened",
+          "startMs": 6510,
+          "endMs": 6870
+        },
+        {
+          "text": "on",
+          "startMs": 6870,
+          "endMs": 6950
+        },
+        {
+          "text": "the",
+          "startMs": 6950,
+          "endMs": 7070
+        },
+        {
+          "text": "ninth?",
+          "startMs": 7070,
+          "endMs": 7670
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "driver",
+      "text": "I was stopped at a red light on Grand Avenue. When it turned green, I started to go, and a white van hit me from the left.",
+      "key": true,
+      "startMs": 7790,
+      "endMs": 16289,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 7790,
+          "endMs": 7990
+        },
+        {
+          "text": "was",
+          "startMs": 7990,
+          "endMs": 8110
+        },
+        {
+          "text": "stopped",
+          "startMs": 8110,
+          "endMs": 8630
+        },
+        {
+          "text": "at",
+          "startMs": 8630,
+          "endMs": 8710
+        },
+        {
+          "text": "a",
+          "startMs": 8710,
+          "endMs": 8830
+        },
+        {
+          "text": "red",
+          "startMs": 8830,
+          "endMs": 9110
+        },
+        {
+          "text": "light",
+          "startMs": 9110,
+          "endMs": 9430
+        },
+        {
+          "text": "on",
+          "startMs": 9430,
+          "endMs": 9630
+        },
+        {
+          "text": "Grand",
+          "startMs": 9630,
+          "endMs": 10830
+        },
+        {
+          "text": "Avenue.",
+          "startMs": 10870,
+          "endMs": 11149
+        },
+        {
+          "text": "When",
+          "startMs": 11149,
+          "endMs": 11230
+        },
+        {
+          "text": "it",
+          "startMs": 11230,
+          "endMs": 11549
+        },
+        {
+          "text": "turned",
+          "startMs": 11549,
+          "endMs": 12230
+        },
+        {
+          "text": "green,",
+          "startMs": 12270,
+          "endMs": 12510
+        },
+        {
+          "text": "I",
+          "startMs": 12510,
+          "endMs": 12910
+        },
+        {
+          "text": "started",
+          "startMs": 12910,
+          "endMs": 13030
+        },
+        {
+          "text": "to",
+          "startMs": 13030,
+          "endMs": 13590
+        },
+        {
+          "text": "go,",
+          "startMs": 13590,
+          "endMs": 13910
+        },
+        {
+          "text": "and",
+          "startMs": 13910,
+          "endMs": 14030
+        },
+        {
+          "text": "a",
+          "startMs": 14030,
+          "endMs": 14430
+        },
+        {
+          "text": "white",
+          "startMs": 14430,
+          "endMs": 14710
+        },
+        {
+          "text": "van",
+          "startMs": 14710,
+          "endMs": 14950
+        },
+        {
+          "text": "hit",
+          "startMs": 14950,
+          "endMs": 15110
+        },
+        {
+          "text": "me",
+          "startMs": 15110,
+          "endMs": 15270
+        },
+        {
+          "text": "from",
+          "startMs": 15270,
+          "endMs": 15430
+        },
+        {
+          "text": "the",
+          "startMs": 15430,
+          "endMs": 15989
+        },
+        {
+          "text": "left.",
+          "startMs": 15989,
+          "endMs": 16289
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "adjuster",
+      "text": "The other driver says that you went through on red. He's quite sure about it.",
+      "startMs": 16270,
+      "endMs": 20670,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 16270,
+          "endMs": 16510
+        },
+        {
+          "text": "other",
+          "startMs": 16510,
+          "endMs": 16750
+        },
+        {
+          "text": "driver",
+          "startMs": 16750,
+          "endMs": 17110
+        },
+        {
+          "text": "says",
+          "startMs": 17110,
+          "endMs": 17470
+        },
+        {
+          "text": "that",
+          "startMs": 17470,
+          "endMs": 17670
+        },
+        {
+          "text": "you",
+          "startMs": 17670,
+          "endMs": 17830
+        },
+        {
+          "text": "went",
+          "startMs": 17830,
+          "endMs": 18030
+        },
+        {
+          "text": "through",
+          "startMs": 18030,
+          "endMs": 18350
+        },
+        {
+          "text": "on",
+          "startMs": 18350,
+          "endMs": 18469
+        },
+        {
+          "text": "red.",
+          "startMs": 18469,
+          "endMs": 18989
+        },
+        {
+          "text": "He's",
+          "startMs": 19109,
+          "endMs": 19430
+        },
+        {
+          "text": "quite",
+          "startMs": 19430,
+          "endMs": 19750
+        },
+        {
+          "text": "sure",
+          "startMs": 19750,
+          "endMs": 20029
+        },
+        {
+          "text": "about",
+          "startMs": 20029,
+          "endMs": 20350
+        },
+        {
+          "text": "it.",
+          "startMs": 20350,
+          "endMs": 20670
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "driver",
+      "text": "That's not what happened. I'd been sitting there long enough to change the radio station.",
+      "direction": "surprised",
+      "startMs": 20790,
+      "endMs": 26430,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 20790,
+          "endMs": 21270
+        },
+        {
+          "text": "not",
+          "startMs": 21270,
+          "endMs": 21750
+        },
+        {
+          "text": "what",
+          "startMs": 21750,
+          "endMs": 21950
+        },
+        {
+          "text": "happened.",
+          "startMs": 21950,
+          "endMs": 22710
+        },
+        {
+          "text": "I'd",
+          "startMs": 23230,
+          "endMs": 23470
+        },
+        {
+          "text": "been",
+          "startMs": 23470,
+          "endMs": 23629
+        },
+        {
+          "text": "sitting",
+          "startMs": 23629,
+          "endMs": 23950
+        },
+        {
+          "text": "there",
+          "startMs": 23950,
+          "endMs": 24230
+        },
+        {
+          "text": "long",
+          "startMs": 24230,
+          "endMs": 24509
+        },
+        {
+          "text": "enough",
+          "startMs": 24509,
+          "endMs": 24750
+        },
+        {
+          "text": "to",
+          "startMs": 24750,
+          "endMs": 24870
+        },
+        {
+          "text": "change",
+          "startMs": 24870,
+          "endMs": 25310
+        },
+        {
+          "text": "the",
+          "startMs": 25310,
+          "endMs": 25430
+        },
+        {
+          "text": "radio",
+          "startMs": 25430,
+          "endMs": 25830
+        },
+        {
+          "text": "station.",
+          "startMs": 25830,
+          "endMs": 26430
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "adjuster",
+      "text": "How fast would you say you were going when he hit you?",
+      "startMs": 26790,
+      "endMs": 29670,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 26790,
+          "endMs": 26990
+        },
+        {
+          "text": "fast",
+          "startMs": 26990,
+          "endMs": 27390
+        },
+        {
+          "text": "would",
+          "startMs": 27390,
+          "endMs": 27590
+        },
+        {
+          "text": "you",
+          "startMs": 27590,
+          "endMs": 27710
+        },
+        {
+          "text": "say",
+          "startMs": 27710,
+          "endMs": 27950
+        },
+        {
+          "text": "you",
+          "startMs": 27950,
+          "endMs": 28070
+        },
+        {
+          "text": "were",
+          "startMs": 28070,
+          "endMs": 28230
+        },
+        {
+          "text": "going",
+          "startMs": 28230,
+          "endMs": 28550
+        },
+        {
+          "text": "when",
+          "startMs": 28550,
+          "endMs": 28710
+        },
+        {
+          "text": "he",
+          "startMs": 28710,
+          "endMs": 28829
+        },
+        {
+          "text": "hit",
+          "startMs": 28829,
+          "endMs": 29070
+        },
+        {
+          "text": "you?",
+          "startMs": 29070,
+          "endMs": 29670
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "driver",
+      "text": "Ten miles an hour, maybe less. I don't want to guess more exactly than that. I'd barely entered the intersection.",
+      "key": true,
+      "startMs": 29630,
+      "endMs": 36790,
+      "words": [
+        {
+          "text": "Ten",
+          "startMs": 29630,
+          "endMs": 30030
+        },
+        {
+          "text": "miles",
+          "startMs": 30030,
+          "endMs": 30350
+        },
+        {
+          "text": "an",
+          "startMs": 30350,
+          "endMs": 30470
+        },
+        {
+          "text": "hour,",
+          "startMs": 30470,
+          "endMs": 30910
+        },
+        {
+          "text": "maybe",
+          "startMs": 30910,
+          "endMs": 31390
+        },
+        {
+          "text": "less.",
+          "startMs": 31390,
+          "endMs": 31909
+        },
+        {
+          "text": "I",
+          "startMs": 32230,
+          "endMs": 32309
+        },
+        {
+          "text": "don't",
+          "startMs": 32309,
+          "endMs": 32509
+        },
+        {
+          "text": "want",
+          "startMs": 32509,
+          "endMs": 32670
+        },
+        {
+          "text": "to",
+          "startMs": 32670,
+          "endMs": 32750
+        },
+        {
+          "text": "guess",
+          "startMs": 32750,
+          "endMs": 32989
+        },
+        {
+          "text": "more",
+          "startMs": 32989,
+          "endMs": 33190
+        },
+        {
+          "text": "exactly",
+          "startMs": 33190,
+          "endMs": 33590
+        },
+        {
+          "text": "than",
+          "startMs": 33590,
+          "endMs": 33750
+        },
+        {
+          "text": "that.",
+          "startMs": 33750,
+          "endMs": 34350
+        },
+        {
+          "text": "I'd",
+          "startMs": 34470,
+          "endMs": 34830
+        },
+        {
+          "text": "barely",
+          "startMs": 34830,
+          "endMs": 35350
+        },
+        {
+          "text": "entered",
+          "startMs": 35350,
+          "endMs": 35750
+        },
+        {
+          "text": "the",
+          "startMs": 35750,
+          "endMs": 35870
+        },
+        {
+          "text": "intersection.",
+          "startMs": 35870,
+          "endMs": 36790
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "adjuster",
+      "text": "That's fine. If you don't know, just say so. Was anyone else in the car?",
+      "startMs": 36790,
+      "endMs": 41190,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 36790,
+          "endMs": 37150
+        },
+        {
+          "text": "fine.",
+          "startMs": 37150,
+          "endMs": 37750
+        },
+        {
+          "text": "If",
+          "startMs": 37790,
+          "endMs": 37990
+        },
+        {
+          "text": "you",
+          "startMs": 37990,
+          "endMs": 38110
+        },
+        {
+          "text": "don't",
+          "startMs": 38110,
+          "endMs": 38310
+        },
+        {
+          "text": "know,",
+          "startMs": 38310,
+          "endMs": 38670
+        },
+        {
+          "text": "just",
+          "startMs": 38670,
+          "endMs": 38990
+        },
+        {
+          "text": "say",
+          "startMs": 38990,
+          "endMs": 39189
+        },
+        {
+          "text": "so.",
+          "startMs": 39189,
+          "endMs": 39669
+        },
+        {
+          "text": "Was",
+          "startMs": 39790,
+          "endMs": 40029
+        },
+        {
+          "text": "anyone",
+          "startMs": 40029,
+          "endMs": 40350
+        },
+        {
+          "text": "else",
+          "startMs": 40350,
+          "endMs": 40549
+        },
+        {
+          "text": "in",
+          "startMs": 40549,
+          "endMs": 40629
+        },
+        {
+          "text": "the",
+          "startMs": 40629,
+          "endMs": 40750
+        },
+        {
+          "text": "car?",
+          "startMs": 40750,
+          "endMs": 41190
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "driver",
+      "text": "No, but there was a woman walking her dog on the corner. She gave me her name and number.",
+      "startMs": 41310,
+      "endMs": 47510,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 41310,
+          "endMs": 42110
+        },
+        {
+          "text": "but",
+          "startMs": 42150,
+          "endMs": 42350
+        },
+        {
+          "text": "there",
+          "startMs": 42350,
+          "endMs": 42550
+        },
+        {
+          "text": "was",
+          "startMs": 42550,
+          "endMs": 42670
+        },
+        {
+          "text": "a",
+          "startMs": 42670,
+          "endMs": 42790
+        },
+        {
+          "text": "woman",
+          "startMs": 42790,
+          "endMs": 43150
+        },
+        {
+          "text": "walking",
+          "startMs": 43150,
+          "endMs": 43629
+        },
+        {
+          "text": "her",
+          "startMs": 43629,
+          "endMs": 43790
+        },
+        {
+          "text": "dog",
+          "startMs": 43790,
+          "endMs": 44189
+        },
+        {
+          "text": "on",
+          "startMs": 44189,
+          "endMs": 44310
+        },
+        {
+          "text": "the",
+          "startMs": 44310,
+          "endMs": 44430
+        },
+        {
+          "text": "corner.",
+          "startMs": 44430,
+          "endMs": 45149
+        },
+        {
+          "text": "She",
+          "startMs": 45230,
+          "endMs": 45590
+        },
+        {
+          "text": "gave",
+          "startMs": 45590,
+          "endMs": 45830
+        },
+        {
+          "text": "me",
+          "startMs": 45830,
+          "endMs": 45950
+        },
+        {
+          "text": "her",
+          "startMs": 45950,
+          "endMs": 46110
+        },
+        {
+          "text": "name",
+          "startMs": 46110,
+          "endMs": 46550
+        },
+        {
+          "text": "and",
+          "startMs": 46550,
+          "endMs": 46790
+        },
+        {
+          "text": "number.",
+          "startMs": 46790,
+          "endMs": 47510
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "adjuster",
+      "text": "That's helpful. It wasn't in the other driver's report. Why didn't you mention her on the first call?",
+      "startMs": 47550,
+      "endMs": 54150,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 47550,
+          "endMs": 48030
+        },
+        {
+          "text": "helpful.",
+          "startMs": 48030,
+          "endMs": 48830
+        },
+        {
+          "text": "It",
+          "startMs": 49110,
+          "endMs": 49350
+        },
+        {
+          "text": "wasn't",
+          "startMs": 49350,
+          "endMs": 49749
+        },
+        {
+          "text": "in",
+          "startMs": 49749,
+          "endMs": 49829
+        },
+        {
+          "text": "the",
+          "startMs": 49829,
+          "endMs": 49990
+        },
+        {
+          "text": "other",
+          "startMs": 49990,
+          "endMs": 50229
+        },
+        {
+          "text": "driver's",
+          "startMs": 50229,
+          "endMs": 50670
+        },
+        {
+          "text": "report.",
+          "startMs": 50670,
+          "endMs": 51550
+        },
+        {
+          "text": "Why",
+          "startMs": 51750,
+          "endMs": 51990
+        },
+        {
+          "text": "didn't",
+          "startMs": 51990,
+          "endMs": 52310
+        },
+        {
+          "text": "you",
+          "startMs": 52310,
+          "endMs": 52430
+        },
+        {
+          "text": "mention",
+          "startMs": 52430,
+          "endMs": 52750
+        },
+        {
+          "text": "her",
+          "startMs": 52750,
+          "endMs": 52950
+        },
+        {
+          "text": "on",
+          "startMs": 52950,
+          "endMs": 53030
+        },
+        {
+          "text": "the",
+          "startMs": 53030,
+          "endMs": 53150
+        },
+        {
+          "text": "first",
+          "startMs": 53150,
+          "endMs": 53470
+        },
+        {
+          "text": "call?",
+          "startMs": 53470,
+          "endMs": 54150
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "driver",
+      "text": "To be honest, I was still shaken up. I found her number in my jacket two days later, and I emailed it in that same night.",
+      "key": true,
+      "startMs": 54110,
+      "endMs": 62590,
+      "words": [
+        {
+          "text": "To",
+          "startMs": 54110,
+          "endMs": 54310
+        },
+        {
+          "text": "be",
+          "startMs": 54310,
+          "endMs": 54430
+        },
+        {
+          "text": "honest,",
+          "startMs": 54430,
+          "endMs": 55030
+        },
+        {
+          "text": "I",
+          "startMs": 55070,
+          "endMs": 55310
+        },
+        {
+          "text": "was",
+          "startMs": 55310,
+          "endMs": 55430
+        },
+        {
+          "text": "still",
+          "startMs": 55430,
+          "endMs": 55830
+        },
+        {
+          "text": "shaken",
+          "startMs": 55830,
+          "endMs": 56270
+        },
+        {
+          "text": "up.",
+          "startMs": 56270,
+          "endMs": 56949
+        },
+        {
+          "text": "I",
+          "startMs": 56989,
+          "endMs": 57230
+        },
+        {
+          "text": "found",
+          "startMs": 57230,
+          "endMs": 57550
+        },
+        {
+          "text": "her",
+          "startMs": 57550,
+          "endMs": 57710
+        },
+        {
+          "text": "number",
+          "startMs": 57710,
+          "endMs": 58150
+        },
+        {
+          "text": "in",
+          "startMs": 58150,
+          "endMs": 58270
+        },
+        {
+          "text": "my",
+          "startMs": 58270,
+          "endMs": 58470
+        },
+        {
+          "text": "jacket",
+          "startMs": 58470,
+          "endMs": 58910
+        },
+        {
+          "text": "two",
+          "startMs": 58910,
+          "endMs": 59230
+        },
+        {
+          "text": "days",
+          "startMs": 59230,
+          "endMs": 59510
+        },
+        {
+          "text": "later,",
+          "startMs": 59510,
+          "endMs": 60150
+        },
+        {
+          "text": "and",
+          "startMs": 60150,
+          "endMs": 60470
+        },
+        {
+          "text": "I",
+          "startMs": 60470,
+          "endMs": 60630
+        },
+        {
+          "text": "emailed",
+          "startMs": 60630,
+          "endMs": 61150
+        },
+        {
+          "text": "it",
+          "startMs": 61150,
+          "endMs": 61270
+        },
+        {
+          "text": "in",
+          "startMs": 61270,
+          "endMs": 61390
+        },
+        {
+          "text": "that",
+          "startMs": 61390,
+          "endMs": 61590
+        },
+        {
+          "text": "same",
+          "startMs": 61590,
+          "endMs": 62029
+        },
+        {
+          "text": "night.",
+          "startMs": 62029,
+          "endMs": 62590
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "adjuster",
+      "text": "Let me check. Yes, here it is. I apologize, it was attached to the wrong file.",
+      "startMs": 62590,
+      "endMs": 68630,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 62590,
+          "endMs": 62870
+        },
+        {
+          "text": "me",
+          "startMs": 62870,
+          "endMs": 62990
+        },
+        {
+          "text": "check.",
+          "startMs": 62990,
+          "endMs": 63670
+        },
+        {
+          "text": "Yes,",
+          "startMs": 63710,
+          "endMs": 64190
+        },
+        {
+          "text": "here",
+          "startMs": 64190,
+          "endMs": 64510
+        },
+        {
+          "text": "it",
+          "startMs": 64510,
+          "endMs": 64589
+        },
+        {
+          "text": "is.",
+          "startMs": 64589,
+          "endMs": 65110
+        },
+        {
+          "text": "I",
+          "startMs": 65349,
+          "endMs": 65549
+        },
+        {
+          "text": "apologize,",
+          "startMs": 65549,
+          "endMs": 66469
+        },
+        {
+          "text": "it",
+          "startMs": 66509,
+          "endMs": 66710
+        },
+        {
+          "text": "was",
+          "startMs": 66710,
+          "endMs": 66870
+        },
+        {
+          "text": "attached",
+          "startMs": 66870,
+          "endMs": 67390
+        },
+        {
+          "text": "to",
+          "startMs": 67390,
+          "endMs": 67470
+        },
+        {
+          "text": "the",
+          "startMs": 67470,
+          "endMs": 67590
+        },
+        {
+          "text": "wrong",
+          "startMs": 67590,
+          "endMs": 67950
+        },
+        {
+          "text": "file.",
+          "startMs": 67950,
+          "endMs": 68630
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "driver",
+      "text": "I also have photos. If you look at the damage, it's all behind my front door. He ran into my side. I didn't run into his.",
+      "startMs": 68670,
+      "endMs": 78390,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 68670,
+          "endMs": 68870
+        },
+        {
+          "text": "also",
+          "startMs": 68870,
+          "endMs": 69350
+        },
+        {
+          "text": "have",
+          "startMs": 69350,
+          "endMs": 69590
+        },
+        {
+          "text": "photos.",
+          "startMs": 69590,
+          "endMs": 70310
+        },
+        {
+          "text": "If",
+          "startMs": 70470,
+          "endMs": 70710
+        },
+        {
+          "text": "you",
+          "startMs": 70710,
+          "endMs": 70869
+        },
+        {
+          "text": "look",
+          "startMs": 70869,
+          "endMs": 71110
+        },
+        {
+          "text": "at",
+          "startMs": 71110,
+          "endMs": 71190
+        },
+        {
+          "text": "the",
+          "startMs": 71190,
+          "endMs": 71310
+        },
+        {
+          "text": "damage,",
+          "startMs": 71310,
+          "endMs": 71869
+        },
+        {
+          "text": "it's",
+          "startMs": 71869,
+          "endMs": 72150
+        },
+        {
+          "text": "all",
+          "startMs": 72150,
+          "endMs": 72509
+        },
+        {
+          "text": "behind",
+          "startMs": 72509,
+          "endMs": 72990
+        },
+        {
+          "text": "my",
+          "startMs": 72990,
+          "endMs": 73190
+        },
+        {
+          "text": "front",
+          "startMs": 73190,
+          "endMs": 73430
+        },
+        {
+          "text": "door.",
+          "startMs": 73430,
+          "endMs": 74190
+        },
+        {
+          "text": "He",
+          "startMs": 74310,
+          "endMs": 74630
+        },
+        {
+          "text": "ran",
+          "startMs": 74630,
+          "endMs": 74990
+        },
+        {
+          "text": "into",
+          "startMs": 74990,
+          "endMs": 75230
+        },
+        {
+          "text": "my",
+          "startMs": 75230,
+          "endMs": 75390
+        },
+        {
+          "text": "side.",
+          "startMs": 75390,
+          "endMs": 76310
+        },
+        {
+          "text": "I",
+          "startMs": 76550,
+          "endMs": 76869
+        },
+        {
+          "text": "didn't",
+          "startMs": 76869,
+          "endMs": 77230
+        },
+        {
+          "text": "run",
+          "startMs": 77230,
+          "endMs": 77510
+        },
+        {
+          "text": "into",
+          "startMs": 77510,
+          "endMs": 77750
+        },
+        {
+          "text": "his.",
+          "startMs": 77750,
+          "endMs": 78390
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "adjuster",
+      "text": "I see what you mean. That does fit your version better than his. I can't make a decision today, though.",
+      "startMs": 78470,
+      "endMs": 85030,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 78470,
+          "endMs": 78630
+        },
+        {
+          "text": "see",
+          "startMs": 78630,
+          "endMs": 78830
+        },
+        {
+          "text": "what",
+          "startMs": 78830,
+          "endMs": 78990
+        },
+        {
+          "text": "you",
+          "startMs": 78990,
+          "endMs": 79110
+        },
+        {
+          "text": "mean.",
+          "startMs": 79110,
+          "endMs": 79750
+        },
+        {
+          "text": "That",
+          "startMs": 79870,
+          "endMs": 80310
+        },
+        {
+          "text": "does",
+          "startMs": 80310,
+          "endMs": 80630
+        },
+        {
+          "text": "fit",
+          "startMs": 80630,
+          "endMs": 80789
+        },
+        {
+          "text": "your",
+          "startMs": 80789,
+          "endMs": 80950
+        },
+        {
+          "text": "version",
+          "startMs": 80950,
+          "endMs": 81349
+        },
+        {
+          "text": "better",
+          "startMs": 81349,
+          "endMs": 81670
+        },
+        {
+          "text": "than",
+          "startMs": 81670,
+          "endMs": 81869
+        },
+        {
+          "text": "his.",
+          "startMs": 81869,
+          "endMs": 82430
+        },
+        {
+          "text": "I",
+          "startMs": 82870,
+          "endMs": 83070
+        },
+        {
+          "text": "can't",
+          "startMs": 83070,
+          "endMs": 83430
+        },
+        {
+          "text": "make",
+          "startMs": 83430,
+          "endMs": 83590
+        },
+        {
+          "text": "a",
+          "startMs": 83590,
+          "endMs": 83630
+        },
+        {
+          "text": "decision",
+          "startMs": 83630,
+          "endMs": 84030
+        },
+        {
+          "text": "today,",
+          "startMs": 84030,
+          "endMs": 84550
+        },
+        {
+          "text": "though.",
+          "startMs": 84550,
+          "endMs": 85030
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "driver",
+      "text": "I understand. Could you tell me what happens next, and whether I should go ahead and fix the car?",
+      "key": true,
+      "startMs": 85190,
+      "endMs": 90790,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 85190,
+          "endMs": 85350
+        },
+        {
+          "text": "understand.",
+          "startMs": 85350,
+          "endMs": 86430
+        },
+        {
+          "text": "Could",
+          "startMs": 86510,
+          "endMs": 86790
+        },
+        {
+          "text": "you",
+          "startMs": 86790,
+          "endMs": 86910
+        },
+        {
+          "text": "tell",
+          "startMs": 86910,
+          "endMs": 87150
+        },
+        {
+          "text": "me",
+          "startMs": 87150,
+          "endMs": 87270
+        },
+        {
+          "text": "what",
+          "startMs": 87270,
+          "endMs": 87429
+        },
+        {
+          "text": "happens",
+          "startMs": 87429,
+          "endMs": 87829
+        },
+        {
+          "text": "next,",
+          "startMs": 87829,
+          "endMs": 88429
+        },
+        {
+          "text": "and",
+          "startMs": 88429,
+          "endMs": 88670
+        },
+        {
+          "text": "whether",
+          "startMs": 88670,
+          "endMs": 88949
+        },
+        {
+          "text": "I",
+          "startMs": 88949,
+          "endMs": 88989
+        },
+        {
+          "text": "should",
+          "startMs": 88989,
+          "endMs": 89230
+        },
+        {
+          "text": "go",
+          "startMs": 89230,
+          "endMs": 89430
+        },
+        {
+          "text": "ahead",
+          "startMs": 89430,
+          "endMs": 89710
+        },
+        {
+          "text": "and",
+          "startMs": 89710,
+          "endMs": 89870
+        },
+        {
+          "text": "fix",
+          "startMs": 89870,
+          "endMs": 90150
+        },
+        {
+          "text": "the",
+          "startMs": 90150,
+          "endMs": 90270
+        },
+        {
+          "text": "car?",
+          "startMs": 90270,
+          "endMs": 90790
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "adjuster",
+      "text": "I'll call the witness this week. Please wait to repair it until our inspector has seen it. That should be by Friday.",
+      "startMs": 90950,
+      "endMs": 98470,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 90950,
+          "endMs": 91150
+        },
+        {
+          "text": "call",
+          "startMs": 91150,
+          "endMs": 91430
+        },
+        {
+          "text": "the",
+          "startMs": 91430,
+          "endMs": 91590
+        },
+        {
+          "text": "witness",
+          "startMs": 91590,
+          "endMs": 91990
+        },
+        {
+          "text": "this",
+          "startMs": 91990,
+          "endMs": 92230
+        },
+        {
+          "text": "week.",
+          "startMs": 92230,
+          "endMs": 92990
+        },
+        {
+          "text": "Please",
+          "startMs": 93030,
+          "endMs": 93430
+        },
+        {
+          "text": "wait",
+          "startMs": 93430,
+          "endMs": 93749
+        },
+        {
+          "text": "to",
+          "startMs": 93749,
+          "endMs": 93870
+        },
+        {
+          "text": "repair",
+          "startMs": 93870,
+          "endMs": 94350
+        },
+        {
+          "text": "it",
+          "startMs": 94350,
+          "endMs": 94470
+        },
+        {
+          "text": "until",
+          "startMs": 94470,
+          "endMs": 94789
+        },
+        {
+          "text": "our",
+          "startMs": 94789,
+          "endMs": 94910
+        },
+        {
+          "text": "inspector",
+          "startMs": 94910,
+          "endMs": 95590
+        },
+        {
+          "text": "has",
+          "startMs": 95590,
+          "endMs": 95710
+        },
+        {
+          "text": "seen",
+          "startMs": 95710,
+          "endMs": 95990
+        },
+        {
+          "text": "it.",
+          "startMs": 95990,
+          "endMs": 96350
+        },
+        {
+          "text": "That",
+          "startMs": 96630,
+          "endMs": 97030
+        },
+        {
+          "text": "should",
+          "startMs": 97030,
+          "endMs": 97310
+        },
+        {
+          "text": "be",
+          "startMs": 97310,
+          "endMs": 97550
+        },
+        {
+          "text": "by",
+          "startMs": 97550,
+          "endMs": 97750
+        },
+        {
+          "text": "Friday.",
+          "startMs": 97750,
+          "endMs": 98470
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "driver",
+      "text": "Then could you send me that in writing? I'm renting a car, and I'd like to know who's paying for it.",
+      "key": true,
+      "startMs": 98550,
+      "endMs": 104870,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 98550,
+          "endMs": 99270
+        },
+        {
+          "text": "could",
+          "startMs": 99310,
+          "endMs": 99550
+        },
+        {
+          "text": "you",
+          "startMs": 99550,
+          "endMs": 99670
+        },
+        {
+          "text": "send",
+          "startMs": 99670,
+          "endMs": 99990
+        },
+        {
+          "text": "me",
+          "startMs": 99990,
+          "endMs": 100110
+        },
+        {
+          "text": "that",
+          "startMs": 100110,
+          "endMs": 100310
+        },
+        {
+          "text": "in",
+          "startMs": 100310,
+          "endMs": 100470
+        },
+        {
+          "text": "writing?",
+          "startMs": 100470,
+          "endMs": 101269
+        },
+        {
+          "text": "I'm",
+          "startMs": 101430,
+          "endMs": 101670
+        },
+        {
+          "text": "renting",
+          "startMs": 101670,
+          "endMs": 102070
+        },
+        {
+          "text": "a",
+          "startMs": 102070,
+          "endMs": 102150
+        },
+        {
+          "text": "car,",
+          "startMs": 102150,
+          "endMs": 102830
+        },
+        {
+          "text": "and",
+          "startMs": 102870,
+          "endMs": 103070
+        },
+        {
+          "text": "I'd",
+          "startMs": 103070,
+          "endMs": 103230
+        },
+        {
+          "text": "like",
+          "startMs": 103230,
+          "endMs": 103390
+        },
+        {
+          "text": "to",
+          "startMs": 103390,
+          "endMs": 103470
+        },
+        {
+          "text": "know",
+          "startMs": 103470,
+          "endMs": 103630
+        },
+        {
+          "text": "who's",
+          "startMs": 103630,
+          "endMs": 103910
+        },
+        {
+          "text": "paying",
+          "startMs": 103910,
+          "endMs": 104230
+        },
+        {
+          "text": "for",
+          "startMs": 104230,
+          "endMs": 104510
+        },
+        {
+          "text": "it.",
+          "startMs": 104510,
+          "endMs": 104870
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Tell what happened in order",
+    "Disagree without getting angry",
+    "Ask about next steps in writing"
+  ],
+  "preListening": [
+    "Why do two people remember the same event differently?",
+    "What would you write down after a car accident?"
+  ],
+  "opinions": [
+    "Photos never lie.",
+    "People usually believe the first story they hear.",
+    "You should always talk to the other driver's insurance company."
+  ],
+  "vocabulary": [
+    {
+      "term": "recorded",
+      "meaning": "Saved as sound so it can be heard later.",
+      "example": "I should mention that this call is being recorded.",
+      "kind": "word"
+    },
+    {
+      "term": "intersection",
+      "meaning": "The place where two roads cross.",
+      "example": "I'd barely entered the intersection.",
+      "kind": "word"
+    },
+    {
+      "term": "barely",
+      "meaning": "Only just; almost not.",
+      "example": "I'd barely entered the intersection.",
+      "kind": "word"
+    },
+    {
+      "term": "report",
+      "meaning": "An official description of what happened.",
+      "example": "It wasn't in the other driver's report.",
+      "kind": "word"
+    },
+    {
+      "term": "attached",
+      "meaning": "Joined or added to something.",
+      "example": "I apologize, it was attached to the wrong file.",
+      "kind": "word"
+    },
+    {
+      "term": "file",
+      "meaning": "A set of papers or information about one case.",
+      "example": "I apologize, it was attached to the wrong file.",
+      "kind": "word"
+    },
+    {
+      "term": "version",
+      "meaning": "One person's way of telling a story.",
+      "example": "That does fit your version better than his.",
+      "kind": "word"
+    },
+    {
+      "term": "decision",
+      "meaning": "A choice made after thinking.",
+      "example": "I can't make a decision today, though.",
+      "kind": "word"
+    },
+    {
+      "term": "witness",
+      "meaning": "A person who saw something happen.",
+      "example": "I'll call the witness this week.",
+      "kind": "word"
+    },
+    {
+      "term": "inspector",
+      "meaning": "A person whose job is to look at things carefully.",
+      "example": "Please wait to repair it until our inspector has seen it.",
+      "kind": "word"
+    },
+    {
+      "term": "in your own words",
+      "meaning": "The way you would naturally say it.",
+      "example": "In your own words, what happened on the ninth?",
+      "kind": "idiom"
+    },
+    {
+      "term": "shaken up",
+      "meaning": "Upset after something frightening.",
+      "example": "To be honest, I was still shaken up.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does the other driver claim?",
+      "choices": [
+        "Olu was speeding",
+        "Olu went through a red light",
+        "Olu had no lights on",
+        "Olu was on the phone"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What does Olu do when he isn't certain?",
+      "choices": [
+        "He invents a number",
+        "He refuses to talk",
+        "He says he doesn't want to guess",
+        "He blames the van"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "How do the photos support his story?",
+      "choices": [
+        "They show the light",
+        "They show the witness",
+        "The van has no damage",
+        "The damage is on the side of his car"
+      ],
+      "answer": 3,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "What should he do before repairing the car?",
+      "choices": [
+        "Wait for the inspector",
+        "Call the other driver",
+        "Buy a new door",
+        "Sign the report"
+      ],
+      "answer": 0,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "Someone says that you did something you didn't do. How do you answer calmly?",
+      "choices": [
+        "He's a liar, and so are you.",
+        "Maybe I did. I don't know.",
+        "That's not what happened. I'd been waiting at the light."
+      ],
+      "answer": 2,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Don't guess",
+      "body": "\"I don't want to guess more exactly than that\" is a strong answer. A wrong guess can be used against you later.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Explain, don't excuse",
+      "body": "Olu says why he forgot, what he did about it and when. Three facts are better than a long apology.",
+      "lineId": "l10"
+    },
+    {
+      "title": "Ask for it in writing",
+      "body": "After an important phone call, ask for an email that repeats what was decided.",
+      "lineId": "l16"
+    }
+  ],
+  "postListening": [
+    "Tell the story of a small event in order, using only what you're sure of.",
+    "Practice: \"That's not what happened.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the call with the insurance company.",
+    "keyPoints": [
+      "stopped at a red light",
+      "a van hit my side",
+      "a woman with a dog saw it",
+      "wait for the inspector"
+    ]
+  },
+  "investigation": [
+    "Find a list of what to write down after an accident.",
+    "Learn the English for the different sides and parts of a car."
+  ],
+  "related": [
+    "insurance-claim",
+    "witness-statement"
+  ],
+  "durationMs": 104880
+}

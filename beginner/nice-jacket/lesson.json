@@ -1,0 +1,772 @@
+{
+  "id": "nice-jacket",
+  "title": "I Love Your Jacket!",
+  "level": "beginner",
+  "topicId": "speaking-up",
+  "summary": "A compliment in the hallway starts a friendly chat.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "A hallway at work on a chilly morning."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "a",
+      "name": "Bianca",
+      "voice": "en-US-JennyNeural",
+      "role": "Coworker"
+    },
+    {
+      "id": "b",
+      "name": "Owen",
+      "voice": "en-US-DavisNeural",
+      "role": "New Coworker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "a",
+      "text": "Good morning! I love your jacket.",
+      "key": true,
+      "startMs": 30,
+      "endMs": 2550,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 30,
+          "endMs": 310
+        },
+        {
+          "text": "morning!",
+          "startMs": 310,
+          "endMs": 1150
+        },
+        {
+          "text": "I",
+          "startMs": 1190,
+          "endMs": 1510
+        },
+        {
+          "text": "love",
+          "startMs": 1510,
+          "endMs": 1790
+        },
+        {
+          "text": "your",
+          "startMs": 1790,
+          "endMs": 1950
+        },
+        {
+          "text": "jacket.",
+          "startMs": 1950,
+          "endMs": 2550
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "b",
+      "text": "Thank you! It was a gift from my sister.",
+      "key": true,
+      "startMs": 3193,
+      "endMs": 6273,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 3193,
+          "endMs": 3593
+        },
+        {
+          "text": "you!",
+          "startMs": 3593,
+          "endMs": 4113
+        },
+        {
+          "text": "It",
+          "startMs": 4153,
+          "endMs": 4393
+        },
+        {
+          "text": "was",
+          "startMs": 4393,
+          "endMs": 4553
+        },
+        {
+          "text": "a",
+          "startMs": 4553,
+          "endMs": 4713
+        },
+        {
+          "text": "gift",
+          "startMs": 4713,
+          "endMs": 5073
+        },
+        {
+          "text": "from",
+          "startMs": 5073,
+          "endMs": 5233
+        },
+        {
+          "text": "my",
+          "startMs": 5233,
+          "endMs": 5392
+        },
+        {
+          "text": "sister.",
+          "startMs": 5392,
+          "endMs": 6273
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "a",
+      "text": "She has good taste. Is it warm?",
+      "startMs": 6703,
+      "endMs": 8943,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 6703,
+          "endMs": 6863
+        },
+        {
+          "text": "has",
+          "startMs": 6863,
+          "endMs": 6943
+        },
+        {
+          "text": "good",
+          "startMs": 6943,
+          "endMs": 7143
+        },
+        {
+          "text": "taste.",
+          "startMs": 7143,
+          "endMs": 7783
+        },
+        {
+          "text": "Is",
+          "startMs": 7943,
+          "endMs": 8183
+        },
+        {
+          "text": "it",
+          "startMs": 8183,
+          "endMs": 8343
+        },
+        {
+          "text": "warm?",
+          "startMs": 8343,
+          "endMs": 8943
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "b",
+      "text": "Very warm. My sister lives in Alaska, so she knows!",
+      "startMs": 9640,
+      "endMs": 14640,
+      "words": [
+        {
+          "text": "Very",
+          "startMs": 9640,
+          "endMs": 10200
+        },
+        {
+          "text": "warm.",
+          "startMs": 10200,
+          "endMs": 11040
+        },
+        {
+          "text": "My",
+          "startMs": 11080,
+          "endMs": 11400
+        },
+        {
+          "text": "sister",
+          "startMs": 11400,
+          "endMs": 11879
+        },
+        {
+          "text": "lives",
+          "startMs": 11879,
+          "endMs": 12200
+        },
+        {
+          "text": "in",
+          "startMs": 12200,
+          "endMs": 12279
+        },
+        {
+          "text": "Alaska,",
+          "startMs": 12279,
+          "endMs": 13120
+        },
+        {
+          "text": "so",
+          "startMs": 13160,
+          "endMs": 13479
+        },
+        {
+          "text": "she",
+          "startMs": 13479,
+          "endMs": 13880
+        },
+        {
+          "text": "knows!",
+          "startMs": 13880,
+          "endMs": 14640
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "a",
+      "text": "Wow! Do you visit her often?",
+      "startMs": 15270,
+      "endMs": 17310,
+      "words": [
+        {
+          "text": "Wow!",
+          "startMs": 15270,
+          "endMs": 15990
+        },
+        {
+          "text": "Do",
+          "startMs": 16030,
+          "endMs": 16150
+        },
+        {
+          "text": "you",
+          "startMs": 16150,
+          "endMs": 16270
+        },
+        {
+          "text": "visit",
+          "startMs": 16270,
+          "endMs": 16510
+        },
+        {
+          "text": "her",
+          "startMs": 16510,
+          "endMs": 16710
+        },
+        {
+          "text": "often?",
+          "startMs": 16710,
+          "endMs": 17310
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "b",
+      "text": "Once a year, in the summer. I like your bag, by the way.",
+      "key": true,
+      "startMs": 17900,
+      "endMs": 21300,
+      "words": [
+        {
+          "text": "Once",
+          "startMs": 17900,
+          "endMs": 18300
+        },
+        {
+          "text": "a",
+          "startMs": 18300,
+          "endMs": 18340
+        },
+        {
+          "text": "year,",
+          "startMs": 18340,
+          "endMs": 18660
+        },
+        {
+          "text": "in",
+          "startMs": 18660,
+          "endMs": 18780
+        },
+        {
+          "text": "the",
+          "startMs": 18780,
+          "endMs": 18900
+        },
+        {
+          "text": "summer.",
+          "startMs": 18900,
+          "endMs": 19660
+        },
+        {
+          "text": "I",
+          "startMs": 19740,
+          "endMs": 19940
+        },
+        {
+          "text": "like",
+          "startMs": 19940,
+          "endMs": 20139
+        },
+        {
+          "text": "your",
+          "startMs": 20139,
+          "endMs": 20300
+        },
+        {
+          "text": "bag,",
+          "startMs": 20300,
+          "endMs": 20579
+        },
+        {
+          "text": "by",
+          "startMs": 20579,
+          "endMs": 20739
+        },
+        {
+          "text": "the",
+          "startMs": 20739,
+          "endMs": 20860
+        },
+        {
+          "text": "way.",
+          "startMs": 20860,
+          "endMs": 21300
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "a",
+      "text": "Oh, thanks! I got it at a thrift store for five dollars.",
+      "key": true,
+      "startMs": 21890,
+      "endMs": 25050,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 21890,
+          "endMs": 22290
+        },
+        {
+          "text": "thanks!",
+          "startMs": 22290,
+          "endMs": 22770
+        },
+        {
+          "text": "I",
+          "startMs": 22810,
+          "endMs": 22930
+        },
+        {
+          "text": "got",
+          "startMs": 22930,
+          "endMs": 23130
+        },
+        {
+          "text": "it",
+          "startMs": 23130,
+          "endMs": 23370
+        },
+        {
+          "text": "at",
+          "startMs": 23370,
+          "endMs": 23410
+        },
+        {
+          "text": "a",
+          "startMs": 23410,
+          "endMs": 23450
+        },
+        {
+          "text": "thrift",
+          "startMs": 23450,
+          "endMs": 23730
+        },
+        {
+          "text": "store",
+          "startMs": 23730,
+          "endMs": 24050
+        },
+        {
+          "text": "for",
+          "startMs": 24050,
+          "endMs": 24209
+        },
+        {
+          "text": "five",
+          "startMs": 24209,
+          "endMs": 24490
+        },
+        {
+          "text": "dollars.",
+          "startMs": 24490,
+          "endMs": 25050
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "b",
+      "text": "Five dollars? No way! It looks brand new.",
+      "startMs": 25640,
+      "endMs": 29399,
+      "words": [
+        {
+          "text": "Five",
+          "startMs": 25640,
+          "endMs": 26160
+        },
+        {
+          "text": "dollars?",
+          "startMs": 26160,
+          "endMs": 26880
+        },
+        {
+          "text": "No",
+          "startMs": 26920,
+          "endMs": 27400
+        },
+        {
+          "text": "way!",
+          "startMs": 27400,
+          "endMs": 27999
+        },
+        {
+          "text": "It",
+          "startMs": 27999,
+          "endMs": 28240
+        },
+        {
+          "text": "looks",
+          "startMs": 28240,
+          "endMs": 28519
+        },
+        {
+          "text": "brand",
+          "startMs": 28519,
+          "endMs": 28959
+        },
+        {
+          "text": "new.",
+          "startMs": 28959,
+          "endMs": 29399
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "a",
+      "text": "I know! I'll show you the store sometime. Are you new here?",
+      "startMs": 29950,
+      "endMs": 33749,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 29950,
+          "endMs": 30150
+        },
+        {
+          "text": "know!",
+          "startMs": 30150,
+          "endMs": 30830
+        },
+        {
+          "text": "I'll",
+          "startMs": 30870,
+          "endMs": 31030
+        },
+        {
+          "text": "show",
+          "startMs": 31030,
+          "endMs": 31190
+        },
+        {
+          "text": "you",
+          "startMs": 31190,
+          "endMs": 31310
+        },
+        {
+          "text": "the",
+          "startMs": 31310,
+          "endMs": 31430
+        },
+        {
+          "text": "store",
+          "startMs": 31430,
+          "endMs": 31670
+        },
+        {
+          "text": "sometime.",
+          "startMs": 31670,
+          "endMs": 32670
+        },
+        {
+          "text": "Are",
+          "startMs": 32789,
+          "endMs": 32909
+        },
+        {
+          "text": "you",
+          "startMs": 32909,
+          "endMs": 33070
+        },
+        {
+          "text": "new",
+          "startMs": 33070,
+          "endMs": 33269
+        },
+        {
+          "text": "here?",
+          "startMs": 33269,
+          "endMs": 33749
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "b",
+      "text": "Yes, it's my first week. I'm Owen.",
+      "key": true,
+      "startMs": 34273,
+      "endMs": 37512,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 34273,
+          "endMs": 34913
+        },
+        {
+          "text": "it's",
+          "startMs": 34953,
+          "endMs": 35193
+        },
+        {
+          "text": "my",
+          "startMs": 35193,
+          "endMs": 35433
+        },
+        {
+          "text": "first",
+          "startMs": 35433,
+          "endMs": 35793
+        },
+        {
+          "text": "week.",
+          "startMs": 35793,
+          "endMs": 36592
+        },
+        {
+          "text": "I'm",
+          "startMs": 36753,
+          "endMs": 36992
+        },
+        {
+          "text": "Owen.",
+          "startMs": 36992,
+          "endMs": 37512
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "a",
+      "text": "I'm Bianca. Welcome! Come find me at lunch.",
+      "direction": "friendly",
+      "startMs": 38063,
+      "endMs": 41543,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 38063,
+          "endMs": 38303
+        },
+        {
+          "text": "Bianca.",
+          "startMs": 38303,
+          "endMs": 38983
+        },
+        {
+          "text": "Welcome!",
+          "startMs": 39303,
+          "endMs": 39863
+        },
+        {
+          "text": "Come",
+          "startMs": 40183,
+          "endMs": 40462
+        },
+        {
+          "text": "find",
+          "startMs": 40462,
+          "endMs": 40663
+        },
+        {
+          "text": "me",
+          "startMs": 40663,
+          "endMs": 40822
+        },
+        {
+          "text": "at",
+          "startMs": 40822,
+          "endMs": 40902
+        },
+        {
+          "text": "lunch.",
+          "startMs": 40902,
+          "endMs": 41543
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Give a simple compliment",
+    "Accept a compliment naturally",
+    "Use a compliment to start a chat"
+  ],
+  "preListening": [
+    "How do people answer compliments in your culture?",
+    "What was the last nice thing someone said to you?"
+  ],
+  "opinions": [
+    "You should always say something nice back.",
+    "Compliments about clothes are safe with new people.",
+    "Some people give too many compliments."
+  ],
+  "vocabulary": [
+    {
+      "term": "jacket",
+      "meaning": "A short coat.",
+      "example": "I love your jacket.",
+      "kind": "word"
+    },
+    {
+      "term": "gift",
+      "meaning": "Something you give to someone; a present.",
+      "example": "It was a gift from my sister.",
+      "kind": "word"
+    },
+    {
+      "term": "warm",
+      "meaning": "Keeping you from feeling cold.",
+      "example": "Is it warm?",
+      "kind": "word"
+    },
+    {
+      "term": "thrift store",
+      "meaning": "A shop that sells used things at low prices.",
+      "example": "I got it at a thrift store for five dollars.",
+      "kind": "phrase"
+    },
+    {
+      "term": "brand new",
+      "meaning": "Completely new; never used.",
+      "example": "It looks brand new.",
+      "kind": "phrase"
+    },
+    {
+      "term": "often",
+      "meaning": "Many times.",
+      "example": "Do you visit her often?",
+      "kind": "word"
+    },
+    {
+      "term": "She has good taste",
+      "meaning": "She chooses nice things.",
+      "example": "She has good taste.",
+      "kind": "idiom"
+    },
+    {
+      "term": "No way",
+      "meaning": "I can't believe it!",
+      "example": "No way!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where did Owen get his jacket?",
+      "choices": [
+        "From a thrift store",
+        "From his sister",
+        "From Bianca",
+        "From a store in Alaska"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How much was Bianca's bag?",
+      "choices": [
+        "Fifteen dollars",
+        "Fifty dollars",
+        "Five dollars",
+        "It was free"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "How long has Owen worked there?",
+      "choices": [
+        "One month",
+        "One year",
+        "Since summer",
+        "It's his first week"
+      ],
+      "answer": 3,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A coworker says, \"I love your jacket.\" What's a natural answer?",
+      "choices": [
+        "No, it's old and ugly.",
+        "You can't have it.",
+        "Thank you! It was a gift."
+      ],
+      "answer": 2,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Just say thank you",
+      "body": "In the US, the usual reply to a compliment is \"Thank you\", often with one small detail. Saying \"No, it's terrible\" can feel awkward.",
+      "lineId": "l2"
+    },
+    {
+      "title": "Give one back",
+      "body": "\"I like your bag, by the way\" returns the compliment and keeps the chat going.",
+      "lineId": "l6"
+    }
+  ],
+  "postListening": [
+    "Give one person a compliment today: \"I love your…\" or \"I like your…\".",
+    "Practice answering: \"Thank you! I got it…\""
+  ],
+  "retell": {
+    "prompt": "Tell your sister about the compliment you got.",
+    "keyPoints": [
+      "she loves my jacket",
+      "a gift from my sister",
+      "her bag was five dollars",
+      "my first week"
+    ]
+  },
+  "investigation": [
+    "Notice how people in a show answer compliments.",
+    "Learn three words for clothes you're wearing now."
+  ],
+  "related": [
+    "nice-to-meet-you",
+    "lunch-with-coworkers"
+  ],
+  "nextChallenge": "sharing-good-news",
+  "durationMs": 41367
+}

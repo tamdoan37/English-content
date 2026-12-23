@@ -1,0 +1,746 @@
+{
+  "id": "thanksgiving-invite",
+  "title": "Come for Thanksgiving",
+  "level": "beginner",
+  "topicId": "celebrations",
+  "summary": "A coworker invites someone to a first Thanksgiving dinner.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "An office kitchen in the middle of November."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "host",
+      "name": "Greg",
+      "voice": "en-US-GuyNeural",
+      "role": "Coworker"
+    },
+    {
+      "id": "guest",
+      "name": "Noura",
+      "voice": "en-US-AriaNeural",
+      "role": "Coworker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "host",
+      "text": "Hey, Noura. Do you have plans for Thanksgiving?",
+      "startMs": 30,
+      "endMs": 2550,
+      "words": [
+        {
+          "text": "Hey,",
+          "startMs": 30,
+          "endMs": 230
+        },
+        {
+          "text": "Noura.",
+          "startMs": 230,
+          "endMs": 710
+        },
+        {
+          "text": "Do",
+          "startMs": 950,
+          "endMs": 1030
+        },
+        {
+          "text": "you",
+          "startMs": 1030,
+          "endMs": 1150
+        },
+        {
+          "text": "have",
+          "startMs": 1150,
+          "endMs": 1310
+        },
+        {
+          "text": "plans",
+          "startMs": 1310,
+          "endMs": 1590
+        },
+        {
+          "text": "for",
+          "startMs": 1590,
+          "endMs": 1710
+        },
+        {
+          "text": "Thanksgiving?",
+          "startMs": 1710,
+          "endMs": 2550
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guest",
+      "text": "No, not really. My family lives far away.",
+      "startMs": 3060,
+      "endMs": 6460,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 3060,
+          "endMs": 3540
+        },
+        {
+          "text": "not",
+          "startMs": 3580,
+          "endMs": 3780
+        },
+        {
+          "text": "really.",
+          "startMs": 3780,
+          "endMs": 4500
+        },
+        {
+          "text": "My",
+          "startMs": 4540,
+          "endMs": 4780
+        },
+        {
+          "text": "family",
+          "startMs": 4780,
+          "endMs": 5220
+        },
+        {
+          "text": "lives",
+          "startMs": 5220,
+          "endMs": 5540
+        },
+        {
+          "text": "far",
+          "startMs": 5540,
+          "endMs": 5859
+        },
+        {
+          "text": "away.",
+          "startMs": 5859,
+          "endMs": 6460
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "host",
+      "text": "Then come to our house! We always have too much food.",
+      "startMs": 6970,
+      "endMs": 10450,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 6970,
+          "endMs": 7290
+        },
+        {
+          "text": "come",
+          "startMs": 7290,
+          "endMs": 7530
+        },
+        {
+          "text": "to",
+          "startMs": 7530,
+          "endMs": 7610
+        },
+        {
+          "text": "our",
+          "startMs": 7610,
+          "endMs": 7850
+        },
+        {
+          "text": "house!",
+          "startMs": 7850,
+          "endMs": 8530
+        },
+        {
+          "text": "We",
+          "startMs": 8650,
+          "endMs": 8930
+        },
+        {
+          "text": "always",
+          "startMs": 8930,
+          "endMs": 9249
+        },
+        {
+          "text": "have",
+          "startMs": 9249,
+          "endMs": 9450
+        },
+        {
+          "text": "too",
+          "startMs": 9450,
+          "endMs": 9650
+        },
+        {
+          "text": "much",
+          "startMs": 9650,
+          "endMs": 9929
+        },
+        {
+          "text": "food.",
+          "startMs": 9929,
+          "endMs": 10450
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guest",
+      "text": "Really? I'd love to! Thank you.",
+      "key": true,
+      "direction": "excited",
+      "startMs": 11067,
+      "endMs": 13746,
+      "words": [
+        {
+          "text": "Really?",
+          "startMs": 11067,
+          "endMs": 11787
+        },
+        {
+          "text": "I'd",
+          "startMs": 11827,
+          "endMs": 12107
+        },
+        {
+          "text": "love",
+          "startMs": 12107,
+          "endMs": 12347
+        },
+        {
+          "text": "to!",
+          "startMs": 12347,
+          "endMs": 12867
+        },
+        {
+          "text": "Thank",
+          "startMs": 12947,
+          "endMs": 13346
+        },
+        {
+          "text": "you.",
+          "startMs": 13346,
+          "endMs": 13746
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "host",
+      "text": "Great! We eat at three in the afternoon.",
+      "startMs": 14177,
+      "endMs": 16257,
+      "words": [
+        {
+          "text": "Great!",
+          "startMs": 14177,
+          "endMs": 14737
+        },
+        {
+          "text": "We",
+          "startMs": 14777,
+          "endMs": 14937
+        },
+        {
+          "text": "eat",
+          "startMs": 14937,
+          "endMs": 15137
+        },
+        {
+          "text": "at",
+          "startMs": 15137,
+          "endMs": 15217
+        },
+        {
+          "text": "three",
+          "startMs": 15217,
+          "endMs": 15417
+        },
+        {
+          "text": "in",
+          "startMs": 15417,
+          "endMs": 15497
+        },
+        {
+          "text": "the",
+          "startMs": 15497,
+          "endMs": 15617
+        },
+        {
+          "text": "afternoon.",
+          "startMs": 15617,
+          "endMs": 16257
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guest",
+      "text": "At three? Is that lunch or dinner?",
+      "key": true,
+      "startMs": 17060,
+      "endMs": 20020,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 17060,
+          "endMs": 17220
+        },
+        {
+          "text": "three?",
+          "startMs": 17220,
+          "endMs": 18060
+        },
+        {
+          "text": "Is",
+          "startMs": 18100,
+          "endMs": 18340
+        },
+        {
+          "text": "that",
+          "startMs": 18340,
+          "endMs": 18540
+        },
+        {
+          "text": "lunch",
+          "startMs": 18540,
+          "endMs": 19060
+        },
+        {
+          "text": "or",
+          "startMs": 19060,
+          "endMs": 19259
+        },
+        {
+          "text": "dinner?",
+          "startMs": 19259,
+          "endMs": 20020
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "host",
+      "text": "Both! Come hungry.",
+      "direction": "laughing",
+      "startMs": 20490,
+      "endMs": 21810,
+      "words": [
+        {
+          "text": "Both!",
+          "startMs": 20490,
+          "endMs": 20850
+        },
+        {
+          "text": "Come",
+          "startMs": 20970,
+          "endMs": 21250
+        },
+        {
+          "text": "hungry.",
+          "startMs": 21250,
+          "endMs": 21810
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guest",
+      "text": "What can I bring?",
+      "key": true,
+      "startMs": 22940,
+      "endMs": 24300,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 22940,
+          "endMs": 23260
+        },
+        {
+          "text": "can",
+          "startMs": 23260,
+          "endMs": 23420
+        },
+        {
+          "text": "I",
+          "startMs": 23420,
+          "endMs": 23540
+        },
+        {
+          "text": "bring?",
+          "startMs": 23540,
+          "endMs": 24300
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "host",
+      "text": "Just bring yourself. Or a dessert, if you want.",
+      "startMs": 25190,
+      "endMs": 27989,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 25190,
+          "endMs": 25470
+        },
+        {
+          "text": "bring",
+          "startMs": 25470,
+          "endMs": 25710
+        },
+        {
+          "text": "yourself.",
+          "startMs": 25710,
+          "endMs": 26510
+        },
+        {
+          "text": "Or",
+          "startMs": 26510,
+          "endMs": 26750
+        },
+        {
+          "text": "a",
+          "startMs": 26750,
+          "endMs": 26790
+        },
+        {
+          "text": "dessert,",
+          "startMs": 26790,
+          "endMs": 27270
+        },
+        {
+          "text": "if",
+          "startMs": 27270,
+          "endMs": 27430
+        },
+        {
+          "text": "you",
+          "startMs": 27430,
+          "endMs": 27549
+        },
+        {
+          "text": "want.",
+          "startMs": 27549,
+          "endMs": 27989
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guest",
+      "text": "I can make date cookies. Oh, and I don't eat pork. Is that okay?",
+      "key": true,
+      "startMs": 28487,
+      "endMs": 33367,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 28487,
+          "endMs": 28687
+        },
+        {
+          "text": "can",
+          "startMs": 28687,
+          "endMs": 28807
+        },
+        {
+          "text": "make",
+          "startMs": 28807,
+          "endMs": 29047
+        },
+        {
+          "text": "date",
+          "startMs": 29047,
+          "endMs": 29327
+        },
+        {
+          "text": "cookies.",
+          "startMs": 29327,
+          "endMs": 30087
+        },
+        {
+          "text": "Oh,",
+          "startMs": 30327,
+          "endMs": 30766
+        },
+        {
+          "text": "and",
+          "startMs": 30766,
+          "endMs": 31007
+        },
+        {
+          "text": "I",
+          "startMs": 31007,
+          "endMs": 31246
+        },
+        {
+          "text": "don't",
+          "startMs": 31246,
+          "endMs": 31567
+        },
+        {
+          "text": "eat",
+          "startMs": 31567,
+          "endMs": 31806
+        },
+        {
+          "text": "pork.",
+          "startMs": 31806,
+          "endMs": 32447
+        },
+        {
+          "text": "Is",
+          "startMs": 32527,
+          "endMs": 32687
+        },
+        {
+          "text": "that",
+          "startMs": 32687,
+          "endMs": 32847
+        },
+        {
+          "text": "okay?",
+          "startMs": 32847,
+          "endMs": 33367
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "host",
+      "text": "Of course. We're having turkey and lots of vegetables.",
+      "startMs": 33917,
+      "endMs": 36836,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 33917,
+          "endMs": 34077
+        },
+        {
+          "text": "course.",
+          "startMs": 34077,
+          "endMs": 34717
+        },
+        {
+          "text": "We're",
+          "startMs": 34797,
+          "endMs": 34997
+        },
+        {
+          "text": "having",
+          "startMs": 34997,
+          "endMs": 35237
+        },
+        {
+          "text": "turkey",
+          "startMs": 35237,
+          "endMs": 35677
+        },
+        {
+          "text": "and",
+          "startMs": 35677,
+          "endMs": 35797
+        },
+        {
+          "text": "lots",
+          "startMs": 35797,
+          "endMs": 36077
+        },
+        {
+          "text": "of",
+          "startMs": 36077,
+          "endMs": 36157
+        },
+        {
+          "text": "vegetables.",
+          "startMs": 36157,
+          "endMs": 36836
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "guest",
+      "text": "Perfect. I can't wait!",
+      "startMs": 37440,
+      "endMs": 39240,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 37440,
+          "endMs": 38240
+        },
+        {
+          "text": "I",
+          "startMs": 38240,
+          "endMs": 38400
+        },
+        {
+          "text": "can't",
+          "startMs": 38400,
+          "endMs": 38680
+        },
+        {
+          "text": "wait!",
+          "startMs": 38680,
+          "endMs": 39240
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Accept an invitation",
+    "Ask what to bring",
+    "Say what you don't eat"
+  ],
+  "preListening": [
+    "What holiday has the biggest meal in your country?",
+    "What do you bring when you visit someone?"
+  ],
+  "opinions": [
+    "Guests should always bring something.",
+    "Holidays are better with many people.",
+    "Eating dinner at three is strange."
+  ],
+  "vocabulary": [
+    {
+      "term": "plans",
+      "meaning": "Things you have decided to do.",
+      "example": "Do you have plans for Thanksgiving?",
+      "kind": "word"
+    },
+    {
+      "term": "Thanksgiving",
+      "meaning": "A US holiday in November with a big family meal.",
+      "example": "Do you have plans for Thanksgiving?",
+      "kind": "word"
+    },
+    {
+      "term": "hungry",
+      "meaning": "Wanting to eat.",
+      "example": "Come hungry.",
+      "kind": "word"
+    },
+    {
+      "term": "dessert",
+      "meaning": "Sweet food after a meal.",
+      "example": "Or a dessert, if you want.",
+      "kind": "word"
+    },
+    {
+      "term": "turkey",
+      "meaning": "A large bird that many people eat on Thanksgiving.",
+      "example": "We're having turkey and lots of vegetables.",
+      "kind": "word"
+    },
+    {
+      "term": "vegetables",
+      "meaning": "Foods like carrots, corn and beans.",
+      "example": "We're having turkey and lots of vegetables.",
+      "kind": "word"
+    },
+    {
+      "term": "Just bring yourself",
+      "meaning": "You don't need to bring anything.",
+      "example": "Just bring yourself.",
+      "kind": "idiom"
+    },
+    {
+      "term": "I can't wait",
+      "meaning": "I'm very excited about it.",
+      "example": "I can't wait!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why doesn't Noura have plans?",
+      "choices": [
+        "She has to work",
+        "Her family lives far away",
+        "She is sick",
+        "She doesn't like food"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What time is the meal?",
+      "choices": [
+        "At noon",
+        "At six",
+        "At three in the afternoon",
+        "At eight"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What will Noura bring?",
+      "choices": [
+        "A turkey",
+        "Vegetables",
+        "Nothing",
+        "Date cookies"
+      ],
+      "answer": 3,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A coworker says, \"Come to our house for dinner!\" You want to go. What do you say?",
+      "choices": [
+        "I'd love to! What can I bring?",
+        "How much does it cost?",
+        "I live in a house, too."
+      ],
+      "answer": 0,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Bring something small",
+      "body": "When a host says, \"Just bring yourself,\" many guests still bring a dessert, flowers or a drink.",
+      "lineId": "l9"
+    },
+    {
+      "title": "Say what you don't eat",
+      "body": "Tell the host early and simply: \"I don't eat pork.\" Hosts are happy to know before the day.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Practice: \"I'd love to! What can I bring?\"",
+    "Say two foods you don't eat, politely."
+  ],
+  "retell": {
+    "prompt": "Tell your family about the invitation.",
+    "keyPoints": [
+      "dinner at Greg's house",
+      "at three in the afternoon",
+      "bringing date cookies",
+      "turkey and vegetables"
+    ]
+  },
+  "investigation": [
+    "Find a simple recipe for a Thanksgiving dish.",
+    "Ask someone about their favorite holiday food."
+  ],
+  "related": [
+    "birthday-invitation",
+    "lunch-with-coworkers"
+  ],
+  "nextChallenge": "potluck-planning",
+  "durationMs": 39210
+}

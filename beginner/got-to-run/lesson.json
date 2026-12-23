@@ -1,0 +1,765 @@
+{
+  "id": "got-to-run",
+  "title": "I've Got to Run",
+  "level": "beginner",
+  "topicId": "speaking-up",
+  "summary": "Ending a friendly chat without being rude.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "A sidewalk outside an apartment building in the morning."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "neighbor",
+      "name": "Doris",
+      "voice": "en-US-JennyNeural",
+      "role": "Neighbor"
+    },
+    {
+      "id": "man",
+      "name": "Emeka",
+      "voice": "en-US-GuyNeural",
+      "role": "Neighbor in a Hurry"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "neighbor",
+      "text": "Emeka! Did you hear about my cat?",
+      "startMs": 70,
+      "endMs": 2469,
+      "words": [
+        {
+          "text": "Emeka!",
+          "startMs": 70,
+          "endMs": 950
+        },
+        {
+          "text": "Did",
+          "startMs": 950,
+          "endMs": 1150
+        },
+        {
+          "text": "you",
+          "startMs": 1150,
+          "endMs": 1310
+        },
+        {
+          "text": "hear",
+          "startMs": 1310,
+          "endMs": 1510
+        },
+        {
+          "text": "about",
+          "startMs": 1510,
+          "endMs": 1750
+        },
+        {
+          "text": "my",
+          "startMs": 1750,
+          "endMs": 1910
+        },
+        {
+          "text": "cat?",
+          "startMs": 1910,
+          "endMs": 2469
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "man",
+      "text": "Hi, Doris! No, what happened?",
+      "startMs": 2980,
+      "endMs": 5500,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 2980,
+          "endMs": 3180
+        },
+        {
+          "text": "Doris!",
+          "startMs": 3180,
+          "endMs": 3780
+        },
+        {
+          "text": "No,",
+          "startMs": 4060,
+          "endMs": 4780
+        },
+        {
+          "text": "what",
+          "startMs": 4860,
+          "endMs": 5100
+        },
+        {
+          "text": "happened?",
+          "startMs": 5100,
+          "endMs": 5500
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "neighbor",
+      "text": "She opened the refrigerator and ate all the chicken!",
+      "startMs": 6063,
+      "endMs": 9183,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 6063,
+          "endMs": 6303
+        },
+        {
+          "text": "opened",
+          "startMs": 6303,
+          "endMs": 6543
+        },
+        {
+          "text": "the",
+          "startMs": 6543,
+          "endMs": 6663
+        },
+        {
+          "text": "refrigerator",
+          "startMs": 6663,
+          "endMs": 7383
+        },
+        {
+          "text": "and",
+          "startMs": 7383,
+          "endMs": 7583
+        },
+        {
+          "text": "ate",
+          "startMs": 7583,
+          "endMs": 7663
+        },
+        {
+          "text": "all",
+          "startMs": 7663,
+          "endMs": 8382
+        },
+        {
+          "text": "the",
+          "startMs": 8382,
+          "endMs": 8502
+        },
+        {
+          "text": "chicken!",
+          "startMs": 8502,
+          "endMs": 9183
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "man",
+      "text": "That's one smart cat!",
+      "direction": "laughing",
+      "startMs": 9813,
+      "endMs": 11333,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 9813,
+          "endMs": 10093
+        },
+        {
+          "text": "one",
+          "startMs": 10093,
+          "endMs": 10373
+        },
+        {
+          "text": "smart",
+          "startMs": 10373,
+          "endMs": 10733
+        },
+        {
+          "text": "cat!",
+          "startMs": 10733,
+          "endMs": 11333
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "neighbor",
+      "text": "And yesterday, she opened the bathroom door!",
+      "startMs": 12183,
+      "endMs": 15142,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 12183,
+          "endMs": 12423
+        },
+        {
+          "text": "yesterday,",
+          "startMs": 12423,
+          "endMs": 13063
+        },
+        {
+          "text": "she",
+          "startMs": 13063,
+          "endMs": 13383
+        },
+        {
+          "text": "opened",
+          "startMs": 13423,
+          "endMs": 13823
+        },
+        {
+          "text": "the",
+          "startMs": 13823,
+          "endMs": 13983
+        },
+        {
+          "text": "bathroom",
+          "startMs": 13983,
+          "endMs": 14462
+        },
+        {
+          "text": "door!",
+          "startMs": 14462,
+          "endMs": 15142
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "man",
+      "text": "That's so funny. Listen, I've got to run. My bus comes in five minutes.",
+      "key": true,
+      "startMs": 15667,
+      "endMs": 20347,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 15667,
+          "endMs": 15907
+        },
+        {
+          "text": "so",
+          "startMs": 15907,
+          "endMs": 16187
+        },
+        {
+          "text": "funny.",
+          "startMs": 16187,
+          "endMs": 16827
+        },
+        {
+          "text": "Listen,",
+          "startMs": 16947,
+          "endMs": 17467
+        },
+        {
+          "text": "I've",
+          "startMs": 17627,
+          "endMs": 17827
+        },
+        {
+          "text": "got",
+          "startMs": 17827,
+          "endMs": 18066
+        },
+        {
+          "text": "to",
+          "startMs": 18066,
+          "endMs": 18187
+        },
+        {
+          "text": "run.",
+          "startMs": 18187,
+          "endMs": 18626
+        },
+        {
+          "text": "My",
+          "startMs": 18827,
+          "endMs": 18986
+        },
+        {
+          "text": "bus",
+          "startMs": 18986,
+          "endMs": 19227
+        },
+        {
+          "text": "comes",
+          "startMs": 19227,
+          "endMs": 19466
+        },
+        {
+          "text": "in",
+          "startMs": 19466,
+          "endMs": 19546
+        },
+        {
+          "text": "five",
+          "startMs": 19546,
+          "endMs": 19827
+        },
+        {
+          "text": "minutes.",
+          "startMs": 19827,
+          "endMs": 20347
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "neighbor",
+      "text": "Oh, but I didn't tell you about the fish!",
+      "startMs": 20883,
+      "endMs": 23083,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 20883,
+          "endMs": 21203
+        },
+        {
+          "text": "but",
+          "startMs": 21203,
+          "endMs": 21363
+        },
+        {
+          "text": "I",
+          "startMs": 21363,
+          "endMs": 21483
+        },
+        {
+          "text": "didn't",
+          "startMs": 21483,
+          "endMs": 21803
+        },
+        {
+          "text": "tell",
+          "startMs": 21803,
+          "endMs": 22043
+        },
+        {
+          "text": "you",
+          "startMs": 22043,
+          "endMs": 22163
+        },
+        {
+          "text": "about",
+          "startMs": 22163,
+          "endMs": 22363
+        },
+        {
+          "text": "the",
+          "startMs": 22363,
+          "endMs": 22523
+        },
+        {
+          "text": "fish!",
+          "startMs": 22523,
+          "endMs": 23083
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "man",
+      "text": "I want to hear about it. Can you tell me tonight?",
+      "key": true,
+      "startMs": 23567,
+      "endMs": 25767,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 23567,
+          "endMs": 23647
+        },
+        {
+          "text": "want",
+          "startMs": 23647,
+          "endMs": 23807
+        },
+        {
+          "text": "to",
+          "startMs": 23807,
+          "endMs": 23887
+        },
+        {
+          "text": "hear",
+          "startMs": 23887,
+          "endMs": 24047
+        },
+        {
+          "text": "about",
+          "startMs": 24047,
+          "endMs": 24287
+        },
+        {
+          "text": "it.",
+          "startMs": 24287,
+          "endMs": 24527
+        },
+        {
+          "text": "Can",
+          "startMs": 24807,
+          "endMs": 25007
+        },
+        {
+          "text": "you",
+          "startMs": 25007,
+          "endMs": 25087
+        },
+        {
+          "text": "tell",
+          "startMs": 25087,
+          "endMs": 25247
+        },
+        {
+          "text": "me",
+          "startMs": 25247,
+          "endMs": 25327
+        },
+        {
+          "text": "tonight?",
+          "startMs": 25327,
+          "endMs": 25767
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "neighbor",
+      "text": "Of course! Come by at seven.",
+      "startMs": 26250,
+      "endMs": 28450,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 26250,
+          "endMs": 26450
+        },
+        {
+          "text": "course!",
+          "startMs": 26450,
+          "endMs": 27250
+        },
+        {
+          "text": "Come",
+          "startMs": 27250,
+          "endMs": 27570
+        },
+        {
+          "text": "by",
+          "startMs": 27570,
+          "endMs": 27770
+        },
+        {
+          "text": "at",
+          "startMs": 27770,
+          "endMs": 27890
+        },
+        {
+          "text": "seven.",
+          "startMs": 27890,
+          "endMs": 28450
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "man",
+      "text": "Great. It was good to see you, Doris.",
+      "key": true,
+      "startMs": 28933,
+      "endMs": 30693,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 28933,
+          "endMs": 29373
+        },
+        {
+          "text": "It",
+          "startMs": 29453,
+          "endMs": 29573
+        },
+        {
+          "text": "was",
+          "startMs": 29573,
+          "endMs": 29733
+        },
+        {
+          "text": "good",
+          "startMs": 29733,
+          "endMs": 29893
+        },
+        {
+          "text": "to",
+          "startMs": 29893,
+          "endMs": 29973
+        },
+        {
+          "text": "see",
+          "startMs": 29973,
+          "endMs": 30093
+        },
+        {
+          "text": "you,",
+          "startMs": 30093,
+          "endMs": 30213
+        },
+        {
+          "text": "Doris.",
+          "startMs": 30213,
+          "endMs": 30693
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "neighbor",
+      "text": "You too! Run, or you'll miss your bus!",
+      "startMs": 31343,
+      "endMs": 33983,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 31343,
+          "endMs": 31503
+        },
+        {
+          "text": "too!",
+          "startMs": 31543,
+          "endMs": 32063
+        },
+        {
+          "text": "Run,",
+          "startMs": 32103,
+          "endMs": 32623
+        },
+        {
+          "text": "or",
+          "startMs": 32623,
+          "endMs": 32863
+        },
+        {
+          "text": "you'll",
+          "startMs": 32863,
+          "endMs": 33103
+        },
+        {
+          "text": "miss",
+          "startMs": 33103,
+          "endMs": 33302
+        },
+        {
+          "text": "your",
+          "startMs": 33302,
+          "endMs": 33463
+        },
+        {
+          "text": "bus!",
+          "startMs": 33463,
+          "endMs": 33983
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "man",
+      "text": "Bye! Say hello to the cat for me.",
+      "key": true,
+      "startMs": 34520,
+      "endMs": 36400,
+      "words": [
+        {
+          "text": "Bye!",
+          "startMs": 34520,
+          "endMs": 34800
+        },
+        {
+          "text": "Say",
+          "startMs": 35120,
+          "endMs": 35320
+        },
+        {
+          "text": "hello",
+          "startMs": 35320,
+          "endMs": 35520
+        },
+        {
+          "text": "to",
+          "startMs": 35520,
+          "endMs": 35600
+        },
+        {
+          "text": "the",
+          "startMs": 35600,
+          "endMs": 35760
+        },
+        {
+          "text": "cat",
+          "startMs": 35760,
+          "endMs": 35960
+        },
+        {
+          "text": "for",
+          "startMs": 35960,
+          "endMs": 36160
+        },
+        {
+          "text": "me.",
+          "startMs": 36160,
+          "endMs": 36400
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "End a chat politely",
+    "Give a short reason",
+    "Promise to talk later"
+  ],
+  "preListening": [
+    "Is it hard for you to end a conversation?",
+    "What reasons do people give when they need to leave?"
+  ],
+  "opinions": [
+    "It's fine to leave a conversation without a reason.",
+    "Long talks with neighbors are nice.",
+    "Being on time is more important than being polite."
+  ],
+  "vocabulary": [
+    {
+      "term": "happened",
+      "meaning": "Took place.",
+      "example": "No, what happened?",
+      "kind": "word"
+    },
+    {
+      "term": "refrigerator",
+      "meaning": "A cold box for keeping food.",
+      "example": "She opened the refrigerator and ate all the chicken!",
+      "kind": "word"
+    },
+    {
+      "term": "smart",
+      "meaning": "Quick to learn and understand.",
+      "example": "That's one smart cat!",
+      "kind": "word"
+    },
+    {
+      "term": "listen",
+      "meaning": "A word to get someone's attention before you say something.",
+      "example": "Listen, I've got to run.",
+      "kind": "word"
+    },
+    {
+      "term": "tonight",
+      "meaning": "This evening.",
+      "example": "Can you tell me tonight?",
+      "kind": "word"
+    },
+    {
+      "term": "miss your bus",
+      "meaning": "Arrive too late to get on.",
+      "example": "Run, or you'll miss your bus!",
+      "kind": "phrase"
+    },
+    {
+      "term": "I've got to run",
+      "meaning": "I have to leave now.",
+      "example": "Listen, I've got to run.",
+      "kind": "idiom"
+    },
+    {
+      "term": "come by",
+      "meaning": "Visit for a short time.",
+      "example": "Come by at seven.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What did the cat eat?",
+      "choices": [
+        "Fish",
+        "Cheese",
+        "Bread",
+        "Chicken"
+      ],
+      "answer": 3,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "Why does Emeka have to go?",
+      "choices": [
+        "His bus is coming",
+        "He's hungry",
+        "He doesn't like cats",
+        "His phone is ringing"
+      ],
+      "answer": 0,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "When will they talk again?",
+      "choices": [
+        "Tomorrow morning",
+        "Tonight at seven",
+        "In five minutes",
+        "Next week"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "A neighbor is telling a long story, but you have to leave. What do you say?",
+      "choices": [
+        "Stop talking now.",
+        "That's so funny. Listen, I've got to run.",
+        "I don't care about your cat."
+      ],
+      "answer": 1,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Three steps to leave",
+      "body": "Say something nice, give a short reason, then make a plan or say it was good to see them.",
+      "lineId": "l6"
+    }
+  ],
+  "postListening": [
+    "Practice ending a chat: something nice, a reason and a goodbye.",
+    "Say \"It was good to see you\" to someone today."
+  ],
+  "retell": {
+    "prompt": "Tell a coworker why you almost missed your bus.",
+    "keyPoints": [
+      "the cat opened the refrigerator",
+      "I've got to run",
+      "five minutes",
+      "come by at seven"
+    ]
+  },
+  "investigation": [
+    "Listen for how people end phone calls in English.",
+    "Find two other ways to say \"I have to go\"."
+  ],
+  "related": [
+    "borrowing-a-ladder",
+    "catching-up"
+  ],
+  "nextChallenge": "changing-the-subject",
+  "durationMs": 36357
+}

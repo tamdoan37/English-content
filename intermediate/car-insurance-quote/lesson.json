@@ -1,0 +1,1196 @@
+{
+  "id": "car-insurance-quote",
+  "title": "How Much Is Car Insurance?",
+  "level": "intermediate",
+  "topicId": "getting-around",
+  "summary": "A new car owner compares insurance plans over the phone.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A kitchen table with a car key, a notebook and a phone on speaker."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "agent",
+      "name": "Monique",
+      "voice": "en-US-JennyNeural",
+      "role": "Insurance Agent"
+    },
+    {
+      "id": "caller",
+      "name": "Stefan",
+      "voice": "en-US-DavisNeural",
+      "role": "Caller"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Thanks for calling. I understand you'd like a quote for car insurance?",
+      "startMs": 30,
+      "endMs": 3829,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 30,
+          "endMs": 270
+        },
+        {
+          "text": "for",
+          "startMs": 270,
+          "endMs": 390
+        },
+        {
+          "text": "calling.",
+          "startMs": 390,
+          "endMs": 1150
+        },
+        {
+          "text": "I",
+          "startMs": 1150,
+          "endMs": 1470
+        },
+        {
+          "text": "understand",
+          "startMs": 1470,
+          "endMs": 1910
+        },
+        {
+          "text": "you'd",
+          "startMs": 1910,
+          "endMs": 2110
+        },
+        {
+          "text": "like",
+          "startMs": 2110,
+          "endMs": 2270
+        },
+        {
+          "text": "a",
+          "startMs": 2270,
+          "endMs": 2349
+        },
+        {
+          "text": "quote",
+          "startMs": 2349,
+          "endMs": 2670
+        },
+        {
+          "text": "for",
+          "startMs": 2670,
+          "endMs": 2829
+        },
+        {
+          "text": "car",
+          "startMs": 2829,
+          "endMs": 3030
+        },
+        {
+          "text": "insurance?",
+          "startMs": 3030,
+          "endMs": 3829
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "caller",
+      "text": "Yes, please. I'm buying a used car, and I'm comparing a few companies.",
+      "key": true,
+      "startMs": 4353,
+      "endMs": 10033,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 4353,
+          "endMs": 4833
+        },
+        {
+          "text": "please.",
+          "startMs": 4833,
+          "endMs": 5633
+        },
+        {
+          "text": "I'm",
+          "startMs": 5673,
+          "endMs": 5993
+        },
+        {
+          "text": "buying",
+          "startMs": 5993,
+          "endMs": 6312
+        },
+        {
+          "text": "a",
+          "startMs": 6312,
+          "endMs": 6393
+        },
+        {
+          "text": "used",
+          "startMs": 6393,
+          "endMs": 6833
+        },
+        {
+          "text": "car,",
+          "startMs": 6833,
+          "endMs": 7473
+        },
+        {
+          "text": "and",
+          "startMs": 7513,
+          "endMs": 7833
+        },
+        {
+          "text": "I'm",
+          "startMs": 7833,
+          "endMs": 8152
+        },
+        {
+          "text": "comparing",
+          "startMs": 8152,
+          "endMs": 8753
+        },
+        {
+          "text": "a",
+          "startMs": 8753,
+          "endMs": 8833
+        },
+        {
+          "text": "few",
+          "startMs": 8833,
+          "endMs": 9233
+        },
+        {
+          "text": "companies.",
+          "startMs": 9233,
+          "endMs": 10033
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Good idea. How long have you been driving, and have you had any accidents?",
+      "startMs": 10623,
+      "endMs": 14462,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 10623,
+          "endMs": 10783
+        },
+        {
+          "text": "idea.",
+          "startMs": 10783,
+          "endMs": 10983
+        },
+        {
+          "text": "How",
+          "startMs": 10983,
+          "endMs": 11103
+        },
+        {
+          "text": "long",
+          "startMs": 11103,
+          "endMs": 11263
+        },
+        {
+          "text": "have",
+          "startMs": 11623,
+          "endMs": 12103
+        },
+        {
+          "text": "you",
+          "startMs": 12103,
+          "endMs": 12223
+        },
+        {
+          "text": "been",
+          "startMs": 12223,
+          "endMs": 12383
+        },
+        {
+          "text": "driving,",
+          "startMs": 12383,
+          "endMs": 12942
+        },
+        {
+          "text": "and",
+          "startMs": 12942,
+          "endMs": 13263
+        },
+        {
+          "text": "have",
+          "startMs": 13263,
+          "endMs": 13422
+        },
+        {
+          "text": "you",
+          "startMs": 13422,
+          "endMs": 13542
+        },
+        {
+          "text": "had",
+          "startMs": 13542,
+          "endMs": 13663
+        },
+        {
+          "text": "any",
+          "startMs": 13663,
+          "endMs": 13863
+        },
+        {
+          "text": "accidents?",
+          "startMs": 13863,
+          "endMs": 14462
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "caller",
+      "text": "Nine years, and one small one, about four years ago. Nobody was hurt.",
+      "startMs": 15080,
+      "endMs": 21120,
+      "words": [
+        {
+          "text": "Nine",
+          "startMs": 15080,
+          "endMs": 15600
+        },
+        {
+          "text": "years,",
+          "startMs": 15600,
+          "endMs": 16160
+        },
+        {
+          "text": "and",
+          "startMs": 16160,
+          "endMs": 16440
+        },
+        {
+          "text": "one",
+          "startMs": 16440,
+          "endMs": 16920
+        },
+        {
+          "text": "small",
+          "startMs": 16920,
+          "endMs": 17359
+        },
+        {
+          "text": "one,",
+          "startMs": 17359,
+          "endMs": 17839
+        },
+        {
+          "text": "about",
+          "startMs": 17879,
+          "endMs": 18200
+        },
+        {
+          "text": "four",
+          "startMs": 18200,
+          "endMs": 18560
+        },
+        {
+          "text": "years",
+          "startMs": 18560,
+          "endMs": 18839
+        },
+        {
+          "text": "ago.",
+          "startMs": 18839,
+          "endMs": 19560
+        },
+        {
+          "text": "Nobody",
+          "startMs": 19680,
+          "endMs": 20360
+        },
+        {
+          "text": "was",
+          "startMs": 20360,
+          "endMs": 20560
+        },
+        {
+          "text": "hurt.",
+          "startMs": 20560,
+          "endMs": 21120
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Thank you. So, our basic plan is seventy-five a month. It covers damage you cause to other people and their cars.",
+      "startMs": 21750,
+      "endMs": 29710,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 21750,
+          "endMs": 21990
+        },
+        {
+          "text": "you.",
+          "startMs": 21990,
+          "endMs": 22670
+        },
+        {
+          "text": "So,",
+          "startMs": 22670,
+          "endMs": 22910
+        },
+        {
+          "text": "our",
+          "startMs": 22910,
+          "endMs": 23350
+        },
+        {
+          "text": "basic",
+          "startMs": 23350,
+          "endMs": 23710
+        },
+        {
+          "text": "plan",
+          "startMs": 23710,
+          "endMs": 24189
+        },
+        {
+          "text": "is",
+          "startMs": 24189,
+          "endMs": 24509
+        },
+        {
+          "text": "seventy-five",
+          "startMs": 24509,
+          "endMs": 25350
+        },
+        {
+          "text": "a",
+          "startMs": 25350,
+          "endMs": 25430
+        },
+        {
+          "text": "month.",
+          "startMs": 25430,
+          "endMs": 26110
+        },
+        {
+          "text": "It",
+          "startMs": 26230,
+          "endMs": 26470
+        },
+        {
+          "text": "covers",
+          "startMs": 26470,
+          "endMs": 26830
+        },
+        {
+          "text": "damage",
+          "startMs": 26830,
+          "endMs": 27350
+        },
+        {
+          "text": "you",
+          "startMs": 27350,
+          "endMs": 27550
+        },
+        {
+          "text": "cause",
+          "startMs": 27550,
+          "endMs": 28030
+        },
+        {
+          "text": "to",
+          "startMs": 28030,
+          "endMs": 28150
+        },
+        {
+          "text": "other",
+          "startMs": 28150,
+          "endMs": 28390
+        },
+        {
+          "text": "people",
+          "startMs": 28390,
+          "endMs": 28870
+        },
+        {
+          "text": "and",
+          "startMs": 28870,
+          "endMs": 29030
+        },
+        {
+          "text": "their",
+          "startMs": 29030,
+          "endMs": 29230
+        },
+        {
+          "text": "cars.",
+          "startMs": 29230,
+          "endMs": 29710
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "caller",
+      "text": "And what about damage to my own car?",
+      "key": true,
+      "startMs": 30340,
+      "endMs": 33059,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 30340,
+          "endMs": 30580
+        },
+        {
+          "text": "what",
+          "startMs": 30580,
+          "endMs": 30820
+        },
+        {
+          "text": "about",
+          "startMs": 30820,
+          "endMs": 31220
+        },
+        {
+          "text": "damage",
+          "startMs": 31220,
+          "endMs": 31700
+        },
+        {
+          "text": "to",
+          "startMs": 31700,
+          "endMs": 31820
+        },
+        {
+          "text": "my",
+          "startMs": 31820,
+          "endMs": 32020
+        },
+        {
+          "text": "own",
+          "startMs": 32020,
+          "endMs": 32299
+        },
+        {
+          "text": "car?",
+          "startMs": 32299,
+          "endMs": 33059
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "That's the full plan. It's one hundred and thirty, with a five-hundred-dollar deductible.",
+      "startMs": 33490,
+      "endMs": 37890,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 33490,
+          "endMs": 33730
+        },
+        {
+          "text": "the",
+          "startMs": 33730,
+          "endMs": 33850
+        },
+        {
+          "text": "full",
+          "startMs": 33850,
+          "endMs": 34050
+        },
+        {
+          "text": "plan.",
+          "startMs": 34050,
+          "endMs": 34530
+        },
+        {
+          "text": "It's",
+          "startMs": 34570,
+          "endMs": 34850
+        },
+        {
+          "text": "one",
+          "startMs": 34850,
+          "endMs": 35010
+        },
+        {
+          "text": "hundred",
+          "startMs": 35010,
+          "endMs": 35330
+        },
+        {
+          "text": "and",
+          "startMs": 35330,
+          "endMs": 35450
+        },
+        {
+          "text": "thirty,",
+          "startMs": 35450,
+          "endMs": 35889
+        },
+        {
+          "text": "with",
+          "startMs": 35889,
+          "endMs": 36090
+        },
+        {
+          "text": "a",
+          "startMs": 36090,
+          "endMs": 36170
+        },
+        {
+          "text": "five-hundred-dollar",
+          "startMs": 36170,
+          "endMs": 37050
+        },
+        {
+          "text": "deductible.",
+          "startMs": 37050,
+          "endMs": 37890
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "caller",
+      "text": "Sorry, what's a deductible, exactly?",
+      "key": true,
+      "startMs": 38427,
+      "endMs": 40467,
+      "words": [
+        {
+          "text": "Sorry,",
+          "startMs": 38427,
+          "endMs": 38907
+        },
+        {
+          "text": "what's",
+          "startMs": 38907,
+          "endMs": 39187
+        },
+        {
+          "text": "a",
+          "startMs": 39187,
+          "endMs": 39227
+        },
+        {
+          "text": "deductible,",
+          "startMs": 39227,
+          "endMs": 39747
+        },
+        {
+          "text": "exactly?",
+          "startMs": 39747,
+          "endMs": 40467
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "It's the part you pay first. If a repair costs two thousand, you pay five hundred, and we pay the rest.",
+      "startMs": 41097,
+      "endMs": 47417,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 41097,
+          "endMs": 41337
+        },
+        {
+          "text": "the",
+          "startMs": 41337,
+          "endMs": 41457
+        },
+        {
+          "text": "part",
+          "startMs": 41457,
+          "endMs": 41697
+        },
+        {
+          "text": "you",
+          "startMs": 41697,
+          "endMs": 41857
+        },
+        {
+          "text": "pay",
+          "startMs": 41857,
+          "endMs": 42057
+        },
+        {
+          "text": "first.",
+          "startMs": 42057,
+          "endMs": 42817
+        },
+        {
+          "text": "If",
+          "startMs": 42897,
+          "endMs": 43096
+        },
+        {
+          "text": "a",
+          "startMs": 43096,
+          "endMs": 43177
+        },
+        {
+          "text": "repair",
+          "startMs": 43177,
+          "endMs": 43577
+        },
+        {
+          "text": "costs",
+          "startMs": 43577,
+          "endMs": 43896
+        },
+        {
+          "text": "two",
+          "startMs": 43896,
+          "endMs": 44137
+        },
+        {
+          "text": "thousand,",
+          "startMs": 44137,
+          "endMs": 44817
+        },
+        {
+          "text": "you",
+          "startMs": 44856,
+          "endMs": 45097
+        },
+        {
+          "text": "pay",
+          "startMs": 45097,
+          "endMs": 45337
+        },
+        {
+          "text": "five",
+          "startMs": 45337,
+          "endMs": 45617
+        },
+        {
+          "text": "hundred,",
+          "startMs": 45617,
+          "endMs": 46217
+        },
+        {
+          "text": "and",
+          "startMs": 46257,
+          "endMs": 46497
+        },
+        {
+          "text": "we",
+          "startMs": 46497,
+          "endMs": 46657
+        },
+        {
+          "text": "pay",
+          "startMs": 46657,
+          "endMs": 46817
+        },
+        {
+          "text": "the",
+          "startMs": 46817,
+          "endMs": 46937
+        },
+        {
+          "text": "rest.",
+          "startMs": 46937,
+          "endMs": 47417
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "caller",
+      "text": "I see. So if I chose a higher deductible, would the monthly price go down?",
+      "key": true,
+      "startMs": 48087,
+      "endMs": 53647,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 48087,
+          "endMs": 48327
+        },
+        {
+          "text": "see.",
+          "startMs": 48327,
+          "endMs": 48927
+        },
+        {
+          "text": "So",
+          "startMs": 49047,
+          "endMs": 49367
+        },
+        {
+          "text": "if",
+          "startMs": 49367,
+          "endMs": 49527
+        },
+        {
+          "text": "I",
+          "startMs": 49527,
+          "endMs": 49767
+        },
+        {
+          "text": "chose",
+          "startMs": 49767,
+          "endMs": 50087
+        },
+        {
+          "text": "a",
+          "startMs": 50087,
+          "endMs": 50207
+        },
+        {
+          "text": "higher",
+          "startMs": 50207,
+          "endMs": 50647
+        },
+        {
+          "text": "deductible,",
+          "startMs": 50647,
+          "endMs": 51567
+        },
+        {
+          "text": "would",
+          "startMs": 51607,
+          "endMs": 51806
+        },
+        {
+          "text": "the",
+          "startMs": 51806,
+          "endMs": 51926
+        },
+        {
+          "text": "monthly",
+          "startMs": 51926,
+          "endMs": 52407
+        },
+        {
+          "text": "price",
+          "startMs": 52407,
+          "endMs": 52807
+        },
+        {
+          "text": "go",
+          "startMs": 52807,
+          "endMs": 53007
+        },
+        {
+          "text": "down?",
+          "startMs": 53007,
+          "endMs": 53647
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "Exactly. With a thousand, it drops to one hundred and five.",
+      "startMs": 54237,
+      "endMs": 58957,
+      "words": [
+        {
+          "text": "Exactly.",
+          "startMs": 54237,
+          "endMs": 55077
+        },
+        {
+          "text": "With",
+          "startMs": 55117,
+          "endMs": 55357
+        },
+        {
+          "text": "a",
+          "startMs": 55357,
+          "endMs": 55437
+        },
+        {
+          "text": "thousand,",
+          "startMs": 55437,
+          "endMs": 56196
+        },
+        {
+          "text": "it",
+          "startMs": 56237,
+          "endMs": 56476
+        },
+        {
+          "text": "drops",
+          "startMs": 56476,
+          "endMs": 56956
+        },
+        {
+          "text": "to",
+          "startMs": 56956,
+          "endMs": 57156
+        },
+        {
+          "text": "one",
+          "startMs": 57156,
+          "endMs": 57636
+        },
+        {
+          "text": "hundred",
+          "startMs": 57636,
+          "endMs": 58076
+        },
+        {
+          "text": "and",
+          "startMs": 58076,
+          "endMs": 58237
+        },
+        {
+          "text": "five.",
+          "startMs": 58237,
+          "endMs": 58957
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "caller",
+      "text": "Hmm. The car only cost me four thousand. I'll have to think it over.",
+      "startMs": 59613,
+      "endMs": 64613,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 59613,
+          "endMs": 59733
+        },
+        {
+          "text": "The",
+          "startMs": 60093,
+          "endMs": 60293
+        },
+        {
+          "text": "car",
+          "startMs": 60293,
+          "endMs": 60813
+        },
+        {
+          "text": "only",
+          "startMs": 60813,
+          "endMs": 61213
+        },
+        {
+          "text": "cost",
+          "startMs": 61213,
+          "endMs": 61573
+        },
+        {
+          "text": "me",
+          "startMs": 61573,
+          "endMs": 61772
+        },
+        {
+          "text": "four",
+          "startMs": 61772,
+          "endMs": 62093
+        },
+        {
+          "text": "thousand.",
+          "startMs": 62093,
+          "endMs": 63053
+        },
+        {
+          "text": "I'll",
+          "startMs": 63093,
+          "endMs": 63292
+        },
+        {
+          "text": "have",
+          "startMs": 63292,
+          "endMs": 63533
+        },
+        {
+          "text": "to",
+          "startMs": 63533,
+          "endMs": 63613
+        },
+        {
+          "text": "think",
+          "startMs": 63613,
+          "endMs": 63853
+        },
+        {
+          "text": "it",
+          "startMs": 63853,
+          "endMs": 63973
+        },
+        {
+          "text": "over.",
+          "startMs": 63973,
+          "endMs": 64613
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "Take your time. I'll email you all three, and the prices are good for thirty days.",
+      "startMs": 65163,
+      "endMs": 69883,
+      "words": [
+        {
+          "text": "Take",
+          "startMs": 65163,
+          "endMs": 65363
+        },
+        {
+          "text": "your",
+          "startMs": 65363,
+          "endMs": 65523
+        },
+        {
+          "text": "time.",
+          "startMs": 65523,
+          "endMs": 66083
+        },
+        {
+          "text": "I'll",
+          "startMs": 66123,
+          "endMs": 66323
+        },
+        {
+          "text": "email",
+          "startMs": 66323,
+          "endMs": 66643
+        },
+        {
+          "text": "you",
+          "startMs": 66643,
+          "endMs": 66803
+        },
+        {
+          "text": "all",
+          "startMs": 66803,
+          "endMs": 67083
+        },
+        {
+          "text": "three,",
+          "startMs": 67083,
+          "endMs": 67643
+        },
+        {
+          "text": "and",
+          "startMs": 67643,
+          "endMs": 67843
+        },
+        {
+          "text": "the",
+          "startMs": 67843,
+          "endMs": 67962
+        },
+        {
+          "text": "prices",
+          "startMs": 67962,
+          "endMs": 68363
+        },
+        {
+          "text": "are",
+          "startMs": 68363,
+          "endMs": 68562
+        },
+        {
+          "text": "good",
+          "startMs": 68562,
+          "endMs": 68843
+        },
+        {
+          "text": "for",
+          "startMs": 68843,
+          "endMs": 69002
+        },
+        {
+          "text": "thirty",
+          "startMs": 69002,
+          "endMs": 69323
+        },
+        {
+          "text": "days.",
+          "startMs": 69323,
+          "endMs": 69883
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for a price quote",
+    "Ask about a word you don't know",
+    "Ask what would happen if something changed"
+  ],
+  "preListening": [
+    "What kinds of insurance do people buy where you live?",
+    "How many prices do you compare before you buy something big?"
+  ],
+  "opinions": [
+    "Insurance is a waste of money for careful drivers.",
+    "Old cars need less insurance.",
+    "The cheapest plan is usually fine."
+  ],
+  "vocabulary": [
+    {
+      "term": "quote",
+      "meaning": "A price a company offers before you buy.",
+      "example": "I understand you'd like a quote for car insurance?",
+      "kind": "word"
+    },
+    {
+      "term": "used car",
+      "meaning": "A car that someone else owned before.",
+      "example": "I'm buying a used car, and I'm comparing a few companies.",
+      "kind": "phrase"
+    },
+    {
+      "term": "basic",
+      "meaning": "Simple, with nothing extra.",
+      "example": "So, our basic plan is seventy-five a month.",
+      "kind": "word"
+    },
+    {
+      "term": "covers",
+      "meaning": "Pays for.",
+      "example": "It covers damage you cause to other people and their cars.",
+      "kind": "word"
+    },
+    {
+      "term": "damage",
+      "meaning": "Harm that makes something broken or less valuable.",
+      "example": "It covers damage you cause to other people and their cars.",
+      "kind": "word"
+    },
+    {
+      "term": "deductible",
+      "meaning": "The part of a cost you pay before insurance pays.",
+      "example": "It's one hundred and thirty, with a five-hundred-dollar deductible.",
+      "kind": "word"
+    },
+    {
+      "term": "monthly",
+      "meaning": "Every month.",
+      "example": "So if I chose a higher deductible, would the monthly price go down?",
+      "kind": "word"
+    },
+    {
+      "term": "go down",
+      "meaning": "Become lower.",
+      "example": "So if I chose a higher deductible, would the monthly price go down?",
+      "kind": "idiom"
+    },
+    {
+      "term": "think it over",
+      "meaning": "Consider something carefully before deciding.",
+      "example": "I'll have to think it over.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does the basic plan pay for?",
+      "choices": [
+        "Damage to his own car",
+        "Gas and oil",
+        "Damage to other people and their cars",
+        "Nothing at first"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "What is a deductible?",
+      "choices": [
+        "A monthly price",
+        "A discount for good drivers",
+        "A kind of accident",
+        "The part the driver pays first"
+      ],
+      "answer": 3,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "What happens if he chooses a higher deductible?",
+      "choices": [
+        "He pays less each month",
+        "He pays more each month",
+        "He loses his insurance",
+        "Nothing changes"
+      ],
+      "answer": 0,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "How long are the prices good?",
+      "choices": [
+        "Three days",
+        "Thirty days",
+        "A year",
+        "Four weeks and a day"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "An agent uses a word you don't know. What do you say?",
+      "choices": [
+        "Yes, I love deductibles.",
+        "Please stop talking.",
+        "Sorry, what's a deductible, exactly?"
+      ],
+      "answer": 2,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"If I chose…, would…?\"",
+      "body": "Use this pattern to ask about a possibility without agreeing to it: \"If I paid for a year, would it be cheaper?\"",
+      "lineId": "l10"
+    },
+    {
+      "title": "Rules are different",
+      "body": "Most US states require drivers to have some insurance, but the amounts and names change from state to state. The prices here are only examples.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Explain \"deductible\" in your own words.",
+    "Ask three questions that start with \"If I…, would…?\""
+  ],
+  "retell": {
+    "prompt": "Tell your partner about the insurance call.",
+    "keyPoints": [
+      "seventy-five for the basic plan",
+      "one hundred and thirty for the full plan",
+      "I pay the deductible first",
+      "prices good for thirty days"
+    ]
+  },
+  "investigation": [
+    "Find out what insurance drivers must have in your area.",
+    "Learn three more insurance words."
+  ],
+  "related": [
+    "bank-account",
+    "phone-plan-upgrade"
+  ],
+  "nextChallenge": "insurance-adjuster",
+  "durationMs": 69800
+}

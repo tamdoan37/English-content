@@ -1,0 +1,750 @@
+{
+  "id": "change-of-address",
+  "title": "I Have a New Address",
+  "level": "beginner",
+  "topicId": "money-services",
+  "summary": "A resident who just moved needs to spell out a new address.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "The help desk at a city office, with a line of chairs behind it."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Mr. Lindqvist",
+      "voice": "en-US-DavisNeural",
+      "role": "City Clerk"
+    },
+    {
+      "id": "resident",
+      "name": "Paola",
+      "voice": "en-US-AriaNeural",
+      "role": "Resident"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "resident",
+      "text": "Hi. I moved last week, and I need to change my address.",
+      "key": true,
+      "startMs": 230,
+      "endMs": 4270,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 230,
+          "endMs": 390
+        },
+        {
+          "text": "I",
+          "startMs": 390,
+          "endMs": 1270
+        },
+        {
+          "text": "moved",
+          "startMs": 1270,
+          "endMs": 1590
+        },
+        {
+          "text": "last",
+          "startMs": 1590,
+          "endMs": 1870
+        },
+        {
+          "text": "week,",
+          "startMs": 1870,
+          "endMs": 2389
+        },
+        {
+          "text": "and",
+          "startMs": 2389,
+          "endMs": 2630
+        },
+        {
+          "text": "I",
+          "startMs": 2630,
+          "endMs": 2710
+        },
+        {
+          "text": "need",
+          "startMs": 2710,
+          "endMs": 2949
+        },
+        {
+          "text": "to",
+          "startMs": 2949,
+          "endMs": 3070
+        },
+        {
+          "text": "change",
+          "startMs": 3070,
+          "endMs": 3429
+        },
+        {
+          "text": "my",
+          "startMs": 3429,
+          "endMs": 3590
+        },
+        {
+          "text": "address.",
+          "startMs": 3590,
+          "endMs": 4270
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "clerk",
+      "text": "No problem. What's your last name?",
+      "startMs": 4900,
+      "endMs": 7579,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 4900,
+          "endMs": 5300
+        },
+        {
+          "text": "problem.",
+          "startMs": 5300,
+          "endMs": 6020
+        },
+        {
+          "text": "What's",
+          "startMs": 6100,
+          "endMs": 6460
+        },
+        {
+          "text": "your",
+          "startMs": 6460,
+          "endMs": 6660
+        },
+        {
+          "text": "last",
+          "startMs": 6660,
+          "endMs": 6980
+        },
+        {
+          "text": "name?",
+          "startMs": 6980,
+          "endMs": 7579
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "resident",
+      "text": "Quiroga. That's Q-U-I-R-O-G-A.",
+      "key": true,
+      "startMs": 8090,
+      "endMs": 10449,
+      "words": [
+        {
+          "text": "Quiroga.",
+          "startMs": 8090,
+          "endMs": 9090
+        },
+        {
+          "text": "That's",
+          "startMs": 9250,
+          "endMs": 9730
+        },
+        {
+          "text": "Q-U-I-R-O-G-A.",
+          "startMs": 9730,
+          "endMs": 10449
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "clerk",
+      "text": "Thank you. And your old address?",
+      "startMs": 14000,
+      "endMs": 16440,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 14000,
+          "endMs": 14440
+        },
+        {
+          "text": "you.",
+          "startMs": 14440,
+          "endMs": 15000
+        },
+        {
+          "text": "And",
+          "startMs": 15000,
+          "endMs": 15320
+        },
+        {
+          "text": "your",
+          "startMs": 15320,
+          "endMs": 15520
+        },
+        {
+          "text": "old",
+          "startMs": 15520,
+          "endMs": 15720
+        },
+        {
+          "text": "address?",
+          "startMs": 15720,
+          "endMs": 16440
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "resident",
+      "text": "Fifteen Lake Road. It was a small house.",
+      "startMs": 17150,
+      "endMs": 20790,
+      "words": [
+        {
+          "text": "Fifteen",
+          "startMs": 17150,
+          "endMs": 18630
+        },
+        {
+          "text": "Lake",
+          "startMs": 18670,
+          "endMs": 18870
+        },
+        {
+          "text": "Road.",
+          "startMs": 18870,
+          "endMs": 19029
+        },
+        {
+          "text": "It",
+          "startMs": 19029,
+          "endMs": 19070
+        },
+        {
+          "text": "was",
+          "startMs": 19070,
+          "endMs": 19510
+        },
+        {
+          "text": "a",
+          "startMs": 19510,
+          "endMs": 20190
+        },
+        {
+          "text": "small",
+          "startMs": 20190,
+          "endMs": 20490
+        },
+        {
+          "text": "house.",
+          "startMs": 20490,
+          "endMs": 20790
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "clerk",
+      "text": "Okay. And what's the new address?",
+      "startMs": 20660,
+      "endMs": 23220,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 20660,
+          "endMs": 21300
+        },
+        {
+          "text": "And",
+          "startMs": 21540,
+          "endMs": 21860
+        },
+        {
+          "text": "what's",
+          "startMs": 21860,
+          "endMs": 22220
+        },
+        {
+          "text": "the",
+          "startMs": 22220,
+          "endMs": 22340
+        },
+        {
+          "text": "new",
+          "startMs": 22340,
+          "endMs": 22540
+        },
+        {
+          "text": "address?",
+          "startMs": 22540,
+          "endMs": 23220
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "resident",
+      "text": "Fifty Birch Street, apartment two B.",
+      "key": true,
+      "startMs": 24010,
+      "endMs": 27889,
+      "words": [
+        {
+          "text": "Fifty",
+          "startMs": 24010,
+          "endMs": 25650
+        },
+        {
+          "text": "Birch",
+          "startMs": 25730,
+          "endMs": 26370
+        },
+        {
+          "text": "Street,",
+          "startMs": 26370,
+          "endMs": 26769
+        },
+        {
+          "text": "apartment",
+          "startMs": 26769,
+          "endMs": 27289
+        },
+        {
+          "text": "two",
+          "startMs": 27289,
+          "endMs": 27589
+        },
+        {
+          "text": "B.",
+          "startMs": 27589,
+          "endMs": 27889
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "clerk",
+      "text": "Was that fifteen or fifty?",
+      "startMs": 27920,
+      "endMs": 30360,
+      "words": [
+        {
+          "text": "Was",
+          "startMs": 27920,
+          "endMs": 28200
+        },
+        {
+          "text": "that",
+          "startMs": 28200,
+          "endMs": 28440
+        },
+        {
+          "text": "fifteen",
+          "startMs": 28440,
+          "endMs": 29240
+        },
+        {
+          "text": "or",
+          "startMs": 29240,
+          "endMs": 29480
+        },
+        {
+          "text": "fifty?",
+          "startMs": 29480,
+          "endMs": 30360
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "resident",
+      "text": "Fifty. Five, zero.",
+      "key": true,
+      "startMs": 30910,
+      "endMs": 33749,
+      "words": [
+        {
+          "text": "Fifty.",
+          "startMs": 30910,
+          "endMs": 31790
+        },
+        {
+          "text": "Five,",
+          "startMs": 31830,
+          "endMs": 32790
+        },
+        {
+          "text": "zero.",
+          "startMs": 32909,
+          "endMs": 33749
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "clerk",
+      "text": "Got it. Fifty Birch Street. Is your phone number the same?",
+      "startMs": 34420,
+      "endMs": 39540,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 34420,
+          "endMs": 34780
+        },
+        {
+          "text": "it.",
+          "startMs": 34780,
+          "endMs": 35180
+        },
+        {
+          "text": "Fifty",
+          "startMs": 35540,
+          "endMs": 37059
+        },
+        {
+          "text": "Birch",
+          "startMs": 37260,
+          "endMs": 37460
+        },
+        {
+          "text": "Street.",
+          "startMs": 37460,
+          "endMs": 37659
+        },
+        {
+          "text": "Is",
+          "startMs": 37659,
+          "endMs": 37900
+        },
+        {
+          "text": "your",
+          "startMs": 37900,
+          "endMs": 38139
+        },
+        {
+          "text": "phone",
+          "startMs": 38139,
+          "endMs": 38300
+        },
+        {
+          "text": "number",
+          "startMs": 38300,
+          "endMs": 38940
+        },
+        {
+          "text": "the",
+          "startMs": 38940,
+          "endMs": 39240
+        },
+        {
+          "text": "same?",
+          "startMs": 39240,
+          "endMs": 39540
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "resident",
+      "text": "Yes. Only the address is new. Now I just need to find my pillows!",
+      "startMs": 39450,
+      "endMs": 44730,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 39450,
+          "endMs": 40290
+        },
+        {
+          "text": "Only",
+          "startMs": 40330,
+          "endMs": 40770
+        },
+        {
+          "text": "the",
+          "startMs": 40770,
+          "endMs": 40930
+        },
+        {
+          "text": "address",
+          "startMs": 40930,
+          "endMs": 41369
+        },
+        {
+          "text": "is",
+          "startMs": 41369,
+          "endMs": 41570
+        },
+        {
+          "text": "new.",
+          "startMs": 41570,
+          "endMs": 42209
+        },
+        {
+          "text": "Now",
+          "startMs": 42249,
+          "endMs": 42769
+        },
+        {
+          "text": "I",
+          "startMs": 42769,
+          "endMs": 42890
+        },
+        {
+          "text": "just",
+          "startMs": 42890,
+          "endMs": 43249
+        },
+        {
+          "text": "need",
+          "startMs": 43249,
+          "endMs": 43410
+        },
+        {
+          "text": "to",
+          "startMs": 43410,
+          "endMs": 43530
+        },
+        {
+          "text": "find",
+          "startMs": 43530,
+          "endMs": 43890
+        },
+        {
+          "text": "my",
+          "startMs": 43890,
+          "endMs": 44090
+        },
+        {
+          "text": "pillows!",
+          "startMs": 44090,
+          "endMs": 44730
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "clerk",
+      "text": "All done! Enjoy your new home, and good luck with the pillows.",
+      "direction": "laughing",
+      "startMs": 45400,
+      "endMs": 49960,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 45400,
+          "endMs": 45720
+        },
+        {
+          "text": "done!",
+          "startMs": 45720,
+          "endMs": 46240
+        },
+        {
+          "text": "Enjoy",
+          "startMs": 46400,
+          "endMs": 46920
+        },
+        {
+          "text": "your",
+          "startMs": 46920,
+          "endMs": 47120
+        },
+        {
+          "text": "new",
+          "startMs": 47120,
+          "endMs": 47400
+        },
+        {
+          "text": "home,",
+          "startMs": 47400,
+          "endMs": 48000
+        },
+        {
+          "text": "and",
+          "startMs": 48000,
+          "endMs": 48360
+        },
+        {
+          "text": "good",
+          "startMs": 48360,
+          "endMs": 48600
+        },
+        {
+          "text": "luck",
+          "startMs": 48600,
+          "endMs": 48920
+        },
+        {
+          "text": "with",
+          "startMs": 48920,
+          "endMs": 49080
+        },
+        {
+          "text": "the",
+          "startMs": 49080,
+          "endMs": 49199
+        },
+        {
+          "text": "pillows.",
+          "startMs": 49199,
+          "endMs": 49960
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Give a new address clearly",
+    "Spell your last name",
+    "Fix a number that was misheard"
+  ],
+  "preListening": [
+    "Can you spell your name out loud in English?",
+    "Who needs to know when you move?"
+  ],
+  "opinions": [
+    "Moving is exciting.",
+    "It's better to do this in person than online.",
+    "Clerks should always check numbers twice."
+  ],
+  "vocabulary": [
+    {
+      "term": "moved",
+      "meaning": "Went to live in a new place.",
+      "example": "I moved last week, and I need to change my address.",
+      "kind": "word"
+    },
+    {
+      "term": "address",
+      "meaning": "The number, street and city where you live.",
+      "example": "I moved last week, and I need to change my address.",
+      "kind": "word"
+    },
+    {
+      "term": "last name",
+      "meaning": "Your family name.",
+      "example": "What's your last name?",
+      "kind": "phrase"
+    },
+    {
+      "term": "apartment",
+      "meaning": "A home that is part of a larger building.",
+      "example": "Fifty Birch Street, apartment two B.",
+      "kind": "word"
+    },
+    {
+      "term": "same",
+      "meaning": "Not different.",
+      "example": "Is your phone number the same?",
+      "kind": "word"
+    },
+    {
+      "term": "pillows",
+      "meaning": "Soft things you put your head on in bed.",
+      "example": "Now I just need to find my pillows!",
+      "kind": "word"
+    },
+    {
+      "term": "Got it",
+      "meaning": "I understand.",
+      "example": "Got it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "All done",
+      "meaning": "Everything is finished.",
+      "example": "All done!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When did Paola move?",
+      "choices": [
+        "Yesterday",
+        "Last week",
+        "Last year",
+        "Today"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "What is her new address?",
+      "choices": [
+        "Fifteen Birch Street",
+        "Fifteen Lake Road",
+        "Fifty Birch Street",
+        "Fifty Lake Road"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "What is the same as before?",
+      "choices": [
+        "Her street",
+        "Her apartment",
+        "Her address",
+        "Her phone number"
+      ],
+      "answer": 3,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "A clerk asks, \"Was that fifteen or fifty?\" It's fifty. What do you say?",
+      "choices": [
+        "Yes, it was.",
+        "Fifteen or fifty.",
+        "Fifty. Five, zero."
+      ],
+      "answer": 2,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Fifteen or fifty?",
+      "body": "These two sound almost the same. Saying each number, \"five, zero\", makes it clear.",
+      "lineId": "l9"
+    },
+    {
+      "title": "Spell slowly",
+      "body": "Say the letters of your name in small groups, with a short stop between them.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Say your address and spell your street name out loud.",
+    "Practice the pairs thirteen/thirty, fifteen/fifty and eighteen/eighty."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your visit to the city office.",
+    "keyPoints": [
+      "moved last week",
+      "spelled my last name",
+      "fifty, not fifteen",
+      "can't find my pillows"
+    ]
+  },
+  "investigation": [
+    "Make a list of five places that need your address.",
+    "Find a change-of-address form online and read its questions."
+  ],
+  "related": [
+    "library-card",
+    "moving-day"
+  ],
+  "nextChallenge": "unemployment-call",
+  "durationMs": 50050
+}

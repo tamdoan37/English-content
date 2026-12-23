@@ -1,0 +1,1159 @@
+{
+  "id": "driving-lesson",
+  "title": "Easy on the Brake",
+  "level": "intermediate",
+  "topicId": "getting-around",
+  "summary": "A nervous learner practices in an empty parking lot with a calm friend.",
+  "sceneKey": "auto_garage",
+  "scene": {
+    "description": "An empty parking lot on a Sunday morning, with a small car and two orange cones."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "teacher",
+      "name": "Marcus",
+      "voice": "en-US-DavisNeural",
+      "role": "Friend and Teacher"
+    },
+    {
+      "id": "learner",
+      "name": "Yuki",
+      "voice": "en-US-JennyNeural",
+      "role": "Learner"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "teacher",
+      "text": "Okay, seat belt on, mirrors checked. How are you feeling?",
+      "startMs": 110,
+      "endMs": 4150,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 110,
+          "endMs": 710
+        },
+        {
+          "text": "seat",
+          "startMs": 750,
+          "endMs": 1150
+        },
+        {
+          "text": "belt",
+          "startMs": 1150,
+          "endMs": 1390
+        },
+        {
+          "text": "on,",
+          "startMs": 1390,
+          "endMs": 1830
+        },
+        {
+          "text": "mirrors",
+          "startMs": 1910,
+          "endMs": 2349
+        },
+        {
+          "text": "checked.",
+          "startMs": 2349,
+          "endMs": 2829
+        },
+        {
+          "text": "How",
+          "startMs": 3190,
+          "endMs": 3389
+        },
+        {
+          "text": "are",
+          "startMs": 3389,
+          "endMs": 3510
+        },
+        {
+          "text": "you",
+          "startMs": 3510,
+          "endMs": 3630
+        },
+        {
+          "text": "feeling?",
+          "startMs": 3630,
+          "endMs": 4150
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "learner",
+      "text": "Like I'm about to crash into something, and there's nothing here.",
+      "key": true,
+      "startMs": 4740,
+      "endMs": 8220,
+      "words": [
+        {
+          "text": "Like",
+          "startMs": 4740,
+          "endMs": 5020
+        },
+        {
+          "text": "I'm",
+          "startMs": 5020,
+          "endMs": 5220
+        },
+        {
+          "text": "about",
+          "startMs": 5220,
+          "endMs": 5460
+        },
+        {
+          "text": "to",
+          "startMs": 5460,
+          "endMs": 5540
+        },
+        {
+          "text": "crash",
+          "startMs": 5540,
+          "endMs": 5980
+        },
+        {
+          "text": "into",
+          "startMs": 5980,
+          "endMs": 6140
+        },
+        {
+          "text": "something,",
+          "startMs": 6140,
+          "endMs": 6700
+        },
+        {
+          "text": "and",
+          "startMs": 6700,
+          "endMs": 6860
+        },
+        {
+          "text": "there's",
+          "startMs": 6860,
+          "endMs": 7139
+        },
+        {
+          "text": "nothing",
+          "startMs": 7139,
+          "endMs": 7659
+        },
+        {
+          "text": "here.",
+          "startMs": 7659,
+          "endMs": 8220
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "teacher",
+      "text": "Then this is the perfect place. Put your foot on the brake and start the car.",
+      "direction": "laughing",
+      "startMs": 8743,
+      "endMs": 14263,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 8743,
+          "endMs": 9303
+        },
+        {
+          "text": "this",
+          "startMs": 9343,
+          "endMs": 9583
+        },
+        {
+          "text": "is",
+          "startMs": 9583,
+          "endMs": 9743
+        },
+        {
+          "text": "the",
+          "startMs": 9743,
+          "endMs": 9863
+        },
+        {
+          "text": "perfect",
+          "startMs": 9863,
+          "endMs": 10303
+        },
+        {
+          "text": "place.",
+          "startMs": 10303,
+          "endMs": 11062
+        },
+        {
+          "text": "Put",
+          "startMs": 11303,
+          "endMs": 11582
+        },
+        {
+          "text": "your",
+          "startMs": 11582,
+          "endMs": 11743
+        },
+        {
+          "text": "foot",
+          "startMs": 11743,
+          "endMs": 12022
+        },
+        {
+          "text": "on",
+          "startMs": 12022,
+          "endMs": 12183
+        },
+        {
+          "text": "the",
+          "startMs": 12183,
+          "endMs": 12303
+        },
+        {
+          "text": "brake",
+          "startMs": 12303,
+          "endMs": 12743
+        },
+        {
+          "text": "and",
+          "startMs": 12743,
+          "endMs": 12943
+        },
+        {
+          "text": "start",
+          "startMs": 12943,
+          "endMs": 13383
+        },
+        {
+          "text": "the",
+          "startMs": 13383,
+          "endMs": 13503
+        },
+        {
+          "text": "car.",
+          "startMs": 13503,
+          "endMs": 14263
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "learner",
+      "text": "All right. It's on. Now what?",
+      "startMs": 14773,
+      "endMs": 17253,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 14773,
+          "endMs": 14893
+        },
+        {
+          "text": "right.",
+          "startMs": 14893,
+          "endMs": 15493
+        },
+        {
+          "text": "It's",
+          "startMs": 15693,
+          "endMs": 15893
+        },
+        {
+          "text": "on.",
+          "startMs": 15893,
+          "endMs": 16333
+        },
+        {
+          "text": "Now",
+          "startMs": 16733,
+          "endMs": 17013
+        },
+        {
+          "text": "what?",
+          "startMs": 17013,
+          "endMs": 17253
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "teacher",
+      "text": "Shift into drive, and then slowly take your foot off the brake.",
+      "startMs": 17937,
+      "endMs": 22297,
+      "words": [
+        {
+          "text": "Shift",
+          "startMs": 17937,
+          "endMs": 18457
+        },
+        {
+          "text": "into",
+          "startMs": 18457,
+          "endMs": 18737
+        },
+        {
+          "text": "drive,",
+          "startMs": 18737,
+          "endMs": 19497
+        },
+        {
+          "text": "and",
+          "startMs": 19497,
+          "endMs": 19737
+        },
+        {
+          "text": "then",
+          "startMs": 19737,
+          "endMs": 19937
+        },
+        {
+          "text": "slowly",
+          "startMs": 19937,
+          "endMs": 20616
+        },
+        {
+          "text": "take",
+          "startMs": 20616,
+          "endMs": 20857
+        },
+        {
+          "text": "your",
+          "startMs": 20857,
+          "endMs": 21017
+        },
+        {
+          "text": "foot",
+          "startMs": 21017,
+          "endMs": 21296
+        },
+        {
+          "text": "off",
+          "startMs": 21296,
+          "endMs": 21497
+        },
+        {
+          "text": "the",
+          "startMs": 21497,
+          "endMs": 21616
+        },
+        {
+          "text": "brake.",
+          "startMs": 21616,
+          "endMs": 22297
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "learner",
+      "text": "It's moving! I'm not even touching the gas!",
+      "direction": "surprised",
+      "startMs": 22727,
+      "endMs": 25807,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 22727,
+          "endMs": 22967
+        },
+        {
+          "text": "moving!",
+          "startMs": 22967,
+          "endMs": 23967
+        },
+        {
+          "text": "I'm",
+          "startMs": 23967,
+          "endMs": 24207
+        },
+        {
+          "text": "not",
+          "startMs": 24207,
+          "endMs": 24367
+        },
+        {
+          "text": "even",
+          "startMs": 24367,
+          "endMs": 24567
+        },
+        {
+          "text": "touching",
+          "startMs": 24567,
+          "endMs": 25006
+        },
+        {
+          "text": "the",
+          "startMs": 25006,
+          "endMs": 25126
+        },
+        {
+          "text": "gas!",
+          "startMs": 25126,
+          "endMs": 25807
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "teacher",
+      "text": "That's normal. Now, brake gently. Gently!",
+      "startMs": 26423,
+      "endMs": 30903,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 26423,
+          "endMs": 26823
+        },
+        {
+          "text": "normal.",
+          "startMs": 26823,
+          "endMs": 27583
+        },
+        {
+          "text": "Now,",
+          "startMs": 27743,
+          "endMs": 28383
+        },
+        {
+          "text": "brake",
+          "startMs": 28423,
+          "endMs": 28863
+        },
+        {
+          "text": "gently.",
+          "startMs": 28863,
+          "endMs": 29622
+        },
+        {
+          "text": "Gently!",
+          "startMs": 29823,
+          "endMs": 30903
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "learner",
+      "text": "Sorry! I pushed too hard. Did I break anything?",
+      "key": true,
+      "startMs": 31693,
+      "endMs": 34853,
+      "words": [
+        {
+          "text": "Sorry!",
+          "startMs": 31693,
+          "endMs": 32453
+        },
+        {
+          "text": "I",
+          "startMs": 32493,
+          "endMs": 32693
+        },
+        {
+          "text": "pushed",
+          "startMs": 32693,
+          "endMs": 32973
+        },
+        {
+          "text": "too",
+          "startMs": 32973,
+          "endMs": 33093
+        },
+        {
+          "text": "hard.",
+          "startMs": 33093,
+          "endMs": 33692
+        },
+        {
+          "text": "Did",
+          "startMs": 33773,
+          "endMs": 34012
+        },
+        {
+          "text": "I",
+          "startMs": 34012,
+          "endMs": 34092
+        },
+        {
+          "text": "break",
+          "startMs": 34092,
+          "endMs": 34333
+        },
+        {
+          "text": "anything?",
+          "startMs": 34333,
+          "endMs": 34853
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "teacher",
+      "text": "Only my neck. You're doing fine. Press it as if there were an egg under your foot.",
+      "startMs": 35563,
+      "endMs": 41283,
+      "words": [
+        {
+          "text": "Only",
+          "startMs": 35563,
+          "endMs": 36043
+        },
+        {
+          "text": "my",
+          "startMs": 36043,
+          "endMs": 36403
+        },
+        {
+          "text": "neck.",
+          "startMs": 36403,
+          "endMs": 36923
+        },
+        {
+          "text": "You're",
+          "startMs": 36963,
+          "endMs": 37243
+        },
+        {
+          "text": "doing",
+          "startMs": 37243,
+          "endMs": 37563
+        },
+        {
+          "text": "fine.",
+          "startMs": 37563,
+          "endMs": 38362
+        },
+        {
+          "text": "Press",
+          "startMs": 38402,
+          "endMs": 38842
+        },
+        {
+          "text": "it",
+          "startMs": 38842,
+          "endMs": 38923
+        },
+        {
+          "text": "as",
+          "startMs": 38923,
+          "endMs": 39123
+        },
+        {
+          "text": "if",
+          "startMs": 39123,
+          "endMs": 39282
+        },
+        {
+          "text": "there",
+          "startMs": 39282,
+          "endMs": 39483
+        },
+        {
+          "text": "were",
+          "startMs": 39483,
+          "endMs": 39643
+        },
+        {
+          "text": "an",
+          "startMs": 39643,
+          "endMs": 39763
+        },
+        {
+          "text": "egg",
+          "startMs": 39803,
+          "endMs": 40283
+        },
+        {
+          "text": "under",
+          "startMs": 40283,
+          "endMs": 40483
+        },
+        {
+          "text": "your",
+          "startMs": 40483,
+          "endMs": 40683
+        },
+        {
+          "text": "foot.",
+          "startMs": 40683,
+          "endMs": 41283
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "learner",
+      "text": "An egg. Okay, let me try that again. Oh, that was much smoother.",
+      "key": true,
+      "startMs": 41833,
+      "endMs": 46273,
+      "words": [
+        {
+          "text": "An",
+          "startMs": 41833,
+          "endMs": 42073
+        },
+        {
+          "text": "egg.",
+          "startMs": 42073,
+          "endMs": 42473
+        },
+        {
+          "text": "Okay,",
+          "startMs": 42913,
+          "endMs": 43393
+        },
+        {
+          "text": "let",
+          "startMs": 43393,
+          "endMs": 43553
+        },
+        {
+          "text": "me",
+          "startMs": 43553,
+          "endMs": 43673
+        },
+        {
+          "text": "try",
+          "startMs": 43673,
+          "endMs": 43832
+        },
+        {
+          "text": "that",
+          "startMs": 43832,
+          "endMs": 43993
+        },
+        {
+          "text": "again.",
+          "startMs": 43993,
+          "endMs": 44473
+        },
+        {
+          "text": "Oh,",
+          "startMs": 44833,
+          "endMs": 45073
+        },
+        {
+          "text": "that",
+          "startMs": 45073,
+          "endMs": 45272
+        },
+        {
+          "text": "was",
+          "startMs": 45272,
+          "endMs": 45393
+        },
+        {
+          "text": "much",
+          "startMs": 45393,
+          "endMs": 45712
+        },
+        {
+          "text": "smoother.",
+          "startMs": 45712,
+          "endMs": 46273
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "teacher",
+      "text": "See? Now let's turn left around the cone. Look where you want to go, not at the cone.",
+      "startMs": 46863,
+      "endMs": 52703,
+      "words": [
+        {
+          "text": "See?",
+          "startMs": 46863,
+          "endMs": 47423
+        },
+        {
+          "text": "Now",
+          "startMs": 47663,
+          "endMs": 47983
+        },
+        {
+          "text": "let's",
+          "startMs": 47983,
+          "endMs": 48223
+        },
+        {
+          "text": "turn",
+          "startMs": 48223,
+          "endMs": 48503
+        },
+        {
+          "text": "left",
+          "startMs": 48503,
+          "endMs": 48782
+        },
+        {
+          "text": "around",
+          "startMs": 48782,
+          "endMs": 49102
+        },
+        {
+          "text": "the",
+          "startMs": 49102,
+          "endMs": 49222
+        },
+        {
+          "text": "cone.",
+          "startMs": 49222,
+          "endMs": 49983
+        },
+        {
+          "text": "Look",
+          "startMs": 50222,
+          "endMs": 50463
+        },
+        {
+          "text": "where",
+          "startMs": 50463,
+          "endMs": 50662
+        },
+        {
+          "text": "you",
+          "startMs": 50662,
+          "endMs": 50783
+        },
+        {
+          "text": "want",
+          "startMs": 50783,
+          "endMs": 50943
+        },
+        {
+          "text": "to",
+          "startMs": 50943,
+          "endMs": 51023
+        },
+        {
+          "text": "go,",
+          "startMs": 51023,
+          "endMs": 51463
+        },
+        {
+          "text": "not",
+          "startMs": 51503,
+          "endMs": 51823
+        },
+        {
+          "text": "at",
+          "startMs": 51823,
+          "endMs": 51903
+        },
+        {
+          "text": "the",
+          "startMs": 51903,
+          "endMs": 52023
+        },
+        {
+          "text": "cone.",
+          "startMs": 52023,
+          "endMs": 52703
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "learner",
+      "text": "That's strange. When I look at the cone, I drive at the cone.",
+      "key": true,
+      "startMs": 53333,
+      "endMs": 58093,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 53333,
+          "endMs": 53693
+        },
+        {
+          "text": "strange.",
+          "startMs": 53693,
+          "endMs": 54693
+        },
+        {
+          "text": "When",
+          "startMs": 54933,
+          "endMs": 55133
+        },
+        {
+          "text": "I",
+          "startMs": 55133,
+          "endMs": 55213
+        },
+        {
+          "text": "look",
+          "startMs": 55213,
+          "endMs": 55413
+        },
+        {
+          "text": "at",
+          "startMs": 55413,
+          "endMs": 55493
+        },
+        {
+          "text": "the",
+          "startMs": 55493,
+          "endMs": 55612
+        },
+        {
+          "text": "cone,",
+          "startMs": 55612,
+          "endMs": 56373
+        },
+        {
+          "text": "I",
+          "startMs": 56573,
+          "endMs": 56813
+        },
+        {
+          "text": "drive",
+          "startMs": 56813,
+          "endMs": 57292
+        },
+        {
+          "text": "at",
+          "startMs": 57292,
+          "endMs": 57453
+        },
+        {
+          "text": "the",
+          "startMs": 57453,
+          "endMs": 57613
+        },
+        {
+          "text": "cone.",
+          "startMs": 57613,
+          "endMs": 58093
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "teacher",
+      "text": "Everybody does. Eyes up. There you go! That was a beautiful turn.",
+      "startMs": 58763,
+      "endMs": 64643,
+      "words": [
+        {
+          "text": "Everybody",
+          "startMs": 58763,
+          "endMs": 59603
+        },
+        {
+          "text": "does.",
+          "startMs": 59603,
+          "endMs": 60203
+        },
+        {
+          "text": "Eyes",
+          "startMs": 60403,
+          "endMs": 60803
+        },
+        {
+          "text": "up.",
+          "startMs": 60803,
+          "endMs": 61363
+        },
+        {
+          "text": "There",
+          "startMs": 61403,
+          "endMs": 61763
+        },
+        {
+          "text": "you",
+          "startMs": 61763,
+          "endMs": 61883
+        },
+        {
+          "text": "go!",
+          "startMs": 61883,
+          "endMs": 62562
+        },
+        {
+          "text": "That",
+          "startMs": 62602,
+          "endMs": 62923
+        },
+        {
+          "text": "was",
+          "startMs": 62923,
+          "endMs": 63083
+        },
+        {
+          "text": "a",
+          "startMs": 63083,
+          "endMs": 63283
+        },
+        {
+          "text": "beautiful",
+          "startMs": 63283,
+          "endMs": 63963
+        },
+        {
+          "text": "turn.",
+          "startMs": 63963,
+          "endMs": 64643
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "learner",
+      "text": "I did it! Can we go around one more time before I lose my nerve?",
+      "key": true,
+      "direction": "excited",
+      "startMs": 65233,
+      "endMs": 68793,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 65233,
+          "endMs": 65433
+        },
+        {
+          "text": "did",
+          "startMs": 65433,
+          "endMs": 65593
+        },
+        {
+          "text": "it!",
+          "startMs": 65593,
+          "endMs": 66153
+        },
+        {
+          "text": "Can",
+          "startMs": 66233,
+          "endMs": 66473
+        },
+        {
+          "text": "we",
+          "startMs": 66473,
+          "endMs": 66553
+        },
+        {
+          "text": "go",
+          "startMs": 66553,
+          "endMs": 66753
+        },
+        {
+          "text": "around",
+          "startMs": 66753,
+          "endMs": 67033
+        },
+        {
+          "text": "one",
+          "startMs": 67033,
+          "endMs": 67273
+        },
+        {
+          "text": "more",
+          "startMs": 67273,
+          "endMs": 67473
+        },
+        {
+          "text": "time",
+          "startMs": 67473,
+          "endMs": 67753
+        },
+        {
+          "text": "before",
+          "startMs": 67753,
+          "endMs": 67992
+        },
+        {
+          "text": "I",
+          "startMs": 67992,
+          "endMs": 68032
+        },
+        {
+          "text": "lose",
+          "startMs": 68032,
+          "endMs": 68273
+        },
+        {
+          "text": "my",
+          "startMs": 68273,
+          "endMs": 68393
+        },
+        {
+          "text": "nerve?",
+          "startMs": 68393,
+          "endMs": 68793
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Follow step-by-step instructions",
+    "Say how you feel while learning",
+    "Ask to try again"
+  ],
+  "preListening": [
+    "What was the hardest thing you ever learned to do?",
+    "What makes someone a good teacher?"
+  ],
+  "opinions": [
+    "Friends make better teachers than professionals.",
+    "It's normal to be afraid of driving.",
+    "Everyone should learn to drive."
+  ],
+  "vocabulary": [
+    {
+      "term": "mirrors",
+      "meaning": "Pieces of glass that show what is behind you.",
+      "example": "Okay, seat belt on, mirrors checked.",
+      "kind": "word"
+    },
+    {
+      "term": "crash",
+      "meaning": "Hit something hard with a car.",
+      "example": "Like I'm about to crash into something, and there's nothing here.",
+      "kind": "word"
+    },
+    {
+      "term": "brake",
+      "meaning": "The part you press to stop a car.",
+      "example": "Put your foot on the brake and start the car.",
+      "kind": "word"
+    },
+    {
+      "term": "shift",
+      "meaning": "Move a car's control to change how it drives.",
+      "example": "Shift into drive, and then slowly take your foot off the brake.",
+      "kind": "word"
+    },
+    {
+      "term": "gently",
+      "meaning": "Softly and carefully.",
+      "example": "Now, brake gently.",
+      "kind": "word"
+    },
+    {
+      "term": "smoother",
+      "meaning": "With fewer sudden movements.",
+      "example": "Oh, that was much smoother.",
+      "kind": "word"
+    },
+    {
+      "term": "cone",
+      "meaning": "An orange road marker with a pointed top.",
+      "example": "Now let's turn left around the cone.",
+      "kind": "word"
+    },
+    {
+      "term": "There you go",
+      "meaning": "You're doing it right.",
+      "example": "There you go!",
+      "kind": "idiom"
+    },
+    {
+      "term": "lose my nerve",
+      "meaning": "Become too afraid to do something.",
+      "example": "Can we go around one more time before I lose my nerve?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How does Yuki feel at the start?",
+      "choices": [
+        "Bored",
+        "Angry",
+        "Nervous",
+        "Sleepy"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why is she surprised?",
+      "choices": [
+        "The car is too loud",
+        "Marcus leaves",
+        "The car won't start",
+        "The car moves without the gas"
+      ],
+      "answer": 3,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What does Marcus tell her to imagine?",
+      "choices": [
+        "An egg under her foot",
+        "A cat on the road",
+        "A full parking lot",
+        "A glass of water"
+      ],
+      "answer": 0,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What happens when she looks at the cone?",
+      "choices": [
+        "She stops",
+        "She drives toward it",
+        "She turns well",
+        "She closes her eyes"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "Your teacher says, \"Gently!\" because you pushed too hard. What do you say?",
+      "choices": [
+        "You drive, then.",
+        "The egg is delicious.",
+        "Sorry! Let me try that again."
+      ],
+      "answer": 2,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Pictures help",
+      "body": "\"As if there were an egg under your foot\" gives the learner a picture. Teachers use \"as if\" to explain a feeling that is hard to describe.",
+      "lineId": "l9"
+    },
+    {
+      "title": "Small words of praise",
+      "body": "\"There you go\", \"You're doing fine\" and \"That was a beautiful turn\" keep a nervous learner calm.",
+      "lineId": "l13"
+    }
+  ],
+  "postListening": [
+    "Teach someone a small skill in four steps, using \"gently\" or \"slowly\".",
+    "Practice: \"Let me try that again.\""
+  ],
+  "retell": {
+    "prompt": "Tell your family about your first driving lesson.",
+    "keyPoints": [
+      "an empty parking lot",
+      "pushed the brake too hard",
+      "an egg under my foot",
+      "look where you want to go"
+    ]
+  },
+  "investigation": [
+    "Watch a short driving lesson in English and write down five verbs.",
+    "Find out how people get a driver's license where you live."
+  ],
+  "related": [
+    "pottery-class",
+    "car-rental"
+  ],
+  "nextChallenge": "carpool-conflict",
+  "durationMs": 68803
+}

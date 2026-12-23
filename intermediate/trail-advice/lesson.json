@@ -1,0 +1,1365 @@
+{
+  "id": "trail-advice",
+  "title": "Maybe Not That Trail",
+  "level": "intermediate",
+  "topicId": "nature-pets",
+  "summary": "A park ranger talks two hikers' plans down to something safer.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "A wooden ranger station at the start of a desert trail, late in the morning."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "ranger",
+      "name": "Ranger Holt",
+      "voice": "en-US-JennyNeural",
+      "role": "Park Ranger"
+    },
+    {
+      "id": "hiker",
+      "name": "Emre",
+      "voice": "en-US-DavisNeural",
+      "role": "Hiker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "hiker",
+      "text": "Good morning! We're thinking about doing the Eagle Peak trail. How long does it take?",
+      "startMs": 70,
+      "endMs": 5750,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 70,
+          "endMs": 430
+        },
+        {
+          "text": "morning!",
+          "startMs": 430,
+          "endMs": 1230
+        },
+        {
+          "text": "We're",
+          "startMs": 1230,
+          "endMs": 1550
+        },
+        {
+          "text": "thinking",
+          "startMs": 1550,
+          "endMs": 1870
+        },
+        {
+          "text": "about",
+          "startMs": 1870,
+          "endMs": 2190
+        },
+        {
+          "text": "doing",
+          "startMs": 2190,
+          "endMs": 2510
+        },
+        {
+          "text": "the",
+          "startMs": 2510,
+          "endMs": 2630
+        },
+        {
+          "text": "Eagle",
+          "startMs": 2630,
+          "endMs": 3070
+        },
+        {
+          "text": "Peak",
+          "startMs": 3070,
+          "endMs": 3349
+        },
+        {
+          "text": "trail.",
+          "startMs": 3349,
+          "endMs": 4030
+        },
+        {
+          "text": "How",
+          "startMs": 4190,
+          "endMs": 4590
+        },
+        {
+          "text": "long",
+          "startMs": 4590,
+          "endMs": 4910
+        },
+        {
+          "text": "does",
+          "startMs": 4910,
+          "endMs": 5070
+        },
+        {
+          "text": "it",
+          "startMs": 5070,
+          "endMs": 5150
+        },
+        {
+          "text": "take?",
+          "startMs": 5150,
+          "endMs": 5750
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "ranger",
+      "text": "Most people need about seven hours. May I ask how much water you have with you?",
+      "startMs": 6260,
+      "endMs": 10820,
+      "words": [
+        {
+          "text": "Most",
+          "startMs": 6260,
+          "endMs": 6540
+        },
+        {
+          "text": "people",
+          "startMs": 6540,
+          "endMs": 6820
+        },
+        {
+          "text": "need",
+          "startMs": 6820,
+          "endMs": 7020
+        },
+        {
+          "text": "about",
+          "startMs": 7020,
+          "endMs": 7380
+        },
+        {
+          "text": "seven",
+          "startMs": 7380,
+          "endMs": 7700
+        },
+        {
+          "text": "hours.",
+          "startMs": 7700,
+          "endMs": 8420
+        },
+        {
+          "text": "May",
+          "startMs": 8699,
+          "endMs": 9099
+        },
+        {
+          "text": "I",
+          "startMs": 9099,
+          "endMs": 9139
+        },
+        {
+          "text": "ask",
+          "startMs": 9139,
+          "endMs": 9260
+        },
+        {
+          "text": "how",
+          "startMs": 9260,
+          "endMs": 9420
+        },
+        {
+          "text": "much",
+          "startMs": 9420,
+          "endMs": 9579
+        },
+        {
+          "text": "water",
+          "startMs": 9579,
+          "endMs": 9900
+        },
+        {
+          "text": "you",
+          "startMs": 9900,
+          "endMs": 10059
+        },
+        {
+          "text": "have",
+          "startMs": 10059,
+          "endMs": 10219
+        },
+        {
+          "text": "with",
+          "startMs": 10219,
+          "endMs": 10380
+        },
+        {
+          "text": "you?",
+          "startMs": 10380,
+          "endMs": 10820
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "hiker",
+      "text": "One bottle each. Is that not enough?",
+      "key": true,
+      "startMs": 11423,
+      "endMs": 14142,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 11423,
+          "endMs": 11943
+        },
+        {
+          "text": "bottle",
+          "startMs": 11943,
+          "endMs": 12263
+        },
+        {
+          "text": "each.",
+          "startMs": 12263,
+          "endMs": 12783
+        },
+        {
+          "text": "Is",
+          "startMs": 12823,
+          "endMs": 13063
+        },
+        {
+          "text": "that",
+          "startMs": 13063,
+          "endMs": 13303
+        },
+        {
+          "text": "not",
+          "startMs": 13303,
+          "endMs": 13543
+        },
+        {
+          "text": "enough?",
+          "startMs": 13543,
+          "endMs": 14142
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "ranger",
+      "text": "Not for that trail, I'm afraid. It's going to be ninety-eight degrees by two o'clock, and there's no shade after the first mile.",
+      "startMs": 14693,
+      "endMs": 22253,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 14693,
+          "endMs": 14973
+        },
+        {
+          "text": "for",
+          "startMs": 14973,
+          "endMs": 15093
+        },
+        {
+          "text": "that",
+          "startMs": 15093,
+          "endMs": 15293
+        },
+        {
+          "text": "trail,",
+          "startMs": 15293,
+          "endMs": 15613
+        },
+        {
+          "text": "I'm",
+          "startMs": 15613,
+          "endMs": 15733
+        },
+        {
+          "text": "afraid.",
+          "startMs": 15733,
+          "endMs": 16453
+        },
+        {
+          "text": "It's",
+          "startMs": 16573,
+          "endMs": 16853
+        },
+        {
+          "text": "going",
+          "startMs": 16853,
+          "endMs": 17052
+        },
+        {
+          "text": "to",
+          "startMs": 17052,
+          "endMs": 17132
+        },
+        {
+          "text": "be",
+          "startMs": 17132,
+          "endMs": 17293
+        },
+        {
+          "text": "ninety-eight",
+          "startMs": 17293,
+          "endMs": 17972
+        },
+        {
+          "text": "degrees",
+          "startMs": 17972,
+          "endMs": 18532
+        },
+        {
+          "text": "by",
+          "startMs": 18532,
+          "endMs": 18773
+        },
+        {
+          "text": "two",
+          "startMs": 18773,
+          "endMs": 18973
+        },
+        {
+          "text": "o'clock,",
+          "startMs": 18973,
+          "endMs": 19733
+        },
+        {
+          "text": "and",
+          "startMs": 19733,
+          "endMs": 20133
+        },
+        {
+          "text": "there's",
+          "startMs": 20133,
+          "endMs": 20413
+        },
+        {
+          "text": "no",
+          "startMs": 20413,
+          "endMs": 20653
+        },
+        {
+          "text": "shade",
+          "startMs": 20653,
+          "endMs": 21093
+        },
+        {
+          "text": "after",
+          "startMs": 21093,
+          "endMs": 21293
+        },
+        {
+          "text": "the",
+          "startMs": 21293,
+          "endMs": 21413
+        },
+        {
+          "text": "first",
+          "startMs": 21413,
+          "endMs": 21693
+        },
+        {
+          "text": "mile.",
+          "startMs": 21693,
+          "endMs": 22253
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "hiker",
+      "text": "Oh. The pictures online made it look easy.",
+      "startMs": 22963,
+      "endMs": 26323,
+      "words": [
+        {
+          "text": "Oh.",
+          "startMs": 22963,
+          "endMs": 23523
+        },
+        {
+          "text": "The",
+          "startMs": 23603,
+          "endMs": 23803
+        },
+        {
+          "text": "pictures",
+          "startMs": 23803,
+          "endMs": 24283
+        },
+        {
+          "text": "online",
+          "startMs": 24283,
+          "endMs": 24923
+        },
+        {
+          "text": "made",
+          "startMs": 24923,
+          "endMs": 25122
+        },
+        {
+          "text": "it",
+          "startMs": 25122,
+          "endMs": 25242
+        },
+        {
+          "text": "look",
+          "startMs": 25242,
+          "endMs": 25602
+        },
+        {
+          "text": "easy.",
+          "startMs": 25602,
+          "endMs": 26323
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "ranger",
+      "text": "They always do. We had to rescue three people up there last week. All of them were in good shape.",
+      "key": true,
+      "startMs": 26913,
+      "endMs": 32233,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 26913,
+          "endMs": 27073
+        },
+        {
+          "text": "always",
+          "startMs": 27073,
+          "endMs": 27353
+        },
+        {
+          "text": "do.",
+          "startMs": 27353,
+          "endMs": 27753
+        },
+        {
+          "text": "We",
+          "startMs": 27873,
+          "endMs": 28073
+        },
+        {
+          "text": "had",
+          "startMs": 28073,
+          "endMs": 28193
+        },
+        {
+          "text": "to",
+          "startMs": 28193,
+          "endMs": 28273
+        },
+        {
+          "text": "rescue",
+          "startMs": 28273,
+          "endMs": 28633
+        },
+        {
+          "text": "three",
+          "startMs": 28633,
+          "endMs": 28912
+        },
+        {
+          "text": "people",
+          "startMs": 28912,
+          "endMs": 29232
+        },
+        {
+          "text": "up",
+          "startMs": 29232,
+          "endMs": 29352
+        },
+        {
+          "text": "there",
+          "startMs": 29352,
+          "endMs": 29553
+        },
+        {
+          "text": "last",
+          "startMs": 29553,
+          "endMs": 29832
+        },
+        {
+          "text": "week.",
+          "startMs": 29832,
+          "endMs": 30553
+        },
+        {
+          "text": "All",
+          "startMs": 30712,
+          "endMs": 30953
+        },
+        {
+          "text": "of",
+          "startMs": 30953,
+          "endMs": 31033
+        },
+        {
+          "text": "them",
+          "startMs": 31033,
+          "endMs": 31233
+        },
+        {
+          "text": "were",
+          "startMs": 31233,
+          "endMs": 31393
+        },
+        {
+          "text": "in",
+          "startMs": 31393,
+          "endMs": 31473
+        },
+        {
+          "text": "good",
+          "startMs": 31473,
+          "endMs": 31673
+        },
+        {
+          "text": "shape.",
+          "startMs": 31673,
+          "endMs": 32233
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "hiker",
+      "text": "Really? We don't want to be numbers four and five. What would you recommend for today?",
+      "direction": "surprised",
+      "startMs": 32743,
+      "endMs": 38383,
+      "words": [
+        {
+          "text": "Really?",
+          "startMs": 32743,
+          "endMs": 33583
+        },
+        {
+          "text": "We",
+          "startMs": 33743,
+          "endMs": 33943
+        },
+        {
+          "text": "don't",
+          "startMs": 33943,
+          "endMs": 34143
+        },
+        {
+          "text": "want",
+          "startMs": 34143,
+          "endMs": 34303
+        },
+        {
+          "text": "to",
+          "startMs": 34303,
+          "endMs": 34383
+        },
+        {
+          "text": "be",
+          "startMs": 34383,
+          "endMs": 34463
+        },
+        {
+          "text": "numbers",
+          "startMs": 34463,
+          "endMs": 34863
+        },
+        {
+          "text": "four",
+          "startMs": 34863,
+          "endMs": 35303
+        },
+        {
+          "text": "and",
+          "startMs": 35303,
+          "endMs": 35582
+        },
+        {
+          "text": "five.",
+          "startMs": 35582,
+          "endMs": 36422
+        },
+        {
+          "text": "What",
+          "startMs": 36462,
+          "endMs": 36823
+        },
+        {
+          "text": "would",
+          "startMs": 36823,
+          "endMs": 36983
+        },
+        {
+          "text": "you",
+          "startMs": 36983,
+          "endMs": 37103
+        },
+        {
+          "text": "recommend",
+          "startMs": 37103,
+          "endMs": 37623
+        },
+        {
+          "text": "for",
+          "startMs": 37623,
+          "endMs": 37783
+        },
+        {
+          "text": "today?",
+          "startMs": 37783,
+          "endMs": 38383
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "ranger",
+      "text": "Try the river trail. It's three miles, it's mostly in the shade, and there's a waterfall at the end.",
+      "key": true,
+      "startMs": 38893,
+      "endMs": 44533,
+      "words": [
+        {
+          "text": "Try",
+          "startMs": 38893,
+          "endMs": 39093
+        },
+        {
+          "text": "the",
+          "startMs": 39093,
+          "endMs": 39213
+        },
+        {
+          "text": "river",
+          "startMs": 39213,
+          "endMs": 39453
+        },
+        {
+          "text": "trail.",
+          "startMs": 39453,
+          "endMs": 39973
+        },
+        {
+          "text": "It's",
+          "startMs": 40013,
+          "endMs": 40333
+        },
+        {
+          "text": "three",
+          "startMs": 40333,
+          "endMs": 40613
+        },
+        {
+          "text": "miles,",
+          "startMs": 40613,
+          "endMs": 41172
+        },
+        {
+          "text": "it's",
+          "startMs": 41172,
+          "endMs": 41493
+        },
+        {
+          "text": "mostly",
+          "startMs": 41493,
+          "endMs": 41893
+        },
+        {
+          "text": "in",
+          "startMs": 41893,
+          "endMs": 41973
+        },
+        {
+          "text": "the",
+          "startMs": 41973,
+          "endMs": 42093
+        },
+        {
+          "text": "shade,",
+          "startMs": 42093,
+          "endMs": 42692
+        },
+        {
+          "text": "and",
+          "startMs": 42692,
+          "endMs": 42933
+        },
+        {
+          "text": "there's",
+          "startMs": 42933,
+          "endMs": 43213
+        },
+        {
+          "text": "a",
+          "startMs": 43213,
+          "endMs": 43253
+        },
+        {
+          "text": "waterfall",
+          "startMs": 43253,
+          "endMs": 43853
+        },
+        {
+          "text": "at",
+          "startMs": 43853,
+          "endMs": 43933
+        },
+        {
+          "text": "the",
+          "startMs": 43933,
+          "endMs": 44053
+        },
+        {
+          "text": "end.",
+          "startMs": 44053,
+          "endMs": 44533
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "hiker",
+      "text": "That sounds much better. And if we still want to do Eagle Peak another day?",
+      "key": true,
+      "startMs": 45163,
+      "endMs": 50403,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 45163,
+          "endMs": 45443
+        },
+        {
+          "text": "sounds",
+          "startMs": 45443,
+          "endMs": 45923
+        },
+        {
+          "text": "much",
+          "startMs": 45923,
+          "endMs": 46443
+        },
+        {
+          "text": "better.",
+          "startMs": 46443,
+          "endMs": 47203
+        },
+        {
+          "text": "And",
+          "startMs": 47243,
+          "endMs": 47643
+        },
+        {
+          "text": "if",
+          "startMs": 47643,
+          "endMs": 47763
+        },
+        {
+          "text": "we",
+          "startMs": 47763,
+          "endMs": 47962
+        },
+        {
+          "text": "still",
+          "startMs": 47962,
+          "endMs": 48243
+        },
+        {
+          "text": "want",
+          "startMs": 48243,
+          "endMs": 48523
+        },
+        {
+          "text": "to",
+          "startMs": 48523,
+          "endMs": 48643
+        },
+        {
+          "text": "do",
+          "startMs": 48643,
+          "endMs": 48882
+        },
+        {
+          "text": "Eagle",
+          "startMs": 48882,
+          "endMs": 49243
+        },
+        {
+          "text": "Peak",
+          "startMs": 49243,
+          "endMs": 49523
+        },
+        {
+          "text": "another",
+          "startMs": 49523,
+          "endMs": 49883
+        },
+        {
+          "text": "day?",
+          "startMs": 49883,
+          "endMs": 50403
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "ranger",
+      "text": "Start before sunrise and bring a lot more water and some salty snacks. When half your water is gone, turn around, no matter how close you are.",
+      "startMs": 50953,
+      "endMs": 59833,
+      "words": [
+        {
+          "text": "Start",
+          "startMs": 50953,
+          "endMs": 51313
+        },
+        {
+          "text": "before",
+          "startMs": 51313,
+          "endMs": 51673
+        },
+        {
+          "text": "sunrise",
+          "startMs": 51673,
+          "endMs": 52233
+        },
+        {
+          "text": "and",
+          "startMs": 52233,
+          "endMs": 52473
+        },
+        {
+          "text": "bring",
+          "startMs": 52473,
+          "endMs": 52713
+        },
+        {
+          "text": "a",
+          "startMs": 52713,
+          "endMs": 52753
+        },
+        {
+          "text": "lot",
+          "startMs": 52753,
+          "endMs": 53113
+        },
+        {
+          "text": "more",
+          "startMs": 53113,
+          "endMs": 53312
+        },
+        {
+          "text": "water",
+          "startMs": 53312,
+          "endMs": 53752
+        },
+        {
+          "text": "and",
+          "startMs": 53752,
+          "endMs": 54113
+        },
+        {
+          "text": "some",
+          "startMs": 54113,
+          "endMs": 54352
+        },
+        {
+          "text": "salty",
+          "startMs": 54352,
+          "endMs": 54752
+        },
+        {
+          "text": "snacks.",
+          "startMs": 54752,
+          "endMs": 55353
+        },
+        {
+          "text": "When",
+          "startMs": 55713,
+          "endMs": 55953
+        },
+        {
+          "text": "half",
+          "startMs": 55953,
+          "endMs": 56233
+        },
+        {
+          "text": "your",
+          "startMs": 56233,
+          "endMs": 56393
+        },
+        {
+          "text": "water",
+          "startMs": 56393,
+          "endMs": 56713
+        },
+        {
+          "text": "is",
+          "startMs": 56713,
+          "endMs": 56833
+        },
+        {
+          "text": "gone,",
+          "startMs": 56833,
+          "endMs": 57393
+        },
+        {
+          "text": "turn",
+          "startMs": 57473,
+          "endMs": 57753
+        },
+        {
+          "text": "around,",
+          "startMs": 57753,
+          "endMs": 58273
+        },
+        {
+          "text": "no",
+          "startMs": 58273,
+          "endMs": 58433
+        },
+        {
+          "text": "matter",
+          "startMs": 58433,
+          "endMs": 58753
+        },
+        {
+          "text": "how",
+          "startMs": 58753,
+          "endMs": 58992
+        },
+        {
+          "text": "close",
+          "startMs": 58992,
+          "endMs": 59312
+        },
+        {
+          "text": "you",
+          "startMs": 59312,
+          "endMs": 59472
+        },
+        {
+          "text": "are.",
+          "startMs": 59472,
+          "endMs": 59833
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "hiker",
+      "text": "Half my water, turn around. I'll remember that. Can we fill our bottles here?",
+      "key": true,
+      "startMs": 60477,
+      "endMs": 65837,
+      "words": [
+        {
+          "text": "Half",
+          "startMs": 60477,
+          "endMs": 60917
+        },
+        {
+          "text": "my",
+          "startMs": 60917,
+          "endMs": 61117
+        },
+        {
+          "text": "water,",
+          "startMs": 61117,
+          "endMs": 61917
+        },
+        {
+          "text": "turn",
+          "startMs": 61997,
+          "endMs": 62277
+        },
+        {
+          "text": "around.",
+          "startMs": 62277,
+          "endMs": 62637
+        },
+        {
+          "text": "I'll",
+          "startMs": 62637,
+          "endMs": 62997
+        },
+        {
+          "text": "remember",
+          "startMs": 62997,
+          "endMs": 63437
+        },
+        {
+          "text": "that.",
+          "startMs": 63437,
+          "endMs": 63917
+        },
+        {
+          "text": "Can",
+          "startMs": 64236,
+          "endMs": 64477
+        },
+        {
+          "text": "we",
+          "startMs": 64477,
+          "endMs": 64637
+        },
+        {
+          "text": "fill",
+          "startMs": 64637,
+          "endMs": 64917
+        },
+        {
+          "text": "our",
+          "startMs": 64917,
+          "endMs": 65037
+        },
+        {
+          "text": "bottles",
+          "startMs": 65037,
+          "endMs": 65397
+        },
+        {
+          "text": "here?",
+          "startMs": 65397,
+          "endMs": 65837
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "ranger",
+      "text": "Right behind you. Take a map, too, because your phone won't work down there.",
+      "startMs": 66427,
+      "endMs": 70226,
+      "words": [
+        {
+          "text": "Right",
+          "startMs": 66427,
+          "endMs": 66667
+        },
+        {
+          "text": "behind",
+          "startMs": 66667,
+          "endMs": 67027
+        },
+        {
+          "text": "you.",
+          "startMs": 67027,
+          "endMs": 67347
+        },
+        {
+          "text": "Take",
+          "startMs": 67707,
+          "endMs": 67947
+        },
+        {
+          "text": "a",
+          "startMs": 67947,
+          "endMs": 67987
+        },
+        {
+          "text": "map,",
+          "startMs": 67987,
+          "endMs": 68267
+        },
+        {
+          "text": "too,",
+          "startMs": 68267,
+          "endMs": 68507
+        },
+        {
+          "text": "because",
+          "startMs": 68507,
+          "endMs": 68786
+        },
+        {
+          "text": "your",
+          "startMs": 68786,
+          "endMs": 68947
+        },
+        {
+          "text": "phone",
+          "startMs": 68947,
+          "endMs": 69147
+        },
+        {
+          "text": "won't",
+          "startMs": 69147,
+          "endMs": 69346
+        },
+        {
+          "text": "work",
+          "startMs": 69346,
+          "endMs": 69587
+        },
+        {
+          "text": "down",
+          "startMs": 69587,
+          "endMs": 69786
+        },
+        {
+          "text": "there.",
+          "startMs": 69786,
+          "endMs": 70226
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "hiker",
+      "text": "Thanks for being honest with us. I'd rather see a waterfall than a helicopter.",
+      "direction": "friendly",
+      "startMs": 70790,
+      "endMs": 75790,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 70790,
+          "endMs": 71190
+        },
+        {
+          "text": "for",
+          "startMs": 71190,
+          "endMs": 71350
+        },
+        {
+          "text": "being",
+          "startMs": 71350,
+          "endMs": 71630
+        },
+        {
+          "text": "honest",
+          "startMs": 71630,
+          "endMs": 71990
+        },
+        {
+          "text": "with",
+          "startMs": 71990,
+          "endMs": 72230
+        },
+        {
+          "text": "us.",
+          "startMs": 72230,
+          "endMs": 72550
+        },
+        {
+          "text": "I'd",
+          "startMs": 72910,
+          "endMs": 73149
+        },
+        {
+          "text": "rather",
+          "startMs": 73149,
+          "endMs": 73509
+        },
+        {
+          "text": "see",
+          "startMs": 73509,
+          "endMs": 73790
+        },
+        {
+          "text": "a",
+          "startMs": 73790,
+          "endMs": 73830
+        },
+        {
+          "text": "waterfall",
+          "startMs": 73830,
+          "endMs": 74509
+        },
+        {
+          "text": "than",
+          "startMs": 74509,
+          "endMs": 74669
+        },
+        {
+          "text": "a",
+          "startMs": 74669,
+          "endMs": 74750
+        },
+        {
+          "text": "helicopter.",
+          "startMs": 74750,
+          "endMs": 75790
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask an expert for advice",
+    "Understand a polite warning",
+    "Change a plan"
+  ],
+  "preListening": [
+    "Have you ever changed a plan because of the weather?",
+    "What do you take on a long walk?"
+  ],
+  "opinions": [
+    "Warnings are usually too careful.",
+    "The hardest trail has the best view.",
+    "You should always tell someone where you're going."
+  ],
+  "vocabulary": [
+    {
+      "term": "trail",
+      "meaning": "A path for walking in nature.",
+      "example": "We're thinking about doing the Eagle Peak trail.",
+      "kind": "word"
+    },
+    {
+      "term": "peak",
+      "meaning": "The top of a mountain.",
+      "example": "We're thinking about doing the Eagle Peak trail.",
+      "kind": "word"
+    },
+    {
+      "term": "shade",
+      "meaning": "A cooler place out of the sun.",
+      "example": "It's going to be ninety-eight degrees by two o'clock, and there's no shade after the first mile.",
+      "kind": "word"
+    },
+    {
+      "term": "rescue",
+      "meaning": "Save someone from danger.",
+      "example": "We had to rescue three people up there last week.",
+      "kind": "word"
+    },
+    {
+      "term": "recommend",
+      "meaning": "Say that something is a good choice.",
+      "example": "What would you recommend for today?",
+      "kind": "word"
+    },
+    {
+      "term": "waterfall",
+      "meaning": "A place where water falls from a high rock.",
+      "example": "It's three miles, it's mostly in the shade, and there's a waterfall at the end.",
+      "kind": "word"
+    },
+    {
+      "term": "sunrise",
+      "meaning": "The time when the sun comes up.",
+      "example": "Start before sunrise and bring a lot more water and some salty snacks.",
+      "kind": "word"
+    },
+    {
+      "term": "helicopter",
+      "meaning": "An aircraft that can go straight up and down.",
+      "example": "I'd rather see a waterfall than a helicopter.",
+      "kind": "word"
+    },
+    {
+      "term": "in good shape",
+      "meaning": "Strong and healthy.",
+      "example": "All of them were in good shape.",
+      "kind": "idiom"
+    },
+    {
+      "term": "no matter how",
+      "meaning": "It isn't important how much.",
+      "example": "Turn around, no matter how close you are.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How long does Eagle Peak take?",
+      "choices": [
+        "About two hours",
+        "Three hours",
+        "About seven hours",
+        "One day and a night"
+      ],
+      "answer": 2,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why is today a bad day for that trail?",
+      "choices": [
+        "It's raining",
+        "It's closed",
+        "It's too crowded",
+        "It's very hot, with little shade"
+      ],
+      "answer": 3,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "What does the ranger suggest?",
+      "choices": [
+        "A shorter trail by the river",
+        "Going home",
+        "Hiking at noon",
+        "Running up the mountain"
+      ],
+      "answer": 0,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "When should hikers turn around?",
+      "choices": [
+        "When they're hungry",
+        "When half their water is gone",
+        "At the top",
+        "When the phone stops working"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q5",
+      "question": "A ranger tells you that your plan is dangerous today. What do you ask?",
+      "choices": [
+        "What would you recommend for today?",
+        "Can you carry my bag?",
+        "Who asked you?"
+      ],
+      "answer": 0,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Polite warnings",
+      "body": "\"I'm afraid\" here means \"I'm sorry to say\". Rangers and doctors use it to soften bad news.",
+      "lineId": "l4"
+    },
+    {
+      "title": "Heat is serious",
+      "body": "US park rangers often advise hikers to avoid the middle of the day in hot places and to turn back when half their water is gone. Ask about each trail, because conditions change.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Warn a friend politely about a plan, using \"I'm afraid…\"",
+    "Ask for a better idea: \"What would you recommend instead?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend why you didn't climb Eagle Peak.",
+    "keyPoints": [
+      "seven hours and one bottle of water",
+      "ninety-eight degrees and no shade",
+      "the river trail with a waterfall",
+      "turn around at half your water"
+    ]
+  },
+  "investigation": [
+    "Read the safety page of a national park.",
+    "Find an easy trail or a long walk near your home."
+  ],
+  "related": [
+    "booking-a-tour",
+    "storm-prep"
+  ],
+  "nextChallenge": "climate-at-dinner",
+  "durationMs": 75720
+}

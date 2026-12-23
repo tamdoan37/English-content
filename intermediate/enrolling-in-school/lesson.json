@@ -1,0 +1,1092 @@
+{
+  "id": "enrolling-in-school",
+  "title": "Enrolling Your Child",
+  "level": "intermediate",
+  "topicId": "family-kids",
+  "summary": "Documents, vaccine records and a start date at a new school.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "The front office of an elementary school in August."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Yvonne",
+      "voice": "en-US-AriaNeural",
+      "role": "Enrollment Clerk"
+    },
+    {
+      "id": "parent",
+      "name": "Minh",
+      "voice": "en-US-DavisNeural",
+      "role": "Parent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "parent",
+      "text": "Good morning. We just moved here, and I'd like to enroll my daughter in fourth grade.",
+      "key": true,
+      "startMs": 70,
+      "endMs": 5190,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 70,
+          "endMs": 430
+        },
+        {
+          "text": "morning.",
+          "startMs": 430,
+          "endMs": 950
+        },
+        {
+          "text": "We",
+          "startMs": 950,
+          "endMs": 1190
+        },
+        {
+          "text": "just",
+          "startMs": 1190,
+          "endMs": 1510
+        },
+        {
+          "text": "moved",
+          "startMs": 1510,
+          "endMs": 1790
+        },
+        {
+          "text": "here,",
+          "startMs": 1790,
+          "endMs": 2309
+        },
+        {
+          "text": "and",
+          "startMs": 2309,
+          "endMs": 2590
+        },
+        {
+          "text": "I'd",
+          "startMs": 2590,
+          "endMs": 2750
+        },
+        {
+          "text": "like",
+          "startMs": 2750,
+          "endMs": 2949
+        },
+        {
+          "text": "to",
+          "startMs": 2949,
+          "endMs": 3070
+        },
+        {
+          "text": "enroll",
+          "startMs": 3070,
+          "endMs": 3389
+        },
+        {
+          "text": "my",
+          "startMs": 3389,
+          "endMs": 3590
+        },
+        {
+          "text": "daughter",
+          "startMs": 3590,
+          "endMs": 3989
+        },
+        {
+          "text": "in",
+          "startMs": 3989,
+          "endMs": 4150
+        },
+        {
+          "text": "fourth",
+          "startMs": 4150,
+          "endMs": 4550
+        },
+        {
+          "text": "grade.",
+          "startMs": 4550,
+          "endMs": 5190
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "clerk",
+      "text": "Welcome to the neighborhood! Did you bring proof of address?",
+      "startMs": 5860,
+      "endMs": 9460,
+      "words": [
+        {
+          "text": "Welcome",
+          "startMs": 5860,
+          "endMs": 6420
+        },
+        {
+          "text": "to",
+          "startMs": 6420,
+          "endMs": 6580
+        },
+        {
+          "text": "the",
+          "startMs": 6580,
+          "endMs": 6700
+        },
+        {
+          "text": "neighborhood!",
+          "startMs": 6700,
+          "endMs": 7260
+        },
+        {
+          "text": "Did",
+          "startMs": 7260,
+          "endMs": 7779
+        },
+        {
+          "text": "you",
+          "startMs": 7779,
+          "endMs": 7980
+        },
+        {
+          "text": "bring",
+          "startMs": 7980,
+          "endMs": 8300
+        },
+        {
+          "text": "proof",
+          "startMs": 8300,
+          "endMs": 8619
+        },
+        {
+          "text": "of",
+          "startMs": 8619,
+          "endMs": 8739
+        },
+        {
+          "text": "address?",
+          "startMs": 8739,
+          "endMs": 9460
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "parent",
+      "text": "Yes, here's our lease. Will that do?",
+      "startMs": 10170,
+      "endMs": 12929,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 10170,
+          "endMs": 10730
+        },
+        {
+          "text": "here's",
+          "startMs": 10730,
+          "endMs": 11130
+        },
+        {
+          "text": "our",
+          "startMs": 11130,
+          "endMs": 11290
+        },
+        {
+          "text": "lease.",
+          "startMs": 11290,
+          "endMs": 11850
+        },
+        {
+          "text": "Will",
+          "startMs": 11890,
+          "endMs": 12170
+        },
+        {
+          "text": "that",
+          "startMs": 12170,
+          "endMs": 12449
+        },
+        {
+          "text": "do?",
+          "startMs": 12449,
+          "endMs": 12929
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "clerk",
+      "text": "That's perfect. I'll also need her birth certificate and her vaccination records.",
+      "startMs": 13720,
+      "endMs": 18840,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 13720,
+          "endMs": 14080
+        },
+        {
+          "text": "perfect.",
+          "startMs": 14080,
+          "endMs": 15000
+        },
+        {
+          "text": "I'll",
+          "startMs": 15120,
+          "endMs": 15320
+        },
+        {
+          "text": "also",
+          "startMs": 15320,
+          "endMs": 15640
+        },
+        {
+          "text": "need",
+          "startMs": 15640,
+          "endMs": 15839
+        },
+        {
+          "text": "her",
+          "startMs": 15839,
+          "endMs": 15959
+        },
+        {
+          "text": "birth",
+          "startMs": 15959,
+          "endMs": 16240
+        },
+        {
+          "text": "certificate",
+          "startMs": 16240,
+          "endMs": 16919
+        },
+        {
+          "text": "and",
+          "startMs": 17000,
+          "endMs": 17359
+        },
+        {
+          "text": "her",
+          "startMs": 17359,
+          "endMs": 17520
+        },
+        {
+          "text": "vaccination",
+          "startMs": 17520,
+          "endMs": 18120
+        },
+        {
+          "text": "records.",
+          "startMs": 18120,
+          "endMs": 18840
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "parent",
+      "text": "I have the birth certificate, but the vaccination records are from Vietnam. Is that a problem?",
+      "key": true,
+      "startMs": 19430,
+      "endMs": 25470,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 19430,
+          "endMs": 19710
+        },
+        {
+          "text": "have",
+          "startMs": 19710,
+          "endMs": 19910
+        },
+        {
+          "text": "the",
+          "startMs": 19910,
+          "endMs": 20030
+        },
+        {
+          "text": "birth",
+          "startMs": 20030,
+          "endMs": 20310
+        },
+        {
+          "text": "certificate,",
+          "startMs": 20310,
+          "endMs": 20910
+        },
+        {
+          "text": "but",
+          "startMs": 20950,
+          "endMs": 21110
+        },
+        {
+          "text": "the",
+          "startMs": 21110,
+          "endMs": 21390
+        },
+        {
+          "text": "vaccination",
+          "startMs": 21390,
+          "endMs": 22150
+        },
+        {
+          "text": "records",
+          "startMs": 22150,
+          "endMs": 22630
+        },
+        {
+          "text": "are",
+          "startMs": 22630,
+          "endMs": 22829
+        },
+        {
+          "text": "from",
+          "startMs": 22829,
+          "endMs": 23070
+        },
+        {
+          "text": "Vietnam.",
+          "startMs": 23070,
+          "endMs": 24030
+        },
+        {
+          "text": "Is",
+          "startMs": 24190,
+          "endMs": 24430
+        },
+        {
+          "text": "that",
+          "startMs": 24430,
+          "endMs": 24630
+        },
+        {
+          "text": "a",
+          "startMs": 24630,
+          "endMs": 24710
+        },
+        {
+          "text": "problem?",
+          "startMs": 24710,
+          "endMs": 25470
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "clerk",
+      "text": "Not a problem. Our school nurse can go over them with you. Are they in English?",
+      "startMs": 26140,
+      "endMs": 31060,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 26140,
+          "endMs": 26420
+        },
+        {
+          "text": "a",
+          "startMs": 26420,
+          "endMs": 26500
+        },
+        {
+          "text": "problem.",
+          "startMs": 26500,
+          "endMs": 27220
+        },
+        {
+          "text": "Our",
+          "startMs": 27300,
+          "endMs": 27460
+        },
+        {
+          "text": "school",
+          "startMs": 27460,
+          "endMs": 27820
+        },
+        {
+          "text": "nurse",
+          "startMs": 27820,
+          "endMs": 28100
+        },
+        {
+          "text": "can",
+          "startMs": 28100,
+          "endMs": 28299
+        },
+        {
+          "text": "go",
+          "startMs": 28299,
+          "endMs": 28419
+        },
+        {
+          "text": "over",
+          "startMs": 28419,
+          "endMs": 28700
+        },
+        {
+          "text": "them",
+          "startMs": 28700,
+          "endMs": 28899
+        },
+        {
+          "text": "with",
+          "startMs": 28899,
+          "endMs": 29100
+        },
+        {
+          "text": "you.",
+          "startMs": 29100,
+          "endMs": 29739
+        },
+        {
+          "text": "Are",
+          "startMs": 29779,
+          "endMs": 29980
+        },
+        {
+          "text": "they",
+          "startMs": 29980,
+          "endMs": 30140
+        },
+        {
+          "text": "in",
+          "startMs": 30140,
+          "endMs": 30260
+        },
+        {
+          "text": "English?",
+          "startMs": 30260,
+          "endMs": 31060
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "parent",
+      "text": "Some of them are. The rest are in Vietnamese.",
+      "startMs": 31530,
+      "endMs": 34849,
+      "words": [
+        {
+          "text": "Some",
+          "startMs": 31530,
+          "endMs": 31890
+        },
+        {
+          "text": "of",
+          "startMs": 31890,
+          "endMs": 32010
+        },
+        {
+          "text": "them",
+          "startMs": 32010,
+          "endMs": 32170
+        },
+        {
+          "text": "are.",
+          "startMs": 32170,
+          "endMs": 32810
+        },
+        {
+          "text": "The",
+          "startMs": 32810,
+          "endMs": 33090
+        },
+        {
+          "text": "rest",
+          "startMs": 33090,
+          "endMs": 33450
+        },
+        {
+          "text": "are",
+          "startMs": 33450,
+          "endMs": 33610
+        },
+        {
+          "text": "in",
+          "startMs": 33610,
+          "endMs": 33730
+        },
+        {
+          "text": "Vietnamese.",
+          "startMs": 33730,
+          "endMs": 34849
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "clerk",
+      "text": "No worries. We can help you get those translated.",
+      "startMs": 35600,
+      "endMs": 38560,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 35600,
+          "endMs": 35840
+        },
+        {
+          "text": "worries.",
+          "startMs": 35840,
+          "endMs": 36400
+        },
+        {
+          "text": "We",
+          "startMs": 36400,
+          "endMs": 36600
+        },
+        {
+          "text": "can",
+          "startMs": 36600,
+          "endMs": 36760
+        },
+        {
+          "text": "help",
+          "startMs": 36760,
+          "endMs": 37040
+        },
+        {
+          "text": "you",
+          "startMs": 37040,
+          "endMs": 37160
+        },
+        {
+          "text": "get",
+          "startMs": 37160,
+          "endMs": 37320
+        },
+        {
+          "text": "those",
+          "startMs": 37320,
+          "endMs": 37560
+        },
+        {
+          "text": "translated.",
+          "startMs": 37560,
+          "endMs": 38560
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "parent",
+      "text": "Thank you. She's still learning English, too. Is there any extra support for that?",
+      "key": true,
+      "startMs": 39230,
+      "endMs": 44710,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 39230,
+          "endMs": 39550
+        },
+        {
+          "text": "you.",
+          "startMs": 39550,
+          "endMs": 40150
+        },
+        {
+          "text": "She's",
+          "startMs": 40150,
+          "endMs": 40550
+        },
+        {
+          "text": "still",
+          "startMs": 40550,
+          "endMs": 40830
+        },
+        {
+          "text": "learning",
+          "startMs": 40830,
+          "endMs": 41230
+        },
+        {
+          "text": "English,",
+          "startMs": 41230,
+          "endMs": 41630
+        },
+        {
+          "text": "too.",
+          "startMs": 41630,
+          "endMs": 42230
+        },
+        {
+          "text": "Is",
+          "startMs": 42509,
+          "endMs": 42750
+        },
+        {
+          "text": "there",
+          "startMs": 42750,
+          "endMs": 42989
+        },
+        {
+          "text": "any",
+          "startMs": 42989,
+          "endMs": 43270
+        },
+        {
+          "text": "extra",
+          "startMs": 43270,
+          "endMs": 43670
+        },
+        {
+          "text": "support",
+          "startMs": 43670,
+          "endMs": 44150
+        },
+        {
+          "text": "for",
+          "startMs": 44150,
+          "endMs": 44270
+        },
+        {
+          "text": "that?",
+          "startMs": 44270,
+          "endMs": 44710
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "clerk",
+      "text": "There is. She'll meet our language teacher in the first week, and it's free.",
+      "startMs": 45300,
+      "endMs": 50300,
+      "words": [
+        {
+          "text": "There",
+          "startMs": 45300,
+          "endMs": 45580
+        },
+        {
+          "text": "is.",
+          "startMs": 45580,
+          "endMs": 46060
+        },
+        {
+          "text": "She'll",
+          "startMs": 46180,
+          "endMs": 46700
+        },
+        {
+          "text": "meet",
+          "startMs": 46700,
+          "endMs": 46900
+        },
+        {
+          "text": "our",
+          "startMs": 46900,
+          "endMs": 47060
+        },
+        {
+          "text": "language",
+          "startMs": 47060,
+          "endMs": 47579
+        },
+        {
+          "text": "teacher",
+          "startMs": 47579,
+          "endMs": 47979
+        },
+        {
+          "text": "in",
+          "startMs": 47979,
+          "endMs": 48099
+        },
+        {
+          "text": "the",
+          "startMs": 48099,
+          "endMs": 48260
+        },
+        {
+          "text": "first",
+          "startMs": 48260,
+          "endMs": 48659
+        },
+        {
+          "text": "week,",
+          "startMs": 48659,
+          "endMs": 49220
+        },
+        {
+          "text": "and",
+          "startMs": 49220,
+          "endMs": 49460
+        },
+        {
+          "text": "it's",
+          "startMs": 49460,
+          "endMs": 49660
+        },
+        {
+          "text": "free.",
+          "startMs": 49660,
+          "endMs": 50300
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "parent",
+      "text": "That's a weight off my mind. When can she start?",
+      "key": true,
+      "startMs": 50970,
+      "endMs": 54570,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 50970,
+          "endMs": 51370
+        },
+        {
+          "text": "a",
+          "startMs": 51370,
+          "endMs": 51450
+        },
+        {
+          "text": "weight",
+          "startMs": 51450,
+          "endMs": 51810
+        },
+        {
+          "text": "off",
+          "startMs": 51850,
+          "endMs": 52130
+        },
+        {
+          "text": "my",
+          "startMs": 52130,
+          "endMs": 52330
+        },
+        {
+          "text": "mind.",
+          "startMs": 52330,
+          "endMs": 52970
+        },
+        {
+          "text": "When",
+          "startMs": 53130,
+          "endMs": 53530
+        },
+        {
+          "text": "can",
+          "startMs": 53530,
+          "endMs": 53689
+        },
+        {
+          "text": "she",
+          "startMs": 53689,
+          "endMs": 53890
+        },
+        {
+          "text": "start?",
+          "startMs": 53890,
+          "endMs": 54570
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "clerk",
+      "text": "As soon as the nurse signs off. If all goes well, Monday.",
+      "startMs": 55320,
+      "endMs": 59480,
+      "words": [
+        {
+          "text": "As",
+          "startMs": 55320,
+          "endMs": 55520
+        },
+        {
+          "text": "soon",
+          "startMs": 55520,
+          "endMs": 55800
+        },
+        {
+          "text": "as",
+          "startMs": 55800,
+          "endMs": 55920
+        },
+        {
+          "text": "the",
+          "startMs": 55920,
+          "endMs": 56040
+        },
+        {
+          "text": "nurse",
+          "startMs": 56040,
+          "endMs": 56280
+        },
+        {
+          "text": "signs",
+          "startMs": 56280,
+          "endMs": 56640
+        },
+        {
+          "text": "off.",
+          "startMs": 56640,
+          "endMs": 57240
+        },
+        {
+          "text": "If",
+          "startMs": 57240,
+          "endMs": 57519
+        },
+        {
+          "text": "all",
+          "startMs": 57519,
+          "endMs": 57800
+        },
+        {
+          "text": "goes",
+          "startMs": 57800,
+          "endMs": 58039
+        },
+        {
+          "text": "well,",
+          "startMs": 58039,
+          "endMs": 58600
+        },
+        {
+          "text": "Monday.",
+          "startMs": 58640,
+          "endMs": 59480
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "parent",
+      "text": "Monday! She'll be thrilled. She's already packed her backpack.",
+      "startMs": 59990,
+      "endMs": 64350,
+      "words": [
+        {
+          "text": "Monday!",
+          "startMs": 59990,
+          "endMs": 61030
+        },
+        {
+          "text": "She'll",
+          "startMs": 61070,
+          "endMs": 61430
+        },
+        {
+          "text": "be",
+          "startMs": 61430,
+          "endMs": 61630
+        },
+        {
+          "text": "thrilled.",
+          "startMs": 61630,
+          "endMs": 62349
+        },
+        {
+          "text": "She's",
+          "startMs": 62390,
+          "endMs": 62669
+        },
+        {
+          "text": "already",
+          "startMs": 62669,
+          "endMs": 63030
+        },
+        {
+          "text": "packed",
+          "startMs": 63030,
+          "endMs": 63430
+        },
+        {
+          "text": "her",
+          "startMs": 63430,
+          "endMs": 63550
+        },
+        {
+          "text": "backpack.",
+          "startMs": 63550,
+          "endMs": 64350
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain what you need at an office",
+    "Ask whether a document is acceptable",
+    "Ask about extra help"
+  ],
+  "preListening": [
+    "What papers do schools ask for in your country?",
+    "How would you help a child start at a new school?"
+  ],
+  "opinions": [
+    "Changing schools is good for children.",
+    "Schools ask for too many papers.",
+    "Children learn a new language faster than adults."
+  ],
+  "vocabulary": [
+    {
+      "term": "enroll",
+      "meaning": "Officially join a school or class.",
+      "example": "We just moved here, and I'd like to enroll my daughter in fourth grade.",
+      "kind": "word"
+    },
+    {
+      "term": "proof of address",
+      "meaning": "A paper that shows where you live.",
+      "example": "Did you bring proof of address?",
+      "kind": "phrase"
+    },
+    {
+      "term": "lease",
+      "meaning": "A contract to rent a home.",
+      "example": "Yes, here's our lease.",
+      "kind": "word"
+    },
+    {
+      "term": "birth certificate",
+      "meaning": "An official paper that shows when and where you were born.",
+      "example": "I'll also need her birth certificate and her vaccination records.",
+      "kind": "phrase"
+    },
+    {
+      "term": "vaccination records",
+      "meaning": "A list of shots a person has had against diseases.",
+      "example": "I'll also need her birth certificate and her vaccination records.",
+      "kind": "phrase"
+    },
+    {
+      "term": "translated",
+      "meaning": "Changed into another language.",
+      "example": "We can help you get those translated.",
+      "kind": "word"
+    },
+    {
+      "term": "support",
+      "meaning": "Help.",
+      "example": "Is there any extra support for that?",
+      "kind": "word"
+    },
+    {
+      "term": "thrilled",
+      "meaning": "Very happy and excited.",
+      "example": "She'll be thrilled.",
+      "kind": "word"
+    },
+    {
+      "term": "a weight off my mind",
+      "meaning": "Something you no longer need to worry about.",
+      "example": "That's a weight off my mind.",
+      "kind": "idiom"
+    },
+    {
+      "term": "signs off",
+      "meaning": "Officially says that something is okay.",
+      "example": "As soon as the nurse signs off.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Minh use as proof of address?",
+      "choices": [
+        "A lease",
+        "A passport",
+        "A phone bill",
+        "A school letter"
+      ],
+      "answer": 0,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What is the issue with the vaccination records?",
+      "choices": [
+        "They are lost",
+        "Some aren't in English",
+        "They are too old",
+        "They belong to his son"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What help will his daughter get with English?",
+      "choices": [
+        "A private school",
+        "A free computer",
+        "Meetings with a language teacher",
+        "Weekend classes in Vietnam"
+      ],
+      "answer": 2,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What has to happen before she starts?",
+      "choices": [
+        "She has to pass a test",
+        "Minh has to pay a fee",
+        "She has to buy a backpack",
+        "The nurse has to approve the records"
+      ],
+      "answer": 3,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "A clerk asks for a document, but yours is in another language. What do you say?",
+      "choices": [
+        "I don't like documents.",
+        "I have it, but it's in Vietnamese. Is that a problem?",
+        "You should learn Vietnamese."
+      ],
+      "answer": 1,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Ask about language support",
+      "body": "Public schools in the US offer free help to students who are learning English. You can also ask for an interpreter at meetings.",
+      "lineId": "l9"
+    },
+    {
+      "title": "What to bring",
+      "body": "Lists differ from place to place, but schools often ask for proof of address, proof of age and vaccination records. Call first to check.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "List the documents you have at home, in English.",
+    "Practice asking: \"Will that do?\" and \"Is that a problem?\""
+  ],
+  "retell": {
+    "prompt": "Tell your daughter about your visit to the school.",
+    "keyPoints": [
+      "proof of address",
+      "records from Vietnam translated",
+      "a language teacher in the first week",
+      "start on Monday"
+    ]
+  },
+  "investigation": [
+    "Look up what one school near you needs for enrollment.",
+    "Learn the English names of five official documents."
+  ],
+  "related": [
+    "signing-a-lease",
+    "academic-advisor"
+  ],
+  "nextChallenge": "college-costs-talk",
+  "durationMs": 64360
+}

@@ -1,0 +1,786 @@
+{
+  "id": "video-call-grandma",
+  "title": "Can You Hear Me, Grandma?",
+  "level": "beginner",
+  "topicId": "phone-online",
+  "summary": "Helping a grandmother with the sound and camera on a video call.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A video call between a student and his grandmother."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "grandson",
+      "name": "Mateo",
+      "voice": "en-US-GuyNeural",
+      "role": "Grandson"
+    },
+    {
+      "id": "grandma",
+      "name": "Rosa",
+      "voice": "en-US-JennyNeural",
+      "role": "Grandmother"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "grandson",
+      "text": "Hi, Grandma! Can you hear me?",
+      "startMs": 30,
+      "endMs": 1590,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 30,
+          "endMs": 230
+        },
+        {
+          "text": "Grandma!",
+          "startMs": 230,
+          "endMs": 790
+        },
+        {
+          "text": "Can",
+          "startMs": 830,
+          "endMs": 1070
+        },
+        {
+          "text": "you",
+          "startMs": 1070,
+          "endMs": 1190
+        },
+        {
+          "text": "hear",
+          "startMs": 1190,
+          "endMs": 1350
+        },
+        {
+          "text": "me?",
+          "startMs": 1350,
+          "endMs": 1590
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "grandma",
+      "text": "Mateo? I can hear you, but I can't see you.",
+      "startMs": 2400,
+      "endMs": 6214,
+      "words": [
+        {
+          "text": "Mateo?",
+          "startMs": 2400,
+          "endMs": 2960
+        },
+        {
+          "text": "I",
+          "startMs": 3695,
+          "endMs": 3855
+        },
+        {
+          "text": "can",
+          "startMs": 3855,
+          "endMs": 4015
+        },
+        {
+          "text": "hear",
+          "startMs": 4015,
+          "endMs": 4215
+        },
+        {
+          "text": "you,",
+          "startMs": 4215,
+          "endMs": 4615
+        },
+        {
+          "text": "but",
+          "startMs": 4615,
+          "endMs": 5015
+        },
+        {
+          "text": "I",
+          "startMs": 5055,
+          "endMs": 5215
+        },
+        {
+          "text": "can't",
+          "startMs": 5215,
+          "endMs": 5495
+        },
+        {
+          "text": "see",
+          "startMs": 5495,
+          "endMs": 5615
+        },
+        {
+          "text": "you.",
+          "startMs": 5615,
+          "endMs": 6214
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "grandson",
+      "text": "Touch the screen. Do you see a little camera?",
+      "key": true,
+      "startMs": 6673,
+      "endMs": 8873,
+      "words": [
+        {
+          "text": "Touch",
+          "startMs": 6673,
+          "endMs": 6873
+        },
+        {
+          "text": "the",
+          "startMs": 6873,
+          "endMs": 6993
+        },
+        {
+          "text": "screen.",
+          "startMs": 6993,
+          "endMs": 7513
+        },
+        {
+          "text": "Do",
+          "startMs": 7873,
+          "endMs": 7993
+        },
+        {
+          "text": "you",
+          "startMs": 7993,
+          "endMs": 8113
+        },
+        {
+          "text": "see",
+          "startMs": 8113,
+          "endMs": 8233
+        },
+        {
+          "text": "a",
+          "startMs": 8233,
+          "endMs": 8273
+        },
+        {
+          "text": "little",
+          "startMs": 8273,
+          "endMs": 8513
+        },
+        {
+          "text": "camera?",
+          "startMs": 8513,
+          "endMs": 8873
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "grandma",
+      "text": "Yes. There's a red line on it.",
+      "startMs": 9450,
+      "endMs": 11930,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 9450,
+          "endMs": 10170
+        },
+        {
+          "text": "There's",
+          "startMs": 10290,
+          "endMs": 10610
+        },
+        {
+          "text": "a",
+          "startMs": 10610,
+          "endMs": 10730
+        },
+        {
+          "text": "red",
+          "startMs": 10730,
+          "endMs": 11090
+        },
+        {
+          "text": "line",
+          "startMs": 11090,
+          "endMs": 11370
+        },
+        {
+          "text": "on",
+          "startMs": 11370,
+          "endMs": 11530
+        },
+        {
+          "text": "it.",
+          "startMs": 11530,
+          "endMs": 11930
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "grandson",
+      "text": "Tap it once. The red line will go away.",
+      "key": true,
+      "startMs": 12400,
+      "endMs": 14920,
+      "words": [
+        {
+          "text": "Tap",
+          "startMs": 12400,
+          "endMs": 12640
+        },
+        {
+          "text": "it",
+          "startMs": 12640,
+          "endMs": 12720
+        },
+        {
+          "text": "once.",
+          "startMs": 12720,
+          "endMs": 13280
+        },
+        {
+          "text": "The",
+          "startMs": 13640,
+          "endMs": 13800
+        },
+        {
+          "text": "red",
+          "startMs": 13800,
+          "endMs": 13960
+        },
+        {
+          "text": "line",
+          "startMs": 13960,
+          "endMs": 14240
+        },
+        {
+          "text": "will",
+          "startMs": 14240,
+          "endMs": 14399
+        },
+        {
+          "text": "go",
+          "startMs": 14399,
+          "endMs": 14600
+        },
+        {
+          "text": "away.",
+          "startMs": 14600,
+          "endMs": 14920
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "grandma",
+      "text": "Oh, there you are! You look so thin. Are you eating?",
+      "direction": "excited",
+      "startMs": 15643,
+      "endMs": 19923,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 15643,
+          "endMs": 15843
+        },
+        {
+          "text": "there",
+          "startMs": 15843,
+          "endMs": 16083
+        },
+        {
+          "text": "you",
+          "startMs": 16083,
+          "endMs": 16243
+        },
+        {
+          "text": "are!",
+          "startMs": 16243,
+          "endMs": 16803
+        },
+        {
+          "text": "You",
+          "startMs": 16883,
+          "endMs": 17123
+        },
+        {
+          "text": "look",
+          "startMs": 17123,
+          "endMs": 17283
+        },
+        {
+          "text": "so",
+          "startMs": 17283,
+          "endMs": 17683
+        },
+        {
+          "text": "thin.",
+          "startMs": 17683,
+          "endMs": 18322
+        },
+        {
+          "text": "Are",
+          "startMs": 18723,
+          "endMs": 18922
+        },
+        {
+          "text": "you",
+          "startMs": 18922,
+          "endMs": 19083
+        },
+        {
+          "text": "eating?",
+          "startMs": 19083,
+          "endMs": 19923
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "grandson",
+      "text": "Yes, Grandma. But now I can only see the ceiling.",
+      "direction": "laughing",
+      "startMs": 20300,
+      "endMs": 23259,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 20300,
+          "endMs": 20620
+        },
+        {
+          "text": "Grandma.",
+          "startMs": 20620,
+          "endMs": 21300
+        },
+        {
+          "text": "But",
+          "startMs": 21540,
+          "endMs": 21700
+        },
+        {
+          "text": "now",
+          "startMs": 21700,
+          "endMs": 21900
+        },
+        {
+          "text": "I",
+          "startMs": 21900,
+          "endMs": 21980
+        },
+        {
+          "text": "can",
+          "startMs": 21980,
+          "endMs": 22140
+        },
+        {
+          "text": "only",
+          "startMs": 22140,
+          "endMs": 22380
+        },
+        {
+          "text": "see",
+          "startMs": 22380,
+          "endMs": 22579
+        },
+        {
+          "text": "the",
+          "startMs": 22579,
+          "endMs": 22739
+        },
+        {
+          "text": "ceiling.",
+          "startMs": 22739,
+          "endMs": 23259
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "grandma",
+      "text": "The ceiling? Why?",
+      "startMs": 23783,
+      "endMs": 25343,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 23783,
+          "endMs": 23903
+        },
+        {
+          "text": "ceiling?",
+          "startMs": 23903,
+          "endMs": 24743
+        },
+        {
+          "text": "Why?",
+          "startMs": 24863,
+          "endMs": 25343
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "grandson",
+      "text": "Your phone is lying on the table. Hold it up in front of your face.",
+      "key": true,
+      "startMs": 26153,
+      "endMs": 29313,
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 26153,
+          "endMs": 26353
+        },
+        {
+          "text": "phone",
+          "startMs": 26353,
+          "endMs": 26553
+        },
+        {
+          "text": "is",
+          "startMs": 26553,
+          "endMs": 26673
+        },
+        {
+          "text": "lying",
+          "startMs": 26673,
+          "endMs": 26953
+        },
+        {
+          "text": "on",
+          "startMs": 26953,
+          "endMs": 27033
+        },
+        {
+          "text": "the",
+          "startMs": 27033,
+          "endMs": 27153
+        },
+        {
+          "text": "table.",
+          "startMs": 27153,
+          "endMs": 27713
+        },
+        {
+          "text": "Hold",
+          "startMs": 27793,
+          "endMs": 28033
+        },
+        {
+          "text": "it",
+          "startMs": 28033,
+          "endMs": 28113
+        },
+        {
+          "text": "up",
+          "startMs": 28113,
+          "endMs": 28233
+        },
+        {
+          "text": "in",
+          "startMs": 28233,
+          "endMs": 28313
+        },
+        {
+          "text": "front",
+          "startMs": 28313,
+          "endMs": 28512
+        },
+        {
+          "text": "of",
+          "startMs": 28512,
+          "endMs": 28592
+        },
+        {
+          "text": "your",
+          "startMs": 28592,
+          "endMs": 28753
+        },
+        {
+          "text": "face.",
+          "startMs": 28753,
+          "endMs": 29313
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "grandma",
+      "text": "Like this? Is that better?",
+      "startMs": 29770,
+      "endMs": 31930,
+      "words": [
+        {
+          "text": "Like",
+          "startMs": 29770,
+          "endMs": 30050
+        },
+        {
+          "text": "this?",
+          "startMs": 30050,
+          "endMs": 30650
+        },
+        {
+          "text": "Is",
+          "startMs": 31050,
+          "endMs": 31250
+        },
+        {
+          "text": "that",
+          "startMs": 31250,
+          "endMs": 31410
+        },
+        {
+          "text": "better?",
+          "startMs": 31410,
+          "endMs": 31930
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "grandson",
+      "text": "Much better. Now I can see your beautiful smile.",
+      "key": true,
+      "startMs": 32453,
+      "endMs": 35412,
+      "words": [
+        {
+          "text": "Much",
+          "startMs": 32453,
+          "endMs": 32733
+        },
+        {
+          "text": "better.",
+          "startMs": 32733,
+          "endMs": 33373
+        },
+        {
+          "text": "Now",
+          "startMs": 33453,
+          "endMs": 33813
+        },
+        {
+          "text": "I",
+          "startMs": 33813,
+          "endMs": 33893
+        },
+        {
+          "text": "can",
+          "startMs": 33893,
+          "endMs": 34053
+        },
+        {
+          "text": "see",
+          "startMs": 34053,
+          "endMs": 34293
+        },
+        {
+          "text": "your",
+          "startMs": 34293,
+          "endMs": 34452
+        },
+        {
+          "text": "beautiful",
+          "startMs": 34452,
+          "endMs": 34852
+        },
+        {
+          "text": "smile.",
+          "startMs": 34852,
+          "endMs": 35412
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "grandma",
+      "text": "Good. Now show me your refrigerator!",
+      "startMs": 35937,
+      "endMs": 38776,
+      "words": [
+        {
+          "text": "Good.",
+          "startMs": 35937,
+          "endMs": 36457
+        },
+        {
+          "text": "Now",
+          "startMs": 36577,
+          "endMs": 37137
+        },
+        {
+          "text": "show",
+          "startMs": 37137,
+          "endMs": 37497
+        },
+        {
+          "text": "me",
+          "startMs": 37497,
+          "endMs": 37577
+        },
+        {
+          "text": "your",
+          "startMs": 37577,
+          "endMs": 37737
+        },
+        {
+          "text": "refrigerator!",
+          "startMs": 37737,
+          "endMs": 38776
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Give simple instructions",
+    "Say what you can and can't see or hear",
+    "Be patient and kind on a call"
+  ],
+  "preListening": [
+    "Who do you call on video most often?",
+    "What problems do people have on video calls?"
+  ],
+  "opinions": [
+    "Video calls are better than normal calls.",
+    "Older people learn new technology quickly.",
+    "Grandmothers always ask about food."
+  ],
+  "vocabulary": [
+    {
+      "term": "camera",
+      "meaning": "The part of a phone that takes pictures and video.",
+      "example": "Do you see a little camera?",
+      "kind": "word"
+    },
+    {
+      "term": "tap",
+      "meaning": "Touch quickly and lightly.",
+      "example": "Tap it once.",
+      "kind": "word"
+    },
+    {
+      "term": "go away",
+      "meaning": "Disappear.",
+      "example": "The red line will go away.",
+      "kind": "phrase"
+    },
+    {
+      "term": "thin",
+      "meaning": "Not fat; having little body weight.",
+      "example": "You look so thin.",
+      "kind": "word"
+    },
+    {
+      "term": "ceiling",
+      "meaning": "The top of a room, above your head.",
+      "example": "But now I can only see the ceiling.",
+      "kind": "word"
+    },
+    {
+      "term": "hold it up",
+      "meaning": "Lift it and keep it high.",
+      "example": "Hold it up in front of your face.",
+      "kind": "phrase"
+    },
+    {
+      "term": "there you are",
+      "meaning": "Said when you finally see someone.",
+      "example": "Oh, there you are!",
+      "kind": "idiom"
+    },
+    {
+      "term": "Like this?",
+      "meaning": "Am I doing it the right way?",
+      "example": "Like this?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is on the camera picture at first?",
+      "choices": [
+        "A green light",
+        "A smile",
+        "A number",
+        "A red line"
+      ],
+      "answer": 3,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Where was Grandma's phone?",
+      "choices": [
+        "On the table",
+        "In her hand",
+        "On the wall",
+        "In her bag"
+      ],
+      "answer": 0,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "What does Grandma want to see at the end?",
+      "choices": [
+        "His school",
+        "His refrigerator",
+        "His friends",
+        "His ceiling"
+      ],
+      "answer": 1,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "On a call, someone holds the phone up and asks, \"Is that better?\" You can see them now. What do you say?",
+      "choices": [
+        "Tap it once.",
+        "I'm eating dinner.",
+        "Much better. Now I can see you."
+      ],
+      "answer": 2,
+      "lineId": "l10",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "One step at a time",
+      "body": "When you help someone with a phone, give one short instruction, then wait: \"Touch the screen.\" \"Tap it once.\"",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Give someone three instructions for using a phone app, one at a time.",
+    "Start a call with \"Can you hear me? Can you see me?\""
+  ],
+  "retell": {
+    "prompt": "Tell your sister about your call with Grandma.",
+    "keyPoints": [
+      "couldn't see me",
+      "tap the camera",
+      "the phone was on the table",
+      "show me your refrigerator"
+    ]
+  },
+  "investigation": [
+    "Find the English names of the buttons in a video call app.",
+    "Call a relative and use one English phrase from this lesson."
+  ],
+  "related": [
+    "talking-about-family",
+    "printer-help"
+  ],
+  "nextChallenge": "tech-support-call",
+  "durationMs": 38573
+}

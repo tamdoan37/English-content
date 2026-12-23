@@ -1,0 +1,1108 @@
+{
+  "id": "marketplace-meetup",
+  "title": "Is This Still Available?",
+  "level": "intermediate",
+  "topicId": "phone-online",
+  "summary": "Buying a used desk online: condition, price and a safe place to meet.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "A phone call between a buyer and a seller about an online listing."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "buyer",
+      "name": "Zara",
+      "voice": "en-US-JennyNeural",
+      "role": "Buyer"
+    },
+    {
+      "id": "seller",
+      "name": "Neil",
+      "voice": "en-US-DavisNeural",
+      "role": "Seller"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "buyer",
+      "text": "Hi, I'm calling about the desk you posted online. Is it still available?",
+      "key": true,
+      "startMs": 70,
+      "endMs": 4150,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 70,
+          "endMs": 110
+        },
+        {
+          "text": "I'm",
+          "startMs": 110,
+          "endMs": 590
+        },
+        {
+          "text": "calling",
+          "startMs": 590,
+          "endMs": 870
+        },
+        {
+          "text": "about",
+          "startMs": 870,
+          "endMs": 1070
+        },
+        {
+          "text": "the",
+          "startMs": 1070,
+          "endMs": 1190
+        },
+        {
+          "text": "desk",
+          "startMs": 1190,
+          "endMs": 1470
+        },
+        {
+          "text": "you",
+          "startMs": 1470,
+          "endMs": 1590
+        },
+        {
+          "text": "posted",
+          "startMs": 1590,
+          "endMs": 1990
+        },
+        {
+          "text": "online.",
+          "startMs": 1990,
+          "endMs": 2829
+        },
+        {
+          "text": "Is",
+          "startMs": 2829,
+          "endMs": 3110
+        },
+        {
+          "text": "it",
+          "startMs": 3110,
+          "endMs": 3270
+        },
+        {
+          "text": "still",
+          "startMs": 3270,
+          "endMs": 3510
+        },
+        {
+          "text": "available?",
+          "startMs": 3510,
+          "endMs": 4150
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "seller",
+      "text": "It sure is. You're the third person to call today, though.",
+      "startMs": 4753,
+      "endMs": 8152,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 4753,
+          "endMs": 4993
+        },
+        {
+          "text": "sure",
+          "startMs": 4993,
+          "endMs": 5313
+        },
+        {
+          "text": "is.",
+          "startMs": 5313,
+          "endMs": 5753
+        },
+        {
+          "text": "You're",
+          "startMs": 5753,
+          "endMs": 6153
+        },
+        {
+          "text": "the",
+          "startMs": 6153,
+          "endMs": 6313
+        },
+        {
+          "text": "third",
+          "startMs": 6313,
+          "endMs": 6712
+        },
+        {
+          "text": "person",
+          "startMs": 6712,
+          "endMs": 7072
+        },
+        {
+          "text": "to",
+          "startMs": 7072,
+          "endMs": 7152
+        },
+        {
+          "text": "call",
+          "startMs": 7152,
+          "endMs": 7433
+        },
+        {
+          "text": "today,",
+          "startMs": 7433,
+          "endMs": 7713
+        },
+        {
+          "text": "though.",
+          "startMs": 7713,
+          "endMs": 8152
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "buyer",
+      "text": "What kind of condition is it in? The photos were a bit dark.",
+      "key": true,
+      "startMs": 8783,
+      "endMs": 11943,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 8783,
+          "endMs": 8943
+        },
+        {
+          "text": "kind",
+          "startMs": 8943,
+          "endMs": 9103
+        },
+        {
+          "text": "of",
+          "startMs": 9103,
+          "endMs": 9183
+        },
+        {
+          "text": "condition",
+          "startMs": 9183,
+          "endMs": 9583
+        },
+        {
+          "text": "is",
+          "startMs": 9583,
+          "endMs": 9703
+        },
+        {
+          "text": "it",
+          "startMs": 9703,
+          "endMs": 9823
+        },
+        {
+          "text": "in?",
+          "startMs": 9823,
+          "endMs": 10183
+        },
+        {
+          "text": "The",
+          "startMs": 10503,
+          "endMs": 10703
+        },
+        {
+          "text": "photos",
+          "startMs": 10703,
+          "endMs": 11023
+        },
+        {
+          "text": "were",
+          "startMs": 11023,
+          "endMs": 11182
+        },
+        {
+          "text": "a",
+          "startMs": 11182,
+          "endMs": 11222
+        },
+        {
+          "text": "bit",
+          "startMs": 11222,
+          "endMs": 11383
+        },
+        {
+          "text": "dark.",
+          "startMs": 11383,
+          "endMs": 11943
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "seller",
+      "text": "It's in great shape. To be fair, there's one scratch on the left side.",
+      "startMs": 12520,
+      "endMs": 16840,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 12520,
+          "endMs": 12800
+        },
+        {
+          "text": "in",
+          "startMs": 12800,
+          "endMs": 12960
+        },
+        {
+          "text": "great",
+          "startMs": 12960,
+          "endMs": 13320
+        },
+        {
+          "text": "shape.",
+          "startMs": 13320,
+          "endMs": 14000
+        },
+        {
+          "text": "To",
+          "startMs": 14040,
+          "endMs": 14200
+        },
+        {
+          "text": "be",
+          "startMs": 14200,
+          "endMs": 14360
+        },
+        {
+          "text": "fair,",
+          "startMs": 14360,
+          "endMs": 14920
+        },
+        {
+          "text": "there's",
+          "startMs": 14920,
+          "endMs": 15199
+        },
+        {
+          "text": "one",
+          "startMs": 15199,
+          "endMs": 15480
+        },
+        {
+          "text": "scratch",
+          "startMs": 15480,
+          "endMs": 15880
+        },
+        {
+          "text": "on",
+          "startMs": 15880,
+          "endMs": 15960
+        },
+        {
+          "text": "the",
+          "startMs": 15960,
+          "endMs": 16120
+        },
+        {
+          "text": "left",
+          "startMs": 16120,
+          "endMs": 16359
+        },
+        {
+          "text": "side.",
+          "startMs": 16359,
+          "endMs": 16840
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "buyer",
+      "text": "Thanks for being upfront. How wide is it? It has to fit under my window.",
+      "startMs": 17430,
+      "endMs": 21790,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 17430,
+          "endMs": 17710
+        },
+        {
+          "text": "for",
+          "startMs": 17710,
+          "endMs": 17830
+        },
+        {
+          "text": "being",
+          "startMs": 17830,
+          "endMs": 18070
+        },
+        {
+          "text": "upfront.",
+          "startMs": 18070,
+          "endMs": 18750
+        },
+        {
+          "text": "How",
+          "startMs": 18870,
+          "endMs": 19190
+        },
+        {
+          "text": "wide",
+          "startMs": 19190,
+          "endMs": 19470
+        },
+        {
+          "text": "is",
+          "startMs": 19470,
+          "endMs": 19590
+        },
+        {
+          "text": "it?",
+          "startMs": 19590,
+          "endMs": 19910
+        },
+        {
+          "text": "It",
+          "startMs": 20030,
+          "endMs": 20269
+        },
+        {
+          "text": "has",
+          "startMs": 20269,
+          "endMs": 20590
+        },
+        {
+          "text": "to",
+          "startMs": 20590,
+          "endMs": 20670
+        },
+        {
+          "text": "fit",
+          "startMs": 20670,
+          "endMs": 20869
+        },
+        {
+          "text": "under",
+          "startMs": 20869,
+          "endMs": 21110
+        },
+        {
+          "text": "my",
+          "startMs": 21110,
+          "endMs": 21269
+        },
+        {
+          "text": "window.",
+          "startMs": 21269,
+          "endMs": 21790
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "seller",
+      "text": "Four feet. Let me double-check. No, sorry, make that four and a half.",
+      "startMs": 22420,
+      "endMs": 28740,
+      "words": [
+        {
+          "text": "Four",
+          "startMs": 22420,
+          "endMs": 22900
+        },
+        {
+          "text": "feet.",
+          "startMs": 22900,
+          "endMs": 23500
+        },
+        {
+          "text": "Let",
+          "startMs": 23700,
+          "endMs": 24100
+        },
+        {
+          "text": "me",
+          "startMs": 24100,
+          "endMs": 24340
+        },
+        {
+          "text": "double-check.",
+          "startMs": 24340,
+          "endMs": 25179
+        },
+        {
+          "text": "No,",
+          "startMs": 25739,
+          "endMs": 26299
+        },
+        {
+          "text": "sorry,",
+          "startMs": 26339,
+          "endMs": 26940
+        },
+        {
+          "text": "make",
+          "startMs": 26980,
+          "endMs": 27260
+        },
+        {
+          "text": "that",
+          "startMs": 27260,
+          "endMs": 27500
+        },
+        {
+          "text": "four",
+          "startMs": 27500,
+          "endMs": 27900
+        },
+        {
+          "text": "and",
+          "startMs": 27900,
+          "endMs": 28020
+        },
+        {
+          "text": "a",
+          "startMs": 28020,
+          "endMs": 28100
+        },
+        {
+          "text": "half.",
+          "startMs": 28100,
+          "endMs": 28740
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "buyer",
+      "text": "That'll just fit. Would you take sixty for it?",
+      "startMs": 29330,
+      "endMs": 32169,
+      "words": [
+        {
+          "text": "That'll",
+          "startMs": 29330,
+          "endMs": 29690
+        },
+        {
+          "text": "just",
+          "startMs": 29690,
+          "endMs": 29850
+        },
+        {
+          "text": "fit.",
+          "startMs": 29850,
+          "endMs": 30250
+        },
+        {
+          "text": "Would",
+          "startMs": 30770,
+          "endMs": 31010
+        },
+        {
+          "text": "you",
+          "startMs": 31010,
+          "endMs": 31130
+        },
+        {
+          "text": "take",
+          "startMs": 31130,
+          "endMs": 31370
+        },
+        {
+          "text": "sixty",
+          "startMs": 31370,
+          "endMs": 31729
+        },
+        {
+          "text": "for",
+          "startMs": 31729,
+          "endMs": 31930
+        },
+        {
+          "text": "it?",
+          "startMs": 31930,
+          "endMs": 32169
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "seller",
+      "text": "I'm asking eighty. I could do seventy if you pick it up this weekend.",
+      "startMs": 32680,
+      "endMs": 36880,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 32680,
+          "endMs": 32960
+        },
+        {
+          "text": "asking",
+          "startMs": 32960,
+          "endMs": 33360
+        },
+        {
+          "text": "eighty.",
+          "startMs": 33360,
+          "endMs": 34000
+        },
+        {
+          "text": "I",
+          "startMs": 34120,
+          "endMs": 34320
+        },
+        {
+          "text": "could",
+          "startMs": 34320,
+          "endMs": 34480
+        },
+        {
+          "text": "do",
+          "startMs": 34480,
+          "endMs": 34640
+        },
+        {
+          "text": "seventy",
+          "startMs": 34640,
+          "endMs": 35200
+        },
+        {
+          "text": "if",
+          "startMs": 35200,
+          "endMs": 35360
+        },
+        {
+          "text": "you",
+          "startMs": 35360,
+          "endMs": 35519
+        },
+        {
+          "text": "pick",
+          "startMs": 35519,
+          "endMs": 35720
+        },
+        {
+          "text": "it",
+          "startMs": 35720,
+          "endMs": 35800
+        },
+        {
+          "text": "up",
+          "startMs": 35800,
+          "endMs": 35959
+        },
+        {
+          "text": "this",
+          "startMs": 35959,
+          "endMs": 36160
+        },
+        {
+          "text": "weekend.",
+          "startMs": 36160,
+          "endMs": 36880
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "buyer",
+      "text": "Seventy works for me. Could we meet somewhere public? I hope you don't mind.",
+      "key": true,
+      "startMs": 37470,
+      "endMs": 42550,
+      "words": [
+        {
+          "text": "Seventy",
+          "startMs": 37470,
+          "endMs": 37950
+        },
+        {
+          "text": "works",
+          "startMs": 37950,
+          "endMs": 38230
+        },
+        {
+          "text": "for",
+          "startMs": 38230,
+          "endMs": 38390
+        },
+        {
+          "text": "me.",
+          "startMs": 38390,
+          "endMs": 39070
+        },
+        {
+          "text": "Could",
+          "startMs": 39190,
+          "endMs": 39469
+        },
+        {
+          "text": "we",
+          "startMs": 39469,
+          "endMs": 39630
+        },
+        {
+          "text": "meet",
+          "startMs": 39630,
+          "endMs": 39909
+        },
+        {
+          "text": "somewhere",
+          "startMs": 39909,
+          "endMs": 40389
+        },
+        {
+          "text": "public?",
+          "startMs": 40389,
+          "endMs": 41190
+        },
+        {
+          "text": "I",
+          "startMs": 41429,
+          "endMs": 41590
+        },
+        {
+          "text": "hope",
+          "startMs": 41590,
+          "endMs": 41750
+        },
+        {
+          "text": "you",
+          "startMs": 41750,
+          "endMs": 41870
+        },
+        {
+          "text": "don't",
+          "startMs": 41870,
+          "endMs": 42070
+        },
+        {
+          "text": "mind.",
+          "startMs": 42070,
+          "endMs": 42550
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "seller",
+      "text": "Not at all. How about the parking lot at the police station? A lot of people meet there.",
+      "startMs": 43167,
+      "endMs": 49047,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 43167,
+          "endMs": 43527
+        },
+        {
+          "text": "at",
+          "startMs": 43527,
+          "endMs": 43607
+        },
+        {
+          "text": "all.",
+          "startMs": 43607,
+          "endMs": 44327
+        },
+        {
+          "text": "How",
+          "startMs": 44407,
+          "endMs": 44807
+        },
+        {
+          "text": "about",
+          "startMs": 44807,
+          "endMs": 45047
+        },
+        {
+          "text": "the",
+          "startMs": 45047,
+          "endMs": 45167
+        },
+        {
+          "text": "parking",
+          "startMs": 45167,
+          "endMs": 45567
+        },
+        {
+          "text": "lot",
+          "startMs": 45567,
+          "endMs": 45807
+        },
+        {
+          "text": "at",
+          "startMs": 45807,
+          "endMs": 45886
+        },
+        {
+          "text": "the",
+          "startMs": 45886,
+          "endMs": 46006
+        },
+        {
+          "text": "police",
+          "startMs": 46006,
+          "endMs": 46327
+        },
+        {
+          "text": "station?",
+          "startMs": 46327,
+          "endMs": 47006
+        },
+        {
+          "text": "A",
+          "startMs": 47087,
+          "endMs": 47247
+        },
+        {
+          "text": "lot",
+          "startMs": 47247,
+          "endMs": 47567
+        },
+        {
+          "text": "of",
+          "startMs": 47567,
+          "endMs": 47727
+        },
+        {
+          "text": "people",
+          "startMs": 47727,
+          "endMs": 48087
+        },
+        {
+          "text": "meet",
+          "startMs": 48087,
+          "endMs": 48287
+        },
+        {
+          "text": "there.",
+          "startMs": 48287,
+          "endMs": 49047
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "buyer",
+      "text": "Perfect. Saturday at ten? And I'd like to look it over before I pay.",
+      "key": true,
+      "startMs": 49477,
+      "endMs": 53316,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 49477,
+          "endMs": 50237
+        },
+        {
+          "text": "Saturday",
+          "startMs": 50317,
+          "endMs": 50837
+        },
+        {
+          "text": "at",
+          "startMs": 50837,
+          "endMs": 50917
+        },
+        {
+          "text": "ten?",
+          "startMs": 50917,
+          "endMs": 51357
+        },
+        {
+          "text": "And",
+          "startMs": 51517,
+          "endMs": 51677
+        },
+        {
+          "text": "I'd",
+          "startMs": 51677,
+          "endMs": 51796
+        },
+        {
+          "text": "like",
+          "startMs": 51796,
+          "endMs": 51997
+        },
+        {
+          "text": "to",
+          "startMs": 51997,
+          "endMs": 52077
+        },
+        {
+          "text": "look",
+          "startMs": 52077,
+          "endMs": 52236
+        },
+        {
+          "text": "it",
+          "startMs": 52236,
+          "endMs": 52316
+        },
+        {
+          "text": "over",
+          "startMs": 52316,
+          "endMs": 52517
+        },
+        {
+          "text": "before",
+          "startMs": 52517,
+          "endMs": 52876
+        },
+        {
+          "text": "I",
+          "startMs": 52876,
+          "endMs": 52916
+        },
+        {
+          "text": "pay.",
+          "startMs": 52916,
+          "endMs": 53316
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "seller",
+      "text": "Of course. Bring a friend, too. It's heavier than it looks!",
+      "startMs": 53973,
+      "endMs": 58573,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 53973,
+          "endMs": 54213
+        },
+        {
+          "text": "course.",
+          "startMs": 54213,
+          "endMs": 55013
+        },
+        {
+          "text": "Bring",
+          "startMs": 55133,
+          "endMs": 55493
+        },
+        {
+          "text": "a",
+          "startMs": 55493,
+          "endMs": 55573
+        },
+        {
+          "text": "friend,",
+          "startMs": 55573,
+          "endMs": 55973
+        },
+        {
+          "text": "too.",
+          "startMs": 55973,
+          "endMs": 56613
+        },
+        {
+          "text": "It's",
+          "startMs": 56772,
+          "endMs": 57133
+        },
+        {
+          "text": "heavier",
+          "startMs": 57133,
+          "endMs": 57652
+        },
+        {
+          "text": "than",
+          "startMs": 57652,
+          "endMs": 57812
+        },
+        {
+          "text": "it",
+          "startMs": 57812,
+          "endMs": 57933
+        },
+        {
+          "text": "looks!",
+          "startMs": 57933,
+          "endMs": 58573
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask about condition and size",
+    "Make a polite lower offer",
+    "Arrange a safe meeting"
+  ],
+  "preListening": [
+    "Have you ever bought something used? How did it go?",
+    "What questions would you ask before you buy?"
+  ],
+  "opinions": [
+    "Used furniture is better than new, cheap furniture.",
+    "It's rude to offer less than the price.",
+    "Meeting strangers from the internet is always risky."
+  ],
+  "vocabulary": [
+    {
+      "term": "available",
+      "meaning": "Free to buy or use.",
+      "example": "Is it still available?",
+      "kind": "word"
+    },
+    {
+      "term": "posted",
+      "meaning": "Put on a website.",
+      "example": "Hi, I'm calling about the desk you posted online.",
+      "kind": "word"
+    },
+    {
+      "term": "condition",
+      "meaning": "How good or bad something looks and works.",
+      "example": "What kind of condition is it in?",
+      "kind": "word"
+    },
+    {
+      "term": "scratch",
+      "meaning": "A thin line or mark on a surface.",
+      "example": "To be fair, there's one scratch on the left side.",
+      "kind": "word"
+    },
+    {
+      "term": "double-check",
+      "meaning": "Look again to be sure.",
+      "example": "Let me double-check.",
+      "kind": "word"
+    },
+    {
+      "term": "pick it up",
+      "meaning": "Come and get it.",
+      "example": "I could do seventy if you pick it up this weekend.",
+      "kind": "phrase"
+    },
+    {
+      "term": "public",
+      "meaning": "Where many people can go.",
+      "example": "Could we meet somewhere public?",
+      "kind": "word"
+    },
+    {
+      "term": "look it over",
+      "meaning": "Check it carefully.",
+      "example": "And I'd like to look it over before I pay.",
+      "kind": "phrase"
+    },
+    {
+      "term": "in great shape",
+      "meaning": "In very good condition.",
+      "example": "It's in great shape.",
+      "kind": "idiom"
+    },
+    {
+      "term": "upfront",
+      "meaning": "Honest from the start.",
+      "example": "Thanks for being upfront.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is wrong with the desk?",
+      "choices": [
+        "It has a broken leg",
+        "It's too dark",
+        "It's missing a drawer",
+        "It has one scratch"
+      ],
+      "answer": 3,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "How wide is the desk?",
+      "choices": [
+        "Four and a half feet",
+        "Four feet",
+        "Five and a half feet",
+        "Fourteen feet"
+      ],
+      "answer": 0,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "How much will Zara pay?",
+      "choices": [
+        "Sixty dollars",
+        "Seventy dollars",
+        "Eighty dollars",
+        "Seventeen dollars"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "Where will they meet?",
+      "choices": [
+        "At Neil's house",
+        "At a furniture store",
+        "In a police station parking lot",
+        "At Zara's window"
+      ],
+      "answer": 2,
+      "lineId": "l10"
+    },
+    {
+      "id": "q5",
+      "question": "A seller says, \"I could do seventy if you pick it up this weekend.\" You agree. What do you say?",
+      "choices": [
+        "I'm seventy years old.",
+        "Would you take ninety?",
+        "Seventy works for me."
+      ],
+      "answer": 2,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Meet somewhere safe",
+      "body": "Many towns offer a \"safe exchange\" spot, often near a police station. Good sellers won't mind if you ask.",
+      "lineId": "l9"
+    },
+    {
+      "title": "Making an offer",
+      "body": "\"Would you take sixty for it?\" is a friendly way to offer less. Sellers often answer with a price in the middle.",
+      "lineId": "l7"
+    }
+  ],
+  "postListening": [
+    "Describe the condition of something you own as if you were selling it.",
+    "Practice an offer: \"Would you take… for it?\""
+  ],
+  "retell": {
+    "prompt": "Tell your roommate about the desk you're buying.",
+    "keyPoints": [
+      "one scratch on the left side",
+      "four and a half feet wide",
+      "seventy dollars",
+      "meet at the police station parking lot"
+    ]
+  },
+  "investigation": [
+    "Read one online listing in English and note the words for condition.",
+    "Find out whether your town has a safe exchange spot."
+  ],
+  "related": [
+    "price-match",
+    "farmers-market"
+  ],
+  "nextChallenge": "canceling-a-subscription",
+  "durationMs": 58663
+}

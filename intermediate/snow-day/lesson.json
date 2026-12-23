@@ -1,0 +1,1335 @@
+{
+  "id": "snow-day",
+  "title": "School's Closed!",
+  "level": "intermediate",
+  "topicId": "nature-pets",
+  "summary": "Snow closes the school, and two parents work out who stays home.",
+  "sceneKey": "apartment_window",
+  "scene": {
+    "description": "A kitchen at six in the morning, with deep snow outside the window."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "mom",
+      "name": "Anneke",
+      "voice": "en-US-AriaNeural",
+      "role": "Mother"
+    },
+    {
+      "id": "dad",
+      "name": "Joaquin",
+      "voice": "en-US-GuyNeural",
+      "role": "Father"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "dad",
+      "text": "Wake up. The school just texted. It's a snow day.",
+      "startMs": 30,
+      "endMs": 3510,
+      "words": [
+        {
+          "text": "Wake",
+          "startMs": 30,
+          "endMs": 350
+        },
+        {
+          "text": "up.",
+          "startMs": 350,
+          "endMs": 830
+        },
+        {
+          "text": "The",
+          "startMs": 870,
+          "endMs": 1030
+        },
+        {
+          "text": "school",
+          "startMs": 1030,
+          "endMs": 1390
+        },
+        {
+          "text": "just",
+          "startMs": 1390,
+          "endMs": 1670
+        },
+        {
+          "text": "texted.",
+          "startMs": 1670,
+          "endMs": 2309
+        },
+        {
+          "text": "It's",
+          "startMs": 2469,
+          "endMs": 2710
+        },
+        {
+          "text": "a",
+          "startMs": 2710,
+          "endMs": 2750
+        },
+        {
+          "text": "snow",
+          "startMs": 2750,
+          "endMs": 3070
+        },
+        {
+          "text": "day.",
+          "startMs": 3070,
+          "endMs": 3510
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "mom",
+      "text": "Again? That's the third one this month. What does it look like outside?",
+      "startMs": 4073,
+      "endMs": 8993,
+      "words": [
+        {
+          "text": "Again?",
+          "startMs": 4073,
+          "endMs": 4833
+        },
+        {
+          "text": "That's",
+          "startMs": 4953,
+          "endMs": 5313
+        },
+        {
+          "text": "the",
+          "startMs": 5313,
+          "endMs": 5473
+        },
+        {
+          "text": "third",
+          "startMs": 5473,
+          "endMs": 5793
+        },
+        {
+          "text": "one",
+          "startMs": 5793,
+          "endMs": 6033
+        },
+        {
+          "text": "this",
+          "startMs": 6033,
+          "endMs": 6232
+        },
+        {
+          "text": "month.",
+          "startMs": 6232,
+          "endMs": 6792
+        },
+        {
+          "text": "What",
+          "startMs": 6913,
+          "endMs": 7312
+        },
+        {
+          "text": "does",
+          "startMs": 7312,
+          "endMs": 7473
+        },
+        {
+          "text": "it",
+          "startMs": 7473,
+          "endMs": 7553
+        },
+        {
+          "text": "look",
+          "startMs": 7553,
+          "endMs": 7792
+        },
+        {
+          "text": "like",
+          "startMs": 7792,
+          "endMs": 8033
+        },
+        {
+          "text": "outside?",
+          "startMs": 8033,
+          "endMs": 8993
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "dad",
+      "text": "I can't see the car. I can see a hill that might be the car.",
+      "key": true,
+      "startMs": 9503,
+      "endMs": 13183,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 9503,
+          "endMs": 9623
+        },
+        {
+          "text": "can't",
+          "startMs": 9623,
+          "endMs": 9943
+        },
+        {
+          "text": "see",
+          "startMs": 9943,
+          "endMs": 10063
+        },
+        {
+          "text": "the",
+          "startMs": 10063,
+          "endMs": 10183
+        },
+        {
+          "text": "car.",
+          "startMs": 10183,
+          "endMs": 10703
+        },
+        {
+          "text": "I",
+          "startMs": 11103,
+          "endMs": 11183
+        },
+        {
+          "text": "can",
+          "startMs": 11183,
+          "endMs": 11343
+        },
+        {
+          "text": "see",
+          "startMs": 11343,
+          "endMs": 11583
+        },
+        {
+          "text": "a",
+          "startMs": 11583,
+          "endMs": 11663
+        },
+        {
+          "text": "hill",
+          "startMs": 11663,
+          "endMs": 11942
+        },
+        {
+          "text": "that",
+          "startMs": 11942,
+          "endMs": 12103
+        },
+        {
+          "text": "might",
+          "startMs": 12103,
+          "endMs": 12422
+        },
+        {
+          "text": "be",
+          "startMs": 12422,
+          "endMs": 12583
+        },
+        {
+          "text": "the",
+          "startMs": 12583,
+          "endMs": 12703
+        },
+        {
+          "text": "car.",
+          "startMs": 12703,
+          "endMs": 13183
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "mom",
+      "text": "Okay. Who has the lighter day? I've got a client call at ten that I can't move.",
+      "direction": "sighing",
+      "startMs": 13813,
+      "endMs": 20013,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 13813,
+          "endMs": 14493
+        },
+        {
+          "text": "Who",
+          "startMs": 14573,
+          "endMs": 14893
+        },
+        {
+          "text": "has",
+          "startMs": 14893,
+          "endMs": 15253
+        },
+        {
+          "text": "the",
+          "startMs": 15253,
+          "endMs": 15373
+        },
+        {
+          "text": "lighter",
+          "startMs": 15373,
+          "endMs": 15733
+        },
+        {
+          "text": "day?",
+          "startMs": 15733,
+          "endMs": 16492
+        },
+        {
+          "text": "I've",
+          "startMs": 16612,
+          "endMs": 16932
+        },
+        {
+          "text": "got",
+          "startMs": 16932,
+          "endMs": 17092
+        },
+        {
+          "text": "a",
+          "startMs": 17092,
+          "endMs": 17173
+        },
+        {
+          "text": "client",
+          "startMs": 17173,
+          "endMs": 17653
+        },
+        {
+          "text": "call",
+          "startMs": 17653,
+          "endMs": 17973
+        },
+        {
+          "text": "at",
+          "startMs": 17973,
+          "endMs": 18013
+        },
+        {
+          "text": "ten",
+          "startMs": 18013,
+          "endMs": 18653
+        },
+        {
+          "text": "that",
+          "startMs": 18653,
+          "endMs": 18813
+        },
+        {
+          "text": "I",
+          "startMs": 18813,
+          "endMs": 18933
+        },
+        {
+          "text": "can't",
+          "startMs": 18933,
+          "endMs": 19213
+        },
+        {
+          "text": "move.",
+          "startMs": 19213,
+          "endMs": 20013
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "dad",
+      "text": "I'm supposed to be at the warehouse by eight, but the roads are terrible. Let me call and see if they're even open.",
+      "key": true,
+      "startMs": 20523,
+      "endMs": 25843,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 20523,
+          "endMs": 20683
+        },
+        {
+          "text": "supposed",
+          "startMs": 20683,
+          "endMs": 21043
+        },
+        {
+          "text": "to",
+          "startMs": 21043,
+          "endMs": 21123
+        },
+        {
+          "text": "be",
+          "startMs": 21123,
+          "endMs": 21203
+        },
+        {
+          "text": "at",
+          "startMs": 21203,
+          "endMs": 21283
+        },
+        {
+          "text": "the",
+          "startMs": 21283,
+          "endMs": 21403
+        },
+        {
+          "text": "warehouse",
+          "startMs": 21403,
+          "endMs": 21803
+        },
+        {
+          "text": "by",
+          "startMs": 21803,
+          "endMs": 22003
+        },
+        {
+          "text": "eight,",
+          "startMs": 22003,
+          "endMs": 22163
+        },
+        {
+          "text": "but",
+          "startMs": 22163,
+          "endMs": 22323
+        },
+        {
+          "text": "the",
+          "startMs": 22522,
+          "endMs": 22763
+        },
+        {
+          "text": "roads",
+          "startMs": 22763,
+          "endMs": 23003
+        },
+        {
+          "text": "are",
+          "startMs": 23003,
+          "endMs": 23123
+        },
+        {
+          "text": "terrible.",
+          "startMs": 23123,
+          "endMs": 23922
+        },
+        {
+          "text": "Let",
+          "startMs": 24003,
+          "endMs": 24163
+        },
+        {
+          "text": "me",
+          "startMs": 24163,
+          "endMs": 24282
+        },
+        {
+          "text": "call",
+          "startMs": 24282,
+          "endMs": 24603
+        },
+        {
+          "text": "and",
+          "startMs": 24603,
+          "endMs": 24723
+        },
+        {
+          "text": "see",
+          "startMs": 24723,
+          "endMs": 24883
+        },
+        {
+          "text": "if",
+          "startMs": 24883,
+          "endMs": 24963
+        },
+        {
+          "text": "they're",
+          "startMs": 24963,
+          "endMs": 25203
+        },
+        {
+          "text": "even",
+          "startMs": 25203,
+          "endMs": 25403
+        },
+        {
+          "text": "open.",
+          "startMs": 25403,
+          "endMs": 25843
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "mom",
+      "text": "If they are, could you go in late? I could watch the kids until lunch, except for that one hour.",
+      "startMs": 26567,
+      "endMs": 33087,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 26567,
+          "endMs": 26807
+        },
+        {
+          "text": "they",
+          "startMs": 26807,
+          "endMs": 26967
+        },
+        {
+          "text": "are,",
+          "startMs": 26967,
+          "endMs": 27647
+        },
+        {
+          "text": "could",
+          "startMs": 27647,
+          "endMs": 27927
+        },
+        {
+          "text": "you",
+          "startMs": 27927,
+          "endMs": 28047
+        },
+        {
+          "text": "go",
+          "startMs": 28047,
+          "endMs": 28207
+        },
+        {
+          "text": "in",
+          "startMs": 28207,
+          "endMs": 28367
+        },
+        {
+          "text": "late?",
+          "startMs": 28367,
+          "endMs": 29047
+        },
+        {
+          "text": "I",
+          "startMs": 29087,
+          "endMs": 29286
+        },
+        {
+          "text": "could",
+          "startMs": 29286,
+          "endMs": 29527
+        },
+        {
+          "text": "watch",
+          "startMs": 29527,
+          "endMs": 29766
+        },
+        {
+          "text": "the",
+          "startMs": 29766,
+          "endMs": 29887
+        },
+        {
+          "text": "kids",
+          "startMs": 29887,
+          "endMs": 30206
+        },
+        {
+          "text": "until",
+          "startMs": 30206,
+          "endMs": 30487
+        },
+        {
+          "text": "lunch,",
+          "startMs": 30487,
+          "endMs": 31127
+        },
+        {
+          "text": "except",
+          "startMs": 31167,
+          "endMs": 31687
+        },
+        {
+          "text": "for",
+          "startMs": 31687,
+          "endMs": 31847
+        },
+        {
+          "text": "that",
+          "startMs": 31847,
+          "endMs": 32087
+        },
+        {
+          "text": "one",
+          "startMs": 32087,
+          "endMs": 32327
+        },
+        {
+          "text": "hour.",
+          "startMs": 32327,
+          "endMs": 33087
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "dad",
+      "text": "What if I take the morning, and you take over at one? I'll make up the hours on Saturday.",
+      "key": true,
+      "startMs": 33517,
+      "endMs": 38277,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 33517,
+          "endMs": 33677
+        },
+        {
+          "text": "if",
+          "startMs": 33677,
+          "endMs": 33797
+        },
+        {
+          "text": "I",
+          "startMs": 33797,
+          "endMs": 33877
+        },
+        {
+          "text": "take",
+          "startMs": 33877,
+          "endMs": 34117
+        },
+        {
+          "text": "the",
+          "startMs": 34117,
+          "endMs": 34237
+        },
+        {
+          "text": "morning,",
+          "startMs": 34237,
+          "endMs": 34797
+        },
+        {
+          "text": "and",
+          "startMs": 34837,
+          "endMs": 35037
+        },
+        {
+          "text": "you",
+          "startMs": 35037,
+          "endMs": 35157
+        },
+        {
+          "text": "take",
+          "startMs": 35157,
+          "endMs": 35397
+        },
+        {
+          "text": "over",
+          "startMs": 35397,
+          "endMs": 35637
+        },
+        {
+          "text": "at",
+          "startMs": 35637,
+          "endMs": 35717
+        },
+        {
+          "text": "one?",
+          "startMs": 35717,
+          "endMs": 36237
+        },
+        {
+          "text": "I'll",
+          "startMs": 36517,
+          "endMs": 36677
+        },
+        {
+          "text": "make",
+          "startMs": 36677,
+          "endMs": 36876
+        },
+        {
+          "text": "up",
+          "startMs": 36876,
+          "endMs": 36956
+        },
+        {
+          "text": "the",
+          "startMs": 36956,
+          "endMs": 37117
+        },
+        {
+          "text": "hours",
+          "startMs": 37117,
+          "endMs": 37356
+        },
+        {
+          "text": "on",
+          "startMs": 37356,
+          "endMs": 37517
+        },
+        {
+          "text": "Saturday.",
+          "startMs": 37517,
+          "endMs": 38277
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "mom",
+      "text": "That works. But keep them quiet at ten, please. Last time, my client heard someone scream, \"He ate my crayon!\"",
+      "key": true,
+      "startMs": 38933,
+      "endMs": 46613,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 38933,
+          "endMs": 39173
+        },
+        {
+          "text": "works.",
+          "startMs": 39173,
+          "endMs": 39853
+        },
+        {
+          "text": "But",
+          "startMs": 39973,
+          "endMs": 40133
+        },
+        {
+          "text": "keep",
+          "startMs": 40133,
+          "endMs": 40413
+        },
+        {
+          "text": "them",
+          "startMs": 40413,
+          "endMs": 40613
+        },
+        {
+          "text": "quiet",
+          "startMs": 40613,
+          "endMs": 41012
+        },
+        {
+          "text": "at",
+          "startMs": 41012,
+          "endMs": 41092
+        },
+        {
+          "text": "ten,",
+          "startMs": 41092,
+          "endMs": 41652
+        },
+        {
+          "text": "please.",
+          "startMs": 41692,
+          "endMs": 42453
+        },
+        {
+          "text": "Last",
+          "startMs": 42532,
+          "endMs": 42933
+        },
+        {
+          "text": "time,",
+          "startMs": 42933,
+          "endMs": 43213
+        },
+        {
+          "text": "my",
+          "startMs": 43213,
+          "endMs": 43413
+        },
+        {
+          "text": "client",
+          "startMs": 43413,
+          "endMs": 43813
+        },
+        {
+          "text": "heard",
+          "startMs": 43813,
+          "endMs": 44013
+        },
+        {
+          "text": "someone",
+          "startMs": 44013,
+          "endMs": 44373
+        },
+        {
+          "text": "scream,",
+          "startMs": 44373,
+          "endMs": 45093
+        },
+        {
+          "text": "\"He",
+          "startMs": 45133,
+          "endMs": 45533
+        },
+        {
+          "text": "ate",
+          "startMs": 45533,
+          "endMs": 45733
+        },
+        {
+          "text": "my",
+          "startMs": 45733,
+          "endMs": 45893
+        },
+        {
+          "text": "crayon!\"",
+          "startMs": 45893,
+          "endMs": 46613
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "dad",
+      "text": "He did eat her crayon. I'll take them out to build a snowman at ten sharp.",
+      "direction": "laughing",
+      "startMs": 47163,
+      "endMs": 50962,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 47163,
+          "endMs": 47283
+        },
+        {
+          "text": "did",
+          "startMs": 47283,
+          "endMs": 47483
+        },
+        {
+          "text": "eat",
+          "startMs": 47483,
+          "endMs": 47603
+        },
+        {
+          "text": "her",
+          "startMs": 47603,
+          "endMs": 47763
+        },
+        {
+          "text": "crayon.",
+          "startMs": 47763,
+          "endMs": 48323
+        },
+        {
+          "text": "I'll",
+          "startMs": 48603,
+          "endMs": 48803
+        },
+        {
+          "text": "take",
+          "startMs": 48803,
+          "endMs": 48963
+        },
+        {
+          "text": "them",
+          "startMs": 48963,
+          "endMs": 49122
+        },
+        {
+          "text": "out",
+          "startMs": 49122,
+          "endMs": 49243
+        },
+        {
+          "text": "to",
+          "startMs": 49243,
+          "endMs": 49323
+        },
+        {
+          "text": "build",
+          "startMs": 49323,
+          "endMs": 49562
+        },
+        {
+          "text": "a",
+          "startMs": 49562,
+          "endMs": 49603
+        },
+        {
+          "text": "snowman",
+          "startMs": 49603,
+          "endMs": 50082
+        },
+        {
+          "text": "at",
+          "startMs": 50082,
+          "endMs": 50163
+        },
+        {
+          "text": "ten",
+          "startMs": 50163,
+          "endMs": 50442
+        },
+        {
+          "text": "sharp.",
+          "startMs": 50442,
+          "endMs": 50962
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "mom",
+      "text": "You're a hero. Can you ask Mrs. Dunn next door if she needs her steps cleared, too?",
+      "startMs": 51660,
+      "endMs": 57260,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 51660,
+          "endMs": 51980
+        },
+        {
+          "text": "a",
+          "startMs": 51980,
+          "endMs": 52020
+        },
+        {
+          "text": "hero.",
+          "startMs": 52020,
+          "endMs": 52860
+        },
+        {
+          "text": "Can",
+          "startMs": 52980,
+          "endMs": 53260
+        },
+        {
+          "text": "you",
+          "startMs": 53260,
+          "endMs": 53420
+        },
+        {
+          "text": "ask",
+          "startMs": 53420,
+          "endMs": 53859
+        },
+        {
+          "text": "Mrs.",
+          "startMs": 53859,
+          "endMs": 54299
+        },
+        {
+          "text": "Dunn",
+          "startMs": 54299,
+          "endMs": 54580
+        },
+        {
+          "text": "next",
+          "startMs": 54580,
+          "endMs": 54859
+        },
+        {
+          "text": "door",
+          "startMs": 54859,
+          "endMs": 55339
+        },
+        {
+          "text": "if",
+          "startMs": 55379,
+          "endMs": 55620
+        },
+        {
+          "text": "she",
+          "startMs": 55620,
+          "endMs": 55820
+        },
+        {
+          "text": "needs",
+          "startMs": 55820,
+          "endMs": 56060
+        },
+        {
+          "text": "her",
+          "startMs": 56060,
+          "endMs": 56180
+        },
+        {
+          "text": "steps",
+          "startMs": 56180,
+          "endMs": 56540
+        },
+        {
+          "text": "cleared,",
+          "startMs": 56540,
+          "endMs": 56860
+        },
+        {
+          "text": "too?",
+          "startMs": 56860,
+          "endMs": 57260
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "dad",
+      "text": "Good thinking. The kids can help me shovel.",
+      "startMs": 57850,
+      "endMs": 60050,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 57850,
+          "endMs": 58050
+        },
+        {
+          "text": "thinking.",
+          "startMs": 58050,
+          "endMs": 58610
+        },
+        {
+          "text": "The",
+          "startMs": 58810,
+          "endMs": 58970
+        },
+        {
+          "text": "kids",
+          "startMs": 58970,
+          "endMs": 59210
+        },
+        {
+          "text": "can",
+          "startMs": 59210,
+          "endMs": 59330
+        },
+        {
+          "text": "help",
+          "startMs": 59330,
+          "endMs": 59490
+        },
+        {
+          "text": "me",
+          "startMs": 59490,
+          "endMs": 59570
+        },
+        {
+          "text": "shovel.",
+          "startMs": 59570,
+          "endMs": 60050
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "mom",
+      "text": "Make sure they wear the waterproof gloves, not the cute ones.",
+      "key": true,
+      "startMs": 60747,
+      "endMs": 64987,
+      "words": [
+        {
+          "text": "Make",
+          "startMs": 60747,
+          "endMs": 61067
+        },
+        {
+          "text": "sure",
+          "startMs": 61067,
+          "endMs": 61467
+        },
+        {
+          "text": "they",
+          "startMs": 61467,
+          "endMs": 61627
+        },
+        {
+          "text": "wear",
+          "startMs": 61627,
+          "endMs": 61947
+        },
+        {
+          "text": "the",
+          "startMs": 61947,
+          "endMs": 62107
+        },
+        {
+          "text": "waterproof",
+          "startMs": 62107,
+          "endMs": 62867
+        },
+        {
+          "text": "gloves,",
+          "startMs": 62867,
+          "endMs": 63626
+        },
+        {
+          "text": "not",
+          "startMs": 63747,
+          "endMs": 64147
+        },
+        {
+          "text": "the",
+          "startMs": 64147,
+          "endMs": 64307
+        },
+        {
+          "text": "cute",
+          "startMs": 64307,
+          "endMs": 64626
+        },
+        {
+          "text": "ones.",
+          "startMs": 64626,
+          "endMs": 64987
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "dad",
+      "text": "Oh, wait. The warehouse just wrote. They're closed. Everybody gets a snow day!",
+      "startMs": 65537,
+      "endMs": 70097,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 65537,
+          "endMs": 65737
+        },
+        {
+          "text": "wait.",
+          "startMs": 65737,
+          "endMs": 66057
+        },
+        {
+          "text": "The",
+          "startMs": 66177,
+          "endMs": 66377
+        },
+        {
+          "text": "warehouse",
+          "startMs": 66377,
+          "endMs": 66817
+        },
+        {
+          "text": "just",
+          "startMs": 66817,
+          "endMs": 67057
+        },
+        {
+          "text": "wrote.",
+          "startMs": 67057,
+          "endMs": 67377
+        },
+        {
+          "text": "They're",
+          "startMs": 67536,
+          "endMs": 67816
+        },
+        {
+          "text": "closed.",
+          "startMs": 67816,
+          "endMs": 68336
+        },
+        {
+          "text": "Everybody",
+          "startMs": 68496,
+          "endMs": 69057
+        },
+        {
+          "text": "gets",
+          "startMs": 69057,
+          "endMs": 69217
+        },
+        {
+          "text": "a",
+          "startMs": 69217,
+          "endMs": 69257
+        },
+        {
+          "text": "snow",
+          "startMs": 69257,
+          "endMs": 69617
+        },
+        {
+          "text": "day!",
+          "startMs": 69617,
+          "endMs": 70097
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Change plans at the last minute",
+    "Divide a day fairly",
+    "Explain what can't be moved"
+  ],
+  "preListening": [
+    "What happens in your city when the weather is bad?",
+    "Who changes their plans when a child has to stay home?"
+  ],
+  "opinions": [
+    "Snow days are fun for everyone.",
+    "Parents should share the work equally.",
+    "Schools close too easily."
+  ],
+  "vocabulary": [
+    {
+      "term": "texted",
+      "meaning": "Sent a written message by phone.",
+      "example": "The school just texted.",
+      "kind": "word"
+    },
+    {
+      "term": "client",
+      "meaning": "A person who pays for a professional's work.",
+      "example": "I've got a client call at ten that I can't move.",
+      "kind": "word"
+    },
+    {
+      "term": "warehouse",
+      "meaning": "A large building for storing things.",
+      "example": "I'm supposed to be at the warehouse by eight, but the roads are terrible.",
+      "kind": "word"
+    },
+    {
+      "term": "crayon",
+      "meaning": "A colored wax stick for drawing.",
+      "example": "Last time, my client heard someone scream, \"He ate my crayon!\"",
+      "kind": "word"
+    },
+    {
+      "term": "snowman",
+      "meaning": "A figure of a person made of snow.",
+      "example": "I'll take them out to build a snowman at ten sharp.",
+      "kind": "word"
+    },
+    {
+      "term": "shovel",
+      "meaning": "Move snow or earth with a wide tool.",
+      "example": "The kids can help me shovel.",
+      "kind": "word"
+    },
+    {
+      "term": "waterproof",
+      "meaning": "Keeping water out.",
+      "example": "Make sure they wear the waterproof gloves, not the cute ones.",
+      "kind": "word"
+    },
+    {
+      "term": "except",
+      "meaning": "Not including.",
+      "example": "I could watch the kids until lunch, except for that one hour.",
+      "kind": "word"
+    },
+    {
+      "term": "take over",
+      "meaning": "Start doing something that another person was doing.",
+      "example": "What if I take the morning, and you take over at one?",
+      "kind": "idiom"
+    },
+    {
+      "term": "make up the hours",
+      "meaning": "Work later to replace time you missed.",
+      "example": "I'll make up the hours on Saturday.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is Anneke's morning difficult?",
+      "choices": [
+        "She has a client call at ten",
+        "She has to drive to work",
+        "She's sick",
+        "She has a school meeting"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What does Joaquin suggest?",
+      "choices": [
+        "They both stay in bed",
+        "They split the day",
+        "They call a babysitter",
+        "They take the kids to work"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What will the kids do at ten?",
+      "choices": [
+        "Watch a movie",
+        "Do homework",
+        "Build a snowman",
+        "Eat lunch"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What news comes at the end?",
+      "choices": [
+        "The school is open",
+        "The car is lost",
+        "More snow is coming",
+        "His workplace is closed"
+      ],
+      "answer": 3,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "Your partner says, \"I've got a call I can't move.\" You want to share the day. What do you suggest?",
+      "choices": [
+        "What if I take the morning, and you take over at one?",
+        "That's your problem.",
+        "Let's cancel the snow."
+      ],
+      "answer": 0,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"What if I…, and you…?\"",
+      "body": "This pattern offers something first and then asks for something. It sounds fair.",
+      "lineId": "l7"
+    },
+    {
+      "title": "What is a snow day?",
+      "body": "When roads are dangerous, US schools may close or start late. Families usually hear by text, phone or local news early in the morning.",
+      "lineId": "l1"
+    }
+  ],
+  "postListening": [
+    "Split a busy day with someone using \"What if I…, and you…?\"",
+    "Practice telling a boss that you'll be late because of the weather."
+  ],
+  "retell": {
+    "prompt": "Tell a coworker about your snow day.",
+    "keyPoints": [
+      "school closed at six in the morning",
+      "client call at ten",
+      "dad took the morning",
+      "the warehouse closed, too"
+    ]
+  },
+  "investigation": [
+    "Find out how schools near you tell families about closings.",
+    "Learn five words for bad weather."
+  ],
+  "related": [
+    "storm-prep",
+    "scheduling-a-meeting"
+  ],
+  "nextChallenge": "brown-lawn",
+  "durationMs": 70040
+}

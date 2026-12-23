@@ -1,0 +1,1863 @@
+{
+  "id": "mortgage-meeting",
+  "title": "Fixed or Adjustable?",
+  "level": "advanced",
+  "topicId": "money-services",
+  "summary": "A couple asks a lender hard questions before choosing a home loan.",
+  "sceneKey": "bank_teller",
+  "scene": {
+    "description": "A small office at a lender, with two offers side by side on the desk."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "lender",
+      "name": "Mr. Kaplan",
+      "voice": "en-US-GuyNeural",
+      "role": "Loan Officer"
+    },
+    {
+      "id": "wife",
+      "name": "Simone",
+      "voice": "en-US-AriaNeural",
+      "role": "Home Buyer"
+    },
+    {
+      "id": "husband",
+      "name": "Luis",
+      "voice": "en-US-DavisNeural",
+      "role": "Home Buyer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "lender",
+      "text": "I've put two loans side by side for you. Both are for thirty years, and both assume you're putting ten percent down.",
+      "startMs": 30,
+      "endMs": 5750,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 30,
+          "endMs": 230
+        },
+        {
+          "text": "put",
+          "startMs": 230,
+          "endMs": 390
+        },
+        {
+          "text": "two",
+          "startMs": 390,
+          "endMs": 630
+        },
+        {
+          "text": "loans",
+          "startMs": 630,
+          "endMs": 870
+        },
+        {
+          "text": "side",
+          "startMs": 870,
+          "endMs": 1110
+        },
+        {
+          "text": "by",
+          "startMs": 1110,
+          "endMs": 1310
+        },
+        {
+          "text": "side",
+          "startMs": 1310,
+          "endMs": 1590
+        },
+        {
+          "text": "for",
+          "startMs": 1590,
+          "endMs": 1750
+        },
+        {
+          "text": "you.",
+          "startMs": 1750,
+          "endMs": 2230
+        },
+        {
+          "text": "Both",
+          "startMs": 2230,
+          "endMs": 2510
+        },
+        {
+          "text": "are",
+          "startMs": 2510,
+          "endMs": 2630
+        },
+        {
+          "text": "for",
+          "startMs": 2630,
+          "endMs": 2750
+        },
+        {
+          "text": "thirty",
+          "startMs": 2750,
+          "endMs": 3030
+        },
+        {
+          "text": "years,",
+          "startMs": 3030,
+          "endMs": 3590
+        },
+        {
+          "text": "and",
+          "startMs": 3630,
+          "endMs": 3789
+        },
+        {
+          "text": "both",
+          "startMs": 3789,
+          "endMs": 4110
+        },
+        {
+          "text": "assume",
+          "startMs": 4110,
+          "endMs": 4430
+        },
+        {
+          "text": "you're",
+          "startMs": 4430,
+          "endMs": 4830
+        },
+        {
+          "text": "putting",
+          "startMs": 4990,
+          "endMs": 5390
+        },
+        {
+          "text": "ten",
+          "startMs": 5390,
+          "endMs": 5750
+        },
+        {
+          "text": "percent",
+          "startMs": 5750,
+          "endMs": 5750
+        },
+        {
+          "text": "down.",
+          "startMs": 5750,
+          "endMs": 5750
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "wife",
+      "text": "Before we get into the details, could you explain the main difference in plain English?",
+      "key": true,
+      "startMs": 5763,
+      "endMs": 11163,
+      "words": [
+        {
+          "text": "Before",
+          "startMs": 5763,
+          "endMs": 6243
+        },
+        {
+          "text": "we",
+          "startMs": 6243,
+          "endMs": 6363
+        },
+        {
+          "text": "get",
+          "startMs": 6363,
+          "endMs": 6523
+        },
+        {
+          "text": "into",
+          "startMs": 6523,
+          "endMs": 6683
+        },
+        {
+          "text": "the",
+          "startMs": 6683,
+          "endMs": 6843
+        },
+        {
+          "text": "details,",
+          "startMs": 6843,
+          "endMs": 7563
+        },
+        {
+          "text": "could",
+          "startMs": 7883,
+          "endMs": 8162
+        },
+        {
+          "text": "you",
+          "startMs": 8162,
+          "endMs": 8283
+        },
+        {
+          "text": "explain",
+          "startMs": 8283,
+          "endMs": 8722
+        },
+        {
+          "text": "the",
+          "startMs": 8722,
+          "endMs": 8883
+        },
+        {
+          "text": "main",
+          "startMs": 8883,
+          "endMs": 9243
+        },
+        {
+          "text": "difference",
+          "startMs": 9243,
+          "endMs": 9722
+        },
+        {
+          "text": "in",
+          "startMs": 9722,
+          "endMs": 9923
+        },
+        {
+          "text": "plain",
+          "startMs": 9923,
+          "endMs": 10323
+        },
+        {
+          "text": "English?",
+          "startMs": 10323,
+          "endMs": 11163
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "lender",
+      "text": "Sure. With the first one, the interest rate is fixed, so your rate never changes. With the second, it starts lower, but after five years, it can go up or down.",
+      "startMs": 11123,
+      "endMs": 20242,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 11123,
+          "endMs": 11723
+        },
+        {
+          "text": "With",
+          "startMs": 11763,
+          "endMs": 12003
+        },
+        {
+          "text": "the",
+          "startMs": 12003,
+          "endMs": 12123
+        },
+        {
+          "text": "first",
+          "startMs": 12123,
+          "endMs": 12363
+        },
+        {
+          "text": "one,",
+          "startMs": 12363,
+          "endMs": 12763
+        },
+        {
+          "text": "the",
+          "startMs": 12803,
+          "endMs": 12963
+        },
+        {
+          "text": "interest",
+          "startMs": 12963,
+          "endMs": 13323
+        },
+        {
+          "text": "rate",
+          "startMs": 13323,
+          "endMs": 13522
+        },
+        {
+          "text": "is",
+          "startMs": 13522,
+          "endMs": 13643
+        },
+        {
+          "text": "fixed,",
+          "startMs": 13643,
+          "endMs": 14123
+        },
+        {
+          "text": "so",
+          "startMs": 14243,
+          "endMs": 14442
+        },
+        {
+          "text": "your",
+          "startMs": 14442,
+          "endMs": 14603
+        },
+        {
+          "text": "rate",
+          "startMs": 14603,
+          "endMs": 14882
+        },
+        {
+          "text": "never",
+          "startMs": 14882,
+          "endMs": 15203
+        },
+        {
+          "text": "changes.",
+          "startMs": 15203,
+          "endMs": 15803
+        },
+        {
+          "text": "With",
+          "startMs": 16003,
+          "endMs": 16203
+        },
+        {
+          "text": "the",
+          "startMs": 16203,
+          "endMs": 16323
+        },
+        {
+          "text": "second,",
+          "startMs": 16323,
+          "endMs": 16763
+        },
+        {
+          "text": "it",
+          "startMs": 16763,
+          "endMs": 16883
+        },
+        {
+          "text": "starts",
+          "startMs": 16883,
+          "endMs": 17243
+        },
+        {
+          "text": "lower,",
+          "startMs": 17243,
+          "endMs": 17763
+        },
+        {
+          "text": "but",
+          "startMs": 17803,
+          "endMs": 17923
+        },
+        {
+          "text": "after",
+          "startMs": 17923,
+          "endMs": 18203
+        },
+        {
+          "text": "five",
+          "startMs": 18203,
+          "endMs": 18483
+        },
+        {
+          "text": "years,",
+          "startMs": 18483,
+          "endMs": 18923
+        },
+        {
+          "text": "it",
+          "startMs": 18963,
+          "endMs": 19083
+        },
+        {
+          "text": "can",
+          "startMs": 19083,
+          "endMs": 19202
+        },
+        {
+          "text": "go",
+          "startMs": 19202,
+          "endMs": 19402
+        },
+        {
+          "text": "up",
+          "startMs": 19402,
+          "endMs": 19523
+        },
+        {
+          "text": "or",
+          "startMs": 19523,
+          "endMs": 19683
+        },
+        {
+          "text": "down.",
+          "startMs": 19683,
+          "endMs": 20242
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "husband",
+      "text": "The second one saves us almost two hundred a month. That's tempting.",
+      "startMs": 20270,
+      "endMs": 24950,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 20270,
+          "endMs": 20510
+        },
+        {
+          "text": "second",
+          "startMs": 20510,
+          "endMs": 20910
+        },
+        {
+          "text": "one",
+          "startMs": 20910,
+          "endMs": 21230
+        },
+        {
+          "text": "saves",
+          "startMs": 21230,
+          "endMs": 21590
+        },
+        {
+          "text": "us",
+          "startMs": 21590,
+          "endMs": 21750
+        },
+        {
+          "text": "almost",
+          "startMs": 21750,
+          "endMs": 22230
+        },
+        {
+          "text": "two",
+          "startMs": 22230,
+          "endMs": 22670
+        },
+        {
+          "text": "hundred",
+          "startMs": 22670,
+          "endMs": 23029
+        },
+        {
+          "text": "a",
+          "startMs": 23029,
+          "endMs": 23069
+        },
+        {
+          "text": "month.",
+          "startMs": 23069,
+          "endMs": 23830
+        },
+        {
+          "text": "That's",
+          "startMs": 23830,
+          "endMs": 24190
+        },
+        {
+          "text": "tempting.",
+          "startMs": 24190,
+          "endMs": 24950
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "wife",
+      "text": "For five years. What's the most it could go up to after that?",
+      "key": true,
+      "startMs": 24950,
+      "endMs": 28749,
+      "words": [
+        {
+          "text": "For",
+          "startMs": 24950,
+          "endMs": 25190
+        },
+        {
+          "text": "five",
+          "startMs": 25190,
+          "endMs": 25590
+        },
+        {
+          "text": "years.",
+          "startMs": 25590,
+          "endMs": 26270
+        },
+        {
+          "text": "What's",
+          "startMs": 26390,
+          "endMs": 26750
+        },
+        {
+          "text": "the",
+          "startMs": 26750,
+          "endMs": 26870
+        },
+        {
+          "text": "most",
+          "startMs": 26870,
+          "endMs": 27149
+        },
+        {
+          "text": "it",
+          "startMs": 27149,
+          "endMs": 27229
+        },
+        {
+          "text": "could",
+          "startMs": 27229,
+          "endMs": 27430
+        },
+        {
+          "text": "go",
+          "startMs": 27430,
+          "endMs": 27589
+        },
+        {
+          "text": "up",
+          "startMs": 27589,
+          "endMs": 27709
+        },
+        {
+          "text": "to",
+          "startMs": 27709,
+          "endMs": 27910
+        },
+        {
+          "text": "after",
+          "startMs": 27910,
+          "endMs": 28229
+        },
+        {
+          "text": "that?",
+          "startMs": 28229,
+          "endMs": 28749
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "lender",
+      "text": "That's exactly the right question. There's a cap, and in the worst case, your payment would rise by about seven hundred dollars a month.",
+      "startMs": 28830,
+      "endMs": 35750,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 28830,
+          "endMs": 29070
+        },
+        {
+          "text": "exactly",
+          "startMs": 29070,
+          "endMs": 29590
+        },
+        {
+          "text": "the",
+          "startMs": 29590,
+          "endMs": 29710
+        },
+        {
+          "text": "right",
+          "startMs": 29710,
+          "endMs": 29910
+        },
+        {
+          "text": "question.",
+          "startMs": 29910,
+          "endMs": 30590
+        },
+        {
+          "text": "There's",
+          "startMs": 30710,
+          "endMs": 30990
+        },
+        {
+          "text": "a",
+          "startMs": 30990,
+          "endMs": 31070
+        },
+        {
+          "text": "cap,",
+          "startMs": 31070,
+          "endMs": 31589
+        },
+        {
+          "text": "and",
+          "startMs": 31629,
+          "endMs": 31789
+        },
+        {
+          "text": "in",
+          "startMs": 31789,
+          "endMs": 31870
+        },
+        {
+          "text": "the",
+          "startMs": 31870,
+          "endMs": 31990
+        },
+        {
+          "text": "worst",
+          "startMs": 31990,
+          "endMs": 32310
+        },
+        {
+          "text": "case,",
+          "startMs": 32310,
+          "endMs": 32709
+        },
+        {
+          "text": "your",
+          "startMs": 32709,
+          "endMs": 32950
+        },
+        {
+          "text": "payment",
+          "startMs": 32950,
+          "endMs": 33310
+        },
+        {
+          "text": "would",
+          "startMs": 33310,
+          "endMs": 33510
+        },
+        {
+          "text": "rise",
+          "startMs": 33510,
+          "endMs": 33790
+        },
+        {
+          "text": "by",
+          "startMs": 33790,
+          "endMs": 33990
+        },
+        {
+          "text": "about",
+          "startMs": 33990,
+          "endMs": 34270
+        },
+        {
+          "text": "seven",
+          "startMs": 34270,
+          "endMs": 34590
+        },
+        {
+          "text": "hundred",
+          "startMs": 34590,
+          "endMs": 34870
+        },
+        {
+          "text": "dollars",
+          "startMs": 34870,
+          "endMs": 35150
+        },
+        {
+          "text": "a",
+          "startMs": 35150,
+          "endMs": 35230
+        },
+        {
+          "text": "month.",
+          "startMs": 35230,
+          "endMs": 35750
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "husband",
+      "text": "Seven hundred. Okay, that's a lot less tempting.",
+      "direction": "sighing",
+      "startMs": 35710,
+      "endMs": 39350,
+      "words": [
+        {
+          "text": "Seven",
+          "startMs": 35710,
+          "endMs": 36190
+        },
+        {
+          "text": "hundred.",
+          "startMs": 36190,
+          "endMs": 36830
+        },
+        {
+          "text": "Okay,",
+          "startMs": 36910,
+          "endMs": 37550
+        },
+        {
+          "text": "that's",
+          "startMs": 37590,
+          "endMs": 37870
+        },
+        {
+          "text": "a",
+          "startMs": 37870,
+          "endMs": 37949
+        },
+        {
+          "text": "lot",
+          "startMs": 37949,
+          "endMs": 38270
+        },
+        {
+          "text": "less",
+          "startMs": 38270,
+          "endMs": 38509
+        },
+        {
+          "text": "tempting.",
+          "startMs": 38509,
+          "endMs": 39350
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "lender",
+      "text": "It isn't a bad loan. If you're fairly sure you'll move within five years, it can make sense.",
+      "startMs": 39230,
+      "endMs": 44270,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 39230,
+          "endMs": 39350
+        },
+        {
+          "text": "isn't",
+          "startMs": 39350,
+          "endMs": 39550
+        },
+        {
+          "text": "a",
+          "startMs": 39550,
+          "endMs": 39670
+        },
+        {
+          "text": "bad",
+          "startMs": 39670,
+          "endMs": 40030
+        },
+        {
+          "text": "loan.",
+          "startMs": 40030,
+          "endMs": 40430
+        },
+        {
+          "text": "If",
+          "startMs": 40550,
+          "endMs": 40710
+        },
+        {
+          "text": "you're",
+          "startMs": 40710,
+          "endMs": 40950
+        },
+        {
+          "text": "fairly",
+          "startMs": 40950,
+          "endMs": 41270
+        },
+        {
+          "text": "sure",
+          "startMs": 41270,
+          "endMs": 41509
+        },
+        {
+          "text": "you'll",
+          "startMs": 41509,
+          "endMs": 41750
+        },
+        {
+          "text": "move",
+          "startMs": 41750,
+          "endMs": 41910
+        },
+        {
+          "text": "within",
+          "startMs": 41910,
+          "endMs": 42189
+        },
+        {
+          "text": "five",
+          "startMs": 42189,
+          "endMs": 42549
+        },
+        {
+          "text": "years,",
+          "startMs": 42549,
+          "endMs": 43109
+        },
+        {
+          "text": "it",
+          "startMs": 43149,
+          "endMs": 43270
+        },
+        {
+          "text": "can",
+          "startMs": 43270,
+          "endMs": 43510
+        },
+        {
+          "text": "make",
+          "startMs": 43510,
+          "endMs": 43750
+        },
+        {
+          "text": "sense.",
+          "startMs": 43750,
+          "endMs": 44270
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "wife",
+      "text": "We're not. We chose this house because of the school at the end of the street, and our youngest is two.",
+      "startMs": 44337,
+      "endMs": 50977,
+      "words": [
+        {
+          "text": "We're",
+          "startMs": 44337,
+          "endMs": 44657
+        },
+        {
+          "text": "not.",
+          "startMs": 44657,
+          "endMs": 45377
+        },
+        {
+          "text": "We",
+          "startMs": 45417,
+          "endMs": 45777
+        },
+        {
+          "text": "chose",
+          "startMs": 45777,
+          "endMs": 46137
+        },
+        {
+          "text": "this",
+          "startMs": 46137,
+          "endMs": 46377
+        },
+        {
+          "text": "house",
+          "startMs": 46377,
+          "endMs": 46736
+        },
+        {
+          "text": "because",
+          "startMs": 46736,
+          "endMs": 47017
+        },
+        {
+          "text": "of",
+          "startMs": 47017,
+          "endMs": 47096
+        },
+        {
+          "text": "the",
+          "startMs": 47096,
+          "endMs": 47216
+        },
+        {
+          "text": "school",
+          "startMs": 47216,
+          "endMs": 47656
+        },
+        {
+          "text": "at",
+          "startMs": 47656,
+          "endMs": 47777
+        },
+        {
+          "text": "the",
+          "startMs": 47777,
+          "endMs": 47897
+        },
+        {
+          "text": "end",
+          "startMs": 47897,
+          "endMs": 48176
+        },
+        {
+          "text": "of",
+          "startMs": 48176,
+          "endMs": 48256
+        },
+        {
+          "text": "the",
+          "startMs": 48256,
+          "endMs": 48377
+        },
+        {
+          "text": "street,",
+          "startMs": 48377,
+          "endMs": 48937
+        },
+        {
+          "text": "and",
+          "startMs": 49137,
+          "endMs": 49377
+        },
+        {
+          "text": "our",
+          "startMs": 49377,
+          "endMs": 49537
+        },
+        {
+          "text": "youngest",
+          "startMs": 49537,
+          "endMs": 50177
+        },
+        {
+          "text": "is",
+          "startMs": 50177,
+          "endMs": 50377
+        },
+        {
+          "text": "two.",
+          "startMs": 50377,
+          "endMs": 50977
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "husband",
+      "text": "What does this line mean, the one that says \"points\"?",
+      "startMs": 50937,
+      "endMs": 54937,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 50937,
+          "endMs": 51377
+        },
+        {
+          "text": "does",
+          "startMs": 51377,
+          "endMs": 51577
+        },
+        {
+          "text": "this",
+          "startMs": 51577,
+          "endMs": 51817
+        },
+        {
+          "text": "line",
+          "startMs": 51817,
+          "endMs": 52217
+        },
+        {
+          "text": "mean,",
+          "startMs": 52217,
+          "endMs": 52737
+        },
+        {
+          "text": "the",
+          "startMs": 52737,
+          "endMs": 52897
+        },
+        {
+          "text": "one",
+          "startMs": 52897,
+          "endMs": 53136
+        },
+        {
+          "text": "that",
+          "startMs": 53136,
+          "endMs": 53296
+        },
+        {
+          "text": "says",
+          "startMs": 53296,
+          "endMs": 53937
+        },
+        {
+          "text": "\"points\"?",
+          "startMs": 54017,
+          "endMs": 54937
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "lender",
+      "text": "Points are money you pay up front to get a lower rate. One point is one percent of the loan. Whether it's worth it depends on how long you stay.",
+      "startMs": 54937,
+      "endMs": 62537,
+      "words": [
+        {
+          "text": "Points",
+          "startMs": 54937,
+          "endMs": 55297
+        },
+        {
+          "text": "are",
+          "startMs": 55297,
+          "endMs": 55497
+        },
+        {
+          "text": "money",
+          "startMs": 55497,
+          "endMs": 55737
+        },
+        {
+          "text": "you",
+          "startMs": 55737,
+          "endMs": 55897
+        },
+        {
+          "text": "pay",
+          "startMs": 55897,
+          "endMs": 56097
+        },
+        {
+          "text": "up",
+          "startMs": 56097,
+          "endMs": 56257
+        },
+        {
+          "text": "front",
+          "startMs": 56257,
+          "endMs": 56617
+        },
+        {
+          "text": "to",
+          "startMs": 56617,
+          "endMs": 56737
+        },
+        {
+          "text": "get",
+          "startMs": 56737,
+          "endMs": 56857
+        },
+        {
+          "text": "a",
+          "startMs": 56857,
+          "endMs": 56936
+        },
+        {
+          "text": "lower",
+          "startMs": 56936,
+          "endMs": 57216
+        },
+        {
+          "text": "rate.",
+          "startMs": 57216,
+          "endMs": 57736
+        },
+        {
+          "text": "One",
+          "startMs": 57856,
+          "endMs": 58177
+        },
+        {
+          "text": "point",
+          "startMs": 58177,
+          "endMs": 58497
+        },
+        {
+          "text": "is",
+          "startMs": 58497,
+          "endMs": 58617
+        },
+        {
+          "text": "one",
+          "startMs": 58617,
+          "endMs": 58896
+        },
+        {
+          "text": "percent",
+          "startMs": 58896,
+          "endMs": 59297
+        },
+        {
+          "text": "of",
+          "startMs": 59297,
+          "endMs": 59377
+        },
+        {
+          "text": "the",
+          "startMs": 59377,
+          "endMs": 59497
+        },
+        {
+          "text": "loan.",
+          "startMs": 59497,
+          "endMs": 59857
+        },
+        {
+          "text": "Whether",
+          "startMs": 60057,
+          "endMs": 60377
+        },
+        {
+          "text": "it's",
+          "startMs": 60377,
+          "endMs": 60537
+        },
+        {
+          "text": "worth",
+          "startMs": 60537,
+          "endMs": 60817
+        },
+        {
+          "text": "it",
+          "startMs": 60817,
+          "endMs": 61017
+        },
+        {
+          "text": "depends",
+          "startMs": 61017,
+          "endMs": 61337
+        },
+        {
+          "text": "on",
+          "startMs": 61337,
+          "endMs": 61417
+        },
+        {
+          "text": "how",
+          "startMs": 61417,
+          "endMs": 61577
+        },
+        {
+          "text": "long",
+          "startMs": 61577,
+          "endMs": 61817
+        },
+        {
+          "text": "you",
+          "startMs": 61817,
+          "endMs": 61937
+        },
+        {
+          "text": "stay.",
+          "startMs": 61937,
+          "endMs": 62537
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "wife",
+      "text": "So for us, it could pay off, but we'd have less left for repairs. Could you show us the numbers both ways?",
+      "key": true,
+      "startMs": 62443,
+      "endMs": 69723,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 62443,
+          "endMs": 62723
+        },
+        {
+          "text": "for",
+          "startMs": 62723,
+          "endMs": 62923
+        },
+        {
+          "text": "us,",
+          "startMs": 62923,
+          "endMs": 63323
+        },
+        {
+          "text": "it",
+          "startMs": 63363,
+          "endMs": 63523
+        },
+        {
+          "text": "could",
+          "startMs": 63523,
+          "endMs": 63843
+        },
+        {
+          "text": "pay",
+          "startMs": 63843,
+          "endMs": 64083
+        },
+        {
+          "text": "off,",
+          "startMs": 64083,
+          "endMs": 64722
+        },
+        {
+          "text": "but",
+          "startMs": 64762,
+          "endMs": 65003
+        },
+        {
+          "text": "we'd",
+          "startMs": 65003,
+          "endMs": 65202
+        },
+        {
+          "text": "have",
+          "startMs": 65202,
+          "endMs": 65403
+        },
+        {
+          "text": "less",
+          "startMs": 65403,
+          "endMs": 65722
+        },
+        {
+          "text": "left",
+          "startMs": 65722,
+          "endMs": 66083
+        },
+        {
+          "text": "for",
+          "startMs": 66083,
+          "endMs": 66242
+        },
+        {
+          "text": "repairs.",
+          "startMs": 66242,
+          "endMs": 67003
+        },
+        {
+          "text": "Could",
+          "startMs": 67283,
+          "endMs": 67563
+        },
+        {
+          "text": "you",
+          "startMs": 67563,
+          "endMs": 67723
+        },
+        {
+          "text": "show",
+          "startMs": 67723,
+          "endMs": 68003
+        },
+        {
+          "text": "us",
+          "startMs": 68003,
+          "endMs": 68123
+        },
+        {
+          "text": "the",
+          "startMs": 68123,
+          "endMs": 68283
+        },
+        {
+          "text": "numbers",
+          "startMs": 68283,
+          "endMs": 68763
+        },
+        {
+          "text": "both",
+          "startMs": 68763,
+          "endMs": 69123
+        },
+        {
+          "text": "ways?",
+          "startMs": 69123,
+          "endMs": 69723
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "lender",
+      "text": "Absolutely. I'll run it with one point and with none. And look at the total closing costs, not just the monthly payment.",
+      "startMs": 69843,
+      "endMs": 76003,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 69843,
+          "endMs": 70763
+        },
+        {
+          "text": "I'll",
+          "startMs": 70843,
+          "endMs": 71043
+        },
+        {
+          "text": "run",
+          "startMs": 71043,
+          "endMs": 71163
+        },
+        {
+          "text": "it",
+          "startMs": 71163,
+          "endMs": 71243
+        },
+        {
+          "text": "with",
+          "startMs": 71243,
+          "endMs": 71443
+        },
+        {
+          "text": "one",
+          "startMs": 71443,
+          "endMs": 71643
+        },
+        {
+          "text": "point",
+          "startMs": 71643,
+          "endMs": 72083
+        },
+        {
+          "text": "and",
+          "startMs": 72122,
+          "endMs": 72242
+        },
+        {
+          "text": "with",
+          "startMs": 72242,
+          "endMs": 72443
+        },
+        {
+          "text": "none.",
+          "startMs": 72443,
+          "endMs": 72802
+        },
+        {
+          "text": "And",
+          "startMs": 73003,
+          "endMs": 73122
+        },
+        {
+          "text": "look",
+          "startMs": 73122,
+          "endMs": 73282
+        },
+        {
+          "text": "at",
+          "startMs": 73282,
+          "endMs": 73363
+        },
+        {
+          "text": "the",
+          "startMs": 73363,
+          "endMs": 73483
+        },
+        {
+          "text": "total",
+          "startMs": 73483,
+          "endMs": 73682
+        },
+        {
+          "text": "closing",
+          "startMs": 73682,
+          "endMs": 74083
+        },
+        {
+          "text": "costs,",
+          "startMs": 74083,
+          "endMs": 74643
+        },
+        {
+          "text": "not",
+          "startMs": 74683,
+          "endMs": 74923
+        },
+        {
+          "text": "just",
+          "startMs": 74923,
+          "endMs": 75123
+        },
+        {
+          "text": "the",
+          "startMs": 75123,
+          "endMs": 75243
+        },
+        {
+          "text": "monthly",
+          "startMs": 75243,
+          "endMs": 75523
+        },
+        {
+          "text": "payment.",
+          "startMs": 75523,
+          "endMs": 76003
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "husband",
+      "text": "One more thing. Would you be offended if we got an offer from another lender?",
+      "key": true,
+      "startMs": 76017,
+      "endMs": 80417,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 76017,
+          "endMs": 76377
+        },
+        {
+          "text": "more",
+          "startMs": 76377,
+          "endMs": 76617
+        },
+        {
+          "text": "thing.",
+          "startMs": 76617,
+          "endMs": 77257
+        },
+        {
+          "text": "Would",
+          "startMs": 77297,
+          "endMs": 77537
+        },
+        {
+          "text": "you",
+          "startMs": 77537,
+          "endMs": 77657
+        },
+        {
+          "text": "be",
+          "startMs": 77657,
+          "endMs": 77817
+        },
+        {
+          "text": "offended",
+          "startMs": 77817,
+          "endMs": 78296
+        },
+        {
+          "text": "if",
+          "startMs": 78296,
+          "endMs": 78457
+        },
+        {
+          "text": "we",
+          "startMs": 78457,
+          "endMs": 78617
+        },
+        {
+          "text": "got",
+          "startMs": 78617,
+          "endMs": 78776
+        },
+        {
+          "text": "an",
+          "startMs": 78776,
+          "endMs": 78896
+        },
+        {
+          "text": "offer",
+          "startMs": 78896,
+          "endMs": 79256
+        },
+        {
+          "text": "from",
+          "startMs": 79256,
+          "endMs": 79457
+        },
+        {
+          "text": "another",
+          "startMs": 79457,
+          "endMs": 79776
+        },
+        {
+          "text": "lender?",
+          "startMs": 79776,
+          "endMs": 80417
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "lender",
+      "text": "Not at all. I'd be worried if you didn't. Just compare offers from the same day, because rates move around.",
+      "direction": "friendly",
+      "startMs": 80377,
+      "endMs": 86337,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 80377,
+          "endMs": 81097
+        },
+        {
+          "text": "at",
+          "startMs": 81257,
+          "endMs": 81337
+        },
+        {
+          "text": "all.",
+          "startMs": 81337,
+          "endMs": 81457
+        },
+        {
+          "text": "I'd",
+          "startMs": 81457,
+          "endMs": 81577
+        },
+        {
+          "text": "be",
+          "startMs": 81577,
+          "endMs": 81657
+        },
+        {
+          "text": "worried",
+          "startMs": 81657,
+          "endMs": 81977
+        },
+        {
+          "text": "if",
+          "startMs": 81977,
+          "endMs": 82057
+        },
+        {
+          "text": "you",
+          "startMs": 82057,
+          "endMs": 82177
+        },
+        {
+          "text": "didn't.",
+          "startMs": 82177,
+          "endMs": 82656
+        },
+        {
+          "text": "Just",
+          "startMs": 82736,
+          "endMs": 83017
+        },
+        {
+          "text": "compare",
+          "startMs": 83017,
+          "endMs": 83377
+        },
+        {
+          "text": "offers",
+          "startMs": 83377,
+          "endMs": 83776
+        },
+        {
+          "text": "from",
+          "startMs": 83776,
+          "endMs": 83937
+        },
+        {
+          "text": "the",
+          "startMs": 83937,
+          "endMs": 84097
+        },
+        {
+          "text": "same",
+          "startMs": 84097,
+          "endMs": 84417
+        },
+        {
+          "text": "day,",
+          "startMs": 84417,
+          "endMs": 84777
+        },
+        {
+          "text": "because",
+          "startMs": 84777,
+          "endMs": 85137
+        },
+        {
+          "text": "rates",
+          "startMs": 85137,
+          "endMs": 85497
+        },
+        {
+          "text": "move",
+          "startMs": 85497,
+          "endMs": 85697
+        },
+        {
+          "text": "around.",
+          "startMs": 85697,
+          "endMs": 86337
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "wife",
+      "text": "Thank you. This is the first time all week that nobody has told us to hurry.",
+      "startMs": 86537,
+      "endMs": 91097,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 86537,
+          "endMs": 86817
+        },
+        {
+          "text": "you.",
+          "startMs": 86817,
+          "endMs": 87337
+        },
+        {
+          "text": "This",
+          "startMs": 87337,
+          "endMs": 87537
+        },
+        {
+          "text": "is",
+          "startMs": 87537,
+          "endMs": 87657
+        },
+        {
+          "text": "the",
+          "startMs": 87657,
+          "endMs": 87777
+        },
+        {
+          "text": "first",
+          "startMs": 87777,
+          "endMs": 88137
+        },
+        {
+          "text": "time",
+          "startMs": 88137,
+          "endMs": 88577
+        },
+        {
+          "text": "all",
+          "startMs": 88617,
+          "endMs": 88897
+        },
+        {
+          "text": "week",
+          "startMs": 88897,
+          "endMs": 89176
+        },
+        {
+          "text": "that",
+          "startMs": 89176,
+          "endMs": 89336
+        },
+        {
+          "text": "nobody",
+          "startMs": 89336,
+          "endMs": 89776
+        },
+        {
+          "text": "has",
+          "startMs": 89776,
+          "endMs": 89937
+        },
+        {
+          "text": "told",
+          "startMs": 89937,
+          "endMs": 90216
+        },
+        {
+          "text": "us",
+          "startMs": 90216,
+          "endMs": 90336
+        },
+        {
+          "text": "to",
+          "startMs": 90336,
+          "endMs": 90457
+        },
+        {
+          "text": "hurry.",
+          "startMs": 90457,
+          "endMs": 91097
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for a plain explanation",
+    "Find the worst case in an offer",
+    "Compare two complex choices"
+  ],
+  "preListening": [
+    "How do you make big money decisions?",
+    "What questions would you ask before borrowing a lot of money?"
+  ],
+  "opinions": [
+    "Renting is smarter than buying.",
+    "A lower price now is worth a risk later.",
+    "You should always get two offers."
+  ],
+  "vocabulary": [
+    {
+      "term": "loans",
+      "meaning": "Money you borrow and pay back over time.",
+      "example": "I've put two loans side by side for you.",
+      "kind": "word"
+    },
+    {
+      "term": "assume",
+      "meaning": "Accept as true before you check.",
+      "example": "Both are for thirty years, and both assume you're putting ten percent down.",
+      "kind": "word"
+    },
+    {
+      "term": "interest rate",
+      "meaning": "The percentage you pay for borrowing.",
+      "example": "With the first one, the interest rate is fixed, so your rate never changes.",
+      "kind": "phrase"
+    },
+    {
+      "term": "fixed",
+      "meaning": "Staying the same.",
+      "example": "With the first one, the interest rate is fixed, so your rate never changes.",
+      "kind": "word"
+    },
+    {
+      "term": "tempting",
+      "meaning": "Making you want something.",
+      "example": "That's tempting.",
+      "kind": "word"
+    },
+    {
+      "term": "cap",
+      "meaning": "The highest amount allowed.",
+      "example": "There's a cap, and in the worst case, your payment would rise by about seven hundred dollars a month.",
+      "kind": "word"
+    },
+    {
+      "term": "up front",
+      "meaning": "At the beginning, before anything else.",
+      "example": "Points are money you pay up front to get a lower rate.",
+      "kind": "phrase"
+    },
+    {
+      "term": "closing costs",
+      "meaning": "The fees you pay when you finish buying a home.",
+      "example": "And look at the total closing costs, not just the monthly payment.",
+      "kind": "phrase"
+    },
+    {
+      "term": "offended",
+      "meaning": "Upset because of what someone said or did.",
+      "example": "Would you be offended if we got an offer from another lender?",
+      "kind": "word"
+    },
+    {
+      "term": "compare",
+      "meaning": "Look at how things are different or the same.",
+      "example": "Just compare offers from the same day, because rates move around.",
+      "kind": "word"
+    },
+    {
+      "term": "in plain English",
+      "meaning": "In simple, clear words.",
+      "example": "Before we get into the details, could you explain the main difference in plain English?",
+      "kind": "idiom"
+    },
+    {
+      "term": "pay off",
+      "meaning": "Bring a good result in the end.",
+      "example": "It could pay off.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is different about the second loan?",
+      "choices": [
+        "It lasts only five years",
+        "It needs no down payment",
+        "It is from another bank",
+        "Its rate can change after five years"
+      ],
+      "answer": 3,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What could happen in the worst case?",
+      "choices": [
+        "The payment rises by about $700 a month",
+        "They lose the house",
+        "The rate falls",
+        "The loan is canceled"
+      ],
+      "answer": 0,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "Why does the fixed loan suit this couple?",
+      "choices": [
+        "They want to move soon",
+        "They plan to stay a long time",
+        "They have no children",
+        "They dislike the house"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "How does Mr. Kaplan feel about other offers?",
+      "choices": [
+        "He is offended",
+        "He says it's not allowed",
+        "He thinks they should get one",
+        "He offers a discount"
+      ],
+      "answer": 2,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "An expert is about to explain something complicated. How do you ask for a simple version?",
+      "choices": [
+        "I already know everything.",
+        "Before the details, could you explain it in plain English?",
+        "Just choose for me."
+      ],
+      "answer": 1,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Ask for the worst case",
+      "body": "\"What's the most it could go up to?\" is one of the best questions for any agreement that can change.",
+      "lineId": "l5"
+    },
+    {
+      "title": "Ask for both versions",
+      "body": "\"Could you show us the numbers both ways?\" lets you compare facts rather than opinions. The numbers in this lesson are examples, not advice.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Explain a complicated thing you know \"in plain English\".",
+    "Practice: \"What's the most it could…?\" with a price, a wait and a fee."
+  ],
+  "retell": {
+    "prompt": "Explain the two loans to a friend who is buying a home.",
+    "keyPoints": [
+      "fixed rate or adjustable rate",
+      "two hundred less for five years",
+      "could rise seven hundred a month",
+      "getting a second offer"
+    ]
+  },
+  "investigation": [
+    "Read an official guide for people buying their first home.",
+    "Compare two offers for anything and list the differences."
+  ],
+  "related": [
+    "first-home",
+    "salary-negotiation"
+  ],
+  "durationMs": 90987
+}

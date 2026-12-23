@@ -1,0 +1,1079 @@
+{
+  "id": "jumping-in",
+  "title": "Can I Jump In?",
+  "level": "intermediate",
+  "topicId": "speaking-up",
+  "summary": "Getting a word into a fast, loud conversation about where to go on vacation.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A crowded living room where friends are planning a trip."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "loud",
+      "name": "Rico",
+      "voice": "en-US-DavisNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "other",
+      "name": "Jess",
+      "voice": "en-US-JennyNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "quiet",
+      "name": "Mina",
+      "voice": "en-US-AriaNeural",
+      "role": "Quieter Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "loud",
+      "text": "The beach. Final answer. Sun, sand, no alarm clocks.",
+      "startMs": 150,
+      "endMs": 6230,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 150,
+          "endMs": 390
+        },
+        {
+          "text": "beach.",
+          "startMs": 390,
+          "endMs": 990
+        },
+        {
+          "text": "Final",
+          "startMs": 990,
+          "endMs": 1550
+        },
+        {
+          "text": "answer.",
+          "startMs": 1550,
+          "endMs": 2110
+        },
+        {
+          "text": "Sun,",
+          "startMs": 2309,
+          "endMs": 2949
+        },
+        {
+          "text": "sand,",
+          "startMs": 2989,
+          "endMs": 3710
+        },
+        {
+          "text": "no",
+          "startMs": 3829,
+          "endMs": 3909
+        },
+        {
+          "text": "alarm",
+          "startMs": 3909,
+          "endMs": 4350
+        },
+        {
+          "text": "clocks.",
+          "startMs": 5470,
+          "endMs": 6230
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "other",
+      "text": "You burned like toast last year! The mountains, you guys.",
+      "startMs": 6820,
+      "endMs": 10460,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 6820,
+          "endMs": 7100
+        },
+        {
+          "text": "burned",
+          "startMs": 7100,
+          "endMs": 7420
+        },
+        {
+          "text": "like",
+          "startMs": 7420,
+          "endMs": 7700
+        },
+        {
+          "text": "toast",
+          "startMs": 7700,
+          "endMs": 8260
+        },
+        {
+          "text": "last",
+          "startMs": 8260,
+          "endMs": 8620
+        },
+        {
+          "text": "year!",
+          "startMs": 8620,
+          "endMs": 9219
+        },
+        {
+          "text": "The",
+          "startMs": 9259,
+          "endMs": 9420
+        },
+        {
+          "text": "mountains,",
+          "startMs": 9420,
+          "endMs": 9860
+        },
+        {
+          "text": "you",
+          "startMs": 9860,
+          "endMs": 9980
+        },
+        {
+          "text": "guys.",
+          "startMs": 9980,
+          "endMs": 10460
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "loud",
+      "text": "It's freezing in the mountains! Who wants to pay to be cold?",
+      "startMs": 11010,
+      "endMs": 14769,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 11010,
+          "endMs": 11370
+        },
+        {
+          "text": "freezing",
+          "startMs": 11370,
+          "endMs": 11970
+        },
+        {
+          "text": "in",
+          "startMs": 11970,
+          "endMs": 12050
+        },
+        {
+          "text": "the",
+          "startMs": 12050,
+          "endMs": 12170
+        },
+        {
+          "text": "mountains!",
+          "startMs": 12170,
+          "endMs": 12850
+        },
+        {
+          "text": "Who",
+          "startMs": 12890,
+          "endMs": 13170
+        },
+        {
+          "text": "wants",
+          "startMs": 13170,
+          "endMs": 13450
+        },
+        {
+          "text": "to",
+          "startMs": 13450,
+          "endMs": 13610
+        },
+        {
+          "text": "pay",
+          "startMs": 13610,
+          "endMs": 13929
+        },
+        {
+          "text": "to",
+          "startMs": 13929,
+          "endMs": 14050
+        },
+        {
+          "text": "be",
+          "startMs": 14050,
+          "endMs": 14170
+        },
+        {
+          "text": "cold?",
+          "startMs": 14170,
+          "endMs": 14769
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "quiet",
+      "text": "Can I jump in for a second?",
+      "key": true,
+      "startMs": 15640,
+      "endMs": 17120,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 15640,
+          "endMs": 15800
+        },
+        {
+          "text": "I",
+          "startMs": 15800,
+          "endMs": 15920
+        },
+        {
+          "text": "jump",
+          "startMs": 15920,
+          "endMs": 16160
+        },
+        {
+          "text": "in",
+          "startMs": 16160,
+          "endMs": 16320
+        },
+        {
+          "text": "for",
+          "startMs": 16320,
+          "endMs": 16480
+        },
+        {
+          "text": "a",
+          "startMs": 16480,
+          "endMs": 16520
+        },
+        {
+          "text": "second?",
+          "startMs": 16520,
+          "endMs": 17120
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "other",
+      "text": "There's a cabin with a fireplace, and it's half the price of—",
+      "startMs": 17730,
+      "endMs": 21529,
+      "words": [
+        {
+          "text": "There's",
+          "startMs": 17730,
+          "endMs": 18010
+        },
+        {
+          "text": "a",
+          "startMs": 18010,
+          "endMs": 18090
+        },
+        {
+          "text": "cabin",
+          "startMs": 18090,
+          "endMs": 18530
+        },
+        {
+          "text": "with",
+          "startMs": 18530,
+          "endMs": 18690
+        },
+        {
+          "text": "a",
+          "startMs": 18690,
+          "endMs": 18770
+        },
+        {
+          "text": "fireplace,",
+          "startMs": 18770,
+          "endMs": 19610
+        },
+        {
+          "text": "and",
+          "startMs": 19610,
+          "endMs": 20049
+        },
+        {
+          "text": "it's",
+          "startMs": 20049,
+          "endMs": 20290
+        },
+        {
+          "text": "half",
+          "startMs": 20290,
+          "endMs": 20569
+        },
+        {
+          "text": "the",
+          "startMs": 20569,
+          "endMs": 20730
+        },
+        {
+          "text": "price",
+          "startMs": 20730,
+          "endMs": 21089
+        },
+        {
+          "text": "of—",
+          "startMs": 21089,
+          "endMs": 21529
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "quiet",
+      "text": "Sorry to interrupt, but I have an idea that covers both.",
+      "key": true,
+      "startMs": 22293,
+      "endMs": 26133,
+      "words": [
+        {
+          "text": "Sorry",
+          "startMs": 22293,
+          "endMs": 22693
+        },
+        {
+          "text": "to",
+          "startMs": 22693,
+          "endMs": 22813
+        },
+        {
+          "text": "interrupt,",
+          "startMs": 22813,
+          "endMs": 23573
+        },
+        {
+          "text": "but",
+          "startMs": 23573,
+          "endMs": 23813
+        },
+        {
+          "text": "I",
+          "startMs": 23813,
+          "endMs": 23933
+        },
+        {
+          "text": "have",
+          "startMs": 23933,
+          "endMs": 24173
+        },
+        {
+          "text": "an",
+          "startMs": 24173,
+          "endMs": 24253
+        },
+        {
+          "text": "idea",
+          "startMs": 24253,
+          "endMs": 24693
+        },
+        {
+          "text": "that",
+          "startMs": 24693,
+          "endMs": 24852
+        },
+        {
+          "text": "covers",
+          "startMs": 24852,
+          "endMs": 25292
+        },
+        {
+          "text": "both.",
+          "startMs": 25292,
+          "endMs": 26133
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "loud",
+      "text": "Oh! Sorry, Mina. Go for it.",
+      "startMs": 26723,
+      "endMs": 29163,
+      "words": [
+        {
+          "text": "Oh!",
+          "startMs": 26723,
+          "endMs": 27163
+        },
+        {
+          "text": "Sorry,",
+          "startMs": 27163,
+          "endMs": 27683
+        },
+        {
+          "text": "Mina.",
+          "startMs": 27683,
+          "endMs": 28203
+        },
+        {
+          "text": "Go",
+          "startMs": 28243,
+          "endMs": 28563
+        },
+        {
+          "text": "for",
+          "startMs": 28563,
+          "endMs": 28843
+        },
+        {
+          "text": "it.",
+          "startMs": 28843,
+          "endMs": 29163
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "quiet",
+      "text": "There's a lake about two hours away, and I've been there twice. You can swim there, Rico, and there are mountains right behind it.",
+      "key": true,
+      "startMs": 29833,
+      "endMs": 38673,
+      "words": [
+        {
+          "text": "There's",
+          "startMs": 29833,
+          "endMs": 30193
+        },
+        {
+          "text": "a",
+          "startMs": 30193,
+          "endMs": 30273
+        },
+        {
+          "text": "lake",
+          "startMs": 30273,
+          "endMs": 30673
+        },
+        {
+          "text": "about",
+          "startMs": 30673,
+          "endMs": 30993
+        },
+        {
+          "text": "two",
+          "startMs": 30993,
+          "endMs": 31473
+        },
+        {
+          "text": "hours",
+          "startMs": 31473,
+          "endMs": 31793
+        },
+        {
+          "text": "away,",
+          "startMs": 31793,
+          "endMs": 32433
+        },
+        {
+          "text": "and",
+          "startMs": 32433,
+          "endMs": 32712
+        },
+        {
+          "text": "I've",
+          "startMs": 32712,
+          "endMs": 32913
+        },
+        {
+          "text": "been",
+          "startMs": 32913,
+          "endMs": 33112
+        },
+        {
+          "text": "there",
+          "startMs": 33112,
+          "endMs": 33353
+        },
+        {
+          "text": "twice.",
+          "startMs": 33353,
+          "endMs": 34193
+        },
+        {
+          "text": "You",
+          "startMs": 34353,
+          "endMs": 34593
+        },
+        {
+          "text": "can",
+          "startMs": 34593,
+          "endMs": 34753
+        },
+        {
+          "text": "swim",
+          "startMs": 34753,
+          "endMs": 35113
+        },
+        {
+          "text": "there,",
+          "startMs": 35113,
+          "endMs": 35553
+        },
+        {
+          "text": "Rico,",
+          "startMs": 35593,
+          "endMs": 36393
+        },
+        {
+          "text": "and",
+          "startMs": 36433,
+          "endMs": 36673
+        },
+        {
+          "text": "there",
+          "startMs": 36673,
+          "endMs": 36873
+        },
+        {
+          "text": "are",
+          "startMs": 36873,
+          "endMs": 37033
+        },
+        {
+          "text": "mountains",
+          "startMs": 37033,
+          "endMs": 37553
+        },
+        {
+          "text": "right",
+          "startMs": 37553,
+          "endMs": 37792
+        },
+        {
+          "text": "behind",
+          "startMs": 37792,
+          "endMs": 38553
+        },
+        {
+          "text": "it.",
+          "startMs": 38673,
+          "endMs": 38673
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "other",
+      "text": "Wait, how did we not know about this?",
+      "startMs": 39103,
+      "endMs": 41623,
+      "words": [
+        {
+          "text": "Wait,",
+          "startMs": 39103,
+          "endMs": 39423
+        },
+        {
+          "text": "how",
+          "startMs": 39703,
+          "endMs": 40023
+        },
+        {
+          "text": "did",
+          "startMs": 40023,
+          "endMs": 40143
+        },
+        {
+          "text": "we",
+          "startMs": 40143,
+          "endMs": 40303
+        },
+        {
+          "text": "not",
+          "startMs": 40303,
+          "endMs": 40543
+        },
+        {
+          "text": "know",
+          "startMs": 40543,
+          "endMs": 40823
+        },
+        {
+          "text": "about",
+          "startMs": 40823,
+          "endMs": 41063
+        },
+        {
+          "text": "this?",
+          "startMs": 41063,
+          "endMs": 41623
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "quiet",
+      "text": "I've been trying to tell you for ten minutes!",
+      "key": true,
+      "direction": "laughing",
+      "startMs": 42307,
+      "endMs": 44747,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 42307,
+          "endMs": 42507
+        },
+        {
+          "text": "been",
+          "startMs": 42507,
+          "endMs": 42667
+        },
+        {
+          "text": "trying",
+          "startMs": 42667,
+          "endMs": 42987
+        },
+        {
+          "text": "to",
+          "startMs": 42987,
+          "endMs": 43107
+        },
+        {
+          "text": "tell",
+          "startMs": 43107,
+          "endMs": 43387
+        },
+        {
+          "text": "you",
+          "startMs": 43387,
+          "endMs": 43587
+        },
+        {
+          "text": "for",
+          "startMs": 43587,
+          "endMs": 43787
+        },
+        {
+          "text": "ten",
+          "startMs": 43787,
+          "endMs": 44107
+        },
+        {
+          "text": "minutes!",
+          "startMs": 44107,
+          "endMs": 44747
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "loud",
+      "text": "Okay, that's on us. It sounds perfect. What does it cost?",
+      "startMs": 45457,
+      "endMs": 50417,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 45457,
+          "endMs": 46137
+        },
+        {
+          "text": "that's",
+          "startMs": 46137,
+          "endMs": 46497
+        },
+        {
+          "text": "on",
+          "startMs": 46497,
+          "endMs": 46657
+        },
+        {
+          "text": "us.",
+          "startMs": 46657,
+          "endMs": 47137
+        },
+        {
+          "text": "It",
+          "startMs": 47297,
+          "endMs": 47577
+        },
+        {
+          "text": "sounds",
+          "startMs": 47577,
+          "endMs": 48216
+        },
+        {
+          "text": "perfect.",
+          "startMs": 48216,
+          "endMs": 49136
+        },
+        {
+          "text": "What",
+          "startMs": 49176,
+          "endMs": 49457
+        },
+        {
+          "text": "does",
+          "startMs": 49457,
+          "endMs": 49617
+        },
+        {
+          "text": "it",
+          "startMs": 49617,
+          "endMs": 49697
+        },
+        {
+          "text": "cost?",
+          "startMs": 49697,
+          "endMs": 50417
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "quiet",
+      "text": "If I could just finish, I'll show you the pictures. It's ninety a night for all of us, and it's free next weekend.",
+      "startMs": 51087,
+      "endMs": 58287,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 51087,
+          "endMs": 51327
+        },
+        {
+          "text": "I",
+          "startMs": 51327,
+          "endMs": 51447
+        },
+        {
+          "text": "could",
+          "startMs": 51447,
+          "endMs": 51687
+        },
+        {
+          "text": "just",
+          "startMs": 51687,
+          "endMs": 51847
+        },
+        {
+          "text": "finish,",
+          "startMs": 51847,
+          "endMs": 52527
+        },
+        {
+          "text": "I'll",
+          "startMs": 52647,
+          "endMs": 52847
+        },
+        {
+          "text": "show",
+          "startMs": 52847,
+          "endMs": 53127
+        },
+        {
+          "text": "you",
+          "startMs": 53127,
+          "endMs": 53287
+        },
+        {
+          "text": "the",
+          "startMs": 53287,
+          "endMs": 53406
+        },
+        {
+          "text": "pictures.",
+          "startMs": 53406,
+          "endMs": 54207
+        },
+        {
+          "text": "It's",
+          "startMs": 54326,
+          "endMs": 54647
+        },
+        {
+          "text": "ninety",
+          "startMs": 54647,
+          "endMs": 55047
+        },
+        {
+          "text": "a",
+          "startMs": 55047,
+          "endMs": 55127
+        },
+        {
+          "text": "night",
+          "startMs": 55127,
+          "endMs": 55407
+        },
+        {
+          "text": "for",
+          "startMs": 55407,
+          "endMs": 55567
+        },
+        {
+          "text": "all",
+          "startMs": 55567,
+          "endMs": 55767
+        },
+        {
+          "text": "of",
+          "startMs": 55767,
+          "endMs": 55887
+        },
+        {
+          "text": "us,",
+          "startMs": 55887,
+          "endMs": 56327
+        },
+        {
+          "text": "and",
+          "startMs": 56527,
+          "endMs": 56767
+        },
+        {
+          "text": "it's",
+          "startMs": 56767,
+          "endMs": 56967
+        },
+        {
+          "text": "free",
+          "startMs": 56967,
+          "endMs": 57327
+        },
+        {
+          "text": "next",
+          "startMs": 57327,
+          "endMs": 57607
+        },
+        {
+          "text": "weekend.",
+          "startMs": 57607,
+          "endMs": 58287
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "other",
+      "text": "Ninety? I'm sold. Everyone, be quiet and let Mina talk!",
+      "direction": "excited",
+      "startMs": 58797,
+      "endMs": 64237,
+      "words": [
+        {
+          "text": "Ninety?",
+          "startMs": 58797,
+          "endMs": 59517
+        },
+        {
+          "text": "I'm",
+          "startMs": 60117,
+          "endMs": 60397
+        },
+        {
+          "text": "sold.",
+          "startMs": 60397,
+          "endMs": 61037
+        },
+        {
+          "text": "Everyone,",
+          "startMs": 61397,
+          "endMs": 62277
+        },
+        {
+          "text": "be",
+          "startMs": 62357,
+          "endMs": 62596
+        },
+        {
+          "text": "quiet",
+          "startMs": 62596,
+          "endMs": 63037
+        },
+        {
+          "text": "and",
+          "startMs": 63037,
+          "endMs": 63237
+        },
+        {
+          "text": "let",
+          "startMs": 63237,
+          "endMs": 63437
+        },
+        {
+          "text": "Mina",
+          "startMs": 63437,
+          "endMs": 63717
+        },
+        {
+          "text": "talk!",
+          "startMs": 63717,
+          "endMs": 64237
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Join a fast conversation",
+    "Interrupt politely",
+    "Hold your turn until you finish"
+  ],
+  "preListening": [
+    "Are you usually the loud one or the quiet one in a group?",
+    "Why is it hard to join a fast conversation?"
+  ],
+  "opinions": [
+    "Interrupting is always rude.",
+    "Quiet people often have the best ideas.",
+    "Groups should let everyone speak in turn."
+  ],
+  "vocabulary": [
+    {
+      "term": "alarm clocks",
+      "meaning": "Machines that wake you up.",
+      "example": "Sun, sand, no alarm clocks.",
+      "kind": "phrase"
+    },
+    {
+      "term": "burned",
+      "meaning": "Got red, painful skin from the sun.",
+      "example": "You burned like toast last year!",
+      "kind": "word"
+    },
+    {
+      "term": "cabin",
+      "meaning": "A small wooden house, often in nature.",
+      "example": "There's a cabin with a fireplace, and it's half the price of—",
+      "kind": "word"
+    },
+    {
+      "term": "fireplace",
+      "meaning": "A place in a room for a fire.",
+      "example": "There's a cabin with a fireplace, and it's half the price of—",
+      "kind": "word"
+    },
+    {
+      "term": "interrupt",
+      "meaning": "Start talking while someone else is talking.",
+      "example": "Sorry to interrupt, but I have an idea that covers both.",
+      "kind": "word"
+    },
+    {
+      "term": "covers",
+      "meaning": "Includes or deals with.",
+      "example": "Sorry to interrupt, but I have an idea that covers both.",
+      "kind": "word"
+    },
+    {
+      "term": "lake",
+      "meaning": "A large area of water with land around it.",
+      "example": "There's a lake about two hours away, and I've been there twice.",
+      "kind": "word"
+    },
+    {
+      "term": "jump in",
+      "meaning": "Join a conversation that has already started.",
+      "example": "Can I jump in for a second?",
+      "kind": "idiom"
+    },
+    {
+      "term": "that's on us",
+      "meaning": "It's our fault.",
+      "example": "Okay, that's on us.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What happened to Rico last year?",
+      "choices": [
+        "He got lost",
+        "He was cold",
+        "He missed the trip",
+        "He got a sunburn"
+      ],
+      "answer": 3,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What is good about Mina's idea?",
+      "choices": [
+        "It has both water and mountains",
+        "It's on the beach",
+        "It's very far away",
+        "It has no other visitors"
+      ],
+      "answer": 0,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "How long has Mina been trying to speak?",
+      "choices": [
+        "Two hours",
+        "Ten minutes",
+        "One second",
+        "All day"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "How much is the place?",
+      "choices": [
+        "Ninety dollars each",
+        "Nineteen dollars a night",
+        "Ninety dollars a night for everyone",
+        "Half the price of the beach"
+      ],
+      "answer": 2,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "Two friends won't stop talking, and you have an idea. What do you say?",
+      "choices": [
+        "Be quiet, both of you!",
+        "Can I jump in for a second?",
+        "It's freezing in the mountains."
+      ],
+      "answer": 1,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Phrases that open a door",
+      "body": "\"Can I jump in?\", \"Sorry to interrupt, but…\" and \"If I could just finish…\" are polite and common. In lively groups, you may need to try twice.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Practice these out loud: \"Can I jump in?\" and \"Sorry to interrupt, but…\"",
+    "Suggest an idea that covers what two people want."
+  ],
+  "retell": {
+    "prompt": "Tell another friend how the trip was decided.",
+    "keyPoints": [
+      "beach or mountains",
+      "trying for ten minutes",
+      "a lake two hours away",
+      "ninety a night"
+    ]
+  },
+  "investigation": [
+    "Watch a talk show and count how often people interrupt.",
+    "Join one group conversation this week, in any language, using a new phrase."
+  ],
+  "related": [
+    "streaming-recommendations",
+    "book-club"
+  ],
+  "nextChallenge": "correcting-the-boss",
+  "durationMs": 64233
+}

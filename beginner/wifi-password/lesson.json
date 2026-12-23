@@ -1,0 +1,771 @@
+{
+  "id": "wifi-password",
+  "title": "What's the Wi-Fi Password?",
+  "level": "beginner",
+  "topicId": "phone-online",
+  "summary": "Getting online at a friend's place, one letter at a time.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A friend's living room with a very long password on a sticky note."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "guest",
+      "name": "Kofi",
+      "voice": "en-US-DavisNeural",
+      "role": "Guest"
+    },
+    {
+      "id": "host",
+      "name": "Emma",
+      "voice": "en-US-JennyNeural",
+      "role": "Host"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "guest",
+      "text": "Hey, Emma, could I use your Wi-Fi?",
+      "key": true,
+      "startMs": 70,
+      "endMs": 2710,
+      "words": [
+        {
+          "text": "Hey,",
+          "startMs": 70,
+          "endMs": 510
+        },
+        {
+          "text": "Emma,",
+          "startMs": 510,
+          "endMs": 1030
+        },
+        {
+          "text": "could",
+          "startMs": 1110,
+          "endMs": 1390
+        },
+        {
+          "text": "I",
+          "startMs": 1390,
+          "endMs": 1510
+        },
+        {
+          "text": "use",
+          "startMs": 1510,
+          "endMs": 1750
+        },
+        {
+          "text": "your",
+          "startMs": 1750,
+          "endMs": 1910
+        },
+        {
+          "text": "Wi-Fi?",
+          "startMs": 1910,
+          "endMs": 2710
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "host",
+      "text": "Of course. The network name is \"Blue House\".",
+      "startMs": 3300,
+      "endMs": 6460,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 3300,
+          "endMs": 3460
+        },
+        {
+          "text": "course.",
+          "startMs": 3460,
+          "endMs": 4140
+        },
+        {
+          "text": "The",
+          "startMs": 4260,
+          "endMs": 4460
+        },
+        {
+          "text": "network",
+          "startMs": 4460,
+          "endMs": 4820
+        },
+        {
+          "text": "name",
+          "startMs": 4820,
+          "endMs": 5180
+        },
+        {
+          "text": "is",
+          "startMs": 5180,
+          "endMs": 5500
+        },
+        {
+          "text": "\"Blue",
+          "startMs": 5500,
+          "endMs": 5739
+        },
+        {
+          "text": "House\".",
+          "startMs": 5739,
+          "endMs": 6460
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "guest",
+      "text": "I see it. What's the password?",
+      "startMs": 6997,
+      "endMs": 9557,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 6997,
+          "endMs": 7237
+        },
+        {
+          "text": "see",
+          "startMs": 7237,
+          "endMs": 7557
+        },
+        {
+          "text": "it.",
+          "startMs": 7557,
+          "endMs": 7957
+        },
+        {
+          "text": "What's",
+          "startMs": 8197,
+          "endMs": 8557
+        },
+        {
+          "text": "the",
+          "startMs": 8557,
+          "endMs": 8677
+        },
+        {
+          "text": "password?",
+          "startMs": 8677,
+          "endMs": 9557
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "host",
+      "text": "It's a long one. Ready? Capital S, u, n, n, y.",
+      "startMs": 10107,
+      "endMs": 17147,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 10107,
+          "endMs": 10307
+        },
+        {
+          "text": "a",
+          "startMs": 10307,
+          "endMs": 10387
+        },
+        {
+          "text": "long",
+          "startMs": 10387,
+          "endMs": 10627
+        },
+        {
+          "text": "one.",
+          "startMs": 10627,
+          "endMs": 10987
+        },
+        {
+          "text": "Ready?",
+          "startMs": 11267,
+          "endMs": 11867
+        },
+        {
+          "text": "Capital",
+          "startMs": 12426,
+          "endMs": 12986
+        },
+        {
+          "text": "S,",
+          "startMs": 12986,
+          "endMs": 13506
+        },
+        {
+          "text": "u,",
+          "startMs": 13747,
+          "endMs": 14667
+        },
+        {
+          "text": "n,",
+          "startMs": 14947,
+          "endMs": 15387
+        },
+        {
+          "text": "n,",
+          "startMs": 15867,
+          "endMs": 16267
+        },
+        {
+          "text": "y.",
+          "startMs": 16787,
+          "endMs": 17147
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guest",
+      "text": "Capital S, u, n, n, y. Okay. What's next?",
+      "key": true,
+      "startMs": 17763,
+      "endMs": 24083,
+      "words": [
+        {
+          "text": "Capital",
+          "startMs": 17763,
+          "endMs": 18323
+        },
+        {
+          "text": "S,",
+          "startMs": 18323,
+          "endMs": 18843
+        },
+        {
+          "text": "u,",
+          "startMs": 18883,
+          "endMs": 19563
+        },
+        {
+          "text": "n,",
+          "startMs": 19683,
+          "endMs": 20042
+        },
+        {
+          "text": "n,",
+          "startMs": 20082,
+          "endMs": 21042
+        },
+        {
+          "text": "y.",
+          "startMs": 21082,
+          "endMs": 21122
+        },
+        {
+          "text": "Okay.",
+          "startMs": 21122,
+          "endMs": 22043
+        },
+        {
+          "text": "What's",
+          "startMs": 23083,
+          "endMs": 23403
+        },
+        {
+          "text": "next?",
+          "startMs": 23403,
+          "endMs": 24083
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "host",
+      "text": "Then the number four, a dash, and \"cats\".",
+      "startMs": 24673,
+      "endMs": 27833,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 24673,
+          "endMs": 24913
+        },
+        {
+          "text": "the",
+          "startMs": 24913,
+          "endMs": 24993
+        },
+        {
+          "text": "number",
+          "startMs": 24993,
+          "endMs": 25273
+        },
+        {
+          "text": "four,",
+          "startMs": 25273,
+          "endMs": 25913
+        },
+        {
+          "text": "a",
+          "startMs": 25953,
+          "endMs": 26113
+        },
+        {
+          "text": "dash,",
+          "startMs": 26113,
+          "endMs": 26793
+        },
+        {
+          "text": "and",
+          "startMs": 26793,
+          "endMs": 27233
+        },
+        {
+          "text": "\"cats\".",
+          "startMs": 27233,
+          "endMs": 27833
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guest",
+      "text": "Is \"cats\" all lowercase?",
+      "key": true,
+      "startMs": 28463,
+      "endMs": 30702,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 28463,
+          "endMs": 28783
+        },
+        {
+          "text": "\"cats\"",
+          "startMs": 28783,
+          "endMs": 29423
+        },
+        {
+          "text": "all",
+          "startMs": 29463,
+          "endMs": 29743
+        },
+        {
+          "text": "lowercase?",
+          "startMs": 29743,
+          "endMs": 30702
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "host",
+      "text": "Yes, no capital letters. Then an exclamation point.",
+      "startMs": 31293,
+      "endMs": 35132,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 31293,
+          "endMs": 31933
+        },
+        {
+          "text": "no",
+          "startMs": 32013,
+          "endMs": 32293
+        },
+        {
+          "text": "capital",
+          "startMs": 32293,
+          "endMs": 32653
+        },
+        {
+          "text": "letters.",
+          "startMs": 32653,
+          "endMs": 33213
+        },
+        {
+          "text": "Then",
+          "startMs": 33612,
+          "endMs": 34013
+        },
+        {
+          "text": "an",
+          "startMs": 34013,
+          "endMs": 34172
+        },
+        {
+          "text": "exclamation",
+          "startMs": 34172,
+          "endMs": 34893
+        },
+        {
+          "text": "point.",
+          "startMs": 34893,
+          "endMs": 35132
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guest",
+      "text": "Hmm, it isn't working. Can you say it one more time?",
+      "key": true,
+      "startMs": 35790,
+      "endMs": 39830,
+      "words": [
+        {
+          "text": "Hmm,",
+          "startMs": 35790,
+          "endMs": 36310
+        },
+        {
+          "text": "it",
+          "startMs": 36750,
+          "endMs": 36990
+        },
+        {
+          "text": "isn't",
+          "startMs": 36990,
+          "endMs": 37230
+        },
+        {
+          "text": "working.",
+          "startMs": 37230,
+          "endMs": 38069
+        },
+        {
+          "text": "Can",
+          "startMs": 38069,
+          "endMs": 38270
+        },
+        {
+          "text": "you",
+          "startMs": 38270,
+          "endMs": 38430
+        },
+        {
+          "text": "say",
+          "startMs": 38430,
+          "endMs": 38710
+        },
+        {
+          "text": "it",
+          "startMs": 38710,
+          "endMs": 38790
+        },
+        {
+          "text": "one",
+          "startMs": 38790,
+          "endMs": 39029
+        },
+        {
+          "text": "more",
+          "startMs": 39029,
+          "endMs": 39230
+        },
+        {
+          "text": "time?",
+          "startMs": 39230,
+          "endMs": 39830
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "host",
+      "text": "Let me look at your screen. Oh! You typed \"cat\". We have two cats!",
+      "startMs": 40340,
+      "endMs": 45020,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 40340,
+          "endMs": 40500
+        },
+        {
+          "text": "me",
+          "startMs": 40500,
+          "endMs": 40580
+        },
+        {
+          "text": "look",
+          "startMs": 40580,
+          "endMs": 40740
+        },
+        {
+          "text": "at",
+          "startMs": 40740,
+          "endMs": 40820
+        },
+        {
+          "text": "your",
+          "startMs": 40820,
+          "endMs": 40980
+        },
+        {
+          "text": "screen.",
+          "startMs": 40980,
+          "endMs": 41460
+        },
+        {
+          "text": "Oh!",
+          "startMs": 41940,
+          "endMs": 42619
+        },
+        {
+          "text": "You",
+          "startMs": 42659,
+          "endMs": 42940
+        },
+        {
+          "text": "typed",
+          "startMs": 42940,
+          "endMs": 43259
+        },
+        {
+          "text": "\"cat\".",
+          "startMs": 43259,
+          "endMs": 43860
+        },
+        {
+          "text": "We",
+          "startMs": 43900,
+          "endMs": 44060
+        },
+        {
+          "text": "have",
+          "startMs": 44060,
+          "endMs": 44219
+        },
+        {
+          "text": "two",
+          "startMs": 44219,
+          "endMs": 44380
+        },
+        {
+          "text": "cats!",
+          "startMs": 44380,
+          "endMs": 45020
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "guest",
+      "text": "That was it! I'm online. Say thank you to both cats for me.",
+      "direction": "laughing",
+      "startMs": 45637,
+      "endMs": 50237,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 45637,
+          "endMs": 45917
+        },
+        {
+          "text": "was",
+          "startMs": 45917,
+          "endMs": 46117
+        },
+        {
+          "text": "it!",
+          "startMs": 46117,
+          "endMs": 46637
+        },
+        {
+          "text": "I'm",
+          "startMs": 46757,
+          "endMs": 46997
+        },
+        {
+          "text": "online.",
+          "startMs": 46997,
+          "endMs": 47916
+        },
+        {
+          "text": "Say",
+          "startMs": 47916,
+          "endMs": 48277
+        },
+        {
+          "text": "thank",
+          "startMs": 48277,
+          "endMs": 48597
+        },
+        {
+          "text": "you",
+          "startMs": 48597,
+          "endMs": 48757
+        },
+        {
+          "text": "to",
+          "startMs": 48757,
+          "endMs": 48876
+        },
+        {
+          "text": "both",
+          "startMs": 48876,
+          "endMs": 49237
+        },
+        {
+          "text": "cats",
+          "startMs": 49237,
+          "endMs": 49557
+        },
+        {
+          "text": "for",
+          "startMs": 49557,
+          "endMs": 49717
+        },
+        {
+          "text": "me.",
+          "startMs": 49717,
+          "endMs": 50237
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask to use something politely",
+    "Understand letters, numbers and symbols",
+    "Ask someone to repeat"
+  ],
+  "preListening": [
+    "How long is a good password?",
+    "Which letters in English sound almost the same to you?"
+  ],
+  "opinions": [
+    "It's rude to ask for the Wi-Fi password right away.",
+    "Long passwords are annoying but useful.",
+    "Guests should put their phones away."
+  ],
+  "vocabulary": [
+    {
+      "term": "network",
+      "meaning": "A group of connected phones and computers; here, the Wi-Fi name.",
+      "example": "The network name is \"Blue House\".",
+      "kind": "word"
+    },
+    {
+      "term": "password",
+      "meaning": "Secret letters and numbers that let you in.",
+      "example": "What's the password?",
+      "kind": "word"
+    },
+    {
+      "term": "capital",
+      "meaning": "A big letter, like A or B.",
+      "example": "Capital S, u, n, n, y.",
+      "kind": "word"
+    },
+    {
+      "term": "dash",
+      "meaning": "The short line in \"four-five\".",
+      "example": "Then the number four, a dash, and \"cats\".",
+      "kind": "word"
+    },
+    {
+      "term": "lowercase",
+      "meaning": "Small letters, like a or b.",
+      "example": "Is \"cats\" all lowercase?",
+      "kind": "word"
+    },
+    {
+      "term": "screen",
+      "meaning": "The part of a phone that you look at.",
+      "example": "Let me look at your screen.",
+      "kind": "word"
+    },
+    {
+      "term": "one more time",
+      "meaning": "Again.",
+      "example": "Can you say it one more time?",
+      "kind": "idiom"
+    },
+    {
+      "term": "That was it",
+      "meaning": "That was the problem or the answer.",
+      "example": "That was it!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is the name of the network?",
+      "choices": [
+        "Sunny Cats",
+        "Two Cats",
+        "Emma's Home",
+        "Blue House"
+      ],
+      "answer": 3,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What comes at the end of the password?",
+      "choices": [
+        "An exclamation point",
+        "A dash",
+        "A number",
+        "A capital letter"
+      ],
+      "answer": 0,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What mistake did Kofi make?",
+      "choices": [
+        "He forgot the number",
+        "He typed \"cat\", not \"cats\"",
+        "He used a capital C",
+        "He chose the wrong network"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "Someone tells you a password, but it doesn't work. What can you ask?",
+      "choices": [
+        "Hmm, it isn't working. Can you say it one more time?",
+        "Why do you have two cats?",
+        "Your password is bad."
+      ],
+      "answer": 0,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Saying passwords aloud",
+      "body": "Say \"capital S\" for a big letter, \"lowercase s\" for a small one, and use names for symbols: dash, dot, underscore, exclamation point.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Invent a password and say it aloud with capital letters and symbols.",
+    "Practice asking: \"Is that all lowercase?\""
+  ],
+  "retell": {
+    "prompt": "Tell someone the funny story about the password.",
+    "keyPoints": [
+      "asked for the Wi-Fi password",
+      "capital S",
+      "typed cat",
+      "two cats"
+    ]
+  },
+  "investigation": [
+    "Learn the English names of five symbols on your keyboard.",
+    "Next time you're in a café, ask for the Wi-Fi password in English."
+  ],
+  "related": [
+    "printer-help",
+    "library-card"
+  ],
+  "nextChallenge": "tech-support-call",
+  "durationMs": 50087
+}

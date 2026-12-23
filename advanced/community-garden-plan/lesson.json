@@ -1,0 +1,2114 @@
+{
+  "id": "community-garden-plan",
+  "title": "From Empty Lot to Garden",
+  "level": "advanced",
+  "topicId": "nature-pets",
+  "summary": "A resident asks the city council to turn an empty lot into a garden.",
+  "sceneKey": "meeting_room",
+  "scene": {
+    "description": "A city council meeting room with a microphone and a timer on the wall."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "chair",
+      "name": "Ms. Whitlock",
+      "voice": "en-US-JennyNeural",
+      "role": "Council Member"
+    },
+    {
+      "id": "resident",
+      "name": "Abel",
+      "voice": "en-US-DavisNeural",
+      "role": "Resident"
+    },
+    {
+      "id": "skeptic",
+      "name": "Mr. Voss",
+      "voice": "en-US-GuyNeural",
+      "role": "Council Member"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "chair",
+      "text": "Next, we have Abel Tesfaye, speaking about the empty lot on Juniper Street. You have three minutes, sir.",
+      "startMs": 30,
+      "endMs": 7250,
+      "words": [
+        {
+          "text": "Next,",
+          "startMs": 30,
+          "endMs": 430
+        },
+        {
+          "text": "we",
+          "startMs": 430,
+          "endMs": 590
+        },
+        {
+          "text": "have",
+          "startMs": 590,
+          "endMs": 910
+        },
+        {
+          "text": "Abel",
+          "startMs": 910,
+          "endMs": 1310
+        },
+        {
+          "text": "Tesfaye,",
+          "startMs": 1310,
+          "endMs": 2150
+        },
+        {
+          "text": "speaking",
+          "startMs": 2389,
+          "endMs": 2869
+        },
+        {
+          "text": "about",
+          "startMs": 2869,
+          "endMs": 3150
+        },
+        {
+          "text": "the",
+          "startMs": 3150,
+          "endMs": 3349
+        },
+        {
+          "text": "empty",
+          "startMs": 3349,
+          "endMs": 3789
+        },
+        {
+          "text": "lot",
+          "startMs": 3789,
+          "endMs": 4070
+        },
+        {
+          "text": "on",
+          "startMs": 4070,
+          "endMs": 4230
+        },
+        {
+          "text": "Juniper",
+          "startMs": 4230,
+          "endMs": 5190
+        },
+        {
+          "text": "Street.",
+          "startMs": 5550,
+          "endMs": 5710
+        },
+        {
+          "text": "You",
+          "startMs": 5710,
+          "endMs": 5870
+        },
+        {
+          "text": "have",
+          "startMs": 5870,
+          "endMs": 6070
+        },
+        {
+          "text": "three",
+          "startMs": 6070,
+          "endMs": 6350
+        },
+        {
+          "text": "minutes,",
+          "startMs": 6350,
+          "endMs": 6950
+        },
+        {
+          "text": "sir.",
+          "startMs": 6950,
+          "endMs": 7250
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "resident",
+      "text": "Thank you. For eleven years, that lot has grown nothing but weeds, tires and one shopping cart. We'd like to grow tomatoes.",
+      "key": true,
+      "startMs": 7110,
+      "endMs": 15830,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 7110,
+          "endMs": 7430
+        },
+        {
+          "text": "you.",
+          "startMs": 7430,
+          "endMs": 7630
+        },
+        {
+          "text": "For",
+          "startMs": 7630,
+          "endMs": 7870
+        },
+        {
+          "text": "eleven",
+          "startMs": 7870,
+          "endMs": 8350
+        },
+        {
+          "text": "years,",
+          "startMs": 8350,
+          "endMs": 8990
+        },
+        {
+          "text": "that",
+          "startMs": 9070,
+          "endMs": 9470
+        },
+        {
+          "text": "lot",
+          "startMs": 9470,
+          "endMs": 9709
+        },
+        {
+          "text": "has",
+          "startMs": 9709,
+          "endMs": 9910
+        },
+        {
+          "text": "grown",
+          "startMs": 9910,
+          "endMs": 10229
+        },
+        {
+          "text": "nothing",
+          "startMs": 10229,
+          "endMs": 10749
+        },
+        {
+          "text": "but",
+          "startMs": 10749,
+          "endMs": 10910
+        },
+        {
+          "text": "weeds,",
+          "startMs": 10910,
+          "endMs": 11590
+        },
+        {
+          "text": "tires",
+          "startMs": 11710,
+          "endMs": 12310
+        },
+        {
+          "text": "and",
+          "startMs": 12310,
+          "endMs": 12590
+        },
+        {
+          "text": "one",
+          "startMs": 12590,
+          "endMs": 12950
+        },
+        {
+          "text": "shopping",
+          "startMs": 12950,
+          "endMs": 13430
+        },
+        {
+          "text": "cart.",
+          "startMs": 13430,
+          "endMs": 14030
+        },
+        {
+          "text": "We'd",
+          "startMs": 14070,
+          "endMs": 14390
+        },
+        {
+          "text": "like",
+          "startMs": 14390,
+          "endMs": 14590
+        },
+        {
+          "text": "to",
+          "startMs": 14590,
+          "endMs": 14710
+        },
+        {
+          "text": "grow",
+          "startMs": 14710,
+          "endMs": 14949
+        },
+        {
+          "text": "tomatoes.",
+          "startMs": 14949,
+          "endMs": 15830
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "chair",
+      "text": "Go on.",
+      "direction": "laughing",
+      "startMs": 15950,
+      "endMs": 16470,
+      "words": [
+        {
+          "text": "Go",
+          "startMs": 15950,
+          "endMs": 16070
+        },
+        {
+          "text": "on.",
+          "startMs": 16070,
+          "endMs": 16470
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "resident",
+      "text": "Forty-two families have signed up. The nearest store with fresh vegetables is two buses away. We're asking to use the land for three years, for one dollar a year.",
+      "key": true,
+      "startMs": 16697,
+      "endMs": 28337,
+      "words": [
+        {
+          "text": "Forty-two",
+          "startMs": 16697,
+          "endMs": 17377
+        },
+        {
+          "text": "families",
+          "startMs": 17377,
+          "endMs": 17897
+        },
+        {
+          "text": "have",
+          "startMs": 17897,
+          "endMs": 18057
+        },
+        {
+          "text": "signed",
+          "startMs": 18057,
+          "endMs": 18377
+        },
+        {
+          "text": "up.",
+          "startMs": 18377,
+          "endMs": 18976
+        },
+        {
+          "text": "The",
+          "startMs": 19016,
+          "endMs": 19217
+        },
+        {
+          "text": "nearest",
+          "startMs": 19217,
+          "endMs": 19657
+        },
+        {
+          "text": "store",
+          "startMs": 19657,
+          "endMs": 20016
+        },
+        {
+          "text": "with",
+          "startMs": 20016,
+          "endMs": 20217
+        },
+        {
+          "text": "fresh",
+          "startMs": 20217,
+          "endMs": 20576
+        },
+        {
+          "text": "vegetables",
+          "startMs": 20576,
+          "endMs": 21297
+        },
+        {
+          "text": "is",
+          "startMs": 21377,
+          "endMs": 21737
+        },
+        {
+          "text": "two",
+          "startMs": 21737,
+          "endMs": 22057
+        },
+        {
+          "text": "buses",
+          "startMs": 22057,
+          "endMs": 22457
+        },
+        {
+          "text": "away.",
+          "startMs": 22457,
+          "endMs": 23177
+        },
+        {
+          "text": "We're",
+          "startMs": 23417,
+          "endMs": 23777
+        },
+        {
+          "text": "asking",
+          "startMs": 23777,
+          "endMs": 24217
+        },
+        {
+          "text": "to",
+          "startMs": 24217,
+          "endMs": 24337
+        },
+        {
+          "text": "use",
+          "startMs": 24337,
+          "endMs": 24577
+        },
+        {
+          "text": "the",
+          "startMs": 24577,
+          "endMs": 24736
+        },
+        {
+          "text": "land",
+          "startMs": 24736,
+          "endMs": 25136
+        },
+        {
+          "text": "for",
+          "startMs": 25136,
+          "endMs": 25296
+        },
+        {
+          "text": "three",
+          "startMs": 25296,
+          "endMs": 25857
+        },
+        {
+          "text": "years,",
+          "startMs": 25857,
+          "endMs": 26497
+        },
+        {
+          "text": "for",
+          "startMs": 26537,
+          "endMs": 26816
+        },
+        {
+          "text": "one",
+          "startMs": 26816,
+          "endMs": 27216
+        },
+        {
+          "text": "dollar",
+          "startMs": 27216,
+          "endMs": 27577
+        },
+        {
+          "text": "a",
+          "startMs": 27577,
+          "endMs": 27697
+        },
+        {
+          "text": "year.",
+          "startMs": 27697,
+          "endMs": 28337
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "skeptic",
+      "text": "I admire the energy, but I've seen this before. People are excited in April, and by August it's a jungle. Who takes care of it then?",
+      "startMs": 28217,
+      "endMs": 35817,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 28217,
+          "endMs": 28457
+        },
+        {
+          "text": "admire",
+          "startMs": 28457,
+          "endMs": 28777
+        },
+        {
+          "text": "the",
+          "startMs": 28777,
+          "endMs": 28897
+        },
+        {
+          "text": "energy,",
+          "startMs": 28897,
+          "endMs": 29537
+        },
+        {
+          "text": "but",
+          "startMs": 29617,
+          "endMs": 29817
+        },
+        {
+          "text": "I've",
+          "startMs": 29817,
+          "endMs": 29977
+        },
+        {
+          "text": "seen",
+          "startMs": 29977,
+          "endMs": 30177
+        },
+        {
+          "text": "this",
+          "startMs": 30177,
+          "endMs": 30337
+        },
+        {
+          "text": "before.",
+          "startMs": 30337,
+          "endMs": 31056
+        },
+        {
+          "text": "People",
+          "startMs": 31136,
+          "endMs": 31457
+        },
+        {
+          "text": "are",
+          "startMs": 31457,
+          "endMs": 31576
+        },
+        {
+          "text": "excited",
+          "startMs": 31576,
+          "endMs": 32056
+        },
+        {
+          "text": "in",
+          "startMs": 32056,
+          "endMs": 32176
+        },
+        {
+          "text": "April,",
+          "startMs": 32176,
+          "endMs": 32657
+        },
+        {
+          "text": "and",
+          "startMs": 32657,
+          "endMs": 32817
+        },
+        {
+          "text": "by",
+          "startMs": 32817,
+          "endMs": 32977
+        },
+        {
+          "text": "August",
+          "startMs": 32977,
+          "endMs": 33617
+        },
+        {
+          "text": "it's",
+          "startMs": 33617,
+          "endMs": 33817
+        },
+        {
+          "text": "a",
+          "startMs": 33817,
+          "endMs": 33897
+        },
+        {
+          "text": "jungle.",
+          "startMs": 33897,
+          "endMs": 34577
+        },
+        {
+          "text": "Who",
+          "startMs": 34657,
+          "endMs": 34857
+        },
+        {
+          "text": "takes",
+          "startMs": 34857,
+          "endMs": 35097
+        },
+        {
+          "text": "care",
+          "startMs": 35097,
+          "endMs": 35337
+        },
+        {
+          "text": "of",
+          "startMs": 35337,
+          "endMs": 35417
+        },
+        {
+          "text": "it",
+          "startMs": 35417,
+          "endMs": 35497
+        },
+        {
+          "text": "then?",
+          "startMs": 35497,
+          "endMs": 35817
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "resident",
+      "text": "That's a fair worry. Each family signs an agreement. If a plot is empty for a month, it goes to the next person on the list, and there's already a list.",
+      "startMs": 35937,
+      "endMs": 46176,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 35937,
+          "endMs": 36257
+        },
+        {
+          "text": "a",
+          "startMs": 36257,
+          "endMs": 36297
+        },
+        {
+          "text": "fair",
+          "startMs": 36297,
+          "endMs": 36737
+        },
+        {
+          "text": "worry.",
+          "startMs": 36737,
+          "endMs": 37457
+        },
+        {
+          "text": "Each",
+          "startMs": 37577,
+          "endMs": 37937
+        },
+        {
+          "text": "family",
+          "startMs": 37937,
+          "endMs": 38337
+        },
+        {
+          "text": "signs",
+          "startMs": 38337,
+          "endMs": 38776
+        },
+        {
+          "text": "an",
+          "startMs": 38776,
+          "endMs": 38857
+        },
+        {
+          "text": "agreement.",
+          "startMs": 38857,
+          "endMs": 39817
+        },
+        {
+          "text": "If",
+          "startMs": 39897,
+          "endMs": 40137
+        },
+        {
+          "text": "a",
+          "startMs": 40137,
+          "endMs": 40217
+        },
+        {
+          "text": "plot",
+          "startMs": 40217,
+          "endMs": 40537
+        },
+        {
+          "text": "is",
+          "startMs": 40537,
+          "endMs": 40697
+        },
+        {
+          "text": "empty",
+          "startMs": 40697,
+          "endMs": 41137
+        },
+        {
+          "text": "for",
+          "startMs": 41137,
+          "endMs": 41297
+        },
+        {
+          "text": "a",
+          "startMs": 41297,
+          "endMs": 41377
+        },
+        {
+          "text": "month,",
+          "startMs": 41377,
+          "endMs": 41977
+        },
+        {
+          "text": "it",
+          "startMs": 41977,
+          "endMs": 42177
+        },
+        {
+          "text": "goes",
+          "startMs": 42177,
+          "endMs": 42497
+        },
+        {
+          "text": "to",
+          "startMs": 42497,
+          "endMs": 42577
+        },
+        {
+          "text": "the",
+          "startMs": 42577,
+          "endMs": 42697
+        },
+        {
+          "text": "next",
+          "startMs": 42697,
+          "endMs": 43057
+        },
+        {
+          "text": "person",
+          "startMs": 43057,
+          "endMs": 43417
+        },
+        {
+          "text": "on",
+          "startMs": 43417,
+          "endMs": 43497
+        },
+        {
+          "text": "the",
+          "startMs": 43497,
+          "endMs": 43657
+        },
+        {
+          "text": "list,",
+          "startMs": 43657,
+          "endMs": 44297
+        },
+        {
+          "text": "and",
+          "startMs": 44416,
+          "endMs": 44697
+        },
+        {
+          "text": "there's",
+          "startMs": 44697,
+          "endMs": 44977
+        },
+        {
+          "text": "already",
+          "startMs": 44977,
+          "endMs": 45416
+        },
+        {
+          "text": "a",
+          "startMs": 45416,
+          "endMs": 45496
+        },
+        {
+          "text": "list.",
+          "startMs": 45496,
+          "endMs": 46176
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "skeptic",
+      "text": "And what about the soil? There used to be a gas station on that corner.",
+      "startMs": 46137,
+      "endMs": 49936,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 46137,
+          "endMs": 46297
+        },
+        {
+          "text": "what",
+          "startMs": 46297,
+          "endMs": 46457
+        },
+        {
+          "text": "about",
+          "startMs": 46457,
+          "endMs": 46657
+        },
+        {
+          "text": "the",
+          "startMs": 46657,
+          "endMs": 46777
+        },
+        {
+          "text": "soil?",
+          "startMs": 46777,
+          "endMs": 47417
+        },
+        {
+          "text": "There",
+          "startMs": 47617,
+          "endMs": 47857
+        },
+        {
+          "text": "used",
+          "startMs": 47857,
+          "endMs": 48057
+        },
+        {
+          "text": "to",
+          "startMs": 48057,
+          "endMs": 48136
+        },
+        {
+          "text": "be",
+          "startMs": 48136,
+          "endMs": 48257
+        },
+        {
+          "text": "a",
+          "startMs": 48257,
+          "endMs": 48377
+        },
+        {
+          "text": "gas",
+          "startMs": 48377,
+          "endMs": 48617
+        },
+        {
+          "text": "station",
+          "startMs": 48617,
+          "endMs": 49016
+        },
+        {
+          "text": "on",
+          "startMs": 49016,
+          "endMs": 49137
+        },
+        {
+          "text": "that",
+          "startMs": 49137,
+          "endMs": 49337
+        },
+        {
+          "text": "corner.",
+          "startMs": 49337,
+          "endMs": 49936
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "resident",
+      "text": "We had the same question, so we had it tested. It isn't safe to plant in the ground. We'd use raised beds with clean soil. The report is on page two.",
+      "key": true,
+      "startMs": 49910,
+      "endMs": 60710,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 49910,
+          "endMs": 50150
+        },
+        {
+          "text": "had",
+          "startMs": 50150,
+          "endMs": 50310
+        },
+        {
+          "text": "the",
+          "startMs": 50310,
+          "endMs": 50430
+        },
+        {
+          "text": "same",
+          "startMs": 50430,
+          "endMs": 50750
+        },
+        {
+          "text": "question,",
+          "startMs": 50750,
+          "endMs": 51430
+        },
+        {
+          "text": "so",
+          "startMs": 51510,
+          "endMs": 51790
+        },
+        {
+          "text": "we",
+          "startMs": 51790,
+          "endMs": 51950
+        },
+        {
+          "text": "had",
+          "startMs": 51950,
+          "endMs": 52110
+        },
+        {
+          "text": "it",
+          "startMs": 52110,
+          "endMs": 52229
+        },
+        {
+          "text": "tested.",
+          "startMs": 52229,
+          "endMs": 52990
+        },
+        {
+          "text": "It",
+          "startMs": 53149,
+          "endMs": 53430
+        },
+        {
+          "text": "isn't",
+          "startMs": 53430,
+          "endMs": 53709
+        },
+        {
+          "text": "safe",
+          "startMs": 53709,
+          "endMs": 54110
+        },
+        {
+          "text": "to",
+          "startMs": 54110,
+          "endMs": 54230
+        },
+        {
+          "text": "plant",
+          "startMs": 54230,
+          "endMs": 54550
+        },
+        {
+          "text": "in",
+          "startMs": 54550,
+          "endMs": 54630
+        },
+        {
+          "text": "the",
+          "startMs": 54630,
+          "endMs": 54750
+        },
+        {
+          "text": "ground.",
+          "startMs": 54750,
+          "endMs": 55510
+        },
+        {
+          "text": "We'd",
+          "startMs": 55670,
+          "endMs": 56030
+        },
+        {
+          "text": "use",
+          "startMs": 56030,
+          "endMs": 56350
+        },
+        {
+          "text": "raised",
+          "startMs": 56350,
+          "endMs": 56830
+        },
+        {
+          "text": "beds",
+          "startMs": 56830,
+          "endMs": 57230
+        },
+        {
+          "text": "with",
+          "startMs": 57230,
+          "endMs": 57470
+        },
+        {
+          "text": "clean",
+          "startMs": 57470,
+          "endMs": 57869
+        },
+        {
+          "text": "soil.",
+          "startMs": 57869,
+          "endMs": 58590
+        },
+        {
+          "text": "The",
+          "startMs": 58710,
+          "endMs": 58909
+        },
+        {
+          "text": "report",
+          "startMs": 58909,
+          "endMs": 59350
+        },
+        {
+          "text": "is",
+          "startMs": 59350,
+          "endMs": 59510
+        },
+        {
+          "text": "on",
+          "startMs": 59510,
+          "endMs": 59710
+        },
+        {
+          "text": "page",
+          "startMs": 59710,
+          "endMs": 60110
+        },
+        {
+          "text": "two.",
+          "startMs": 60110,
+          "endMs": 60710
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "skeptic",
+      "text": "Hmm. All right, that's more than most people bring us. What will it cost the city?",
+      "startMs": 61070,
+      "endMs": 66390,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 61070,
+          "endMs": 61190
+        },
+        {
+          "text": "All",
+          "startMs": 61630,
+          "endMs": 61870
+        },
+        {
+          "text": "right,",
+          "startMs": 61870,
+          "endMs": 62510
+        },
+        {
+          "text": "that's",
+          "startMs": 62590,
+          "endMs": 62830
+        },
+        {
+          "text": "more",
+          "startMs": 62830,
+          "endMs": 63029
+        },
+        {
+          "text": "than",
+          "startMs": 63029,
+          "endMs": 63190
+        },
+        {
+          "text": "most",
+          "startMs": 63190,
+          "endMs": 63429
+        },
+        {
+          "text": "people",
+          "startMs": 63429,
+          "endMs": 63710
+        },
+        {
+          "text": "bring",
+          "startMs": 63710,
+          "endMs": 63989
+        },
+        {
+          "text": "us.",
+          "startMs": 63989,
+          "endMs": 64390
+        },
+        {
+          "text": "What",
+          "startMs": 64790,
+          "endMs": 65030
+        },
+        {
+          "text": "will",
+          "startMs": 65030,
+          "endMs": 65190
+        },
+        {
+          "text": "it",
+          "startMs": 65190,
+          "endMs": 65270
+        },
+        {
+          "text": "cost",
+          "startMs": 65270,
+          "endMs": 65670
+        },
+        {
+          "text": "the",
+          "startMs": 65670,
+          "endMs": 65830
+        },
+        {
+          "text": "city?",
+          "startMs": 65830,
+          "endMs": 66390
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "resident",
+      "text": "We've raised six thousand from local businesses. What we don't have is water. We need the city to put in one tap, and that's about four thousand.",
+      "startMs": 66443,
+      "endMs": 76442,
+      "words": [
+        {
+          "text": "We've",
+          "startMs": 66443,
+          "endMs": 66803
+        },
+        {
+          "text": "raised",
+          "startMs": 66803,
+          "endMs": 67283
+        },
+        {
+          "text": "six",
+          "startMs": 67283,
+          "endMs": 67683
+        },
+        {
+          "text": "thousand",
+          "startMs": 67683,
+          "endMs": 68123
+        },
+        {
+          "text": "from",
+          "startMs": 68123,
+          "endMs": 68323
+        },
+        {
+          "text": "local",
+          "startMs": 68323,
+          "endMs": 68722
+        },
+        {
+          "text": "businesses.",
+          "startMs": 68722,
+          "endMs": 69643
+        },
+        {
+          "text": "What",
+          "startMs": 69722,
+          "endMs": 70003
+        },
+        {
+          "text": "we",
+          "startMs": 70003,
+          "endMs": 70202
+        },
+        {
+          "text": "don't",
+          "startMs": 70202,
+          "endMs": 70483
+        },
+        {
+          "text": "have",
+          "startMs": 70483,
+          "endMs": 70803
+        },
+        {
+          "text": "is",
+          "startMs": 70803,
+          "endMs": 71123
+        },
+        {
+          "text": "water.",
+          "startMs": 71123,
+          "endMs": 72003
+        },
+        {
+          "text": "We",
+          "startMs": 72083,
+          "endMs": 72403
+        },
+        {
+          "text": "need",
+          "startMs": 72403,
+          "endMs": 72603
+        },
+        {
+          "text": "the",
+          "startMs": 72603,
+          "endMs": 72723
+        },
+        {
+          "text": "city",
+          "startMs": 72723,
+          "endMs": 73083
+        },
+        {
+          "text": "to",
+          "startMs": 73083,
+          "endMs": 73243
+        },
+        {
+          "text": "put",
+          "startMs": 73243,
+          "endMs": 73443
+        },
+        {
+          "text": "in",
+          "startMs": 73443,
+          "endMs": 73603
+        },
+        {
+          "text": "one",
+          "startMs": 73603,
+          "endMs": 73963
+        },
+        {
+          "text": "tap,",
+          "startMs": 73963,
+          "endMs": 74602
+        },
+        {
+          "text": "and",
+          "startMs": 74643,
+          "endMs": 74883
+        },
+        {
+          "text": "that's",
+          "startMs": 74883,
+          "endMs": 75123
+        },
+        {
+          "text": "about",
+          "startMs": 75123,
+          "endMs": 75403
+        },
+        {
+          "text": "four",
+          "startMs": 75403,
+          "endMs": 75682
+        },
+        {
+          "text": "thousand.",
+          "startMs": 75682,
+          "endMs": 76442
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "chair",
+      "text": "Could you do it for less, or in stages?",
+      "startMs": 76523,
+      "endMs": 79123,
+      "words": [
+        {
+          "text": "Could",
+          "startMs": 76523,
+          "endMs": 76763
+        },
+        {
+          "text": "you",
+          "startMs": 76763,
+          "endMs": 76883
+        },
+        {
+          "text": "do",
+          "startMs": 76883,
+          "endMs": 76963
+        },
+        {
+          "text": "it",
+          "startMs": 76963,
+          "endMs": 77043
+        },
+        {
+          "text": "for",
+          "startMs": 77043,
+          "endMs": 77163
+        },
+        {
+          "text": "less,",
+          "startMs": 77163,
+          "endMs": 77683
+        },
+        {
+          "text": "or",
+          "startMs": 77723,
+          "endMs": 78163
+        },
+        {
+          "text": "in",
+          "startMs": 78163,
+          "endMs": 78323
+        },
+        {
+          "text": "stages?",
+          "startMs": 78323,
+          "endMs": 79123
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "resident",
+      "text": "We could start with half the beds and carry water from the church next door. But I'll be honest. If the water is hard, the older gardeners will drop out first, and they're the ones who know what they're doing.",
+      "key": true,
+      "startMs": 79190,
+      "endMs": 92150,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 79190,
+          "endMs": 79430
+        },
+        {
+          "text": "could",
+          "startMs": 79430,
+          "endMs": 79630
+        },
+        {
+          "text": "start",
+          "startMs": 79630,
+          "endMs": 79990
+        },
+        {
+          "text": "with",
+          "startMs": 79990,
+          "endMs": 80150
+        },
+        {
+          "text": "half",
+          "startMs": 80150,
+          "endMs": 80550
+        },
+        {
+          "text": "the",
+          "startMs": 80550,
+          "endMs": 80670
+        },
+        {
+          "text": "beds",
+          "startMs": 80670,
+          "endMs": 81030
+        },
+        {
+          "text": "and",
+          "startMs": 81030,
+          "endMs": 81270
+        },
+        {
+          "text": "carry",
+          "startMs": 81270,
+          "endMs": 81630
+        },
+        {
+          "text": "water",
+          "startMs": 81630,
+          "endMs": 82029
+        },
+        {
+          "text": "from",
+          "startMs": 82029,
+          "endMs": 82190
+        },
+        {
+          "text": "the",
+          "startMs": 82190,
+          "endMs": 82350
+        },
+        {
+          "text": "church",
+          "startMs": 82350,
+          "endMs": 82710
+        },
+        {
+          "text": "next",
+          "startMs": 82710,
+          "endMs": 82949
+        },
+        {
+          "text": "door.",
+          "startMs": 82949,
+          "endMs": 83550
+        },
+        {
+          "text": "But",
+          "startMs": 83910,
+          "endMs": 84150
+        },
+        {
+          "text": "I'll",
+          "startMs": 84150,
+          "endMs": 84310
+        },
+        {
+          "text": "be",
+          "startMs": 84310,
+          "endMs": 84390
+        },
+        {
+          "text": "honest.",
+          "startMs": 84390,
+          "endMs": 85110
+        },
+        {
+          "text": "If",
+          "startMs": 85190,
+          "endMs": 85470
+        },
+        {
+          "text": "the",
+          "startMs": 85470,
+          "endMs": 85590
+        },
+        {
+          "text": "water",
+          "startMs": 85590,
+          "endMs": 85990
+        },
+        {
+          "text": "is",
+          "startMs": 85990,
+          "endMs": 86150
+        },
+        {
+          "text": "hard,",
+          "startMs": 86150,
+          "endMs": 86870
+        },
+        {
+          "text": "the",
+          "startMs": 86910,
+          "endMs": 87229
+        },
+        {
+          "text": "older",
+          "startMs": 87229,
+          "endMs": 87589
+        },
+        {
+          "text": "gardeners",
+          "startMs": 87589,
+          "endMs": 88110
+        },
+        {
+          "text": "will",
+          "startMs": 88110,
+          "endMs": 88269
+        },
+        {
+          "text": "drop",
+          "startMs": 88269,
+          "endMs": 88630
+        },
+        {
+          "text": "out",
+          "startMs": 88630,
+          "endMs": 88829
+        },
+        {
+          "text": "first,",
+          "startMs": 88829,
+          "endMs": 89550
+        },
+        {
+          "text": "and",
+          "startMs": 89550,
+          "endMs": 89950
+        },
+        {
+          "text": "they're",
+          "startMs": 89950,
+          "endMs": 90230
+        },
+        {
+          "text": "the",
+          "startMs": 90230,
+          "endMs": 90349
+        },
+        {
+          "text": "ones",
+          "startMs": 90349,
+          "endMs": 90669
+        },
+        {
+          "text": "who",
+          "startMs": 90669,
+          "endMs": 90870
+        },
+        {
+          "text": "know",
+          "startMs": 90870,
+          "endMs": 91110
+        },
+        {
+          "text": "what",
+          "startMs": 91110,
+          "endMs": 91269
+        },
+        {
+          "text": "they're",
+          "startMs": 91269,
+          "endMs": 91550
+        },
+        {
+          "text": "doing.",
+          "startMs": 91550,
+          "endMs": 92150
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "skeptic",
+      "text": "What if the city needs the land back? Someone may want to build there one day.",
+      "startMs": 92030,
+      "endMs": 95829,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 92030,
+          "endMs": 92190
+        },
+        {
+          "text": "if",
+          "startMs": 92190,
+          "endMs": 92310
+        },
+        {
+          "text": "the",
+          "startMs": 92310,
+          "endMs": 92430
+        },
+        {
+          "text": "city",
+          "startMs": 92430,
+          "endMs": 92710
+        },
+        {
+          "text": "needs",
+          "startMs": 92710,
+          "endMs": 92990
+        },
+        {
+          "text": "the",
+          "startMs": 92990,
+          "endMs": 93110
+        },
+        {
+          "text": "land",
+          "startMs": 93110,
+          "endMs": 93390
+        },
+        {
+          "text": "back?",
+          "startMs": 93390,
+          "endMs": 94029
+        },
+        {
+          "text": "Someone",
+          "startMs": 94070,
+          "endMs": 94429
+        },
+        {
+          "text": "may",
+          "startMs": 94429,
+          "endMs": 94550
+        },
+        {
+          "text": "want",
+          "startMs": 94550,
+          "endMs": 94750
+        },
+        {
+          "text": "to",
+          "startMs": 94750,
+          "endMs": 94829
+        },
+        {
+          "text": "build",
+          "startMs": 94829,
+          "endMs": 95070
+        },
+        {
+          "text": "there",
+          "startMs": 95070,
+          "endMs": 95270
+        },
+        {
+          "text": "one",
+          "startMs": 95270,
+          "endMs": 95469
+        },
+        {
+          "text": "day.",
+          "startMs": 95469,
+          "endMs": 95829
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "resident",
+      "text": "Then we'd have ninety days to move. The beds come apart. We wrote that in, because we thought you'd ask.",
+      "startMs": 95843,
+      "endMs": 102763,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 95843,
+          "endMs": 96403
+        },
+        {
+          "text": "we'd",
+          "startMs": 96403,
+          "endMs": 96643
+        },
+        {
+          "text": "have",
+          "startMs": 96643,
+          "endMs": 96843
+        },
+        {
+          "text": "ninety",
+          "startMs": 96843,
+          "endMs": 97403
+        },
+        {
+          "text": "days",
+          "startMs": 97403,
+          "endMs": 97762
+        },
+        {
+          "text": "to",
+          "startMs": 97762,
+          "endMs": 97923
+        },
+        {
+          "text": "move.",
+          "startMs": 97923,
+          "endMs": 98722
+        },
+        {
+          "text": "The",
+          "startMs": 98763,
+          "endMs": 98923
+        },
+        {
+          "text": "beds",
+          "startMs": 98923,
+          "endMs": 99243
+        },
+        {
+          "text": "come",
+          "startMs": 99243,
+          "endMs": 99443
+        },
+        {
+          "text": "apart.",
+          "startMs": 99443,
+          "endMs": 100123
+        },
+        {
+          "text": "We",
+          "startMs": 100163,
+          "endMs": 100443
+        },
+        {
+          "text": "wrote",
+          "startMs": 100443,
+          "endMs": 100643
+        },
+        {
+          "text": "that",
+          "startMs": 100643,
+          "endMs": 100883
+        },
+        {
+          "text": "in,",
+          "startMs": 100883,
+          "endMs": 101283
+        },
+        {
+          "text": "because",
+          "startMs": 101403,
+          "endMs": 101763
+        },
+        {
+          "text": "we",
+          "startMs": 101763,
+          "endMs": 101843
+        },
+        {
+          "text": "thought",
+          "startMs": 101843,
+          "endMs": 102123
+        },
+        {
+          "text": "you'd",
+          "startMs": 102123,
+          "endMs": 102323
+        },
+        {
+          "text": "ask.",
+          "startMs": 102323,
+          "endMs": 102763
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "skeptic",
+      "text": "I'm starting to feel predictable. I'd support a one-year trial, with the tap, if you report back to us in the fall. Could your group accept that?",
+      "direction": "laughing",
+      "startMs": 102803,
+      "endMs": 110043,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 102803,
+          "endMs": 102963
+        },
+        {
+          "text": "starting",
+          "startMs": 102963,
+          "endMs": 103283
+        },
+        {
+          "text": "to",
+          "startMs": 103283,
+          "endMs": 103363
+        },
+        {
+          "text": "feel",
+          "startMs": 103363,
+          "endMs": 103603
+        },
+        {
+          "text": "predictable.",
+          "startMs": 103603,
+          "endMs": 104483
+        },
+        {
+          "text": "I'd",
+          "startMs": 104563,
+          "endMs": 104763
+        },
+        {
+          "text": "support",
+          "startMs": 104763,
+          "endMs": 105082
+        },
+        {
+          "text": "a",
+          "startMs": 105082,
+          "endMs": 105122
+        },
+        {
+          "text": "one-year",
+          "startMs": 105122,
+          "endMs": 105523
+        },
+        {
+          "text": "trial,",
+          "startMs": 105523,
+          "endMs": 106043
+        },
+        {
+          "text": "with",
+          "startMs": 106082,
+          "endMs": 106283
+        },
+        {
+          "text": "the",
+          "startMs": 106283,
+          "endMs": 106403
+        },
+        {
+          "text": "tap,",
+          "startMs": 106403,
+          "endMs": 106843
+        },
+        {
+          "text": "if",
+          "startMs": 106883,
+          "endMs": 107043
+        },
+        {
+          "text": "you",
+          "startMs": 107043,
+          "endMs": 107163
+        },
+        {
+          "text": "report",
+          "startMs": 107163,
+          "endMs": 107523
+        },
+        {
+          "text": "back",
+          "startMs": 107523,
+          "endMs": 107763
+        },
+        {
+          "text": "to",
+          "startMs": 107763,
+          "endMs": 107883
+        },
+        {
+          "text": "us",
+          "startMs": 107883,
+          "endMs": 108003
+        },
+        {
+          "text": "in",
+          "startMs": 108003,
+          "endMs": 108083
+        },
+        {
+          "text": "the",
+          "startMs": 108083,
+          "endMs": 108203
+        },
+        {
+          "text": "fall.",
+          "startMs": 108203,
+          "endMs": 108723
+        },
+        {
+          "text": "Could",
+          "startMs": 108843,
+          "endMs": 109043
+        },
+        {
+          "text": "your",
+          "startMs": 109043,
+          "endMs": 109203
+        },
+        {
+          "text": "group",
+          "startMs": 109203,
+          "endMs": 109403
+        },
+        {
+          "text": "accept",
+          "startMs": 109403,
+          "endMs": 109643
+        },
+        {
+          "text": "that?",
+          "startMs": 109643,
+          "endMs": 110043
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "resident",
+      "text": "One year, one tap and one report. We can! And we'll bring the report in a basket, with tomatoes.",
+      "direction": "excited",
+      "startMs": 110083,
+      "endMs": 118202,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 110083,
+          "endMs": 110483
+        },
+        {
+          "text": "year,",
+          "startMs": 110483,
+          "endMs": 110883
+        },
+        {
+          "text": "one",
+          "startMs": 110883,
+          "endMs": 111243
+        },
+        {
+          "text": "tap",
+          "startMs": 111243,
+          "endMs": 111683
+        },
+        {
+          "text": "and",
+          "startMs": 111683,
+          "endMs": 112002
+        },
+        {
+          "text": "one",
+          "startMs": 112002,
+          "endMs": 112402
+        },
+        {
+          "text": "report.",
+          "startMs": 112402,
+          "endMs": 113243
+        },
+        {
+          "text": "We",
+          "startMs": 113362,
+          "endMs": 113723
+        },
+        {
+          "text": "can!",
+          "startMs": 113723,
+          "endMs": 114443
+        },
+        {
+          "text": "And",
+          "startMs": 114483,
+          "endMs": 114803
+        },
+        {
+          "text": "we'll",
+          "startMs": 114803,
+          "endMs": 115003
+        },
+        {
+          "text": "bring",
+          "startMs": 115003,
+          "endMs": 115283
+        },
+        {
+          "text": "the",
+          "startMs": 115283,
+          "endMs": 115403
+        },
+        {
+          "text": "report",
+          "startMs": 115403,
+          "endMs": 115883
+        },
+        {
+          "text": "in",
+          "startMs": 115883,
+          "endMs": 116043
+        },
+        {
+          "text": "a",
+          "startMs": 116043,
+          "endMs": 116163
+        },
+        {
+          "text": "basket,",
+          "startMs": 116163,
+          "endMs": 116923
+        },
+        {
+          "text": "with",
+          "startMs": 116963,
+          "endMs": 117283
+        },
+        {
+          "text": "tomatoes.",
+          "startMs": 117283,
+          "endMs": 118202
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Persuade a group with facts",
+    "Answer doubts calmly",
+    "Accept a compromise"
+  ],
+  "preListening": [
+    "What would you change in your neighborhood?",
+    "What makes a speaker easy to trust?"
+  ],
+  "opinions": [
+    "Empty land should belong to the neighborhood.",
+    "Volunteers always lose interest.",
+    "A small trial is better than a big promise."
+  ],
+  "vocabulary": [
+    {
+      "term": "weeds",
+      "meaning": "Wild plants that grow where you don't want them.",
+      "example": "For eleven years, that lot has grown nothing but weeds, tires and one shopping cart.",
+      "kind": "word"
+    },
+    {
+      "term": "admire",
+      "meaning": "Respect and like.",
+      "example": "I admire the energy, but I've seen this before.",
+      "kind": "word"
+    },
+    {
+      "term": "jungle",
+      "meaning": "A place full of wild, thick plants.",
+      "example": "People are excited in April, and by August it's a jungle.",
+      "kind": "word"
+    },
+    {
+      "term": "plot",
+      "meaning": "A small piece of land.",
+      "example": "If a plot is empty for a month, it goes to the next person on the list, and there's already a list.",
+      "kind": "word"
+    },
+    {
+      "term": "soil",
+      "meaning": "The earth that plants grow in.",
+      "example": "And what about the soil?",
+      "kind": "word"
+    },
+    {
+      "term": "raised beds",
+      "meaning": "Boxes of soil above the ground for growing plants.",
+      "example": "We'd use raised beds with clean soil.",
+      "kind": "phrase"
+    },
+    {
+      "term": "tap",
+      "meaning": "A device that controls the flow of water.",
+      "example": "We need the city to put in one tap, and that's about four thousand.",
+      "kind": "word"
+    },
+    {
+      "term": "stages",
+      "meaning": "Separate steps.",
+      "example": "Could you do it for less, or in stages?",
+      "kind": "word"
+    },
+    {
+      "term": "predictable",
+      "meaning": "Easy to guess in advance.",
+      "example": "I'm starting to feel predictable.",
+      "kind": "word"
+    },
+    {
+      "term": "trial",
+      "meaning": "A test for a limited time.",
+      "example": "I'd support a one-year trial, with the tap, if you report back to us in the fall.",
+      "kind": "word"
+    },
+    {
+      "term": "signed up",
+      "meaning": "Agreed to join something.",
+      "example": "Forty-two families have signed up.",
+      "kind": "idiom"
+    },
+    {
+      "term": "drop out",
+      "meaning": "Stop taking part.",
+      "example": "If the water is hard, the older gardeners will drop out first, and they're the ones who know what they're doing.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why do the families want a garden?",
+      "choices": [
+        "They want to sell flowers",
+        "The city asked them",
+        "Fresh vegetables are hard to get nearby",
+        "They need parking"
+      ],
+      "answer": 2,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What did the soil test show?",
+      "choices": [
+        "It's perfect for tomatoes",
+        "There is water under it",
+        "It needs no work",
+        "It isn't safe to plant in the ground"
+      ],
+      "answer": 3,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What does the group need from the city?",
+      "choices": [
+        "A water tap",
+        "Six thousand dollars",
+        "Seeds",
+        "A new building"
+      ],
+      "answer": 0,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What does the council offer?",
+      "choices": [
+        "Three years without water",
+        "A one-year trial with a tap",
+        "Nothing",
+        "The land forever"
+      ],
+      "answer": 1,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "At a meeting, someone doubts your plan. What's a strong way to begin your answer?",
+      "choices": [
+        "That's a fair worry. Here's how we'd handle it.",
+        "You obviously weren't listening.",
+        "I hadn't thought about anything."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"That's a fair worry\"",
+      "body": "Accept the concern, then answer it with a plan. Abel never says that Mr. Voss is wrong.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Do the homework first",
+      "body": "Abel tested the soil and wrote a plan for moving out before anyone asked. Prepared answers build trust.",
+      "lineId": "l8"
+    },
+    {
+      "title": "Honest limits",
+      "body": "He offers a cheaper version and also explains what would go wrong with it. That makes the full request stronger.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Give a one-minute speech asking for one improvement.",
+    "Practice: \"That's a fair worry. Here's how we'd…\""
+  ],
+  "retell": {
+    "prompt": "Tell your neighbors how the meeting went.",
+    "keyPoints": [
+      "an empty lot for eleven years",
+      "forty-two families signed up",
+      "raised beds because of the soil",
+      "a one-year trial with water"
+    ]
+  },
+  "investigation": [
+    "Find out how to speak at a public meeting in your town.",
+    "Look for a community garden near you."
+  ],
+  "related": [
+    "neighborhood-meeting",
+    "client-pitch"
+  ],
+  "durationMs": 118213
+}

@@ -1,0 +1,1784 @@
+{
+  "id": "small-claims",
+  "title": "Your Honor, I Did the Work",
+  "level": "advanced",
+  "topicId": "money-services",
+  "summary": "A painter who was never fully paid explains the case to a judge.",
+  "sceneKey": "meeting_room",
+  "scene": {
+    "description": "A small courtroom with a judge, two tables and a clock."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "judge",
+      "name": "Judge Moreau",
+      "voice": "en-US-JennyNeural",
+      "role": "Judge"
+    },
+    {
+      "id": "painter",
+      "name": "Viktor",
+      "voice": "en-US-DavisNeural",
+      "role": "Painter"
+    },
+    {
+      "id": "owner",
+      "name": "Mr. Hale",
+      "voice": "en-US-GuyNeural",
+      "role": "Homeowner"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "judge",
+      "text": "Good morning. Mr. Sokol, you're the one who filed this claim, so I'll hear from you first. Tell me what happened, in order.",
+      "startMs": 30,
+      "endMs": 8309,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 30,
+          "endMs": 230
+        },
+        {
+          "text": "morning.",
+          "startMs": 230,
+          "endMs": 910
+        },
+        {
+          "text": "Mr.",
+          "startMs": 910,
+          "endMs": 1230
+        },
+        {
+          "text": "Sokol,",
+          "startMs": 1230,
+          "endMs": 1870
+        },
+        {
+          "text": "you're",
+          "startMs": 2230,
+          "endMs": 2590
+        },
+        {
+          "text": "the",
+          "startMs": 2590,
+          "endMs": 2710
+        },
+        {
+          "text": "one",
+          "startMs": 2710,
+          "endMs": 2869
+        },
+        {
+          "text": "who",
+          "startMs": 2869,
+          "endMs": 2989
+        },
+        {
+          "text": "filed",
+          "startMs": 2989,
+          "endMs": 3270
+        },
+        {
+          "text": "this",
+          "startMs": 3270,
+          "endMs": 3469
+        },
+        {
+          "text": "claim,",
+          "startMs": 3469,
+          "endMs": 4030
+        },
+        {
+          "text": "so",
+          "startMs": 4070,
+          "endMs": 4550
+        },
+        {
+          "text": "I'll",
+          "startMs": 4550,
+          "endMs": 4710
+        },
+        {
+          "text": "hear",
+          "startMs": 4710,
+          "endMs": 4910
+        },
+        {
+          "text": "from",
+          "startMs": 4910,
+          "endMs": 5070
+        },
+        {
+          "text": "you",
+          "startMs": 5070,
+          "endMs": 5190
+        },
+        {
+          "text": "first.",
+          "startMs": 5190,
+          "endMs": 5830
+        },
+        {
+          "text": "Tell",
+          "startMs": 6310,
+          "endMs": 6510
+        },
+        {
+          "text": "me",
+          "startMs": 6510,
+          "endMs": 6630
+        },
+        {
+          "text": "what",
+          "startMs": 6630,
+          "endMs": 6790
+        },
+        {
+          "text": "happened,",
+          "startMs": 6790,
+          "endMs": 7430
+        },
+        {
+          "text": "in",
+          "startMs": 7670,
+          "endMs": 7830
+        },
+        {
+          "text": "order.",
+          "startMs": 7830,
+          "endMs": 8309
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "painter",
+      "text": "Thank you, Your Honor. In April, Mr. Hale hired me to paint four rooms for twenty-four hundred dollars. He paid half at the start, and I never received the other half.",
+      "key": true,
+      "startMs": 8417,
+      "endMs": 19937,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 8417,
+          "endMs": 8777
+        },
+        {
+          "text": "you,",
+          "startMs": 8777,
+          "endMs": 8937
+        },
+        {
+          "text": "Your",
+          "startMs": 8937,
+          "endMs": 9137
+        },
+        {
+          "text": "Honor.",
+          "startMs": 9137,
+          "endMs": 9857
+        },
+        {
+          "text": "In",
+          "startMs": 9937,
+          "endMs": 10337
+        },
+        {
+          "text": "April,",
+          "startMs": 10337,
+          "endMs": 10977
+        },
+        {
+          "text": "Mr.",
+          "startMs": 11017,
+          "endMs": 11417
+        },
+        {
+          "text": "Hale",
+          "startMs": 11417,
+          "endMs": 11736
+        },
+        {
+          "text": "hired",
+          "startMs": 11736,
+          "endMs": 12096
+        },
+        {
+          "text": "me",
+          "startMs": 12096,
+          "endMs": 12256
+        },
+        {
+          "text": "to",
+          "startMs": 12256,
+          "endMs": 12457
+        },
+        {
+          "text": "paint",
+          "startMs": 12457,
+          "endMs": 12737
+        },
+        {
+          "text": "four",
+          "startMs": 12737,
+          "endMs": 13177
+        },
+        {
+          "text": "rooms",
+          "startMs": 13177,
+          "endMs": 13697
+        },
+        {
+          "text": "for",
+          "startMs": 13697,
+          "endMs": 13857
+        },
+        {
+          "text": "twenty-four",
+          "startMs": 13857,
+          "endMs": 14617
+        },
+        {
+          "text": "hundred",
+          "startMs": 14617,
+          "endMs": 15017
+        },
+        {
+          "text": "dollars.",
+          "startMs": 15017,
+          "endMs": 15697
+        },
+        {
+          "text": "He",
+          "startMs": 15937,
+          "endMs": 16257
+        },
+        {
+          "text": "paid",
+          "startMs": 16257,
+          "endMs": 16537
+        },
+        {
+          "text": "half",
+          "startMs": 16537,
+          "endMs": 16937
+        },
+        {
+          "text": "at",
+          "startMs": 16937,
+          "endMs": 17017
+        },
+        {
+          "text": "the",
+          "startMs": 17017,
+          "endMs": 17137
+        },
+        {
+          "text": "start,",
+          "startMs": 17137,
+          "endMs": 17697
+        },
+        {
+          "text": "and",
+          "startMs": 17697,
+          "endMs": 18017
+        },
+        {
+          "text": "I",
+          "startMs": 18017,
+          "endMs": 18097
+        },
+        {
+          "text": "never",
+          "startMs": 18097,
+          "endMs": 18457
+        },
+        {
+          "text": "received",
+          "startMs": 18457,
+          "endMs": 18857
+        },
+        {
+          "text": "the",
+          "startMs": 18857,
+          "endMs": 19017
+        },
+        {
+          "text": "other",
+          "startMs": 19017,
+          "endMs": 19257
+        },
+        {
+          "text": "half.",
+          "startMs": 19257,
+          "endMs": 19937
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "judge",
+      "text": "Was there a written contract?",
+      "startMs": 19897,
+      "endMs": 21457,
+      "words": [
+        {
+          "text": "Was",
+          "startMs": 19897,
+          "endMs": 20137
+        },
+        {
+          "text": "there",
+          "startMs": 20137,
+          "endMs": 20337
+        },
+        {
+          "text": "a",
+          "startMs": 20337,
+          "endMs": 20377
+        },
+        {
+          "text": "written",
+          "startMs": 20377,
+          "endMs": 20657
+        },
+        {
+          "text": "contract?",
+          "startMs": 20657,
+          "endMs": 21457
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "painter",
+      "text": "Not a formal one. But we agreed on the price in text messages, and I've printed them. I also brought photos of every room, before and after.",
+      "key": true,
+      "startMs": 21797,
+      "endMs": 31916,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 21797,
+          "endMs": 22157
+        },
+        {
+          "text": "a",
+          "startMs": 22157,
+          "endMs": 22197
+        },
+        {
+          "text": "formal",
+          "startMs": 22197,
+          "endMs": 22677
+        },
+        {
+          "text": "one.",
+          "startMs": 22677,
+          "endMs": 23237
+        },
+        {
+          "text": "But",
+          "startMs": 23277,
+          "endMs": 23517
+        },
+        {
+          "text": "we",
+          "startMs": 23517,
+          "endMs": 23677
+        },
+        {
+          "text": "agreed",
+          "startMs": 23677,
+          "endMs": 24076
+        },
+        {
+          "text": "on",
+          "startMs": 24076,
+          "endMs": 24156
+        },
+        {
+          "text": "the",
+          "startMs": 24156,
+          "endMs": 24317
+        },
+        {
+          "text": "price",
+          "startMs": 24317,
+          "endMs": 24717
+        },
+        {
+          "text": "in",
+          "startMs": 24717,
+          "endMs": 24837
+        },
+        {
+          "text": "text",
+          "startMs": 24837,
+          "endMs": 25156
+        },
+        {
+          "text": "messages,",
+          "startMs": 25156,
+          "endMs": 25837
+        },
+        {
+          "text": "and",
+          "startMs": 25837,
+          "endMs": 26197
+        },
+        {
+          "text": "I've",
+          "startMs": 26197,
+          "endMs": 26517
+        },
+        {
+          "text": "printed",
+          "startMs": 26517,
+          "endMs": 26877
+        },
+        {
+          "text": "them.",
+          "startMs": 26877,
+          "endMs": 27437
+        },
+        {
+          "text": "I",
+          "startMs": 27637,
+          "endMs": 27797
+        },
+        {
+          "text": "also",
+          "startMs": 27797,
+          "endMs": 28157
+        },
+        {
+          "text": "brought",
+          "startMs": 28157,
+          "endMs": 28437
+        },
+        {
+          "text": "photos",
+          "startMs": 28437,
+          "endMs": 28837
+        },
+        {
+          "text": "of",
+          "startMs": 28837,
+          "endMs": 29037
+        },
+        {
+          "text": "every",
+          "startMs": 29077,
+          "endMs": 29477
+        },
+        {
+          "text": "room,",
+          "startMs": 29477,
+          "endMs": 30156
+        },
+        {
+          "text": "before",
+          "startMs": 30156,
+          "endMs": 30916
+        },
+        {
+          "text": "and",
+          "startMs": 30916,
+          "endMs": 31197
+        },
+        {
+          "text": "after.",
+          "startMs": 31197,
+          "endMs": 31916
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "judge",
+      "text": "Please hand those to the clerk. When did you finish the work?",
+      "startMs": 31797,
+      "endMs": 34957,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 31797,
+          "endMs": 32037
+        },
+        {
+          "text": "hand",
+          "startMs": 32037,
+          "endMs": 32197
+        },
+        {
+          "text": "those",
+          "startMs": 32197,
+          "endMs": 32437
+        },
+        {
+          "text": "to",
+          "startMs": 32437,
+          "endMs": 32557
+        },
+        {
+          "text": "the",
+          "startMs": 32557,
+          "endMs": 32677
+        },
+        {
+          "text": "clerk.",
+          "startMs": 32677,
+          "endMs": 33357
+        },
+        {
+          "text": "When",
+          "startMs": 33517,
+          "endMs": 33757
+        },
+        {
+          "text": "did",
+          "startMs": 33757,
+          "endMs": 33877
+        },
+        {
+          "text": "you",
+          "startMs": 33877,
+          "endMs": 34037
+        },
+        {
+          "text": "finish",
+          "startMs": 34037,
+          "endMs": 34357
+        },
+        {
+          "text": "the",
+          "startMs": 34357,
+          "endMs": 34477
+        },
+        {
+          "text": "work?",
+          "startMs": 34477,
+          "endMs": 34957
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "painter",
+      "text": "On April twenty-second. I sent him a message that evening, and he answered, \"Looks great.\"",
+      "key": true,
+      "startMs": 35037,
+      "endMs": 41557,
+      "words": [
+        {
+          "text": "On",
+          "startMs": 35037,
+          "endMs": 35317
+        },
+        {
+          "text": "April",
+          "startMs": 35317,
+          "endMs": 35757
+        },
+        {
+          "text": "twenty-second.",
+          "startMs": 35757,
+          "endMs": 36637
+        },
+        {
+          "text": "I",
+          "startMs": 36996,
+          "endMs": 37197
+        },
+        {
+          "text": "sent",
+          "startMs": 37197,
+          "endMs": 37477
+        },
+        {
+          "text": "him",
+          "startMs": 37477,
+          "endMs": 37637
+        },
+        {
+          "text": "a",
+          "startMs": 37637,
+          "endMs": 37677
+        },
+        {
+          "text": "message",
+          "startMs": 37677,
+          "endMs": 38197
+        },
+        {
+          "text": "that",
+          "startMs": 38197,
+          "endMs": 38436
+        },
+        {
+          "text": "evening,",
+          "startMs": 38436,
+          "endMs": 38997
+        },
+        {
+          "text": "and",
+          "startMs": 38997,
+          "endMs": 39277
+        },
+        {
+          "text": "he",
+          "startMs": 39277,
+          "endMs": 39517
+        },
+        {
+          "text": "answered,",
+          "startMs": 39517,
+          "endMs": 40437
+        },
+        {
+          "text": "\"Looks",
+          "startMs": 40477,
+          "endMs": 40877
+        },
+        {
+          "text": "great.\"",
+          "startMs": 40877,
+          "endMs": 41557
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "judge",
+      "text": "Mr. Hale, did you write that?",
+      "startMs": 41557,
+      "endMs": 43437,
+      "words": [
+        {
+          "text": "Mr.",
+          "startMs": 41557,
+          "endMs": 41757
+        },
+        {
+          "text": "Hale,",
+          "startMs": 41757,
+          "endMs": 42357
+        },
+        {
+          "text": "did",
+          "startMs": 42597,
+          "endMs": 42717
+        },
+        {
+          "text": "you",
+          "startMs": 42717,
+          "endMs": 42837
+        },
+        {
+          "text": "write",
+          "startMs": 42837,
+          "endMs": 43037
+        },
+        {
+          "text": "that?",
+          "startMs": 43037,
+          "endMs": 43437
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "owner",
+      "text": "I did, Your Honor. But a week later, the paint in the bathroom started to peel. I wasn't going to pay for bad work.",
+      "direction": "hesitating",
+      "startMs": 44123,
+      "endMs": 50283,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 44123,
+          "endMs": 44243
+        },
+        {
+          "text": "did,",
+          "startMs": 44243,
+          "endMs": 44523
+        },
+        {
+          "text": "Your",
+          "startMs": 44523,
+          "endMs": 44763
+        },
+        {
+          "text": "Honor.",
+          "startMs": 44763,
+          "endMs": 45363
+        },
+        {
+          "text": "But",
+          "startMs": 45403,
+          "endMs": 45643
+        },
+        {
+          "text": "a",
+          "startMs": 45643,
+          "endMs": 45683
+        },
+        {
+          "text": "week",
+          "startMs": 45683,
+          "endMs": 45883
+        },
+        {
+          "text": "later,",
+          "startMs": 45883,
+          "endMs": 46363
+        },
+        {
+          "text": "the",
+          "startMs": 46402,
+          "endMs": 46522
+        },
+        {
+          "text": "paint",
+          "startMs": 46522,
+          "endMs": 46763
+        },
+        {
+          "text": "in",
+          "startMs": 46763,
+          "endMs": 46843
+        },
+        {
+          "text": "the",
+          "startMs": 46843,
+          "endMs": 46962
+        },
+        {
+          "text": "bathroom",
+          "startMs": 46962,
+          "endMs": 47363
+        },
+        {
+          "text": "started",
+          "startMs": 47363,
+          "endMs": 47723
+        },
+        {
+          "text": "to",
+          "startMs": 47723,
+          "endMs": 47843
+        },
+        {
+          "text": "peel.",
+          "startMs": 47843,
+          "endMs": 48323
+        },
+        {
+          "text": "I",
+          "startMs": 48643,
+          "endMs": 48803
+        },
+        {
+          "text": "wasn't",
+          "startMs": 48803,
+          "endMs": 49043
+        },
+        {
+          "text": "going",
+          "startMs": 49043,
+          "endMs": 49243
+        },
+        {
+          "text": "to",
+          "startMs": 49243,
+          "endMs": 49323
+        },
+        {
+          "text": "pay",
+          "startMs": 49323,
+          "endMs": 49483
+        },
+        {
+          "text": "for",
+          "startMs": 49483,
+          "endMs": 49643
+        },
+        {
+          "text": "bad",
+          "startMs": 49643,
+          "endMs": 49843
+        },
+        {
+          "text": "work.",
+          "startMs": 49843,
+          "endMs": 50283
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "judge",
+      "text": "Did you tell Mr. Sokol about the problem?",
+      "startMs": 50257,
+      "endMs": 52457,
+      "words": [
+        {
+          "text": "Did",
+          "startMs": 50257,
+          "endMs": 50417
+        },
+        {
+          "text": "you",
+          "startMs": 50417,
+          "endMs": 50497
+        },
+        {
+          "text": "tell",
+          "startMs": 50497,
+          "endMs": 50737
+        },
+        {
+          "text": "Mr.",
+          "startMs": 50737,
+          "endMs": 50857
+        },
+        {
+          "text": "Sokol",
+          "startMs": 50857,
+          "endMs": 51417
+        },
+        {
+          "text": "about",
+          "startMs": 51417,
+          "endMs": 51617
+        },
+        {
+          "text": "the",
+          "startMs": 51617,
+          "endMs": 51737
+        },
+        {
+          "text": "problem?",
+          "startMs": 51737,
+          "endMs": 52457
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "owner",
+      "text": "I meant to. I was traveling, and then, honestly, it slipped my mind.",
+      "startMs": 52390,
+      "endMs": 56950,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 52390,
+          "endMs": 52470
+        },
+        {
+          "text": "meant",
+          "startMs": 52470,
+          "endMs": 52710
+        },
+        {
+          "text": "to.",
+          "startMs": 52710,
+          "endMs": 53070
+        },
+        {
+          "text": "I",
+          "startMs": 53350,
+          "endMs": 53430
+        },
+        {
+          "text": "was",
+          "startMs": 53430,
+          "endMs": 53590
+        },
+        {
+          "text": "traveling,",
+          "startMs": 53590,
+          "endMs": 54310
+        },
+        {
+          "text": "and",
+          "startMs": 54350,
+          "endMs": 54510
+        },
+        {
+          "text": "then,",
+          "startMs": 54510,
+          "endMs": 54910
+        },
+        {
+          "text": "honestly,",
+          "startMs": 54990,
+          "endMs": 55749
+        },
+        {
+          "text": "it",
+          "startMs": 55870,
+          "endMs": 56030
+        },
+        {
+          "text": "slipped",
+          "startMs": 56030,
+          "endMs": 56309
+        },
+        {
+          "text": "my",
+          "startMs": 56309,
+          "endMs": 56470
+        },
+        {
+          "text": "mind.",
+          "startMs": 56470,
+          "endMs": 56950
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "painter",
+      "text": "Your Honor, may I respond to that? I called him three times in May. If he had told me about the bathroom, I would have been willing to fix it for free.",
+      "key": true,
+      "startMs": 56963,
+      "endMs": 66122,
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 56963,
+          "endMs": 57363
+        },
+        {
+          "text": "Honor,",
+          "startMs": 57363,
+          "endMs": 57963
+        },
+        {
+          "text": "may",
+          "startMs": 58003,
+          "endMs": 58243
+        },
+        {
+          "text": "I",
+          "startMs": 58243,
+          "endMs": 58403
+        },
+        {
+          "text": "respond",
+          "startMs": 58403,
+          "endMs": 58843
+        },
+        {
+          "text": "to",
+          "startMs": 58843,
+          "endMs": 58922
+        },
+        {
+          "text": "that?",
+          "startMs": 58922,
+          "endMs": 59643
+        },
+        {
+          "text": "I",
+          "startMs": 59762,
+          "endMs": 59923
+        },
+        {
+          "text": "called",
+          "startMs": 59923,
+          "endMs": 60242
+        },
+        {
+          "text": "him",
+          "startMs": 60242,
+          "endMs": 60443
+        },
+        {
+          "text": "three",
+          "startMs": 60443,
+          "endMs": 60882
+        },
+        {
+          "text": "times",
+          "startMs": 60882,
+          "endMs": 61323
+        },
+        {
+          "text": "in",
+          "startMs": 61323,
+          "endMs": 61443
+        },
+        {
+          "text": "May.",
+          "startMs": 61443,
+          "endMs": 62043
+        },
+        {
+          "text": "If",
+          "startMs": 62083,
+          "endMs": 62363
+        },
+        {
+          "text": "he",
+          "startMs": 62363,
+          "endMs": 62523
+        },
+        {
+          "text": "had",
+          "startMs": 62523,
+          "endMs": 62683
+        },
+        {
+          "text": "told",
+          "startMs": 62683,
+          "endMs": 62963
+        },
+        {
+          "text": "me",
+          "startMs": 62963,
+          "endMs": 63083
+        },
+        {
+          "text": "about",
+          "startMs": 63083,
+          "endMs": 63283
+        },
+        {
+          "text": "the",
+          "startMs": 63283,
+          "endMs": 63403
+        },
+        {
+          "text": "bathroom,",
+          "startMs": 63403,
+          "endMs": 63883
+        },
+        {
+          "text": "I",
+          "startMs": 63883,
+          "endMs": 63963
+        },
+        {
+          "text": "would",
+          "startMs": 63963,
+          "endMs": 64163
+        },
+        {
+          "text": "have",
+          "startMs": 64163,
+          "endMs": 64323
+        },
+        {
+          "text": "been",
+          "startMs": 64323,
+          "endMs": 64483
+        },
+        {
+          "text": "willing",
+          "startMs": 64483,
+          "endMs": 64763
+        },
+        {
+          "text": "to",
+          "startMs": 64763,
+          "endMs": 64843
+        },
+        {
+          "text": "fix",
+          "startMs": 64843,
+          "endMs": 65082
+        },
+        {
+          "text": "it",
+          "startMs": 65082,
+          "endMs": 65202
+        },
+        {
+          "text": "for",
+          "startMs": 65202,
+          "endMs": 65362
+        },
+        {
+          "text": "free.",
+          "startMs": 65362,
+          "endMs": 66122
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "judge",
+      "text": "One moment. Mr. Hale, do you have any photos of the peeling, or an estimate for the repair?",
+      "startMs": 66043,
+      "endMs": 70803,
+      "words": [
+        {
+          "text": "One",
+          "startMs": 66043,
+          "endMs": 66243
+        },
+        {
+          "text": "moment.",
+          "startMs": 66243,
+          "endMs": 66803
+        },
+        {
+          "text": "Mr.",
+          "startMs": 67123,
+          "endMs": 67523
+        },
+        {
+          "text": "Hale,",
+          "startMs": 67523,
+          "endMs": 67803
+        },
+        {
+          "text": "do",
+          "startMs": 67803,
+          "endMs": 67883
+        },
+        {
+          "text": "you",
+          "startMs": 67883,
+          "endMs": 68003
+        },
+        {
+          "text": "have",
+          "startMs": 68003,
+          "endMs": 68163
+        },
+        {
+          "text": "any",
+          "startMs": 68163,
+          "endMs": 68283
+        },
+        {
+          "text": "photos",
+          "startMs": 68283,
+          "endMs": 68603
+        },
+        {
+          "text": "of",
+          "startMs": 68603,
+          "endMs": 68723
+        },
+        {
+          "text": "the",
+          "startMs": 68723,
+          "endMs": 68842
+        },
+        {
+          "text": "peeling,",
+          "startMs": 68842,
+          "endMs": 69322
+        },
+        {
+          "text": "or",
+          "startMs": 69322,
+          "endMs": 69563
+        },
+        {
+          "text": "an",
+          "startMs": 69563,
+          "endMs": 69643
+        },
+        {
+          "text": "estimate",
+          "startMs": 69643,
+          "endMs": 70083
+        },
+        {
+          "text": "for",
+          "startMs": 70083,
+          "endMs": 70203
+        },
+        {
+          "text": "the",
+          "startMs": 70203,
+          "endMs": 70323
+        },
+        {
+          "text": "repair?",
+          "startMs": 70323,
+          "endMs": 70803
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "owner",
+      "text": "I have one photo. A handyman told me it would cost about two hundred.",
+      "startMs": 70843,
+      "endMs": 74682,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 70843,
+          "endMs": 70963
+        },
+        {
+          "text": "have",
+          "startMs": 70963,
+          "endMs": 71163
+        },
+        {
+          "text": "one",
+          "startMs": 71163,
+          "endMs": 71363
+        },
+        {
+          "text": "photo.",
+          "startMs": 71363,
+          "endMs": 71963
+        },
+        {
+          "text": "A",
+          "startMs": 72203,
+          "endMs": 72243
+        },
+        {
+          "text": "handyman",
+          "startMs": 72243,
+          "endMs": 72842
+        },
+        {
+          "text": "told",
+          "startMs": 72842,
+          "endMs": 73083
+        },
+        {
+          "text": "me",
+          "startMs": 73083,
+          "endMs": 73202
+        },
+        {
+          "text": "it",
+          "startMs": 73202,
+          "endMs": 73282
+        },
+        {
+          "text": "would",
+          "startMs": 73282,
+          "endMs": 73483
+        },
+        {
+          "text": "cost",
+          "startMs": 73483,
+          "endMs": 73762
+        },
+        {
+          "text": "about",
+          "startMs": 73762,
+          "endMs": 73963
+        },
+        {
+          "text": "two",
+          "startMs": 73963,
+          "endMs": 74242
+        },
+        {
+          "text": "hundred.",
+          "startMs": 74242,
+          "endMs": 74682
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "judge",
+      "text": "And the other three rooms? Is there anything wrong with them?",
+      "startMs": 74710,
+      "endMs": 77669,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 74710,
+          "endMs": 74910
+        },
+        {
+          "text": "the",
+          "startMs": 74910,
+          "endMs": 75030
+        },
+        {
+          "text": "other",
+          "startMs": 75030,
+          "endMs": 75270
+        },
+        {
+          "text": "three",
+          "startMs": 75270,
+          "endMs": 75470
+        },
+        {
+          "text": "rooms?",
+          "startMs": 75470,
+          "endMs": 75990
+        },
+        {
+          "text": "Is",
+          "startMs": 76270,
+          "endMs": 76470
+        },
+        {
+          "text": "there",
+          "startMs": 76470,
+          "endMs": 76670
+        },
+        {
+          "text": "anything",
+          "startMs": 76670,
+          "endMs": 76989
+        },
+        {
+          "text": "wrong",
+          "startMs": 76989,
+          "endMs": 77190
+        },
+        {
+          "text": "with",
+          "startMs": 77190,
+          "endMs": 77350
+        },
+        {
+          "text": "them?",
+          "startMs": 77350,
+          "endMs": 77669
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "owner",
+      "text": "No. They look good, to be fair. My wife loves the kitchen.",
+      "direction": "sighing",
+      "startMs": 77643,
+      "endMs": 81363,
+      "words": [
+        {
+          "text": "No.",
+          "startMs": 77643,
+          "endMs": 78203
+        },
+        {
+          "text": "They",
+          "startMs": 78283,
+          "endMs": 78483
+        },
+        {
+          "text": "look",
+          "startMs": 78483,
+          "endMs": 78643
+        },
+        {
+          "text": "good,",
+          "startMs": 78643,
+          "endMs": 78963
+        },
+        {
+          "text": "to",
+          "startMs": 78963,
+          "endMs": 79083
+        },
+        {
+          "text": "be",
+          "startMs": 79083,
+          "endMs": 79243
+        },
+        {
+          "text": "fair.",
+          "startMs": 79243,
+          "endMs": 79723
+        },
+        {
+          "text": "My",
+          "startMs": 79843,
+          "endMs": 80002
+        },
+        {
+          "text": "wife",
+          "startMs": 80002,
+          "endMs": 80323
+        },
+        {
+          "text": "loves",
+          "startMs": 80323,
+          "endMs": 80643
+        },
+        {
+          "text": "the",
+          "startMs": 80643,
+          "endMs": 80763
+        },
+        {
+          "text": "kitchen.",
+          "startMs": 80763,
+          "endMs": 81363
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "judge",
+      "text": "Thank you both. I've heard enough to decide. Mr. Sokol did the job, and he's owed for it, minus two hundred dollars for the bathroom. That comes to one thousand.",
+      "startMs": 81243,
+      "endMs": 91723,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 81243,
+          "endMs": 81483
+        },
+        {
+          "text": "you",
+          "startMs": 81483,
+          "endMs": 81603
+        },
+        {
+          "text": "both.",
+          "startMs": 81603,
+          "endMs": 82203
+        },
+        {
+          "text": "I've",
+          "startMs": 82483,
+          "endMs": 82643
+        },
+        {
+          "text": "heard",
+          "startMs": 82643,
+          "endMs": 82843
+        },
+        {
+          "text": "enough",
+          "startMs": 82843,
+          "endMs": 83083
+        },
+        {
+          "text": "to",
+          "startMs": 83083,
+          "endMs": 83163
+        },
+        {
+          "text": "decide.",
+          "startMs": 83163,
+          "endMs": 84042
+        },
+        {
+          "text": "Mr.",
+          "startMs": 84122,
+          "endMs": 84363
+        },
+        {
+          "text": "Sokol",
+          "startMs": 84363,
+          "endMs": 84843
+        },
+        {
+          "text": "did",
+          "startMs": 84843,
+          "endMs": 85002
+        },
+        {
+          "text": "the",
+          "startMs": 85002,
+          "endMs": 85122
+        },
+        {
+          "text": "job,",
+          "startMs": 85122,
+          "endMs": 85603
+        },
+        {
+          "text": "and",
+          "startMs": 85643,
+          "endMs": 86163
+        },
+        {
+          "text": "he's",
+          "startMs": 86163,
+          "endMs": 86403
+        },
+        {
+          "text": "owed",
+          "startMs": 86403,
+          "endMs": 86683
+        },
+        {
+          "text": "for",
+          "startMs": 86683,
+          "endMs": 86963
+        },
+        {
+          "text": "it,",
+          "startMs": 86963,
+          "endMs": 87363
+        },
+        {
+          "text": "minus",
+          "startMs": 87443,
+          "endMs": 87963
+        },
+        {
+          "text": "two",
+          "startMs": 87963,
+          "endMs": 88243
+        },
+        {
+          "text": "hundred",
+          "startMs": 88243,
+          "endMs": 88523
+        },
+        {
+          "text": "dollars",
+          "startMs": 88523,
+          "endMs": 88963
+        },
+        {
+          "text": "for",
+          "startMs": 88963,
+          "endMs": 89083
+        },
+        {
+          "text": "the",
+          "startMs": 89083,
+          "endMs": 89163
+        },
+        {
+          "text": "bathroom.",
+          "startMs": 89163,
+          "endMs": 90123
+        },
+        {
+          "text": "That",
+          "startMs": 90282,
+          "endMs": 90522
+        },
+        {
+          "text": "comes",
+          "startMs": 90522,
+          "endMs": 90803
+        },
+        {
+          "text": "to",
+          "startMs": 90803,
+          "endMs": 90883
+        },
+        {
+          "text": "one",
+          "startMs": 90883,
+          "endMs": 91003
+        },
+        {
+          "text": "thousand.",
+          "startMs": 91003,
+          "endMs": 91723
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Tell what happened in order",
+    "Support a claim with evidence",
+    "Speak politely in a formal hearing"
+  ],
+  "preListening": [
+    "What would you do if someone didn't pay you?",
+    "Why is it useful to have agreements in writing?"
+  ],
+  "opinions": [
+    "A text message is as good as a contract.",
+    "Going to court over a small amount isn't worth it.",
+    "The judge made a fair decision."
+  ],
+  "vocabulary": [
+    {
+      "term": "claim",
+      "meaning": "A legal request for money.",
+      "example": "Sokol, you're the one who filed this claim, so I'll hear from you first.",
+      "kind": "word"
+    },
+    {
+      "term": "contract",
+      "meaning": "A legal agreement.",
+      "example": "Was there a written contract?",
+      "kind": "word"
+    },
+    {
+      "term": "formal",
+      "meaning": "Official and following the usual rules.",
+      "example": "Not a formal one.",
+      "kind": "word"
+    },
+    {
+      "term": "photos",
+      "meaning": "Pictures taken with a camera.",
+      "example": "I also brought photos of every room, before and after.",
+      "kind": "word"
+    },
+    {
+      "term": "clerk",
+      "meaning": "A person who takes care of papers in an office or court.",
+      "example": "Please hand those to the clerk.",
+      "kind": "word"
+    },
+    {
+      "term": "peel",
+      "meaning": "Come off in thin pieces.",
+      "example": "But a week later, the paint in the bathroom started to peel.",
+      "kind": "word"
+    },
+    {
+      "term": "respond",
+      "meaning": "Give an answer.",
+      "example": "Your Honor, may I respond to that?",
+      "kind": "word"
+    },
+    {
+      "term": "estimate",
+      "meaning": "A guess of what a job will cost.",
+      "example": "Hale, do you have any photos of the peeling, or an estimate for the repair?",
+      "kind": "word"
+    },
+    {
+      "term": "handyman",
+      "meaning": "A person who does small repairs.",
+      "example": "A handyman told me it would cost about two hundred.",
+      "kind": "word"
+    },
+    {
+      "term": "owed",
+      "meaning": "Should be paid.",
+      "example": "Sokol did the job, and he's owed for it, minus two hundred dollars for the bathroom.",
+      "kind": "word"
+    },
+    {
+      "term": "willing",
+      "meaning": "Ready to do something.",
+      "example": "If he had told me about the bathroom, I would have been willing to fix it for free.",
+      "kind": "word"
+    },
+    {
+      "term": "slipped my mind",
+      "meaning": "I forgot.",
+      "example": "It slipped my mind.",
+      "kind": "idiom"
+    },
+    {
+      "term": "to be fair",
+      "meaning": "Used to say something true that helps the other side.",
+      "example": "They look good, to be fair.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much of the money was never paid?",
+      "choices": [
+        "Half",
+        "All of it",
+        "Two hundred dollars",
+        "A quarter"
+      ],
+      "answer": 0,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "How does Viktor prove the agreement?",
+      "choices": [
+        "With a formal contract",
+        "With printed text messages",
+        "With a witness",
+        "With a recording"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "Why didn't Mr. Hale pay?",
+      "choices": [
+        "He had no money",
+        "The color was wrong",
+        "Paint in one room was peeling",
+        "The work wasn't finished"
+      ],
+      "answer": 2,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "What does the judge decide?",
+      "choices": [
+        "Nobody owes anything",
+        "Mr. Hale must pay twenty-four hundred",
+        "Viktor must paint again",
+        "Mr. Hale must pay one thousand dollars"
+      ],
+      "answer": 3,
+      "lineId": "l16"
+    },
+    {
+      "id": "q5",
+      "question": "In a formal hearing, the other person says something you want to answer. What do you say?",
+      "choices": [
+        "Your Honor, may I respond to that?",
+        "That's a lie!",
+        "Can I go home now?"
+      ],
+      "answer": 0,
+      "lineId": "l10",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"In order\"",
+      "body": "Tell a formal story by date: what was agreed, what was done, what went wrong. Judges have little time, and clear order helps them.",
+      "lineId": "l1"
+    },
+    {
+      "title": "Proof beats feelings",
+      "body": "Text messages, photos, dates and receipts are stronger than \"He was unfair to me.\" Rules for small claims courts differ from state to state.",
+      "lineId": "l4"
+    },
+    {
+      "title": "Ask to speak",
+      "body": "In court, talk to the judge, not to the other person. \"Your Honor\" is the polite way to address a judge.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Tell a story about a problem in order: first, then, a week later, finally.",
+    "Practice: \"May I respond to that?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how the hearing went.",
+    "keyPoints": [
+      "painted four rooms",
+      "paid only half",
+      "text messages and photos",
+      "one thousand dollars"
+    ]
+  },
+  "investigation": [
+    "Find out what small claims court is called where you live.",
+    "Read a simple written agreement and find the price and the dates."
+  ],
+  "related": [
+    "jury-duty",
+    "contractor-estimate"
+  ],
+  "durationMs": 91613
+}
