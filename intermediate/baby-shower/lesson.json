@@ -1,0 +1,1256 @@
+{
+  "id": "baby-shower",
+  "title": "My First Baby Shower",
+  "level": "intermediate",
+  "topicId": "celebrations",
+  "summary": "A guest who has never been to a baby shower asks a friend what's going on.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A bright living room full of balloons, small cakes and tiny socks."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "guest",
+      "name": "Xiomara",
+      "voice": "en-US-AriaNeural",
+      "role": "First-Time Guest"
+    },
+    {
+      "id": "friend",
+      "name": "Kendall",
+      "voice": "en-US-JennyNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "guest",
+      "text": "Kendall, help me out. I've never been to one of these. What exactly is a baby shower?",
+      "key": true,
+      "startMs": 310,
+      "endMs": 6070,
+      "words": [
+        {
+          "text": "Kendall,",
+          "startMs": 310,
+          "endMs": 870
+        },
+        {
+          "text": "help",
+          "startMs": 950,
+          "endMs": 1230
+        },
+        {
+          "text": "me",
+          "startMs": 1230,
+          "endMs": 1430
+        },
+        {
+          "text": "out.",
+          "startMs": 1430,
+          "endMs": 1750
+        },
+        {
+          "text": "I've",
+          "startMs": 1830,
+          "endMs": 2070
+        },
+        {
+          "text": "never",
+          "startMs": 2070,
+          "endMs": 2389
+        },
+        {
+          "text": "been",
+          "startMs": 2389,
+          "endMs": 2630
+        },
+        {
+          "text": "to",
+          "startMs": 2630,
+          "endMs": 2710
+        },
+        {
+          "text": "one",
+          "startMs": 2710,
+          "endMs": 2909
+        },
+        {
+          "text": "of",
+          "startMs": 2909,
+          "endMs": 2989
+        },
+        {
+          "text": "these.",
+          "startMs": 2989,
+          "endMs": 3590
+        },
+        {
+          "text": "What",
+          "startMs": 3710,
+          "endMs": 4070
+        },
+        {
+          "text": "exactly",
+          "startMs": 4070,
+          "endMs": 4670
+        },
+        {
+          "text": "is",
+          "startMs": 4670,
+          "endMs": 4830
+        },
+        {
+          "text": "a",
+          "startMs": 4830,
+          "endMs": 4990
+        },
+        {
+          "text": "baby",
+          "startMs": 4990,
+          "endMs": 5350
+        },
+        {
+          "text": "shower?",
+          "startMs": 5350,
+          "endMs": 6070
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "friend",
+      "text": "It's a party before the baby comes. Everybody \"showers\" the parents with gifts.",
+      "startMs": 6580,
+      "endMs": 11300,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 6580,
+          "endMs": 6820
+        },
+        {
+          "text": "a",
+          "startMs": 6820,
+          "endMs": 6860
+        },
+        {
+          "text": "party",
+          "startMs": 6860,
+          "endMs": 7220
+        },
+        {
+          "text": "before",
+          "startMs": 7220,
+          "endMs": 7460
+        },
+        {
+          "text": "the",
+          "startMs": 7460,
+          "endMs": 7580
+        },
+        {
+          "text": "baby",
+          "startMs": 7580,
+          "endMs": 7900
+        },
+        {
+          "text": "comes.",
+          "startMs": 7900,
+          "endMs": 8420
+        },
+        {
+          "text": "Everybody",
+          "startMs": 8620,
+          "endMs": 9300
+        },
+        {
+          "text": "\"showers\"",
+          "startMs": 9300,
+          "endMs": 10060
+        },
+        {
+          "text": "the",
+          "startMs": 10060,
+          "endMs": 10180
+        },
+        {
+          "text": "parents",
+          "startMs": 10180,
+          "endMs": 10539
+        },
+        {
+          "text": "with",
+          "startMs": 10539,
+          "endMs": 10740
+        },
+        {
+          "text": "gifts.",
+          "startMs": 10740,
+          "endMs": 11300
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "guest",
+      "text": "Okay, good. I thought somebody was going to get wet.",
+      "direction": "relieved",
+      "startMs": 11877,
+      "endMs": 15556,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 11877,
+          "endMs": 12437
+        },
+        {
+          "text": "good.",
+          "startMs": 12437,
+          "endMs": 13117
+        },
+        {
+          "text": "I",
+          "startMs": 13157,
+          "endMs": 13277
+        },
+        {
+          "text": "thought",
+          "startMs": 13277,
+          "endMs": 13637
+        },
+        {
+          "text": "somebody",
+          "startMs": 13637,
+          "endMs": 13997
+        },
+        {
+          "text": "was",
+          "startMs": 13997,
+          "endMs": 14236
+        },
+        {
+          "text": "going",
+          "startMs": 14236,
+          "endMs": 14596
+        },
+        {
+          "text": "to",
+          "startMs": 14596,
+          "endMs": 14716
+        },
+        {
+          "text": "get",
+          "startMs": 14716,
+          "endMs": 14957
+        },
+        {
+          "text": "wet.",
+          "startMs": 14957,
+          "endMs": 15556
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "friend",
+      "text": "Not this time. Did you bring a present?",
+      "direction": "laughing",
+      "startMs": 16107,
+      "endMs": 18866,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 16107,
+          "endMs": 16307
+        },
+        {
+          "text": "this",
+          "startMs": 16307,
+          "endMs": 16587
+        },
+        {
+          "text": "time.",
+          "startMs": 16587,
+          "endMs": 17267
+        },
+        {
+          "text": "Did",
+          "startMs": 17547,
+          "endMs": 17787
+        },
+        {
+          "text": "you",
+          "startMs": 17787,
+          "endMs": 17907
+        },
+        {
+          "text": "bring",
+          "startMs": 17907,
+          "endMs": 18106
+        },
+        {
+          "text": "a",
+          "startMs": 18106,
+          "endMs": 18187
+        },
+        {
+          "text": "present?",
+          "startMs": 18187,
+          "endMs": 18866
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "guest",
+      "text": "Yes, but I wasn't sure what was appropriate. I got a blanket and a box of diapers.",
+      "key": true,
+      "startMs": 19443,
+      "endMs": 25603,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 19443,
+          "endMs": 20083
+        },
+        {
+          "text": "but",
+          "startMs": 20243,
+          "endMs": 20443
+        },
+        {
+          "text": "I",
+          "startMs": 20443,
+          "endMs": 20563
+        },
+        {
+          "text": "wasn't",
+          "startMs": 20563,
+          "endMs": 20923
+        },
+        {
+          "text": "sure",
+          "startMs": 20923,
+          "endMs": 21322
+        },
+        {
+          "text": "what",
+          "startMs": 21322,
+          "endMs": 21483
+        },
+        {
+          "text": "was",
+          "startMs": 21483,
+          "endMs": 21602
+        },
+        {
+          "text": "appropriate.",
+          "startMs": 21602,
+          "endMs": 22443
+        },
+        {
+          "text": "I",
+          "startMs": 22883,
+          "endMs": 23082
+        },
+        {
+          "text": "got",
+          "startMs": 23082,
+          "endMs": 23242
+        },
+        {
+          "text": "a",
+          "startMs": 23242,
+          "endMs": 23323
+        },
+        {
+          "text": "blanket",
+          "startMs": 23323,
+          "endMs": 23923
+        },
+        {
+          "text": "and",
+          "startMs": 23963,
+          "endMs": 24163
+        },
+        {
+          "text": "a",
+          "startMs": 24163,
+          "endMs": 24283
+        },
+        {
+          "text": "box",
+          "startMs": 24283,
+          "endMs": 24683
+        },
+        {
+          "text": "of",
+          "startMs": 24683,
+          "endMs": 24803
+        },
+        {
+          "text": "diapers.",
+          "startMs": 24803,
+          "endMs": 25603
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "friend",
+      "text": "Diapers? They'll love you forever. Everyone else brings tiny shoes.",
+      "startMs": 26193,
+      "endMs": 31433,
+      "words": [
+        {
+          "text": "Diapers?",
+          "startMs": 26193,
+          "endMs": 26993
+        },
+        {
+          "text": "They'll",
+          "startMs": 27233,
+          "endMs": 27593
+        },
+        {
+          "text": "love",
+          "startMs": 27593,
+          "endMs": 27873
+        },
+        {
+          "text": "you",
+          "startMs": 27873,
+          "endMs": 28033
+        },
+        {
+          "text": "forever.",
+          "startMs": 28033,
+          "endMs": 29032
+        },
+        {
+          "text": "Everyone",
+          "startMs": 29112,
+          "endMs": 29592
+        },
+        {
+          "text": "else",
+          "startMs": 29592,
+          "endMs": 29873
+        },
+        {
+          "text": "brings",
+          "startMs": 29873,
+          "endMs": 30273
+        },
+        {
+          "text": "tiny",
+          "startMs": 30273,
+          "endMs": 30753
+        },
+        {
+          "text": "shoes.",
+          "startMs": 30753,
+          "endMs": 31433
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "guest",
+      "text": "And why is that man measuring Priscilla with toilet paper?",
+      "key": true,
+      "startMs": 31983,
+      "endMs": 35702,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 31983,
+          "endMs": 32223
+        },
+        {
+          "text": "why",
+          "startMs": 32223,
+          "endMs": 32583
+        },
+        {
+          "text": "is",
+          "startMs": 32583,
+          "endMs": 32703
+        },
+        {
+          "text": "that",
+          "startMs": 32703,
+          "endMs": 32943
+        },
+        {
+          "text": "man",
+          "startMs": 32943,
+          "endMs": 33343
+        },
+        {
+          "text": "measuring",
+          "startMs": 33343,
+          "endMs": 33823
+        },
+        {
+          "text": "Priscilla",
+          "startMs": 33823,
+          "endMs": 34463
+        },
+        {
+          "text": "with",
+          "startMs": 34463,
+          "endMs": 34663
+        },
+        {
+          "text": "toilet",
+          "startMs": 34663,
+          "endMs": 35063
+        },
+        {
+          "text": "paper?",
+          "startMs": 35063,
+          "endMs": 35702
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "friend",
+      "text": "It's a game. You guess how big her belly is, and the closest guess wins a prize.",
+      "startMs": 36253,
+      "endMs": 41333,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 36253,
+          "endMs": 36453
+        },
+        {
+          "text": "a",
+          "startMs": 36453,
+          "endMs": 36493
+        },
+        {
+          "text": "game.",
+          "startMs": 36493,
+          "endMs": 37173
+        },
+        {
+          "text": "You",
+          "startMs": 37253,
+          "endMs": 37493
+        },
+        {
+          "text": "guess",
+          "startMs": 37493,
+          "endMs": 37813
+        },
+        {
+          "text": "how",
+          "startMs": 37813,
+          "endMs": 38053
+        },
+        {
+          "text": "big",
+          "startMs": 38053,
+          "endMs": 38293
+        },
+        {
+          "text": "her",
+          "startMs": 38293,
+          "endMs": 38453
+        },
+        {
+          "text": "belly",
+          "startMs": 38453,
+          "endMs": 38773
+        },
+        {
+          "text": "is,",
+          "startMs": 38773,
+          "endMs": 39172
+        },
+        {
+          "text": "and",
+          "startMs": 39172,
+          "endMs": 39493
+        },
+        {
+          "text": "the",
+          "startMs": 39493,
+          "endMs": 39612
+        },
+        {
+          "text": "closest",
+          "startMs": 39612,
+          "endMs": 40052
+        },
+        {
+          "text": "guess",
+          "startMs": 40052,
+          "endMs": 40453
+        },
+        {
+          "text": "wins",
+          "startMs": 40453,
+          "endMs": 40733
+        },
+        {
+          "text": "a",
+          "startMs": 40733,
+          "endMs": 40813
+        },
+        {
+          "text": "prize.",
+          "startMs": 40813,
+          "endMs": 41333
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "guest",
+      "text": "Really? Where I come from, we wait until the baby is born to celebrate. Some people think it's bad luck to do it before.",
+      "startMs": 41910,
+      "endMs": 49750,
+      "words": [
+        {
+          "text": "Really?",
+          "startMs": 41910,
+          "endMs": 42590
+        },
+        {
+          "text": "Where",
+          "startMs": 42590,
+          "endMs": 42830
+        },
+        {
+          "text": "I",
+          "startMs": 42830,
+          "endMs": 42950
+        },
+        {
+          "text": "come",
+          "startMs": 42950,
+          "endMs": 43230
+        },
+        {
+          "text": "from,",
+          "startMs": 43230,
+          "endMs": 43750
+        },
+        {
+          "text": "we",
+          "startMs": 43790,
+          "endMs": 44070
+        },
+        {
+          "text": "wait",
+          "startMs": 44070,
+          "endMs": 44390
+        },
+        {
+          "text": "until",
+          "startMs": 44390,
+          "endMs": 44669
+        },
+        {
+          "text": "the",
+          "startMs": 44669,
+          "endMs": 44789
+        },
+        {
+          "text": "baby",
+          "startMs": 44789,
+          "endMs": 45189
+        },
+        {
+          "text": "is",
+          "startMs": 45189,
+          "endMs": 45350
+        },
+        {
+          "text": "born",
+          "startMs": 45350,
+          "endMs": 45669
+        },
+        {
+          "text": "to",
+          "startMs": 45669,
+          "endMs": 45829
+        },
+        {
+          "text": "celebrate.",
+          "startMs": 45829,
+          "endMs": 46630
+        },
+        {
+          "text": "Some",
+          "startMs": 46910,
+          "endMs": 47270
+        },
+        {
+          "text": "people",
+          "startMs": 47270,
+          "endMs": 47550
+        },
+        {
+          "text": "think",
+          "startMs": 47550,
+          "endMs": 47750
+        },
+        {
+          "text": "it's",
+          "startMs": 47750,
+          "endMs": 47990
+        },
+        {
+          "text": "bad",
+          "startMs": 47990,
+          "endMs": 48310
+        },
+        {
+          "text": "luck",
+          "startMs": 48310,
+          "endMs": 48550
+        },
+        {
+          "text": "to",
+          "startMs": 48550,
+          "endMs": 48710
+        },
+        {
+          "text": "do",
+          "startMs": 48710,
+          "endMs": 48870
+        },
+        {
+          "text": "it",
+          "startMs": 48870,
+          "endMs": 48990
+        },
+        {
+          "text": "before.",
+          "startMs": 48990,
+          "endMs": 49750
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "friend",
+      "text": "That's interesting. A lot of families feel that way. Priscilla's aunt does, so she's bringing her gift in June.",
+      "startMs": 50180,
+      "endMs": 56940,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 50180,
+          "endMs": 50420
+        },
+        {
+          "text": "interesting.",
+          "startMs": 50420,
+          "endMs": 51220
+        },
+        {
+          "text": "A",
+          "startMs": 51460,
+          "endMs": 51580
+        },
+        {
+          "text": "lot",
+          "startMs": 51580,
+          "endMs": 51780
+        },
+        {
+          "text": "of",
+          "startMs": 51780,
+          "endMs": 51860
+        },
+        {
+          "text": "families",
+          "startMs": 51860,
+          "endMs": 52220
+        },
+        {
+          "text": "feel",
+          "startMs": 52220,
+          "endMs": 52380
+        },
+        {
+          "text": "that",
+          "startMs": 52380,
+          "endMs": 52579
+        },
+        {
+          "text": "way.",
+          "startMs": 52579,
+          "endMs": 53059
+        },
+        {
+          "text": "Priscilla's",
+          "startMs": 53340,
+          "endMs": 53860
+        },
+        {
+          "text": "aunt",
+          "startMs": 53860,
+          "endMs": 54139
+        },
+        {
+          "text": "does,",
+          "startMs": 54139,
+          "endMs": 54660
+        },
+        {
+          "text": "so",
+          "startMs": 54900,
+          "endMs": 55180
+        },
+        {
+          "text": "she's",
+          "startMs": 55180,
+          "endMs": 55420
+        },
+        {
+          "text": "bringing",
+          "startMs": 55420,
+          "endMs": 55740
+        },
+        {
+          "text": "her",
+          "startMs": 55740,
+          "endMs": 55900
+        },
+        {
+          "text": "gift",
+          "startMs": 55900,
+          "endMs": 56220
+        },
+        {
+          "text": "in",
+          "startMs": 56220,
+          "endMs": 56420
+        },
+        {
+          "text": "June.",
+          "startMs": 56420,
+          "endMs": 56940
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "guest",
+      "text": "I like that there's room for both. Is there anything I shouldn't say?",
+      "key": true,
+      "startMs": 57810,
+      "endMs": 61650,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 57810,
+          "endMs": 57890
+        },
+        {
+          "text": "like",
+          "startMs": 57890,
+          "endMs": 58090
+        },
+        {
+          "text": "that",
+          "startMs": 58090,
+          "endMs": 58250
+        },
+        {
+          "text": "there's",
+          "startMs": 58250,
+          "endMs": 58530
+        },
+        {
+          "text": "room",
+          "startMs": 58530,
+          "endMs": 58730
+        },
+        {
+          "text": "for",
+          "startMs": 58730,
+          "endMs": 58890
+        },
+        {
+          "text": "both.",
+          "startMs": 58890,
+          "endMs": 59529
+        },
+        {
+          "text": "Is",
+          "startMs": 59610,
+          "endMs": 59770
+        },
+        {
+          "text": "there",
+          "startMs": 59770,
+          "endMs": 60050
+        },
+        {
+          "text": "anything",
+          "startMs": 60050,
+          "endMs": 60570
+        },
+        {
+          "text": "I",
+          "startMs": 60570,
+          "endMs": 60690
+        },
+        {
+          "text": "shouldn't",
+          "startMs": 60690,
+          "endMs": 61090
+        },
+        {
+          "text": "say?",
+          "startMs": 61090,
+          "endMs": 61650
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "friend",
+      "text": "Just don't give her advice about sleep. She's heard it from everyone, including the mailman.",
+      "startMs": 62160,
+      "endMs": 66920,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 62160,
+          "endMs": 62360
+        },
+        {
+          "text": "don't",
+          "startMs": 62360,
+          "endMs": 62520
+        },
+        {
+          "text": "give",
+          "startMs": 62520,
+          "endMs": 62680
+        },
+        {
+          "text": "her",
+          "startMs": 62680,
+          "endMs": 62800
+        },
+        {
+          "text": "advice",
+          "startMs": 62800,
+          "endMs": 63080
+        },
+        {
+          "text": "about",
+          "startMs": 63080,
+          "endMs": 63320
+        },
+        {
+          "text": "sleep.",
+          "startMs": 63320,
+          "endMs": 63800
+        },
+        {
+          "text": "She's",
+          "startMs": 64040,
+          "endMs": 64320
+        },
+        {
+          "text": "heard",
+          "startMs": 64320,
+          "endMs": 64519
+        },
+        {
+          "text": "it",
+          "startMs": 64519,
+          "endMs": 64599
+        },
+        {
+          "text": "from",
+          "startMs": 64599,
+          "endMs": 64880
+        },
+        {
+          "text": "everyone,",
+          "startMs": 64880,
+          "endMs": 65640
+        },
+        {
+          "text": "including",
+          "startMs": 65680,
+          "endMs": 66160
+        },
+        {
+          "text": "the",
+          "startMs": 66160,
+          "endMs": 66280
+        },
+        {
+          "text": "mailman.",
+          "startMs": 66280,
+          "endMs": 66920
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "guest",
+      "text": "Got it. No advice. I'll tell her she looks happy, because she does.",
+      "key": true,
+      "direction": "laughing",
+      "startMs": 67457,
+      "endMs": 72617,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 67457,
+          "endMs": 67857
+        },
+        {
+          "text": "it.",
+          "startMs": 67857,
+          "endMs": 68257
+        },
+        {
+          "text": "No",
+          "startMs": 68297,
+          "endMs": 68737
+        },
+        {
+          "text": "advice.",
+          "startMs": 68737,
+          "endMs": 69577
+        },
+        {
+          "text": "I'll",
+          "startMs": 69857,
+          "endMs": 70057
+        },
+        {
+          "text": "tell",
+          "startMs": 70057,
+          "endMs": 70336
+        },
+        {
+          "text": "her",
+          "startMs": 70336,
+          "endMs": 70457
+        },
+        {
+          "text": "she",
+          "startMs": 70457,
+          "endMs": 70617
+        },
+        {
+          "text": "looks",
+          "startMs": 70617,
+          "endMs": 70897
+        },
+        {
+          "text": "happy,",
+          "startMs": 70897,
+          "endMs": 71497
+        },
+        {
+          "text": "because",
+          "startMs": 71497,
+          "endMs": 71817
+        },
+        {
+          "text": "she",
+          "startMs": 71817,
+          "endMs": 71977
+        },
+        {
+          "text": "does.",
+          "startMs": 71977,
+          "endMs": 72617
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask about a custom you don't know",
+    "Compare customs politely",
+    "Ask what to avoid saying"
+  ],
+  "preListening": [
+    "How do people welcome a new baby in your culture?",
+    "What gift is useful for new parents?"
+  ],
+  "opinions": [
+    "Games at parties are fun for adults.",
+    "It's better to celebrate after the baby comes.",
+    "New parents get too much advice."
+  ],
+  "vocabulary": [
+    {
+      "term": "appropriate",
+      "meaning": "Right for the situation.",
+      "example": "Yes, but I wasn't sure what was appropriate.",
+      "kind": "word"
+    },
+    {
+      "term": "blanket",
+      "meaning": "A warm cover for a bed or a baby.",
+      "example": "I got a blanket and a box of diapers.",
+      "kind": "word"
+    },
+    {
+      "term": "diapers",
+      "meaning": "What babies wear before they can use a toilet.",
+      "example": "I got a blanket and a box of diapers.",
+      "kind": "word"
+    },
+    {
+      "term": "measuring",
+      "meaning": "Finding the size of something.",
+      "example": "And why is that man measuring Priscilla with toilet paper?",
+      "kind": "word"
+    },
+    {
+      "term": "belly",
+      "meaning": "Stomach.",
+      "example": "You guess how big her belly is, and the closest guess wins a prize.",
+      "kind": "word"
+    },
+    {
+      "term": "guess",
+      "meaning": "Give an answer when you aren't sure.",
+      "example": "You guess how big her belly is, and the closest guess wins a prize.",
+      "kind": "word"
+    },
+    {
+      "term": "prize",
+      "meaning": "Something you win.",
+      "example": "You guess how big her belly is, and the closest guess wins a prize.",
+      "kind": "word"
+    },
+    {
+      "term": "advice",
+      "meaning": "Ideas about what someone should do.",
+      "example": "Just don't give her advice about sleep.",
+      "kind": "word"
+    },
+    {
+      "term": "help me out",
+      "meaning": "Give me some help.",
+      "example": "Kendall, help me out.",
+      "kind": "idiom"
+    },
+    {
+      "term": "bad luck",
+      "meaning": "Something that may bring trouble.",
+      "example": "Some people think it's bad luck to do it before.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When does a baby shower usually happen?",
+      "choices": [
+        "Before the baby is born",
+        "On the baby's first birthday",
+        "A year after a wedding",
+        "On the day of birth"
+      ],
+      "answer": 0,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What did Xiomara bring?",
+      "choices": [
+        "Tiny shoes",
+        "A blanket and diapers",
+        "A cake",
+        "Balloons"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What do people do where she comes from?",
+      "choices": [
+        "Play the same game",
+        "Give no gifts",
+        "Celebrate after the baby is born",
+        "Have two parties"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What does Kendall say to avoid?",
+      "choices": [
+        "Eating cake",
+        "Asking the baby's name",
+        "Talking to the aunt",
+        "Giving advice about sleep"
+      ],
+      "answer": 3,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "You're at a party with customs you don't know. What do you ask a friend?",
+      "choices": [
+        "I've never been to one of these. Is there anything I shouldn't say?",
+        "Why is everyone so strange?",
+        "When does it end?"
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "It's fine not to know",
+      "body": "\"I've never been to one of these\" is honest and friendly. Most people enjoy explaining their customs.",
+      "lineId": "l1"
+    },
+    {
+      "title": "Different families, different customs",
+      "body": "Some cultures celebrate only after a birth. Comparing with \"Where I come from, we…\" shares your view without judging.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Explain a custom from your culture to someone who has never seen it.",
+    "Practice: \"Where I come from, we…\""
+  ],
+  "retell": {
+    "prompt": "Tell your mother about the party.",
+    "keyPoints": [
+      "a party before the baby comes",
+      "a blanket and diapers",
+      "a game with toilet paper",
+      "no advice about sleep"
+    ]
+  },
+  "investigation": [
+    "Ask two people how their families celebrate a new baby.",
+    "Learn five English words for baby things."
+  ],
+  "related": [
+    "wedding-small-talk",
+    "giving-advice"
+  ],
+  "nextChallenge": "cultural-mixup",
+  "durationMs": 72627
+}

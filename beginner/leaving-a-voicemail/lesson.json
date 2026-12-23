@@ -1,0 +1,732 @@
+{
+  "id": "leaving-a-voicemail",
+  "title": "Leaving a Voicemail",
+  "level": "beginner",
+  "topicId": "phone-online",
+  "summary": "A friend helps you practice, and then you leave the real message.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "Two friends at a kitchen table with a phone between them."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "linh",
+      "name": "Linh",
+      "voice": "en-US-AriaNeural",
+      "role": "Caller"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "voice": "en-US-GuyNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "linh",
+      "text": "I have to call the dentist, but it always goes to voicemail. I hate that!",
+      "startMs": 70,
+      "endMs": 4750,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 70,
+          "endMs": 270
+        },
+        {
+          "text": "have",
+          "startMs": 270,
+          "endMs": 470
+        },
+        {
+          "text": "to",
+          "startMs": 470,
+          "endMs": 590
+        },
+        {
+          "text": "call",
+          "startMs": 590,
+          "endMs": 870
+        },
+        {
+          "text": "the",
+          "startMs": 870,
+          "endMs": 990
+        },
+        {
+          "text": "dentist,",
+          "startMs": 990,
+          "endMs": 1750
+        },
+        {
+          "text": "but",
+          "startMs": 1910,
+          "endMs": 2070
+        },
+        {
+          "text": "it",
+          "startMs": 2070,
+          "endMs": 2190
+        },
+        {
+          "text": "always",
+          "startMs": 2190,
+          "endMs": 2630
+        },
+        {
+          "text": "goes",
+          "startMs": 2630,
+          "endMs": 2829
+        },
+        {
+          "text": "to",
+          "startMs": 2829,
+          "endMs": 2949
+        },
+        {
+          "text": "voicemail.",
+          "startMs": 2949,
+          "endMs": 3710
+        },
+        {
+          "text": "I",
+          "startMs": 3750,
+          "endMs": 3949
+        },
+        {
+          "text": "hate",
+          "startMs": 3949,
+          "endMs": 4270
+        },
+        {
+          "text": "that!",
+          "startMs": 4270,
+          "endMs": 4750
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "sam",
+      "text": "Let's practice. Pretend I'm the machine. Beep!",
+      "startMs": 5300,
+      "endMs": 8259,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 5300,
+          "endMs": 5540
+        },
+        {
+          "text": "practice.",
+          "startMs": 5540,
+          "endMs": 6140
+        },
+        {
+          "text": "Pretend",
+          "startMs": 6380,
+          "endMs": 6820
+        },
+        {
+          "text": "I'm",
+          "startMs": 6820,
+          "endMs": 6900
+        },
+        {
+          "text": "the",
+          "startMs": 6900,
+          "endMs": 7020
+        },
+        {
+          "text": "machine.",
+          "startMs": 7020,
+          "endMs": 7820
+        },
+        {
+          "text": "Beep!",
+          "startMs": 7860,
+          "endMs": 8259
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "linh",
+      "text": "Um, hello. My name is Linh Tran.",
+      "key": true,
+      "direction": "hesitating",
+      "startMs": 9763,
+      "endMs": 12282,
+      "words": [
+        {
+          "text": "Um,",
+          "startMs": 9763,
+          "endMs": 9843
+        },
+        {
+          "text": "hello.",
+          "startMs": 9843,
+          "endMs": 10683
+        },
+        {
+          "text": "My",
+          "startMs": 10763,
+          "endMs": 11003
+        },
+        {
+          "text": "name",
+          "startMs": 11003,
+          "endMs": 11243
+        },
+        {
+          "text": "is",
+          "startMs": 11243,
+          "endMs": 11363
+        },
+        {
+          "text": "Linh",
+          "startMs": 11363,
+          "endMs": 11643
+        },
+        {
+          "text": "Tran.",
+          "startMs": 11643,
+          "endMs": 12282
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "sam",
+      "text": "Good. Now say why you're calling.",
+      "startMs": 12833,
+      "endMs": 14713,
+      "words": [
+        {
+          "text": "Good.",
+          "startMs": 12833,
+          "endMs": 13193
+        },
+        {
+          "text": "Now",
+          "startMs": 13433,
+          "endMs": 13593
+        },
+        {
+          "text": "say",
+          "startMs": 13593,
+          "endMs": 13793
+        },
+        {
+          "text": "why",
+          "startMs": 13793,
+          "endMs": 14673
+        },
+        {
+          "text": "you're",
+          "startMs": 14713,
+          "endMs": 14713
+        },
+        {
+          "text": "calling.",
+          "startMs": 14713,
+          "endMs": 14713
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "linh",
+      "text": "I'm calling to change my appointment on Friday.",
+      "key": true,
+      "startMs": 15443,
+      "endMs": 18042,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 15443,
+          "endMs": 15643
+        },
+        {
+          "text": "calling",
+          "startMs": 15643,
+          "endMs": 16043
+        },
+        {
+          "text": "to",
+          "startMs": 16043,
+          "endMs": 16163
+        },
+        {
+          "text": "change",
+          "startMs": 16163,
+          "endMs": 16523
+        },
+        {
+          "text": "my",
+          "startMs": 16523,
+          "endMs": 16643
+        },
+        {
+          "text": "appointment",
+          "startMs": 16643,
+          "endMs": 17163
+        },
+        {
+          "text": "on",
+          "startMs": 17163,
+          "endMs": 17363
+        },
+        {
+          "text": "Friday.",
+          "startMs": 17363,
+          "endMs": 18042
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "sam",
+      "text": "Great. What about your phone number? Say it slowly.",
+      "startMs": 18633,
+      "endMs": 21153,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 18633,
+          "endMs": 18913
+        },
+        {
+          "text": "What",
+          "startMs": 19113,
+          "endMs": 19353
+        },
+        {
+          "text": "about",
+          "startMs": 19353,
+          "endMs": 19633
+        },
+        {
+          "text": "your",
+          "startMs": 19633,
+          "endMs": 19873
+        },
+        {
+          "text": "phone",
+          "startMs": 19873,
+          "endMs": 20073
+        },
+        {
+          "text": "number?",
+          "startMs": 20073,
+          "endMs": 20313
+        },
+        {
+          "text": "Say",
+          "startMs": 20313,
+          "endMs": 20553
+        },
+        {
+          "text": "it",
+          "startMs": 20553,
+          "endMs": 20632
+        },
+        {
+          "text": "slowly.",
+          "startMs": 20632,
+          "endMs": 21153
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "linh",
+      "text": "My number is five-five-five, zero-one-four-eight.",
+      "key": true,
+      "startMs": 21757,
+      "endMs": 25237,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 21757,
+          "endMs": 21997
+        },
+        {
+          "text": "number",
+          "startMs": 21997,
+          "endMs": 22357
+        },
+        {
+          "text": "is",
+          "startMs": 22357,
+          "endMs": 22557
+        },
+        {
+          "text": "five-five-five,",
+          "startMs": 22557,
+          "endMs": 23716
+        },
+        {
+          "text": "zero-one-four-eight.",
+          "startMs": 23877,
+          "endMs": 25237
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "sam",
+      "text": "Say the number twice. People write slowly.",
+      "startMs": 26027,
+      "endMs": 28866,
+      "words": [
+        {
+          "text": "Say",
+          "startMs": 26027,
+          "endMs": 26227
+        },
+        {
+          "text": "the",
+          "startMs": 26227,
+          "endMs": 26307
+        },
+        {
+          "text": "number",
+          "startMs": 26307,
+          "endMs": 26547
+        },
+        {
+          "text": "twice.",
+          "startMs": 26547,
+          "endMs": 27267
+        },
+        {
+          "text": "People",
+          "startMs": 27587,
+          "endMs": 27907
+        },
+        {
+          "text": "write",
+          "startMs": 27907,
+          "endMs": 28147
+        },
+        {
+          "text": "slowly.",
+          "startMs": 28147,
+          "endMs": 28866
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "linh",
+      "text": "Okay. Please call me back this afternoon. Thank you, and have a nice day.",
+      "key": true,
+      "startMs": 29537,
+      "endMs": 34137,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 29537,
+          "endMs": 30257
+        },
+        {
+          "text": "Please",
+          "startMs": 30297,
+          "endMs": 30657
+        },
+        {
+          "text": "call",
+          "startMs": 30657,
+          "endMs": 30857
+        },
+        {
+          "text": "me",
+          "startMs": 30857,
+          "endMs": 30977
+        },
+        {
+          "text": "back",
+          "startMs": 30977,
+          "endMs": 31257
+        },
+        {
+          "text": "this",
+          "startMs": 31257,
+          "endMs": 31417
+        },
+        {
+          "text": "afternoon.",
+          "startMs": 31417,
+          "endMs": 32136
+        },
+        {
+          "text": "Thank",
+          "startMs": 32256,
+          "endMs": 32577
+        },
+        {
+          "text": "you,",
+          "startMs": 32577,
+          "endMs": 32857
+        },
+        {
+          "text": "and",
+          "startMs": 32857,
+          "endMs": 33176
+        },
+        {
+          "text": "have",
+          "startMs": 33176,
+          "endMs": 33377
+        },
+        {
+          "text": "a",
+          "startMs": 33377,
+          "endMs": 33417
+        },
+        {
+          "text": "nice",
+          "startMs": 33417,
+          "endMs": 33657
+        },
+        {
+          "text": "day.",
+          "startMs": 33657,
+          "endMs": 34137
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "sam",
+      "text": "Perfect! Now call the dentist.",
+      "startMs": 34567,
+      "endMs": 36566,
+      "words": [
+        {
+          "text": "Perfect!",
+          "startMs": 34567,
+          "endMs": 35167
+        },
+        {
+          "text": "Now",
+          "startMs": 35367,
+          "endMs": 35647
+        },
+        {
+          "text": "call",
+          "startMs": 35647,
+          "endMs": 35847
+        },
+        {
+          "text": "the",
+          "startMs": 35847,
+          "endMs": 35967
+        },
+        {
+          "text": "dentist.",
+          "startMs": 35967,
+          "endMs": 36566
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "linh",
+      "text": "It's ringing. Oh no! A real person answered!",
+      "direction": "laughing",
+      "startMs": 37157,
+      "endMs": 40916,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 37157,
+          "endMs": 37517
+        },
+        {
+          "text": "ringing.",
+          "startMs": 37517,
+          "endMs": 38397
+        },
+        {
+          "text": "Oh",
+          "startMs": 38437,
+          "endMs": 38677
+        },
+        {
+          "text": "no!",
+          "startMs": 38677,
+          "endMs": 39317
+        },
+        {
+          "text": "A",
+          "startMs": 39357,
+          "endMs": 39556
+        },
+        {
+          "text": "real",
+          "startMs": 39556,
+          "endMs": 39876
+        },
+        {
+          "text": "person",
+          "startMs": 39876,
+          "endMs": 40277
+        },
+        {
+          "text": "answered!",
+          "startMs": 40277,
+          "endMs": 40916
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Say who you are and why you're calling",
+    "Say a phone number clearly",
+    "End a message politely"
+  ],
+  "preListening": [
+    "Do you like leaving voice messages? Why or why not?",
+    "What information should be in a message?"
+  ],
+  "opinions": [
+    "Texting is easier than calling.",
+    "It helps to write your message before you call.",
+    "People don't listen to voicemail anymore."
+  ],
+  "vocabulary": [
+    {
+      "term": "voicemail",
+      "meaning": "A recorded message for someone who can't answer the phone.",
+      "example": "I have to call the dentist, but it always goes to voicemail.",
+      "kind": "word"
+    },
+    {
+      "term": "pretend",
+      "meaning": "Act like something is true when it isn't.",
+      "example": "Pretend I'm the machine.",
+      "kind": "word"
+    },
+    {
+      "term": "appointment",
+      "meaning": "A planned time to see someone, like a dentist.",
+      "example": "I'm calling to change my appointment on Friday.",
+      "kind": "word"
+    },
+    {
+      "term": "twice",
+      "meaning": "Two times.",
+      "example": "Say the number twice.",
+      "kind": "word"
+    },
+    {
+      "term": "ringing",
+      "meaning": "Making the sound a phone makes.",
+      "example": "It's ringing.",
+      "kind": "word"
+    },
+    {
+      "term": "answered",
+      "meaning": "Picked up the phone.",
+      "example": "A real person answered!",
+      "kind": "word"
+    },
+    {
+      "term": "call me back",
+      "meaning": "Return my phone call.",
+      "example": "Please call me back this afternoon.",
+      "kind": "idiom"
+    },
+    {
+      "term": "have a nice day",
+      "meaning": "A friendly way to say goodbye.",
+      "example": "Thank you, and have a nice day.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is Linh calling the dentist?",
+      "choices": [
+        "To pay a bill",
+        "To ask for a job",
+        "To change her appointment",
+        "To say thank you"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "What does Sam say about the phone number?",
+      "choices": [
+        "Say it fast",
+        "Don't say it",
+        "Spell it",
+        "Say it twice"
+      ],
+      "answer": 3,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What happens when Linh really calls?",
+      "choices": [
+        "A person answers",
+        "The machine beeps",
+        "Nobody answers",
+        "She calls the wrong number"
+      ],
+      "answer": 0,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "You're leaving a message. Your friend says, \"Now say why you're calling.\" What do you say?",
+      "choices": [
+        "I'm calling from my phone.",
+        "I don't like the dentist.",
+        "I'm calling to change my appointment on Friday."
+      ],
+      "answer": 2,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Name, reason, number",
+      "body": "A good voicemail is short: who you are, why you're calling and your number, said slowly two times.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Record a voicemail on your phone with your name, reason and number.",
+    "Say your phone number slowly, two times."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you practiced for your call.",
+    "keyPoints": [
+      "calling the dentist",
+      "change my appointment on Friday",
+      "say the number twice",
+      "a real person answered"
+    ]
+  },
+  "investigation": [
+    "Listen to the voicemail greeting of a business and write down two phrases.",
+    "Record your own voicemail greeting in English."
+  ],
+  "related": [
+    "doctor-appointment-call",
+    "pizza-by-phone"
+  ],
+  "nextChallenge": "phone-menu-maze",
+  "durationMs": 40927
+}

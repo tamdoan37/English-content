@@ -1,0 +1,836 @@
+{
+  "id": "missed-my-stop",
+  "title": "I Missed My Stop!",
+  "level": "beginner",
+  "topicId": "getting-around",
+  "summary": "A sleepy passenger rides too far and asks the driver for help.",
+  "sceneKey": "train_platform",
+  "scene": {
+    "description": "A quiet city bus near the end of the line."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "rider",
+      "name": "Pavel",
+      "voice": "en-US-GuyNeural",
+      "role": "Passenger"
+    },
+    {
+      "id": "driver",
+      "name": "Ms. Jo",
+      "voice": "en-US-JennyNeural",
+      "role": "Bus Driver"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "rider",
+      "text": "Excuse me. Is the next stop Hill Street?",
+      "key": true,
+      "startMs": 70,
+      "endMs": 2850,
+      "words": [
+        {
+          "text": "Excuse",
+          "startMs": 70,
+          "endMs": 350
+        },
+        {
+          "text": "me.",
+          "startMs": 350,
+          "endMs": 790
+        },
+        {
+          "text": "Is",
+          "startMs": 1190,
+          "endMs": 1390
+        },
+        {
+          "text": "the",
+          "startMs": 1390,
+          "endMs": 1510
+        },
+        {
+          "text": "next",
+          "startMs": 1510,
+          "endMs": 1750
+        },
+        {
+          "text": "stop",
+          "startMs": 1750,
+          "endMs": 1990
+        },
+        {
+          "text": "Hill",
+          "startMs": 1990,
+          "endMs": 2550
+        },
+        {
+          "text": "Street?",
+          "startMs": 2550,
+          "endMs": 2850
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "driver",
+      "text": "Hill Street? No, that was ten minutes ago.",
+      "startMs": 3113,
+      "endMs": 6893,
+      "words": [
+        {
+          "text": "Hill",
+          "startMs": 3113,
+          "endMs": 3873
+        },
+        {
+          "text": "Street?",
+          "startMs": 4433,
+          "endMs": 5073
+        },
+        {
+          "text": "No,",
+          "startMs": 5153,
+          "endMs": 5353
+        },
+        {
+          "text": "that",
+          "startMs": 5353,
+          "endMs": 5512
+        },
+        {
+          "text": "was",
+          "startMs": 5512,
+          "endMs": 5713
+        },
+        {
+          "text": "ten",
+          "startMs": 5713,
+          "endMs": 5992
+        },
+        {
+          "text": "minutes",
+          "startMs": 5992,
+          "endMs": 6593
+        },
+        {
+          "text": "ago.",
+          "startMs": 6593,
+          "endMs": 6893
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "rider",
+      "text": "Oh no! I fell asleep. I missed my stop.",
+      "direction": "surprised",
+      "startMs": 7130,
+      "endMs": 10610,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 7130,
+          "endMs": 7370
+        },
+        {
+          "text": "no!",
+          "startMs": 7370,
+          "endMs": 7930
+        },
+        {
+          "text": "I",
+          "startMs": 8210,
+          "endMs": 8370
+        },
+        {
+          "text": "fell",
+          "startMs": 8370,
+          "endMs": 8650
+        },
+        {
+          "text": "asleep.",
+          "startMs": 8650,
+          "endMs": 9330
+        },
+        {
+          "text": "I",
+          "startMs": 9330,
+          "endMs": 9489
+        },
+        {
+          "text": "missed",
+          "startMs": 9489,
+          "endMs": 9770
+        },
+        {
+          "text": "my",
+          "startMs": 9770,
+          "endMs": 9889
+        },
+        {
+          "text": "stop.",
+          "startMs": 9889,
+          "endMs": 10610
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "driver",
+      "text": "Don't worry. It happens every day. Where do you need to go?",
+      "startMs": 11053,
+      "endMs": 14173,
+      "words": [
+        {
+          "text": "Don't",
+          "startMs": 11053,
+          "endMs": 11253
+        },
+        {
+          "text": "worry.",
+          "startMs": 11253,
+          "endMs": 11653
+        },
+        {
+          "text": "It",
+          "startMs": 11653,
+          "endMs": 11733
+        },
+        {
+          "text": "happens",
+          "startMs": 11733,
+          "endMs": 12133
+        },
+        {
+          "text": "every",
+          "startMs": 12133,
+          "endMs": 12373
+        },
+        {
+          "text": "day.",
+          "startMs": 12373,
+          "endMs": 12853
+        },
+        {
+          "text": "Where",
+          "startMs": 13213,
+          "endMs": 13653
+        },
+        {
+          "text": "do",
+          "startMs": 13653,
+          "endMs": 14173
+        },
+        {
+          "text": "you",
+          "startMs": 14173,
+          "endMs": 14173
+        },
+        {
+          "text": "need",
+          "startMs": 14173,
+          "endMs": 14173
+        },
+        {
+          "text": "to",
+          "startMs": 14173,
+          "endMs": 14173
+        },
+        {
+          "text": "go?",
+          "startMs": 14173,
+          "endMs": 14173
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "rider",
+      "text": "To the dentist. My appointment is at three.",
+      "key": true,
+      "startMs": 14763,
+      "endMs": 17003,
+      "words": [
+        {
+          "text": "To",
+          "startMs": 14763,
+          "endMs": 14883
+        },
+        {
+          "text": "the",
+          "startMs": 14883,
+          "endMs": 15003
+        },
+        {
+          "text": "dentist.",
+          "startMs": 15003,
+          "endMs": 15443
+        },
+        {
+          "text": "My",
+          "startMs": 15683,
+          "endMs": 15883
+        },
+        {
+          "text": "appointment",
+          "startMs": 15883,
+          "endMs": 16323
+        },
+        {
+          "text": "is",
+          "startMs": 16323,
+          "endMs": 16443
+        },
+        {
+          "text": "at",
+          "startMs": 16443,
+          "endMs": 16523
+        },
+        {
+          "text": "three.",
+          "startMs": 16523,
+          "endMs": 17003
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "driver",
+      "text": "Okay. You have time. Get off at the next stop.",
+      "startMs": 17580,
+      "endMs": 20740,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 17580,
+          "endMs": 18180
+        },
+        {
+          "text": "You",
+          "startMs": 18500,
+          "endMs": 18700
+        },
+        {
+          "text": "have",
+          "startMs": 18700,
+          "endMs": 18860
+        },
+        {
+          "text": "time.",
+          "startMs": 18860,
+          "endMs": 19579
+        },
+        {
+          "text": "Get",
+          "startMs": 19620,
+          "endMs": 19899
+        },
+        {
+          "text": "off",
+          "startMs": 19899,
+          "endMs": 20019
+        },
+        {
+          "text": "at",
+          "startMs": 20019,
+          "endMs": 20100
+        },
+        {
+          "text": "the",
+          "startMs": 20100,
+          "endMs": 20220
+        },
+        {
+          "text": "next",
+          "startMs": 20220,
+          "endMs": 20459
+        },
+        {
+          "text": "stop.",
+          "startMs": 20459,
+          "endMs": 20740
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "rider",
+      "text": "And then what do I do?",
+      "key": true,
+      "startMs": 21330,
+      "endMs": 22250,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 21330,
+          "endMs": 21490
+        },
+        {
+          "text": "then",
+          "startMs": 21490,
+          "endMs": 21610
+        },
+        {
+          "text": "what",
+          "startMs": 21610,
+          "endMs": 21770
+        },
+        {
+          "text": "do",
+          "startMs": 21770,
+          "endMs": 21850
+        },
+        {
+          "text": "I",
+          "startMs": 21850,
+          "endMs": 21930
+        },
+        {
+          "text": "do?",
+          "startMs": 21930,
+          "endMs": 22250
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "driver",
+      "text": "Cross the street and take the number eight. It goes back to Hill Street.",
+      "startMs": 23700,
+      "endMs": 27480,
+      "words": [
+        {
+          "text": "Cross",
+          "startMs": 23700,
+          "endMs": 23940
+        },
+        {
+          "text": "the",
+          "startMs": 23940,
+          "endMs": 24060
+        },
+        {
+          "text": "street",
+          "startMs": 24060,
+          "endMs": 24420
+        },
+        {
+          "text": "and",
+          "startMs": 24420,
+          "endMs": 24580
+        },
+        {
+          "text": "take",
+          "startMs": 24580,
+          "endMs": 24740
+        },
+        {
+          "text": "the",
+          "startMs": 24740,
+          "endMs": 24860
+        },
+        {
+          "text": "number",
+          "startMs": 24860,
+          "endMs": 25180
+        },
+        {
+          "text": "eight.",
+          "startMs": 25180,
+          "endMs": 25699
+        },
+        {
+          "text": "It",
+          "startMs": 25740,
+          "endMs": 25940
+        },
+        {
+          "text": "goes",
+          "startMs": 25940,
+          "endMs": 26180
+        },
+        {
+          "text": "back",
+          "startMs": 26180,
+          "endMs": 26420
+        },
+        {
+          "text": "to",
+          "startMs": 26420,
+          "endMs": 26539
+        },
+        {
+          "text": "Hill",
+          "startMs": 26539,
+          "endMs": 27180
+        },
+        {
+          "text": "Street.",
+          "startMs": 27180,
+          "endMs": 27480
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "rider",
+      "text": "Do I have to pay again?",
+      "startMs": 27717,
+      "endMs": 29077,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 27717,
+          "endMs": 27877
+        },
+        {
+          "text": "I",
+          "startMs": 27877,
+          "endMs": 27917
+        },
+        {
+          "text": "have",
+          "startMs": 27917,
+          "endMs": 28077
+        },
+        {
+          "text": "to",
+          "startMs": 28077,
+          "endMs": 28237
+        },
+        {
+          "text": "pay",
+          "startMs": 28237,
+          "endMs": 28517
+        },
+        {
+          "text": "again?",
+          "startMs": 28517,
+          "endMs": 29077
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "driver",
+      "text": "No. Here, take this. It's a transfer. It's good for two hours.",
+      "startMs": 30087,
+      "endMs": 35767,
+      "words": [
+        {
+          "text": "No.",
+          "startMs": 30087,
+          "endMs": 30767
+        },
+        {
+          "text": "Here,",
+          "startMs": 31367,
+          "endMs": 32207
+        },
+        {
+          "text": "take",
+          "startMs": 32247,
+          "endMs": 32446
+        },
+        {
+          "text": "this.",
+          "startMs": 32446,
+          "endMs": 32926
+        },
+        {
+          "text": "It's",
+          "startMs": 33167,
+          "endMs": 33406
+        },
+        {
+          "text": "a",
+          "startMs": 33406,
+          "endMs": 33446
+        },
+        {
+          "text": "transfer.",
+          "startMs": 33446,
+          "endMs": 34207
+        },
+        {
+          "text": "It's",
+          "startMs": 34367,
+          "endMs": 34647
+        },
+        {
+          "text": "good",
+          "startMs": 34647,
+          "endMs": 34847
+        },
+        {
+          "text": "for",
+          "startMs": 34847,
+          "endMs": 34967
+        },
+        {
+          "text": "two",
+          "startMs": 34967,
+          "endMs": 35167
+        },
+        {
+          "text": "hours.",
+          "startMs": 35167,
+          "endMs": 35767
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "rider",
+      "text": "So, cross the street, number eight, Hill Street?",
+      "key": true,
+      "startMs": 36237,
+      "endMs": 39896,
+      "words": [
+        {
+          "text": "So,",
+          "startMs": 36237,
+          "endMs": 36757
+        },
+        {
+          "text": "cross",
+          "startMs": 36797,
+          "endMs": 37117
+        },
+        {
+          "text": "the",
+          "startMs": 37117,
+          "endMs": 37237
+        },
+        {
+          "text": "street,",
+          "startMs": 37237,
+          "endMs": 37637
+        },
+        {
+          "text": "number",
+          "startMs": 37957,
+          "endMs": 38357
+        },
+        {
+          "text": "eight,",
+          "startMs": 38357,
+          "endMs": 38636
+        },
+        {
+          "text": "Hill",
+          "startMs": 38877,
+          "endMs": 39596
+        },
+        {
+          "text": "Street?",
+          "startMs": 39596,
+          "endMs": 39896
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "driver",
+      "text": "You got it. And stay awake this time!",
+      "direction": "laughing",
+      "startMs": 40160,
+      "endMs": 42640,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 40160,
+          "endMs": 40280
+        },
+        {
+          "text": "got",
+          "startMs": 40280,
+          "endMs": 40480
+        },
+        {
+          "text": "it.",
+          "startMs": 40560,
+          "endMs": 40640
+        },
+        {
+          "text": "And",
+          "startMs": 41040,
+          "endMs": 41400
+        },
+        {
+          "text": "stay",
+          "startMs": 41400,
+          "endMs": 41800
+        },
+        {
+          "text": "awake",
+          "startMs": 41800,
+          "endMs": 42040
+        },
+        {
+          "text": "this",
+          "startMs": 42040,
+          "endMs": 42240
+        },
+        {
+          "text": "time!",
+          "startMs": 42240,
+          "endMs": 42640
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Say what went wrong",
+    "Ask what to do next",
+    "Repeat steps to check them"
+  ],
+  "preListening": [
+    "Have you ever missed your stop?",
+    "What do you do on a long bus ride?"
+  ],
+  "opinions": [
+    "It's easy to sleep on a bus.",
+    "Drivers should tell people when to get off.",
+    "It's better to be early than late."
+  ],
+  "vocabulary": [
+    {
+      "term": "next stop",
+      "meaning": "The place where the bus will stop soon.",
+      "example": "Is the next stop Hill Street?",
+      "kind": "phrase"
+    },
+    {
+      "term": "fell asleep",
+      "meaning": "Started to sleep.",
+      "example": "I fell asleep.",
+      "kind": "phrase"
+    },
+    {
+      "term": "appointment",
+      "meaning": "A time to meet a doctor, a dentist or another person.",
+      "example": "My appointment is at three.",
+      "kind": "word"
+    },
+    {
+      "term": "cross",
+      "meaning": "Go from one side to the other.",
+      "example": "Cross the street and take the number eight.",
+      "kind": "word"
+    },
+    {
+      "term": "transfer",
+      "meaning": "A ticket that lets you change to another bus.",
+      "example": "It's a transfer.",
+      "kind": "word"
+    },
+    {
+      "term": "awake",
+      "meaning": "Not sleeping.",
+      "example": "And stay awake this time!",
+      "kind": "word"
+    },
+    {
+      "term": "You got it",
+      "meaning": "That's correct.",
+      "example": "You got it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "it happens",
+      "meaning": "This is a normal mistake.",
+      "example": "It happens every day.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why did Pavel miss his stop?",
+      "choices": [
+        "He was on the phone",
+        "The driver didn't stop",
+        "He fell asleep",
+        "He got on the wrong bus"
+      ],
+      "answer": 2,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "Where is he going?",
+      "choices": [
+        "To work",
+        "To school",
+        "To the airport",
+        "To the dentist"
+      ],
+      "answer": 3,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Why doesn't he have to pay again?",
+      "choices": [
+        "He has a transfer",
+        "The bus is free",
+        "He has a monthly pass",
+        "He is a student"
+      ],
+      "answer": 0,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A driver says, \"Get off at the next stop.\" You need more help. What do you ask?",
+      "choices": [
+        "And then what do I do?",
+        "Why is the bus blue?",
+        "I'm asleep."
+      ],
+      "answer": 0,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "It's okay to say it",
+      "body": "\"I missed my stop\" tells the whole problem in four words. Drivers hear it every day and can help.",
+      "lineId": "l3"
+    },
+    {
+      "title": "Repeat the steps",
+      "body": "Saying the steps back in short words helps you remember them.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Practice: \"Excuse me. I missed my stop. What should I do?\"",
+    "Give a friend three steps to get to your home."
+  ],
+  "retell": {
+    "prompt": "Tell the dentist why you almost came late.",
+    "keyPoints": [
+      "fell asleep on the bus",
+      "missed Hill Street",
+      "took the number eight back",
+      "the driver gave me a transfer"
+    ]
+  },
+  "investigation": [
+    "Find out if buses near you have transfers.",
+    "Listen to the stop names on a bus or train."
+  ],
+  "related": [
+    "taking-a-taxi",
+    "which-bus"
+  ],
+  "nextChallenge": "roadside-help",
+  "durationMs": 42623
+}

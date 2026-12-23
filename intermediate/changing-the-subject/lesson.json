@@ -1,0 +1,1084 @@
+{
+  "id": "changing-the-subject",
+  "title": "Let's Talk About Something Else",
+  "level": "intermediate",
+  "topicId": "speaking-up",
+  "summary": "Office gossip gets uncomfortable, and one coworker steers it somewhere better.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "A break room at work on a rainy afternoon."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "gossip",
+      "name": "Craig",
+      "voice": "en-US-GuyNeural",
+      "role": "Coworker"
+    },
+    {
+      "id": "friend",
+      "name": "Ayesha",
+      "voice": "en-US-JennyNeural",
+      "role": "Coworker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "gossip",
+      "text": "Did you hear about Tina? Apparently, she's in big trouble with the boss.",
+      "startMs": 30,
+      "endMs": 3869,
+      "words": [
+        {
+          "text": "Did",
+          "startMs": 30,
+          "endMs": 190
+        },
+        {
+          "text": "you",
+          "startMs": 190,
+          "endMs": 270
+        },
+        {
+          "text": "hear",
+          "startMs": 270,
+          "endMs": 430
+        },
+        {
+          "text": "about",
+          "startMs": 430,
+          "endMs": 630
+        },
+        {
+          "text": "Tina?",
+          "startMs": 630,
+          "endMs": 1030
+        },
+        {
+          "text": "Apparently,",
+          "startMs": 1310,
+          "endMs": 1950
+        },
+        {
+          "text": "she's",
+          "startMs": 1950,
+          "endMs": 2190
+        },
+        {
+          "text": "in",
+          "startMs": 2190,
+          "endMs": 2429
+        },
+        {
+          "text": "big",
+          "startMs": 2469,
+          "endMs": 2750
+        },
+        {
+          "text": "trouble",
+          "startMs": 2750,
+          "endMs": 3070
+        },
+        {
+          "text": "with",
+          "startMs": 3070,
+          "endMs": 3230
+        },
+        {
+          "text": "the",
+          "startMs": 3230,
+          "endMs": 3349
+        },
+        {
+          "text": "boss.",
+          "startMs": 3349,
+          "endMs": 3869
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "friend",
+      "text": "Really? I hadn't heard anything. She seemed fine this morning.",
+      "direction": "hesitating",
+      "startMs": 5147,
+      "endMs": 9587,
+      "words": [
+        {
+          "text": "Really?",
+          "startMs": 5147,
+          "endMs": 5867
+        },
+        {
+          "text": "I",
+          "startMs": 6147,
+          "endMs": 6267
+        },
+        {
+          "text": "hadn't",
+          "startMs": 6267,
+          "endMs": 6547
+        },
+        {
+          "text": "heard",
+          "startMs": 6547,
+          "endMs": 6827
+        },
+        {
+          "text": "anything.",
+          "startMs": 6827,
+          "endMs": 7747
+        },
+        {
+          "text": "She",
+          "startMs": 7867,
+          "endMs": 8187
+        },
+        {
+          "text": "seemed",
+          "startMs": 8187,
+          "endMs": 8466
+        },
+        {
+          "text": "fine",
+          "startMs": 8466,
+          "endMs": 8787
+        },
+        {
+          "text": "this",
+          "startMs": 8787,
+          "endMs": 9026
+        },
+        {
+          "text": "morning.",
+          "startMs": 9026,
+          "endMs": 9587
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "gossip",
+      "text": "Well, you didn't hear it from me, but I think she's about to quit.",
+      "startMs": 10097,
+      "endMs": 13936,
+      "words": [
+        {
+          "text": "Well,",
+          "startMs": 10097,
+          "endMs": 10697
+        },
+        {
+          "text": "you",
+          "startMs": 10937,
+          "endMs": 11057
+        },
+        {
+          "text": "didn't",
+          "startMs": 11057,
+          "endMs": 11297
+        },
+        {
+          "text": "hear",
+          "startMs": 11297,
+          "endMs": 11497
+        },
+        {
+          "text": "it",
+          "startMs": 11497,
+          "endMs": 11577
+        },
+        {
+          "text": "from",
+          "startMs": 11577,
+          "endMs": 11737
+        },
+        {
+          "text": "me,",
+          "startMs": 11737,
+          "endMs": 12137
+        },
+        {
+          "text": "but",
+          "startMs": 12617,
+          "endMs": 12817
+        },
+        {
+          "text": "I",
+          "startMs": 12817,
+          "endMs": 12856
+        },
+        {
+          "text": "think",
+          "startMs": 12856,
+          "endMs": 13097
+        },
+        {
+          "text": "she's",
+          "startMs": 13097,
+          "endMs": 13257
+        },
+        {
+          "text": "about",
+          "startMs": 13257,
+          "endMs": 13496
+        },
+        {
+          "text": "to",
+          "startMs": 13496,
+          "endMs": 13577
+        },
+        {
+          "text": "quit.",
+          "startMs": 13577,
+          "endMs": 13936
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "friend",
+      "text": "Hmm. I'd rather not guess. That's kind of her business, isn't it?",
+      "key": true,
+      "startMs": 14793,
+      "endMs": 18953,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 14793,
+          "endMs": 14953
+        },
+        {
+          "text": "I'd",
+          "startMs": 15593,
+          "endMs": 15793
+        },
+        {
+          "text": "rather",
+          "startMs": 15793,
+          "endMs": 16113
+        },
+        {
+          "text": "not",
+          "startMs": 16113,
+          "endMs": 16353
+        },
+        {
+          "text": "guess.",
+          "startMs": 16353,
+          "endMs": 16993
+        },
+        {
+          "text": "That's",
+          "startMs": 17352,
+          "endMs": 17633
+        },
+        {
+          "text": "kind",
+          "startMs": 17633,
+          "endMs": 17832
+        },
+        {
+          "text": "of",
+          "startMs": 17832,
+          "endMs": 17912
+        },
+        {
+          "text": "her",
+          "startMs": 17912,
+          "endMs": 18033
+        },
+        {
+          "text": "business,",
+          "startMs": 18033,
+          "endMs": 18553
+        },
+        {
+          "text": "isn't",
+          "startMs": 18553,
+          "endMs": 18753
+        },
+        {
+          "text": "it?",
+          "startMs": 18753,
+          "endMs": 18953
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "gossip",
+      "text": "Oh, come on. Everyone's talking about it.",
+      "startMs": 19463,
+      "endMs": 22063,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 19463,
+          "endMs": 19543
+        },
+        {
+          "text": "come",
+          "startMs": 19543,
+          "endMs": 20343
+        },
+        {
+          "text": "on.",
+          "startMs": 20343,
+          "endMs": 20423
+        },
+        {
+          "text": "Everyone's",
+          "startMs": 20703,
+          "endMs": 21183
+        },
+        {
+          "text": "talking",
+          "startMs": 21183,
+          "endMs": 21503
+        },
+        {
+          "text": "about",
+          "startMs": 21503,
+          "endMs": 21822
+        },
+        {
+          "text": "it.",
+          "startMs": 21822,
+          "endMs": 22063
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "friend",
+      "text": "If I were her, I'd want to tell people myself. Anyway, how was your camping trip?",
+      "key": true,
+      "startMs": 22680,
+      "endMs": 27640,
+      "words": [
+        {
+          "text": "If",
+          "startMs": 22680,
+          "endMs": 22880
+        },
+        {
+          "text": "I",
+          "startMs": 22880,
+          "endMs": 23000
+        },
+        {
+          "text": "were",
+          "startMs": 23000,
+          "endMs": 23200
+        },
+        {
+          "text": "her,",
+          "startMs": 23200,
+          "endMs": 23560
+        },
+        {
+          "text": "I'd",
+          "startMs": 23560,
+          "endMs": 23800
+        },
+        {
+          "text": "want",
+          "startMs": 23800,
+          "endMs": 23960
+        },
+        {
+          "text": "to",
+          "startMs": 23960,
+          "endMs": 24040
+        },
+        {
+          "text": "tell",
+          "startMs": 24040,
+          "endMs": 24200
+        },
+        {
+          "text": "people",
+          "startMs": 24200,
+          "endMs": 24520
+        },
+        {
+          "text": "myself.",
+          "startMs": 24520,
+          "endMs": 25280
+        },
+        {
+          "text": "Anyway,",
+          "startMs": 25519,
+          "endMs": 26360
+        },
+        {
+          "text": "how",
+          "startMs": 26439,
+          "endMs": 26639
+        },
+        {
+          "text": "was",
+          "startMs": 26639,
+          "endMs": 26760
+        },
+        {
+          "text": "your",
+          "startMs": 26760,
+          "endMs": 26920
+        },
+        {
+          "text": "camping",
+          "startMs": 26920,
+          "endMs": 27280
+        },
+        {
+          "text": "trip?",
+          "startMs": 27280,
+          "endMs": 27640
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "gossip",
+      "text": "Oh! It was a disaster. A raccoon stole our breakfast.",
+      "startMs": 28323,
+      "endMs": 32483,
+      "words": [
+        {
+          "text": "Oh!",
+          "startMs": 28323,
+          "endMs": 28403
+        },
+        {
+          "text": "It",
+          "startMs": 29003,
+          "endMs": 29123
+        },
+        {
+          "text": "was",
+          "startMs": 29123,
+          "endMs": 29323
+        },
+        {
+          "text": "a",
+          "startMs": 29323,
+          "endMs": 29403
+        },
+        {
+          "text": "disaster.",
+          "startMs": 29403,
+          "endMs": 30363
+        },
+        {
+          "text": "A",
+          "startMs": 30683,
+          "endMs": 30803
+        },
+        {
+          "text": "raccoon",
+          "startMs": 30803,
+          "endMs": 31323
+        },
+        {
+          "text": "stole",
+          "startMs": 31323,
+          "endMs": 31683
+        },
+        {
+          "text": "our",
+          "startMs": 31683,
+          "endMs": 31803
+        },
+        {
+          "text": "breakfast.",
+          "startMs": 31803,
+          "endMs": 32483
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "friend",
+      "text": "You're kidding! What did it take?",
+      "direction": "laughing",
+      "startMs": 32980,
+      "endMs": 34860,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 32980,
+          "endMs": 33260
+        },
+        {
+          "text": "kidding!",
+          "startMs": 33260,
+          "endMs": 33980
+        },
+        {
+          "text": "What",
+          "startMs": 34020,
+          "endMs": 34260
+        },
+        {
+          "text": "did",
+          "startMs": 34260,
+          "endMs": 34380
+        },
+        {
+          "text": "it",
+          "startMs": 34380,
+          "endMs": 34460
+        },
+        {
+          "text": "take?",
+          "startMs": 34460,
+          "endMs": 34860
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "gossip",
+      "text": "An entire bag of bagels. It looked me right in the eye, and then it just walked away like it owned the place.",
+      "startMs": 35397,
+      "endMs": 41397,
+      "words": [
+        {
+          "text": "An",
+          "startMs": 35397,
+          "endMs": 35517
+        },
+        {
+          "text": "entire",
+          "startMs": 35517,
+          "endMs": 36117
+        },
+        {
+          "text": "bag",
+          "startMs": 36117,
+          "endMs": 36477
+        },
+        {
+          "text": "of",
+          "startMs": 36477,
+          "endMs": 36637
+        },
+        {
+          "text": "bagels.",
+          "startMs": 36637,
+          "endMs": 37317
+        },
+        {
+          "text": "It",
+          "startMs": 37477,
+          "endMs": 37597
+        },
+        {
+          "text": "looked",
+          "startMs": 37597,
+          "endMs": 37836
+        },
+        {
+          "text": "me",
+          "startMs": 37836,
+          "endMs": 37997
+        },
+        {
+          "text": "right",
+          "startMs": 37997,
+          "endMs": 38316
+        },
+        {
+          "text": "in",
+          "startMs": 38316,
+          "endMs": 38397
+        },
+        {
+          "text": "the",
+          "startMs": 38397,
+          "endMs": 38477
+        },
+        {
+          "text": "eye,",
+          "startMs": 38477,
+          "endMs": 38836
+        },
+        {
+          "text": "and",
+          "startMs": 38957,
+          "endMs": 39117
+        },
+        {
+          "text": "then",
+          "startMs": 39117,
+          "endMs": 39276
+        },
+        {
+          "text": "it",
+          "startMs": 39276,
+          "endMs": 39356
+        },
+        {
+          "text": "just",
+          "startMs": 39356,
+          "endMs": 39557
+        },
+        {
+          "text": "walked",
+          "startMs": 39557,
+          "endMs": 39917
+        },
+        {
+          "text": "away",
+          "startMs": 39917,
+          "endMs": 40197
+        },
+        {
+          "text": "like",
+          "startMs": 40197,
+          "endMs": 40357
+        },
+        {
+          "text": "it",
+          "startMs": 40357,
+          "endMs": 40437
+        },
+        {
+          "text": "owned",
+          "startMs": 40437,
+          "endMs": 40637
+        },
+        {
+          "text": "the",
+          "startMs": 40637,
+          "endMs": 40757
+        },
+        {
+          "text": "place.",
+          "startMs": 40757,
+          "endMs": 41397
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "friend",
+      "text": "That reminds me, we need someone to bring food for Friday's lunch. Are you in?",
+      "key": true,
+      "startMs": 41813,
+      "endMs": 46573,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 41813,
+          "endMs": 42013
+        },
+        {
+          "text": "reminds",
+          "startMs": 42013,
+          "endMs": 42373
+        },
+        {
+          "text": "me,",
+          "startMs": 42373,
+          "endMs": 42813
+        },
+        {
+          "text": "we",
+          "startMs": 43013,
+          "endMs": 43213
+        },
+        {
+          "text": "need",
+          "startMs": 43213,
+          "endMs": 43413
+        },
+        {
+          "text": "someone",
+          "startMs": 43413,
+          "endMs": 43733
+        },
+        {
+          "text": "to",
+          "startMs": 43733,
+          "endMs": 43812
+        },
+        {
+          "text": "bring",
+          "startMs": 43812,
+          "endMs": 44053
+        },
+        {
+          "text": "food",
+          "startMs": 44053,
+          "endMs": 44373
+        },
+        {
+          "text": "for",
+          "startMs": 44373,
+          "endMs": 44572
+        },
+        {
+          "text": "Friday's",
+          "startMs": 44572,
+          "endMs": 45053
+        },
+        {
+          "text": "lunch.",
+          "startMs": 45053,
+          "endMs": 45732
+        },
+        {
+          "text": "Are",
+          "startMs": 45893,
+          "endMs": 46053
+        },
+        {
+          "text": "you",
+          "startMs": 46053,
+          "endMs": 46293
+        },
+        {
+          "text": "in?",
+          "startMs": 46293,
+          "endMs": 46573
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "gossip",
+      "text": "Sure, as long as there are no raccoons. What should I bring?",
+      "startMs": 47163,
+      "endMs": 50283,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 47163,
+          "endMs": 47683
+        },
+        {
+          "text": "as",
+          "startMs": 47723,
+          "endMs": 47843
+        },
+        {
+          "text": "long",
+          "startMs": 47843,
+          "endMs": 48043
+        },
+        {
+          "text": "as",
+          "startMs": 48043,
+          "endMs": 48083
+        },
+        {
+          "text": "there",
+          "startMs": 48083,
+          "endMs": 48283
+        },
+        {
+          "text": "are",
+          "startMs": 48283,
+          "endMs": 48403
+        },
+        {
+          "text": "no",
+          "startMs": 48403,
+          "endMs": 48483
+        },
+        {
+          "text": "raccoons.",
+          "startMs": 48483,
+          "endMs": 49203
+        },
+        {
+          "text": "What",
+          "startMs": 49403,
+          "endMs": 49562
+        },
+        {
+          "text": "should",
+          "startMs": 49562,
+          "endMs": 49803
+        },
+        {
+          "text": "I",
+          "startMs": 49803,
+          "endMs": 49843
+        },
+        {
+          "text": "bring?",
+          "startMs": 49843,
+          "endMs": 50283
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "friend",
+      "text": "Bagels, obviously. Just keep them inside this time. Oh, hey, Tina! We were just talking about Friday.",
+      "key": true,
+      "startMs": 50820,
+      "endMs": 57820,
+      "words": [
+        {
+          "text": "Bagels,",
+          "startMs": 50820,
+          "endMs": 51340
+        },
+        {
+          "text": "obviously.",
+          "startMs": 51460,
+          "endMs": 52340
+        },
+        {
+          "text": "Just",
+          "startMs": 52460,
+          "endMs": 52740
+        },
+        {
+          "text": "keep",
+          "startMs": 52740,
+          "endMs": 52940
+        },
+        {
+          "text": "them",
+          "startMs": 52940,
+          "endMs": 53099
+        },
+        {
+          "text": "inside",
+          "startMs": 53099,
+          "endMs": 53420
+        },
+        {
+          "text": "this",
+          "startMs": 53420,
+          "endMs": 53619
+        },
+        {
+          "text": "time.",
+          "startMs": 53619,
+          "endMs": 54340
+        },
+        {
+          "text": "Oh,",
+          "startMs": 54659,
+          "endMs": 54940
+        },
+        {
+          "text": "hey,",
+          "startMs": 54940,
+          "endMs": 55260
+        },
+        {
+          "text": "Tina!",
+          "startMs": 55260,
+          "endMs": 55900
+        },
+        {
+          "text": "We",
+          "startMs": 55980,
+          "endMs": 56180
+        },
+        {
+          "text": "were",
+          "startMs": 56180,
+          "endMs": 56380
+        },
+        {
+          "text": "just",
+          "startMs": 56380,
+          "endMs": 56620
+        },
+        {
+          "text": "talking",
+          "startMs": 56620,
+          "endMs": 56940
+        },
+        {
+          "text": "about",
+          "startMs": 56940,
+          "endMs": 57180
+        },
+        {
+          "text": "Friday.",
+          "startMs": 57180,
+          "endMs": 57820
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Step out of gossip politely",
+    "Move a conversation to a new subject",
+    "Use \"anyway\" and \"that reminds me\""
+  ],
+  "preListening": [
+    "Why do people gossip at work?",
+    "Which subjects do you avoid with coworkers?"
+  ],
+  "opinions": [
+    "Gossip can be useful sometimes.",
+    "You should tell someone if people are talking about them.",
+    "Changing the subject is better than arguing."
+  ],
+  "vocabulary": [
+    {
+      "term": "apparently",
+      "meaning": "From what people say (but I'm not certain).",
+      "example": "Apparently, she's in big trouble with the boss.",
+      "kind": "word"
+    },
+    {
+      "term": "quit",
+      "meaning": "Leave a job by choice.",
+      "example": "Well, you didn't hear it from me, but I think she's about to quit.",
+      "kind": "word"
+    },
+    {
+      "term": "disaster",
+      "meaning": "Something that goes very badly.",
+      "example": "It was a disaster.",
+      "kind": "word"
+    },
+    {
+      "term": "raccoon",
+      "meaning": "A small gray animal with black marks around its eyes.",
+      "example": "A raccoon stole our breakfast.",
+      "kind": "word"
+    },
+    {
+      "term": "entire",
+      "meaning": "Whole; all of it.",
+      "example": "An entire bag of bagels.",
+      "kind": "word"
+    },
+    {
+      "term": "as long as",
+      "meaning": "Only if.",
+      "example": "Sure, as long as there are no raccoons.",
+      "kind": "phrase"
+    },
+    {
+      "term": "obviously",
+      "meaning": "Clearly; of course.",
+      "example": "Bagels, obviously.",
+      "kind": "word"
+    },
+    {
+      "term": "you didn't hear it from me",
+      "meaning": "Don't tell anyone I told you.",
+      "example": "Well, you didn't hear it from me, but I think she's about to quit.",
+      "kind": "idiom"
+    },
+    {
+      "term": "her business",
+      "meaning": "Something private that only concerns her.",
+      "example": "That's kind of her business, isn't it?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Craig think Tina will do?",
+      "choices": [
+        "Go camping",
+        "Leave her job",
+        "Talk to the boss",
+        "Bring lunch"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What new subject does Ayesha bring up?",
+      "choices": [
+        "The rain",
+        "Her own job",
+        "Craig's camping trip",
+        "The boss"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What did the raccoon take?",
+      "choices": [
+        "A phone",
+        "A tent",
+        "Friday's lunch",
+        "A bag of bagels"
+      ],
+      "answer": 3,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Who comes in at the end?",
+      "choices": [
+        "Tina",
+        "The boss",
+        "A raccoon",
+        "A customer"
+      ],
+      "answer": 0,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "A coworker keeps gossiping about someone. You want to change the subject. What do you say?",
+      "choices": [
+        "Tell me every detail!",
+        "I'd want to tell people myself, if I were her. Anyway, how was your trip?",
+        "You're a terrible person."
+      ],
+      "answer": 1,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Anyway\" is a signal",
+      "body": "\"Anyway…\" and \"That reminds me…\" tell the listener that a new subject is coming. A question right after them makes the change smooth.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Soft, not silent",
+      "body": "\"I'd rather not guess\" shows how you feel without attacking the other person.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Practice changing the subject with \"Anyway, how was…?\"",
+    "Tell a short story, then link to a new one with \"That reminds me…\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you handled the gossip.",
+    "keyPoints": [
+      "Tina is about to quit",
+      "her own business",
+      "camping trip",
+      "raccoon stole the bagels"
+    ]
+  },
+  "investigation": [
+    "Listen to two people talk and notice when the subject changes.",
+    "Think of three safe subjects for work and one question for each."
+  ],
+  "related": [
+    "neighbor-small-talk",
+    "lost-and-found"
+  ],
+  "nextChallenge": "agreeing-to-disagree",
+  "durationMs": 57817
+}

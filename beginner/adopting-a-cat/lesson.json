@@ -1,0 +1,835 @@
+{
+  "id": "adopting-a-cat",
+  "title": "The Shy One",
+  "level": "beginner",
+  "topicId": "nature-pets",
+  "summary": "A woman visits an animal shelter and meets the right cat.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A bright room at an animal shelter, with cats in every corner."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "worker",
+      "name": "Jonah",
+      "voice": "en-US-GuyNeural",
+      "role": "Shelter Worker"
+    },
+    {
+      "id": "visitor",
+      "name": "Mrs. Bae",
+      "voice": "en-US-AriaNeural",
+      "role": "Visitor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "visitor",
+      "text": "Hello. I'd like to adopt a cat.",
+      "key": true,
+      "startMs": 310,
+      "endMs": 2869,
+      "words": [
+        {
+          "text": "Hello.",
+          "startMs": 310,
+          "endMs": 950
+        },
+        {
+          "text": "I'd",
+          "startMs": 1030,
+          "endMs": 1270
+        },
+        {
+          "text": "like",
+          "startMs": 1270,
+          "endMs": 1550
+        },
+        {
+          "text": "to",
+          "startMs": 1550,
+          "endMs": 1710
+        },
+        {
+          "text": "adopt",
+          "startMs": 1710,
+          "endMs": 2110
+        },
+        {
+          "text": "a",
+          "startMs": 2110,
+          "endMs": 2150
+        },
+        {
+          "text": "cat.",
+          "startMs": 2150,
+          "endMs": 2869
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "worker",
+      "text": "Wonderful! What kind of cat are you looking for?",
+      "startMs": 3420,
+      "endMs": 6219,
+      "words": [
+        {
+          "text": "Wonderful!",
+          "startMs": 3420,
+          "endMs": 4300
+        },
+        {
+          "text": "What",
+          "startMs": 4460,
+          "endMs": 4700
+        },
+        {
+          "text": "kind",
+          "startMs": 4700,
+          "endMs": 4900
+        },
+        {
+          "text": "of",
+          "startMs": 4900,
+          "endMs": 4980
+        },
+        {
+          "text": "cat",
+          "startMs": 4980,
+          "endMs": 5220
+        },
+        {
+          "text": "are",
+          "startMs": 5220,
+          "endMs": 5340
+        },
+        {
+          "text": "you",
+          "startMs": 5340,
+          "endMs": 5460
+        },
+        {
+          "text": "looking",
+          "startMs": 5460,
+          "endMs": 5779
+        },
+        {
+          "text": "for?",
+          "startMs": 5779,
+          "endMs": 6219
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "visitor",
+      "text": "A quiet one. I live alone, and I read a lot.",
+      "key": true,
+      "startMs": 6930,
+      "endMs": 10649,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 6930,
+          "endMs": 7050
+        },
+        {
+          "text": "quiet",
+          "startMs": 7050,
+          "endMs": 7450
+        },
+        {
+          "text": "one.",
+          "startMs": 7450,
+          "endMs": 8130
+        },
+        {
+          "text": "I",
+          "startMs": 8210,
+          "endMs": 8450
+        },
+        {
+          "text": "live",
+          "startMs": 8450,
+          "endMs": 8650
+        },
+        {
+          "text": "alone,",
+          "startMs": 8650,
+          "endMs": 9250
+        },
+        {
+          "text": "and",
+          "startMs": 9290,
+          "endMs": 9450
+        },
+        {
+          "text": "I",
+          "startMs": 9450,
+          "endMs": 9609
+        },
+        {
+          "text": "read",
+          "startMs": 9609,
+          "endMs": 9890
+        },
+        {
+          "text": "a",
+          "startMs": 9890,
+          "endMs": 9970
+        },
+        {
+          "text": "lot.",
+          "startMs": 9970,
+          "endMs": 10649
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "worker",
+      "text": "Okay. This is Rocket. He's friendly, but he runs all day.",
+      "startMs": 11360,
+      "endMs": 15159,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 11360,
+          "endMs": 11840
+        },
+        {
+          "text": "This",
+          "startMs": 12000,
+          "endMs": 12240
+        },
+        {
+          "text": "is",
+          "startMs": 12240,
+          "endMs": 12360
+        },
+        {
+          "text": "Rocket.",
+          "startMs": 12360,
+          "endMs": 12920
+        },
+        {
+          "text": "He's",
+          "startMs": 12960,
+          "endMs": 13200
+        },
+        {
+          "text": "friendly,",
+          "startMs": 13200,
+          "endMs": 13799
+        },
+        {
+          "text": "but",
+          "startMs": 13840,
+          "endMs": 14000
+        },
+        {
+          "text": "he",
+          "startMs": 14000,
+          "endMs": 14080
+        },
+        {
+          "text": "runs",
+          "startMs": 14080,
+          "endMs": 14400
+        },
+        {
+          "text": "all",
+          "startMs": 14400,
+          "endMs": 14600
+        },
+        {
+          "text": "day.",
+          "startMs": 14600,
+          "endMs": 15159
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "visitor",
+      "text": "Oh my. I think he's too fast for me.",
+      "direction": "laughing",
+      "startMs": 15763,
+      "endMs": 18803,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 15763,
+          "endMs": 16043
+        },
+        {
+          "text": "my.",
+          "startMs": 16043,
+          "endMs": 16803
+        },
+        {
+          "text": "I",
+          "startMs": 16923,
+          "endMs": 17203
+        },
+        {
+          "text": "think",
+          "startMs": 17203,
+          "endMs": 17483
+        },
+        {
+          "text": "he's",
+          "startMs": 17483,
+          "endMs": 17642
+        },
+        {
+          "text": "too",
+          "startMs": 17642,
+          "endMs": 17843
+        },
+        {
+          "text": "fast",
+          "startMs": 17843,
+          "endMs": 18243
+        },
+        {
+          "text": "for",
+          "startMs": 18243,
+          "endMs": 18402
+        },
+        {
+          "text": "me.",
+          "startMs": 18402,
+          "endMs": 18803
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "worker",
+      "text": "How about Olive? She's eight years old and a little shy.",
+      "startMs": 19313,
+      "endMs": 22112,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 19313,
+          "endMs": 19433
+        },
+        {
+          "text": "about",
+          "startMs": 19433,
+          "endMs": 19633
+        },
+        {
+          "text": "Olive?",
+          "startMs": 19633,
+          "endMs": 20153
+        },
+        {
+          "text": "She's",
+          "startMs": 20273,
+          "endMs": 20633
+        },
+        {
+          "text": "eight",
+          "startMs": 20633,
+          "endMs": 20793
+        },
+        {
+          "text": "years",
+          "startMs": 20793,
+          "endMs": 20993
+        },
+        {
+          "text": "old",
+          "startMs": 20993,
+          "endMs": 21273
+        },
+        {
+          "text": "and",
+          "startMs": 21273,
+          "endMs": 21393
+        },
+        {
+          "text": "a",
+          "startMs": 21393,
+          "endMs": 21433
+        },
+        {
+          "text": "little",
+          "startMs": 21433,
+          "endMs": 21672
+        },
+        {
+          "text": "shy.",
+          "startMs": 21672,
+          "endMs": 22112
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "visitor",
+      "text": "Hello, Olive. Oh, look at her green eyes!",
+      "key": true,
+      "startMs": 22743,
+      "endMs": 27023,
+      "words": [
+        {
+          "text": "Hello,",
+          "startMs": 22743,
+          "endMs": 23703
+        },
+        {
+          "text": "Olive.",
+          "startMs": 23743,
+          "endMs": 24703
+        },
+        {
+          "text": "Oh,",
+          "startMs": 24863,
+          "endMs": 25343
+        },
+        {
+          "text": "look",
+          "startMs": 25343,
+          "endMs": 25622
+        },
+        {
+          "text": "at",
+          "startMs": 25622,
+          "endMs": 25703
+        },
+        {
+          "text": "her",
+          "startMs": 25703,
+          "endMs": 25903
+        },
+        {
+          "text": "green",
+          "startMs": 25903,
+          "endMs": 26263
+        },
+        {
+          "text": "eyes!",
+          "startMs": 26263,
+          "endMs": 27023
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "worker",
+      "text": "She likes you! She usually hides from people.",
+      "startMs": 27693,
+      "endMs": 30532,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 27693,
+          "endMs": 27933
+        },
+        {
+          "text": "likes",
+          "startMs": 27933,
+          "endMs": 28253
+        },
+        {
+          "text": "you!",
+          "startMs": 28253,
+          "endMs": 28693
+        },
+        {
+          "text": "She",
+          "startMs": 28893,
+          "endMs": 29133
+        },
+        {
+          "text": "usually",
+          "startMs": 29133,
+          "endMs": 29493
+        },
+        {
+          "text": "hides",
+          "startMs": 29493,
+          "endMs": 29773
+        },
+        {
+          "text": "from",
+          "startMs": 29773,
+          "endMs": 29933
+        },
+        {
+          "text": "people.",
+          "startMs": 29933,
+          "endMs": 30532
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "visitor",
+      "text": "Is she healthy? What does she eat?",
+      "startMs": 30950,
+      "endMs": 33630,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 30950,
+          "endMs": 31190
+        },
+        {
+          "text": "she",
+          "startMs": 31190,
+          "endMs": 31550
+        },
+        {
+          "text": "healthy?",
+          "startMs": 31550,
+          "endMs": 32310
+        },
+        {
+          "text": "What",
+          "startMs": 32350,
+          "endMs": 32630
+        },
+        {
+          "text": "does",
+          "startMs": 32630,
+          "endMs": 32750
+        },
+        {
+          "text": "she",
+          "startMs": 32750,
+          "endMs": 32990
+        },
+        {
+          "text": "eat?",
+          "startMs": 32990,
+          "endMs": 33630
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "worker",
+      "text": "She's very healthy. She eats dry food twice a day.",
+      "startMs": 34180,
+      "endMs": 37340,
+      "words": [
+        {
+          "text": "She's",
+          "startMs": 34180,
+          "endMs": 34460
+        },
+        {
+          "text": "very",
+          "startMs": 34460,
+          "endMs": 34740
+        },
+        {
+          "text": "healthy.",
+          "startMs": 34740,
+          "endMs": 35340
+        },
+        {
+          "text": "She",
+          "startMs": 35420,
+          "endMs": 35660
+        },
+        {
+          "text": "eats",
+          "startMs": 35660,
+          "endMs": 35940
+        },
+        {
+          "text": "dry",
+          "startMs": 35940,
+          "endMs": 36260
+        },
+        {
+          "text": "food",
+          "startMs": 36260,
+          "endMs": 36499
+        },
+        {
+          "text": "twice",
+          "startMs": 36499,
+          "endMs": 36860
+        },
+        {
+          "text": "a",
+          "startMs": 36860,
+          "endMs": 36900
+        },
+        {
+          "text": "day.",
+          "startMs": 36900,
+          "endMs": 37340
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "visitor",
+      "text": "Then I'll take her home. Do I sign something?",
+      "key": true,
+      "startMs": 37917,
+      "endMs": 40877,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 37917,
+          "endMs": 38357
+        },
+        {
+          "text": "I'll",
+          "startMs": 38357,
+          "endMs": 38517
+        },
+        {
+          "text": "take",
+          "startMs": 38517,
+          "endMs": 38757
+        },
+        {
+          "text": "her",
+          "startMs": 38757,
+          "endMs": 38877
+        },
+        {
+          "text": "home.",
+          "startMs": 38877,
+          "endMs": 39517
+        },
+        {
+          "text": "Do",
+          "startMs": 39517,
+          "endMs": 39757
+        },
+        {
+          "text": "I",
+          "startMs": 39757,
+          "endMs": 39837
+        },
+        {
+          "text": "sign",
+          "startMs": 39837,
+          "endMs": 40156
+        },
+        {
+          "text": "something?",
+          "startMs": 40156,
+          "endMs": 40877
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "worker",
+      "text": "Yes, right here. Olive, you have a new mom!",
+      "startMs": 41307,
+      "endMs": 44266,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 41307,
+          "endMs": 41907
+        },
+        {
+          "text": "right",
+          "startMs": 41907,
+          "endMs": 42187
+        },
+        {
+          "text": "here.",
+          "startMs": 42187,
+          "endMs": 42827
+        },
+        {
+          "text": "Olive,",
+          "startMs": 42867,
+          "endMs": 43427
+        },
+        {
+          "text": "you",
+          "startMs": 43467,
+          "endMs": 43586
+        },
+        {
+          "text": "have",
+          "startMs": 43586,
+          "endMs": 43746
+        },
+        {
+          "text": "a",
+          "startMs": 43746,
+          "endMs": 43787
+        },
+        {
+          "text": "new",
+          "startMs": 43787,
+          "endMs": 43907
+        },
+        {
+          "text": "mom!",
+          "startMs": 43907,
+          "endMs": 44266
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Say what you're looking for",
+    "Describe a personality",
+    "Ask questions about a pet"
+  ],
+  "preListening": [
+    "Do you like cats or dogs?",
+    "What name would you give a pet?"
+  ],
+  "opinions": [
+    "Older pets are better than young ones.",
+    "Cats are easier than dogs.",
+    "Everyone should have a pet."
+  ],
+  "vocabulary": [
+    {
+      "term": "adopt",
+      "meaning": "Take an animal into your home and care for it.",
+      "example": "I'd like to adopt a cat.",
+      "kind": "word"
+    },
+    {
+      "term": "quiet",
+      "meaning": "Making little noise.",
+      "example": "A quiet one.",
+      "kind": "word"
+    },
+    {
+      "term": "friendly",
+      "meaning": "Kind and happy to meet others.",
+      "example": "He's friendly, but he runs all day.",
+      "kind": "word"
+    },
+    {
+      "term": "shy",
+      "meaning": "Nervous with new people.",
+      "example": "She's eight years old and a little shy.",
+      "kind": "word"
+    },
+    {
+      "term": "hides",
+      "meaning": "Goes where nobody can see.",
+      "example": "She usually hides from people.",
+      "kind": "word"
+    },
+    {
+      "term": "healthy",
+      "meaning": "Not sick.",
+      "example": "Is she healthy?",
+      "kind": "word"
+    },
+    {
+      "term": "Oh my",
+      "meaning": "Said when you are surprised.",
+      "example": "Oh my.",
+      "kind": "idiom"
+    },
+    {
+      "term": "a little",
+      "meaning": "Somewhat; not very much.",
+      "example": "She's eight years old and a little shy.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What kind of cat does Mrs. Bae want?",
+      "choices": [
+        "A fast one",
+        "A young one",
+        "A quiet one",
+        "A black one"
+      ],
+      "answer": 2,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't she choose Rocket?",
+      "choices": [
+        "He's sick",
+        "He's too old",
+        "He's shy",
+        "He's too fast for her"
+      ],
+      "answer": 3,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "How often does Olive eat?",
+      "choices": [
+        "Twice a day",
+        "Once a day",
+        "Three times a day",
+        "All day"
+      ],
+      "answer": 0,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A shelter worker asks, \"What kind of cat are you looking for?\" What do you say?",
+      "choices": [
+        "A cat with a job.",
+        "A quiet one. I live alone, and I read a lot.",
+        "I'm looking for the exit."
+      ],
+      "answer": 1,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Kind words about personality",
+      "body": "\"A little shy\" sounds softer than \"afraid\". You can use the same words for pets and people: friendly, shy, quiet, playful.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Adopting a pet",
+      "body": "Shelters often ask you to fill out a form and pay a small fee. Many also want to know about your home.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Describe a pet or a person with three words: \"He's friendly, but…\"",
+    "Practice: \"I'm looking for a … one.\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your new cat.",
+    "keyPoints": [
+      "wanted a quiet cat",
+      "Rocket was too fast",
+      "Olive is eight and shy",
+      "green eyes"
+    ]
+  },
+  "investigation": [
+    "Look at a shelter's website and choose a pet. Say why.",
+    "Learn five words that describe animals."
+  ],
+  "related": [
+    "dog-park",
+    "garden-help"
+  ],
+  "nextChallenge": "vet-visit",
+  "durationMs": 44210
+}

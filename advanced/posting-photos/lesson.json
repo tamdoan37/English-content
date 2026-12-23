@@ -1,0 +1,1765 @@
+{
+  "id": "posting-photos",
+  "title": "Please Take That Photo Down",
+  "level": "advanced",
+  "topicId": "phone-online",
+  "summary": "A friend shared a picture without asking; an honest talk about boundaries.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "Two friends on a bench after a weekend birthday party."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "grace",
+      "name": "Grace",
+      "voice": "en-US-AriaNeural",
+      "role": "Friend"
+    },
+    {
+      "id": "nick",
+      "name": "Nick",
+      "voice": "en-US-DavisNeural",
+      "role": "Friend"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "grace",
+      "text": "Hey, before we order lunch, there's something I'd like to bring up. It's a little awkward.",
+      "key": true,
+      "startMs": 150,
+      "endMs": 5750,
+      "words": [
+        {
+          "text": "Hey,",
+          "startMs": 150,
+          "endMs": 750
+        },
+        {
+          "text": "before",
+          "startMs": 790,
+          "endMs": 1310
+        },
+        {
+          "text": "we",
+          "startMs": 1310,
+          "endMs": 1470
+        },
+        {
+          "text": "order",
+          "startMs": 1470,
+          "endMs": 1790
+        },
+        {
+          "text": "lunch,",
+          "startMs": 1790,
+          "endMs": 2469
+        },
+        {
+          "text": "there's",
+          "startMs": 2510,
+          "endMs": 2829
+        },
+        {
+          "text": "something",
+          "startMs": 2829,
+          "endMs": 3190
+        },
+        {
+          "text": "I'd",
+          "startMs": 3190,
+          "endMs": 3349
+        },
+        {
+          "text": "like",
+          "startMs": 3349,
+          "endMs": 3590
+        },
+        {
+          "text": "to",
+          "startMs": 3590,
+          "endMs": 3710
+        },
+        {
+          "text": "bring",
+          "startMs": 3710,
+          "endMs": 3949
+        },
+        {
+          "text": "up.",
+          "startMs": 3949,
+          "endMs": 4470
+        },
+        {
+          "text": "It's",
+          "startMs": 4510,
+          "endMs": 4710
+        },
+        {
+          "text": "a",
+          "startMs": 4710,
+          "endMs": 4790
+        },
+        {
+          "text": "little",
+          "startMs": 4790,
+          "endMs": 5110
+        },
+        {
+          "text": "awkward.",
+          "startMs": 5110,
+          "endMs": 5750
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "nick",
+      "text": "Uh-oh. Did I forget to pay you back for the tickets?",
+      "startMs": 6190,
+      "endMs": 9109,
+      "words": [
+        {
+          "text": "Uh-oh.",
+          "startMs": 6190,
+          "endMs": 6430
+        },
+        {
+          "text": "Did",
+          "startMs": 6790,
+          "endMs": 7070
+        },
+        {
+          "text": "I",
+          "startMs": 7070,
+          "endMs": 7190
+        },
+        {
+          "text": "forget",
+          "startMs": 7190,
+          "endMs": 7510
+        },
+        {
+          "text": "to",
+          "startMs": 7510,
+          "endMs": 7670
+        },
+        {
+          "text": "pay",
+          "startMs": 7670,
+          "endMs": 7830
+        },
+        {
+          "text": "you",
+          "startMs": 7830,
+          "endMs": 7990
+        },
+        {
+          "text": "back",
+          "startMs": 7990,
+          "endMs": 8270
+        },
+        {
+          "text": "for",
+          "startMs": 8270,
+          "endMs": 8390
+        },
+        {
+          "text": "the",
+          "startMs": 8390,
+          "endMs": 8510
+        },
+        {
+          "text": "tickets?",
+          "startMs": 8510,
+          "endMs": 9109
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "grace",
+      "text": "No, it's about the party photos. You posted one of me dancing with cake on my face.",
+      "startMs": 9270,
+      "endMs": 14950,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 9270,
+          "endMs": 9830
+        },
+        {
+          "text": "it's",
+          "startMs": 9830,
+          "endMs": 10030
+        },
+        {
+          "text": "about",
+          "startMs": 10030,
+          "endMs": 10270
+        },
+        {
+          "text": "the",
+          "startMs": 10270,
+          "endMs": 10430
+        },
+        {
+          "text": "party",
+          "startMs": 10430,
+          "endMs": 10870
+        },
+        {
+          "text": "photos.",
+          "startMs": 10870,
+          "endMs": 11589
+        },
+        {
+          "text": "You",
+          "startMs": 11830,
+          "endMs": 12109
+        },
+        {
+          "text": "posted",
+          "startMs": 12109,
+          "endMs": 12509
+        },
+        {
+          "text": "one",
+          "startMs": 12509,
+          "endMs": 12710
+        },
+        {
+          "text": "of",
+          "startMs": 12710,
+          "endMs": 12830
+        },
+        {
+          "text": "me",
+          "startMs": 12830,
+          "endMs": 13029
+        },
+        {
+          "text": "dancing",
+          "startMs": 13029,
+          "endMs": 13470
+        },
+        {
+          "text": "with",
+          "startMs": 13470,
+          "endMs": 13670
+        },
+        {
+          "text": "cake",
+          "startMs": 13670,
+          "endMs": 13990
+        },
+        {
+          "text": "on",
+          "startMs": 13990,
+          "endMs": 14070
+        },
+        {
+          "text": "my",
+          "startMs": 14070,
+          "endMs": 14270
+        },
+        {
+          "text": "face.",
+          "startMs": 14270,
+          "endMs": 14950
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "nick",
+      "text": "That one's a classic! It got more likes than anything I've shared all year.",
+      "direction": "laughing",
+      "startMs": 14990,
+      "endMs": 19990,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 14990,
+          "endMs": 15270
+        },
+        {
+          "text": "one's",
+          "startMs": 15270,
+          "endMs": 15510
+        },
+        {
+          "text": "a",
+          "startMs": 15510,
+          "endMs": 15630
+        },
+        {
+          "text": "classic!",
+          "startMs": 15630,
+          "endMs": 16750
+        },
+        {
+          "text": "It",
+          "startMs": 16790,
+          "endMs": 17030
+        },
+        {
+          "text": "got",
+          "startMs": 17030,
+          "endMs": 17229
+        },
+        {
+          "text": "more",
+          "startMs": 17229,
+          "endMs": 17550
+        },
+        {
+          "text": "likes",
+          "startMs": 17550,
+          "endMs": 17869
+        },
+        {
+          "text": "than",
+          "startMs": 17869,
+          "endMs": 18070
+        },
+        {
+          "text": "anything",
+          "startMs": 18070,
+          "endMs": 18630
+        },
+        {
+          "text": "I've",
+          "startMs": 18630,
+          "endMs": 18789
+        },
+        {
+          "text": "shared",
+          "startMs": 18789,
+          "endMs": 19190
+        },
+        {
+          "text": "all",
+          "startMs": 19190,
+          "endMs": 19470
+        },
+        {
+          "text": "year.",
+          "startMs": 19470,
+          "endMs": 19990
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "grace",
+      "text": "I know, and I know you meant well. But my boss follows you, and I felt embarrassed when she mentioned it on Monday.",
+      "key": true,
+      "startMs": 20110,
+      "endMs": 27350,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 20110,
+          "endMs": 20270
+        },
+        {
+          "text": "know,",
+          "startMs": 20270,
+          "endMs": 20870
+        },
+        {
+          "text": "and",
+          "startMs": 20870,
+          "endMs": 21110
+        },
+        {
+          "text": "I",
+          "startMs": 21110,
+          "endMs": 21230
+        },
+        {
+          "text": "know",
+          "startMs": 21230,
+          "endMs": 21550
+        },
+        {
+          "text": "you",
+          "startMs": 21550,
+          "endMs": 21710
+        },
+        {
+          "text": "meant",
+          "startMs": 21710,
+          "endMs": 21910
+        },
+        {
+          "text": "well.",
+          "startMs": 21910,
+          "endMs": 22670
+        },
+        {
+          "text": "But",
+          "startMs": 22750,
+          "endMs": 23030
+        },
+        {
+          "text": "my",
+          "startMs": 23030,
+          "endMs": 23270
+        },
+        {
+          "text": "boss",
+          "startMs": 23270,
+          "endMs": 23630
+        },
+        {
+          "text": "follows",
+          "startMs": 23630,
+          "endMs": 24030
+        },
+        {
+          "text": "you,",
+          "startMs": 24030,
+          "endMs": 24510
+        },
+        {
+          "text": "and",
+          "startMs": 24510,
+          "endMs": 24750
+        },
+        {
+          "text": "I",
+          "startMs": 24750,
+          "endMs": 24870
+        },
+        {
+          "text": "felt",
+          "startMs": 24870,
+          "endMs": 25110
+        },
+        {
+          "text": "embarrassed",
+          "startMs": 25110,
+          "endMs": 25710
+        },
+        {
+          "text": "when",
+          "startMs": 25710,
+          "endMs": 25870
+        },
+        {
+          "text": "she",
+          "startMs": 25870,
+          "endMs": 26030
+        },
+        {
+          "text": "mentioned",
+          "startMs": 26030,
+          "endMs": 26470
+        },
+        {
+          "text": "it",
+          "startMs": 26470,
+          "endMs": 26550
+        },
+        {
+          "text": "on",
+          "startMs": 26550,
+          "endMs": 26710
+        },
+        {
+          "text": "Monday.",
+          "startMs": 26710,
+          "endMs": 27350
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "nick",
+      "text": "Oh. I had no idea she'd seen it. I just thought you looked really happy, so I shared it.",
+      "startMs": 27510,
+      "endMs": 33630,
+      "words": [
+        {
+          "text": "Oh.",
+          "startMs": 27510,
+          "endMs": 28070
+        },
+        {
+          "text": "I",
+          "startMs": 28110,
+          "endMs": 28310
+        },
+        {
+          "text": "had",
+          "startMs": 28310,
+          "endMs": 28550
+        },
+        {
+          "text": "no",
+          "startMs": 28550,
+          "endMs": 28950
+        },
+        {
+          "text": "idea",
+          "startMs": 28950,
+          "endMs": 29350
+        },
+        {
+          "text": "she'd",
+          "startMs": 29350,
+          "endMs": 29630
+        },
+        {
+          "text": "seen",
+          "startMs": 29630,
+          "endMs": 29910
+        },
+        {
+          "text": "it.",
+          "startMs": 29910,
+          "endMs": 30309
+        },
+        {
+          "text": "I",
+          "startMs": 30590,
+          "endMs": 30749
+        },
+        {
+          "text": "just",
+          "startMs": 30749,
+          "endMs": 30990
+        },
+        {
+          "text": "thought",
+          "startMs": 30990,
+          "endMs": 31269
+        },
+        {
+          "text": "you",
+          "startMs": 31269,
+          "endMs": 31430
+        },
+        {
+          "text": "looked",
+          "startMs": 31430,
+          "endMs": 31670
+        },
+        {
+          "text": "really",
+          "startMs": 31670,
+          "endMs": 32150
+        },
+        {
+          "text": "happy,",
+          "startMs": 32150,
+          "endMs": 32590
+        },
+        {
+          "text": "so",
+          "startMs": 32590,
+          "endMs": 32830
+        },
+        {
+          "text": "I",
+          "startMs": 32830,
+          "endMs": 32870
+        },
+        {
+          "text": "shared",
+          "startMs": 32870,
+          "endMs": 33350
+        },
+        {
+          "text": "it.",
+          "startMs": 33350,
+          "endMs": 33630
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "grace",
+      "text": "I was happy. That's kind of the point. It was a private moment, and I'd have liked to decide who saw it.",
+      "key": true,
+      "startMs": 33870,
+      "endMs": 40350,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 33870,
+          "endMs": 34030
+        },
+        {
+          "text": "was",
+          "startMs": 34030,
+          "endMs": 34230
+        },
+        {
+          "text": "happy.",
+          "startMs": 34230,
+          "endMs": 34990
+        },
+        {
+          "text": "That's",
+          "startMs": 35030,
+          "endMs": 35390
+        },
+        {
+          "text": "kind",
+          "startMs": 35390,
+          "endMs": 35590
+        },
+        {
+          "text": "of",
+          "startMs": 35590,
+          "endMs": 35670
+        },
+        {
+          "text": "the",
+          "startMs": 35670,
+          "endMs": 35790
+        },
+        {
+          "text": "point.",
+          "startMs": 35790,
+          "endMs": 36310
+        },
+        {
+          "text": "It",
+          "startMs": 36350,
+          "endMs": 36549
+        },
+        {
+          "text": "was",
+          "startMs": 36549,
+          "endMs": 36669
+        },
+        {
+          "text": "a",
+          "startMs": 36669,
+          "endMs": 36790
+        },
+        {
+          "text": "private",
+          "startMs": 36790,
+          "endMs": 37310
+        },
+        {
+          "text": "moment,",
+          "startMs": 37310,
+          "endMs": 38030
+        },
+        {
+          "text": "and",
+          "startMs": 38030,
+          "endMs": 38310
+        },
+        {
+          "text": "I'd",
+          "startMs": 38310,
+          "endMs": 38470
+        },
+        {
+          "text": "have",
+          "startMs": 38470,
+          "endMs": 38630
+        },
+        {
+          "text": "liked",
+          "startMs": 38630,
+          "endMs": 38910
+        },
+        {
+          "text": "to",
+          "startMs": 38910,
+          "endMs": 38990
+        },
+        {
+          "text": "decide",
+          "startMs": 38990,
+          "endMs": 39470
+        },
+        {
+          "text": "who",
+          "startMs": 39470,
+          "endMs": 39710
+        },
+        {
+          "text": "saw",
+          "startMs": 39710,
+          "endMs": 39950
+        },
+        {
+          "text": "it.",
+          "startMs": 39950,
+          "endMs": 40350
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "nick",
+      "text": "Can I be honest? I'm a little surprised. You post pictures all the time.",
+      "direction": "hesitating",
+      "startMs": 41210,
+      "endMs": 46530,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 41210,
+          "endMs": 41450
+        },
+        {
+          "text": "I",
+          "startMs": 41450,
+          "endMs": 41570
+        },
+        {
+          "text": "be",
+          "startMs": 41570,
+          "endMs": 41650
+        },
+        {
+          "text": "honest?",
+          "startMs": 41650,
+          "endMs": 42250
+        },
+        {
+          "text": "I'm",
+          "startMs": 42450,
+          "endMs": 42690
+        },
+        {
+          "text": "a",
+          "startMs": 42690,
+          "endMs": 42730
+        },
+        {
+          "text": "little",
+          "startMs": 42730,
+          "endMs": 43050
+        },
+        {
+          "text": "surprised.",
+          "startMs": 43050,
+          "endMs": 44089
+        },
+        {
+          "text": "You",
+          "startMs": 44089,
+          "endMs": 44449
+        },
+        {
+          "text": "post",
+          "startMs": 44449,
+          "endMs": 44810
+        },
+        {
+          "text": "pictures",
+          "startMs": 44810,
+          "endMs": 45330
+        },
+        {
+          "text": "all",
+          "startMs": 45330,
+          "endMs": 45690
+        },
+        {
+          "text": "the",
+          "startMs": 45690,
+          "endMs": 45810
+        },
+        {
+          "text": "time.",
+          "startMs": 45810,
+          "endMs": 46530
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "grace",
+      "text": "That's true. But I choose those. It's the difference between opening the door and having someone open it for you.",
+      "startMs": 46690,
+      "endMs": 54450,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 46690,
+          "endMs": 47050
+        },
+        {
+          "text": "true.",
+          "startMs": 47050,
+          "endMs": 47770
+        },
+        {
+          "text": "But",
+          "startMs": 47770,
+          "endMs": 48050
+        },
+        {
+          "text": "I",
+          "startMs": 48050,
+          "endMs": 48250
+        },
+        {
+          "text": "choose",
+          "startMs": 48250,
+          "endMs": 48769
+        },
+        {
+          "text": "those.",
+          "startMs": 48769,
+          "endMs": 49490
+        },
+        {
+          "text": "It's",
+          "startMs": 49610,
+          "endMs": 49889
+        },
+        {
+          "text": "the",
+          "startMs": 49889,
+          "endMs": 50050
+        },
+        {
+          "text": "difference",
+          "startMs": 50050,
+          "endMs": 50570
+        },
+        {
+          "text": "between",
+          "startMs": 50570,
+          "endMs": 50970
+        },
+        {
+          "text": "opening",
+          "startMs": 50970,
+          "endMs": 51450
+        },
+        {
+          "text": "the",
+          "startMs": 51450,
+          "endMs": 51570
+        },
+        {
+          "text": "door",
+          "startMs": 51570,
+          "endMs": 52090
+        },
+        {
+          "text": "and",
+          "startMs": 52090,
+          "endMs": 52370
+        },
+        {
+          "text": "having",
+          "startMs": 52370,
+          "endMs": 52730
+        },
+        {
+          "text": "someone",
+          "startMs": 52730,
+          "endMs": 53210
+        },
+        {
+          "text": "open",
+          "startMs": 53210,
+          "endMs": 53450
+        },
+        {
+          "text": "it",
+          "startMs": 53450,
+          "endMs": 53570
+        },
+        {
+          "text": "for",
+          "startMs": 53570,
+          "endMs": 53770
+        },
+        {
+          "text": "you.",
+          "startMs": 53770,
+          "endMs": 54450
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "nick",
+      "text": "Huh. When you put it that way, I get it. I'll take it down right now. There, it's gone.",
+      "startMs": 54410,
+      "endMs": 61170,
+      "words": [
+        {
+          "text": "Huh.",
+          "startMs": 54410,
+          "endMs": 54730
+        },
+        {
+          "text": "When",
+          "startMs": 55370,
+          "endMs": 55610
+        },
+        {
+          "text": "you",
+          "startMs": 55610,
+          "endMs": 55770
+        },
+        {
+          "text": "put",
+          "startMs": 55770,
+          "endMs": 55890
+        },
+        {
+          "text": "it",
+          "startMs": 55890,
+          "endMs": 55970
+        },
+        {
+          "text": "that",
+          "startMs": 55970,
+          "endMs": 56170
+        },
+        {
+          "text": "way,",
+          "startMs": 56170,
+          "endMs": 56810
+        },
+        {
+          "text": "I",
+          "startMs": 56850,
+          "endMs": 57129
+        },
+        {
+          "text": "get",
+          "startMs": 57129,
+          "endMs": 57330
+        },
+        {
+          "text": "it.",
+          "startMs": 57330,
+          "endMs": 57769
+        },
+        {
+          "text": "I'll",
+          "startMs": 57970,
+          "endMs": 58209
+        },
+        {
+          "text": "take",
+          "startMs": 58209,
+          "endMs": 58450
+        },
+        {
+          "text": "it",
+          "startMs": 58450,
+          "endMs": 58530
+        },
+        {
+          "text": "down",
+          "startMs": 58530,
+          "endMs": 58770
+        },
+        {
+          "text": "right",
+          "startMs": 58770,
+          "endMs": 59050
+        },
+        {
+          "text": "now.",
+          "startMs": 59050,
+          "endMs": 59730
+        },
+        {
+          "text": "There,",
+          "startMs": 59730,
+          "endMs": 60330
+        },
+        {
+          "text": "it's",
+          "startMs": 60370,
+          "endMs": 60610
+        },
+        {
+          "text": "gone.",
+          "startMs": 60610,
+          "endMs": 61170
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "grace",
+      "text": "Thank you. I was afraid you'd say I was making a big deal out of nothing.",
+      "direction": "relieved",
+      "startMs": 61450,
+      "endMs": 66610,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 61450,
+          "endMs": 61770
+        },
+        {
+          "text": "you.",
+          "startMs": 61770,
+          "endMs": 62450
+        },
+        {
+          "text": "I",
+          "startMs": 62530,
+          "endMs": 62690
+        },
+        {
+          "text": "was",
+          "startMs": 62690,
+          "endMs": 62850
+        },
+        {
+          "text": "afraid",
+          "startMs": 62850,
+          "endMs": 63370
+        },
+        {
+          "text": "you'd",
+          "startMs": 63370,
+          "endMs": 63569
+        },
+        {
+          "text": "say",
+          "startMs": 63569,
+          "endMs": 63969
+        },
+        {
+          "text": "I",
+          "startMs": 63969,
+          "endMs": 64089
+        },
+        {
+          "text": "was",
+          "startMs": 64089,
+          "endMs": 64290
+        },
+        {
+          "text": "making",
+          "startMs": 64290,
+          "endMs": 64649
+        },
+        {
+          "text": "a",
+          "startMs": 64649,
+          "endMs": 64810
+        },
+        {
+          "text": "big",
+          "startMs": 64810,
+          "endMs": 65210
+        },
+        {
+          "text": "deal",
+          "startMs": 65210,
+          "endMs": 65570
+        },
+        {
+          "text": "out",
+          "startMs": 65570,
+          "endMs": 65730
+        },
+        {
+          "text": "of",
+          "startMs": 65730,
+          "endMs": 65890
+        },
+        {
+          "text": "nothing.",
+          "startMs": 65890,
+          "endMs": 66610
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "nick",
+      "text": "No, I'm glad you told me instead of being quietly mad at me for a month. Is there anything else up there that bothers you?",
+      "key": true,
+      "startMs": 66690,
+      "endMs": 74290,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 66690,
+          "endMs": 67250
+        },
+        {
+          "text": "I'm",
+          "startMs": 67250,
+          "endMs": 67490
+        },
+        {
+          "text": "glad",
+          "startMs": 67490,
+          "endMs": 67930
+        },
+        {
+          "text": "you",
+          "startMs": 67930,
+          "endMs": 68050
+        },
+        {
+          "text": "told",
+          "startMs": 68050,
+          "endMs": 68410
+        },
+        {
+          "text": "me",
+          "startMs": 68410,
+          "endMs": 68610
+        },
+        {
+          "text": "instead",
+          "startMs": 68610,
+          "endMs": 68969
+        },
+        {
+          "text": "of",
+          "startMs": 68969,
+          "endMs": 69089
+        },
+        {
+          "text": "being",
+          "startMs": 69089,
+          "endMs": 69370
+        },
+        {
+          "text": "quietly",
+          "startMs": 69370,
+          "endMs": 70049
+        },
+        {
+          "text": "mad",
+          "startMs": 70049,
+          "endMs": 70330
+        },
+        {
+          "text": "at",
+          "startMs": 70330,
+          "endMs": 70449
+        },
+        {
+          "text": "me",
+          "startMs": 70449,
+          "endMs": 70650
+        },
+        {
+          "text": "for",
+          "startMs": 70650,
+          "endMs": 70810
+        },
+        {
+          "text": "a",
+          "startMs": 70810,
+          "endMs": 70850
+        },
+        {
+          "text": "month.",
+          "startMs": 70850,
+          "endMs": 71650
+        },
+        {
+          "text": "Is",
+          "startMs": 71730,
+          "endMs": 71930
+        },
+        {
+          "text": "there",
+          "startMs": 71930,
+          "endMs": 72130
+        },
+        {
+          "text": "anything",
+          "startMs": 72130,
+          "endMs": 72490
+        },
+        {
+          "text": "else",
+          "startMs": 72490,
+          "endMs": 72730
+        },
+        {
+          "text": "up",
+          "startMs": 72730,
+          "endMs": 72850
+        },
+        {
+          "text": "there",
+          "startMs": 72850,
+          "endMs": 73170
+        },
+        {
+          "text": "that",
+          "startMs": 73170,
+          "endMs": 73370
+        },
+        {
+          "text": "bothers",
+          "startMs": 73370,
+          "endMs": 73770
+        },
+        {
+          "text": "you?",
+          "startMs": 73770,
+          "endMs": 74290
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "grace",
+      "text": "Just the one of Leo. His parents don't put his face online, so you may want to check with them.",
+      "startMs": 74250,
+      "endMs": 80530,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 74250,
+          "endMs": 74650
+        },
+        {
+          "text": "the",
+          "startMs": 74650,
+          "endMs": 74810
+        },
+        {
+          "text": "one",
+          "startMs": 74810,
+          "endMs": 75210
+        },
+        {
+          "text": "of",
+          "startMs": 75210,
+          "endMs": 75370
+        },
+        {
+          "text": "Leo.",
+          "startMs": 75370,
+          "endMs": 76130
+        },
+        {
+          "text": "His",
+          "startMs": 76210,
+          "endMs": 76609
+        },
+        {
+          "text": "parents",
+          "startMs": 76609,
+          "endMs": 77009
+        },
+        {
+          "text": "don't",
+          "startMs": 77009,
+          "endMs": 77250
+        },
+        {
+          "text": "put",
+          "startMs": 77250,
+          "endMs": 77410
+        },
+        {
+          "text": "his",
+          "startMs": 77410,
+          "endMs": 77569
+        },
+        {
+          "text": "face",
+          "startMs": 77569,
+          "endMs": 77890
+        },
+        {
+          "text": "online,",
+          "startMs": 77890,
+          "endMs": 78610
+        },
+        {
+          "text": "so",
+          "startMs": 78610,
+          "endMs": 78850
+        },
+        {
+          "text": "you",
+          "startMs": 78850,
+          "endMs": 79010
+        },
+        {
+          "text": "may",
+          "startMs": 79010,
+          "endMs": 79250
+        },
+        {
+          "text": "want",
+          "startMs": 79250,
+          "endMs": 79450
+        },
+        {
+          "text": "to",
+          "startMs": 79450,
+          "endMs": 79530
+        },
+        {
+          "text": "check",
+          "startMs": 79530,
+          "endMs": 79770
+        },
+        {
+          "text": "with",
+          "startMs": 79770,
+          "endMs": 79930
+        },
+        {
+          "text": "them.",
+          "startMs": 79930,
+          "endMs": 80530
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "nick",
+      "text": "Good call. I didn't even think about the kids. From now on, I'll ask before I post anybody.",
+      "startMs": 80450,
+      "endMs": 87690,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 80450,
+          "endMs": 80770
+        },
+        {
+          "text": "call.",
+          "startMs": 80770,
+          "endMs": 81610
+        },
+        {
+          "text": "I",
+          "startMs": 81650,
+          "endMs": 81890
+        },
+        {
+          "text": "didn't",
+          "startMs": 81890,
+          "endMs": 82170
+        },
+        {
+          "text": "even",
+          "startMs": 82170,
+          "endMs": 82409
+        },
+        {
+          "text": "think",
+          "startMs": 82409,
+          "endMs": 82769
+        },
+        {
+          "text": "about",
+          "startMs": 82769,
+          "endMs": 83050
+        },
+        {
+          "text": "the",
+          "startMs": 83050,
+          "endMs": 83169
+        },
+        {
+          "text": "kids.",
+          "startMs": 83169,
+          "endMs": 83849
+        },
+        {
+          "text": "From",
+          "startMs": 84090,
+          "endMs": 84410
+        },
+        {
+          "text": "now",
+          "startMs": 84410,
+          "endMs": 84690
+        },
+        {
+          "text": "on,",
+          "startMs": 84690,
+          "endMs": 85130
+        },
+        {
+          "text": "I'll",
+          "startMs": 85210,
+          "endMs": 85490
+        },
+        {
+          "text": "ask",
+          "startMs": 85490,
+          "endMs": 85810
+        },
+        {
+          "text": "before",
+          "startMs": 85810,
+          "endMs": 86210
+        },
+        {
+          "text": "I",
+          "startMs": 86210,
+          "endMs": 86370
+        },
+        {
+          "text": "post",
+          "startMs": 86370,
+          "endMs": 86810
+        },
+        {
+          "text": "anybody.",
+          "startMs": 86810,
+          "endMs": 87690
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "grace",
+      "text": "That's all I wanted. And for the record, I'd love a copy of the cake picture. Just for me.",
+      "key": true,
+      "startMs": 87770,
+      "endMs": 93330,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 87770,
+          "endMs": 88010
+        },
+        {
+          "text": "all",
+          "startMs": 88010,
+          "endMs": 88410
+        },
+        {
+          "text": "I",
+          "startMs": 88410,
+          "endMs": 88450
+        },
+        {
+          "text": "wanted.",
+          "startMs": 88450,
+          "endMs": 89090
+        },
+        {
+          "text": "And",
+          "startMs": 89170,
+          "endMs": 89370
+        },
+        {
+          "text": "for",
+          "startMs": 89370,
+          "endMs": 89490
+        },
+        {
+          "text": "the",
+          "startMs": 89490,
+          "endMs": 89609
+        },
+        {
+          "text": "record,",
+          "startMs": 89609,
+          "endMs": 90250
+        },
+        {
+          "text": "I'd",
+          "startMs": 90250,
+          "endMs": 90529
+        },
+        {
+          "text": "love",
+          "startMs": 90529,
+          "endMs": 90850
+        },
+        {
+          "text": "a",
+          "startMs": 90850,
+          "endMs": 90889
+        },
+        {
+          "text": "copy",
+          "startMs": 90889,
+          "endMs": 91290
+        },
+        {
+          "text": "of",
+          "startMs": 91290,
+          "endMs": 91369
+        },
+        {
+          "text": "the",
+          "startMs": 91369,
+          "endMs": 91489
+        },
+        {
+          "text": "cake",
+          "startMs": 91489,
+          "endMs": 91770
+        },
+        {
+          "text": "picture.",
+          "startMs": 91770,
+          "endMs": 92450
+        },
+        {
+          "text": "Just",
+          "startMs": 92490,
+          "endMs": 92850
+        },
+        {
+          "text": "for",
+          "startMs": 92850,
+          "endMs": 92970
+        },
+        {
+          "text": "me.",
+          "startMs": 92970,
+          "endMs": 93330
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "nick",
+      "text": "I'm framing it for your next birthday.",
+      "direction": "laughing",
+      "startMs": 93410,
+      "endMs": 95890,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 93410,
+          "endMs": 93730
+        },
+        {
+          "text": "framing",
+          "startMs": 93730,
+          "endMs": 94210
+        },
+        {
+          "text": "it",
+          "startMs": 94210,
+          "endMs": 94330
+        },
+        {
+          "text": "for",
+          "startMs": 94330,
+          "endMs": 94490
+        },
+        {
+          "text": "your",
+          "startMs": 94490,
+          "endMs": 94650
+        },
+        {
+          "text": "next",
+          "startMs": 94650,
+          "endMs": 95050
+        },
+        {
+          "text": "birthday.",
+          "startMs": 95050,
+          "endMs": 95890
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Raise an awkward subject gently",
+    "Explain a boundary with a comparison",
+    "Respond without getting defensive"
+  ],
+  "preListening": [
+    "How do you feel when someone posts a photo of you?",
+    "How do you tell a friend that something bothered you?"
+  ],
+  "opinions": [
+    "You should always ask before posting someone's photo.",
+    "Parents shouldn't post pictures of their children.",
+    "People care too much about likes."
+  ],
+  "vocabulary": [
+    {
+      "term": "awkward",
+      "meaning": "Uncomfortable or embarrassing.",
+      "example": "It's a little awkward.",
+      "kind": "word"
+    },
+    {
+      "term": "posted",
+      "meaning": "Shared online.",
+      "example": "You posted one of me dancing with cake on my face.",
+      "kind": "word"
+    },
+    {
+      "term": "embarrassed",
+      "meaning": "Ashamed or shy because of what others may think.",
+      "example": "But my boss follows you, and I felt embarrassed when she mentioned it on Monday.",
+      "kind": "word"
+    },
+    {
+      "term": "mentioned",
+      "meaning": "Spoke about something briefly.",
+      "example": "But my boss follows you, and I felt embarrassed when she mentioned it on Monday.",
+      "kind": "word"
+    },
+    {
+      "term": "private",
+      "meaning": "Only for you or a few people.",
+      "example": "It was a private moment, and I'd have liked to decide who saw it.",
+      "kind": "word"
+    },
+    {
+      "term": "take it down",
+      "meaning": "Remove it from the internet.",
+      "example": "I'll take it down right now.",
+      "kind": "phrase"
+    },
+    {
+      "term": "bothers",
+      "meaning": "Makes you feel a little upset.",
+      "example": "Is there anything else up there that bothers you?",
+      "kind": "word"
+    },
+    {
+      "term": "check with",
+      "meaning": "Ask someone before doing something.",
+      "example": "His parents don't put his face online, so you may want to check with them.",
+      "kind": "phrase"
+    },
+    {
+      "term": "framing",
+      "meaning": "Putting a picture in a frame.",
+      "example": "I'm framing it for your next birthday.",
+      "kind": "word"
+    },
+    {
+      "term": "from now on",
+      "meaning": "Starting today and always after.",
+      "example": "From now on, I'll ask before I post anybody.",
+      "kind": "phrase"
+    },
+    {
+      "term": "meant well",
+      "meaning": "Had good intentions, even if the result was bad.",
+      "example": "I know, and I know you meant well.",
+      "kind": "idiom"
+    },
+    {
+      "term": "making a big deal out of nothing",
+      "meaning": "Treating something small as very important.",
+      "example": "I was afraid you'd say I was making a big deal out of nothing.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why was Grace embarrassed?",
+      "choices": [
+        "She lost her phone",
+        "Her boss saw the photo",
+        "She doesn't like cake",
+        "Nobody liked the photo"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "How does Grace explain the difference?",
+      "choices": [
+        "She never posts pictures",
+        "She only posts at work",
+        "She chooses what she posts herself",
+        "She posts better photos"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "What does she say about Leo?",
+      "choices": [
+        "He wants to be famous",
+        "He took the picture",
+        "He was at work",
+        "His parents keep his face off the internet"
+      ],
+      "answer": 3,
+      "lineId": "l13"
+    },
+    {
+      "id": "q4",
+      "question": "What does Grace want to keep?",
+      "choices": [
+        "A copy of the cake photo",
+        "The leftover cake",
+        "Nick's phone",
+        "The party tickets"
+      ],
+      "answer": 0,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "A friend says, \"There's something I'd like to bring up. It's a little awkward.\" How do you respond kindly?",
+      "choices": [
+        "Sure, go ahead. I'm listening.",
+        "Then don't say it.",
+        "You're always awkward."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Start with good intentions",
+      "body": "\"I know you meant well, but…\" lets the other person listen instead of defending themselves.",
+      "lineId": "l5"
+    },
+    {
+      "title": "\"For the record\"",
+      "body": "People say this to make sure something is clearly understood, often with a smile.",
+      "lineId": "l15"
+    }
+  ],
+  "postListening": [
+    "Start a difficult talk: \"There's something I'd like to bring up.\"",
+    "Explain a feeling with a comparison: \"It's the difference between… and…\""
+  ],
+  "retell": {
+    "prompt": "Tell another friend how the conversation went.",
+    "keyPoints": [
+      "dancing with cake on my face",
+      "my boss saw it",
+      "he took it down",
+      "ask before posting"
+    ]
+  },
+  "investigation": [
+    "Check the privacy settings on one of your accounts.",
+    "Ask two friends what they think about photos of children online."
+  ],
+  "related": [
+    "lent-money",
+    "moving-in-together"
+  ],
+  "durationMs": 95820
+}

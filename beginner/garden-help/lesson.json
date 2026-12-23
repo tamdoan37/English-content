@@ -1,0 +1,805 @@
+{
+  "id": "garden-help",
+  "title": "What Can I Grow Here?",
+  "level": "beginner",
+  "topicId": "nature-pets",
+  "summary": "A beginner asks what to plant on a small balcony.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "A garden store with rows of small green plants."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Opal",
+      "voice": "en-US-JennyNeural",
+      "role": "Garden Store Worker"
+    },
+    {
+      "id": "customer",
+      "name": "Dmitri",
+      "voice": "en-US-DavisNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "customer",
+      "text": "Hi. I want to grow something, but I only have a small balcony.",
+      "key": true,
+      "startMs": 110,
+      "endMs": 5110,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 110,
+          "endMs": 790
+        },
+        {
+          "text": "I",
+          "startMs": 950,
+          "endMs": 1190
+        },
+        {
+          "text": "want",
+          "startMs": 1190,
+          "endMs": 1390
+        },
+        {
+          "text": "to",
+          "startMs": 1390,
+          "endMs": 1470
+        },
+        {
+          "text": "grow",
+          "startMs": 1470,
+          "endMs": 1790
+        },
+        {
+          "text": "something,",
+          "startMs": 1790,
+          "endMs": 2349
+        },
+        {
+          "text": "but",
+          "startMs": 2349,
+          "endMs": 2869
+        },
+        {
+          "text": "I",
+          "startMs": 2869,
+          "endMs": 3110
+        },
+        {
+          "text": "only",
+          "startMs": 3110,
+          "endMs": 3510
+        },
+        {
+          "text": "have",
+          "startMs": 3510,
+          "endMs": 3750
+        },
+        {
+          "text": "a",
+          "startMs": 3750,
+          "endMs": 3789
+        },
+        {
+          "text": "small",
+          "startMs": 3789,
+          "endMs": 4310
+        },
+        {
+          "text": "balcony.",
+          "startMs": 4310,
+          "endMs": 5110
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "clerk",
+      "text": "That's fine! Is it sunny?",
+      "startMs": 5620,
+      "endMs": 7740,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 5620,
+          "endMs": 5860
+        },
+        {
+          "text": "fine!",
+          "startMs": 5900,
+          "endMs": 6620
+        },
+        {
+          "text": "Is",
+          "startMs": 6860,
+          "endMs": 7140
+        },
+        {
+          "text": "it",
+          "startMs": 7140,
+          "endMs": 7260
+        },
+        {
+          "text": "sunny?",
+          "startMs": 7260,
+          "endMs": 7740
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "customer",
+      "text": "Yes, in the morning. It gets about six hours of sun.",
+      "startMs": 8343,
+      "endMs": 12423,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 8343,
+          "endMs": 8983
+        },
+        {
+          "text": "in",
+          "startMs": 9023,
+          "endMs": 9183
+        },
+        {
+          "text": "the",
+          "startMs": 9183,
+          "endMs": 9303
+        },
+        {
+          "text": "morning.",
+          "startMs": 9303,
+          "endMs": 9983
+        },
+        {
+          "text": "It",
+          "startMs": 10023,
+          "endMs": 10302
+        },
+        {
+          "text": "gets",
+          "startMs": 10302,
+          "endMs": 10582
+        },
+        {
+          "text": "about",
+          "startMs": 10582,
+          "endMs": 10863
+        },
+        {
+          "text": "six",
+          "startMs": 10863,
+          "endMs": 11343
+        },
+        {
+          "text": "hours",
+          "startMs": 11383,
+          "endMs": 11783
+        },
+        {
+          "text": "of",
+          "startMs": 11783,
+          "endMs": 11943
+        },
+        {
+          "text": "sun.",
+          "startMs": 11943,
+          "endMs": 12423
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "clerk",
+      "text": "Then try tomatoes. They love the sun.",
+      "startMs": 13013,
+      "endMs": 15852,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 13013,
+          "endMs": 13333
+        },
+        {
+          "text": "try",
+          "startMs": 13333,
+          "endMs": 13613
+        },
+        {
+          "text": "tomatoes.",
+          "startMs": 13613,
+          "endMs": 14373
+        },
+        {
+          "text": "They",
+          "startMs": 14613,
+          "endMs": 14853
+        },
+        {
+          "text": "love",
+          "startMs": 14853,
+          "endMs": 15213
+        },
+        {
+          "text": "the",
+          "startMs": 15213,
+          "endMs": 15332
+        },
+        {
+          "text": "sun.",
+          "startMs": 15332,
+          "endMs": 15852
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "customer",
+      "text": "Are they easy? I killed a cactus last year.",
+      "key": true,
+      "startMs": 16443,
+      "endMs": 19843,
+      "words": [
+        {
+          "text": "Are",
+          "startMs": 16443,
+          "endMs": 16603
+        },
+        {
+          "text": "they",
+          "startMs": 16603,
+          "endMs": 16803
+        },
+        {
+          "text": "easy?",
+          "startMs": 16803,
+          "endMs": 17563
+        },
+        {
+          "text": "I",
+          "startMs": 17683,
+          "endMs": 17923
+        },
+        {
+          "text": "killed",
+          "startMs": 17923,
+          "endMs": 18243
+        },
+        {
+          "text": "a",
+          "startMs": 18243,
+          "endMs": 18323
+        },
+        {
+          "text": "cactus",
+          "startMs": 18323,
+          "endMs": 18923
+        },
+        {
+          "text": "last",
+          "startMs": 18923,
+          "endMs": 19202
+        },
+        {
+          "text": "year.",
+          "startMs": 19202,
+          "endMs": 19843
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "clerk",
+      "text": "A cactus! Okay, let's start with basil, too.",
+      "direction": "laughing",
+      "startMs": 20273,
+      "endMs": 23232,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 20273,
+          "endMs": 20433
+        },
+        {
+          "text": "cactus!",
+          "startMs": 20433,
+          "endMs": 21353
+        },
+        {
+          "text": "Okay,",
+          "startMs": 21553,
+          "endMs": 21953
+        },
+        {
+          "text": "let's",
+          "startMs": 21993,
+          "endMs": 22193
+        },
+        {
+          "text": "start",
+          "startMs": 22193,
+          "endMs": 22393
+        },
+        {
+          "text": "with",
+          "startMs": 22393,
+          "endMs": 22552
+        },
+        {
+          "text": "basil,",
+          "startMs": 22552,
+          "endMs": 22833
+        },
+        {
+          "text": "too.",
+          "startMs": 22833,
+          "endMs": 23232
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "customer",
+      "text": "How often should I water them?",
+      "key": true,
+      "startMs": 24037,
+      "endMs": 25957,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 24037,
+          "endMs": 24357
+        },
+        {
+          "text": "often",
+          "startMs": 24357,
+          "endMs": 24757
+        },
+        {
+          "text": "should",
+          "startMs": 24757,
+          "endMs": 24997
+        },
+        {
+          "text": "I",
+          "startMs": 24997,
+          "endMs": 25077
+        },
+        {
+          "text": "water",
+          "startMs": 25077,
+          "endMs": 25517
+        },
+        {
+          "text": "them?",
+          "startMs": 25517,
+          "endMs": 25957
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "clerk",
+      "text": "Touch the soil. If it's dry, give them water.",
+      "startMs": 26547,
+      "endMs": 29707,
+      "words": [
+        {
+          "text": "Touch",
+          "startMs": 26547,
+          "endMs": 26827
+        },
+        {
+          "text": "the",
+          "startMs": 26827,
+          "endMs": 26987
+        },
+        {
+          "text": "soil.",
+          "startMs": 26987,
+          "endMs": 27507
+        },
+        {
+          "text": "If",
+          "startMs": 27627,
+          "endMs": 27867
+        },
+        {
+          "text": "it's",
+          "startMs": 27867,
+          "endMs": 28067
+        },
+        {
+          "text": "dry,",
+          "startMs": 28067,
+          "endMs": 28707
+        },
+        {
+          "text": "give",
+          "startMs": 28747,
+          "endMs": 29027
+        },
+        {
+          "text": "them",
+          "startMs": 29027,
+          "endMs": 29187
+        },
+        {
+          "text": "water.",
+          "startMs": 29187,
+          "endMs": 29707
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "customer",
+      "text": "That's easy. Do I need a big pot?",
+      "startMs": 30243,
+      "endMs": 32683,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 30243,
+          "endMs": 30603
+        },
+        {
+          "text": "easy.",
+          "startMs": 30603,
+          "endMs": 31243
+        },
+        {
+          "text": "Do",
+          "startMs": 31363,
+          "endMs": 31603
+        },
+        {
+          "text": "I",
+          "startMs": 31603,
+          "endMs": 31683
+        },
+        {
+          "text": "need",
+          "startMs": 31683,
+          "endMs": 31883
+        },
+        {
+          "text": "a",
+          "startMs": 31883,
+          "endMs": 32003
+        },
+        {
+          "text": "big",
+          "startMs": 32003,
+          "endMs": 32243
+        },
+        {
+          "text": "pot?",
+          "startMs": 32243,
+          "endMs": 32683
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "clerk",
+      "text": "For the tomato, yes. For the basil, a small one is fine.",
+      "startMs": 33193,
+      "endMs": 36992,
+      "words": [
+        {
+          "text": "For",
+          "startMs": 33193,
+          "endMs": 33313
+        },
+        {
+          "text": "the",
+          "startMs": 33313,
+          "endMs": 33433
+        },
+        {
+          "text": "tomato,",
+          "startMs": 33433,
+          "endMs": 33993
+        },
+        {
+          "text": "yes.",
+          "startMs": 34113,
+          "endMs": 34753
+        },
+        {
+          "text": "For",
+          "startMs": 34753,
+          "endMs": 34913
+        },
+        {
+          "text": "the",
+          "startMs": 34913,
+          "endMs": 35033
+        },
+        {
+          "text": "basil,",
+          "startMs": 35033,
+          "endMs": 35673
+        },
+        {
+          "text": "a",
+          "startMs": 35713,
+          "endMs": 35833
+        },
+        {
+          "text": "small",
+          "startMs": 35833,
+          "endMs": 36193
+        },
+        {
+          "text": "one",
+          "startMs": 36193,
+          "endMs": 36313
+        },
+        {
+          "text": "is",
+          "startMs": 36313,
+          "endMs": 36433
+        },
+        {
+          "text": "fine.",
+          "startMs": 36433,
+          "endMs": 36992
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "customer",
+      "text": "Great. I'll take one tomato plant and one basil.",
+      "key": true,
+      "startMs": 37677,
+      "endMs": 41797,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 37677,
+          "endMs": 38397
+        },
+        {
+          "text": "I'll",
+          "startMs": 38597,
+          "endMs": 38837
+        },
+        {
+          "text": "take",
+          "startMs": 38837,
+          "endMs": 39077
+        },
+        {
+          "text": "one",
+          "startMs": 39077,
+          "endMs": 39357
+        },
+        {
+          "text": "tomato",
+          "startMs": 39357,
+          "endMs": 39796
+        },
+        {
+          "text": "plant",
+          "startMs": 39796,
+          "endMs": 40236
+        },
+        {
+          "text": "and",
+          "startMs": 40316,
+          "endMs": 40756
+        },
+        {
+          "text": "one",
+          "startMs": 40756,
+          "endMs": 41157
+        },
+        {
+          "text": "basil.",
+          "startMs": 41157,
+          "endMs": 41797
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "clerk",
+      "text": "Soon you'll have half a pizza!",
+      "startMs": 42307,
+      "endMs": 44147,
+      "words": [
+        {
+          "text": "Soon",
+          "startMs": 42307,
+          "endMs": 42707
+        },
+        {
+          "text": "you'll",
+          "startMs": 42707,
+          "endMs": 42947
+        },
+        {
+          "text": "have",
+          "startMs": 42947,
+          "endMs": 43267
+        },
+        {
+          "text": "half",
+          "startMs": 43267,
+          "endMs": 43547
+        },
+        {
+          "text": "a",
+          "startMs": 43547,
+          "endMs": 43627
+        },
+        {
+          "text": "pizza!",
+          "startMs": 43627,
+          "endMs": 44147
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for advice in a store",
+    "Describe your home simply",
+    "Ask how often to do something"
+  ],
+  "preListening": [
+    "Do you have any plants at home?",
+    "What food would you like to grow?"
+  ],
+  "opinions": [
+    "Homegrown food tastes better.",
+    "Plants make a home happier.",
+    "Taking care of plants is hard work."
+  ],
+  "vocabulary": [
+    {
+      "term": "grow",
+      "meaning": "Help a plant to live and get bigger.",
+      "example": "I want to grow something, but I only have a small balcony.",
+      "kind": "word"
+    },
+    {
+      "term": "balcony",
+      "meaning": "A small outdoor space on the side of a building.",
+      "example": "I want to grow something, but I only have a small balcony.",
+      "kind": "word"
+    },
+    {
+      "term": "sunny",
+      "meaning": "With a lot of light from the sun.",
+      "example": "Is it sunny?",
+      "kind": "word"
+    },
+    {
+      "term": "cactus",
+      "meaning": "A desert plant that needs very little water.",
+      "example": "I killed a cactus last year.",
+      "kind": "word"
+    },
+    {
+      "term": "soil",
+      "meaning": "The earth that plants live in.",
+      "example": "Touch the soil.",
+      "kind": "word"
+    },
+    {
+      "term": "pot",
+      "meaning": "A container for a plant.",
+      "example": "Do I need a big pot?",
+      "kind": "word"
+    },
+    {
+      "term": "That's fine",
+      "meaning": "It's okay; no problem.",
+      "example": "That's fine!",
+      "kind": "idiom"
+    },
+    {
+      "term": "start with",
+      "meaning": "Do this first.",
+      "example": "Let's start with basil, too.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where does Dmitri want to grow plants?",
+      "choices": [
+        "In a big garden",
+        "On a farm",
+        "In his kitchen",
+        "On a small balcony"
+      ],
+      "answer": 3,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "When should he give the plants water?",
+      "choices": [
+        "When the soil is dry",
+        "Every hour",
+        "Once a month",
+        "Only at night"
+      ],
+      "answer": 0,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What does he buy?",
+      "choices": [
+        "A cactus",
+        "A tomato plant and basil",
+        "Two tomato plants",
+        "A pizza"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "A garden store worker asks, \"Is it sunny?\" What's a helpful answer?",
+      "choices": [
+        "My son is six.",
+        "Yes, in the morning. It gets about six hours of sun.",
+        "I'm fine, thanks."
+      ],
+      "answer": 1,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Tell them your limits",
+      "body": "\"I want to…, but I only have…\" helps a worker find the right thing quickly.",
+      "lineId": "l1"
+    },
+    {
+      "title": "A funny mistake helps",
+      "body": "A cactus is hard to kill! Laughing at a small mistake makes a chat friendly.",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Practice: \"How often should I…?\" with three things.",
+    "Tell someone about a small mistake that makes you laugh."
+  ],
+  "retell": {
+    "prompt": "Tell a neighbor about your new plants.",
+    "keyPoints": [
+      "small balcony with morning sun",
+      "killed a cactus",
+      "water when the soil is dry",
+      "tomato and basil"
+    ]
+  },
+  "investigation": [
+    "Find three plants that grow well near a window.",
+    "Ask someone with a garden for one tip."
+  ],
+  "related": [
+    "finding-a-product",
+    "adopting-a-cat"
+  ],
+  "nextChallenge": "trail-advice",
+  "durationMs": 44103
+}

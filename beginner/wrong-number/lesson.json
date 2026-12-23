@@ -1,0 +1,731 @@
+{
+  "id": "wrong-number",
+  "title": "Sorry, Wrong Number",
+  "level": "beginner",
+  "topicId": "phone-online",
+  "summary": "A caller asks for someone who doesn't live there, twice.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A quiet evening at home when the phone rings."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "caller",
+      "name": "Frank",
+      "voice": "en-US-GuyNeural",
+      "role": "Caller"
+    },
+    {
+      "id": "person",
+      "name": "Alma",
+      "voice": "en-US-AriaNeural",
+      "role": "Person at Home"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "person",
+      "text": "Hello? Who's calling, please?",
+      "startMs": 110,
+      "endMs": 2230,
+      "words": [
+        {
+          "text": "Hello?",
+          "startMs": 110,
+          "endMs": 910
+        },
+        {
+          "text": "Who's",
+          "startMs": 950,
+          "endMs": 1270
+        },
+        {
+          "text": "calling,",
+          "startMs": 1270,
+          "endMs": 1670
+        },
+        {
+          "text": "please?",
+          "startMs": 1670,
+          "endMs": 2230
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "caller",
+      "text": "Hi, may I speak to Peter, please?",
+      "key": true,
+      "startMs": 2860,
+      "endMs": 4700,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 2860,
+          "endMs": 3060
+        },
+        {
+          "text": "may",
+          "startMs": 3380,
+          "endMs": 3580
+        },
+        {
+          "text": "I",
+          "startMs": 3580,
+          "endMs": 3620
+        },
+        {
+          "text": "speak",
+          "startMs": 3620,
+          "endMs": 3860
+        },
+        {
+          "text": "to",
+          "startMs": 3860,
+          "endMs": 3980
+        },
+        {
+          "text": "Peter,",
+          "startMs": 3980,
+          "endMs": 4220
+        },
+        {
+          "text": "please?",
+          "startMs": 4220,
+          "endMs": 4700
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "person",
+      "text": "I'm sorry, there's no Peter here.",
+      "key": true,
+      "startMs": 5437,
+      "endMs": 7437,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 5437,
+          "endMs": 5597
+        },
+        {
+          "text": "sorry,",
+          "startMs": 5597,
+          "endMs": 5957
+        },
+        {
+          "text": "there's",
+          "startMs": 5957,
+          "endMs": 6237
+        },
+        {
+          "text": "no",
+          "startMs": 6237,
+          "endMs": 6477
+        },
+        {
+          "text": "Peter",
+          "startMs": 6477,
+          "endMs": 6797
+        },
+        {
+          "text": "here.",
+          "startMs": 6797,
+          "endMs": 7437
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "caller",
+      "text": "Oh. Is this five-five-five, zero-one-seven-three?",
+      "startMs": 7947,
+      "endMs": 11626,
+      "words": [
+        {
+          "text": "Oh.",
+          "startMs": 7947,
+          "endMs": 8147
+        },
+        {
+          "text": "Is",
+          "startMs": 8547,
+          "endMs": 8747
+        },
+        {
+          "text": "this",
+          "startMs": 8747,
+          "endMs": 8987
+        },
+        {
+          "text": "five-five-five,",
+          "startMs": 8987,
+          "endMs": 10067
+        },
+        {
+          "text": "zero-one-seven-three?",
+          "startMs": 10146,
+          "endMs": 11626
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "person",
+      "text": "No, it isn't. This is zero-one-seven-two.",
+      "key": true,
+      "startMs": 12363,
+      "endMs": 16483,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 12363,
+          "endMs": 12923
+        },
+        {
+          "text": "it",
+          "startMs": 12963,
+          "endMs": 13163
+        },
+        {
+          "text": "isn't.",
+          "startMs": 13163,
+          "endMs": 13963
+        },
+        {
+          "text": "This",
+          "startMs": 14123,
+          "endMs": 14523
+        },
+        {
+          "text": "is",
+          "startMs": 14523,
+          "endMs": 14883
+        },
+        {
+          "text": "zero-one-seven-two.",
+          "startMs": 14883,
+          "endMs": 16483
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "caller",
+      "text": "I'm so sorry. I have the wrong number.",
+      "key": true,
+      "startMs": 17233,
+      "endMs": 19433,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 17233,
+          "endMs": 17393
+        },
+        {
+          "text": "so",
+          "startMs": 17393,
+          "endMs": 17593
+        },
+        {
+          "text": "sorry.",
+          "startMs": 17593,
+          "endMs": 18193
+        },
+        {
+          "text": "I",
+          "startMs": 18273,
+          "endMs": 18393
+        },
+        {
+          "text": "have",
+          "startMs": 18393,
+          "endMs": 18553
+        },
+        {
+          "text": "the",
+          "startMs": 18553,
+          "endMs": 18673
+        },
+        {
+          "text": "wrong",
+          "startMs": 18673,
+          "endMs": 18873
+        },
+        {
+          "text": "number.",
+          "startMs": 18873,
+          "endMs": 19433
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "person",
+      "text": "No problem. It happens. Have a good night.",
+      "startMs": 19997,
+      "endMs": 23196,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 19997,
+          "endMs": 20317
+        },
+        {
+          "text": "problem.",
+          "startMs": 20317,
+          "endMs": 20997
+        },
+        {
+          "text": "It",
+          "startMs": 21037,
+          "endMs": 21197
+        },
+        {
+          "text": "happens.",
+          "startMs": 21197,
+          "endMs": 21957
+        },
+        {
+          "text": "Have",
+          "startMs": 22117,
+          "endMs": 22397
+        },
+        {
+          "text": "a",
+          "startMs": 22397,
+          "endMs": 22477
+        },
+        {
+          "text": "good",
+          "startMs": 22477,
+          "endMs": 22637
+        },
+        {
+          "text": "night.",
+          "startMs": 22637,
+          "endMs": 23196
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "caller",
+      "text": "Hello, Peter? It's Dad!",
+      "startMs": 23827,
+      "endMs": 25347,
+      "words": [
+        {
+          "text": "Hello,",
+          "startMs": 23827,
+          "endMs": 24067
+        },
+        {
+          "text": "Peter?",
+          "startMs": 24067,
+          "endMs": 24587
+        },
+        {
+          "text": "It's",
+          "startMs": 24667,
+          "endMs": 24907
+        },
+        {
+          "text": "Dad!",
+          "startMs": 24907,
+          "endMs": 25347
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "person",
+      "text": "Hi, Dad. It's still not Peter. Check the last number.",
+      "direction": "laughing",
+      "startMs": 26357,
+      "endMs": 30557,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 26357,
+          "endMs": 26677
+        },
+        {
+          "text": "Dad.",
+          "startMs": 26677,
+          "endMs": 27197
+        },
+        {
+          "text": "It's",
+          "startMs": 27237,
+          "endMs": 27517
+        },
+        {
+          "text": "still",
+          "startMs": 27517,
+          "endMs": 27957
+        },
+        {
+          "text": "not",
+          "startMs": 27957,
+          "endMs": 28237
+        },
+        {
+          "text": "Peter.",
+          "startMs": 28237,
+          "endMs": 29036
+        },
+        {
+          "text": "Check",
+          "startMs": 29036,
+          "endMs": 29397
+        },
+        {
+          "text": "the",
+          "startMs": 29397,
+          "endMs": 29516
+        },
+        {
+          "text": "last",
+          "startMs": 29516,
+          "endMs": 29797
+        },
+        {
+          "text": "number.",
+          "startMs": 29797,
+          "endMs": 30557
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "caller",
+      "text": "Oh no, not again! I'm so sorry. It's my new phone. The buttons are so small, and my glasses are upstairs!",
+      "direction": "laughing",
+      "startMs": 30987,
+      "endMs": 38267,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 30987,
+          "endMs": 31187
+        },
+        {
+          "text": "no,",
+          "startMs": 31187,
+          "endMs": 31227
+        },
+        {
+          "text": "not",
+          "startMs": 31227,
+          "endMs": 31787
+        },
+        {
+          "text": "again!",
+          "startMs": 31787,
+          "endMs": 32427
+        },
+        {
+          "text": "I'm",
+          "startMs": 32507,
+          "endMs": 32627
+        },
+        {
+          "text": "so",
+          "startMs": 32627,
+          "endMs": 32867
+        },
+        {
+          "text": "sorry.",
+          "startMs": 32867,
+          "endMs": 33587
+        },
+        {
+          "text": "It's",
+          "startMs": 33587,
+          "endMs": 33826
+        },
+        {
+          "text": "my",
+          "startMs": 33826,
+          "endMs": 33946
+        },
+        {
+          "text": "new",
+          "startMs": 33946,
+          "endMs": 34147
+        },
+        {
+          "text": "phone.",
+          "startMs": 34147,
+          "endMs": 34906
+        },
+        {
+          "text": "The",
+          "startMs": 34987,
+          "endMs": 35147
+        },
+        {
+          "text": "buttons",
+          "startMs": 35147,
+          "endMs": 35467
+        },
+        {
+          "text": "are",
+          "startMs": 35467,
+          "endMs": 35587
+        },
+        {
+          "text": "so",
+          "startMs": 35587,
+          "endMs": 35827
+        },
+        {
+          "text": "small,",
+          "startMs": 35827,
+          "endMs": 36547
+        },
+        {
+          "text": "and",
+          "startMs": 36587,
+          "endMs": 36707
+        },
+        {
+          "text": "my",
+          "startMs": 36707,
+          "endMs": 36867
+        },
+        {
+          "text": "glasses",
+          "startMs": 36867,
+          "endMs": 37307
+        },
+        {
+          "text": "are",
+          "startMs": 37307,
+          "endMs": 37427
+        },
+        {
+          "text": "upstairs!",
+          "startMs": 37427,
+          "endMs": 38267
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "person",
+      "text": "That's okay. I hope you find him. Say hi to Peter for me!",
+      "startMs": 38950,
+      "endMs": 43550,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 38950,
+          "endMs": 39350
+        },
+        {
+          "text": "okay.",
+          "startMs": 39350,
+          "endMs": 40190
+        },
+        {
+          "text": "I",
+          "startMs": 40230,
+          "endMs": 40470
+        },
+        {
+          "text": "hope",
+          "startMs": 40470,
+          "endMs": 40750
+        },
+        {
+          "text": "you",
+          "startMs": 40750,
+          "endMs": 40910
+        },
+        {
+          "text": "find",
+          "startMs": 40910,
+          "endMs": 41189
+        },
+        {
+          "text": "him.",
+          "startMs": 41189,
+          "endMs": 41709
+        },
+        {
+          "text": "Say",
+          "startMs": 41749,
+          "endMs": 42110
+        },
+        {
+          "text": "hi",
+          "startMs": 42110,
+          "endMs": 42269
+        },
+        {
+          "text": "to",
+          "startMs": 42269,
+          "endMs": 42390
+        },
+        {
+          "text": "Peter",
+          "startMs": 42390,
+          "endMs": 42749
+        },
+        {
+          "text": "for",
+          "startMs": 42749,
+          "endMs": 42910
+        },
+        {
+          "text": "me!",
+          "startMs": 42910,
+          "endMs": 43550
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for someone on the phone",
+    "Say it's the wrong number, politely",
+    "Check a phone number"
+  ],
+  "preListening": [
+    "What do you say when someone calls the wrong number?",
+    "Do you answer calls from numbers you don't know?"
+  ],
+  "opinions": [
+    "It's fine to hang up on a wrong number without speaking.",
+    "Old phones were easier to use.",
+    "A wrong number can make you smile."
+  ],
+  "vocabulary": [
+    {
+      "term": "speak to",
+      "meaning": "Talk with someone.",
+      "example": "Hi, may I speak to Peter, please?",
+      "kind": "phrase"
+    },
+    {
+      "term": "wrong number",
+      "meaning": "A phone number that isn't the one you wanted.",
+      "example": "I have the wrong number.",
+      "kind": "phrase"
+    },
+    {
+      "term": "last",
+      "meaning": "At the end; final.",
+      "example": "Check the last number.",
+      "kind": "word"
+    },
+    {
+      "term": "check",
+      "meaning": "Look carefully to make sure.",
+      "example": "Check the last number.",
+      "kind": "word"
+    },
+    {
+      "term": "buttons",
+      "meaning": "The parts you press on a phone or machine.",
+      "example": "The buttons are so small, and my glasses are upstairs!",
+      "kind": "word"
+    },
+    {
+      "term": "No problem",
+      "meaning": "It's okay; don't worry.",
+      "example": "No problem.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Say hi to (someone)",
+      "meaning": "Give someone my greetings.",
+      "example": "Say hi to Peter for me!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Who is Frank looking for?",
+      "choices": [
+        "Alma",
+        "Peter",
+        "His father",
+        "A doctor"
+      ],
+      "answer": 1,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What is the last number of Alma's phone?",
+      "choices": [
+        "Three",
+        "Seven",
+        "Two",
+        "Five"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Why did Frank call again by mistake?",
+      "choices": [
+        "He likes Alma's voice",
+        "Peter changed his number",
+        "He is very angry",
+        "The buttons on his phone are small"
+      ],
+      "answer": 3,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "A caller asks, \"May I speak to Peter, please?\" No Peter lives there. What do you say?",
+      "choices": [
+        "Yes, I can speak.",
+        "Peter is my favorite name.",
+        "I'm sorry, there's no Peter here."
+      ],
+      "answer": 2,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"This is…\" on the phone",
+      "body": "On the phone, Americans say \"This is Alma\" or \"Is this Peter?\", not \"I am Alma\" or \"Are you Peter?\"",
+      "lineId": "l5"
+    }
+  ],
+  "postListening": [
+    "Practice asking for three people: \"Hi, may I speak to…, please?\"",
+    "Say a phone number, then correct the last digit."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the funny call you got.",
+    "keyPoints": [
+      "asked for Peter",
+      "wrong number",
+      "he called again",
+      "the buttons are small"
+    ]
+  },
+  "investigation": [
+    "Listen to a phone call in an English show and notice how it starts and ends.",
+    "Learn how to say \"wrong number\" politely in three ways."
+  ],
+  "related": [
+    "pizza-by-phone",
+    "catching-up"
+  ],
+  "nextChallenge": "bad-connection",
+  "durationMs": 43400
+}

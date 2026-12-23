@@ -1,0 +1,751 @@
+{
+  "id": "paying-a-bill",
+  "title": "Paying the Electric Bill",
+  "level": "beginner",
+  "topicId": "money-services",
+  "summary": "A customer pays a bill in person and checks the due date.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "The payment counter at an electric company."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "clerk",
+      "name": "Yvonne",
+      "voice": "en-US-AriaNeural",
+      "role": "Clerk"
+    },
+    {
+      "id": "customer",
+      "name": "Tariq",
+      "voice": "en-US-DavisNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "customer",
+      "text": "Hello. I'd like to pay my electric bill.",
+      "key": true,
+      "startMs": 70,
+      "endMs": 3030,
+      "words": [
+        {
+          "text": "Hello.",
+          "startMs": 70,
+          "endMs": 910
+        },
+        {
+          "text": "I'd",
+          "startMs": 950,
+          "endMs": 1230
+        },
+        {
+          "text": "like",
+          "startMs": 1230,
+          "endMs": 1390
+        },
+        {
+          "text": "to",
+          "startMs": 1390,
+          "endMs": 1510
+        },
+        {
+          "text": "pay",
+          "startMs": 1510,
+          "endMs": 1750
+        },
+        {
+          "text": "my",
+          "startMs": 1750,
+          "endMs": 1990
+        },
+        {
+          "text": "electric",
+          "startMs": 1990,
+          "endMs": 2469
+        },
+        {
+          "text": "bill.",
+          "startMs": 2469,
+          "endMs": 3030
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "clerk",
+      "text": "Sure. Do you have the bill with you?",
+      "startMs": 3580,
+      "endMs": 6379,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 3580,
+          "endMs": 4620
+        },
+        {
+          "text": "Do",
+          "startMs": 4780,
+          "endMs": 4860
+        },
+        {
+          "text": "you",
+          "startMs": 4860,
+          "endMs": 5020
+        },
+        {
+          "text": "have",
+          "startMs": 5020,
+          "endMs": 5220
+        },
+        {
+          "text": "the",
+          "startMs": 5220,
+          "endMs": 5380
+        },
+        {
+          "text": "bill",
+          "startMs": 5380,
+          "endMs": 5620
+        },
+        {
+          "text": "with",
+          "startMs": 5620,
+          "endMs": 5859
+        },
+        {
+          "text": "you?",
+          "startMs": 5859,
+          "endMs": 6379
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "customer",
+      "text": "Yes, it's right here in my bag.",
+      "startMs": 6930,
+      "endMs": 9530,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 6930,
+          "endMs": 7650
+        },
+        {
+          "text": "it's",
+          "startMs": 7650,
+          "endMs": 7970
+        },
+        {
+          "text": "right",
+          "startMs": 7970,
+          "endMs": 8290
+        },
+        {
+          "text": "here",
+          "startMs": 8290,
+          "endMs": 8650
+        },
+        {
+          "text": "in",
+          "startMs": 8650,
+          "endMs": 8770
+        },
+        {
+          "text": "my",
+          "startMs": 8770,
+          "endMs": 8970
+        },
+        {
+          "text": "bag.",
+          "startMs": 8970,
+          "endMs": 9530
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "clerk",
+      "text": "Thanks. The total is sixty-two dollars.",
+      "startMs": 10120,
+      "endMs": 13200,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 10120,
+          "endMs": 10840
+        },
+        {
+          "text": "The",
+          "startMs": 10840,
+          "endMs": 11080
+        },
+        {
+          "text": "total",
+          "startMs": 11080,
+          "endMs": 11560
+        },
+        {
+          "text": "is",
+          "startMs": 11560,
+          "endMs": 11680
+        },
+        {
+          "text": "sixty-two",
+          "startMs": 11680,
+          "endMs": 12479
+        },
+        {
+          "text": "dollars.",
+          "startMs": 12479,
+          "endMs": 13200
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "customer",
+      "text": "Is it late? I was away last week.",
+      "key": true,
+      "startMs": 13910,
+      "endMs": 16669,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 13910,
+          "endMs": 14150
+        },
+        {
+          "text": "it",
+          "startMs": 14150,
+          "endMs": 14270
+        },
+        {
+          "text": "late?",
+          "startMs": 14270,
+          "endMs": 14990
+        },
+        {
+          "text": "I",
+          "startMs": 15150,
+          "endMs": 15310
+        },
+        {
+          "text": "was",
+          "startMs": 15310,
+          "endMs": 15470
+        },
+        {
+          "text": "away",
+          "startMs": 15470,
+          "endMs": 15910
+        },
+        {
+          "text": "last",
+          "startMs": 15910,
+          "endMs": 16269
+        },
+        {
+          "text": "week.",
+          "startMs": 16269,
+          "endMs": 16669
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "clerk",
+      "text": "No, you're fine. It's due tomorrow, so you're right on time.",
+      "startMs": 17340,
+      "endMs": 21700,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 17340,
+          "endMs": 17860
+        },
+        {
+          "text": "you're",
+          "startMs": 17900,
+          "endMs": 18260
+        },
+        {
+          "text": "fine.",
+          "startMs": 18260,
+          "endMs": 18980
+        },
+        {
+          "text": "It's",
+          "startMs": 18980,
+          "endMs": 19380
+        },
+        {
+          "text": "due",
+          "startMs": 19380,
+          "endMs": 19539
+        },
+        {
+          "text": "tomorrow,",
+          "startMs": 19539,
+          "endMs": 20260
+        },
+        {
+          "text": "so",
+          "startMs": 20300,
+          "endMs": 20460
+        },
+        {
+          "text": "you're",
+          "startMs": 20460,
+          "endMs": 20699
+        },
+        {
+          "text": "right",
+          "startMs": 20699,
+          "endMs": 20940
+        },
+        {
+          "text": "on",
+          "startMs": 20940,
+          "endMs": 21059
+        },
+        {
+          "text": "time.",
+          "startMs": 21059,
+          "endMs": 21700
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "customer",
+      "text": "Oh, good! Can I pay with cash?",
+      "key": true,
+      "direction": "relieved",
+      "startMs": 22330,
+      "endMs": 25290,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 22330,
+          "endMs": 22530
+        },
+        {
+          "text": "good!",
+          "startMs": 22530,
+          "endMs": 22770
+        },
+        {
+          "text": "Can",
+          "startMs": 23610,
+          "endMs": 23850
+        },
+        {
+          "text": "I",
+          "startMs": 23850,
+          "endMs": 24010
+        },
+        {
+          "text": "pay",
+          "startMs": 24010,
+          "endMs": 24209
+        },
+        {
+          "text": "with",
+          "startMs": 24209,
+          "endMs": 24410
+        },
+        {
+          "text": "cash?",
+          "startMs": 24410,
+          "endMs": 25290
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "clerk",
+      "text": "Yes. That's sixty-five, so three dollars is your change.",
+      "startMs": 25960,
+      "endMs": 30800,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 25960,
+          "endMs": 26640
+        },
+        {
+          "text": "That's",
+          "startMs": 26760,
+          "endMs": 27120
+        },
+        {
+          "text": "sixty-five,",
+          "startMs": 27120,
+          "endMs": 28200
+        },
+        {
+          "text": "so",
+          "startMs": 28280,
+          "endMs": 28559
+        },
+        {
+          "text": "three",
+          "startMs": 28559,
+          "endMs": 29039
+        },
+        {
+          "text": "dollars",
+          "startMs": 29039,
+          "endMs": 29599
+        },
+        {
+          "text": "is",
+          "startMs": 29599,
+          "endMs": 29800
+        },
+        {
+          "text": "your",
+          "startMs": 29800,
+          "endMs": 29960
+        },
+        {
+          "text": "change.",
+          "startMs": 29960,
+          "endMs": 30800
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "customer",
+      "text": "Could I have a receipt, please?",
+      "key": true,
+      "startMs": 31390,
+      "endMs": 33030,
+      "words": [
+        {
+          "text": "Could",
+          "startMs": 31390,
+          "endMs": 31630
+        },
+        {
+          "text": "I",
+          "startMs": 31630,
+          "endMs": 31710
+        },
+        {
+          "text": "have",
+          "startMs": 31710,
+          "endMs": 31910
+        },
+        {
+          "text": "a",
+          "startMs": 31910,
+          "endMs": 31950
+        },
+        {
+          "text": "receipt,",
+          "startMs": 31950,
+          "endMs": 32390
+        },
+        {
+          "text": "please?",
+          "startMs": 32390,
+          "endMs": 33030
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "clerk",
+      "text": "Of course. You can also pay online, you know.",
+      "startMs": 33800,
+      "endMs": 36760,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 33800,
+          "endMs": 33960
+        },
+        {
+          "text": "course.",
+          "startMs": 33960,
+          "endMs": 34600
+        },
+        {
+          "text": "You",
+          "startMs": 34600,
+          "endMs": 34800
+        },
+        {
+          "text": "can",
+          "startMs": 34800,
+          "endMs": 34920
+        },
+        {
+          "text": "also",
+          "startMs": 34920,
+          "endMs": 35200
+        },
+        {
+          "text": "pay",
+          "startMs": 35200,
+          "endMs": 35400
+        },
+        {
+          "text": "online,",
+          "startMs": 35400,
+          "endMs": 36079
+        },
+        {
+          "text": "you",
+          "startMs": 36079,
+          "endMs": 36240
+        },
+        {
+          "text": "know.",
+          "startMs": 36240,
+          "endMs": 36760
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "customer",
+      "text": "I know, but my computer needs electricity!",
+      "startMs": 37230,
+      "endMs": 40670,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 37230,
+          "endMs": 37470
+        },
+        {
+          "text": "know,",
+          "startMs": 37470,
+          "endMs": 38110
+        },
+        {
+          "text": "but",
+          "startMs": 38110,
+          "endMs": 38310
+        },
+        {
+          "text": "my",
+          "startMs": 38310,
+          "endMs": 38630
+        },
+        {
+          "text": "computer",
+          "startMs": 38630,
+          "endMs": 39270
+        },
+        {
+          "text": "needs",
+          "startMs": 39270,
+          "endMs": 39589
+        },
+        {
+          "text": "electricity!",
+          "startMs": 39589,
+          "endMs": 40670
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "clerk",
+      "text": "Good point! See you next month.",
+      "direction": "laughing",
+      "startMs": 41340,
+      "endMs": 43780,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 41340,
+          "endMs": 41700
+        },
+        {
+          "text": "point!",
+          "startMs": 41700,
+          "endMs": 42500
+        },
+        {
+          "text": "See",
+          "startMs": 42500,
+          "endMs": 42820
+        },
+        {
+          "text": "you",
+          "startMs": 42820,
+          "endMs": 42940
+        },
+        {
+          "text": "next",
+          "startMs": 42940,
+          "endMs": 43220
+        },
+        {
+          "text": "month.",
+          "startMs": 43220,
+          "endMs": 43780
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Pay a bill in person",
+    "Ask if a payment is late",
+    "Ask for a receipt"
+  ],
+  "preListening": [
+    "How do you pay your bills?",
+    "What happens if you pay late?"
+  ],
+  "opinions": [
+    "Paying in person is safer than paying online.",
+    "It's best to pay bills the day they arrive.",
+    "Paper bills should disappear."
+  ],
+  "vocabulary": [
+    {
+      "term": "bill",
+      "meaning": "A paper that shows how much you must pay.",
+      "example": "I'd like to pay my electric bill.",
+      "kind": "word"
+    },
+    {
+      "term": "electric",
+      "meaning": "Using or giving power for lights and machines.",
+      "example": "I'd like to pay my electric bill.",
+      "kind": "word"
+    },
+    {
+      "term": "total",
+      "meaning": "The full amount.",
+      "example": "The total is sixty-two dollars.",
+      "kind": "word"
+    },
+    {
+      "term": "due",
+      "meaning": "Needing to be paid by a certain day.",
+      "example": "It's due tomorrow, so you're right on time.",
+      "kind": "word"
+    },
+    {
+      "term": "change",
+      "meaning": "Money you get back when you pay too much.",
+      "example": "That's sixty-five, so three dollars is your change.",
+      "kind": "word"
+    },
+    {
+      "term": "online",
+      "meaning": "On the internet.",
+      "example": "You can also pay online, you know.",
+      "kind": "word"
+    },
+    {
+      "term": "You're fine",
+      "meaning": "There's no problem.",
+      "example": "No, you're fine.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Good point",
+      "meaning": "What you said is true or smart.",
+      "example": "Good point!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much is the bill?",
+      "choices": [
+        "Sixty-five dollars",
+        "Sixty-two dollars",
+        "Three dollars",
+        "Twenty-six dollars"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "When is the bill due?",
+      "choices": [
+        "Last week",
+        "Today",
+        "Tomorrow",
+        "Next month"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What does Tariq ask for?",
+      "choices": [
+        "A new bill",
+        "A computer",
+        "More time",
+        "A receipt"
+      ],
+      "answer": 3,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "You're at a payment counter with cash in your hand. What do you ask?",
+      "choices": [
+        "Can I pay tomorrow's weather?",
+        "Can I pay with cash?",
+        "Is this electric?"
+      ],
+      "answer": 1,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Due\" is a useful word",
+      "body": "\"It's due tomorrow\" means tomorrow is the last day to pay on time. You'll see \"due date\" on every bill.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Keep the receipt",
+      "body": "A receipt shows that you paid. Ask for one every time you pay a bill in person.",
+      "lineId": "l9"
+    }
+  ],
+  "postListening": [
+    "Look at a bill and say the total and the due date out loud.",
+    "Practice: \"Could I have a receipt, please?\""
+  ],
+  "retell": {
+    "prompt": "Tell your roommate that you paid the bill.",
+    "keyPoints": [
+      "sixty-two dollars",
+      "due tomorrow",
+      "paid with cash",
+      "got a receipt"
+    ]
+  },
+  "investigation": [
+    "Find the words \"due date\" on a real bill.",
+    "Learn how to pay one bill online in English."
+  ],
+  "related": [
+    "post-office",
+    "depositing-a-check"
+  ],
+  "nextChallenge": "tax-help",
+  "durationMs": 43790
+}

@@ -1,0 +1,1870 @@
+{
+  "id": "traffic-stop",
+  "title": "Pulled Over",
+  "level": "advanced",
+  "topicId": "emergencies-safety",
+  "summary": "An officer stops a driver at night; staying polite, asking questions and keeping calm.",
+  "sceneKey": "auto_garage",
+  "scene": {
+    "description": "The side of a quiet road at night, with police lights behind the car."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "officer",
+      "name": "Grant",
+      "voice": "en-US-DavisNeural",
+      "role": "Police Officer"
+    },
+    {
+      "id": "driver",
+      "name": "Amara",
+      "voice": "en-US-AriaNeural",
+      "role": "Driver"
+    },
+    {
+      "id": "friend",
+      "name": "Joel",
+      "voice": "en-US-GuyNeural",
+      "role": "Passenger"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "driver",
+      "text": "Oh no, there are lights behind me. I'm pulling over. Joel, just keep your hands where he can see them.",
+      "direction": "whispering",
+      "startMs": 110,
+      "endMs": 6710,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 110,
+          "endMs": 310
+        },
+        {
+          "text": "no,",
+          "startMs": 310,
+          "endMs": 710
+        },
+        {
+          "text": "there",
+          "startMs": 750,
+          "endMs": 990
+        },
+        {
+          "text": "are",
+          "startMs": 990,
+          "endMs": 1190
+        },
+        {
+          "text": "lights",
+          "startMs": 1190,
+          "endMs": 1590
+        },
+        {
+          "text": "behind",
+          "startMs": 1590,
+          "endMs": 2029
+        },
+        {
+          "text": "me.",
+          "startMs": 2029,
+          "endMs": 2550
+        },
+        {
+          "text": "I'm",
+          "startMs": 2550,
+          "endMs": 2869
+        },
+        {
+          "text": "pulling",
+          "startMs": 2869,
+          "endMs": 3270
+        },
+        {
+          "text": "over.",
+          "startMs": 3270,
+          "endMs": 4070
+        },
+        {
+          "text": "Joel,",
+          "startMs": 4150,
+          "endMs": 4510
+        },
+        {
+          "text": "just",
+          "startMs": 4510,
+          "endMs": 4710
+        },
+        {
+          "text": "keep",
+          "startMs": 4710,
+          "endMs": 4990
+        },
+        {
+          "text": "your",
+          "startMs": 4990,
+          "endMs": 5150
+        },
+        {
+          "text": "hands",
+          "startMs": 5150,
+          "endMs": 5430
+        },
+        {
+          "text": "where",
+          "startMs": 5430,
+          "endMs": 5630
+        },
+        {
+          "text": "he",
+          "startMs": 5630,
+          "endMs": 5750
+        },
+        {
+          "text": "can",
+          "startMs": 5750,
+          "endMs": 5910
+        },
+        {
+          "text": "see",
+          "startMs": 5910,
+          "endMs": 6150
+        },
+        {
+          "text": "them.",
+          "startMs": 6150,
+          "endMs": 6710
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "friend",
+      "text": "What did we do? You weren't even going that fast. Let me do the talking.",
+      "direction": "whispering",
+      "startMs": 6670,
+      "endMs": 10390,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 6670,
+          "endMs": 6830
+        },
+        {
+          "text": "did",
+          "startMs": 6830,
+          "endMs": 6950
+        },
+        {
+          "text": "we",
+          "startMs": 6950,
+          "endMs": 7070
+        },
+        {
+          "text": "do?",
+          "startMs": 7070,
+          "endMs": 7590
+        },
+        {
+          "text": "You",
+          "startMs": 7630,
+          "endMs": 7830
+        },
+        {
+          "text": "weren't",
+          "startMs": 7830,
+          "endMs": 8230
+        },
+        {
+          "text": "even",
+          "startMs": 8230,
+          "endMs": 8390
+        },
+        {
+          "text": "going",
+          "startMs": 8390,
+          "endMs": 8590
+        },
+        {
+          "text": "that",
+          "startMs": 8590,
+          "endMs": 8750
+        },
+        {
+          "text": "fast.",
+          "startMs": 8750,
+          "endMs": 9230
+        },
+        {
+          "text": "Let",
+          "startMs": 9270,
+          "endMs": 9469
+        },
+        {
+          "text": "me",
+          "startMs": 9469,
+          "endMs": 9549
+        },
+        {
+          "text": "do",
+          "startMs": 9549,
+          "endMs": 9670
+        },
+        {
+          "text": "the",
+          "startMs": 9670,
+          "endMs": 9790
+        },
+        {
+          "text": "talking.",
+          "startMs": 9790,
+          "endMs": 10390
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "driver",
+      "text": "No, I'm the driver, so I'll handle it. Let's just stay calm and hear him out.",
+      "key": true,
+      "startMs": 10310,
+      "endMs": 16190,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 10310,
+          "endMs": 10950
+        },
+        {
+          "text": "I'm",
+          "startMs": 10990,
+          "endMs": 11270
+        },
+        {
+          "text": "the",
+          "startMs": 11270,
+          "endMs": 11390
+        },
+        {
+          "text": "driver,",
+          "startMs": 11390,
+          "endMs": 12150
+        },
+        {
+          "text": "so",
+          "startMs": 12150,
+          "endMs": 12510
+        },
+        {
+          "text": "I'll",
+          "startMs": 12510,
+          "endMs": 12750
+        },
+        {
+          "text": "handle",
+          "startMs": 12750,
+          "endMs": 13149
+        },
+        {
+          "text": "it.",
+          "startMs": 13149,
+          "endMs": 13510
+        },
+        {
+          "text": "Let's",
+          "startMs": 13790,
+          "endMs": 14109
+        },
+        {
+          "text": "just",
+          "startMs": 14109,
+          "endMs": 14350
+        },
+        {
+          "text": "stay",
+          "startMs": 14350,
+          "endMs": 14630
+        },
+        {
+          "text": "calm",
+          "startMs": 14630,
+          "endMs": 15070
+        },
+        {
+          "text": "and",
+          "startMs": 15070,
+          "endMs": 15270
+        },
+        {
+          "text": "hear",
+          "startMs": 15270,
+          "endMs": 15550
+        },
+        {
+          "text": "him",
+          "startMs": 15550,
+          "endMs": 15710
+        },
+        {
+          "text": "out.",
+          "startMs": 15710,
+          "endMs": 16190
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "officer",
+      "text": "Good evening. I'm Officer Grant with the city police. Do you know why I stopped you tonight?",
+      "startMs": 16310,
+      "endMs": 22910,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 16310,
+          "endMs": 16750
+        },
+        {
+          "text": "evening.",
+          "startMs": 16750,
+          "endMs": 17590
+        },
+        {
+          "text": "I'm",
+          "startMs": 17670,
+          "endMs": 17990
+        },
+        {
+          "text": "Officer",
+          "startMs": 17990,
+          "endMs": 18470
+        },
+        {
+          "text": "Grant",
+          "startMs": 18470,
+          "endMs": 18910
+        },
+        {
+          "text": "with",
+          "startMs": 18910,
+          "endMs": 19069
+        },
+        {
+          "text": "the",
+          "startMs": 19069,
+          "endMs": 19189
+        },
+        {
+          "text": "city",
+          "startMs": 19189,
+          "endMs": 19510
+        },
+        {
+          "text": "police.",
+          "startMs": 19510,
+          "endMs": 20270
+        },
+        {
+          "text": "Do",
+          "startMs": 20590,
+          "endMs": 20830
+        },
+        {
+          "text": "you",
+          "startMs": 20830,
+          "endMs": 21030
+        },
+        {
+          "text": "know",
+          "startMs": 21030,
+          "endMs": 21230
+        },
+        {
+          "text": "why",
+          "startMs": 21230,
+          "endMs": 21510
+        },
+        {
+          "text": "I",
+          "startMs": 21510,
+          "endMs": 21630
+        },
+        {
+          "text": "stopped",
+          "startMs": 21630,
+          "endMs": 22070
+        },
+        {
+          "text": "you",
+          "startMs": 22070,
+          "endMs": 22190
+        },
+        {
+          "text": "tonight?",
+          "startMs": 22190,
+          "endMs": 22910
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "driver",
+      "text": "Good evening, officer. No, I'm not sure. Could you tell me what the problem is?",
+      "key": true,
+      "startMs": 23030,
+      "endMs": 28750,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 23030,
+          "endMs": 23270
+        },
+        {
+          "text": "evening,",
+          "startMs": 23270,
+          "endMs": 23790
+        },
+        {
+          "text": "officer.",
+          "startMs": 23790,
+          "endMs": 24670
+        },
+        {
+          "text": "No,",
+          "startMs": 24710,
+          "endMs": 25390
+        },
+        {
+          "text": "I'm",
+          "startMs": 25430,
+          "endMs": 25630
+        },
+        {
+          "text": "not",
+          "startMs": 25630,
+          "endMs": 25869
+        },
+        {
+          "text": "sure.",
+          "startMs": 25869,
+          "endMs": 26709
+        },
+        {
+          "text": "Could",
+          "startMs": 26709,
+          "endMs": 26950
+        },
+        {
+          "text": "you",
+          "startMs": 26950,
+          "endMs": 27070
+        },
+        {
+          "text": "tell",
+          "startMs": 27070,
+          "endMs": 27310
+        },
+        {
+          "text": "me",
+          "startMs": 27310,
+          "endMs": 27470
+        },
+        {
+          "text": "what",
+          "startMs": 27470,
+          "endMs": 27630
+        },
+        {
+          "text": "the",
+          "startMs": 27630,
+          "endMs": 27790
+        },
+        {
+          "text": "problem",
+          "startMs": 27790,
+          "endMs": 28390
+        },
+        {
+          "text": "is?",
+          "startMs": 28390,
+          "endMs": 28750
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "officer",
+      "text": "You rolled through the stop sign back at Pine Street. You slowed down, but you never came to a complete stop. License, registration and proof of insurance, please.",
+      "startMs": 28870,
+      "endMs": 40050,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 28870,
+          "endMs": 29190
+        },
+        {
+          "text": "rolled",
+          "startMs": 29190,
+          "endMs": 29550
+        },
+        {
+          "text": "through",
+          "startMs": 29550,
+          "endMs": 29830
+        },
+        {
+          "text": "the",
+          "startMs": 29830,
+          "endMs": 29950
+        },
+        {
+          "text": "stop",
+          "startMs": 29950,
+          "endMs": 30230
+        },
+        {
+          "text": "sign",
+          "startMs": 30230,
+          "endMs": 30670
+        },
+        {
+          "text": "back",
+          "startMs": 30670,
+          "endMs": 30950
+        },
+        {
+          "text": "at",
+          "startMs": 30950,
+          "endMs": 31109
+        },
+        {
+          "text": "Pine",
+          "startMs": 31109,
+          "endMs": 31990
+        },
+        {
+          "text": "Street.",
+          "startMs": 32070,
+          "endMs": 32350
+        },
+        {
+          "text": "You",
+          "startMs": 32350,
+          "endMs": 32789
+        },
+        {
+          "text": "slowed",
+          "startMs": 32789,
+          "endMs": 33270
+        },
+        {
+          "text": "down,",
+          "startMs": 33310,
+          "endMs": 33510
+        },
+        {
+          "text": "but",
+          "startMs": 33510,
+          "endMs": 33670
+        },
+        {
+          "text": "you",
+          "startMs": 33670,
+          "endMs": 34070
+        },
+        {
+          "text": "never",
+          "startMs": 34070,
+          "endMs": 34350
+        },
+        {
+          "text": "came",
+          "startMs": 34350,
+          "endMs": 34510
+        },
+        {
+          "text": "to",
+          "startMs": 34510,
+          "endMs": 34590
+        },
+        {
+          "text": "a",
+          "startMs": 34590,
+          "endMs": 35030
+        },
+        {
+          "text": "complete",
+          "startMs": 35030,
+          "endMs": 35830
+        },
+        {
+          "text": "stop.",
+          "startMs": 35870,
+          "endMs": 36550
+        },
+        {
+          "text": "License,",
+          "startMs": 36590,
+          "endMs": 37470
+        },
+        {
+          "text": "registration",
+          "startMs": 37470,
+          "endMs": 37710
+        },
+        {
+          "text": "and",
+          "startMs": 37710,
+          "endMs": 38070
+        },
+        {
+          "text": "proof",
+          "startMs": 38070,
+          "endMs": 38150
+        },
+        {
+          "text": "of",
+          "startMs": 38150,
+          "endMs": 38910
+        },
+        {
+          "text": "insurance,",
+          "startMs": 38990,
+          "endMs": 39750
+        },
+        {
+          "text": "please.",
+          "startMs": 39750,
+          "endMs": 40050
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "driver",
+      "text": "My license is in my purse, and the registration is in the glove compartment. Is it all right if I reach for them?",
+      "key": true,
+      "startMs": 39830,
+      "endMs": 46790,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 39830,
+          "endMs": 40150
+        },
+        {
+          "text": "license",
+          "startMs": 40150,
+          "endMs": 40670
+        },
+        {
+          "text": "is",
+          "startMs": 40670,
+          "endMs": 40790
+        },
+        {
+          "text": "in",
+          "startMs": 40790,
+          "endMs": 40910
+        },
+        {
+          "text": "my",
+          "startMs": 40910,
+          "endMs": 41150
+        },
+        {
+          "text": "purse,",
+          "startMs": 41150,
+          "endMs": 41630
+        },
+        {
+          "text": "and",
+          "startMs": 41710,
+          "endMs": 41950
+        },
+        {
+          "text": "the",
+          "startMs": 41950,
+          "endMs": 42069
+        },
+        {
+          "text": "registration",
+          "startMs": 42069,
+          "endMs": 42870
+        },
+        {
+          "text": "is",
+          "startMs": 42870,
+          "endMs": 43069
+        },
+        {
+          "text": "in",
+          "startMs": 43069,
+          "endMs": 43149
+        },
+        {
+          "text": "the",
+          "startMs": 43149,
+          "endMs": 43270
+        },
+        {
+          "text": "glove",
+          "startMs": 43270,
+          "endMs": 43629
+        },
+        {
+          "text": "compartment.",
+          "startMs": 43629,
+          "endMs": 44430
+        },
+        {
+          "text": "Is",
+          "startMs": 44830,
+          "endMs": 45110
+        },
+        {
+          "text": "it",
+          "startMs": 45110,
+          "endMs": 45190
+        },
+        {
+          "text": "all",
+          "startMs": 45190,
+          "endMs": 45350
+        },
+        {
+          "text": "right",
+          "startMs": 45350,
+          "endMs": 45630
+        },
+        {
+          "text": "if",
+          "startMs": 45630,
+          "endMs": 45750
+        },
+        {
+          "text": "I",
+          "startMs": 45750,
+          "endMs": 45870
+        },
+        {
+          "text": "reach",
+          "startMs": 45870,
+          "endMs": 46110
+        },
+        {
+          "text": "for",
+          "startMs": 46110,
+          "endMs": 46230
+        },
+        {
+          "text": "them?",
+          "startMs": 46230,
+          "endMs": 46790
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "officer",
+      "text": "Go ahead. Thanks for letting me know. Is this address on your license up to date?",
+      "startMs": 46750,
+      "endMs": 52070,
+      "words": [
+        {
+          "text": "Go",
+          "startMs": 46750,
+          "endMs": 47070
+        },
+        {
+          "text": "ahead.",
+          "startMs": 47070,
+          "endMs": 47790
+        },
+        {
+          "text": "Thanks",
+          "startMs": 47870,
+          "endMs": 48230
+        },
+        {
+          "text": "for",
+          "startMs": 48230,
+          "endMs": 48350
+        },
+        {
+          "text": "letting",
+          "startMs": 48350,
+          "endMs": 48590
+        },
+        {
+          "text": "me",
+          "startMs": 48590,
+          "endMs": 48710
+        },
+        {
+          "text": "know.",
+          "startMs": 48710,
+          "endMs": 49350
+        },
+        {
+          "text": "Is",
+          "startMs": 49429,
+          "endMs": 49790
+        },
+        {
+          "text": "this",
+          "startMs": 49790,
+          "endMs": 49989
+        },
+        {
+          "text": "address",
+          "startMs": 49989,
+          "endMs": 50429
+        },
+        {
+          "text": "on",
+          "startMs": 50429,
+          "endMs": 50549
+        },
+        {
+          "text": "your",
+          "startMs": 50549,
+          "endMs": 50710
+        },
+        {
+          "text": "license",
+          "startMs": 50710,
+          "endMs": 51230
+        },
+        {
+          "text": "up",
+          "startMs": 51230,
+          "endMs": 51430
+        },
+        {
+          "text": "to",
+          "startMs": 51430,
+          "endMs": 51550
+        },
+        {
+          "text": "date?",
+          "startMs": 51550,
+          "endMs": 52070
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "driver",
+      "text": "Actually, no. I moved about three weeks ago. I've applied for the change, but the new card hasn't come in the mail yet.",
+      "startMs": 52150,
+      "endMs": 59350,
+      "words": [
+        {
+          "text": "Actually,",
+          "startMs": 52150,
+          "endMs": 52630
+        },
+        {
+          "text": "no.",
+          "startMs": 52630,
+          "endMs": 53110
+        },
+        {
+          "text": "I",
+          "startMs": 53190,
+          "endMs": 53350
+        },
+        {
+          "text": "moved",
+          "startMs": 53350,
+          "endMs": 53670
+        },
+        {
+          "text": "about",
+          "startMs": 53670,
+          "endMs": 53910
+        },
+        {
+          "text": "three",
+          "startMs": 53910,
+          "endMs": 54270
+        },
+        {
+          "text": "weeks",
+          "startMs": 54270,
+          "endMs": 54549
+        },
+        {
+          "text": "ago.",
+          "startMs": 54549,
+          "endMs": 55230
+        },
+        {
+          "text": "I've",
+          "startMs": 55429,
+          "endMs": 55710
+        },
+        {
+          "text": "applied",
+          "startMs": 55710,
+          "endMs": 56069
+        },
+        {
+          "text": "for",
+          "startMs": 56069,
+          "endMs": 56190
+        },
+        {
+          "text": "the",
+          "startMs": 56190,
+          "endMs": 56310
+        },
+        {
+          "text": "change,",
+          "startMs": 56310,
+          "endMs": 56910
+        },
+        {
+          "text": "but",
+          "startMs": 56910,
+          "endMs": 57030
+        },
+        {
+          "text": "the",
+          "startMs": 57030,
+          "endMs": 57190
+        },
+        {
+          "text": "new",
+          "startMs": 57190,
+          "endMs": 57430
+        },
+        {
+          "text": "card",
+          "startMs": 57430,
+          "endMs": 57790
+        },
+        {
+          "text": "hasn't",
+          "startMs": 57790,
+          "endMs": 58190
+        },
+        {
+          "text": "come",
+          "startMs": 58190,
+          "endMs": 58390
+        },
+        {
+          "text": "in",
+          "startMs": 58390,
+          "endMs": 58470
+        },
+        {
+          "text": "the",
+          "startMs": 58470,
+          "endMs": 58590
+        },
+        {
+          "text": "mail",
+          "startMs": 58590,
+          "endMs": 58950
+        },
+        {
+          "text": "yet.",
+          "startMs": 58950,
+          "endMs": 59350
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "officer",
+      "text": "Okay. Keep the confirmation in your car until it does. Have you had anything to drink tonight?",
+      "startMs": 59430,
+      "endMs": 66030,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 59430,
+          "endMs": 60150
+        },
+        {
+          "text": "Keep",
+          "startMs": 60310,
+          "endMs": 60750
+        },
+        {
+          "text": "the",
+          "startMs": 60750,
+          "endMs": 60870
+        },
+        {
+          "text": "confirmation",
+          "startMs": 60870,
+          "endMs": 61669
+        },
+        {
+          "text": "in",
+          "startMs": 61669,
+          "endMs": 61789
+        },
+        {
+          "text": "your",
+          "startMs": 61789,
+          "endMs": 61990
+        },
+        {
+          "text": "car",
+          "startMs": 61990,
+          "endMs": 62510
+        },
+        {
+          "text": "until",
+          "startMs": 62510,
+          "endMs": 62950
+        },
+        {
+          "text": "it",
+          "startMs": 62950,
+          "endMs": 63030
+        },
+        {
+          "text": "does.",
+          "startMs": 63030,
+          "endMs": 63670
+        },
+        {
+          "text": "Have",
+          "startMs": 63990,
+          "endMs": 64310
+        },
+        {
+          "text": "you",
+          "startMs": 64310,
+          "endMs": 64430
+        },
+        {
+          "text": "had",
+          "startMs": 64430,
+          "endMs": 64590
+        },
+        {
+          "text": "anything",
+          "startMs": 64590,
+          "endMs": 65030
+        },
+        {
+          "text": "to",
+          "startMs": 65030,
+          "endMs": 65150
+        },
+        {
+          "text": "drink",
+          "startMs": 65150,
+          "endMs": 65470
+        },
+        {
+          "text": "tonight?",
+          "startMs": 65470,
+          "endMs": 66030
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "driver",
+      "text": "No, sir. We're on our way home from my sister's graduation dinner. I had iced tea.",
+      "startMs": 66150,
+      "endMs": 71750,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 66150,
+          "endMs": 66590
+        },
+        {
+          "text": "sir.",
+          "startMs": 66590,
+          "endMs": 67110
+        },
+        {
+          "text": "We're",
+          "startMs": 67150,
+          "endMs": 67390
+        },
+        {
+          "text": "on",
+          "startMs": 67390,
+          "endMs": 67550
+        },
+        {
+          "text": "our",
+          "startMs": 67550,
+          "endMs": 67670
+        },
+        {
+          "text": "way",
+          "startMs": 67670,
+          "endMs": 67910
+        },
+        {
+          "text": "home",
+          "startMs": 67910,
+          "endMs": 68270
+        },
+        {
+          "text": "from",
+          "startMs": 68270,
+          "endMs": 68429
+        },
+        {
+          "text": "my",
+          "startMs": 68429,
+          "endMs": 68590
+        },
+        {
+          "text": "sister's",
+          "startMs": 68590,
+          "endMs": 69069
+        },
+        {
+          "text": "graduation",
+          "startMs": 69069,
+          "endMs": 69710
+        },
+        {
+          "text": "dinner.",
+          "startMs": 69710,
+          "endMs": 70430
+        },
+        {
+          "text": "I",
+          "startMs": 70470,
+          "endMs": 70710
+        },
+        {
+          "text": "had",
+          "startMs": 70710,
+          "endMs": 70910
+        },
+        {
+          "text": "iced",
+          "startMs": 70910,
+          "endMs": 71230
+        },
+        {
+          "text": "tea.",
+          "startMs": 71230,
+          "endMs": 71750
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "friend",
+      "text": "That stop sign is completely hidden by a tree, you know. Anybody would miss it.",
+      "direction": "frustrated",
+      "startMs": 71790,
+      "endMs": 76030,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 71790,
+          "endMs": 71950
+        },
+        {
+          "text": "stop",
+          "startMs": 71950,
+          "endMs": 72190
+        },
+        {
+          "text": "sign",
+          "startMs": 72190,
+          "endMs": 72430
+        },
+        {
+          "text": "is",
+          "startMs": 72430,
+          "endMs": 72550
+        },
+        {
+          "text": "completely",
+          "startMs": 72550,
+          "endMs": 73110
+        },
+        {
+          "text": "hidden",
+          "startMs": 73110,
+          "endMs": 73390
+        },
+        {
+          "text": "by",
+          "startMs": 73390,
+          "endMs": 73550
+        },
+        {
+          "text": "a",
+          "startMs": 73550,
+          "endMs": 73630
+        },
+        {
+          "text": "tree,",
+          "startMs": 73630,
+          "endMs": 74310
+        },
+        {
+          "text": "you",
+          "startMs": 74310,
+          "endMs": 74510
+        },
+        {
+          "text": "know.",
+          "startMs": 74510,
+          "endMs": 74990
+        },
+        {
+          "text": "Anybody",
+          "startMs": 75030,
+          "endMs": 75470
+        },
+        {
+          "text": "would",
+          "startMs": 75470,
+          "endMs": 75669
+        },
+        {
+          "text": "miss",
+          "startMs": 75669,
+          "endMs": 75870
+        },
+        {
+          "text": "it.",
+          "startMs": 75870,
+          "endMs": 76030
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "driver",
+      "text": "Joel, please. Officer, he does have a point about the tree, but I should have been paying closer attention.",
+      "key": true,
+      "startMs": 76057,
+      "endMs": 83257,
+      "words": [
+        {
+          "text": "Joel,",
+          "startMs": 76057,
+          "endMs": 76657
+        },
+        {
+          "text": "please.",
+          "startMs": 76737,
+          "endMs": 77617
+        },
+        {
+          "text": "Officer,",
+          "startMs": 77777,
+          "endMs": 78496
+        },
+        {
+          "text": "he",
+          "startMs": 78496,
+          "endMs": 78777
+        },
+        {
+          "text": "does",
+          "startMs": 78777,
+          "endMs": 79057
+        },
+        {
+          "text": "have",
+          "startMs": 79057,
+          "endMs": 79217
+        },
+        {
+          "text": "a",
+          "startMs": 79217,
+          "endMs": 79297
+        },
+        {
+          "text": "point",
+          "startMs": 79297,
+          "endMs": 79577
+        },
+        {
+          "text": "about",
+          "startMs": 79577,
+          "endMs": 79816
+        },
+        {
+          "text": "the",
+          "startMs": 79816,
+          "endMs": 79936
+        },
+        {
+          "text": "tree,",
+          "startMs": 79936,
+          "endMs": 80617
+        },
+        {
+          "text": "but",
+          "startMs": 80657,
+          "endMs": 80937
+        },
+        {
+          "text": "I",
+          "startMs": 80937,
+          "endMs": 81017
+        },
+        {
+          "text": "should",
+          "startMs": 81017,
+          "endMs": 81297
+        },
+        {
+          "text": "have",
+          "startMs": 81297,
+          "endMs": 81457
+        },
+        {
+          "text": "been",
+          "startMs": 81457,
+          "endMs": 81657
+        },
+        {
+          "text": "paying",
+          "startMs": 81657,
+          "endMs": 82017
+        },
+        {
+          "text": "closer",
+          "startMs": 82017,
+          "endMs": 82417
+        },
+        {
+          "text": "attention.",
+          "startMs": 82417,
+          "endMs": 83257
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "officer",
+      "text": "I appreciate that. I've actually reported that tree myself. I'm going to let you off with a written warning this time. It isn't a fine, and you don't need to go to court.",
+      "startMs": 83337,
+      "endMs": 94856,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 83337,
+          "endMs": 83537
+        },
+        {
+          "text": "appreciate",
+          "startMs": 83537,
+          "endMs": 84217
+        },
+        {
+          "text": "that.",
+          "startMs": 84217,
+          "endMs": 84897
+        },
+        {
+          "text": "I've",
+          "startMs": 84937,
+          "endMs": 85256
+        },
+        {
+          "text": "actually",
+          "startMs": 85256,
+          "endMs": 85777
+        },
+        {
+          "text": "reported",
+          "startMs": 85777,
+          "endMs": 86457
+        },
+        {
+          "text": "that",
+          "startMs": 86457,
+          "endMs": 86696
+        },
+        {
+          "text": "tree",
+          "startMs": 86696,
+          "endMs": 86977
+        },
+        {
+          "text": "myself.",
+          "startMs": 86977,
+          "endMs": 88017
+        },
+        {
+          "text": "I'm",
+          "startMs": 88057,
+          "endMs": 88257
+        },
+        {
+          "text": "going",
+          "startMs": 88257,
+          "endMs": 88537
+        },
+        {
+          "text": "to",
+          "startMs": 88537,
+          "endMs": 88657
+        },
+        {
+          "text": "let",
+          "startMs": 88657,
+          "endMs": 88817
+        },
+        {
+          "text": "you",
+          "startMs": 88817,
+          "endMs": 89017
+        },
+        {
+          "text": "off",
+          "startMs": 89017,
+          "endMs": 89217
+        },
+        {
+          "text": "with",
+          "startMs": 89217,
+          "endMs": 89417
+        },
+        {
+          "text": "a",
+          "startMs": 89417,
+          "endMs": 89497
+        },
+        {
+          "text": "written",
+          "startMs": 89497,
+          "endMs": 89857
+        },
+        {
+          "text": "warning",
+          "startMs": 89857,
+          "endMs": 90337
+        },
+        {
+          "text": "this",
+          "startMs": 90337,
+          "endMs": 90577
+        },
+        {
+          "text": "time.",
+          "startMs": 90577,
+          "endMs": 91336
+        },
+        {
+          "text": "It",
+          "startMs": 91416,
+          "endMs": 91657
+        },
+        {
+          "text": "isn't",
+          "startMs": 91657,
+          "endMs": 91936
+        },
+        {
+          "text": "a",
+          "startMs": 91936,
+          "endMs": 91977
+        },
+        {
+          "text": "fine,",
+          "startMs": 91977,
+          "endMs": 92737
+        },
+        {
+          "text": "and",
+          "startMs": 92817,
+          "endMs": 93097
+        },
+        {
+          "text": "you",
+          "startMs": 93097,
+          "endMs": 93296
+        },
+        {
+          "text": "don't",
+          "startMs": 93296,
+          "endMs": 93616
+        },
+        {
+          "text": "need",
+          "startMs": 93616,
+          "endMs": 93776
+        },
+        {
+          "text": "to",
+          "startMs": 93776,
+          "endMs": 93897
+        },
+        {
+          "text": "go",
+          "startMs": 93897,
+          "endMs": 94097
+        },
+        {
+          "text": "to",
+          "startMs": 94097,
+          "endMs": 94257
+        },
+        {
+          "text": "court.",
+          "startMs": 94257,
+          "endMs": 94856
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "driver",
+      "text": "Thank you. Just so I understand, is there anything I need to do with this paper?",
+      "direction": "relieved",
+      "startMs": 94897,
+      "endMs": 99537,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 94897,
+          "endMs": 95257
+        },
+        {
+          "text": "you.",
+          "startMs": 95257,
+          "endMs": 95857
+        },
+        {
+          "text": "Just",
+          "startMs": 95857,
+          "endMs": 96177
+        },
+        {
+          "text": "so",
+          "startMs": 96177,
+          "endMs": 96337
+        },
+        {
+          "text": "I",
+          "startMs": 96337,
+          "endMs": 96457
+        },
+        {
+          "text": "understand,",
+          "startMs": 96457,
+          "endMs": 97136
+        },
+        {
+          "text": "is",
+          "startMs": 97136,
+          "endMs": 97296
+        },
+        {
+          "text": "there",
+          "startMs": 97296,
+          "endMs": 97497
+        },
+        {
+          "text": "anything",
+          "startMs": 97497,
+          "endMs": 97937
+        },
+        {
+          "text": "I",
+          "startMs": 97937,
+          "endMs": 98017
+        },
+        {
+          "text": "need",
+          "startMs": 98017,
+          "endMs": 98216
+        },
+        {
+          "text": "to",
+          "startMs": 98216,
+          "endMs": 98337
+        },
+        {
+          "text": "do",
+          "startMs": 98337,
+          "endMs": 98537
+        },
+        {
+          "text": "with",
+          "startMs": 98537,
+          "endMs": 98696
+        },
+        {
+          "text": "this",
+          "startMs": 98696,
+          "endMs": 98857
+        },
+        {
+          "text": "paper?",
+          "startMs": 98857,
+          "endMs": 99537
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "officer",
+      "text": "Nothing at all. Drive safely, and tell your sister congratulations.",
+      "startMs": 99657,
+      "endMs": 105297,
+      "words": [
+        {
+          "text": "Nothing",
+          "startMs": 99657,
+          "endMs": 100217
+        },
+        {
+          "text": "at",
+          "startMs": 100217,
+          "endMs": 100417
+        },
+        {
+          "text": "all.",
+          "startMs": 100417,
+          "endMs": 101257
+        },
+        {
+          "text": "Drive",
+          "startMs": 101297,
+          "endMs": 101856
+        },
+        {
+          "text": "safely,",
+          "startMs": 101856,
+          "endMs": 102537
+        },
+        {
+          "text": "and",
+          "startMs": 102577,
+          "endMs": 102856
+        },
+        {
+          "text": "tell",
+          "startMs": 102856,
+          "endMs": 103176
+        },
+        {
+          "text": "your",
+          "startMs": 103176,
+          "endMs": 103376
+        },
+        {
+          "text": "sister",
+          "startMs": 103376,
+          "endMs": 103937
+        },
+        {
+          "text": "congratulations.",
+          "startMs": 103937,
+          "endMs": 105297
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask politely why something is happening",
+    "Explain what you're doing before you do it",
+    "Calm someone down while staying in control"
+  ],
+  "preListening": [
+    "How do people feel when they see police lights behind them?",
+    "What makes a tense conversation better or worse?"
+  ],
+  "opinions": [
+    "A warning teaches drivers more than a fine.",
+    "Passengers should stay quiet during a traffic stop.",
+    "It's possible to disagree with someone in charge and still be polite."
+  ],
+  "vocabulary": [
+    {
+      "term": "pulling over",
+      "meaning": "Driving to the side of the road to stop.",
+      "example": "I'm pulling over.",
+      "kind": "phrase"
+    },
+    {
+      "term": "rolled through",
+      "meaning": "Drove slowly past a stop sign without fully stopping.",
+      "example": "You rolled through the stop sign back at Pine Street.",
+      "kind": "phrase"
+    },
+    {
+      "term": "complete stop",
+      "meaning": "When the car isn't moving at all.",
+      "example": "You slowed down, but you never came to a complete stop.",
+      "kind": "phrase"
+    },
+    {
+      "term": "registration",
+      "meaning": "A document that shows who owns a car.",
+      "example": "License, registration and proof of insurance, please.",
+      "kind": "word"
+    },
+    {
+      "term": "proof of insurance",
+      "meaning": "A card or paper that shows your car is insured.",
+      "example": "License, registration and proof of insurance, please.",
+      "kind": "phrase"
+    },
+    {
+      "term": "glove compartment",
+      "meaning": "The small storage space in front of the passenger.",
+      "example": "My license is in my purse, and the registration is in the glove compartment.",
+      "kind": "phrase"
+    },
+    {
+      "term": "up to date",
+      "meaning": "Correct right now.",
+      "example": "Is this address on your license up to date?",
+      "kind": "phrase"
+    },
+    {
+      "term": "confirmation",
+      "meaning": "A message that shows something was received.",
+      "example": "Keep the confirmation in your car until it does.",
+      "kind": "word"
+    },
+    {
+      "term": "written warning",
+      "meaning": "An official notice with no money to pay.",
+      "example": "I'm going to let you off with a written warning this time.",
+      "kind": "phrase"
+    },
+    {
+      "term": "fine",
+      "meaning": "Money you pay as a punishment.",
+      "example": "It isn't a fine, and you don't need to go to court.",
+      "kind": "word"
+    },
+    {
+      "term": "hear him out",
+      "meaning": "Listen until he finishes.",
+      "example": "Let's just stay calm and hear him out.",
+      "kind": "idiom"
+    },
+    {
+      "term": "let you off",
+      "meaning": "Give you little or no punishment.",
+      "example": "I'm going to let you off with a written warning this time.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why did the officer stop Amara?",
+      "choices": [
+        "She didn't stop completely at a stop sign",
+        "She was driving too fast",
+        "Her lights were off",
+        "She was using her phone"
+      ],
+      "answer": 0,
+      "lineId": "l6"
+    },
+    {
+      "id": "q2",
+      "question": "What does Amara do before reaching for her papers?",
+      "choices": [
+        "She gets out of the car",
+        "She asks if it's all right",
+        "She calls her sister",
+        "She gives them to Joel"
+      ],
+      "answer": 1,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "Why is the address on her license old?",
+      "choices": [
+        "She borrowed the license",
+        "The officer read it badly",
+        "She moved three weeks ago",
+        "She lost her new card"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What does she get in the end?",
+      "choices": [
+        "A fine",
+        "A court date",
+        "A new license",
+        "A written warning"
+      ],
+      "answer": 3,
+      "lineId": "l14"
+    },
+    {
+      "id": "q5",
+      "question": "An officer asks, \"Do you know why I stopped you?\" You aren't sure. What's a calm answer?",
+      "choices": [
+        "Why don't you stop real criminals?",
+        "No, I'm not sure. Could you tell me what the problem is?",
+        "Let's just say it was my friend's fault."
+      ],
+      "answer": 1,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Say it before you move",
+      "body": "Many driving guides suggest keeping your hands in view and telling the officer before you reach for something. It keeps everyone relaxed.",
+      "lineId": "l7"
+    },
+    {
+      "title": "Agree and take responsibility",
+      "body": "Amara says her friend \"has a point\" and also admits her own part. That keeps the conversation friendly without arguing.",
+      "lineId": "l13"
+    },
+    {
+      "title": "A warning isn't a ticket",
+      "body": "A written warning usually costs nothing. Rules are different in each state, so ask if you aren't sure what a paper means.",
+      "lineId": "l14"
+    }
+  ],
+  "postListening": [
+    "Practice announcing an action: \"My ID is in my bag. Is it all right if I reach for it?\"",
+    "Practice checking what a paper means: \"Just so I understand, is there anything I need to do?\""
+  ],
+  "retell": {
+    "prompt": "Tell your sister why you got home late.",
+    "keyPoints": [
+      "didn't come to a complete stop",
+      "asked before reaching for the registration",
+      "the sign is hidden by a tree",
+      "a written warning"
+    ]
+  },
+  "investigation": [
+    "Look up which documents drivers must carry where you live.",
+    "Read about your rights and duties during a traffic stop on an official website."
+  ],
+  "related": [
+    "parking-ticket-appeal",
+    "customs-immigration"
+  ],
+  "durationMs": 105387
+}

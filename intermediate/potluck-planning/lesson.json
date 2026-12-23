@@ -1,0 +1,1275 @@
+{
+  "id": "potluck-planning",
+  "title": "Who's Bringing What?",
+  "level": "intermediate",
+  "topicId": "celebrations",
+  "summary": "Three coworkers plan a shared lunch and try to avoid five potato salads.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "A work kitchen with a sign-up sheet taped to the refrigerator."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "planner",
+      "name": "Lorraine",
+      "voice": "en-US-JennyNeural",
+      "role": "Organizer"
+    },
+    {
+      "id": "cook",
+      "name": "Mehmet",
+      "voice": "en-US-GuyNeural",
+      "role": "Coworker"
+    },
+    {
+      "id": "veg",
+      "name": "Asha",
+      "voice": "en-US-AriaNeural",
+      "role": "Vegetarian Coworker"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "planner",
+      "text": "Okay, the potluck is Friday, and so far we have five potato salads and no main dish.",
+      "startMs": 30,
+      "endMs": 5110,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 30,
+          "endMs": 310
+        },
+        {
+          "text": "the",
+          "startMs": 310,
+          "endMs": 430
+        },
+        {
+          "text": "potluck",
+          "startMs": 430,
+          "endMs": 790
+        },
+        {
+          "text": "is",
+          "startMs": 790,
+          "endMs": 950
+        },
+        {
+          "text": "Friday,",
+          "startMs": 950,
+          "endMs": 1390
+        },
+        {
+          "text": "and",
+          "startMs": 1390,
+          "endMs": 1830
+        },
+        {
+          "text": "so",
+          "startMs": 1830,
+          "endMs": 2029
+        },
+        {
+          "text": "far",
+          "startMs": 2029,
+          "endMs": 2270
+        },
+        {
+          "text": "we",
+          "startMs": 2270,
+          "endMs": 2429
+        },
+        {
+          "text": "have",
+          "startMs": 2429,
+          "endMs": 2670
+        },
+        {
+          "text": "five",
+          "startMs": 2670,
+          "endMs": 2989
+        },
+        {
+          "text": "potato",
+          "startMs": 2989,
+          "endMs": 3349
+        },
+        {
+          "text": "salads",
+          "startMs": 3349,
+          "endMs": 3829
+        },
+        {
+          "text": "and",
+          "startMs": 3829,
+          "endMs": 4150
+        },
+        {
+          "text": "no",
+          "startMs": 4150,
+          "endMs": 4390
+        },
+        {
+          "text": "main",
+          "startMs": 4390,
+          "endMs": 4590
+        },
+        {
+          "text": "dish.",
+          "startMs": 4590,
+          "endMs": 5110
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "cook",
+      "text": "Five? Is that a joke?",
+      "direction": "laughing",
+      "startMs": 5647,
+      "endMs": 7207,
+      "words": [
+        {
+          "text": "Five?",
+          "startMs": 5647,
+          "endMs": 6287
+        },
+        {
+          "text": "Is",
+          "startMs": 6327,
+          "endMs": 6447
+        },
+        {
+          "text": "that",
+          "startMs": 6447,
+          "endMs": 6607
+        },
+        {
+          "text": "a",
+          "startMs": 6607,
+          "endMs": 6687
+        },
+        {
+          "text": "joke?",
+          "startMs": 6687,
+          "endMs": 7207
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "planner",
+      "text": "I wish. I'd like to fix the list before it gets worse. Who can bring something hot?",
+      "key": true,
+      "startMs": 8017,
+      "endMs": 13097,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 8017,
+          "endMs": 8177
+        },
+        {
+          "text": "wish.",
+          "startMs": 8177,
+          "endMs": 8897
+        },
+        {
+          "text": "I'd",
+          "startMs": 9017,
+          "endMs": 9217
+        },
+        {
+          "text": "like",
+          "startMs": 9217,
+          "endMs": 9377
+        },
+        {
+          "text": "to",
+          "startMs": 9377,
+          "endMs": 9457
+        },
+        {
+          "text": "fix",
+          "startMs": 9457,
+          "endMs": 9697
+        },
+        {
+          "text": "the",
+          "startMs": 9697,
+          "endMs": 9857
+        },
+        {
+          "text": "list",
+          "startMs": 9857,
+          "endMs": 10097
+        },
+        {
+          "text": "before",
+          "startMs": 10097,
+          "endMs": 10416
+        },
+        {
+          "text": "it",
+          "startMs": 10416,
+          "endMs": 10497
+        },
+        {
+          "text": "gets",
+          "startMs": 10497,
+          "endMs": 10697
+        },
+        {
+          "text": "worse.",
+          "startMs": 10697,
+          "endMs": 11336
+        },
+        {
+          "text": "Who",
+          "startMs": 11737,
+          "endMs": 11936
+        },
+        {
+          "text": "can",
+          "startMs": 11936,
+          "endMs": 12057
+        },
+        {
+          "text": "bring",
+          "startMs": 12057,
+          "endMs": 12257
+        },
+        {
+          "text": "something",
+          "startMs": 12257,
+          "endMs": 12617
+        },
+        {
+          "text": "hot?",
+          "startMs": 12617,
+          "endMs": 13097
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "cook",
+      "text": "I could make my mother's lamb stew. It feeds about twelve people.",
+      "key": true,
+      "startMs": 13500,
+      "endMs": 16980,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 13500,
+          "endMs": 13620
+        },
+        {
+          "text": "could",
+          "startMs": 13620,
+          "endMs": 13780
+        },
+        {
+          "text": "make",
+          "startMs": 13780,
+          "endMs": 13940
+        },
+        {
+          "text": "my",
+          "startMs": 13940,
+          "endMs": 14060
+        },
+        {
+          "text": "mother's",
+          "startMs": 14060,
+          "endMs": 14420
+        },
+        {
+          "text": "lamb",
+          "startMs": 14420,
+          "endMs": 14660
+        },
+        {
+          "text": "stew.",
+          "startMs": 14660,
+          "endMs": 15060
+        },
+        {
+          "text": "It",
+          "startMs": 15380,
+          "endMs": 15540
+        },
+        {
+          "text": "feeds",
+          "startMs": 15540,
+          "endMs": 15779
+        },
+        {
+          "text": "about",
+          "startMs": 15779,
+          "endMs": 16020
+        },
+        {
+          "text": "twelve",
+          "startMs": 16020,
+          "endMs": 16339
+        },
+        {
+          "text": "people.",
+          "startMs": 16339,
+          "endMs": 16980
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "veg",
+      "text": "That sounds amazing, but I'm a vegetarian. Is there going to be anything I can eat besides potatoes?",
+      "startMs": 17623,
+      "endMs": 23863,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 17623,
+          "endMs": 17863
+        },
+        {
+          "text": "sounds",
+          "startMs": 17863,
+          "endMs": 18143
+        },
+        {
+          "text": "amazing,",
+          "startMs": 18143,
+          "endMs": 18943
+        },
+        {
+          "text": "but",
+          "startMs": 18943,
+          "endMs": 19223
+        },
+        {
+          "text": "I'm",
+          "startMs": 19223,
+          "endMs": 19503
+        },
+        {
+          "text": "a",
+          "startMs": 19503,
+          "endMs": 19543
+        },
+        {
+          "text": "vegetarian.",
+          "startMs": 19543,
+          "endMs": 20503
+        },
+        {
+          "text": "Is",
+          "startMs": 20863,
+          "endMs": 21142
+        },
+        {
+          "text": "there",
+          "startMs": 21142,
+          "endMs": 21383
+        },
+        {
+          "text": "going",
+          "startMs": 21383,
+          "endMs": 21583
+        },
+        {
+          "text": "to",
+          "startMs": 21583,
+          "endMs": 21663
+        },
+        {
+          "text": "be",
+          "startMs": 21663,
+          "endMs": 21823
+        },
+        {
+          "text": "anything",
+          "startMs": 21823,
+          "endMs": 22183
+        },
+        {
+          "text": "I",
+          "startMs": 22183,
+          "endMs": 22303
+        },
+        {
+          "text": "can",
+          "startMs": 22303,
+          "endMs": 22463
+        },
+        {
+          "text": "eat",
+          "startMs": 22463,
+          "endMs": 22663
+        },
+        {
+          "text": "besides",
+          "startMs": 22663,
+          "endMs": 23063
+        },
+        {
+          "text": "potatoes?",
+          "startMs": 23063,
+          "endMs": 23863
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "planner",
+      "text": "Good point. We have at least three vegetarians. Asha, is there something you'd enjoy making?",
+      "key": true,
+      "startMs": 24493,
+      "endMs": 30853,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 24493,
+          "endMs": 24693
+        },
+        {
+          "text": "point.",
+          "startMs": 24693,
+          "endMs": 25373
+        },
+        {
+          "text": "We",
+          "startMs": 25533,
+          "endMs": 25773
+        },
+        {
+          "text": "have",
+          "startMs": 25773,
+          "endMs": 25973
+        },
+        {
+          "text": "at",
+          "startMs": 25973,
+          "endMs": 26093
+        },
+        {
+          "text": "least",
+          "startMs": 26093,
+          "endMs": 26413
+        },
+        {
+          "text": "three",
+          "startMs": 26413,
+          "endMs": 26772
+        },
+        {
+          "text": "vegetarians.",
+          "startMs": 26772,
+          "endMs": 27772
+        },
+        {
+          "text": "Asha,",
+          "startMs": 28412,
+          "endMs": 29253
+        },
+        {
+          "text": "is",
+          "startMs": 29293,
+          "endMs": 29413
+        },
+        {
+          "text": "there",
+          "startMs": 29413,
+          "endMs": 29613
+        },
+        {
+          "text": "something",
+          "startMs": 29613,
+          "endMs": 29973
+        },
+        {
+          "text": "you'd",
+          "startMs": 29973,
+          "endMs": 30173
+        },
+        {
+          "text": "enjoy",
+          "startMs": 30173,
+          "endMs": 30373
+        },
+        {
+          "text": "making?",
+          "startMs": 30373,
+          "endMs": 30853
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "veg",
+      "text": "How about a big pot of lentil curry? I can keep it mild and put the hot sauce on the side.",
+      "key": true,
+      "startMs": 31723,
+      "endMs": 37723,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 31723,
+          "endMs": 32003
+        },
+        {
+          "text": "about",
+          "startMs": 32003,
+          "endMs": 32283
+        },
+        {
+          "text": "a",
+          "startMs": 32283,
+          "endMs": 32403
+        },
+        {
+          "text": "big",
+          "startMs": 32403,
+          "endMs": 32803
+        },
+        {
+          "text": "pot",
+          "startMs": 32803,
+          "endMs": 33163
+        },
+        {
+          "text": "of",
+          "startMs": 33163,
+          "endMs": 33323
+        },
+        {
+          "text": "lentil",
+          "startMs": 33323,
+          "endMs": 33762
+        },
+        {
+          "text": "curry?",
+          "startMs": 33762,
+          "endMs": 34523
+        },
+        {
+          "text": "I",
+          "startMs": 34603,
+          "endMs": 34762
+        },
+        {
+          "text": "can",
+          "startMs": 34762,
+          "endMs": 34923
+        },
+        {
+          "text": "keep",
+          "startMs": 34923,
+          "endMs": 35163
+        },
+        {
+          "text": "it",
+          "startMs": 35163,
+          "endMs": 35282
+        },
+        {
+          "text": "mild",
+          "startMs": 35282,
+          "endMs": 35723
+        },
+        {
+          "text": "and",
+          "startMs": 35723,
+          "endMs": 35883
+        },
+        {
+          "text": "put",
+          "startMs": 35883,
+          "endMs": 36003
+        },
+        {
+          "text": "the",
+          "startMs": 36003,
+          "endMs": 36203
+        },
+        {
+          "text": "hot",
+          "startMs": 36203,
+          "endMs": 36443
+        },
+        {
+          "text": "sauce",
+          "startMs": 36443,
+          "endMs": 36803
+        },
+        {
+          "text": "on",
+          "startMs": 36803,
+          "endMs": 36883
+        },
+        {
+          "text": "the",
+          "startMs": 36883,
+          "endMs": 37003
+        },
+        {
+          "text": "side.",
+          "startMs": 37003,
+          "endMs": 37723
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "cook",
+      "text": "Now I want that more than my own stew.",
+      "startMs": 38153,
+      "endMs": 40273,
+      "words": [
+        {
+          "text": "Now",
+          "startMs": 38153,
+          "endMs": 38433
+        },
+        {
+          "text": "I",
+          "startMs": 38433,
+          "endMs": 38473
+        },
+        {
+          "text": "want",
+          "startMs": 38473,
+          "endMs": 38713
+        },
+        {
+          "text": "that",
+          "startMs": 38713,
+          "endMs": 38873
+        },
+        {
+          "text": "more",
+          "startMs": 38873,
+          "endMs": 39233
+        },
+        {
+          "text": "than",
+          "startMs": 39233,
+          "endMs": 39393
+        },
+        {
+          "text": "my",
+          "startMs": 39393,
+          "endMs": 39593
+        },
+        {
+          "text": "own",
+          "startMs": 39593,
+          "endMs": 39753
+        },
+        {
+          "text": "stew.",
+          "startMs": 39753,
+          "endMs": 40273
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "planner",
+      "text": "Perfect. So Mehmet has stew, and Asha has curry. What about people with allergies?",
+      "startMs": 40970,
+      "endMs": 46810,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 40970,
+          "endMs": 41570
+        },
+        {
+          "text": "So",
+          "startMs": 41610,
+          "endMs": 42050
+        },
+        {
+          "text": "Mehmet",
+          "startMs": 42050,
+          "endMs": 42490
+        },
+        {
+          "text": "has",
+          "startMs": 42490,
+          "endMs": 42730
+        },
+        {
+          "text": "stew,",
+          "startMs": 42730,
+          "endMs": 43210
+        },
+        {
+          "text": "and",
+          "startMs": 43210,
+          "endMs": 43650
+        },
+        {
+          "text": "Asha",
+          "startMs": 43690,
+          "endMs": 44130
+        },
+        {
+          "text": "has",
+          "startMs": 44130,
+          "endMs": 44369
+        },
+        {
+          "text": "curry.",
+          "startMs": 44369,
+          "endMs": 44970
+        },
+        {
+          "text": "What",
+          "startMs": 45250,
+          "endMs": 45450
+        },
+        {
+          "text": "about",
+          "startMs": 45450,
+          "endMs": 45650
+        },
+        {
+          "text": "people",
+          "startMs": 45650,
+          "endMs": 45930
+        },
+        {
+          "text": "with",
+          "startMs": 45930,
+          "endMs": 46090
+        },
+        {
+          "text": "allergies?",
+          "startMs": 46090,
+          "endMs": 46810
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "veg",
+      "text": "Why don't we put a little card next to each dish with the ingredients on it?",
+      "key": true,
+      "startMs": 47467,
+      "endMs": 51747,
+      "words": [
+        {
+          "text": "Why",
+          "startMs": 47467,
+          "endMs": 47787
+        },
+        {
+          "text": "don't",
+          "startMs": 47787,
+          "endMs": 47947
+        },
+        {
+          "text": "we",
+          "startMs": 47947,
+          "endMs": 48107
+        },
+        {
+          "text": "put",
+          "startMs": 48107,
+          "endMs": 48307
+        },
+        {
+          "text": "a",
+          "startMs": 48307,
+          "endMs": 48387
+        },
+        {
+          "text": "little",
+          "startMs": 48387,
+          "endMs": 48667
+        },
+        {
+          "text": "card",
+          "startMs": 48667,
+          "endMs": 49107
+        },
+        {
+          "text": "next",
+          "startMs": 49107,
+          "endMs": 49427
+        },
+        {
+          "text": "to",
+          "startMs": 49427,
+          "endMs": 49547
+        },
+        {
+          "text": "each",
+          "startMs": 49547,
+          "endMs": 49907
+        },
+        {
+          "text": "dish",
+          "startMs": 49907,
+          "endMs": 50346
+        },
+        {
+          "text": "with",
+          "startMs": 50346,
+          "endMs": 50507
+        },
+        {
+          "text": "the",
+          "startMs": 50507,
+          "endMs": 50627
+        },
+        {
+          "text": "ingredients",
+          "startMs": 50627,
+          "endMs": 51226
+        },
+        {
+          "text": "on",
+          "startMs": 51226,
+          "endMs": 51427
+        },
+        {
+          "text": "it?",
+          "startMs": 51427,
+          "endMs": 51747
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "cook",
+      "text": "I like that. And please use separate spoons. Last year, somebody put the meat spoon in everything.",
+      "startMs": 52337,
+      "endMs": 57737,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 52337,
+          "endMs": 52417
+        },
+        {
+          "text": "like",
+          "startMs": 52417,
+          "endMs": 52657
+        },
+        {
+          "text": "that.",
+          "startMs": 52657,
+          "endMs": 53017
+        },
+        {
+          "text": "And",
+          "startMs": 53177,
+          "endMs": 53417
+        },
+        {
+          "text": "please",
+          "startMs": 53417,
+          "endMs": 53777
+        },
+        {
+          "text": "use",
+          "startMs": 53777,
+          "endMs": 53977
+        },
+        {
+          "text": "separate",
+          "startMs": 53977,
+          "endMs": 54297
+        },
+        {
+          "text": "spoons.",
+          "startMs": 54297,
+          "endMs": 54857
+        },
+        {
+          "text": "Last",
+          "startMs": 55017,
+          "endMs": 55377
+        },
+        {
+          "text": "year,",
+          "startMs": 55377,
+          "endMs": 55616
+        },
+        {
+          "text": "somebody",
+          "startMs": 55616,
+          "endMs": 56057
+        },
+        {
+          "text": "put",
+          "startMs": 56057,
+          "endMs": 56176
+        },
+        {
+          "text": "the",
+          "startMs": 56176,
+          "endMs": 56296
+        },
+        {
+          "text": "meat",
+          "startMs": 56296,
+          "endMs": 56457
+        },
+        {
+          "text": "spoon",
+          "startMs": 56457,
+          "endMs": 56817
+        },
+        {
+          "text": "in",
+          "startMs": 56817,
+          "endMs": 56977
+        },
+        {
+          "text": "everything.",
+          "startMs": 57017,
+          "endMs": 57737
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "planner",
+      "text": "Cards and spoons. I'll take care of those. And I'll ask two of the potato salad people to switch to dessert.",
+      "startMs": 58220,
+      "endMs": 64540,
+      "words": [
+        {
+          "text": "Cards",
+          "startMs": 58220,
+          "endMs": 58500
+        },
+        {
+          "text": "and",
+          "startMs": 58500,
+          "endMs": 58660
+        },
+        {
+          "text": "spoons.",
+          "startMs": 58660,
+          "endMs": 59300
+        },
+        {
+          "text": "I'll",
+          "startMs": 59500,
+          "endMs": 59660
+        },
+        {
+          "text": "take",
+          "startMs": 59660,
+          "endMs": 59860
+        },
+        {
+          "text": "care",
+          "startMs": 59860,
+          "endMs": 60020
+        },
+        {
+          "text": "of",
+          "startMs": 60020,
+          "endMs": 60100
+        },
+        {
+          "text": "those.",
+          "startMs": 60100,
+          "endMs": 60740
+        },
+        {
+          "text": "And",
+          "startMs": 60740,
+          "endMs": 61220
+        },
+        {
+          "text": "I'll",
+          "startMs": 61220,
+          "endMs": 61420
+        },
+        {
+          "text": "ask",
+          "startMs": 61420,
+          "endMs": 61780
+        },
+        {
+          "text": "two",
+          "startMs": 61780,
+          "endMs": 62059
+        },
+        {
+          "text": "of",
+          "startMs": 62059,
+          "endMs": 62179
+        },
+        {
+          "text": "the",
+          "startMs": 62179,
+          "endMs": 62340
+        },
+        {
+          "text": "potato",
+          "startMs": 62340,
+          "endMs": 62700
+        },
+        {
+          "text": "salad",
+          "startMs": 62700,
+          "endMs": 62980
+        },
+        {
+          "text": "people",
+          "startMs": 62980,
+          "endMs": 63420
+        },
+        {
+          "text": "to",
+          "startMs": 63420,
+          "endMs": 63540
+        },
+        {
+          "text": "switch",
+          "startMs": 63540,
+          "endMs": 63860
+        },
+        {
+          "text": "to",
+          "startMs": 63860,
+          "endMs": 63980
+        },
+        {
+          "text": "dessert.",
+          "startMs": 63980,
+          "endMs": 64540
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "cook",
+      "text": "Only two? Lorraine, be brave. Ask four.",
+      "startMs": 65037,
+      "endMs": 68197,
+      "words": [
+        {
+          "text": "Only",
+          "startMs": 65037,
+          "endMs": 65317
+        },
+        {
+          "text": "two?",
+          "startMs": 65317,
+          "endMs": 65797
+        },
+        {
+          "text": "Lorraine,",
+          "startMs": 65997,
+          "endMs": 66597
+        },
+        {
+          "text": "be",
+          "startMs": 66637,
+          "endMs": 66877
+        },
+        {
+          "text": "brave.",
+          "startMs": 66877,
+          "endMs": 67476
+        },
+        {
+          "text": "Ask",
+          "startMs": 67517,
+          "endMs": 67836
+        },
+        {
+          "text": "four.",
+          "startMs": 67836,
+          "endMs": 68197
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Offer to bring something",
+    "Make suggestions for a group",
+    "Ask about food needs"
+  ],
+  "preListening": [
+    "What dish would you bring to a shared meal?",
+    "What foods do people around you avoid, and why?"
+  ],
+  "opinions": [
+    "A potluck is better than a restaurant.",
+    "Everyone should bring food from their own culture.",
+    "It's rude not to taste every dish."
+  ],
+  "vocabulary": [
+    {
+      "term": "potluck",
+      "meaning": "A meal where each guest brings a dish to share.",
+      "example": "Okay, the potluck is Friday, and so far we have five potato salads and no main dish.",
+      "kind": "word"
+    },
+    {
+      "term": "main dish",
+      "meaning": "The most important food of a meal.",
+      "example": "Okay, the potluck is Friday, and so far we have five potato salads and no main dish.",
+      "kind": "phrase"
+    },
+    {
+      "term": "stew",
+      "meaning": "Meat or vegetables cooked slowly in liquid.",
+      "example": "I could make my mother's lamb stew.",
+      "kind": "word"
+    },
+    {
+      "term": "vegetarian",
+      "meaning": "A person who doesn't eat meat.",
+      "example": "That sounds amazing, but I'm a vegetarian.",
+      "kind": "word"
+    },
+    {
+      "term": "mild",
+      "meaning": "Not spicy.",
+      "example": "I can keep it mild and put the hot sauce on the side.",
+      "kind": "word"
+    },
+    {
+      "term": "allergies",
+      "meaning": "Conditions that make some foods dangerous for a person.",
+      "example": "What about people with allergies?",
+      "kind": "word"
+    },
+    {
+      "term": "ingredients",
+      "meaning": "The things used to make a dish.",
+      "example": "Why don't we put a little card next to each dish with the ingredients on it?",
+      "kind": "word"
+    },
+    {
+      "term": "separate",
+      "meaning": "Not shared; apart from others.",
+      "example": "And please use separate spoons.",
+      "kind": "word"
+    },
+    {
+      "term": "on the side",
+      "meaning": "Served next to the food, not on it.",
+      "example": "I can keep it mild and put the hot sauce on the side.",
+      "kind": "idiom"
+    },
+    {
+      "term": "take care of",
+      "meaning": "Do what needs to be done.",
+      "example": "I'll take care of those.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is the problem with the list?",
+      "choices": [
+        "Nobody signed up",
+        "Too many potato salads",
+        "Too many main dishes",
+        "It's on the wrong day"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "Why can't Asha eat the stew?",
+      "choices": [
+        "It's too spicy",
+        "She has an allergy to potatoes",
+        "It has meat in it",
+        "It's cold"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "What idea does Asha have?",
+      "choices": [
+        "More salads",
+        "A new date",
+        "A cooking contest",
+        "Cards that list ingredients"
+      ],
+      "answer": 3,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What will Lorraine ask some people to do?",
+      "choices": [
+        "Bring dessert",
+        "Stay home",
+        "Make stew",
+        "Buy spoons"
+      ],
+      "answer": 0,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "Someone asks, \"Who can bring something hot?\" You'd like to help. What do you say?",
+      "choices": [
+        "I'm hot, too.",
+        "I could make a big pot of curry.",
+        "Somebody else can do it."
+      ],
+      "answer": 1,
+      "lineId": "l3",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"I could…\" is an offer",
+      "body": "\"I could make…\" sounds helpful and leaves room for other ideas. \"How about…?\" and \"Why don't we…?\" work the same way.",
+      "lineId": "l4"
+    },
+    {
+      "title": "Cards are kind",
+      "body": "Guests may avoid foods because of health, religion or choice. A card means nobody has to ask in front of everyone.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Make three offers with \"I could…\" for a party.",
+    "Describe a dish you make: what's in it and how it tastes."
+  ],
+  "retell": {
+    "prompt": "Tell a coworker the plan for Friday.",
+    "keyPoints": [
+      "five potato salads",
+      "lamb stew and lentil curry",
+      "cards with ingredients",
+      "two people switch to dessert"
+    ]
+  },
+  "investigation": [
+    "Find a recipe that feeds ten people.",
+    "Learn the English names of five common food allergies."
+  ],
+  "related": [
+    "cooking-together",
+    "food-allergy"
+  ],
+  "nextChallenge": "holiday-tension",
+  "durationMs": 68207
+}

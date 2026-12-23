@@ -8,7 +8,7 @@
   "scene": {
     "description": "A busy downtown street corner on a sunny afternoon."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "visitor",
@@ -29,88 +29,88 @@
       "speakerId": "visitor",
       "text": "Excuse me, sorry to bother you. Do you know how to get to the art museum?",
       "key": true,
-      "startMs": 50,
-      "endMs": 4900,
+      "startMs": 190,
+      "endMs": 5110,
       "words": [
         {
           "text": "Excuse",
-          "startMs": 50,
-          "endMs": 638
+          "startMs": 190,
+          "endMs": 790
         },
         {
           "text": "me,",
-          "startMs": 650,
-          "endMs": 913
+          "startMs": 790,
+          "endMs": 1190
         },
         {
           "text": "sorry",
-          "startMs": 1063,
-          "endMs": 1388
+          "startMs": 1230,
+          "endMs": 1710
         },
         {
           "text": "to",
-          "startMs": 1400,
-          "endMs": 1500
+          "startMs": 1710,
+          "endMs": 1830
         },
         {
           "text": "bother",
-          "startMs": 1513,
-          "endMs": 1838
+          "startMs": 1830,
+          "endMs": 2190
         },
         {
           "text": "you.",
-          "startMs": 1850,
-          "endMs": 2125
+          "startMs": 2190,
+          "endMs": 2789
         },
         {
           "text": "Do",
-          "startMs": 3000,
-          "endMs": 3150
+          "startMs": 2869,
+          "endMs": 2989
         },
         {
           "text": "you",
-          "startMs": 3163,
-          "endMs": 3275
+          "startMs": 2989,
+          "endMs": 3110
         },
         {
           "text": "know",
-          "startMs": 3288,
-          "endMs": 3425
+          "startMs": 3110,
+          "endMs": 3309
         },
         {
           "text": "how",
-          "startMs": 3438,
-          "endMs": 3600
+          "startMs": 3309,
+          "endMs": 3469
         },
         {
           "text": "to",
-          "startMs": 3613,
-          "endMs": 3713
+          "startMs": 3469,
+          "endMs": 3590
         },
         {
           "text": "get",
-          "startMs": 3725,
-          "endMs": 3913
+          "startMs": 3590,
+          "endMs": 3789
         },
         {
           "text": "to",
-          "startMs": 3925,
-          "endMs": 4013
+          "startMs": 3789,
+          "endMs": 3869
         },
         {
           "text": "the",
-          "startMs": 4025,
-          "endMs": 4150
+          "startMs": 3869,
+          "endMs": 4030
         },
         {
           "text": "art",
-          "startMs": 4163,
-          "endMs": 4363
+          "startMs": 4030,
+          "endMs": 4270
         },
         {
           "text": "museum?",
-          "startMs": 4375,
-          "endMs": 4900
+          "startMs": 4270,
+          "endMs": 5110
         }
       ]
     },
@@ -118,28 +118,28 @@
       "id": "l2",
       "speakerId": "local",
       "text": "Sure. Are you walking?",
-      "startMs": 6413,
-      "endMs": 8700,
+      "startMs": 5540,
+      "endMs": 7100,
       "words": [
         {
           "text": "Sure.",
-          "startMs": 6413,
-          "endMs": 7000
+          "startMs": 5540,
+          "endMs": 6220
         },
         {
           "text": "Are",
-          "startMs": 7850,
-          "endMs": 8038
+          "startMs": 6260,
+          "endMs": 6380
         },
         {
           "text": "you",
-          "startMs": 8063,
-          "endMs": 8200
+          "startMs": 6380,
+          "endMs": 6500
         },
         {
           "text": "walking?",
-          "startMs": 8225,
-          "endMs": 8700
+          "startMs": 6500,
+          "endMs": 7100
         }
       ]
     },
@@ -148,38 +148,38 @@
       "speakerId": "visitor",
       "text": "Yes. Is it far from here?",
       "key": true,
-      "startMs": 10225,
-      "endMs": 12813,
+      "startMs": 8150,
+      "endMs": 10669,
       "words": [
         {
           "text": "Yes.",
-          "startMs": 10225,
-          "endMs": 10875
+          "startMs": 8150,
+          "endMs": 9030
         },
         {
           "text": "Is",
-          "startMs": 11725,
-          "endMs": 11888
+          "startMs": 9150,
+          "endMs": 9350
         },
         {
           "text": "it",
-          "startMs": 11900,
-          "endMs": 12038
+          "startMs": 9350,
+          "endMs": 9510
         },
         {
           "text": "far",
-          "startMs": 12050,
-          "endMs": 12300
+          "startMs": 9510,
+          "endMs": 9830
         },
         {
           "text": "from",
-          "startMs": 12313,
-          "endMs": 12450
+          "startMs": 9830,
+          "endMs": 10030
         },
         {
           "text": "here?",
-          "startMs": 12463,
-          "endMs": 12813
+          "startMs": 10030,
+          "endMs": 10669
         }
       ]
     },
@@ -187,48 +187,48 @@
       "id": "l4",
       "speakerId": "local",
       "text": "Not really. It's about ten minutes on foot.",
-      "startMs": 14325,
-      "endMs": 17750,
+      "startMs": 11100,
+      "endMs": 13899,
       "words": [
         {
           "text": "Not",
-          "startMs": 14325,
-          "endMs": 14663
+          "startMs": 11100,
+          "endMs": 11380
         },
         {
           "text": "really.",
-          "startMs": 14675,
-          "endMs": 15125
+          "startMs": 11380,
+          "endMs": 12100
         },
         {
           "text": "It's",
-          "startMs": 16000,
-          "endMs": 16213
+          "startMs": 12180,
+          "endMs": 12380
         },
         {
           "text": "about",
-          "startMs": 16225,
-          "endMs": 16513
+          "startMs": 12380,
+          "endMs": 12620
         },
         {
           "text": "ten",
-          "startMs": 16538,
-          "endMs": 16763
+          "startMs": 12620,
+          "endMs": 12860
         },
         {
           "text": "minutes",
-          "startMs": 16788,
-          "endMs": 17163
+          "startMs": 12860,
+          "endMs": 13180
         },
         {
           "text": "on",
-          "startMs": 17175,
-          "endMs": 17325
+          "startMs": 13180,
+          "endMs": 13379
         },
         {
           "text": "foot.",
-          "startMs": 17350,
-          "endMs": 17750
+          "startMs": 13379,
+          "endMs": 13899
         }
       ]
     },
@@ -236,78 +236,78 @@
       "id": "l5",
       "speakerId": "local",
       "text": "Go straight down this street for two blocks, then turn left at the bank.",
-      "startMs": 19275,
-      "endMs": 22863,
+      "startMs": 14450,
+      "endMs": 18209,
       "words": [
         {
           "text": "Go",
-          "startMs": 19275,
-          "endMs": 19450
+          "startMs": 14450,
+          "endMs": 14610
         },
         {
           "text": "straight",
-          "startMs": 19463,
-          "endMs": 19788
+          "startMs": 14610,
+          "endMs": 14970
         },
         {
           "text": "down",
-          "startMs": 19813,
-          "endMs": 20013
+          "startMs": 14970,
+          "endMs": 15210
         },
         {
           "text": "this",
-          "startMs": 20038,
-          "endMs": 20200
+          "startMs": 15210,
+          "endMs": 15370
         },
         {
           "text": "street",
-          "startMs": 20225,
-          "endMs": 20488
+          "startMs": 15370,
+          "endMs": 15650
         },
         {
           "text": "for",
-          "startMs": 20513,
-          "endMs": 20663
+          "startMs": 15650,
+          "endMs": 15810
         },
         {
           "text": "two",
-          "startMs": 20688,
-          "endMs": 20863
+          "startMs": 15810,
+          "endMs": 16050
         },
         {
           "text": "blocks,",
-          "startMs": 20875,
-          "endMs": 21300
+          "startMs": 16050,
+          "endMs": 16650
         },
         {
           "text": "then",
-          "startMs": 21488,
-          "endMs": 21675
+          "startMs": 16729,
+          "endMs": 16930
         },
         {
           "text": "turn",
-          "startMs": 21700,
-          "endMs": 21913
+          "startMs": 16930,
+          "endMs": 17249
         },
         {
           "text": "left",
-          "startMs": 21925,
-          "endMs": 22225
+          "startMs": 17249,
+          "endMs": 17530
         },
         {
           "text": "at",
-          "startMs": 22250,
-          "endMs": 22325
+          "startMs": 17530,
+          "endMs": 17570
         },
         {
           "text": "the",
-          "startMs": 22350,
-          "endMs": 22450
+          "startMs": 17570,
+          "endMs": 17729
         },
         {
           "text": "bank.",
-          "startMs": 22463,
-          "endMs": 22863
+          "startMs": 17729,
+          "endMs": 18209
         }
       ]
     },
@@ -316,63 +316,63 @@
       "speakerId": "visitor",
       "text": "Straight for two blocks, then left at the bank. Got it.",
       "key": true,
-      "startMs": 24388,
-      "endMs": 28325,
+      "startMs": 18773,
+      "endMs": 23053,
       "words": [
         {
           "text": "Straight",
-          "startMs": 24388,
-          "endMs": 24788
+          "startMs": 18773,
+          "endMs": 19373
         },
         {
           "text": "for",
-          "startMs": 24800,
-          "endMs": 24925
+          "startMs": 19373,
+          "endMs": 19573
         },
         {
           "text": "two",
-          "startMs": 24938,
-          "endMs": 25113
+          "startMs": 19573,
+          "endMs": 19893
         },
         {
           "text": "blocks,",
-          "startMs": 25125,
-          "endMs": 25625
+          "startMs": 19893,
+          "endMs": 20573
         },
         {
           "text": "then",
-          "startMs": 25788,
-          "endMs": 25963
+          "startMs": 20613,
+          "endMs": 20933
         },
         {
           "text": "left",
-          "startMs": 25975,
-          "endMs": 26250
+          "startMs": 20933,
+          "endMs": 21293
         },
         {
           "text": "at",
-          "startMs": 26263,
-          "endMs": 26313
+          "startMs": 21293,
+          "endMs": 21373
         },
         {
           "text": "the",
-          "startMs": 26325,
-          "endMs": 26413
+          "startMs": 21373,
+          "endMs": 21532
         },
         {
           "text": "bank.",
-          "startMs": 26425,
-          "endMs": 26875
+          "startMs": 21532,
+          "endMs": 22132
         },
         {
           "text": "Got",
-          "startMs": 27738,
-          "endMs": 28013
+          "startMs": 22253,
+          "endMs": 22612
         },
         {
           "text": "it.",
-          "startMs": 28025,
-          "endMs": 28325
+          "startMs": 22612,
+          "endMs": 23053
         }
       ]
     },
@@ -380,93 +380,93 @@
       "id": "l7",
       "speakerId": "local",
       "text": "Right. Keep going past the park, and the museum is on your right. You can't miss it.",
-      "startMs": 29838,
-      "endMs": 36188,
+      "startMs": 23603,
+      "endMs": 28283,
       "words": [
         {
           "text": "Right.",
-          "startMs": 29838,
-          "endMs": 30400
+          "startMs": 23603,
+          "endMs": 24043
         },
         {
           "text": "Keep",
-          "startMs": 31263,
-          "endMs": 31513
+          "startMs": 24203,
+          "endMs": 24443
         },
         {
           "text": "going",
-          "startMs": 31525,
-          "endMs": 31775
+          "startMs": 24443,
+          "endMs": 24723
         },
         {
           "text": "past",
-          "startMs": 31788,
-          "endMs": 32088
+          "startMs": 24723,
+          "endMs": 24963
         },
         {
           "text": "the",
-          "startMs": 32113,
-          "endMs": 32213
+          "startMs": 24963,
+          "endMs": 25083
         },
         {
           "text": "park,",
-          "startMs": 32238,
-          "endMs": 32575
+          "startMs": 25083,
+          "endMs": 25563
         },
         {
           "text": "and",
-          "startMs": 32825,
-          "endMs": 32900
+          "startMs": 25563,
+          "endMs": 25723
         },
         {
           "text": "the",
-          "startMs": 32913,
-          "endMs": 33000
+          "startMs": 25723,
+          "endMs": 25843
         },
         {
           "text": "museum",
-          "startMs": 33025,
-          "endMs": 33513
+          "startMs": 25843,
+          "endMs": 26243
         },
         {
           "text": "is",
-          "startMs": 33525,
-          "endMs": 33650
+          "startMs": 26243,
+          "endMs": 26402
         },
         {
           "text": "on",
-          "startMs": 33675,
-          "endMs": 33800
+          "startMs": 26402,
+          "endMs": 26522
         },
         {
           "text": "your",
-          "startMs": 33825,
-          "endMs": 33963
+          "startMs": 26522,
+          "endMs": 26683
         },
         {
           "text": "right.",
-          "startMs": 33988,
-          "endMs": 34338
+          "startMs": 26683,
+          "endMs": 27042
         },
         {
           "text": "You",
-          "startMs": 35200,
-          "endMs": 35388
+          "startMs": 27323,
+          "endMs": 27522
         },
         {
           "text": "can't",
-          "startMs": 35400,
-          "endMs": 35725
+          "startMs": 27522,
+          "endMs": 27803
         },
         {
           "text": "miss",
-          "startMs": 35738,
-          "endMs": 35963
+          "startMs": 27803,
+          "endMs": 28083
         },
         {
           "text": "it.",
-          "startMs": 35975,
-          "endMs": 36188
+          "startMs": 28083,
+          "endMs": 28283
         }
       ]
     },
@@ -475,53 +475,53 @@
       "speakerId": "visitor",
       "text": "Great. Is there a coffee shop on the way?",
       "key": true,
-      "startMs": 37713,
-      "endMs": 40863,
+      "startMs": 29100,
+      "endMs": 31980,
       "words": [
         {
           "text": "Great.",
-          "startMs": 37713,
-          "endMs": 38300
+          "startMs": 29100,
+          "endMs": 29740
         },
         {
           "text": "Is",
-          "startMs": 39150,
-          "endMs": 39338
+          "startMs": 29740,
+          "endMs": 30020
         },
         {
           "text": "there",
-          "startMs": 39350,
-          "endMs": 39538
+          "startMs": 30020,
+          "endMs": 30220
         },
         {
           "text": "a",
-          "startMs": 39550,
-          "endMs": 39600
+          "startMs": 30220,
+          "endMs": 30340
         },
         {
           "text": "coffee",
-          "startMs": 39613,
-          "endMs": 39963
+          "startMs": 30340,
+          "endMs": 30700
         },
         {
           "text": "shop",
-          "startMs": 39975,
-          "endMs": 40275
+          "startMs": 30700,
+          "endMs": 31060
         },
         {
           "text": "on",
-          "startMs": 40288,
-          "endMs": 40400
+          "startMs": 31060,
+          "endMs": 31179
         },
         {
           "text": "the",
-          "startMs": 40413,
-          "endMs": 40488
+          "startMs": 31179,
+          "endMs": 31300
         },
         {
           "text": "way?",
-          "startMs": 40500,
-          "endMs": 40863
+          "startMs": 31300,
+          "endMs": 31980
         }
       ]
     },
@@ -529,58 +529,58 @@
       "id": "l9",
       "speakerId": "local",
       "text": "Yeah, there's a nice little café across from the park.",
-      "startMs": 42375,
-      "endMs": 45213,
+      "startMs": 32410,
+      "endMs": 34930,
       "words": [
         {
           "text": "Yeah,",
-          "startMs": 42375,
-          "endMs": 42688
+          "startMs": 32410,
+          "endMs": 32650
         },
         {
           "text": "there's",
-          "startMs": 42863,
-          "endMs": 43075
+          "startMs": 32650,
+          "endMs": 32890
         },
         {
           "text": "a",
-          "startMs": 43100,
-          "endMs": 43150
+          "startMs": 32890,
+          "endMs": 32930
         },
         {
           "text": "nice",
-          "startMs": 43175,
-          "endMs": 43425
+          "startMs": 32930,
+          "endMs": 33090
         },
         {
           "text": "little",
-          "startMs": 43438,
-          "endMs": 43688
+          "startMs": 33090,
+          "endMs": 33330
         },
         {
           "text": "café",
-          "startMs": 43713,
-          "endMs": 44113
+          "startMs": 33330,
+          "endMs": 33650
         },
         {
           "text": "across",
-          "startMs": 44138,
-          "endMs": 44500
+          "startMs": 33650,
+          "endMs": 34130
         },
         {
           "text": "from",
-          "startMs": 44513,
-          "endMs": 44663
+          "startMs": 34130,
+          "endMs": 34290
         },
         {
           "text": "the",
-          "startMs": 44688,
-          "endMs": 44788
+          "startMs": 34290,
+          "endMs": 34409
         },
         {
           "text": "park.",
-          "startMs": 44813,
-          "endMs": 45213
+          "startMs": 34409,
+          "endMs": 34930
         }
       ]
     },
@@ -589,33 +589,33 @@
       "speakerId": "visitor",
       "text": "Perfect. Thank you so much!",
       "key": true,
-      "startMs": 46738,
-      "endMs": 49450,
+      "startMs": 35400,
+      "endMs": 37880,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 46738,
-          "endMs": 47438
+          "startMs": 35400,
+          "endMs": 36000
         },
         {
           "text": "Thank",
-          "startMs": 48288,
-          "endMs": 48563
+          "startMs": 36000,
+          "endMs": 36720
         },
         {
           "text": "you",
-          "startMs": 48575,
-          "endMs": 48700
+          "startMs": 36720,
+          "endMs": 36880
         },
         {
           "text": "so",
-          "startMs": 48713,
-          "endMs": 48938
+          "startMs": 36880,
+          "endMs": 37200
         },
         {
           "text": "much!",
-          "startMs": 48950,
-          "endMs": 49450
+          "startMs": 37200,
+          "endMs": 37880
         }
       ]
     },
@@ -624,33 +624,33 @@
       "speakerId": "local",
       "text": "No problem. Enjoy the museum!",
       "direction": "cheerful",
-      "startMs": 50963,
-      "endMs": 54113,
+      "startMs": 38310,
+      "endMs": 40430,
       "words": [
         {
           "text": "No",
-          "startMs": 50963,
-          "endMs": 51300
+          "startMs": 38310,
+          "endMs": 38550
         },
         {
           "text": "problem.",
-          "startMs": 51313,
-          "endMs": 51913
+          "startMs": 38550,
+          "endMs": 39230
         },
         {
           "text": "Enjoy",
-          "startMs": 52775,
-          "endMs": 53275
+          "startMs": 39350,
+          "endMs": 39750
         },
         {
           "text": "the",
-          "startMs": 53288,
-          "endMs": 53400
+          "startMs": 39750,
+          "endMs": 39870
         },
         {
           "text": "museum!",
-          "startMs": 53413,
-          "endMs": 54113
+          "startMs": 39870,
+          "endMs": 40430
         }
       ]
     }
@@ -788,5 +788,5 @@
     "nice-to-meet-you"
   ],
   "nextChallenge": "car-rental",
-  "durationMs": 54925
+  "durationMs": 40413
 }

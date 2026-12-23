@@ -1,0 +1,751 @@
+{
+  "id": "saying-no-thanks",
+  "title": "No, Thank You, I'm Full",
+  "level": "beginner",
+  "topicId": "speaking-up",
+  "summary": "Turning down more food and an invitation, warmly.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A dining table at a friend's home, after a big dinner."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "host",
+      "name": "Marta",
+      "voice": "en-US-AriaNeural",
+      "role": "Host"
+    },
+    {
+      "id": "guest",
+      "name": "Jin",
+      "voice": "en-US-DavisNeural",
+      "role": "Guest"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "host",
+      "text": "Would you like some more pie?",
+      "startMs": 70,
+      "endMs": 1710,
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 70,
+          "endMs": 350
+        },
+        {
+          "text": "you",
+          "startMs": 350,
+          "endMs": 470
+        },
+        {
+          "text": "like",
+          "startMs": 470,
+          "endMs": 670
+        },
+        {
+          "text": "some",
+          "startMs": 670,
+          "endMs": 870
+        },
+        {
+          "text": "more",
+          "startMs": 870,
+          "endMs": 1150
+        },
+        {
+          "text": "pie?",
+          "startMs": 1150,
+          "endMs": 1710
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "guest",
+      "text": "No, thank you. It was delicious, but I'm full.",
+      "key": true,
+      "startMs": 2440,
+      "endMs": 6400,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 2440,
+          "endMs": 3000
+        },
+        {
+          "text": "thank",
+          "startMs": 3000,
+          "endMs": 3280
+        },
+        {
+          "text": "you.",
+          "startMs": 3280,
+          "endMs": 3800
+        },
+        {
+          "text": "It",
+          "startMs": 3800,
+          "endMs": 4080
+        },
+        {
+          "text": "was",
+          "startMs": 4080,
+          "endMs": 4280
+        },
+        {
+          "text": "delicious,",
+          "startMs": 4280,
+          "endMs": 5159
+        },
+        {
+          "text": "but",
+          "startMs": 5279,
+          "endMs": 5520
+        },
+        {
+          "text": "I'm",
+          "startMs": 5520,
+          "endMs": 5759
+        },
+        {
+          "text": "full.",
+          "startMs": 5759,
+          "endMs": 6400
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "host",
+      "text": "Just a small piece?",
+      "startMs": 7110,
+      "endMs": 8470,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 7110,
+          "endMs": 7350
+        },
+        {
+          "text": "a",
+          "startMs": 7350,
+          "endMs": 7390
+        },
+        {
+          "text": "small",
+          "startMs": 7390,
+          "endMs": 7790
+        },
+        {
+          "text": "piece?",
+          "startMs": 7790,
+          "endMs": 8470
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "guest",
+      "text": "I really can't. I already had two!",
+      "direction": "laughing",
+      "startMs": 9360,
+      "endMs": 12400,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 9360,
+          "endMs": 9640
+        },
+        {
+          "text": "really",
+          "startMs": 9640,
+          "endMs": 10200
+        },
+        {
+          "text": "can't.",
+          "startMs": 10200,
+          "endMs": 10880
+        },
+        {
+          "text": "I",
+          "startMs": 10920,
+          "endMs": 11080
+        },
+        {
+          "text": "already",
+          "startMs": 11080,
+          "endMs": 11480
+        },
+        {
+          "text": "had",
+          "startMs": 11480,
+          "endMs": 11800
+        },
+        {
+          "text": "two!",
+          "startMs": 11800,
+          "endMs": 12400
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "host",
+      "text": "Okay! We're going dancing after this. Do you want to come?",
+      "startMs": 12950,
+      "endMs": 16950,
+      "words": [
+        {
+          "text": "Okay!",
+          "startMs": 12950,
+          "endMs": 13910
+        },
+        {
+          "text": "We're",
+          "startMs": 13910,
+          "endMs": 14150
+        },
+        {
+          "text": "going",
+          "startMs": 14150,
+          "endMs": 14510
+        },
+        {
+          "text": "dancing",
+          "startMs": 14510,
+          "endMs": 14990
+        },
+        {
+          "text": "after",
+          "startMs": 14990,
+          "endMs": 15269
+        },
+        {
+          "text": "this.",
+          "startMs": 15269,
+          "endMs": 15869
+        },
+        {
+          "text": "Do",
+          "startMs": 15910,
+          "endMs": 16030
+        },
+        {
+          "text": "you",
+          "startMs": 16030,
+          "endMs": 16150
+        },
+        {
+          "text": "want",
+          "startMs": 16150,
+          "endMs": 16309
+        },
+        {
+          "text": "to",
+          "startMs": 16309,
+          "endMs": 16390
+        },
+        {
+          "text": "come?",
+          "startMs": 16390,
+          "endMs": 16950
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "guest",
+      "text": "That sounds fun, but I can't tonight. I work early tomorrow.",
+      "key": true,
+      "startMs": 17540,
+      "endMs": 21900,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 17540,
+          "endMs": 17820
+        },
+        {
+          "text": "sounds",
+          "startMs": 17820,
+          "endMs": 18220
+        },
+        {
+          "text": "fun,",
+          "startMs": 18220,
+          "endMs": 18740
+        },
+        {
+          "text": "but",
+          "startMs": 18860,
+          "endMs": 19100
+        },
+        {
+          "text": "I",
+          "startMs": 19100,
+          "endMs": 19260
+        },
+        {
+          "text": "can't",
+          "startMs": 19260,
+          "endMs": 19620
+        },
+        {
+          "text": "tonight.",
+          "startMs": 19620,
+          "endMs": 20219
+        },
+        {
+          "text": "I",
+          "startMs": 20379,
+          "endMs": 20540
+        },
+        {
+          "text": "work",
+          "startMs": 20540,
+          "endMs": 20859
+        },
+        {
+          "text": "early",
+          "startMs": 20859,
+          "endMs": 21180
+        },
+        {
+          "text": "tomorrow.",
+          "startMs": 21180,
+          "endMs": 21900
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "host",
+      "text": "Oh, that's too bad. What time do you start?",
+      "startMs": 22370,
+      "endMs": 26129,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 22370,
+          "endMs": 23130
+        },
+        {
+          "text": "that's",
+          "startMs": 23290,
+          "endMs": 23730
+        },
+        {
+          "text": "too",
+          "startMs": 23730,
+          "endMs": 24010
+        },
+        {
+          "text": "bad.",
+          "startMs": 24010,
+          "endMs": 24609
+        },
+        {
+          "text": "What",
+          "startMs": 24850,
+          "endMs": 25129
+        },
+        {
+          "text": "time",
+          "startMs": 25129,
+          "endMs": 25330
+        },
+        {
+          "text": "do",
+          "startMs": 25330,
+          "endMs": 25410
+        },
+        {
+          "text": "you",
+          "startMs": 25410,
+          "endMs": 25530
+        },
+        {
+          "text": "start?",
+          "startMs": 25530,
+          "endMs": 26129
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "guest",
+      "text": "At six in the morning. Maybe next time?",
+      "key": true,
+      "startMs": 26840,
+      "endMs": 29559,
+      "words": [
+        {
+          "text": "At",
+          "startMs": 26840,
+          "endMs": 27080
+        },
+        {
+          "text": "six",
+          "startMs": 27080,
+          "endMs": 27440
+        },
+        {
+          "text": "in",
+          "startMs": 27440,
+          "endMs": 27520
+        },
+        {
+          "text": "the",
+          "startMs": 27520,
+          "endMs": 27640
+        },
+        {
+          "text": "morning.",
+          "startMs": 27640,
+          "endMs": 28440
+        },
+        {
+          "text": "Maybe",
+          "startMs": 28480,
+          "endMs": 28800
+        },
+        {
+          "text": "next",
+          "startMs": 28800,
+          "endMs": 29039
+        },
+        {
+          "text": "time?",
+          "startMs": 29039,
+          "endMs": 29559
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "host",
+      "text": "Definitely. We go every month.",
+      "startMs": 30190,
+      "endMs": 32670,
+      "words": [
+        {
+          "text": "Definitely.",
+          "startMs": 30190,
+          "endMs": 31190
+        },
+        {
+          "text": "We",
+          "startMs": 31230,
+          "endMs": 31430
+        },
+        {
+          "text": "go",
+          "startMs": 31430,
+          "endMs": 31630
+        },
+        {
+          "text": "every",
+          "startMs": 31630,
+          "endMs": 31990
+        },
+        {
+          "text": "month.",
+          "startMs": 31990,
+          "endMs": 32670
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "guest",
+      "text": "Great. Thank you for a wonderful dinner.",
+      "key": true,
+      "startMs": 33260,
+      "endMs": 36459,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 33260,
+          "endMs": 33980
+        },
+        {
+          "text": "Thank",
+          "startMs": 34220,
+          "endMs": 34660
+        },
+        {
+          "text": "you",
+          "startMs": 34660,
+          "endMs": 34860
+        },
+        {
+          "text": "for",
+          "startMs": 34860,
+          "endMs": 35060
+        },
+        {
+          "text": "a",
+          "startMs": 35060,
+          "endMs": 35180
+        },
+        {
+          "text": "wonderful",
+          "startMs": 35180,
+          "endMs": 35859
+        },
+        {
+          "text": "dinner.",
+          "startMs": 35859,
+          "endMs": 36459
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "host",
+      "text": "Anytime! Wait, take some pie home for breakfast.",
+      "startMs": 36970,
+      "endMs": 40410,
+      "words": [
+        {
+          "text": "Anytime!",
+          "startMs": 36970,
+          "endMs": 38010
+        },
+        {
+          "text": "Wait,",
+          "startMs": 38170,
+          "endMs": 38530
+        },
+        {
+          "text": "take",
+          "startMs": 38530,
+          "endMs": 38850
+        },
+        {
+          "text": "some",
+          "startMs": 38850,
+          "endMs": 39050
+        },
+        {
+          "text": "pie",
+          "startMs": 39050,
+          "endMs": 39249
+        },
+        {
+          "text": "home",
+          "startMs": 39249,
+          "endMs": 39530
+        },
+        {
+          "text": "for",
+          "startMs": 39530,
+          "endMs": 39650
+        },
+        {
+          "text": "breakfast.",
+          "startMs": 39650,
+          "endMs": 40410
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "guest",
+      "text": "Okay. I can't say no to that!",
+      "direction": "laughing",
+      "startMs": 41000,
+      "endMs": 43480,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 41000,
+          "endMs": 41800
+        },
+        {
+          "text": "I",
+          "startMs": 41920,
+          "endMs": 42080
+        },
+        {
+          "text": "can't",
+          "startMs": 42080,
+          "endMs": 42400
+        },
+        {
+          "text": "say",
+          "startMs": 42400,
+          "endMs": 42600
+        },
+        {
+          "text": "no",
+          "startMs": 42600,
+          "endMs": 42880
+        },
+        {
+          "text": "to",
+          "startMs": 42880,
+          "endMs": 42999
+        },
+        {
+          "text": "that!",
+          "startMs": 42999,
+          "endMs": 43480
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Say no to food politely",
+    "Turn down an invitation",
+    "Thank a host"
+  ],
+  "preListening": [
+    "What do you say when you can't eat any more?",
+    "Is it rude to say no to food in your culture?"
+  ],
+  "opinions": [
+    "Guests should always finish their plates.",
+    "It's okay to say no without a reason.",
+    "Hosts should ask only once."
+  ],
+  "vocabulary": [
+    {
+      "term": "pie",
+      "meaning": "A sweet dish with fruit inside and a crust outside.",
+      "example": "Would you like some more pie?",
+      "kind": "word"
+    },
+    {
+      "term": "delicious",
+      "meaning": "Very good to eat.",
+      "example": "It was delicious, but I'm full.",
+      "kind": "word"
+    },
+    {
+      "term": "piece",
+      "meaning": "One part of something.",
+      "example": "Just a small piece?",
+      "kind": "word"
+    },
+    {
+      "term": "early",
+      "meaning": "Near the beginning of the day.",
+      "example": "I work early tomorrow.",
+      "kind": "word"
+    },
+    {
+      "term": "definitely",
+      "meaning": "Yes, for sure.",
+      "example": "Definitely.",
+      "kind": "word"
+    },
+    {
+      "term": "wonderful",
+      "meaning": "Very, very good.",
+      "example": "Thank you for a wonderful dinner.",
+      "kind": "word"
+    },
+    {
+      "term": "I'm full",
+      "meaning": "I've eaten enough.",
+      "example": "It was delicious, but I'm full.",
+      "kind": "idiom"
+    },
+    {
+      "term": "that's too bad",
+      "meaning": "I'm sorry about that.",
+      "example": "Oh, that's too bad.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How many pieces of pie did Jin eat?",
+      "choices": [
+        "Two",
+        "One",
+        "None",
+        "Six"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't Jin go dancing?",
+      "choices": [
+        "Dancing isn't fun",
+        "Work starts early",
+        "The food was bad",
+        "It's too expensive"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What does Marta give Jin at the end?",
+      "choices": [
+        "A ride home",
+        "Her phone number",
+        "Pie to take home",
+        "A dance lesson"
+      ],
+      "answer": 2,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "A friend invites you to go dancing tonight, but you can't. What do you say?",
+      "choices": [
+        "No. Never ask me again.",
+        "I'm full, thank you.",
+        "That sounds fun, but I can't tonight. Maybe next time?"
+      ],
+      "answer": 2,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "A soft no",
+      "body": "Add something nice and a short reason: \"It was delicious, but I'm full.\" A plain \"No\" can sound cold in English.",
+      "lineId": "l2"
+    },
+    {
+      "title": "\"Maybe next time\"",
+      "body": "This tells your friend that you're still interested. Only say it if you would like another invitation.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Turn down three offers: food, a drink and an invitation.",
+    "Thank someone for a meal: \"Thank you for a wonderful…\""
+  ],
+  "retell": {
+    "prompt": "Tell your roommate about dinner at Marta's.",
+    "keyPoints": [
+      "two pieces of pie",
+      "going dancing",
+      "work at six in the morning",
+      "pie for breakfast"
+    ]
+  },
+  "investigation": [
+    "Ask someone from another country how they say no to food.",
+    "Learn the names of three American desserts."
+  ],
+  "related": [
+    "birthday-invitation",
+    "table-for-two"
+  ],
+  "nextChallenge": "jumping-in",
+  "durationMs": 43530
+}

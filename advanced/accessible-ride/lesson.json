@@ -1,0 +1,2043 @@
+{
+  "id": "accessible-ride",
+  "title": "My Ride Never Came",
+  "level": "advanced",
+  "topicId": "getting-around",
+  "summary": "A wheelchair user calls about a missed ride and asks for more than an apology.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "The entrance of a medical building on a windy afternoon."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "rider",
+      "name": "Joanna",
+      "voice": "en-US-AriaNeural",
+      "role": "Rider"
+    },
+    {
+      "id": "agent",
+      "name": "Kelvin",
+      "voice": "en-US-GuyNeural",
+      "role": "Transit Agent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Accessible transit, Kelvin speaking. How can I help?",
+      "startMs": 30,
+      "endMs": 3190,
+      "words": [
+        {
+          "text": "Accessible",
+          "startMs": 30,
+          "endMs": 550
+        },
+        {
+          "text": "transit,",
+          "startMs": 550,
+          "endMs": 1270
+        },
+        {
+          "text": "Kelvin",
+          "startMs": 1270,
+          "endMs": 1630
+        },
+        {
+          "text": "speaking.",
+          "startMs": 1630,
+          "endMs": 2349
+        },
+        {
+          "text": "How",
+          "startMs": 2389,
+          "endMs": 2630
+        },
+        {
+          "text": "can",
+          "startMs": 2630,
+          "endMs": 2750
+        },
+        {
+          "text": "I",
+          "startMs": 2750,
+          "endMs": 2829
+        },
+        {
+          "text": "help?",
+          "startMs": 2829,
+          "endMs": 3190
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "rider",
+      "text": "Hi, Kelvin. My name is Joanna Pike. I had a pickup scheduled for two fifteen, and it's now ten past three. Nobody came, and nobody called.",
+      "key": true,
+      "startMs": 3310,
+      "endMs": 13070,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 3310,
+          "endMs": 3750
+        },
+        {
+          "text": "Kelvin.",
+          "startMs": 3750,
+          "endMs": 4430
+        },
+        {
+          "text": "My",
+          "startMs": 4510,
+          "endMs": 4830
+        },
+        {
+          "text": "name",
+          "startMs": 4830,
+          "endMs": 5030
+        },
+        {
+          "text": "is",
+          "startMs": 5030,
+          "endMs": 5150
+        },
+        {
+          "text": "Joanna",
+          "startMs": 5150,
+          "endMs": 5509
+        },
+        {
+          "text": "Pike.",
+          "startMs": 5509,
+          "endMs": 6270
+        },
+        {
+          "text": "I",
+          "startMs": 6350,
+          "endMs": 6509
+        },
+        {
+          "text": "had",
+          "startMs": 6509,
+          "endMs": 6669
+        },
+        {
+          "text": "a",
+          "startMs": 6669,
+          "endMs": 6750
+        },
+        {
+          "text": "pickup",
+          "startMs": 6750,
+          "endMs": 7069
+        },
+        {
+          "text": "scheduled",
+          "startMs": 7069,
+          "endMs": 7510
+        },
+        {
+          "text": "for",
+          "startMs": 7510,
+          "endMs": 7670
+        },
+        {
+          "text": "two",
+          "startMs": 7670,
+          "endMs": 7910
+        },
+        {
+          "text": "fifteen,",
+          "startMs": 7910,
+          "endMs": 8670
+        },
+        {
+          "text": "and",
+          "startMs": 8670,
+          "endMs": 8990
+        },
+        {
+          "text": "it's",
+          "startMs": 8990,
+          "endMs": 9150
+        },
+        {
+          "text": "now",
+          "startMs": 9150,
+          "endMs": 9390
+        },
+        {
+          "text": "ten",
+          "startMs": 9390,
+          "endMs": 9790
+        },
+        {
+          "text": "past",
+          "startMs": 9790,
+          "endMs": 10110
+        },
+        {
+          "text": "three.",
+          "startMs": 10110,
+          "endMs": 10790
+        },
+        {
+          "text": "Nobody",
+          "startMs": 10870,
+          "endMs": 11309
+        },
+        {
+          "text": "came,",
+          "startMs": 11309,
+          "endMs": 11749
+        },
+        {
+          "text": "and",
+          "startMs": 11749,
+          "endMs": 11950
+        },
+        {
+          "text": "nobody",
+          "startMs": 11950,
+          "endMs": 12390
+        },
+        {
+          "text": "called.",
+          "startMs": 12390,
+          "endMs": 13070
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "I'm sorry about that. Let me see. It says here that the driver arrived at two twenty and marked you as a no-show.",
+      "startMs": 13070,
+      "endMs": 19390,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 13070,
+          "endMs": 13230
+        },
+        {
+          "text": "sorry",
+          "startMs": 13230,
+          "endMs": 13590
+        },
+        {
+          "text": "about",
+          "startMs": 13590,
+          "endMs": 13870
+        },
+        {
+          "text": "that.",
+          "startMs": 13870,
+          "endMs": 14310
+        },
+        {
+          "text": "Let",
+          "startMs": 14630,
+          "endMs": 14790
+        },
+        {
+          "text": "me",
+          "startMs": 14790,
+          "endMs": 14950
+        },
+        {
+          "text": "see.",
+          "startMs": 14950,
+          "endMs": 15550
+        },
+        {
+          "text": "It",
+          "startMs": 15630,
+          "endMs": 15790
+        },
+        {
+          "text": "says",
+          "startMs": 15790,
+          "endMs": 16110
+        },
+        {
+          "text": "here",
+          "startMs": 16110,
+          "endMs": 16310
+        },
+        {
+          "text": "that",
+          "startMs": 16310,
+          "endMs": 16469
+        },
+        {
+          "text": "the",
+          "startMs": 16469,
+          "endMs": 16590
+        },
+        {
+          "text": "driver",
+          "startMs": 16590,
+          "endMs": 16989
+        },
+        {
+          "text": "arrived",
+          "startMs": 16989,
+          "endMs": 17390
+        },
+        {
+          "text": "at",
+          "startMs": 17390,
+          "endMs": 17470
+        },
+        {
+          "text": "two",
+          "startMs": 17470,
+          "endMs": 17710
+        },
+        {
+          "text": "twenty",
+          "startMs": 17710,
+          "endMs": 18070
+        },
+        {
+          "text": "and",
+          "startMs": 18070,
+          "endMs": 18190
+        },
+        {
+          "text": "marked",
+          "startMs": 18190,
+          "endMs": 18510
+        },
+        {
+          "text": "you",
+          "startMs": 18510,
+          "endMs": 18630
+        },
+        {
+          "text": "as",
+          "startMs": 18630,
+          "endMs": 18710
+        },
+        {
+          "text": "a",
+          "startMs": 18710,
+          "endMs": 18750
+        },
+        {
+          "text": "no-show.",
+          "startMs": 18750,
+          "endMs": 19390
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "rider",
+      "text": "I've been outside the main entrance since two o'clock, in a bright red wheelchair. I'm hard to miss.",
+      "direction": "frustrated",
+      "startMs": 19670,
+      "endMs": 26870,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 19670,
+          "endMs": 19870
+        },
+        {
+          "text": "been",
+          "startMs": 19870,
+          "endMs": 20070
+        },
+        {
+          "text": "outside",
+          "startMs": 20070,
+          "endMs": 20710
+        },
+        {
+          "text": "the",
+          "startMs": 20710,
+          "endMs": 20830
+        },
+        {
+          "text": "main",
+          "startMs": 20830,
+          "endMs": 21150
+        },
+        {
+          "text": "entrance",
+          "startMs": 21150,
+          "endMs": 21749
+        },
+        {
+          "text": "since",
+          "startMs": 21749,
+          "endMs": 22030
+        },
+        {
+          "text": "two",
+          "startMs": 22030,
+          "endMs": 22190
+        },
+        {
+          "text": "o'clock,",
+          "startMs": 22190,
+          "endMs": 22950
+        },
+        {
+          "text": "in",
+          "startMs": 22990,
+          "endMs": 23229
+        },
+        {
+          "text": "a",
+          "startMs": 23229,
+          "endMs": 23349
+        },
+        {
+          "text": "bright",
+          "startMs": 23349,
+          "endMs": 23750
+        },
+        {
+          "text": "red",
+          "startMs": 23750,
+          "endMs": 24030
+        },
+        {
+          "text": "wheelchair.",
+          "startMs": 24030,
+          "endMs": 24910
+        },
+        {
+          "text": "I'm",
+          "startMs": 25270,
+          "endMs": 25670
+        },
+        {
+          "text": "hard",
+          "startMs": 25670,
+          "endMs": 26110
+        },
+        {
+          "text": "to",
+          "startMs": 26110,
+          "endMs": 26270
+        },
+        {
+          "text": "miss.",
+          "startMs": 26270,
+          "endMs": 26870
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Hmm. It looks like he went to the north entrance. Could you have been at a different door?",
+      "startMs": 27150,
+      "endMs": 31350,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 27150,
+          "endMs": 27270
+        },
+        {
+          "text": "It",
+          "startMs": 27670,
+          "endMs": 27750
+        },
+        {
+          "text": "looks",
+          "startMs": 27750,
+          "endMs": 28030
+        },
+        {
+          "text": "like",
+          "startMs": 28030,
+          "endMs": 28190
+        },
+        {
+          "text": "he",
+          "startMs": 28190,
+          "endMs": 28270
+        },
+        {
+          "text": "went",
+          "startMs": 28270,
+          "endMs": 28430
+        },
+        {
+          "text": "to",
+          "startMs": 28430,
+          "endMs": 28550
+        },
+        {
+          "text": "the",
+          "startMs": 28550,
+          "endMs": 28670
+        },
+        {
+          "text": "north",
+          "startMs": 28670,
+          "endMs": 28909
+        },
+        {
+          "text": "entrance.",
+          "startMs": 28909,
+          "endMs": 29590
+        },
+        {
+          "text": "Could",
+          "startMs": 29869,
+          "endMs": 30070
+        },
+        {
+          "text": "you",
+          "startMs": 30070,
+          "endMs": 30189
+        },
+        {
+          "text": "have",
+          "startMs": 30189,
+          "endMs": 30349
+        },
+        {
+          "text": "been",
+          "startMs": 30349,
+          "endMs": 30510
+        },
+        {
+          "text": "at",
+          "startMs": 30510,
+          "endMs": 30590
+        },
+        {
+          "text": "a",
+          "startMs": 30590,
+          "endMs": 30630
+        },
+        {
+          "text": "different",
+          "startMs": 30630,
+          "endMs": 30990
+        },
+        {
+          "text": "door?",
+          "startMs": 30990,
+          "endMs": 31350
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "rider",
+      "text": "The booking says main entrance. I have the confirmation in front of me, and I'm happy to read you the number.",
+      "key": true,
+      "startMs": 31510,
+      "endMs": 38310,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 31510,
+          "endMs": 31710
+        },
+        {
+          "text": "booking",
+          "startMs": 31710,
+          "endMs": 32150
+        },
+        {
+          "text": "says",
+          "startMs": 32150,
+          "endMs": 32550
+        },
+        {
+          "text": "main",
+          "startMs": 32550,
+          "endMs": 32830
+        },
+        {
+          "text": "entrance.",
+          "startMs": 32830,
+          "endMs": 33629
+        },
+        {
+          "text": "I",
+          "startMs": 34109,
+          "endMs": 34310
+        },
+        {
+          "text": "have",
+          "startMs": 34310,
+          "endMs": 34550
+        },
+        {
+          "text": "the",
+          "startMs": 34550,
+          "endMs": 34669
+        },
+        {
+          "text": "confirmation",
+          "startMs": 34669,
+          "endMs": 35350
+        },
+        {
+          "text": "in",
+          "startMs": 35350,
+          "endMs": 35470
+        },
+        {
+          "text": "front",
+          "startMs": 35470,
+          "endMs": 35710
+        },
+        {
+          "text": "of",
+          "startMs": 35710,
+          "endMs": 35830
+        },
+        {
+          "text": "me,",
+          "startMs": 35830,
+          "endMs": 36190
+        },
+        {
+          "text": "and",
+          "startMs": 36190,
+          "endMs": 36470
+        },
+        {
+          "text": "I'm",
+          "startMs": 36470,
+          "endMs": 36670
+        },
+        {
+          "text": "happy",
+          "startMs": 36670,
+          "endMs": 37070
+        },
+        {
+          "text": "to",
+          "startMs": 37070,
+          "endMs": 37150
+        },
+        {
+          "text": "read",
+          "startMs": 37150,
+          "endMs": 37430
+        },
+        {
+          "text": "you",
+          "startMs": 37430,
+          "endMs": 37550
+        },
+        {
+          "text": "the",
+          "startMs": 37550,
+          "endMs": 37710
+        },
+        {
+          "text": "number.",
+          "startMs": 37710,
+          "endMs": 38310
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "No, you're right. I see it. That's our mistake, not yours. I'm really sorry.",
+      "startMs": 38270,
+      "endMs": 43030,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 38270,
+          "endMs": 38590
+        },
+        {
+          "text": "you're",
+          "startMs": 38590,
+          "endMs": 38830
+        },
+        {
+          "text": "right.",
+          "startMs": 38830,
+          "endMs": 39190
+        },
+        {
+          "text": "I",
+          "startMs": 39230,
+          "endMs": 39350
+        },
+        {
+          "text": "see",
+          "startMs": 39350,
+          "endMs": 39630
+        },
+        {
+          "text": "it.",
+          "startMs": 39630,
+          "endMs": 39870
+        },
+        {
+          "text": "That's",
+          "startMs": 39990,
+          "endMs": 40269
+        },
+        {
+          "text": "our",
+          "startMs": 40269,
+          "endMs": 40390
+        },
+        {
+          "text": "mistake,",
+          "startMs": 40390,
+          "endMs": 40950
+        },
+        {
+          "text": "not",
+          "startMs": 40990,
+          "endMs": 41189
+        },
+        {
+          "text": "yours.",
+          "startMs": 41189,
+          "endMs": 41790
+        },
+        {
+          "text": "I'm",
+          "startMs": 42069,
+          "endMs": 42229
+        },
+        {
+          "text": "really",
+          "startMs": 42229,
+          "endMs": 42550
+        },
+        {
+          "text": "sorry.",
+          "startMs": 42550,
+          "endMs": 43030
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "rider",
+      "text": "Thank you. So, first things first, how do I get home? My phone's at twelve percent, and it's getting cold.",
+      "startMs": 43110,
+      "endMs": 50350,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 43110,
+          "endMs": 43430
+        },
+        {
+          "text": "you.",
+          "startMs": 43430,
+          "endMs": 44070
+        },
+        {
+          "text": "So,",
+          "startMs": 44070,
+          "endMs": 44510
+        },
+        {
+          "text": "first",
+          "startMs": 44510,
+          "endMs": 44950
+        },
+        {
+          "text": "things",
+          "startMs": 44950,
+          "endMs": 45270
+        },
+        {
+          "text": "first,",
+          "startMs": 45270,
+          "endMs": 45909
+        },
+        {
+          "text": "how",
+          "startMs": 45909,
+          "endMs": 46190
+        },
+        {
+          "text": "do",
+          "startMs": 46190,
+          "endMs": 46310
+        },
+        {
+          "text": "I",
+          "startMs": 46310,
+          "endMs": 46389
+        },
+        {
+          "text": "get",
+          "startMs": 46389,
+          "endMs": 46590
+        },
+        {
+          "text": "home?",
+          "startMs": 46590,
+          "endMs": 47230
+        },
+        {
+          "text": "My",
+          "startMs": 47270,
+          "endMs": 47550
+        },
+        {
+          "text": "phone's",
+          "startMs": 47550,
+          "endMs": 47910
+        },
+        {
+          "text": "at",
+          "startMs": 47910,
+          "endMs": 47990
+        },
+        {
+          "text": "twelve",
+          "startMs": 47990,
+          "endMs": 48350
+        },
+        {
+          "text": "percent,",
+          "startMs": 48350,
+          "endMs": 48990
+        },
+        {
+          "text": "and",
+          "startMs": 49070,
+          "endMs": 49270
+        },
+        {
+          "text": "it's",
+          "startMs": 49270,
+          "endMs": 49430
+        },
+        {
+          "text": "getting",
+          "startMs": 49430,
+          "endMs": 49710
+        },
+        {
+          "text": "cold.",
+          "startMs": 49710,
+          "endMs": 50350
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "I can have a van there in about thirty-five minutes.",
+      "startMs": 50350,
+      "endMs": 52590,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 50350,
+          "endMs": 50470
+        },
+        {
+          "text": "can",
+          "startMs": 50470,
+          "endMs": 50550
+        },
+        {
+          "text": "have",
+          "startMs": 50550,
+          "endMs": 50710
+        },
+        {
+          "text": "a",
+          "startMs": 50710,
+          "endMs": 50790
+        },
+        {
+          "text": "van",
+          "startMs": 50790,
+          "endMs": 51030
+        },
+        {
+          "text": "there",
+          "startMs": 51030,
+          "endMs": 51230
+        },
+        {
+          "text": "in",
+          "startMs": 51230,
+          "endMs": 51310
+        },
+        {
+          "text": "about",
+          "startMs": 51310,
+          "endMs": 51550
+        },
+        {
+          "text": "thirty-five",
+          "startMs": 51550,
+          "endMs": 52070
+        },
+        {
+          "text": "minutes.",
+          "startMs": 52070,
+          "endMs": 52590
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "rider",
+      "text": "I've already waited an hour. Is there anything closer? A taxi with a ramp, for example, that your agency pays for?",
+      "key": true,
+      "startMs": 52697,
+      "endMs": 60816,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 52697,
+          "endMs": 52937
+        },
+        {
+          "text": "already",
+          "startMs": 52937,
+          "endMs": 53537
+        },
+        {
+          "text": "waited",
+          "startMs": 53537,
+          "endMs": 53977
+        },
+        {
+          "text": "an",
+          "startMs": 53977,
+          "endMs": 54217
+        },
+        {
+          "text": "hour.",
+          "startMs": 54257,
+          "endMs": 55137
+        },
+        {
+          "text": "Is",
+          "startMs": 55177,
+          "endMs": 55456
+        },
+        {
+          "text": "there",
+          "startMs": 55456,
+          "endMs": 55657
+        },
+        {
+          "text": "anything",
+          "startMs": 55657,
+          "endMs": 56016
+        },
+        {
+          "text": "closer?",
+          "startMs": 56016,
+          "endMs": 56897
+        },
+        {
+          "text": "A",
+          "startMs": 56937,
+          "endMs": 57137
+        },
+        {
+          "text": "taxi",
+          "startMs": 57137,
+          "endMs": 57577
+        },
+        {
+          "text": "with",
+          "startMs": 57577,
+          "endMs": 57777
+        },
+        {
+          "text": "a",
+          "startMs": 57777,
+          "endMs": 57857
+        },
+        {
+          "text": "ramp,",
+          "startMs": 57857,
+          "endMs": 58217
+        },
+        {
+          "text": "for",
+          "startMs": 58217,
+          "endMs": 58377
+        },
+        {
+          "text": "example,",
+          "startMs": 58377,
+          "endMs": 59217
+        },
+        {
+          "text": "that",
+          "startMs": 59217,
+          "endMs": 59417
+        },
+        {
+          "text": "your",
+          "startMs": 59417,
+          "endMs": 59577
+        },
+        {
+          "text": "agency",
+          "startMs": 59577,
+          "endMs": 60017
+        },
+        {
+          "text": "pays",
+          "startMs": 60017,
+          "endMs": 60297
+        },
+        {
+          "text": "for?",
+          "startMs": 60297,
+          "endMs": 60816
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "Let me ask my supervisor. Okay, good news. There's an accessible taxi eight minutes away, and there's no charge to you.",
+      "startMs": 60857,
+      "endMs": 68417,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 60857,
+          "endMs": 60937
+        },
+        {
+          "text": "me",
+          "startMs": 60937,
+          "endMs": 61017
+        },
+        {
+          "text": "ask",
+          "startMs": 61017,
+          "endMs": 61177
+        },
+        {
+          "text": "my",
+          "startMs": 61177,
+          "endMs": 61337
+        },
+        {
+          "text": "supervisor.",
+          "startMs": 61337,
+          "endMs": 62217
+        },
+        {
+          "text": "Okay,",
+          "startMs": 62417,
+          "endMs": 62937
+        },
+        {
+          "text": "good",
+          "startMs": 63297,
+          "endMs": 63576
+        },
+        {
+          "text": "news.",
+          "startMs": 63576,
+          "endMs": 64096
+        },
+        {
+          "text": "There's",
+          "startMs": 64257,
+          "endMs": 64536
+        },
+        {
+          "text": "an",
+          "startMs": 64536,
+          "endMs": 64616
+        },
+        {
+          "text": "accessible",
+          "startMs": 64616,
+          "endMs": 65137
+        },
+        {
+          "text": "taxi",
+          "startMs": 65137,
+          "endMs": 65577
+        },
+        {
+          "text": "eight",
+          "startMs": 65577,
+          "endMs": 65897
+        },
+        {
+          "text": "minutes",
+          "startMs": 65897,
+          "endMs": 66177
+        },
+        {
+          "text": "away,",
+          "startMs": 66177,
+          "endMs": 66897
+        },
+        {
+          "text": "and",
+          "startMs": 67137,
+          "endMs": 67257
+        },
+        {
+          "text": "there's",
+          "startMs": 67257,
+          "endMs": 67537
+        },
+        {
+          "text": "no",
+          "startMs": 67537,
+          "endMs": 67657
+        },
+        {
+          "text": "charge",
+          "startMs": 67657,
+          "endMs": 67977
+        },
+        {
+          "text": "to",
+          "startMs": 67977,
+          "endMs": 68057
+        },
+        {
+          "text": "you.",
+          "startMs": 68057,
+          "endMs": 68417
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "rider",
+      "text": "That's much better. Now, about that no-show. I've heard that people can lose their service if they get too many. I'd like it taken off my record.",
+      "startMs": 68457,
+      "endMs": 76976,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 68457,
+          "endMs": 68817
+        },
+        {
+          "text": "much",
+          "startMs": 68817,
+          "endMs": 69217
+        },
+        {
+          "text": "better.",
+          "startMs": 69217,
+          "endMs": 69777
+        },
+        {
+          "text": "Now,",
+          "startMs": 69817,
+          "endMs": 70297
+        },
+        {
+          "text": "about",
+          "startMs": 70337,
+          "endMs": 70656
+        },
+        {
+          "text": "that",
+          "startMs": 70656,
+          "endMs": 70857
+        },
+        {
+          "text": "no-show.",
+          "startMs": 70857,
+          "endMs": 71497
+        },
+        {
+          "text": "I've",
+          "startMs": 71857,
+          "endMs": 72097
+        },
+        {
+          "text": "heard",
+          "startMs": 72097,
+          "endMs": 72336
+        },
+        {
+          "text": "that",
+          "startMs": 72336,
+          "endMs": 72497
+        },
+        {
+          "text": "people",
+          "startMs": 72497,
+          "endMs": 72737
+        },
+        {
+          "text": "can",
+          "startMs": 72737,
+          "endMs": 72937
+        },
+        {
+          "text": "lose",
+          "startMs": 72937,
+          "endMs": 73137
+        },
+        {
+          "text": "their",
+          "startMs": 73137,
+          "endMs": 73337
+        },
+        {
+          "text": "service",
+          "startMs": 73337,
+          "endMs": 73817
+        },
+        {
+          "text": "if",
+          "startMs": 73817,
+          "endMs": 73937
+        },
+        {
+          "text": "they",
+          "startMs": 73937,
+          "endMs": 74097
+        },
+        {
+          "text": "get",
+          "startMs": 74097,
+          "endMs": 74257
+        },
+        {
+          "text": "too",
+          "startMs": 74257,
+          "endMs": 74457
+        },
+        {
+          "text": "many.",
+          "startMs": 74457,
+          "endMs": 75017
+        },
+        {
+          "text": "I'd",
+          "startMs": 75377,
+          "endMs": 75617
+        },
+        {
+          "text": "like",
+          "startMs": 75617,
+          "endMs": 75817
+        },
+        {
+          "text": "it",
+          "startMs": 75817,
+          "endMs": 75897
+        },
+        {
+          "text": "taken",
+          "startMs": 75897,
+          "endMs": 76137
+        },
+        {
+          "text": "off",
+          "startMs": 76137,
+          "endMs": 76257
+        },
+        {
+          "text": "my",
+          "startMs": 76257,
+          "endMs": 76456
+        },
+        {
+          "text": "record.",
+          "startMs": 76456,
+          "endMs": 76976
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "Absolutely. I'm removing it right now. I'll send you an email that says so.",
+      "startMs": 77017,
+      "endMs": 80856,
+      "words": [
+        {
+          "text": "Absolutely.",
+          "startMs": 77017,
+          "endMs": 77937
+        },
+        {
+          "text": "I'm",
+          "startMs": 77977,
+          "endMs": 78137
+        },
+        {
+          "text": "removing",
+          "startMs": 78137,
+          "endMs": 78537
+        },
+        {
+          "text": "it",
+          "startMs": 78537,
+          "endMs": 78617
+        },
+        {
+          "text": "right",
+          "startMs": 78617,
+          "endMs": 78857
+        },
+        {
+          "text": "now.",
+          "startMs": 78857,
+          "endMs": 79296
+        },
+        {
+          "text": "I'll",
+          "startMs": 79336,
+          "endMs": 79497
+        },
+        {
+          "text": "send",
+          "startMs": 79497,
+          "endMs": 79657
+        },
+        {
+          "text": "you",
+          "startMs": 79657,
+          "endMs": 79776
+        },
+        {
+          "text": "an",
+          "startMs": 79776,
+          "endMs": 79856
+        },
+        {
+          "text": "email",
+          "startMs": 79856,
+          "endMs": 80097
+        },
+        {
+          "text": "that",
+          "startMs": 80097,
+          "endMs": 80257
+        },
+        {
+          "text": "says",
+          "startMs": 80257,
+          "endMs": 80497
+        },
+        {
+          "text": "so.",
+          "startMs": 80497,
+          "endMs": 80856
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "rider",
+      "text": "And this is the third missed ride since September. I've kept a list, with dates and times. Who should I send it to?",
+      "key": true,
+      "startMs": 80963,
+      "endMs": 88843,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 80963,
+          "endMs": 81243
+        },
+        {
+          "text": "this",
+          "startMs": 81243,
+          "endMs": 81603
+        },
+        {
+          "text": "is",
+          "startMs": 81603,
+          "endMs": 81763
+        },
+        {
+          "text": "the",
+          "startMs": 81763,
+          "endMs": 82003
+        },
+        {
+          "text": "third",
+          "startMs": 82003,
+          "endMs": 82403
+        },
+        {
+          "text": "missed",
+          "startMs": 82403,
+          "endMs": 82683
+        },
+        {
+          "text": "ride",
+          "startMs": 82683,
+          "endMs": 83083
+        },
+        {
+          "text": "since",
+          "startMs": 83083,
+          "endMs": 83322
+        },
+        {
+          "text": "September.",
+          "startMs": 83322,
+          "endMs": 84282
+        },
+        {
+          "text": "I've",
+          "startMs": 84403,
+          "endMs": 84722
+        },
+        {
+          "text": "kept",
+          "startMs": 84722,
+          "endMs": 84963
+        },
+        {
+          "text": "a",
+          "startMs": 84963,
+          "endMs": 85003
+        },
+        {
+          "text": "list,",
+          "startMs": 85003,
+          "endMs": 85603
+        },
+        {
+          "text": "with",
+          "startMs": 85643,
+          "endMs": 85923
+        },
+        {
+          "text": "dates",
+          "startMs": 85963,
+          "endMs": 86283
+        },
+        {
+          "text": "and",
+          "startMs": 86283,
+          "endMs": 86403
+        },
+        {
+          "text": "times.",
+          "startMs": 86403,
+          "endMs": 87243
+        },
+        {
+          "text": "Who",
+          "startMs": 87563,
+          "endMs": 87763
+        },
+        {
+          "text": "should",
+          "startMs": 87763,
+          "endMs": 87963
+        },
+        {
+          "text": "I",
+          "startMs": 87963,
+          "endMs": 88043
+        },
+        {
+          "text": "send",
+          "startMs": 88043,
+          "endMs": 88323
+        },
+        {
+          "text": "it",
+          "startMs": 88323,
+          "endMs": 88403
+        },
+        {
+          "text": "to?",
+          "startMs": 88403,
+          "endMs": 88843
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "agent",
+      "text": "Three? That shouldn't be happening. I'll give you the address for formal complaints. To be honest, a list like that is the best thing you could send them. Your taxi is a green van, and I'll stay on the line until you see it.",
+      "startMs": 88883,
+      "endMs": 99843,
+      "words": [
+        {
+          "text": "Three?",
+          "startMs": 88883,
+          "endMs": 89443
+        },
+        {
+          "text": "That",
+          "startMs": 89603,
+          "endMs": 89843
+        },
+        {
+          "text": "shouldn't",
+          "startMs": 89843,
+          "endMs": 90203
+        },
+        {
+          "text": "be",
+          "startMs": 90203,
+          "endMs": 90283
+        },
+        {
+          "text": "happening.",
+          "startMs": 90283,
+          "endMs": 90803
+        },
+        {
+          "text": "I'll",
+          "startMs": 90882,
+          "endMs": 91043
+        },
+        {
+          "text": "give",
+          "startMs": 91043,
+          "endMs": 91202
+        },
+        {
+          "text": "you",
+          "startMs": 91202,
+          "endMs": 91322
+        },
+        {
+          "text": "the",
+          "startMs": 91322,
+          "endMs": 91443
+        },
+        {
+          "text": "address",
+          "startMs": 91443,
+          "endMs": 91802
+        },
+        {
+          "text": "for",
+          "startMs": 91802,
+          "endMs": 91923
+        },
+        {
+          "text": "formal",
+          "startMs": 91923,
+          "endMs": 92242
+        },
+        {
+          "text": "complaints.",
+          "startMs": 92242,
+          "endMs": 92923
+        },
+        {
+          "text": "To",
+          "startMs": 93123,
+          "endMs": 93283
+        },
+        {
+          "text": "be",
+          "startMs": 93283,
+          "endMs": 93443
+        },
+        {
+          "text": "honest,",
+          "startMs": 93443,
+          "endMs": 93923
+        },
+        {
+          "text": "a",
+          "startMs": 93923,
+          "endMs": 93963
+        },
+        {
+          "text": "list",
+          "startMs": 93963,
+          "endMs": 94243
+        },
+        {
+          "text": "like",
+          "startMs": 94243,
+          "endMs": 94443
+        },
+        {
+          "text": "that",
+          "startMs": 94443,
+          "endMs": 94643
+        },
+        {
+          "text": "is",
+          "startMs": 94643,
+          "endMs": 94763
+        },
+        {
+          "text": "the",
+          "startMs": 94763,
+          "endMs": 94883
+        },
+        {
+          "text": "best",
+          "startMs": 94883,
+          "endMs": 95123
+        },
+        {
+          "text": "thing",
+          "startMs": 95123,
+          "endMs": 95323
+        },
+        {
+          "text": "you",
+          "startMs": 95323,
+          "endMs": 95443
+        },
+        {
+          "text": "could",
+          "startMs": 95443,
+          "endMs": 95643
+        },
+        {
+          "text": "send",
+          "startMs": 95643,
+          "endMs": 95803
+        },
+        {
+          "text": "them.",
+          "startMs": 95803,
+          "endMs": 96243
+        },
+        {
+          "text": "Your",
+          "startMs": 96283,
+          "endMs": 96563
+        },
+        {
+          "text": "taxi",
+          "startMs": 96563,
+          "endMs": 96922
+        },
+        {
+          "text": "is",
+          "startMs": 96922,
+          "endMs": 97042
+        },
+        {
+          "text": "a",
+          "startMs": 97042,
+          "endMs": 97123
+        },
+        {
+          "text": "green",
+          "startMs": 97123,
+          "endMs": 97443
+        },
+        {
+          "text": "van,",
+          "startMs": 97443,
+          "endMs": 97922
+        },
+        {
+          "text": "and",
+          "startMs": 98002,
+          "endMs": 98162
+        },
+        {
+          "text": "I'll",
+          "startMs": 98162,
+          "endMs": 98322
+        },
+        {
+          "text": "stay",
+          "startMs": 98322,
+          "endMs": 98562
+        },
+        {
+          "text": "on",
+          "startMs": 98562,
+          "endMs": 98643
+        },
+        {
+          "text": "the",
+          "startMs": 98643,
+          "endMs": 98763
+        },
+        {
+          "text": "line",
+          "startMs": 98763,
+          "endMs": 99043
+        },
+        {
+          "text": "until",
+          "startMs": 99043,
+          "endMs": 99242
+        },
+        {
+          "text": "you",
+          "startMs": 99242,
+          "endMs": 99363
+        },
+        {
+          "text": "see",
+          "startMs": 99363,
+          "endMs": 99603
+        },
+        {
+          "text": "it.",
+          "startMs": 99603,
+          "endMs": 99843
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "rider",
+      "text": "Good, because I don't want another apology. I want the rides to come. I have a job, a daughter and a choir that starts at six.",
+      "key": true,
+      "startMs": 100097,
+      "endMs": 109176,
+      "words": [
+        {
+          "text": "Good,",
+          "startMs": 100097,
+          "endMs": 100737
+        },
+        {
+          "text": "because",
+          "startMs": 100777,
+          "endMs": 101217
+        },
+        {
+          "text": "I",
+          "startMs": 101217,
+          "endMs": 101457
+        },
+        {
+          "text": "don't",
+          "startMs": 101457,
+          "endMs": 101657
+        },
+        {
+          "text": "want",
+          "startMs": 101657,
+          "endMs": 101816
+        },
+        {
+          "text": "another",
+          "startMs": 101816,
+          "endMs": 102176
+        },
+        {
+          "text": "apology.",
+          "startMs": 102176,
+          "endMs": 103176
+        },
+        {
+          "text": "I",
+          "startMs": 103297,
+          "endMs": 103457
+        },
+        {
+          "text": "want",
+          "startMs": 103457,
+          "endMs": 103696
+        },
+        {
+          "text": "the",
+          "startMs": 103696,
+          "endMs": 103857
+        },
+        {
+          "text": "rides",
+          "startMs": 103857,
+          "endMs": 104257
+        },
+        {
+          "text": "to",
+          "startMs": 104257,
+          "endMs": 104377
+        },
+        {
+          "text": "come.",
+          "startMs": 104377,
+          "endMs": 104857
+        },
+        {
+          "text": "I",
+          "startMs": 105137,
+          "endMs": 105297
+        },
+        {
+          "text": "have",
+          "startMs": 105297,
+          "endMs": 105497
+        },
+        {
+          "text": "a",
+          "startMs": 105497,
+          "endMs": 105537
+        },
+        {
+          "text": "job,",
+          "startMs": 105537,
+          "endMs": 106057
+        },
+        {
+          "text": "a",
+          "startMs": 106097,
+          "endMs": 106257
+        },
+        {
+          "text": "daughter",
+          "startMs": 106257,
+          "endMs": 106897
+        },
+        {
+          "text": "and",
+          "startMs": 106937,
+          "endMs": 107257
+        },
+        {
+          "text": "a",
+          "startMs": 107257,
+          "endMs": 107297
+        },
+        {
+          "text": "choir",
+          "startMs": 107297,
+          "endMs": 107816
+        },
+        {
+          "text": "that",
+          "startMs": 107816,
+          "endMs": 107976
+        },
+        {
+          "text": "starts",
+          "startMs": 107976,
+          "endMs": 108336
+        },
+        {
+          "text": "at",
+          "startMs": 108336,
+          "endMs": 108457
+        },
+        {
+          "text": "six.",
+          "startMs": 108457,
+          "endMs": 109176
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Report a missed service with facts",
+    "Suggest a solution",
+    "Follow up on a repeated problem"
+  ],
+  "preListening": [
+    "How easy is it to use a wheelchair in your city?",
+    "What do you do when an apology isn't enough?"
+  ],
+  "opinions": [
+    "Good service should be a right, not a favor.",
+    "Complaining politely gets better results.",
+    "Most buildings are easy for everyone to use."
+  ],
+  "vocabulary": [
+    {
+      "term": "scheduled",
+      "meaning": "Planned for a certain time.",
+      "example": "I had a pickup scheduled for two fifteen, and it's now ten past three.",
+      "kind": "word"
+    },
+    {
+      "term": "no-show",
+      "meaning": "A person who doesn't come to an appointment.",
+      "example": "It says here that the driver arrived at two twenty and marked you as a no-show.",
+      "kind": "word"
+    },
+    {
+      "term": "entrance",
+      "meaning": "The door or place where you go in.",
+      "example": "I've been outside the main entrance since two o'clock, in a bright red wheelchair.",
+      "kind": "word"
+    },
+    {
+      "term": "confirmation",
+      "meaning": "A message showing that a plan is set.",
+      "example": "I have the confirmation in front of me, and I'm happy to read you the number.",
+      "kind": "word"
+    },
+    {
+      "term": "ramp",
+      "meaning": "A sloping path used in place of steps.",
+      "example": "A taxi with a ramp, for example, that your agency pays for?",
+      "kind": "word"
+    },
+    {
+      "term": "agency",
+      "meaning": "An office that provides a service, often a public one.",
+      "example": "A taxi with a ramp, for example, that your agency pays for?",
+      "kind": "word"
+    },
+    {
+      "term": "supervisor",
+      "meaning": "A person in charge of other workers.",
+      "example": "Let me ask my supervisor.",
+      "kind": "word"
+    },
+    {
+      "term": "accessible",
+      "meaning": "Easy for people with disabilities to use.",
+      "example": "Accessible transit, Kelvin speaking.",
+      "kind": "word"
+    },
+    {
+      "term": "record",
+      "meaning": "Saved information about a person.",
+      "example": "I'd like it taken off my record.",
+      "kind": "word"
+    },
+    {
+      "term": "formal",
+      "meaning": "Official.",
+      "example": "I'll give you the address for formal complaints.",
+      "kind": "word"
+    },
+    {
+      "term": "complaints",
+      "meaning": "Statements that something is not right.",
+      "example": "I'll give you the address for formal complaints.",
+      "kind": "word"
+    },
+    {
+      "term": "hard to miss",
+      "meaning": "Very easy to see.",
+      "example": "I'm hard to miss.",
+      "kind": "idiom"
+    },
+    {
+      "term": "first things first",
+      "meaning": "Let's deal with the most important thing now.",
+      "example": "So, first things first, how do I get home?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why didn't the driver find Joanna?",
+      "choices": [
+        "He went to the wrong entrance",
+        "She was late",
+        "She was inside",
+        "The weather was bad"
+      ],
+      "answer": 0,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "What does she want to solve first?",
+      "choices": [
+        "The complaint",
+        "Getting home",
+        "Her record",
+        "Her phone bill"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "Why does the no-show matter to her?",
+      "choices": [
+        "She has to pay for it",
+        "It changes her address",
+        "Too many could cost her the service",
+        "It makes the taxi late"
+      ],
+      "answer": 2,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "What evidence has she collected?",
+      "choices": [
+        "Photos of drivers",
+        "Letters from her doctor",
+        "Recordings of calls",
+        "A list of missed rides with dates"
+      ],
+      "answer": 3,
+      "lineId": "l14"
+    },
+    {
+      "id": "q5",
+      "question": "A company admits a mistake and says sorry. You still need a solution. What do you say?",
+      "choices": [
+        "It's fine. Don't do anything.",
+        "You're all useless.",
+        "Thank you. So, first things first, how do I get home?"
+      ],
+      "answer": 2,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Suggest the solution",
+      "body": "Joanna doesn't wait to be offered a taxi. She names what would help and who should pay.",
+      "lineId": "l10"
+    },
+    {
+      "title": "One list beats ten calls",
+      "body": "Dates, times and places show a pattern. US transit officials also advise riders to keep a log of missed trips.",
+      "lineId": "l14"
+    },
+    {
+      "title": "Talking about wheelchairs",
+      "body": "Most people say \"wheelchair user\" or \"she uses a wheelchair\". Speak to the person directly, not to someone with them.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Practice: \"First things first, how do I…?\"",
+    "Report a problem with a time, a place and a number."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your afternoon.",
+    "keyPoints": [
+      "waited an hour at the main entrance",
+      "driver went to the wrong door",
+      "free accessible taxi",
+      "third missed ride since September"
+    ]
+  },
+  "investigation": [
+    "Look at one building you know and check for ramps and elevators.",
+    "Find out how to report a problem with buses in your town."
+  ],
+  "related": [
+    "parking-ticket-appeal",
+    "benefits-appeal"
+  ],
+  "durationMs": 109147
+}

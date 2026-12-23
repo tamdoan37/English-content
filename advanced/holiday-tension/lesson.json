@@ -1,0 +1,1787 @@
+{
+  "id": "holiday-tension",
+  "title": "Not at the Table",
+  "level": "advanced",
+  "topicId": "celebrations",
+  "summary": "A family dinner heats up, and the hostess finds a way to cool it down.",
+  "sceneKey": "diner_booth",
+  "scene": {
+    "description": "A long holiday table with candles, too many chairs and one empty pie dish."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "hostess",
+      "name": "Bernadette",
+      "voice": "en-US-JennyNeural",
+      "role": "Hostess"
+    },
+    {
+      "id": "uncle",
+      "name": "Uncle Ray",
+      "voice": "en-US-GuyNeural",
+      "role": "Uncle"
+    },
+    {
+      "id": "niece",
+      "name": "Kira",
+      "voice": "en-US-AriaNeural",
+      "role": "Niece"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "uncle",
+      "text": "All I'm saying is that anybody who voted for that man can't have read a newspaper in ten years.",
+      "startMs": 30,
+      "endMs": 4710,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 30,
+          "endMs": 270
+        },
+        {
+          "text": "I'm",
+          "startMs": 270,
+          "endMs": 390
+        },
+        {
+          "text": "saying",
+          "startMs": 390,
+          "endMs": 750
+        },
+        {
+          "text": "is",
+          "startMs": 750,
+          "endMs": 830
+        },
+        {
+          "text": "that",
+          "startMs": 830,
+          "endMs": 1030
+        },
+        {
+          "text": "anybody",
+          "startMs": 1030,
+          "endMs": 1510
+        },
+        {
+          "text": "who",
+          "startMs": 1510,
+          "endMs": 1670
+        },
+        {
+          "text": "voted",
+          "startMs": 1670,
+          "endMs": 1990
+        },
+        {
+          "text": "for",
+          "startMs": 1990,
+          "endMs": 2110
+        },
+        {
+          "text": "that",
+          "startMs": 2110,
+          "endMs": 2309
+        },
+        {
+          "text": "man",
+          "startMs": 2309,
+          "endMs": 2630
+        },
+        {
+          "text": "can't",
+          "startMs": 2630,
+          "endMs": 2949
+        },
+        {
+          "text": "have",
+          "startMs": 2949,
+          "endMs": 3150
+        },
+        {
+          "text": "read",
+          "startMs": 3150,
+          "endMs": 3309
+        },
+        {
+          "text": "a",
+          "startMs": 3309,
+          "endMs": 3349
+        },
+        {
+          "text": "newspaper",
+          "startMs": 3349,
+          "endMs": 3909
+        },
+        {
+          "text": "in",
+          "startMs": 3909,
+          "endMs": 3989
+        },
+        {
+          "text": "ten",
+          "startMs": 3989,
+          "endMs": 4230
+        },
+        {
+          "text": "years.",
+          "startMs": 4230,
+          "endMs": 4710
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "niece",
+      "text": "Uncle Ray, I voted for him. I'm sitting right here, and I read three newspapers a day.",
+      "direction": "frustrated",
+      "startMs": 4910,
+      "endMs": 11110,
+      "words": [
+        {
+          "text": "Uncle",
+          "startMs": 4910,
+          "endMs": 5270
+        },
+        {
+          "text": "Ray,",
+          "startMs": 5270,
+          "endMs": 5830
+        },
+        {
+          "text": "I",
+          "startMs": 5870,
+          "endMs": 6070
+        },
+        {
+          "text": "voted",
+          "startMs": 6070,
+          "endMs": 6390
+        },
+        {
+          "text": "for",
+          "startMs": 6390,
+          "endMs": 6550
+        },
+        {
+          "text": "him.",
+          "startMs": 6550,
+          "endMs": 7310
+        },
+        {
+          "text": "I'm",
+          "startMs": 7350,
+          "endMs": 7629
+        },
+        {
+          "text": "sitting",
+          "startMs": 7629,
+          "endMs": 7990
+        },
+        {
+          "text": "right",
+          "startMs": 7990,
+          "endMs": 8269
+        },
+        {
+          "text": "here,",
+          "startMs": 8269,
+          "endMs": 8749
+        },
+        {
+          "text": "and",
+          "startMs": 8789,
+          "endMs": 8950
+        },
+        {
+          "text": "I",
+          "startMs": 8950,
+          "endMs": 9110
+        },
+        {
+          "text": "read",
+          "startMs": 9110,
+          "endMs": 9510
+        },
+        {
+          "text": "three",
+          "startMs": 9510,
+          "endMs": 9910
+        },
+        {
+          "text": "newspapers",
+          "startMs": 9910,
+          "endMs": 10510
+        },
+        {
+          "text": "a",
+          "startMs": 10510,
+          "endMs": 10550
+        },
+        {
+          "text": "day.",
+          "startMs": 10550,
+          "endMs": 11110
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "uncle",
+      "text": "Well, then you're reading the wrong ones.",
+      "startMs": 10990,
+      "endMs": 13030,
+      "words": [
+        {
+          "text": "Well,",
+          "startMs": 10990,
+          "endMs": 11310
+        },
+        {
+          "text": "then",
+          "startMs": 11390,
+          "endMs": 11550
+        },
+        {
+          "text": "you're",
+          "startMs": 11550,
+          "endMs": 11790
+        },
+        {
+          "text": "reading",
+          "startMs": 11790,
+          "endMs": 12070
+        },
+        {
+          "text": "the",
+          "startMs": 12070,
+          "endMs": 12190
+        },
+        {
+          "text": "wrong",
+          "startMs": 12190,
+          "endMs": 12430
+        },
+        {
+          "text": "ones.",
+          "startMs": 12430,
+          "endMs": 13030
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "hostess",
+      "text": "Okay, let me stop you both there, before the potatoes get cold and somebody says something they can't take back.",
+      "key": true,
+      "startMs": 12990,
+      "endMs": 19990,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 12990,
+          "endMs": 13430
+        },
+        {
+          "text": "let",
+          "startMs": 13430,
+          "endMs": 13670
+        },
+        {
+          "text": "me",
+          "startMs": 13670,
+          "endMs": 13830
+        },
+        {
+          "text": "stop",
+          "startMs": 13830,
+          "endMs": 14190
+        },
+        {
+          "text": "you",
+          "startMs": 14190,
+          "endMs": 14350
+        },
+        {
+          "text": "both",
+          "startMs": 14350,
+          "endMs": 14590
+        },
+        {
+          "text": "there,",
+          "startMs": 14590,
+          "endMs": 14989
+        },
+        {
+          "text": "before",
+          "startMs": 14989,
+          "endMs": 15349
+        },
+        {
+          "text": "the",
+          "startMs": 15349,
+          "endMs": 15470
+        },
+        {
+          "text": "potatoes",
+          "startMs": 15470,
+          "endMs": 15990
+        },
+        {
+          "text": "get",
+          "startMs": 15990,
+          "endMs": 16190
+        },
+        {
+          "text": "cold",
+          "startMs": 16190,
+          "endMs": 16749
+        },
+        {
+          "text": "and",
+          "startMs": 16749,
+          "endMs": 17430
+        },
+        {
+          "text": "somebody",
+          "startMs": 17470,
+          "endMs": 17950
+        },
+        {
+          "text": "says",
+          "startMs": 17950,
+          "endMs": 18230
+        },
+        {
+          "text": "something",
+          "startMs": 18230,
+          "endMs": 18670
+        },
+        {
+          "text": "they",
+          "startMs": 18670,
+          "endMs": 18830
+        },
+        {
+          "text": "can't",
+          "startMs": 18830,
+          "endMs": 19190
+        },
+        {
+          "text": "take",
+          "startMs": 19190,
+          "endMs": 19350
+        },
+        {
+          "text": "back.",
+          "startMs": 19350,
+          "endMs": 19990
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "niece",
+      "text": "He started it, Aunt Bernie. He does it every single year.",
+      "startMs": 19923,
+      "endMs": 24283,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 19923,
+          "endMs": 20203
+        },
+        {
+          "text": "started",
+          "startMs": 20203,
+          "endMs": 20643
+        },
+        {
+          "text": "it,",
+          "startMs": 20643,
+          "endMs": 21043
+        },
+        {
+          "text": "Aunt",
+          "startMs": 21123,
+          "endMs": 21403
+        },
+        {
+          "text": "Bernie.",
+          "startMs": 21403,
+          "endMs": 21883
+        },
+        {
+          "text": "He",
+          "startMs": 22123,
+          "endMs": 22362
+        },
+        {
+          "text": "does",
+          "startMs": 22362,
+          "endMs": 22603
+        },
+        {
+          "text": "it",
+          "startMs": 22603,
+          "endMs": 22802
+        },
+        {
+          "text": "every",
+          "startMs": 22842,
+          "endMs": 23242
+        },
+        {
+          "text": "single",
+          "startMs": 23242,
+          "endMs": 23643
+        },
+        {
+          "text": "year.",
+          "startMs": 23643,
+          "endMs": 24283
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "hostess",
+      "text": "I know, and I'm not asking you to agree. You both care about this country, and you both get loud about it. You're more alike than you think.",
+      "key": true,
+      "startMs": 24163,
+      "endMs": 33083,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 24163,
+          "endMs": 24283
+        },
+        {
+          "text": "know,",
+          "startMs": 24283,
+          "endMs": 24763
+        },
+        {
+          "text": "and",
+          "startMs": 24803,
+          "endMs": 25243
+        },
+        {
+          "text": "I'm",
+          "startMs": 25283,
+          "endMs": 25443
+        },
+        {
+          "text": "not",
+          "startMs": 25443,
+          "endMs": 25563
+        },
+        {
+          "text": "asking",
+          "startMs": 25563,
+          "endMs": 25923
+        },
+        {
+          "text": "you",
+          "startMs": 25923,
+          "endMs": 26043
+        },
+        {
+          "text": "to",
+          "startMs": 26043,
+          "endMs": 26162
+        },
+        {
+          "text": "agree.",
+          "startMs": 26162,
+          "endMs": 27042
+        },
+        {
+          "text": "You",
+          "startMs": 27122,
+          "endMs": 27403
+        },
+        {
+          "text": "both",
+          "startMs": 27403,
+          "endMs": 27643
+        },
+        {
+          "text": "care",
+          "startMs": 27643,
+          "endMs": 27922
+        },
+        {
+          "text": "about",
+          "startMs": 27922,
+          "endMs": 28122
+        },
+        {
+          "text": "this",
+          "startMs": 28122,
+          "endMs": 28323
+        },
+        {
+          "text": "country,",
+          "startMs": 28323,
+          "endMs": 29003
+        },
+        {
+          "text": "and",
+          "startMs": 29043,
+          "endMs": 29203
+        },
+        {
+          "text": "you",
+          "startMs": 29203,
+          "endMs": 29403
+        },
+        {
+          "text": "both",
+          "startMs": 29403,
+          "endMs": 29723
+        },
+        {
+          "text": "get",
+          "startMs": 29723,
+          "endMs": 29963
+        },
+        {
+          "text": "loud",
+          "startMs": 29963,
+          "endMs": 30203
+        },
+        {
+          "text": "about",
+          "startMs": 30203,
+          "endMs": 30523
+        },
+        {
+          "text": "it.",
+          "startMs": 30523,
+          "endMs": 31083
+        },
+        {
+          "text": "You're",
+          "startMs": 31163,
+          "endMs": 31483
+        },
+        {
+          "text": "more",
+          "startMs": 31483,
+          "endMs": 31803
+        },
+        {
+          "text": "alike",
+          "startMs": 31803,
+          "endMs": 32123
+        },
+        {
+          "text": "than",
+          "startMs": 32123,
+          "endMs": 32282
+        },
+        {
+          "text": "you",
+          "startMs": 32282,
+          "endMs": 32442
+        },
+        {
+          "text": "think.",
+          "startMs": 32442,
+          "endMs": 33083
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "uncle",
+      "text": "That's a terrible thing to say to a young woman.",
+      "direction": "laughing",
+      "startMs": 33097,
+      "endMs": 35496,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 33097,
+          "endMs": 33417
+        },
+        {
+          "text": "a",
+          "startMs": 33417,
+          "endMs": 33457
+        },
+        {
+          "text": "terrible",
+          "startMs": 33457,
+          "endMs": 34017
+        },
+        {
+          "text": "thing",
+          "startMs": 34017,
+          "endMs": 34217
+        },
+        {
+          "text": "to",
+          "startMs": 34217,
+          "endMs": 34297
+        },
+        {
+          "text": "say",
+          "startMs": 34297,
+          "endMs": 34617
+        },
+        {
+          "text": "to",
+          "startMs": 34617,
+          "endMs": 34737
+        },
+        {
+          "text": "a",
+          "startMs": 34737,
+          "endMs": 34817
+        },
+        {
+          "text": "young",
+          "startMs": 34817,
+          "endMs": 35096
+        },
+        {
+          "text": "woman.",
+          "startMs": 35096,
+          "endMs": 35496
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "hostess",
+      "text": "Ray, you just called half the table stupid. I don't think you meant it that way, but that's how it landed.",
+      "startMs": 35497,
+      "endMs": 41857,
+      "words": [
+        {
+          "text": "Ray,",
+          "startMs": 35497,
+          "endMs": 35937
+        },
+        {
+          "text": "you",
+          "startMs": 35937,
+          "endMs": 36137
+        },
+        {
+          "text": "just",
+          "startMs": 36137,
+          "endMs": 36377
+        },
+        {
+          "text": "called",
+          "startMs": 36377,
+          "endMs": 36697
+        },
+        {
+          "text": "half",
+          "startMs": 36697,
+          "endMs": 37017
+        },
+        {
+          "text": "the",
+          "startMs": 37017,
+          "endMs": 37137
+        },
+        {
+          "text": "table",
+          "startMs": 37137,
+          "endMs": 37457
+        },
+        {
+          "text": "stupid.",
+          "startMs": 37457,
+          "endMs": 38456
+        },
+        {
+          "text": "I",
+          "startMs": 38737,
+          "endMs": 38816
+        },
+        {
+          "text": "don't",
+          "startMs": 38816,
+          "endMs": 39017
+        },
+        {
+          "text": "think",
+          "startMs": 39017,
+          "endMs": 39217
+        },
+        {
+          "text": "you",
+          "startMs": 39217,
+          "endMs": 39336
+        },
+        {
+          "text": "meant",
+          "startMs": 39336,
+          "endMs": 39577
+        },
+        {
+          "text": "it",
+          "startMs": 39577,
+          "endMs": 39657
+        },
+        {
+          "text": "that",
+          "startMs": 39657,
+          "endMs": 39897
+        },
+        {
+          "text": "way,",
+          "startMs": 39897,
+          "endMs": 40297
+        },
+        {
+          "text": "but",
+          "startMs": 40297,
+          "endMs": 40577
+        },
+        {
+          "text": "that's",
+          "startMs": 40577,
+          "endMs": 41097
+        },
+        {
+          "text": "how",
+          "startMs": 41097,
+          "endMs": 41217
+        },
+        {
+          "text": "it",
+          "startMs": 41217,
+          "endMs": 41297
+        },
+        {
+          "text": "landed.",
+          "startMs": 41297,
+          "endMs": 41857
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "uncle",
+      "text": "I didn't say stupid. Fine. I went too far. I'm sorry, Kira.",
+      "direction": "sighing",
+      "startMs": 41897,
+      "endMs": 46337,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 41897,
+          "endMs": 41977
+        },
+        {
+          "text": "didn't",
+          "startMs": 41977,
+          "endMs": 42217
+        },
+        {
+          "text": "say",
+          "startMs": 42217,
+          "endMs": 42377
+        },
+        {
+          "text": "stupid.",
+          "startMs": 42377,
+          "endMs": 43097
+        },
+        {
+          "text": "Fine.",
+          "startMs": 43217,
+          "endMs": 43896
+        },
+        {
+          "text": "I",
+          "startMs": 44057,
+          "endMs": 44137
+        },
+        {
+          "text": "went",
+          "startMs": 44137,
+          "endMs": 44336
+        },
+        {
+          "text": "too",
+          "startMs": 44336,
+          "endMs": 44537
+        },
+        {
+          "text": "far.",
+          "startMs": 44537,
+          "endMs": 45176
+        },
+        {
+          "text": "I'm",
+          "startMs": 45296,
+          "endMs": 45457
+        },
+        {
+          "text": "sorry,",
+          "startMs": 45457,
+          "endMs": 45856
+        },
+        {
+          "text": "Kira.",
+          "startMs": 45856,
+          "endMs": 46337
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "niece",
+      "text": "Thank you. For what it's worth, I'd actually like to know why you feel so strongly. Just not while I'm holding a fork.",
+      "startMs": 46417,
+      "endMs": 53537,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 46417,
+          "endMs": 46777
+        },
+        {
+          "text": "you.",
+          "startMs": 46777,
+          "endMs": 47057
+        },
+        {
+          "text": "For",
+          "startMs": 47057,
+          "endMs": 47257
+        },
+        {
+          "text": "what",
+          "startMs": 47257,
+          "endMs": 47457
+        },
+        {
+          "text": "it's",
+          "startMs": 47457,
+          "endMs": 47617
+        },
+        {
+          "text": "worth,",
+          "startMs": 47617,
+          "endMs": 48417
+        },
+        {
+          "text": "I'd",
+          "startMs": 48497,
+          "endMs": 48736
+        },
+        {
+          "text": "actually",
+          "startMs": 48736,
+          "endMs": 49256
+        },
+        {
+          "text": "like",
+          "startMs": 49256,
+          "endMs": 49497
+        },
+        {
+          "text": "to",
+          "startMs": 49497,
+          "endMs": 49576
+        },
+        {
+          "text": "know",
+          "startMs": 49576,
+          "endMs": 49817
+        },
+        {
+          "text": "why",
+          "startMs": 49817,
+          "endMs": 50017
+        },
+        {
+          "text": "you",
+          "startMs": 50017,
+          "endMs": 50176
+        },
+        {
+          "text": "feel",
+          "startMs": 50176,
+          "endMs": 50457
+        },
+        {
+          "text": "so",
+          "startMs": 50457,
+          "endMs": 50697
+        },
+        {
+          "text": "strongly.",
+          "startMs": 50697,
+          "endMs": 51457
+        },
+        {
+          "text": "Just",
+          "startMs": 51497,
+          "endMs": 51857
+        },
+        {
+          "text": "not",
+          "startMs": 51857,
+          "endMs": 52057
+        },
+        {
+          "text": "while",
+          "startMs": 52057,
+          "endMs": 52257
+        },
+        {
+          "text": "I'm",
+          "startMs": 52257,
+          "endMs": 52417
+        },
+        {
+          "text": "holding",
+          "startMs": 52417,
+          "endMs": 52777
+        },
+        {
+          "text": "a",
+          "startMs": 52777,
+          "endMs": 52817
+        },
+        {
+          "text": "fork.",
+          "startMs": 52817,
+          "endMs": 53537
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "uncle",
+      "text": "The plant closed. That's why. Forty years of my friends, out in one afternoon. So I hear certain promises, and I see red.",
+      "startMs": 53417,
+      "endMs": 61257,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 53417,
+          "endMs": 53577
+        },
+        {
+          "text": "plant",
+          "startMs": 53577,
+          "endMs": 53817
+        },
+        {
+          "text": "closed.",
+          "startMs": 53817,
+          "endMs": 54417
+        },
+        {
+          "text": "That's",
+          "startMs": 54657,
+          "endMs": 54897
+        },
+        {
+          "text": "why.",
+          "startMs": 54897,
+          "endMs": 55537
+        },
+        {
+          "text": "Forty",
+          "startMs": 55977,
+          "endMs": 56336
+        },
+        {
+          "text": "years",
+          "startMs": 56336,
+          "endMs": 56617
+        },
+        {
+          "text": "of",
+          "startMs": 56617,
+          "endMs": 56696
+        },
+        {
+          "text": "my",
+          "startMs": 56696,
+          "endMs": 56897
+        },
+        {
+          "text": "friends,",
+          "startMs": 56897,
+          "endMs": 57256
+        },
+        {
+          "text": "out",
+          "startMs": 57256,
+          "endMs": 57457
+        },
+        {
+          "text": "in",
+          "startMs": 57457,
+          "endMs": 57537
+        },
+        {
+          "text": "one",
+          "startMs": 57537,
+          "endMs": 57737
+        },
+        {
+          "text": "afternoon.",
+          "startMs": 57737,
+          "endMs": 58417
+        },
+        {
+          "text": "So",
+          "startMs": 58537,
+          "endMs": 58777
+        },
+        {
+          "text": "I",
+          "startMs": 58777,
+          "endMs": 58857
+        },
+        {
+          "text": "hear",
+          "startMs": 58857,
+          "endMs": 59137
+        },
+        {
+          "text": "certain",
+          "startMs": 59137,
+          "endMs": 59417
+        },
+        {
+          "text": "promises,",
+          "startMs": 59417,
+          "endMs": 60177
+        },
+        {
+          "text": "and",
+          "startMs": 60217,
+          "endMs": 60457
+        },
+        {
+          "text": "I",
+          "startMs": 60457,
+          "endMs": 60497
+        },
+        {
+          "text": "see",
+          "startMs": 60497,
+          "endMs": 60777
+        },
+        {
+          "text": "red.",
+          "startMs": 60777,
+          "endMs": 61257
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "niece",
+      "text": "I didn't know that was behind it. You never said so. You just yell at the television.",
+      "key": true,
+      "startMs": 61323,
+      "endMs": 66643,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 61323,
+          "endMs": 61483
+        },
+        {
+          "text": "didn't",
+          "startMs": 61483,
+          "endMs": 61803
+        },
+        {
+          "text": "know",
+          "startMs": 61803,
+          "endMs": 61963
+        },
+        {
+          "text": "that",
+          "startMs": 61963,
+          "endMs": 62123
+        },
+        {
+          "text": "was",
+          "startMs": 62123,
+          "endMs": 62243
+        },
+        {
+          "text": "behind",
+          "startMs": 62243,
+          "endMs": 62523
+        },
+        {
+          "text": "it.",
+          "startMs": 62523,
+          "endMs": 62843
+        },
+        {
+          "text": "You",
+          "startMs": 62883,
+          "endMs": 63123
+        },
+        {
+          "text": "never",
+          "startMs": 63123,
+          "endMs": 63483
+        },
+        {
+          "text": "said",
+          "startMs": 63483,
+          "endMs": 63722
+        },
+        {
+          "text": "so.",
+          "startMs": 63722,
+          "endMs": 64403
+        },
+        {
+          "text": "You",
+          "startMs": 64523,
+          "endMs": 64803
+        },
+        {
+          "text": "just",
+          "startMs": 64803,
+          "endMs": 65122
+        },
+        {
+          "text": "yell",
+          "startMs": 65122,
+          "endMs": 65523
+        },
+        {
+          "text": "at",
+          "startMs": 65523,
+          "endMs": 65643
+        },
+        {
+          "text": "the",
+          "startMs": 65643,
+          "endMs": 65763
+        },
+        {
+          "text": "television.",
+          "startMs": 65763,
+          "endMs": 66643
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "uncle",
+      "text": "The television never asks me a question.",
+      "startMs": 66643,
+      "endMs": 68763,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 66643,
+          "endMs": 66763
+        },
+        {
+          "text": "television",
+          "startMs": 66763,
+          "endMs": 67283
+        },
+        {
+          "text": "never",
+          "startMs": 67283,
+          "endMs": 67563
+        },
+        {
+          "text": "asks",
+          "startMs": 67563,
+          "endMs": 67843
+        },
+        {
+          "text": "me",
+          "startMs": 67843,
+          "endMs": 68003
+        },
+        {
+          "text": "a",
+          "startMs": 68003,
+          "endMs": 68043
+        },
+        {
+          "text": "question.",
+          "startMs": 68043,
+          "endMs": 68763
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "hostess",
+      "text": "Then here's my rule. No politics until the dishes are done. After that, anyone who still wants to argue can do it on the porch, with a blanket.",
+      "key": true,
+      "startMs": 68777,
+      "endMs": 77697,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 68777,
+          "endMs": 69297
+        },
+        {
+          "text": "here's",
+          "startMs": 69457,
+          "endMs": 69857
+        },
+        {
+          "text": "my",
+          "startMs": 69857,
+          "endMs": 70057
+        },
+        {
+          "text": "rule.",
+          "startMs": 70057,
+          "endMs": 70537
+        },
+        {
+          "text": "No",
+          "startMs": 70776,
+          "endMs": 71056
+        },
+        {
+          "text": "politics",
+          "startMs": 71056,
+          "endMs": 71656
+        },
+        {
+          "text": "until",
+          "startMs": 71656,
+          "endMs": 71897
+        },
+        {
+          "text": "the",
+          "startMs": 71897,
+          "endMs": 72017
+        },
+        {
+          "text": "dishes",
+          "startMs": 72017,
+          "endMs": 72337
+        },
+        {
+          "text": "are",
+          "startMs": 72337,
+          "endMs": 72457
+        },
+        {
+          "text": "done.",
+          "startMs": 72457,
+          "endMs": 72977
+        },
+        {
+          "text": "After",
+          "startMs": 73297,
+          "endMs": 73657
+        },
+        {
+          "text": "that,",
+          "startMs": 73657,
+          "endMs": 74177
+        },
+        {
+          "text": "anyone",
+          "startMs": 74177,
+          "endMs": 74697
+        },
+        {
+          "text": "who",
+          "startMs": 74697,
+          "endMs": 74817
+        },
+        {
+          "text": "still",
+          "startMs": 74817,
+          "endMs": 75057
+        },
+        {
+          "text": "wants",
+          "startMs": 75057,
+          "endMs": 75257
+        },
+        {
+          "text": "to",
+          "startMs": 75257,
+          "endMs": 75337
+        },
+        {
+          "text": "argue",
+          "startMs": 75337,
+          "endMs": 75777
+        },
+        {
+          "text": "can",
+          "startMs": 75777,
+          "endMs": 75977
+        },
+        {
+          "text": "do",
+          "startMs": 75977,
+          "endMs": 76137
+        },
+        {
+          "text": "it",
+          "startMs": 76137,
+          "endMs": 76217
+        },
+        {
+          "text": "on",
+          "startMs": 76217,
+          "endMs": 76297
+        },
+        {
+          "text": "the",
+          "startMs": 76297,
+          "endMs": 76417
+        },
+        {
+          "text": "porch,",
+          "startMs": 76417,
+          "endMs": 77056
+        },
+        {
+          "text": "with",
+          "startMs": 77056,
+          "endMs": 77257
+        },
+        {
+          "text": "a",
+          "startMs": 77257,
+          "endMs": 77296
+        },
+        {
+          "text": "blanket.",
+          "startMs": 77296,
+          "endMs": 77697
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "niece",
+      "text": "Deal. Uncle Ray, I'll wash, you dry, and you can tell me about the plant. I promise not to interrupt for five whole minutes.",
+      "key": true,
+      "startMs": 77790,
+      "endMs": 86670,
+      "words": [
+        {
+          "text": "Deal.",
+          "startMs": 77790,
+          "endMs": 78350
+        },
+        {
+          "text": "Uncle",
+          "startMs": 78510,
+          "endMs": 78870
+        },
+        {
+          "text": "Ray,",
+          "startMs": 78870,
+          "endMs": 79510
+        },
+        {
+          "text": "I'll",
+          "startMs": 79590,
+          "endMs": 79870
+        },
+        {
+          "text": "wash,",
+          "startMs": 79870,
+          "endMs": 80549
+        },
+        {
+          "text": "you",
+          "startMs": 80549,
+          "endMs": 80790
+        },
+        {
+          "text": "dry,",
+          "startMs": 80790,
+          "endMs": 81430
+        },
+        {
+          "text": "and",
+          "startMs": 81509,
+          "endMs": 81669
+        },
+        {
+          "text": "you",
+          "startMs": 81669,
+          "endMs": 81790
+        },
+        {
+          "text": "can",
+          "startMs": 81790,
+          "endMs": 81950
+        },
+        {
+          "text": "tell",
+          "startMs": 81950,
+          "endMs": 82190
+        },
+        {
+          "text": "me",
+          "startMs": 82190,
+          "endMs": 82270
+        },
+        {
+          "text": "about",
+          "startMs": 82270,
+          "endMs": 82510
+        },
+        {
+          "text": "the",
+          "startMs": 82510,
+          "endMs": 82630
+        },
+        {
+          "text": "plant.",
+          "startMs": 82630,
+          "endMs": 83190
+        },
+        {
+          "text": "I",
+          "startMs": 83670,
+          "endMs": 83910
+        },
+        {
+          "text": "promise",
+          "startMs": 83910,
+          "endMs": 84390
+        },
+        {
+          "text": "not",
+          "startMs": 84390,
+          "endMs": 84590
+        },
+        {
+          "text": "to",
+          "startMs": 84590,
+          "endMs": 84670
+        },
+        {
+          "text": "interrupt",
+          "startMs": 84670,
+          "endMs": 85150
+        },
+        {
+          "text": "for",
+          "startMs": 85150,
+          "endMs": 85310
+        },
+        {
+          "text": "five",
+          "startMs": 85310,
+          "endMs": 85789
+        },
+        {
+          "text": "whole",
+          "startMs": 85789,
+          "endMs": 86069
+        },
+        {
+          "text": "minutes.",
+          "startMs": 86069,
+          "endMs": 86670
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "uncle",
+      "text": "Five minutes? In this family? That would be a record. Pass me the potatoes.",
+      "direction": "warm",
+      "startMs": 86750,
+      "endMs": 91790,
+      "words": [
+        {
+          "text": "Five",
+          "startMs": 86750,
+          "endMs": 86990
+        },
+        {
+          "text": "minutes?",
+          "startMs": 86990,
+          "endMs": 87550
+        },
+        {
+          "text": "In",
+          "startMs": 87670,
+          "endMs": 87910
+        },
+        {
+          "text": "this",
+          "startMs": 87910,
+          "endMs": 88110
+        },
+        {
+          "text": "family?",
+          "startMs": 88110,
+          "endMs": 88630
+        },
+        {
+          "text": "That",
+          "startMs": 88950,
+          "endMs": 89109
+        },
+        {
+          "text": "would",
+          "startMs": 89109,
+          "endMs": 89310
+        },
+        {
+          "text": "be",
+          "startMs": 89310,
+          "endMs": 89390
+        },
+        {
+          "text": "a",
+          "startMs": 89390,
+          "endMs": 89470
+        },
+        {
+          "text": "record.",
+          "startMs": 89470,
+          "endMs": 90069
+        },
+        {
+          "text": "Pass",
+          "startMs": 90589,
+          "endMs": 90870
+        },
+        {
+          "text": "me",
+          "startMs": 90870,
+          "endMs": 90990
+        },
+        {
+          "text": "the",
+          "startMs": 90990,
+          "endMs": 91110
+        },
+        {
+          "text": "potatoes.",
+          "startMs": 91110,
+          "endMs": 91790
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Calm down an argument",
+    "Tell someone how their words sounded",
+    "Move a hard talk to a better time"
+  ],
+  "preListening": [
+    "What subjects cause trouble at family dinners?",
+    "Who keeps the peace in your family?"
+  ],
+  "opinions": [
+    "Families should never talk about politics.",
+    "It's possible to love someone and disagree about everything.",
+    "A good host stays out of arguments."
+  ],
+  "vocabulary": [
+    {
+      "term": "voted",
+      "meaning": "Chose someone in an election.",
+      "example": "All I'm saying is that anybody who voted for that man can't have read a newspaper in ten years.",
+      "kind": "word"
+    },
+    {
+      "term": "take back",
+      "meaning": "Say that you didn't mean something you said.",
+      "example": "Okay, let me stop you both there, before the potatoes get cold and somebody says something they can't take back.",
+      "kind": "phrase"
+    },
+    {
+      "term": "alike",
+      "meaning": "Similar.",
+      "example": "You're more alike than you think.",
+      "kind": "word"
+    },
+    {
+      "term": "stupid",
+      "meaning": "Not smart; an unkind word.",
+      "example": "Ray, you just called half the table stupid.",
+      "kind": "word"
+    },
+    {
+      "term": "plant",
+      "meaning": "A large factory.",
+      "example": "The plant closed.",
+      "kind": "word"
+    },
+    {
+      "term": "promises",
+      "meaning": "Things people say they will certainly do.",
+      "example": "So I hear certain promises, and I see red.",
+      "kind": "word"
+    },
+    {
+      "term": "yell",
+      "meaning": "Shout loudly.",
+      "example": "You just yell at the television.",
+      "kind": "word"
+    },
+    {
+      "term": "argue",
+      "meaning": "Disagree with strong words.",
+      "example": "After that, anyone who still wants to argue can do it on the porch, with a blanket.",
+      "kind": "word"
+    },
+    {
+      "term": "porch",
+      "meaning": "A covered area outside a front door.",
+      "example": "After that, anyone who still wants to argue can do it on the porch, with a blanket.",
+      "kind": "word"
+    },
+    {
+      "term": "interrupt",
+      "meaning": "Start talking while another person is talking.",
+      "example": "I promise not to interrupt for five whole minutes.",
+      "kind": "word"
+    },
+    {
+      "term": "record",
+      "meaning": "The best result ever.",
+      "example": "That would be a record.",
+      "kind": "word"
+    },
+    {
+      "term": "went too far",
+      "meaning": "Said or did more than was acceptable.",
+      "example": "I went too far.",
+      "kind": "idiom"
+    },
+    {
+      "term": "see red",
+      "meaning": "Suddenly become very angry.",
+      "example": "So I hear certain promises, and I see red.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Bernadette do first?",
+      "choices": [
+        "Takes a side",
+        "Leaves the room",
+        "Serves pie",
+        "Stops the argument"
+      ],
+      "answer": 3,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "What does she tell Ray?",
+      "choices": [
+        "His words sounded like an insult",
+        "His facts were correct",
+        "He should leave",
+        "He should vote differently"
+      ],
+      "answer": 0,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "Why does Ray feel so strongly?",
+      "choices": [
+        "He lost an election",
+        "His friends lost their jobs",
+        "He works for a newspaper",
+        "He dislikes his niece"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "What rule does she make?",
+      "choices": [
+        "No talking at dinner",
+        "Only Kira can speak",
+        "No politics until the dishes are done",
+        "Everyone must agree"
+      ],
+      "answer": 2,
+      "lineId": "l14"
+    },
+    {
+      "id": "q5",
+      "question": "Two guests are starting to argue at your table. How do you step in?",
+      "choices": [
+        "Let me stop you both there, before somebody says something they can't take back.",
+        "Louder, please!",
+        "You're both wrong, and I'm right."
+      ],
+      "answer": 0,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"That's how it landed\"",
+      "body": "This phrase separates what someone meant from how it felt. It gives the person a chance to apologize.",
+      "lineId": "l8"
+    },
+    {
+      "title": "Ask why, later",
+      "body": "\"I'd like to know why you feel so strongly, just not now\" closes the fight but keeps the conversation open.",
+      "lineId": "l10"
+    },
+    {
+      "title": "A clear rule",
+      "body": "A small, funny rule that applies to everyone is easier to accept than \"Stop it.\"",
+      "lineId": "l14"
+    }
+  ],
+  "postListening": [
+    "Practice: \"I don't think you meant it that way, but that's how it landed.\"",
+    "Make one funny rule for a family dinner."
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the dinner.",
+    "keyPoints": [
+      "argued about politics",
+      "Aunt Bernie stopped it",
+      "the plant closed and his friends lost their jobs",
+      "talking while they wash the dishes"
+    ]
+  },
+  "investigation": [
+    "Ask an older person about an event that changed their opinions.",
+    "Notice how a talk show host stops people from interrupting."
+  ],
+  "related": [
+    "agreeing-to-disagree",
+    "meeting-the-parents"
+  ],
+  "durationMs": 91787
+}

@@ -1,0 +1,740 @@
+{
+  "id": "weather-chat",
+  "title": "Cold Enough for You?",
+  "level": "beginner",
+  "topicId": "nature-pets",
+  "summary": "Two neighbors talk about the weather while they wait for the elevator.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "The entrance of an apartment building on a freezing morning."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "man",
+      "name": "Frank",
+      "voice": "en-US-GuyNeural",
+      "role": "Neighbor"
+    },
+    {
+      "id": "woman",
+      "name": "Ximena",
+      "voice": "en-US-JennyNeural",
+      "role": "Neighbor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "man",
+      "text": "Good morning! Cold enough for you?",
+      "startMs": 30,
+      "endMs": 1830,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 30,
+          "endMs": 190
+        },
+        {
+          "text": "morning!",
+          "startMs": 190,
+          "endMs": 830
+        },
+        {
+          "text": "Cold",
+          "startMs": 870,
+          "endMs": 1150
+        },
+        {
+          "text": "enough",
+          "startMs": 1150,
+          "endMs": 1390
+        },
+        {
+          "text": "for",
+          "startMs": 1390,
+          "endMs": 1590
+        },
+        {
+          "text": "you?",
+          "startMs": 1590,
+          "endMs": 1830
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "woman",
+      "text": "Good morning! Yes, it's freezing out there!",
+      "key": true,
+      "startMs": 2447,
+      "endMs": 5927,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 2447,
+          "endMs": 2647
+        },
+        {
+          "text": "morning!",
+          "startMs": 2647,
+          "endMs": 3407
+        },
+        {
+          "text": "Yes,",
+          "startMs": 3687,
+          "endMs": 4287
+        },
+        {
+          "text": "it's",
+          "startMs": 4327,
+          "endMs": 4647
+        },
+        {
+          "text": "freezing",
+          "startMs": 4647,
+          "endMs": 5286
+        },
+        {
+          "text": "out",
+          "startMs": 5286,
+          "endMs": 5406
+        },
+        {
+          "text": "there!",
+          "startMs": 5406,
+          "endMs": 5927
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "man",
+      "text": "I know! They say it's going to snow tonight.",
+      "startMs": 6463,
+      "endMs": 9503,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 6463,
+          "endMs": 6583
+        },
+        {
+          "text": "know!",
+          "startMs": 6583,
+          "endMs": 7463
+        },
+        {
+          "text": "They",
+          "startMs": 7503,
+          "endMs": 7823
+        },
+        {
+          "text": "say",
+          "startMs": 7823,
+          "endMs": 8143
+        },
+        {
+          "text": "it's",
+          "startMs": 8143,
+          "endMs": 8303
+        },
+        {
+          "text": "going",
+          "startMs": 8303,
+          "endMs": 8543
+        },
+        {
+          "text": "to",
+          "startMs": 8543,
+          "endMs": 8663
+        },
+        {
+          "text": "snow",
+          "startMs": 8663,
+          "endMs": 8983
+        },
+        {
+          "text": "tonight.",
+          "startMs": 8983,
+          "endMs": 9503
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "woman",
+      "text": "Really? How much?",
+      "startMs": 10080,
+      "endMs": 11960,
+      "words": [
+        {
+          "text": "Really?",
+          "startMs": 10080,
+          "endMs": 10720
+        },
+        {
+          "text": "How",
+          "startMs": 11000,
+          "endMs": 11240
+        },
+        {
+          "text": "much?",
+          "startMs": 11240,
+          "endMs": 11960
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "man",
+      "text": "About six inches. Do you have a good coat?",
+      "startMs": 12450,
+      "endMs": 14690,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 12450,
+          "endMs": 12730
+        },
+        {
+          "text": "six",
+          "startMs": 12730,
+          "endMs": 13010
+        },
+        {
+          "text": "inches.",
+          "startMs": 13010,
+          "endMs": 13610
+        },
+        {
+          "text": "Do",
+          "startMs": 13770,
+          "endMs": 13890
+        },
+        {
+          "text": "you",
+          "startMs": 13890,
+          "endMs": 14010
+        },
+        {
+          "text": "have",
+          "startMs": 14010,
+          "endMs": 14170
+        },
+        {
+          "text": "a",
+          "startMs": 14170,
+          "endMs": 14210
+        },
+        {
+          "text": "good",
+          "startMs": 14210,
+          "endMs": 14370
+        },
+        {
+          "text": "coat?",
+          "startMs": 14370,
+          "endMs": 14690
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "woman",
+      "text": "I do, but I need warmer gloves. My fingers hurt!",
+      "key": true,
+      "startMs": 15267,
+      "endMs": 19387,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 15267,
+          "endMs": 15467
+        },
+        {
+          "text": "do,",
+          "startMs": 15467,
+          "endMs": 15947
+        },
+        {
+          "text": "but",
+          "startMs": 15947,
+          "endMs": 16307
+        },
+        {
+          "text": "I",
+          "startMs": 16307,
+          "endMs": 16467
+        },
+        {
+          "text": "need",
+          "startMs": 16467,
+          "endMs": 16707
+        },
+        {
+          "text": "warmer",
+          "startMs": 16707,
+          "endMs": 17027
+        },
+        {
+          "text": "gloves.",
+          "startMs": 17027,
+          "endMs": 17666
+        },
+        {
+          "text": "My",
+          "startMs": 18106,
+          "endMs": 18186
+        },
+        {
+          "text": "fingers",
+          "startMs": 18226,
+          "endMs": 18747
+        },
+        {
+          "text": "hurt!",
+          "startMs": 18747,
+          "endMs": 19387
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "man",
+      "text": "Try two pairs, one on top of the other. It works.",
+      "startMs": 19950,
+      "endMs": 23110,
+      "words": [
+        {
+          "text": "Try",
+          "startMs": 19950,
+          "endMs": 20190
+        },
+        {
+          "text": "two",
+          "startMs": 20190,
+          "endMs": 20390
+        },
+        {
+          "text": "pairs,",
+          "startMs": 20390,
+          "endMs": 20950
+        },
+        {
+          "text": "one",
+          "startMs": 21030,
+          "endMs": 21310
+        },
+        {
+          "text": "on",
+          "startMs": 21310,
+          "endMs": 21390
+        },
+        {
+          "text": "top",
+          "startMs": 21390,
+          "endMs": 21590
+        },
+        {
+          "text": "of",
+          "startMs": 21590,
+          "endMs": 21670
+        },
+        {
+          "text": "the",
+          "startMs": 21670,
+          "endMs": 21830
+        },
+        {
+          "text": "other.",
+          "startMs": 21830,
+          "endMs": 22269
+        },
+        {
+          "text": "It",
+          "startMs": 22470,
+          "endMs": 22630
+        },
+        {
+          "text": "works.",
+          "startMs": 22630,
+          "endMs": 23110
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "woman",
+      "text": "Good idea, thanks. Is it always this cold in January?",
+      "key": true,
+      "startMs": 23700,
+      "endMs": 28100,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 23700,
+          "endMs": 23900
+        },
+        {
+          "text": "idea,",
+          "startMs": 23900,
+          "endMs": 24340
+        },
+        {
+          "text": "thanks.",
+          "startMs": 24340,
+          "endMs": 24980
+        },
+        {
+          "text": "Is",
+          "startMs": 25420,
+          "endMs": 25660
+        },
+        {
+          "text": "it",
+          "startMs": 25660,
+          "endMs": 25780
+        },
+        {
+          "text": "always",
+          "startMs": 25780,
+          "endMs": 26340
+        },
+        {
+          "text": "this",
+          "startMs": 26340,
+          "endMs": 26579
+        },
+        {
+          "text": "cold",
+          "startMs": 26579,
+          "endMs": 27099
+        },
+        {
+          "text": "in",
+          "startMs": 27099,
+          "endMs": 27300
+        },
+        {
+          "text": "January?",
+          "startMs": 27300,
+          "endMs": 28100
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "man",
+      "text": "Usually. But the summers here are beautiful.",
+      "startMs": 28650,
+      "endMs": 31170,
+      "words": [
+        {
+          "text": "Usually.",
+          "startMs": 28650,
+          "endMs": 29370
+        },
+        {
+          "text": "But",
+          "startMs": 29450,
+          "endMs": 29610
+        },
+        {
+          "text": "the",
+          "startMs": 29610,
+          "endMs": 29770
+        },
+        {
+          "text": "summers",
+          "startMs": 29770,
+          "endMs": 30090
+        },
+        {
+          "text": "here",
+          "startMs": 30090,
+          "endMs": 30410
+        },
+        {
+          "text": "are",
+          "startMs": 30410,
+          "endMs": 30530
+        },
+        {
+          "text": "beautiful.",
+          "startMs": 30530,
+          "endMs": 31170
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "woman",
+      "text": "I can't wait for summer!",
+      "startMs": 31733,
+      "endMs": 33613,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 31733,
+          "endMs": 31933
+        },
+        {
+          "text": "can't",
+          "startMs": 31933,
+          "endMs": 32493
+        },
+        {
+          "text": "wait",
+          "startMs": 32493,
+          "endMs": 32893
+        },
+        {
+          "text": "for",
+          "startMs": 32893,
+          "endMs": 33053
+        },
+        {
+          "text": "summer!",
+          "startMs": 33053,
+          "endMs": 33613
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "man",
+      "text": "Me neither. Here's the elevator. Stay warm!",
+      "direction": "laughing",
+      "startMs": 34150,
+      "endMs": 37109,
+      "words": [
+        {
+          "text": "Me",
+          "startMs": 34150,
+          "endMs": 34310
+        },
+        {
+          "text": "neither.",
+          "startMs": 34310,
+          "endMs": 34950
+        },
+        {
+          "text": "Here's",
+          "startMs": 35070,
+          "endMs": 35390
+        },
+        {
+          "text": "the",
+          "startMs": 35390,
+          "endMs": 35510
+        },
+        {
+          "text": "elevator.",
+          "startMs": 35510,
+          "endMs": 36190
+        },
+        {
+          "text": "Stay",
+          "startMs": 36270,
+          "endMs": 36670
+        },
+        {
+          "text": "warm!",
+          "startMs": 36670,
+          "endMs": 37109
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "woman",
+      "text": "You too! Have a good day.",
+      "key": true,
+      "startMs": 37633,
+      "endMs": 39513,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 37633,
+          "endMs": 37833
+        },
+        {
+          "text": "too!",
+          "startMs": 37833,
+          "endMs": 38393
+        },
+        {
+          "text": "Have",
+          "startMs": 38433,
+          "endMs": 38673
+        },
+        {
+          "text": "a",
+          "startMs": 38673,
+          "endMs": 38753
+        },
+        {
+          "text": "good",
+          "startMs": 38753,
+          "endMs": 38913
+        },
+        {
+          "text": "day.",
+          "startMs": 38913,
+          "endMs": 39513
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Start small talk about the weather",
+    "Agree with a comment",
+    "Say a friendly goodbye"
+  ],
+  "preListening": [
+    "What's the weather like today where you are?",
+    "Do people talk about the weather in your language?"
+  ],
+  "opinions": [
+    "Winter is better than summer.",
+    "Talking about the weather is boring.",
+    "It's nice to talk to neighbors in the elevator."
+  ],
+  "vocabulary": [
+    {
+      "term": "freezing",
+      "meaning": "Very, very cold.",
+      "example": "Yes, it's freezing out there!",
+      "kind": "word"
+    },
+    {
+      "term": "snow",
+      "meaning": "Soft white ice that falls from the sky.",
+      "example": "They say it's going to snow tonight.",
+      "kind": "word"
+    },
+    {
+      "term": "inches",
+      "meaning": "Small units of length; one is about two and a half centimeters.",
+      "example": "About six inches.",
+      "kind": "word"
+    },
+    {
+      "term": "coat",
+      "meaning": "Something warm you wear outside.",
+      "example": "Do you have a good coat?",
+      "kind": "word"
+    },
+    {
+      "term": "gloves",
+      "meaning": "Warm covers for your hands.",
+      "example": "I do, but I need warmer gloves.",
+      "kind": "word"
+    },
+    {
+      "term": "elevator",
+      "meaning": "A machine that carries people up and down in a building.",
+      "example": "Here's the elevator.",
+      "kind": "word"
+    },
+    {
+      "term": "Cold enough for you",
+      "meaning": "A friendly joke about very cold weather.",
+      "example": "Cold enough for you?",
+      "kind": "idiom"
+    },
+    {
+      "term": "Stay warm",
+      "meaning": "A friendly goodbye on a cold day.",
+      "example": "Stay warm!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is going to happen tonight?",
+      "choices": [
+        "It's going to rain",
+        "It's going to snow",
+        "It will get warmer",
+        "The elevator will stop"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What does Ximena need?",
+      "choices": [
+        "A new coat",
+        "A hat",
+        "Warmer gloves",
+        "Boots"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What does Frank say about the summers?",
+      "choices": [
+        "They're too hot",
+        "They're short",
+        "They're rainy",
+        "They're beautiful"
+      ],
+      "answer": 3,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "A neighbor smiles and says, \"Cold enough for you?\" What do you say?",
+      "choices": [
+        "No, I want more cold, please.",
+        "I live on the third floor.",
+        "Yes, it's freezing out there!"
+      ],
+      "answer": 2,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "A question that isn't a question",
+      "body": "\"Cold enough for you?\" is a joke and a way to say hello. Just agree: \"It's freezing!\"",
+      "lineId": "l1"
+    },
+    {
+      "title": "Weather is easy small talk",
+      "body": "In an elevator or a line, the weather is the safest subject. Two or three sentences are enough.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Make a comment about today's weather to one person.",
+    "Practice: \"It's freezing!\", \"It's so hot!\" and \"What a beautiful day!\""
+  ],
+  "retell": {
+    "prompt": "Tell someone at work about the weather.",
+    "keyPoints": [
+      "freezing this morning",
+      "six inches of snow tonight",
+      "need warmer gloves",
+      "the summers are beautiful"
+    ]
+  },
+  "investigation": [
+    "Check tomorrow's weather in English.",
+    "Learn five weather words you don't know."
+  ],
+  "related": [
+    "nice-to-meet-you",
+    "got-to-run"
+  ],
+  "nextChallenge": "snow-day",
+  "durationMs": 39423
+}

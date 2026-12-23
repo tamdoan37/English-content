@@ -1,0 +1,1291 @@
+{
+  "id": "unemployment-call",
+  "title": "Applying After a Layoff",
+  "level": "intermediate",
+  "topicId": "money-services",
+  "summary": "A worker who lost a job applies for benefits by phone.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A kitchen table with a notebook, a phone and cold coffee."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "agent",
+      "name": "Ms. Beckett",
+      "voice": "en-US-AriaNeural",
+      "role": "Claims Agent"
+    },
+    {
+      "id": "worker",
+      "name": "Tomasz",
+      "voice": "en-US-DavisNeural",
+      "role": "Applicant"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Thank you for waiting. Are you calling to start a new claim?",
+      "startMs": 70,
+      "endMs": 3190,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 70,
+          "endMs": 390
+        },
+        {
+          "text": "you",
+          "startMs": 390,
+          "endMs": 510
+        },
+        {
+          "text": "for",
+          "startMs": 510,
+          "endMs": 670
+        },
+        {
+          "text": "waiting.",
+          "startMs": 670,
+          "endMs": 1350
+        },
+        {
+          "text": "Are",
+          "startMs": 1390,
+          "endMs": 1590
+        },
+        {
+          "text": "you",
+          "startMs": 1590,
+          "endMs": 1710
+        },
+        {
+          "text": "calling",
+          "startMs": 1710,
+          "endMs": 2029
+        },
+        {
+          "text": "to",
+          "startMs": 2029,
+          "endMs": 2110
+        },
+        {
+          "text": "start",
+          "startMs": 2110,
+          "endMs": 2389
+        },
+        {
+          "text": "a",
+          "startMs": 2389,
+          "endMs": 2429
+        },
+        {
+          "text": "new",
+          "startMs": 2429,
+          "endMs": 2630
+        },
+        {
+          "text": "claim?",
+          "startMs": 2630,
+          "endMs": 3190
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "worker",
+      "text": "Yes. I was laid off last Friday, and I've never done this before.",
+      "key": true,
+      "startMs": 3860,
+      "endMs": 8460,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 3860,
+          "endMs": 4580
+        },
+        {
+          "text": "I",
+          "startMs": 4700,
+          "endMs": 4820
+        },
+        {
+          "text": "was",
+          "startMs": 4820,
+          "endMs": 5020
+        },
+        {
+          "text": "laid",
+          "startMs": 5020,
+          "endMs": 5300
+        },
+        {
+          "text": "off",
+          "startMs": 5300,
+          "endMs": 5540
+        },
+        {
+          "text": "last",
+          "startMs": 5540,
+          "endMs": 5860
+        },
+        {
+          "text": "Friday,",
+          "startMs": 5860,
+          "endMs": 6420
+        },
+        {
+          "text": "and",
+          "startMs": 6420,
+          "endMs": 6659
+        },
+        {
+          "text": "I've",
+          "startMs": 6659,
+          "endMs": 6900
+        },
+        {
+          "text": "never",
+          "startMs": 6900,
+          "endMs": 7260
+        },
+        {
+          "text": "done",
+          "startMs": 7260,
+          "endMs": 7500
+        },
+        {
+          "text": "this",
+          "startMs": 7500,
+          "endMs": 7699
+        },
+        {
+          "text": "before.",
+          "startMs": 7699,
+          "endMs": 8460
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "I'm sorry to hear that. I'll walk you through it. Who was your last employer?",
+      "startMs": 8970,
+      "endMs": 13570,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 8970,
+          "endMs": 9210
+        },
+        {
+          "text": "sorry",
+          "startMs": 9210,
+          "endMs": 9570
+        },
+        {
+          "text": "to",
+          "startMs": 9570,
+          "endMs": 9650
+        },
+        {
+          "text": "hear",
+          "startMs": 9650,
+          "endMs": 9890
+        },
+        {
+          "text": "that.",
+          "startMs": 9890,
+          "endMs": 10450
+        },
+        {
+          "text": "I'll",
+          "startMs": 10530,
+          "endMs": 10730
+        },
+        {
+          "text": "walk",
+          "startMs": 10730,
+          "endMs": 10970
+        },
+        {
+          "text": "you",
+          "startMs": 10970,
+          "endMs": 11090
+        },
+        {
+          "text": "through",
+          "startMs": 11090,
+          "endMs": 11410
+        },
+        {
+          "text": "it.",
+          "startMs": 11410,
+          "endMs": 11849
+        },
+        {
+          "text": "Who",
+          "startMs": 11930,
+          "endMs": 12169
+        },
+        {
+          "text": "was",
+          "startMs": 12169,
+          "endMs": 12329
+        },
+        {
+          "text": "your",
+          "startMs": 12329,
+          "endMs": 12490
+        },
+        {
+          "text": "last",
+          "startMs": 12490,
+          "endMs": 12769
+        },
+        {
+          "text": "employer?",
+          "startMs": 12769,
+          "endMs": 13570
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "worker",
+      "text": "Northside Furniture. I worked in the warehouse for almost four years.",
+      "startMs": 14040,
+      "endMs": 19040,
+      "words": [
+        {
+          "text": "Northside",
+          "startMs": 14040,
+          "endMs": 14920
+        },
+        {
+          "text": "Furniture.",
+          "startMs": 14920,
+          "endMs": 15920
+        },
+        {
+          "text": "I",
+          "startMs": 16040,
+          "endMs": 16279
+        },
+        {
+          "text": "worked",
+          "startMs": 16279,
+          "endMs": 16560
+        },
+        {
+          "text": "in",
+          "startMs": 16560,
+          "endMs": 16640
+        },
+        {
+          "text": "the",
+          "startMs": 16640,
+          "endMs": 16759
+        },
+        {
+          "text": "warehouse",
+          "startMs": 16759,
+          "endMs": 17319
+        },
+        {
+          "text": "for",
+          "startMs": 17319,
+          "endMs": 17480
+        },
+        {
+          "text": "almost",
+          "startMs": 17480,
+          "endMs": 17919
+        },
+        {
+          "text": "four",
+          "startMs": 17919,
+          "endMs": 18360
+        },
+        {
+          "text": "years.",
+          "startMs": 18360,
+          "endMs": 19040
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Do you know the exact dates?",
+      "startMs": 19790,
+      "endMs": 21590,
+      "words": [
+        {
+          "text": "Do",
+          "startMs": 19790,
+          "endMs": 19950
+        },
+        {
+          "text": "you",
+          "startMs": 19950,
+          "endMs": 20110
+        },
+        {
+          "text": "know",
+          "startMs": 20110,
+          "endMs": 20310
+        },
+        {
+          "text": "the",
+          "startMs": 20310,
+          "endMs": 20430
+        },
+        {
+          "text": "exact",
+          "startMs": 20430,
+          "endMs": 20950
+        },
+        {
+          "text": "dates?",
+          "startMs": 20950,
+          "endMs": 21590
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "worker",
+      "text": "I started on March third, and my last day was the eleventh of this month.",
+      "key": true,
+      "startMs": 22340,
+      "endMs": 26900,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 22340,
+          "endMs": 22540
+        },
+        {
+          "text": "started",
+          "startMs": 22540,
+          "endMs": 22940
+        },
+        {
+          "text": "on",
+          "startMs": 22940,
+          "endMs": 23100
+        },
+        {
+          "text": "March",
+          "startMs": 23100,
+          "endMs": 23420
+        },
+        {
+          "text": "third,",
+          "startMs": 23420,
+          "endMs": 23940
+        },
+        {
+          "text": "and",
+          "startMs": 23980,
+          "endMs": 24180
+        },
+        {
+          "text": "my",
+          "startMs": 24180,
+          "endMs": 24340
+        },
+        {
+          "text": "last",
+          "startMs": 24340,
+          "endMs": 24700
+        },
+        {
+          "text": "day",
+          "startMs": 24700,
+          "endMs": 24940
+        },
+        {
+          "text": "was",
+          "startMs": 24940,
+          "endMs": 25139
+        },
+        {
+          "text": "the",
+          "startMs": 25139,
+          "endMs": 25260
+        },
+        {
+          "text": "eleventh",
+          "startMs": 25260,
+          "endMs": 25860
+        },
+        {
+          "text": "of",
+          "startMs": 25860,
+          "endMs": 25979
+        },
+        {
+          "text": "this",
+          "startMs": 25979,
+          "endMs": 26220
+        },
+        {
+          "text": "month.",
+          "startMs": 26220,
+          "endMs": 26900
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "And what reason did they give you for letting you go?",
+      "startMs": 27370,
+      "endMs": 30490,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 27370,
+          "endMs": 27610
+        },
+        {
+          "text": "what",
+          "startMs": 27610,
+          "endMs": 27930
+        },
+        {
+          "text": "reason",
+          "startMs": 27930,
+          "endMs": 28370
+        },
+        {
+          "text": "did",
+          "startMs": 28370,
+          "endMs": 28490
+        },
+        {
+          "text": "they",
+          "startMs": 28490,
+          "endMs": 28730
+        },
+        {
+          "text": "give",
+          "startMs": 28730,
+          "endMs": 28970
+        },
+        {
+          "text": "you",
+          "startMs": 28970,
+          "endMs": 29170
+        },
+        {
+          "text": "for",
+          "startMs": 29170,
+          "endMs": 29329
+        },
+        {
+          "text": "letting",
+          "startMs": 29329,
+          "endMs": 29649
+        },
+        {
+          "text": "you",
+          "startMs": 29649,
+          "endMs": 29850
+        },
+        {
+          "text": "go?",
+          "startMs": 29850,
+          "endMs": 30490
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "worker",
+      "text": "They closed our whole department. Thirty of us lost our jobs. I have a letter that says so.",
+      "key": true,
+      "startMs": 31000,
+      "endMs": 37720,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 31000,
+          "endMs": 31280
+        },
+        {
+          "text": "closed",
+          "startMs": 31280,
+          "endMs": 31760
+        },
+        {
+          "text": "our",
+          "startMs": 31760,
+          "endMs": 31960
+        },
+        {
+          "text": "whole",
+          "startMs": 31960,
+          "endMs": 32280
+        },
+        {
+          "text": "department.",
+          "startMs": 32280,
+          "endMs": 33160
+        },
+        {
+          "text": "Thirty",
+          "startMs": 33199,
+          "endMs": 33719
+        },
+        {
+          "text": "of",
+          "startMs": 33719,
+          "endMs": 33839
+        },
+        {
+          "text": "us",
+          "startMs": 33839,
+          "endMs": 34040
+        },
+        {
+          "text": "lost",
+          "startMs": 34040,
+          "endMs": 34319
+        },
+        {
+          "text": "our",
+          "startMs": 34319,
+          "endMs": 34480
+        },
+        {
+          "text": "jobs.",
+          "startMs": 34480,
+          "endMs": 35160
+        },
+        {
+          "text": "I",
+          "startMs": 35680,
+          "endMs": 35720
+        },
+        {
+          "text": "have",
+          "startMs": 35920,
+          "endMs": 36160
+        },
+        {
+          "text": "a",
+          "startMs": 36200,
+          "endMs": 36560
+        },
+        {
+          "text": "letter",
+          "startMs": 36640,
+          "endMs": 37120
+        },
+        {
+          "text": "that",
+          "startMs": 37120,
+          "endMs": 37400
+        },
+        {
+          "text": "says",
+          "startMs": 37400,
+          "endMs": 37600
+        },
+        {
+          "text": "so.",
+          "startMs": 37600,
+          "endMs": 37720
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Good. Keep that letter. Have you worked anywhere else in the last eighteen months?",
+      "startMs": 39950,
+      "endMs": 44830,
+      "words": [
+        {
+          "text": "Good.",
+          "startMs": 39950,
+          "endMs": 40630
+        },
+        {
+          "text": "Keep",
+          "startMs": 40630,
+          "endMs": 40910
+        },
+        {
+          "text": "that",
+          "startMs": 40910,
+          "endMs": 41150
+        },
+        {
+          "text": "letter.",
+          "startMs": 41150,
+          "endMs": 41790
+        },
+        {
+          "text": "Have",
+          "startMs": 41910,
+          "endMs": 42189
+        },
+        {
+          "text": "you",
+          "startMs": 42189,
+          "endMs": 42309
+        },
+        {
+          "text": "worked",
+          "startMs": 42309,
+          "endMs": 42550
+        },
+        {
+          "text": "anywhere",
+          "startMs": 42550,
+          "endMs": 42950
+        },
+        {
+          "text": "else",
+          "startMs": 42950,
+          "endMs": 43229
+        },
+        {
+          "text": "in",
+          "startMs": 43229,
+          "endMs": 43309
+        },
+        {
+          "text": "the",
+          "startMs": 43309,
+          "endMs": 43430
+        },
+        {
+          "text": "last",
+          "startMs": 43430,
+          "endMs": 43749
+        },
+        {
+          "text": "eighteen",
+          "startMs": 43749,
+          "endMs": 44190
+        },
+        {
+          "text": "months?",
+          "startMs": 44190,
+          "endMs": 44830
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "worker",
+      "text": "Just a few weekends for a moving company. Should I mention that?",
+      "startMs": 45540,
+      "endMs": 50020,
+      "words": [
+        {
+          "text": "Just",
+          "startMs": 45540,
+          "endMs": 46020
+        },
+        {
+          "text": "a",
+          "startMs": 46020,
+          "endMs": 46060
+        },
+        {
+          "text": "few",
+          "startMs": 46060,
+          "endMs": 46340
+        },
+        {
+          "text": "weekends",
+          "startMs": 46340,
+          "endMs": 46940
+        },
+        {
+          "text": "for",
+          "startMs": 46940,
+          "endMs": 47100
+        },
+        {
+          "text": "a",
+          "startMs": 47100,
+          "endMs": 47140
+        },
+        {
+          "text": "moving",
+          "startMs": 47140,
+          "endMs": 47660
+        },
+        {
+          "text": "company.",
+          "startMs": 47660,
+          "endMs": 48460
+        },
+        {
+          "text": "Should",
+          "startMs": 48500,
+          "endMs": 48899
+        },
+        {
+          "text": "I",
+          "startMs": 48899,
+          "endMs": 48940
+        },
+        {
+          "text": "mention",
+          "startMs": 48940,
+          "endMs": 49419
+        },
+        {
+          "text": "that?",
+          "startMs": 49419,
+          "endMs": 50020
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "Yes, always. Now, once this is approved, you'll need to file every week and tell us about any work or pay.",
+      "startMs": 50650,
+      "endMs": 58450,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 50650,
+          "endMs": 51330
+        },
+        {
+          "text": "always.",
+          "startMs": 51330,
+          "endMs": 52210
+        },
+        {
+          "text": "Now,",
+          "startMs": 52370,
+          "endMs": 52849
+        },
+        {
+          "text": "once",
+          "startMs": 52849,
+          "endMs": 53170
+        },
+        {
+          "text": "this",
+          "startMs": 53170,
+          "endMs": 53369
+        },
+        {
+          "text": "is",
+          "startMs": 53369,
+          "endMs": 53489
+        },
+        {
+          "text": "approved,",
+          "startMs": 53489,
+          "endMs": 54250
+        },
+        {
+          "text": "you'll",
+          "startMs": 54250,
+          "endMs": 54570
+        },
+        {
+          "text": "need",
+          "startMs": 54570,
+          "endMs": 54730
+        },
+        {
+          "text": "to",
+          "startMs": 54730,
+          "endMs": 54810
+        },
+        {
+          "text": "file",
+          "startMs": 54810,
+          "endMs": 55250
+        },
+        {
+          "text": "every",
+          "startMs": 55250,
+          "endMs": 55650
+        },
+        {
+          "text": "week",
+          "startMs": 55650,
+          "endMs": 56010
+        },
+        {
+          "text": "and",
+          "startMs": 56010,
+          "endMs": 56170
+        },
+        {
+          "text": "tell",
+          "startMs": 56170,
+          "endMs": 56490
+        },
+        {
+          "text": "us",
+          "startMs": 56490,
+          "endMs": 56610
+        },
+        {
+          "text": "about",
+          "startMs": 56610,
+          "endMs": 56930
+        },
+        {
+          "text": "any",
+          "startMs": 56930,
+          "endMs": 57210
+        },
+        {
+          "text": "work",
+          "startMs": 57210,
+          "endMs": 57610
+        },
+        {
+          "text": "or",
+          "startMs": 57610,
+          "endMs": 57890
+        },
+        {
+          "text": "pay.",
+          "startMs": 57890,
+          "endMs": 58450
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "worker",
+      "text": "Every week. Let me write that down. And do I have to be looking for a job?",
+      "key": true,
+      "startMs": 59240,
+      "endMs": 64040,
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 59240,
+          "endMs": 59600
+        },
+        {
+          "text": "week.",
+          "startMs": 59600,
+          "endMs": 60120
+        },
+        {
+          "text": "Let",
+          "startMs": 60160,
+          "endMs": 60480
+        },
+        {
+          "text": "me",
+          "startMs": 60480,
+          "endMs": 60600
+        },
+        {
+          "text": "write",
+          "startMs": 60600,
+          "endMs": 60800
+        },
+        {
+          "text": "that",
+          "startMs": 60800,
+          "endMs": 61120
+        },
+        {
+          "text": "down.",
+          "startMs": 61120,
+          "endMs": 61600
+        },
+        {
+          "text": "And",
+          "startMs": 61760,
+          "endMs": 61999
+        },
+        {
+          "text": "do",
+          "startMs": 61999,
+          "endMs": 62200
+        },
+        {
+          "text": "I",
+          "startMs": 62200,
+          "endMs": 62319
+        },
+        {
+          "text": "have",
+          "startMs": 62319,
+          "endMs": 62600
+        },
+        {
+          "text": "to",
+          "startMs": 62600,
+          "endMs": 62680
+        },
+        {
+          "text": "be",
+          "startMs": 62680,
+          "endMs": 62839
+        },
+        {
+          "text": "looking",
+          "startMs": 62839,
+          "endMs": 63160
+        },
+        {
+          "text": "for",
+          "startMs": 63160,
+          "endMs": 63280
+        },
+        {
+          "text": "a",
+          "startMs": 63280,
+          "endMs": 63400
+        },
+        {
+          "text": "job?",
+          "startMs": 63400,
+          "endMs": 64040
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "In most cases, yes. Keep a list of the places where you apply.",
+      "startMs": 64630,
+      "endMs": 68910,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 64630,
+          "endMs": 64830
+        },
+        {
+          "text": "most",
+          "startMs": 64830,
+          "endMs": 65150
+        },
+        {
+          "text": "cases,",
+          "startMs": 65150,
+          "endMs": 65630
+        },
+        {
+          "text": "yes.",
+          "startMs": 65630,
+          "endMs": 66230
+        },
+        {
+          "text": "Keep",
+          "startMs": 66430,
+          "endMs": 66789
+        },
+        {
+          "text": "a",
+          "startMs": 66789,
+          "endMs": 66829
+        },
+        {
+          "text": "list",
+          "startMs": 66829,
+          "endMs": 67190
+        },
+        {
+          "text": "of",
+          "startMs": 67190,
+          "endMs": 67269
+        },
+        {
+          "text": "the",
+          "startMs": 67269,
+          "endMs": 67389
+        },
+        {
+          "text": "places",
+          "startMs": 67389,
+          "endMs": 67869
+        },
+        {
+          "text": "where",
+          "startMs": 67869,
+          "endMs": 68110
+        },
+        {
+          "text": "you",
+          "startMs": 68110,
+          "endMs": 68269
+        },
+        {
+          "text": "apply.",
+          "startMs": 68269,
+          "endMs": 68910
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "worker",
+      "text": "I've already started one. To be honest, it helps to have something to do.",
+      "startMs": 69580,
+      "endMs": 74140,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 69580,
+          "endMs": 69860
+        },
+        {
+          "text": "already",
+          "startMs": 69860,
+          "endMs": 70340
+        },
+        {
+          "text": "started",
+          "startMs": 70340,
+          "endMs": 70740
+        },
+        {
+          "text": "one.",
+          "startMs": 70740,
+          "endMs": 71300
+        },
+        {
+          "text": "To",
+          "startMs": 71340,
+          "endMs": 71499
+        },
+        {
+          "text": "be",
+          "startMs": 71499,
+          "endMs": 71620
+        },
+        {
+          "text": "honest,",
+          "startMs": 71620,
+          "endMs": 72020
+        },
+        {
+          "text": "it",
+          "startMs": 72020,
+          "endMs": 72140
+        },
+        {
+          "text": "helps",
+          "startMs": 72140,
+          "endMs": 72459
+        },
+        {
+          "text": "to",
+          "startMs": 72459,
+          "endMs": 72580
+        },
+        {
+          "text": "have",
+          "startMs": 72580,
+          "endMs": 72819
+        },
+        {
+          "text": "something",
+          "startMs": 72819,
+          "endMs": 73299
+        },
+        {
+          "text": "to",
+          "startMs": 73299,
+          "endMs": 73459
+        },
+        {
+          "text": "do.",
+          "startMs": 73459,
+          "endMs": 74140
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain why a job ended",
+    "Give dates and work history",
+    "Check what you have to do next"
+  ],
+  "preListening": [
+    "What information would you prepare before a call like this?",
+    "What helps people after they lose a job?"
+  ],
+  "opinions": [
+    "Losing a job can lead to something better.",
+    "It's embarrassing to ask for benefits.",
+    "Companies should give more notice."
+  ],
+  "vocabulary": [
+    {
+      "term": "claim",
+      "meaning": "An official request for money.",
+      "example": "Are you calling to start a new claim?",
+      "kind": "word"
+    },
+    {
+      "term": "laid off",
+      "meaning": "Lost a job because the company needed fewer workers.",
+      "example": "I was laid off last Friday, and I've never done this before.",
+      "kind": "phrase"
+    },
+    {
+      "term": "employer",
+      "meaning": "The person or company you work for.",
+      "example": "Who was your last employer?",
+      "kind": "word"
+    },
+    {
+      "term": "warehouse",
+      "meaning": "A large building for storing things.",
+      "example": "I worked in the warehouse for almost four years.",
+      "kind": "word"
+    },
+    {
+      "term": "exact",
+      "meaning": "Completely correct, not \"about\".",
+      "example": "Do you know the exact dates?",
+      "kind": "word"
+    },
+    {
+      "term": "department",
+      "meaning": "One part of a company.",
+      "example": "They closed our whole department.",
+      "kind": "word"
+    },
+    {
+      "term": "mention",
+      "meaning": "Say something about it.",
+      "example": "Should I mention that?",
+      "kind": "word"
+    },
+    {
+      "term": "approved",
+      "meaning": "Officially accepted.",
+      "example": "Now, once this is approved, you'll need to file every week and tell us about any work or pay.",
+      "kind": "word"
+    },
+    {
+      "term": "walk you through",
+      "meaning": "Explain something step by step.",
+      "example": "I'll walk you through it.",
+      "kind": "idiom"
+    },
+    {
+      "term": "letting you go",
+      "meaning": "Ending your job.",
+      "example": "And what reason did they give you for letting you go?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When was Tomasz's last day?",
+      "choices": [
+        "March third",
+        "Four years ago",
+        "The eleventh of this month",
+        "Next Friday"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q2",
+      "question": "Why did he lose his job?",
+      "choices": [
+        "He was often late",
+        "He moved away",
+        "He asked to leave",
+        "His department closed"
+      ],
+      "answer": 3,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What must he do every week?",
+      "choices": [
+        "File and report any work",
+        "Visit the office",
+        "Call his old boss",
+        "Send a new letter"
+      ],
+      "answer": 0,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "What should he keep?",
+      "choices": [
+        "His uniform",
+        "A list of places where he applies",
+        "His phone bill",
+        "A list of coworkers"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "An agent asks why your job ended. Your department closed. What do you say?",
+      "choices": [
+        "I don't work well with others.",
+        "They closed our whole department, and I have a letter.",
+        "On March third."
+      ],
+      "answer": 1,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Laid off\" is not \"fired\"",
+      "body": "\"Laid off\" means the job ended for the company's reasons. \"Fired\" usually means for something the worker did. The difference matters on official forms.",
+      "lineId": "l2"
+    },
+    {
+      "title": "Rules depend on the state",
+      "body": "Each US state runs its own program. Apply as soon as you can, and follow the instructions you're given.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Say the start and end dates of a job or class you had.",
+    "Explain why you left a job in two calm sentences."
+  ],
+  "retell": {
+    "prompt": "Tell your sister about the call.",
+    "keyPoints": [
+      "laid off last Friday",
+      "department closed",
+      "file every week",
+      "keep a list of applications"
+    ]
+  },
+  "investigation": [
+    "Find out which office helps people look for work where you live.",
+    "Write a short list of your last two jobs with dates."
+  ],
+  "related": [
+    "job-interview",
+    "phone-menu-maze"
+  ],
+  "nextChallenge": "small-claims",
+  "durationMs": 74030
+}

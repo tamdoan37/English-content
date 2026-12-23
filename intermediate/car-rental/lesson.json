@@ -8,7 +8,7 @@
   "scene": {
     "description": "A car rental counter at an airport."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "customer",
@@ -28,48 +28,48 @@
       "id": "l1",
       "speakerId": "agent",
       "text": "Hi, do you have a reservation with us?",
-      "startMs": 50,
-      "endMs": 2188,
+      "startMs": 30,
+      "endMs": 1910,
       "words": [
         {
           "text": "Hi,",
-          "startMs": 50,
-          "endMs": 375
+          "startMs": 30,
+          "endMs": 110
         },
         {
           "text": "do",
-          "startMs": 588,
-          "endMs": 688
+          "startMs": 110,
+          "endMs": 190
         },
         {
           "text": "you",
-          "startMs": 700,
-          "endMs": 813
+          "startMs": 190,
+          "endMs": 310
         },
         {
           "text": "have",
-          "startMs": 838,
-          "endMs": 988
+          "startMs": 550,
+          "endMs": 830
         },
         {
           "text": "a",
-          "startMs": 1000,
-          "endMs": 1050
+          "startMs": 830,
+          "endMs": 870
         },
         {
           "text": "reservation",
-          "startMs": 1063,
-          "endMs": 1700
+          "startMs": 870,
+          "endMs": 1350
         },
         {
           "text": "with",
-          "startMs": 1713,
-          "endMs": 1863
+          "startMs": 1350,
+          "endMs": 1510
         },
         {
           "text": "us?",
-          "startMs": 1875,
-          "endMs": 2188
+          "startMs": 1510,
+          "endMs": 1910
         }
       ]
     },
@@ -78,63 +78,63 @@
       "speakerId": "customer",
       "text": "Yes, it should be under Lopez. A compact car through Sunday.",
       "key": true,
-      "startMs": 3725,
-      "endMs": 8375,
+      "startMs": 2487,
+      "endMs": 7207,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 3725,
-          "endMs": 4188
+          "startMs": 2487,
+          "endMs": 3127
         },
         {
           "text": "it",
-          "startMs": 4338,
-          "endMs": 4463
+          "startMs": 3127,
+          "endMs": 3407
         },
         {
           "text": "should",
-          "startMs": 4475,
-          "endMs": 4663
+          "startMs": 3407,
+          "endMs": 3687
         },
         {
           "text": "be",
-          "startMs": 4675,
-          "endMs": 4813
+          "startMs": 3687,
+          "endMs": 3847
         },
         {
           "text": "under",
-          "startMs": 4825,
-          "endMs": 5050
+          "startMs": 3847,
+          "endMs": 4167
         },
         {
           "text": "Lopez.",
-          "startMs": 5063,
-          "endMs": 5738
+          "startMs": 4167,
+          "endMs": 4846
         },
         {
           "text": "A",
-          "startMs": 6600,
-          "endMs": 6750
+          "startMs": 5167,
+          "endMs": 5366
         },
         {
           "text": "compact",
-          "startMs": 6763,
-          "endMs": 7338
+          "startMs": 5366,
+          "endMs": 5967
         },
         {
           "text": "car",
-          "startMs": 7350,
-          "endMs": 7600
+          "startMs": 5967,
+          "endMs": 6246
         },
         {
           "text": "through",
-          "startMs": 7613,
-          "endMs": 7813
+          "startMs": 6246,
+          "endMs": 6567
         },
         {
           "text": "Sunday.",
-          "startMs": 7825,
-          "endMs": 8375
+          "startMs": 6567,
+          "endMs": 7207
         }
       ]
     },
@@ -142,88 +142,88 @@
       "id": "l3",
       "speakerId": "agent",
       "text": "Here it is. Can I see your driver's license and the credit card you booked with?",
-      "startMs": 9900,
-      "endMs": 14713,
+      "startMs": 7717,
+      "endMs": 11437,
       "words": [
         {
           "text": "Here",
-          "startMs": 9900,
-          "endMs": 10163
+          "startMs": 7717,
+          "endMs": 7957
         },
         {
           "text": "it",
-          "startMs": 10188,
-          "endMs": 10275
+          "startMs": 7957,
+          "endMs": 8037
         },
         {
           "text": "is.",
-          "startMs": 10300,
-          "endMs": 10688
+          "startMs": 8037,
+          "endMs": 8397
         },
         {
           "text": "Can",
-          "startMs": 11575,
-          "endMs": 11750
+          "startMs": 8557,
+          "endMs": 8757
         },
         {
           "text": "I",
-          "startMs": 11775,
-          "endMs": 11838
+          "startMs": 8757,
+          "endMs": 8837
         },
         {
           "text": "see",
-          "startMs": 11863,
-          "endMs": 12063
+          "startMs": 8837,
+          "endMs": 8997
         },
         {
           "text": "your",
-          "startMs": 12088,
-          "endMs": 12225
+          "startMs": 8997,
+          "endMs": 9157
         },
         {
           "text": "driver's",
-          "startMs": 12250,
-          "endMs": 12700
+          "startMs": 9157,
+          "endMs": 9557
         },
         {
           "text": "license",
-          "startMs": 12725,
-          "endMs": 13150
+          "startMs": 9557,
+          "endMs": 9996
         },
         {
           "text": "and",
-          "startMs": 13175,
-          "endMs": 13250
+          "startMs": 9996,
+          "endMs": 10116
         },
         {
           "text": "the",
-          "startMs": 13275,
-          "endMs": 13375
+          "startMs": 10116,
+          "endMs": 10237
         },
         {
           "text": "credit",
-          "startMs": 13400,
-          "endMs": 13725
+          "startMs": 10237,
+          "endMs": 10516
         },
         {
           "text": "card",
-          "startMs": 13750,
-          "endMs": 14000
+          "startMs": 10516,
+          "endMs": 10676
         },
         {
           "text": "you",
-          "startMs": 14025,
-          "endMs": 14138
+          "startMs": 10676,
+          "endMs": 10797
         },
         {
           "text": "booked",
-          "startMs": 14163,
-          "endMs": 14425
+          "startMs": 10797,
+          "endMs": 11036
         },
         {
           "text": "with?",
-          "startMs": 14438,
-          "endMs": 14713
+          "startMs": 11036,
+          "endMs": 11437
         }
       ]
     },
@@ -231,28 +231,28 @@
       "id": "l4",
       "speakerId": "customer",
       "text": "Sure, here you go.",
-      "startMs": 16250,
-      "endMs": 17588,
+      "startMs": 11907,
+      "endMs": 13667,
       "words": [
         {
           "text": "Sure,",
-          "startMs": 16250,
-          "endMs": 16763
+          "startMs": 11907,
+          "endMs": 12587
         },
         {
           "text": "here",
-          "startMs": 16913,
-          "endMs": 17088
+          "startMs": 12587,
+          "endMs": 12987
         },
         {
           "text": "you",
-          "startMs": 17100,
-          "endMs": 17188
+          "startMs": 12987,
+          "endMs": 13107
         },
         {
           "text": "go.",
-          "startMs": 17200,
-          "endMs": 17588
+          "startMs": 13107,
+          "endMs": 13667
         }
       ]
     },
@@ -260,113 +260,113 @@
       "id": "l5",
       "speakerId": "agent",
       "text": "Thanks. For just ten more dollars a day, I can upgrade you to a midsize. It has a lot more room.",
-      "startMs": 19113,
-      "endMs": 26250,
+      "startMs": 14237,
+      "endMs": 19677,
       "words": [
         {
           "text": "Thanks.",
-          "startMs": 19113,
-          "endMs": 19725
+          "startMs": 14237,
+          "endMs": 14757
         },
         {
           "text": "For",
-          "startMs": 20575,
-          "endMs": 20750
+          "startMs": 14837,
+          "endMs": 15077
         },
         {
           "text": "just",
-          "startMs": 20763,
-          "endMs": 20975
+          "startMs": 15077,
+          "endMs": 15237
         },
         {
           "text": "ten",
-          "startMs": 21000,
-          "endMs": 21163
+          "startMs": 15237,
+          "endMs": 15477
         },
         {
           "text": "more",
-          "startMs": 21188,
-          "endMs": 21350
+          "startMs": 15477,
+          "endMs": 15637
         },
         {
           "text": "dollars",
-          "startMs": 21363,
-          "endMs": 21725
+          "startMs": 15637,
+          "endMs": 15957
         },
         {
           "text": "a",
-          "startMs": 21750,
-          "endMs": 21800
+          "startMs": 15957,
+          "endMs": 16077
         },
         {
           "text": "day,",
-          "startMs": 21813,
-          "endMs": 22063
+          "startMs": 16077,
+          "endMs": 16357
         },
         {
           "text": "I",
-          "startMs": 22263,
-          "endMs": 22388
+          "startMs": 16357,
+          "endMs": 16437
         },
         {
           "text": "can",
-          "startMs": 22413,
-          "endMs": 22563
+          "startMs": 16437,
+          "endMs": 16636
         },
         {
           "text": "upgrade",
-          "startMs": 22588,
-          "endMs": 22963
+          "startMs": 16636,
+          "endMs": 17076
         },
         {
           "text": "you",
-          "startMs": 22988,
-          "endMs": 23100
+          "startMs": 17076,
+          "endMs": 17196
         },
         {
           "text": "to",
-          "startMs": 23125,
-          "endMs": 23250
+          "startMs": 17196,
+          "endMs": 17317
         },
         {
           "text": "a",
-          "startMs": 23263,
-          "endMs": 23325
+          "startMs": 17317,
+          "endMs": 17397
         },
         {
           "text": "midsize.",
-          "startMs": 23338,
-          "endMs": 24000
+          "startMs": 17397,
+          "endMs": 18116
         },
         {
           "text": "It",
-          "startMs": 24875,
-          "endMs": 25063
+          "startMs": 18277,
+          "endMs": 18357
         },
         {
           "text": "has",
-          "startMs": 25088,
-          "endMs": 25288
+          "startMs": 18357,
+          "endMs": 18597
         },
         {
           "text": "a",
-          "startMs": 25313,
-          "endMs": 25375
+          "startMs": 18597,
+          "endMs": 18717
         },
         {
           "text": "lot",
-          "startMs": 25400,
-          "endMs": 25663
+          "startMs": 18717,
+          "endMs": 19037
         },
         {
           "text": "more",
-          "startMs": 25675,
-          "endMs": 25875
+          "startMs": 19037,
+          "endMs": 19277
         },
         {
           "text": "room.",
-          "startMs": 25900,
-          "endMs": 26250
+          "startMs": 19277,
+          "endMs": 19677
         }
       ]
     },
@@ -375,68 +375,68 @@
       "speakerId": "customer",
       "text": "I'm good with the compact, thanks. It's just me and one bag.",
       "key": true,
-      "startMs": 27775,
-      "endMs": 32100,
+      "startMs": 20413,
+      "endMs": 24373,
       "words": [
         {
           "text": "I'm",
-          "startMs": 27775,
-          "endMs": 27975
+          "startMs": 20413,
+          "endMs": 20613
         },
         {
           "text": "good",
-          "startMs": 27988,
-          "endMs": 28200
+          "startMs": 20613,
+          "endMs": 20773
         },
         {
           "text": "with",
-          "startMs": 28213,
-          "endMs": 28338
+          "startMs": 20773,
+          "endMs": 20893
         },
         {
           "text": "the",
-          "startMs": 28350,
-          "endMs": 28438
+          "startMs": 20893,
+          "endMs": 21013
         },
         {
           "text": "compact,",
-          "startMs": 28450,
-          "endMs": 29025
+          "startMs": 21013,
+          "endMs": 21493
         },
         {
           "text": "thanks.",
-          "startMs": 29163,
-          "endMs": 29688
+          "startMs": 21493,
+          "endMs": 22173
         },
         {
           "text": "It's",
-          "startMs": 30550,
-          "endMs": 30800
+          "startMs": 22293,
+          "endMs": 22652
         },
         {
           "text": "just",
-          "startMs": 30813,
-          "endMs": 31100
+          "startMs": 22652,
+          "endMs": 22933
         },
         {
           "text": "me",
-          "startMs": 31113,
-          "endMs": 31263
+          "startMs": 22933,
+          "endMs": 23253
         },
         {
           "text": "and",
-          "startMs": 31275,
-          "endMs": 31388
+          "startMs": 23293,
+          "endMs": 23493
         },
         {
           "text": "one",
-          "startMs": 31400,
-          "endMs": 31638
+          "startMs": 23493,
+          "endMs": 23813
         },
         {
           "text": "bag.",
-          "startMs": 31650,
-          "endMs": 32100
+          "startMs": 23813,
+          "endMs": 24373
         }
       ]
     },
@@ -444,78 +444,78 @@
       "id": "l7",
       "speakerId": "agent",
       "text": "No problem. Would you like to add our insurance coverage? It's twenty-two a day.",
-      "startMs": 33613,
-      "endMs": 39825,
+      "startMs": 24963,
+      "endMs": 28762,
       "words": [
         {
           "text": "No",
-          "startMs": 33613,
-          "endMs": 33925
+          "startMs": 24963,
+          "endMs": 25163
         },
         {
           "text": "problem.",
-          "startMs": 33938,
-          "endMs": 34525
+          "startMs": 25163,
+          "endMs": 25603
         },
         {
           "text": "Would",
-          "startMs": 35388,
-          "endMs": 35600
+          "startMs": 25643,
+          "endMs": 25843
         },
         {
           "text": "you",
-          "startMs": 35613,
-          "endMs": 35725
+          "startMs": 25843,
+          "endMs": 25963
         },
         {
           "text": "like",
-          "startMs": 35750,
-          "endMs": 35963
+          "startMs": 25963,
+          "endMs": 26123
         },
         {
           "text": "to",
-          "startMs": 35975,
-          "endMs": 36100
+          "startMs": 26123,
+          "endMs": 26203
         },
         {
           "text": "add",
-          "startMs": 36125,
-          "endMs": 36338
+          "startMs": 26203,
+          "endMs": 26403
         },
         {
           "text": "our",
-          "startMs": 36363,
-          "endMs": 36513
+          "startMs": 26403,
+          "endMs": 26483
         },
         {
           "text": "insurance",
-          "startMs": 36525,
-          "endMs": 37013
+          "startMs": 26483,
+          "endMs": 26883
         },
         {
           "text": "coverage?",
-          "startMs": 37038,
-          "endMs": 37588
+          "startMs": 26883,
+          "endMs": 27483
         },
         {
           "text": "It's",
-          "startMs": 38475,
-          "endMs": 38738
+          "startMs": 27523,
+          "endMs": 27722
         },
         {
           "text": "twenty-two",
-          "startMs": 38750,
-          "endMs": 39325
+          "startMs": 27722,
+          "endMs": 28163
         },
         {
           "text": "a",
-          "startMs": 39350,
-          "endMs": 39425
+          "startMs": 28163,
+          "endMs": 28282
         },
         {
           "text": "day.",
-          "startMs": 39438,
-          "endMs": 39825
+          "startMs": 28282,
+          "endMs": 28762
         }
       ]
     },
@@ -524,68 +524,68 @@
       "speakerId": "customer",
       "text": "I think my credit card covers rental cars, so I'll skip it.",
       "key": true,
-      "startMs": 41338,
-      "endMs": 44963,
+      "startMs": 29287,
+      "endMs": 33206,
       "words": [
         {
           "text": "I",
-          "startMs": 41338,
-          "endMs": 41500
+          "startMs": 29287,
+          "endMs": 29447
         },
         {
           "text": "think",
-          "startMs": 41513,
-          "endMs": 41788
+          "startMs": 29447,
+          "endMs": 29767
         },
         {
           "text": "my",
-          "startMs": 41800,
-          "endMs": 41963
+          "startMs": 29767,
+          "endMs": 29927
         },
         {
           "text": "credit",
-          "startMs": 41975,
-          "endMs": 42325
+          "startMs": 29927,
+          "endMs": 30247
         },
         {
           "text": "card",
-          "startMs": 42338,
-          "endMs": 42613
+          "startMs": 30247,
+          "endMs": 30567
         },
         {
           "text": "covers",
-          "startMs": 42625,
-          "endMs": 43000
+          "startMs": 30567,
+          "endMs": 31007
         },
         {
           "text": "rental",
-          "startMs": 43013,
-          "endMs": 43325
+          "startMs": 31007,
+          "endMs": 31447
         },
         {
           "text": "cars,",
-          "startMs": 43338,
-          "endMs": 43763
+          "startMs": 31447,
+          "endMs": 32046
         },
         {
           "text": "so",
-          "startMs": 44013,
-          "endMs": 44188
+          "startMs": 32086,
+          "endMs": 32327
         },
         {
           "text": "I'll",
-          "startMs": 44200,
-          "endMs": 44338
+          "startMs": 32327,
+          "endMs": 32487
         },
         {
           "text": "skip",
-          "startMs": 44350,
-          "endMs": 44625
+          "startMs": 32487,
+          "endMs": 32767
         },
         {
           "text": "it.",
-          "startMs": 44638,
-          "endMs": 44963
+          "startMs": 32767,
+          "endMs": 33206
         }
       ]
     },
@@ -593,123 +593,123 @@
       "id": "l9",
       "speakerId": "agent",
       "text": "Okay. The car comes with a full tank. If you bring it back full, there's no charge. Otherwise it's six dollars a gallon.",
-      "startMs": 46488,
-      "endMs": 55938,
+      "startMs": 33797,
+      "endMs": 40237,
       "words": [
         {
           "text": "Okay.",
-          "startMs": 46488,
-          "endMs": 47175
+          "startMs": 33797,
+          "endMs": 34157
         },
         {
           "text": "The",
-          "startMs": 48038,
-          "endMs": 48188
+          "startMs": 34397,
+          "endMs": 34517
         },
         {
           "text": "car",
-          "startMs": 48213,
-          "endMs": 48500
+          "startMs": 34517,
+          "endMs": 34717
         },
         {
           "text": "comes",
-          "startMs": 48525,
-          "endMs": 48800
+          "startMs": 34717,
+          "endMs": 34957
         },
         {
           "text": "with",
-          "startMs": 48813,
-          "endMs": 48963
+          "startMs": 34957,
+          "endMs": 35117
         },
         {
           "text": "a",
-          "startMs": 48988,
-          "endMs": 49050
+          "startMs": 35117,
+          "endMs": 35157
         },
         {
           "text": "full",
-          "startMs": 49063,
-          "endMs": 49313
+          "startMs": 35157,
+          "endMs": 35397
         },
         {
           "text": "tank.",
-          "startMs": 49338,
-          "endMs": 49788
+          "startMs": 35397,
+          "endMs": 35957
         },
         {
           "text": "If",
-          "startMs": 50663,
-          "endMs": 50838
+          "startMs": 35997,
+          "endMs": 36116
         },
         {
           "text": "you",
-          "startMs": 50863,
-          "endMs": 50963
+          "startMs": 36116,
+          "endMs": 36236
         },
         {
           "text": "bring",
-          "startMs": 50988,
-          "endMs": 51213
+          "startMs": 36236,
+          "endMs": 36437
         },
         {
           "text": "it",
-          "startMs": 51225,
-          "endMs": 51325
+          "startMs": 36437,
+          "endMs": 36556
         },
         {
           "text": "back",
-          "startMs": 51338,
-          "endMs": 51563
+          "startMs": 36556,
+          "endMs": 36837
         },
         {
           "text": "full,",
-          "startMs": 51575,
-          "endMs": 51913
+          "startMs": 36837,
+          "endMs": 37357
         },
         {
           "text": "there's",
-          "startMs": 52088,
-          "endMs": 52313
+          "startMs": 37357,
+          "endMs": 37636
         },
         {
           "text": "no",
-          "startMs": 52338,
-          "endMs": 52500
+          "startMs": 37636,
+          "endMs": 37756
         },
         {
           "text": "charge.",
-          "startMs": 52525,
-          "endMs": 53050
+          "startMs": 37756,
+          "endMs": 38357
         },
         {
           "text": "Otherwise",
-          "startMs": 53938,
-          "endMs": 54500
+          "startMs": 38477,
+          "endMs": 39077
         },
         {
           "text": "it's",
-          "startMs": 54525,
-          "endMs": 54700
+          "startMs": 39077,
+          "endMs": 39277
         },
         {
           "text": "six",
-          "startMs": 54725,
-          "endMs": 54975
+          "startMs": 39277,
+          "endMs": 39437
         },
         {
           "text": "dollars",
-          "startMs": 54988,
-          "endMs": 55388
+          "startMs": 39437,
+          "endMs": 39757
         },
         {
           "text": "a",
-          "startMs": 55413,
-          "endMs": 55475
+          "startMs": 39757,
+          "endMs": 39797
         },
         {
           "text": "gallon.",
-          "startMs": 55500,
-          "endMs": 55938
+          "startMs": 39797,
+          "endMs": 40237
         }
       ]
     },
@@ -718,93 +718,93 @@
       "speakerId": "customer",
       "text": "Wow, okay. I'll make sure to fill it up. What time do I need to return it?",
       "key": true,
-      "startMs": 57475,
-      "endMs": 63638,
+      "startMs": 41000,
+      "endMs": 46960,
       "words": [
         {
           "text": "Wow,",
-          "startMs": 57475,
-          "endMs": 57963
+          "startMs": 41000,
+          "endMs": 41840
         },
         {
           "text": "okay.",
-          "startMs": 58138,
-          "endMs": 58663
+          "startMs": 41880,
+          "endMs": 42760
         },
         {
           "text": "I'll",
-          "startMs": 59525,
-          "endMs": 59713
+          "startMs": 42920,
+          "endMs": 43080
         },
         {
           "text": "make",
-          "startMs": 59725,
-          "endMs": 59925
+          "startMs": 43080,
+          "endMs": 43319
         },
         {
           "text": "sure",
-          "startMs": 59938,
-          "endMs": 60213
+          "startMs": 43319,
+          "endMs": 43639
         },
         {
           "text": "to",
-          "startMs": 60225,
-          "endMs": 60313
+          "startMs": 43639,
+          "endMs": 43719
         },
         {
           "text": "fill",
-          "startMs": 60325,
-          "endMs": 60525
+          "startMs": 43719,
+          "endMs": 44000
         },
         {
           "text": "it",
-          "startMs": 60538,
-          "endMs": 60613
+          "startMs": 44000,
+          "endMs": 44080
         },
         {
           "text": "up.",
-          "startMs": 60625,
-          "endMs": 60988
+          "startMs": 44080,
+          "endMs": 44719
         },
         {
           "text": "What",
-          "startMs": 61850,
-          "endMs": 62125
+          "startMs": 44799,
+          "endMs": 45160
         },
         {
           "text": "time",
-          "startMs": 62138,
-          "endMs": 62450
+          "startMs": 45160,
+          "endMs": 45520
         },
         {
           "text": "do",
-          "startMs": 62463,
-          "endMs": 62588
+          "startMs": 45520,
+          "endMs": 45640
         },
         {
           "text": "I",
-          "startMs": 62600,
-          "endMs": 62650
+          "startMs": 45640,
+          "endMs": 45760
         },
         {
           "text": "need",
-          "startMs": 62663,
-          "endMs": 62888
+          "startMs": 45760,
+          "endMs": 46040
         },
         {
           "text": "to",
-          "startMs": 62900,
-          "endMs": 62988
+          "startMs": 46040,
+          "endMs": 46160
         },
         {
           "text": "return",
-          "startMs": 63000,
-          "endMs": 63338
+          "startMs": 46160,
+          "endMs": 46560
         },
         {
           "text": "it?",
-          "startMs": 63350,
-          "endMs": 63638
+          "startMs": 46560,
+          "endMs": 46960
         }
       ]
     },
@@ -812,73 +812,73 @@
       "id": "l11",
       "speakerId": "agent",
       "text": "By noon on Sunday. After that, they'll charge you for an extra day.",
-      "startMs": 65163,
-      "endMs": 69850,
+      "startMs": 47590,
+      "endMs": 51070,
       "words": [
         {
           "text": "By",
-          "startMs": 65163,
-          "endMs": 65400
+          "startMs": 47590,
+          "endMs": 47750
         },
         {
           "text": "noon",
-          "startMs": 65413,
-          "endMs": 65788
+          "startMs": 47750,
+          "endMs": 48030
         },
         {
           "text": "on",
-          "startMs": 65813,
-          "endMs": 65950
+          "startMs": 48030,
+          "endMs": 48150
         },
         {
           "text": "Sunday.",
-          "startMs": 65975,
-          "endMs": 66525
+          "startMs": 48150,
+          "endMs": 48870
         },
         {
           "text": "After",
-          "startMs": 67400,
-          "endMs": 67750
+          "startMs": 49110,
+          "endMs": 49390
         },
         {
           "text": "that,",
-          "startMs": 67763,
-          "endMs": 68013
+          "startMs": 49390,
+          "endMs": 49550
         },
         {
           "text": "they'll",
-          "startMs": 68225,
-          "endMs": 68438
+          "startMs": 49550,
+          "endMs": 49830
         },
         {
           "text": "charge",
-          "startMs": 68450,
-          "endMs": 68763
+          "startMs": 49830,
+          "endMs": 50070
         },
         {
           "text": "you",
-          "startMs": 68788,
-          "endMs": 68913
+          "startMs": 50070,
+          "endMs": 50190
         },
         {
           "text": "for",
-          "startMs": 68938,
-          "endMs": 69088
+          "startMs": 50190,
+          "endMs": 50349
         },
         {
           "text": "an",
-          "startMs": 69100,
-          "endMs": 69175
+          "startMs": 50349,
+          "endMs": 50429
         },
         {
           "text": "extra",
-          "startMs": 69200,
-          "endMs": 69513
+          "startMs": 50429,
+          "endMs": 50710
         },
         {
           "text": "day.",
-          "startMs": 69525,
-          "endMs": 69850
+          "startMs": 50710,
+          "endMs": 51070
         }
       ]
     },
@@ -886,43 +886,43 @@
       "id": "l12",
       "speakerId": "customer",
       "text": "Got it. Anything else I should know?",
-      "startMs": 71375,
-      "endMs": 74125,
+      "startMs": 51767,
+      "endMs": 54446,
       "words": [
         {
           "text": "Got",
-          "startMs": 71375,
-          "endMs": 71650
+          "startMs": 51767,
+          "endMs": 52167
         },
         {
           "text": "it.",
-          "startMs": 71663,
-          "endMs": 71963
+          "startMs": 52167,
+          "endMs": 52607
         },
         {
           "text": "Anything",
-          "startMs": 72825,
-          "endMs": 73250
+          "startMs": 52847,
+          "endMs": 53367
         },
         {
           "text": "else",
-          "startMs": 73263,
-          "endMs": 73475
+          "startMs": 53367,
+          "endMs": 53647
         },
         {
           "text": "I",
-          "startMs": 73488,
-          "endMs": 73575
+          "startMs": 53647,
+          "endMs": 53807
         },
         {
           "text": "should",
-          "startMs": 73588,
-          "endMs": 73788
+          "startMs": 53807,
+          "endMs": 54046
         },
         {
           "text": "know?",
-          "startMs": 73800,
-          "endMs": 74125
+          "startMs": 54046,
+          "endMs": 54446
         }
       ]
     },
@@ -930,113 +930,113 @@
       "id": "l13",
       "speakerId": "agent",
       "text": "Before you leave, walk around the car and take photos of any scratches. That way you won't get blamed for them.",
-      "startMs": 75650,
-      "endMs": 81888,
+      "startMs": 55037,
+      "endMs": 61077,
       "words": [
         {
           "text": "Before",
-          "startMs": 75650,
-          "endMs": 75988
+          "startMs": 55037,
+          "endMs": 55397
         },
         {
           "text": "you",
-          "startMs": 76013,
-          "endMs": 76113
+          "startMs": 55397,
+          "endMs": 55517
         },
         {
           "text": "leave,",
-          "startMs": 76138,
-          "endMs": 76438
+          "startMs": 55517,
+          "endMs": 56077
         },
         {
           "text": "walk",
-          "startMs": 76675,
-          "endMs": 76900
+          "startMs": 56077,
+          "endMs": 56397
         },
         {
           "text": "around",
-          "startMs": 76913,
-          "endMs": 77175
+          "startMs": 56397,
+          "endMs": 56637
         },
         {
           "text": "the",
-          "startMs": 77188,
-          "endMs": 77275
+          "startMs": 56637,
+          "endMs": 56757
         },
         {
           "text": "car",
-          "startMs": 77300,
-          "endMs": 77588
+          "startMs": 56757,
+          "endMs": 57117
         },
         {
           "text": "and",
-          "startMs": 77600,
-          "endMs": 77675
+          "startMs": 57117,
+          "endMs": 57277
         },
         {
           "text": "take",
-          "startMs": 77700,
-          "endMs": 77900
+          "startMs": 57277,
+          "endMs": 57517
         },
         {
           "text": "photos",
-          "startMs": 77925,
-          "endMs": 78288
+          "startMs": 57517,
+          "endMs": 57996
         },
         {
           "text": "of",
-          "startMs": 78313,
-          "endMs": 78400
+          "startMs": 57996,
+          "endMs": 58117
         },
         {
           "text": "any",
-          "startMs": 78425,
-          "endMs": 78613
+          "startMs": 58117,
+          "endMs": 58396
         },
         {
           "text": "scratches.",
-          "startMs": 78625,
-          "endMs": 79213
+          "startMs": 58396,
+          "endMs": 59157
         },
         {
           "text": "That",
-          "startMs": 80100,
-          "endMs": 80350
+          "startMs": 59357,
+          "endMs": 59637
         },
         {
           "text": "way",
-          "startMs": 80375,
-          "endMs": 80525
+          "startMs": 59637,
+          "endMs": 59837
         },
         {
           "text": "you",
-          "startMs": 80550,
-          "endMs": 80675
+          "startMs": 59837,
+          "endMs": 59957
         },
         {
           "text": "won't",
-          "startMs": 80700,
-          "endMs": 80925
+          "startMs": 59957,
+          "endMs": 60157
         },
         {
           "text": "get",
-          "startMs": 80950,
-          "endMs": 81138
+          "startMs": 60157,
+          "endMs": 60317
         },
         {
           "text": "blamed",
-          "startMs": 81150,
-          "endMs": 81475
+          "startMs": 60317,
+          "endMs": 60637
         },
         {
           "text": "for",
-          "startMs": 81500,
-          "endMs": 81650
+          "startMs": 60637,
+          "endMs": 60837
         },
         {
           "text": "them.",
-          "startMs": 81663,
-          "endMs": 81888
+          "startMs": 60837,
+          "endMs": 61077
         }
       ]
     },
@@ -1045,48 +1045,48 @@
       "speakerId": "customer",
       "text": "Smart. I'll do that. Thanks for the heads-up!",
       "key": true,
-      "startMs": 83413,
-      "endMs": 87950,
+      "startMs": 61667,
+      "endMs": 64866,
       "words": [
         {
           "text": "Smart.",
-          "startMs": 83413,
-          "endMs": 84125
+          "startMs": 61667,
+          "endMs": 62507
         },
         {
           "text": "I'll",
-          "startMs": 84975,
-          "endMs": 85200
+          "startMs": 62667,
+          "endMs": 62867
         },
         {
           "text": "do",
-          "startMs": 85213,
-          "endMs": 85400
+          "startMs": 62867,
+          "endMs": 63067
         },
         {
           "text": "that.",
-          "startMs": 85413,
-          "endMs": 85863
+          "startMs": 63067,
+          "endMs": 63586
         },
         {
           "text": "Thanks",
-          "startMs": 86725,
-          "endMs": 87050
+          "startMs": 63667,
+          "endMs": 64067
         },
         {
           "text": "for",
-          "startMs": 87063,
-          "endMs": 87175
+          "startMs": 64067,
+          "endMs": 64187
         },
         {
           "text": "the",
-          "startMs": 87188,
-          "endMs": 87263
+          "startMs": 64187,
+          "endMs": 64307
         },
         {
           "text": "heads-up!",
-          "startMs": 87275,
-          "endMs": 87950
+          "startMs": 64307,
+          "endMs": 64866
         }
       ]
     }
@@ -1233,5 +1233,5 @@
     "price-match"
   ],
   "nextChallenge": "road-trip-planning",
-  "durationMs": 88763
+  "durationMs": 64917
 }

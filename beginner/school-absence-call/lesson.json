@@ -1,0 +1,850 @@
+{
+  "id": "school-absence-call",
+  "title": "My Son Is Sick Today",
+  "level": "beginner",
+  "topicId": "family-kids",
+  "summary": "Calling the school office to say a child is staying home.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A kitchen at seven thirty in the morning."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "office",
+      "name": "Gloria",
+      "voice": "en-US-AriaNeural",
+      "role": "School Secretary"
+    },
+    {
+      "id": "parent",
+      "name": "Pavel",
+      "voice": "en-US-DavisNeural",
+      "role": "Parent"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "office",
+      "text": "Lincoln Elementary School. This is Gloria. How can I help you?",
+      "startMs": 110,
+      "endMs": 4790,
+      "words": [
+        {
+          "text": "Lincoln",
+          "startMs": 110,
+          "endMs": 590
+        },
+        {
+          "text": "Elementary",
+          "startMs": 590,
+          "endMs": 1190
+        },
+        {
+          "text": "School.",
+          "startMs": 1190,
+          "endMs": 1830
+        },
+        {
+          "text": "This",
+          "startMs": 1990,
+          "endMs": 2309
+        },
+        {
+          "text": "is",
+          "startMs": 2309,
+          "endMs": 2510
+        },
+        {
+          "text": "Gloria.",
+          "startMs": 2510,
+          "endMs": 3270
+        },
+        {
+          "text": "How",
+          "startMs": 3550,
+          "endMs": 3869
+        },
+        {
+          "text": "can",
+          "startMs": 3869,
+          "endMs": 3989
+        },
+        {
+          "text": "I",
+          "startMs": 3989,
+          "endMs": 4110
+        },
+        {
+          "text": "help",
+          "startMs": 4110,
+          "endMs": 4350
+        },
+        {
+          "text": "you?",
+          "startMs": 4350,
+          "endMs": 4790
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "parent",
+      "text": "Good morning. My son is sick, and he can't come to school today.",
+      "key": true,
+      "startMs": 5420,
+      "endMs": 9820,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 5420,
+          "endMs": 5740
+        },
+        {
+          "text": "morning.",
+          "startMs": 5740,
+          "endMs": 6540
+        },
+        {
+          "text": "My",
+          "startMs": 6540,
+          "endMs": 6820
+        },
+        {
+          "text": "son",
+          "startMs": 6820,
+          "endMs": 7060
+        },
+        {
+          "text": "is",
+          "startMs": 7060,
+          "endMs": 7140
+        },
+        {
+          "text": "sick,",
+          "startMs": 7140,
+          "endMs": 7779
+        },
+        {
+          "text": "and",
+          "startMs": 7819,
+          "endMs": 8020
+        },
+        {
+          "text": "he",
+          "startMs": 8020,
+          "endMs": 8219
+        },
+        {
+          "text": "can't",
+          "startMs": 8219,
+          "endMs": 8620
+        },
+        {
+          "text": "come",
+          "startMs": 8620,
+          "endMs": 8860
+        },
+        {
+          "text": "to",
+          "startMs": 8860,
+          "endMs": 8940
+        },
+        {
+          "text": "school",
+          "startMs": 8940,
+          "endMs": 9299
+        },
+        {
+          "text": "today.",
+          "startMs": 9299,
+          "endMs": 9820
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "office",
+      "text": "I'm sorry to hear that. What's his name?",
+      "startMs": 10570,
+      "endMs": 12930,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 10570,
+          "endMs": 10770
+        },
+        {
+          "text": "sorry",
+          "startMs": 10770,
+          "endMs": 11090
+        },
+        {
+          "text": "to",
+          "startMs": 11090,
+          "endMs": 11170
+        },
+        {
+          "text": "hear",
+          "startMs": 11170,
+          "endMs": 11410
+        },
+        {
+          "text": "that.",
+          "startMs": 11410,
+          "endMs": 11890
+        },
+        {
+          "text": "What's",
+          "startMs": 11890,
+          "endMs": 12210
+        },
+        {
+          "text": "his",
+          "startMs": 12210,
+          "endMs": 12370
+        },
+        {
+          "text": "name?",
+          "startMs": 12370,
+          "endMs": 12930
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "parent",
+      "text": "Anton Novak. He's in second grade, in Mr. Lee's class.",
+      "key": true,
+      "startMs": 13560,
+      "endMs": 18240,
+      "words": [
+        {
+          "text": "Anton",
+          "startMs": 13560,
+          "endMs": 14200
+        },
+        {
+          "text": "Novak.",
+          "startMs": 14200,
+          "endMs": 15160
+        },
+        {
+          "text": "He's",
+          "startMs": 15160,
+          "endMs": 15519
+        },
+        {
+          "text": "in",
+          "startMs": 15519,
+          "endMs": 15640
+        },
+        {
+          "text": "second",
+          "startMs": 15640,
+          "endMs": 16040
+        },
+        {
+          "text": "grade,",
+          "startMs": 16040,
+          "endMs": 16600
+        },
+        {
+          "text": "in",
+          "startMs": 16640,
+          "endMs": 16879
+        },
+        {
+          "text": "Mr.",
+          "startMs": 16879,
+          "endMs": 17240
+        },
+        {
+          "text": "Lee's",
+          "startMs": 17240,
+          "endMs": 17560
+        },
+        {
+          "text": "class.",
+          "startMs": 17560,
+          "endMs": 18240
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "office",
+      "text": "Could you spell the last name, please?",
+      "startMs": 18910,
+      "endMs": 21309,
+      "words": [
+        {
+          "text": "Could",
+          "startMs": 18910,
+          "endMs": 19190
+        },
+        {
+          "text": "you",
+          "startMs": 19190,
+          "endMs": 19350
+        },
+        {
+          "text": "spell",
+          "startMs": 19350,
+          "endMs": 19830
+        },
+        {
+          "text": "the",
+          "startMs": 19830,
+          "endMs": 19950
+        },
+        {
+          "text": "last",
+          "startMs": 19950,
+          "endMs": 20310
+        },
+        {
+          "text": "name,",
+          "startMs": 20310,
+          "endMs": 20590
+        },
+        {
+          "text": "please?",
+          "startMs": 20590,
+          "endMs": 21309
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "parent",
+      "text": "Sure. N, o, v, a, k.",
+      "key": true,
+      "startMs": 21860,
+      "endMs": 25980,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 21860,
+          "endMs": 22980
+        },
+        {
+          "text": "N,",
+          "startMs": 23100,
+          "endMs": 23500
+        },
+        {
+          "text": "o,",
+          "startMs": 23500,
+          "endMs": 24020
+        },
+        {
+          "text": "v,",
+          "startMs": 24020,
+          "endMs": 24699
+        },
+        {
+          "text": "a,",
+          "startMs": 24699,
+          "endMs": 25300
+        },
+        {
+          "text": "k.",
+          "startMs": 25340,
+          "endMs": 25980
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "office",
+      "text": "Thank you. What's wrong with him?",
+      "startMs": 26690,
+      "endMs": 28730,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 26690,
+          "endMs": 27050
+        },
+        {
+          "text": "you.",
+          "startMs": 27050,
+          "endMs": 27450
+        },
+        {
+          "text": "What's",
+          "startMs": 27490,
+          "endMs": 27770
+        },
+        {
+          "text": "wrong",
+          "startMs": 27770,
+          "endMs": 28010
+        },
+        {
+          "text": "with",
+          "startMs": 28010,
+          "endMs": 28170
+        },
+        {
+          "text": "him?",
+          "startMs": 28170,
+          "endMs": 28730
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "parent",
+      "text": "He has a fever and a sore throat.",
+      "key": true,
+      "startMs": 29200,
+      "endMs": 32559,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 29200,
+          "endMs": 29480
+        },
+        {
+          "text": "has",
+          "startMs": 29480,
+          "endMs": 29680
+        },
+        {
+          "text": "a",
+          "startMs": 29680,
+          "endMs": 29760
+        },
+        {
+          "text": "fever",
+          "startMs": 29760,
+          "endMs": 30600
+        },
+        {
+          "text": "and",
+          "startMs": 30760,
+          "endMs": 31280
+        },
+        {
+          "text": "a",
+          "startMs": 31280,
+          "endMs": 31400
+        },
+        {
+          "text": "sore",
+          "startMs": 31400,
+          "endMs": 31880
+        },
+        {
+          "text": "throat.",
+          "startMs": 31880,
+          "endMs": 32559
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "office",
+      "text": "Poor thing. He can come back after one full day with no fever.",
+      "startMs": 33310,
+      "endMs": 38150,
+      "words": [
+        {
+          "text": "Poor",
+          "startMs": 33310,
+          "endMs": 33630
+        },
+        {
+          "text": "thing.",
+          "startMs": 33630,
+          "endMs": 34270
+        },
+        {
+          "text": "He",
+          "startMs": 34270,
+          "endMs": 34550
+        },
+        {
+          "text": "can",
+          "startMs": 34550,
+          "endMs": 34750
+        },
+        {
+          "text": "come",
+          "startMs": 34750,
+          "endMs": 34990
+        },
+        {
+          "text": "back",
+          "startMs": 34990,
+          "endMs": 35270
+        },
+        {
+          "text": "after",
+          "startMs": 35270,
+          "endMs": 35589
+        },
+        {
+          "text": "one",
+          "startMs": 35589,
+          "endMs": 35989
+        },
+        {
+          "text": "full",
+          "startMs": 35989,
+          "endMs": 36350
+        },
+        {
+          "text": "day",
+          "startMs": 36350,
+          "endMs": 36790
+        },
+        {
+          "text": "with",
+          "startMs": 36790,
+          "endMs": 37029
+        },
+        {
+          "text": "no",
+          "startMs": 37029,
+          "endMs": 37350
+        },
+        {
+          "text": "fever.",
+          "startMs": 37350,
+          "endMs": 38150
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "parent",
+      "text": "Okay. So maybe Thursday. Will he miss anything important?",
+      "startMs": 38620,
+      "endMs": 42980,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 38620,
+          "endMs": 39220
+        },
+        {
+          "text": "So",
+          "startMs": 39220,
+          "endMs": 39580
+        },
+        {
+          "text": "maybe",
+          "startMs": 39580,
+          "endMs": 40180
+        },
+        {
+          "text": "Thursday.",
+          "startMs": 40220,
+          "endMs": 41260
+        },
+        {
+          "text": "Will",
+          "startMs": 41260,
+          "endMs": 41580
+        },
+        {
+          "text": "he",
+          "startMs": 41580,
+          "endMs": 41700
+        },
+        {
+          "text": "miss",
+          "startMs": 41700,
+          "endMs": 41939
+        },
+        {
+          "text": "anything",
+          "startMs": 41939,
+          "endMs": 42260
+        },
+        {
+          "text": "important?",
+          "startMs": 42260,
+          "endMs": 42980
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "office",
+      "text": "There's a spelling test tomorrow, but he can take it later.",
+      "startMs": 43650,
+      "endMs": 47010,
+      "words": [
+        {
+          "text": "There's",
+          "startMs": 43650,
+          "endMs": 43970
+        },
+        {
+          "text": "a",
+          "startMs": 43970,
+          "endMs": 44010
+        },
+        {
+          "text": "spelling",
+          "startMs": 44010,
+          "endMs": 44530
+        },
+        {
+          "text": "test",
+          "startMs": 44530,
+          "endMs": 44850
+        },
+        {
+          "text": "tomorrow,",
+          "startMs": 44850,
+          "endMs": 45529
+        },
+        {
+          "text": "but",
+          "startMs": 45529,
+          "endMs": 45730
+        },
+        {
+          "text": "he",
+          "startMs": 45730,
+          "endMs": 45849
+        },
+        {
+          "text": "can",
+          "startMs": 45849,
+          "endMs": 45969
+        },
+        {
+          "text": "take",
+          "startMs": 45969,
+          "endMs": 46250
+        },
+        {
+          "text": "it",
+          "startMs": 46250,
+          "endMs": 46369
+        },
+        {
+          "text": "later.",
+          "startMs": 46369,
+          "endMs": 47010
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "parent",
+      "text": "I won't tell him yet. He'll feel better too fast!",
+      "direction": "laughing",
+      "startMs": 47520,
+      "endMs": 51080,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 47520,
+          "endMs": 47720
+        },
+        {
+          "text": "won't",
+          "startMs": 47720,
+          "endMs": 47960
+        },
+        {
+          "text": "tell",
+          "startMs": 47960,
+          "endMs": 48200
+        },
+        {
+          "text": "him",
+          "startMs": 48200,
+          "endMs": 48360
+        },
+        {
+          "text": "yet.",
+          "startMs": 48360,
+          "endMs": 48920
+        },
+        {
+          "text": "He'll",
+          "startMs": 49000,
+          "endMs": 49280
+        },
+        {
+          "text": "feel",
+          "startMs": 49280,
+          "endMs": 49640
+        },
+        {
+          "text": "better",
+          "startMs": 49640,
+          "endMs": 50000
+        },
+        {
+          "text": "too",
+          "startMs": 50000,
+          "endMs": 50279
+        },
+        {
+          "text": "fast!",
+          "startMs": 50279,
+          "endMs": 51080
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Call a school office",
+    "Spell a name",
+    "Say what is wrong with a sick child"
+  ],
+  "preListening": [
+    "What did your parents do when you were too sick for school?",
+    "What information does the school need?"
+  ],
+  "opinions": [
+    "Children should stay home with a small cold.",
+    "Some children pretend to be sick.",
+    "A message is better than a phone call for school."
+  ],
+  "vocabulary": [
+    {
+      "term": "sick",
+      "meaning": "Not healthy; ill.",
+      "example": "My son is sick, and he can't come to school today.",
+      "kind": "word"
+    },
+    {
+      "term": "grade",
+      "meaning": "A year of school in the US.",
+      "example": "He's in second grade.",
+      "kind": "word"
+    },
+    {
+      "term": "spell",
+      "meaning": "Say the letters of a word in order.",
+      "example": "Could you spell the last name, please?",
+      "kind": "word"
+    },
+    {
+      "term": "fever",
+      "meaning": "A body temperature that's too high.",
+      "example": "He has a fever and a sore throat.",
+      "kind": "word"
+    },
+    {
+      "term": "sore throat",
+      "meaning": "Pain in your throat.",
+      "example": "He has a fever and a sore throat.",
+      "kind": "phrase"
+    },
+    {
+      "term": "miss",
+      "meaning": "Not be there for something.",
+      "example": "Will he miss anything important?",
+      "kind": "word"
+    },
+    {
+      "term": "Poor thing",
+      "meaning": "Said when you feel sorry for someone.",
+      "example": "Poor thing.",
+      "kind": "idiom"
+    },
+    {
+      "term": "I'm sorry to hear that",
+      "meaning": "A kind reply to bad news.",
+      "example": "I'm sorry to hear that.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What grade is Anton in?",
+      "choices": [
+        "Second",
+        "First",
+        "Seventh",
+        "Third"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "When can he come back to school?",
+      "choices": [
+        "Tomorrow morning",
+        "After one full day with no fever",
+        "Next month",
+        "After he sees Mr. Lee"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q3",
+      "question": "What is tomorrow at school?",
+      "choices": [
+        "A party",
+        "A holiday",
+        "A spelling test",
+        "A trip"
+      ],
+      "answer": 2,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "The secretary asks, \"What's wrong with him?\" What do you say?",
+      "choices": [
+        "He's in Mr. Lee's class.",
+        "He has a fever and a sore throat.",
+        "Nothing is wrong with the school."
+      ],
+      "answer": 1,
+      "lineId": "l7",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "School rules for sick days",
+      "body": "Many US schools ask children to stay home until they've had no fever for a full day. Ask your school for its own rule.",
+      "lineId": "l9"
+    },
+    {
+      "title": "Call early",
+      "body": "Schools usually want a call or message before class starts. Say your child's full name, grade and teacher.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Practice the call with another name and another illness.",
+    "Spell your family name out loud, slowly."
+  ],
+  "retell": {
+    "prompt": "Tell your wife about the call.",
+    "keyPoints": [
+      "called the school office",
+      "fever and a sore throat",
+      "come back Thursday",
+      "spelling test"
+    ]
+  },
+  "investigation": [
+    "Look at a school website and find how parents report an absence.",
+    "Learn the English names of five common illnesses."
+  ],
+  "related": [
+    "calling-in-sick",
+    "doctor-appointment-call"
+  ],
+  "nextChallenge": "enrolling-in-school",
+  "durationMs": 51090
+}

@@ -8,7 +8,7 @@
   "scene": {
     "description": "The front desk of a quiet public library."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "visitor",
@@ -29,53 +29,53 @@
       "speakerId": "visitor",
       "text": "Hi. I'd like to get a library card, please.",
       "key": true,
-      "startMs": 50,
-      "endMs": 3625,
+      "startMs": 70,
+      "endMs": 3270,
       "words": [
         {
           "text": "Hi.",
-          "startMs": 50,
-          "endMs": 500
+          "startMs": 70,
+          "endMs": 310
         },
         {
           "text": "I'd",
-          "startMs": 1350,
-          "endMs": 1550
+          "startMs": 310,
+          "endMs": 1110
         },
         {
           "text": "like",
-          "startMs": 1563,
-          "endMs": 1700
+          "startMs": 1110,
+          "endMs": 1310
         },
         {
           "text": "to",
-          "startMs": 1713,
-          "endMs": 1813
+          "startMs": 1310,
+          "endMs": 1430
         },
         {
           "text": "get",
-          "startMs": 1825,
-          "endMs": 1950
+          "startMs": 1430,
+          "endMs": 1590
         },
         {
           "text": "a",
-          "startMs": 1963,
-          "endMs": 2025
+          "startMs": 1590,
+          "endMs": 1670
         },
         {
           "text": "library",
-          "startMs": 2038,
-          "endMs": 2513
+          "startMs": 1670,
+          "endMs": 2270
         },
         {
           "text": "card,",
-          "startMs": 2525,
-          "endMs": 2900
+          "startMs": 2270,
+          "endMs": 2630
         },
         {
           "text": "please.",
-          "startMs": 3100,
-          "endMs": 3625
+          "startMs": 2630,
+          "endMs": 3270
         }
       ]
     },
@@ -83,48 +83,48 @@
       "id": "l2",
       "speakerId": "librarian",
       "text": "Of course! Do you live in the city?",
-      "startMs": 5138,
-      "endMs": 7788,
+      "startMs": 3940,
+      "endMs": 6340,
       "words": [
         {
           "text": "Of",
-          "startMs": 5138,
-          "endMs": 5325
+          "startMs": 3940,
+          "endMs": 4220
         },
         {
           "text": "course!",
-          "startMs": 5338,
-          "endMs": 5863
+          "startMs": 4220,
+          "endMs": 5020
         },
         {
           "text": "Do",
-          "startMs": 6725,
-          "endMs": 6863
+          "startMs": 5020,
+          "endMs": 5180
         },
         {
           "text": "you",
-          "startMs": 6875,
-          "endMs": 6988
+          "startMs": 5180,
+          "endMs": 5340
         },
         {
           "text": "live",
-          "startMs": 7000,
-          "endMs": 7188
+          "startMs": 5340,
+          "endMs": 5580
         },
         {
           "text": "in",
-          "startMs": 7200,
-          "endMs": 7288
+          "startMs": 5580,
+          "endMs": 5660
         },
         {
           "text": "the",
-          "startMs": 7300,
-          "endMs": 7388
+          "startMs": 5660,
+          "endMs": 5780
         },
         {
           "text": "city?",
-          "startMs": 7400,
-          "endMs": 7788
+          "startMs": 5780,
+          "endMs": 6340
         }
       ]
     },
@@ -133,78 +133,78 @@
       "speakerId": "visitor",
       "text": "Yes, I just moved here. Here's my ID and a letter with my address.",
       "key": true,
-      "startMs": 9300,
-      "endMs": 14200,
+      "startMs": 7050,
+      "endMs": 12610,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 9300,
-          "endMs": 9763
+          "startMs": 7050,
+          "endMs": 7530
         },
         {
           "text": "I",
-          "startMs": 9938,
-          "endMs": 10013
+          "startMs": 7530,
+          "endMs": 7770
         },
         {
           "text": "just",
-          "startMs": 10025,
-          "endMs": 10250
+          "startMs": 7770,
+          "endMs": 8290
         },
         {
           "text": "moved",
-          "startMs": 10263,
-          "endMs": 10575
+          "startMs": 8290,
+          "endMs": 8650
         },
         {
           "text": "here.",
-          "startMs": 10588,
-          "endMs": 10888
+          "startMs": 8650,
+          "endMs": 9170
         },
         {
           "text": "Here's",
-          "startMs": 11750,
-          "endMs": 12075
+          "startMs": 9170,
+          "endMs": 9690
         },
         {
           "text": "my",
-          "startMs": 12088,
-          "endMs": 12288
+          "startMs": 9690,
+          "endMs": 9889
         },
         {
           "text": "ID",
-          "startMs": 12300,
-          "endMs": 12800
+          "startMs": 9889,
+          "endMs": 10570
         },
         {
           "text": "and",
-          "startMs": 12813,
-          "endMs": 12950
+          "startMs": 10570,
+          "endMs": 10889
         },
         {
           "text": "a",
-          "startMs": 12963,
-          "endMs": 13013
+          "startMs": 10889,
+          "endMs": 10970
         },
         {
           "text": "letter",
-          "startMs": 13025,
-          "endMs": 13288
+          "startMs": 10970,
+          "endMs": 11410
         },
         {
           "text": "with",
-          "startMs": 13300,
-          "endMs": 13413
+          "startMs": 11410,
+          "endMs": 11650
         },
         {
           "text": "my",
-          "startMs": 13425,
-          "endMs": 13613
+          "startMs": 11650,
+          "endMs": 11850
         },
         {
           "text": "address.",
-          "startMs": 13625,
-          "endMs": 14200
+          "startMs": 11850,
+          "endMs": 12610
         }
       ]
     },
@@ -212,68 +212,68 @@
       "id": "l4",
       "speakerId": "librarian",
       "text": "Perfect. Just fill out this short form, and I'll make your card.",
-      "startMs": 15713,
-      "endMs": 19975,
+      "startMs": 13320,
+      "endMs": 17880,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 15713,
-          "endMs": 16413
+          "startMs": 13320,
+          "endMs": 14320
         },
         {
           "text": "Just",
-          "startMs": 17263,
-          "endMs": 17613
+          "startMs": 14440,
+          "endMs": 14800
         },
         {
           "text": "fill",
-          "startMs": 17625,
-          "endMs": 17813
+          "startMs": 14800,
+          "endMs": 15120
         },
         {
           "text": "out",
-          "startMs": 17825,
-          "endMs": 17988
+          "startMs": 15120,
+          "endMs": 15240
         },
         {
           "text": "this",
-          "startMs": 18000,
-          "endMs": 18125
+          "startMs": 15240,
+          "endMs": 15400
         },
         {
           "text": "short",
-          "startMs": 18138,
-          "endMs": 18413
+          "startMs": 15400,
+          "endMs": 15760
         },
         {
           "text": "form,",
-          "startMs": 18425,
-          "endMs": 18750
+          "startMs": 15760,
+          "endMs": 16360
         },
         {
           "text": "and",
-          "startMs": 18938,
-          "endMs": 19025
+          "startMs": 16360,
+          "endMs": 16519
         },
         {
           "text": "I'll",
-          "startMs": 19038,
-          "endMs": 19138
+          "startMs": 16519,
+          "endMs": 16680
         },
         {
           "text": "make",
-          "startMs": 19150,
-          "endMs": 19363
+          "startMs": 16680,
+          "endMs": 16920
         },
         {
           "text": "your",
-          "startMs": 19375,
-          "endMs": 19475
+          "startMs": 16920,
+          "endMs": 17079
         },
         {
           "text": "card.",
-          "startMs": 19488,
-          "endMs": 19975
+          "startMs": 17079,
+          "endMs": 17880
         }
       ]
     },
@@ -281,28 +281,28 @@
       "id": "l5",
       "speakerId": "visitor",
       "text": "Is there a fee?",
-      "startMs": 21488,
-      "endMs": 22400,
+      "startMs": 18350,
+      "endMs": 19790,
       "words": [
         {
           "text": "Is",
-          "startMs": 21488,
-          "endMs": 21700
+          "startMs": 18350,
+          "endMs": 18590
         },
         {
           "text": "there",
-          "startMs": 21713,
-          "endMs": 21913
+          "startMs": 18590,
+          "endMs": 18830
         },
         {
           "text": "a",
-          "startMs": 21925,
-          "endMs": 21975
+          "startMs": 18830,
+          "endMs": 18950
         },
         {
           "text": "fee?",
-          "startMs": 21988,
-          "endMs": 22400
+          "startMs": 18950,
+          "endMs": 19790
         }
       ]
     },
@@ -311,58 +311,58 @@
       "speakerId": "librarian",
       "text": "Nope, it's free for anyone who lives in the city.",
       "direction": "cheerful",
-      "startMs": 23925,
-      "endMs": 26725,
+      "startMs": 20960,
+      "endMs": 24160,
       "words": [
         {
           "text": "Nope,",
-          "startMs": 23925,
-          "endMs": 24363
+          "startMs": 20960,
+          "endMs": 21440
         },
         {
           "text": "it's",
-          "startMs": 24525,
-          "endMs": 24763
+          "startMs": 21520,
+          "endMs": 21800
         },
         {
           "text": "free",
-          "startMs": 24775,
-          "endMs": 25025
+          "startMs": 21800,
+          "endMs": 22240
         },
         {
           "text": "for",
-          "startMs": 25038,
-          "endMs": 25225
+          "startMs": 22240,
+          "endMs": 22400
         },
         {
           "text": "anyone",
-          "startMs": 25238,
-          "endMs": 25650
+          "startMs": 22440,
+          "endMs": 22959
         },
         {
           "text": "who",
-          "startMs": 25663,
-          "endMs": 25775
+          "startMs": 22959,
+          "endMs": 23119
         },
         {
           "text": "lives",
-          "startMs": 25788,
-          "endMs": 26050
+          "startMs": 23119,
+          "endMs": 23439
         },
         {
           "text": "in",
-          "startMs": 26063,
-          "endMs": 26163
+          "startMs": 23439,
+          "endMs": 23519
         },
         {
           "text": "the",
-          "startMs": 26175,
-          "endMs": 26263
+          "startMs": 23519,
+          "endMs": 23639
         },
         {
           "text": "city.",
-          "startMs": 26275,
-          "endMs": 26725
+          "startMs": 23639,
+          "endMs": 24160
         }
       ]
     },
@@ -371,43 +371,43 @@
       "speakerId": "visitor",
       "text": "Great. How many books can I borrow?",
       "key": true,
-      "startMs": 28238,
-      "endMs": 30950,
+      "startMs": 24830,
+      "endMs": 27910,
       "words": [
         {
           "text": "Great.",
-          "startMs": 28238,
-          "endMs": 28650
+          "startMs": 24830,
+          "endMs": 25830
         },
         {
           "text": "How",
-          "startMs": 29500,
-          "endMs": 29700
+          "startMs": 25990,
+          "endMs": 26270
         },
         {
           "text": "many",
-          "startMs": 29713,
-          "endMs": 29913
+          "startMs": 26270,
+          "endMs": 26510
         },
         {
           "text": "books",
-          "startMs": 29925,
-          "endMs": 30188
+          "startMs": 26510,
+          "endMs": 26830
         },
         {
           "text": "can",
-          "startMs": 30200,
-          "endMs": 30338
+          "startMs": 26830,
+          "endMs": 27029
         },
         {
           "text": "I",
-          "startMs": 30350,
-          "endMs": 30425
+          "startMs": 27029,
+          "endMs": 27149
         },
         {
           "text": "borrow?",
-          "startMs": 30438,
-          "endMs": 30950
+          "startMs": 27149,
+          "endMs": 27910
         }
       ]
     },
@@ -415,73 +415,73 @@
       "id": "l8",
       "speakerId": "librarian",
       "text": "Up to ten at a time. You can keep them for three weeks.",
-      "startMs": 32475,
-      "endMs": 36400,
+      "startMs": 28460,
+      "endMs": 32780,
       "words": [
         {
           "text": "Up",
-          "startMs": 32475,
-          "endMs": 32675
+          "startMs": 28460,
+          "endMs": 28740
         },
         {
           "text": "to",
-          "startMs": 32688,
-          "endMs": 32788
+          "startMs": 28740,
+          "endMs": 28940
         },
         {
           "text": "ten",
-          "startMs": 32800,
-          "endMs": 33125
+          "startMs": 28940,
+          "endMs": 29420
         },
         {
           "text": "at",
-          "startMs": 33138,
-          "endMs": 33225
+          "startMs": 29420,
+          "endMs": 29620
         },
         {
           "text": "a",
-          "startMs": 33238,
-          "endMs": 33300
+          "startMs": 29620,
+          "endMs": 29700
         },
         {
           "text": "time.",
-          "startMs": 33313,
-          "endMs": 33813
+          "startMs": 29700,
+          "endMs": 30540
         },
         {
           "text": "You",
-          "startMs": 34675,
-          "endMs": 34838
+          "startMs": 30540,
+          "endMs": 30739
         },
         {
           "text": "can",
-          "startMs": 34850,
-          "endMs": 35013
+          "startMs": 30739,
+          "endMs": 30940
         },
         {
           "text": "keep",
-          "startMs": 35025,
-          "endMs": 35250
+          "startMs": 30940,
+          "endMs": 31219
         },
         {
           "text": "them",
-          "startMs": 35263,
-          "endMs": 35450
+          "startMs": 31219,
+          "endMs": 31500
         },
         {
           "text": "for",
-          "startMs": 35463,
-          "endMs": 35613
+          "startMs": 31500,
+          "endMs": 31699
         },
         {
           "text": "three",
-          "startMs": 35625,
-          "endMs": 35863
+          "startMs": 31699,
+          "endMs": 32140
         },
         {
           "text": "weeks.",
-          "startMs": 35875,
-          "endMs": 36400
+          "startMs": 32140,
+          "endMs": 32780
         }
       ]
     },
@@ -489,43 +489,43 @@
       "id": "l9",
       "speakerId": "visitor",
       "text": "And what if I need more time?",
-      "startMs": 37913,
-      "endMs": 39425,
+      "startMs": 33410,
+      "endMs": 35570,
       "words": [
         {
           "text": "And",
-          "startMs": 37913,
-          "endMs": 38100
+          "startMs": 33410,
+          "endMs": 33690
         },
         {
           "text": "what",
-          "startMs": 38113,
-          "endMs": 38250
+          "startMs": 33690,
+          "endMs": 33930
         },
         {
           "text": "if",
-          "startMs": 38263,
-          "endMs": 38363
+          "startMs": 33930,
+          "endMs": 34050
         },
         {
           "text": "I",
-          "startMs": 38375,
-          "endMs": 38450
+          "startMs": 34050,
+          "endMs": 34170
         },
         {
           "text": "need",
-          "startMs": 38463,
-          "endMs": 38713
+          "startMs": 34170,
+          "endMs": 34410
         },
         {
           "text": "more",
-          "startMs": 38725,
-          "endMs": 38938
+          "startMs": 34410,
+          "endMs": 34650
         },
         {
           "text": "time?",
-          "startMs": 38950,
-          "endMs": 39425
+          "startMs": 34650,
+          "endMs": 35570
         }
       ]
     },
@@ -533,78 +533,78 @@
       "id": "l10",
       "speakerId": "librarian",
       "text": "You can renew them online, as long as nobody else is waiting for them.",
-      "startMs": 40950,
-      "endMs": 44613,
+      "startMs": 36120,
+      "endMs": 40440,
       "words": [
         {
           "text": "You",
-          "startMs": 40950,
-          "endMs": 41138
+          "startMs": 36120,
+          "endMs": 36320
         },
         {
           "text": "can",
-          "startMs": 41150,
-          "endMs": 41300
+          "startMs": 36320,
+          "endMs": 36480
         },
         {
           "text": "renew",
-          "startMs": 41313,
-          "endMs": 41575
+          "startMs": 36480,
+          "endMs": 36800
         },
         {
           "text": "them",
-          "startMs": 41588,
-          "endMs": 41750
+          "startMs": 36800,
+          "endMs": 37040
         },
         {
           "text": "online,",
-          "startMs": 41763,
-          "endMs": 42275
+          "startMs": 37040,
+          "endMs": 37880
         },
         {
           "text": "as",
-          "startMs": 42563,
-          "endMs": 42688
+          "startMs": 37880,
+          "endMs": 38160
         },
         {
           "text": "long",
-          "startMs": 42700,
-          "endMs": 42950
+          "startMs": 38160,
+          "endMs": 38439
         },
         {
           "text": "as",
-          "startMs": 42963,
-          "endMs": 43075
+          "startMs": 38439,
+          "endMs": 38600
         },
         {
           "text": "nobody",
-          "startMs": 43088,
-          "endMs": 43463
+          "startMs": 38600,
+          "endMs": 39120
         },
         {
           "text": "else",
-          "startMs": 43475,
-          "endMs": 43725
+          "startMs": 39120,
+          "endMs": 39480
         },
         {
           "text": "is",
-          "startMs": 43738,
-          "endMs": 43850
+          "startMs": 39480,
+          "endMs": 39560
         },
         {
           "text": "waiting",
-          "startMs": 43863,
-          "endMs": 44163
+          "startMs": 39560,
+          "endMs": 39919
         },
         {
           "text": "for",
-          "startMs": 44175,
-          "endMs": 44300
+          "startMs": 39919,
+          "endMs": 40080
         },
         {
           "text": "them.",
-          "startMs": 44313,
-          "endMs": 44613
+          "startMs": 40080,
+          "endMs": 40440
         }
       ]
     },
@@ -613,58 +613,58 @@
       "speakerId": "visitor",
       "text": "That's easy. Where can I find books for learning English?",
       "key": true,
-      "startMs": 46125,
-      "endMs": 49913,
+      "startMs": 41110,
+      "endMs": 45150,
       "words": [
         {
           "text": "That's",
-          "startMs": 46125,
-          "endMs": 46488
+          "startMs": 41110,
+          "endMs": 41590
         },
         {
           "text": "easy.",
-          "startMs": 46500,
-          "endMs": 46938
+          "startMs": 41590,
+          "endMs": 42270
         },
         {
           "text": "Where",
-          "startMs": 47800,
-          "endMs": 48038
+          "startMs": 42310,
+          "endMs": 42750
         },
         {
           "text": "can",
-          "startMs": 48050,
-          "endMs": 48175
+          "startMs": 42750,
+          "endMs": 42910
         },
         {
           "text": "I",
-          "startMs": 48188,
-          "endMs": 48275
+          "startMs": 42910,
+          "endMs": 42990
         },
         {
           "text": "find",
-          "startMs": 48288,
-          "endMs": 48638
+          "startMs": 42990,
+          "endMs": 43389
         },
         {
           "text": "books",
-          "startMs": 48650,
-          "endMs": 48900
+          "startMs": 43389,
+          "endMs": 43710
         },
         {
           "text": "for",
-          "startMs": 48913,
-          "endMs": 49038
+          "startMs": 43710,
+          "endMs": 43869
         },
         {
           "text": "learning",
-          "startMs": 49050,
-          "endMs": 49363
+          "startMs": 43869,
+          "endMs": 44270
         },
         {
           "text": "English?",
-          "startMs": 49375,
-          "endMs": 49913
+          "startMs": 44270,
+          "endMs": 45150
         }
       ]
     },
@@ -672,58 +672,58 @@
       "id": "l12",
       "speakerId": "librarian",
       "text": "Second floor, near the windows. Here's your card. Happy reading!",
-      "startMs": 51425,
-      "endMs": 57063,
+      "startMs": 45780,
+      "endMs": 50340,
       "words": [
         {
           "text": "Second",
-          "startMs": 51425,
-          "endMs": 51913
+          "startMs": 45780,
+          "endMs": 46180
         },
         {
           "text": "floor,",
-          "startMs": 51925,
-          "endMs": 52275
+          "startMs": 46180,
+          "endMs": 46700
         },
         {
           "text": "near",
-          "startMs": 52488,
-          "endMs": 52663
+          "startMs": 46740,
+          "endMs": 47020
         },
         {
           "text": "the",
-          "startMs": 52675,
-          "endMs": 52775
+          "startMs": 47020,
+          "endMs": 47140
         },
         {
           "text": "windows.",
-          "startMs": 52788,
-          "endMs": 53463
+          "startMs": 47140,
+          "endMs": 47899
         },
         {
           "text": "Here's",
-          "startMs": 54338,
-          "endMs": 54675
+          "startMs": 47939,
+          "endMs": 48300
         },
         {
           "text": "your",
-          "startMs": 54688,
-          "endMs": 54825
+          "startMs": 48300,
+          "endMs": 48459
         },
         {
           "text": "card.",
-          "startMs": 54838,
-          "endMs": 55325
+          "startMs": 48459,
+          "endMs": 49140
         },
         {
           "text": "Happy",
-          "startMs": 56188,
-          "endMs": 56575
+          "startMs": 49180,
+          "endMs": 49580
         },
         {
           "text": "reading!",
-          "startMs": 56588,
-          "endMs": 57063
+          "startMs": 49580,
+          "endMs": 50340
         }
       ]
     }
@@ -860,5 +860,5 @@
     "asking-the-teacher"
   ],
   "nextChallenge": "bank-account",
-  "durationMs": 57875
+  "durationMs": 50190
 }

@@ -8,7 +8,7 @@
   "scene": {
     "description": "An empty one-bedroom apartment with big windows."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "agent",
@@ -28,88 +28,88 @@
       "id": "l1",
       "speakerId": "agent",
       "text": "Come on in. This is the one-bedroom. It gets a lot of sunlight in the afternoon.",
-      "startMs": 50,
-      "endMs": 5950,
+      "startMs": 30,
+      "endMs": 4430,
       "words": [
         {
           "text": "Come",
-          "startMs": 50,
-          "endMs": 263
+          "startMs": 30,
+          "endMs": 270
         },
         {
           "text": "on",
-          "startMs": 275,
-          "endMs": 425
+          "startMs": 270,
+          "endMs": 430
         },
         {
           "text": "in.",
-          "startMs": 438,
-          "endMs": 738
+          "startMs": 430,
+          "endMs": 870
         },
         {
           "text": "This",
-          "startMs": 1600,
-          "endMs": 1850
+          "startMs": 950,
+          "endMs": 1190
         },
         {
           "text": "is",
-          "startMs": 1863,
-          "endMs": 1975
+          "startMs": 1190,
+          "endMs": 1310
         },
         {
           "text": "the",
-          "startMs": 1988,
-          "endMs": 2088
+          "startMs": 1310,
+          "endMs": 1430
         },
         {
           "text": "one-bedroom.",
-          "startMs": 2100,
-          "endMs": 2863
+          "startMs": 1430,
+          "endMs": 2110
         },
         {
           "text": "It",
-          "startMs": 3725,
-          "endMs": 3888
+          "startMs": 2429,
+          "endMs": 2630
         },
         {
           "text": "gets",
-          "startMs": 3900,
-          "endMs": 4088
+          "startMs": 2630,
+          "endMs": 2789
         },
         {
           "text": "a",
-          "startMs": 4100,
-          "endMs": 4163
+          "startMs": 2789,
+          "endMs": 2869
         },
         {
           "text": "lot",
-          "startMs": 4175,
-          "endMs": 4425
+          "startMs": 2869,
+          "endMs": 3030
         },
         {
           "text": "of",
-          "startMs": 4438,
-          "endMs": 4513
+          "startMs": 3030,
+          "endMs": 3110
         },
         {
           "text": "sunlight",
-          "startMs": 4525,
-          "endMs": 5050
+          "startMs": 3110,
+          "endMs": 3550
         },
         {
           "text": "in",
-          "startMs": 5063,
-          "endMs": 5150
+          "startMs": 3550,
+          "endMs": 3630
         },
         {
           "text": "the",
-          "startMs": 5163,
-          "endMs": 5238
+          "startMs": 3630,
+          "endMs": 3750
         },
         {
           "text": "afternoon.",
-          "startMs": 5250,
-          "endMs": 5950
+          "startMs": 3750,
+          "endMs": 4430
         }
       ]
     },
@@ -118,48 +118,48 @@
       "speakerId": "renter",
       "text": "It's really nice. How much is the rent?",
       "key": true,
-      "startMs": 7463,
-      "endMs": 10488,
+      "startMs": 4980,
+      "endMs": 7140,
       "words": [
         {
           "text": "It's",
-          "startMs": 7463,
-          "endMs": 7713
+          "startMs": 4980,
+          "endMs": 5180
         },
         {
           "text": "really",
-          "startMs": 7725,
-          "endMs": 8063
+          "startMs": 5180,
+          "endMs": 5380
         },
         {
           "text": "nice.",
-          "startMs": 8088,
-          "endMs": 8575
+          "startMs": 5380,
+          "endMs": 5980
         },
         {
           "text": "How",
-          "startMs": 9438,
-          "endMs": 9575
+          "startMs": 6220,
+          "endMs": 6340
         },
         {
           "text": "much",
-          "startMs": 9588,
-          "endMs": 9788
+          "startMs": 6340,
+          "endMs": 6540
         },
         {
           "text": "is",
-          "startMs": 9813,
-          "endMs": 9925
+          "startMs": 6540,
+          "endMs": 6620
         },
         {
           "text": "the",
-          "startMs": 9950,
-          "endMs": 10063
+          "startMs": 6620,
+          "endMs": 6740
         },
         {
           "text": "rent?",
-          "startMs": 10075,
-          "endMs": 10488
+          "startMs": 6740,
+          "endMs": 7140
         }
       ]
     },
@@ -167,33 +167,33 @@
       "id": "l3",
       "speakerId": "agent",
       "text": "It's thirteen hundred a month.",
-      "startMs": 12000,
-      "endMs": 13538,
+      "startMs": 7663,
+      "endMs": 8863,
       "words": [
         {
           "text": "It's",
-          "startMs": 12000,
-          "endMs": 12225
+          "startMs": 7663,
+          "endMs": 7903
         },
         {
           "text": "thirteen",
-          "startMs": 12238,
-          "endMs": 12700
+          "startMs": 7903,
+          "endMs": 8223
         },
         {
           "text": "hundred",
-          "startMs": 12713,
-          "endMs": 13013
+          "startMs": 8223,
+          "endMs": 8503
         },
         {
           "text": "a",
-          "startMs": 13025,
-          "endMs": 13075
+          "startMs": 8503,
+          "endMs": 8543
         },
         {
           "text": "month.",
-          "startMs": 13088,
-          "endMs": 13538
+          "startMs": 8543,
+          "endMs": 8863
         }
       ]
     },
@@ -202,23 +202,23 @@
       "speakerId": "renter",
       "text": "Are utilities included?",
       "key": true,
-      "startMs": 15050,
-      "endMs": 16475,
+      "startMs": 10033,
+      "endMs": 11273,
       "words": [
         {
           "text": "Are",
-          "startMs": 15050,
-          "endMs": 15238
+          "startMs": 10033,
+          "endMs": 10193
         },
         {
           "text": "utilities",
-          "startMs": 15263,
-          "endMs": 15863
+          "startMs": 10193,
+          "endMs": 10713
         },
         {
           "text": "included?",
-          "startMs": 15888,
-          "endMs": 16475
+          "startMs": 10713,
+          "endMs": 11273
         }
       ]
     },
@@ -226,63 +226,63 @@
       "id": "l5",
       "speakerId": "agent",
       "text": "Water and trash are included. You pay for electricity and internet.",
-      "startMs": 18013,
-      "endMs": 22500,
+      "startMs": 12403,
+      "endMs": 16523,
       "words": [
         {
           "text": "Water",
-          "startMs": 18013,
-          "endMs": 18375
+          "startMs": 12403,
+          "endMs": 12803
         },
         {
           "text": "and",
-          "startMs": 18388,
-          "endMs": 18488
+          "startMs": 12803,
+          "endMs": 12923
         },
         {
           "text": "trash",
-          "startMs": 18500,
-          "endMs": 18863
+          "startMs": 12923,
+          "endMs": 13323
         },
         {
           "text": "are",
-          "startMs": 18875,
-          "endMs": 18975
+          "startMs": 13323,
+          "endMs": 13523
         },
         {
           "text": "included.",
-          "startMs": 18988,
-          "endMs": 19575
+          "startMs": 13523,
+          "endMs": 14203
         },
         {
           "text": "You",
-          "startMs": 20438,
-          "endMs": 20613
+          "startMs": 14402,
+          "endMs": 14603
         },
         {
           "text": "pay",
-          "startMs": 20625,
-          "endMs": 20813
+          "startMs": 14603,
+          "endMs": 14802
         },
         {
           "text": "for",
-          "startMs": 20825,
-          "endMs": 20963
+          "startMs": 14802,
+          "endMs": 14963
         },
         {
           "text": "electricity",
-          "startMs": 20975,
-          "endMs": 21700
+          "startMs": 14963,
+          "endMs": 15682
         },
         {
           "text": "and",
-          "startMs": 21713,
-          "endMs": 21850
+          "startMs": 15682,
+          "endMs": 16003
         },
         {
           "text": "internet.",
-          "startMs": 21863,
-          "endMs": 22500
+          "startMs": 16003,
+          "endMs": 16523
         }
       ]
     },
@@ -291,53 +291,53 @@
       "speakerId": "renter",
       "text": "Okay. Are pets allowed? I have a small cat.",
       "key": true,
-      "startMs": 24013,
-      "endMs": 28675,
+      "startMs": 17087,
+      "endMs": 19926,
       "words": [
         {
           "text": "Okay.",
-          "startMs": 24013,
-          "endMs": 24700
+          "startMs": 17087,
+          "endMs": 17607
         },
         {
           "text": "Are",
-          "startMs": 25563,
-          "endMs": 25788
+          "startMs": 17807,
+          "endMs": 17967
         },
         {
           "text": "pets",
-          "startMs": 25813,
-          "endMs": 26063
+          "startMs": 17967,
+          "endMs": 18207
         },
         {
           "text": "allowed?",
-          "startMs": 26075,
-          "endMs": 26550
+          "startMs": 18207,
+          "endMs": 18727
         },
         {
           "text": "I",
-          "startMs": 27438,
-          "endMs": 27613
+          "startMs": 18807,
+          "endMs": 18927
         },
         {
           "text": "have",
-          "startMs": 27625,
-          "endMs": 27775
+          "startMs": 18927,
+          "endMs": 19086
         },
         {
           "text": "a",
-          "startMs": 27788,
-          "endMs": 27850
+          "startMs": 19086,
+          "endMs": 19127
         },
         {
           "text": "small",
-          "startMs": 27863,
-          "endMs": 28213
+          "startMs": 19127,
+          "endMs": 19406
         },
         {
           "text": "cat.",
-          "startMs": 28238,
-          "endMs": 28675
+          "startMs": 19406,
+          "endMs": 19926
         }
       ]
     },
@@ -345,68 +345,68 @@
       "id": "l7",
       "speakerId": "agent",
       "text": "Cats are fine. There's a one-time pet fee of two hundred dollars.",
-      "startMs": 30188,
-      "endMs": 34463,
+      "startMs": 20303,
+      "endMs": 24062,
       "words": [
         {
           "text": "Cats",
-          "startMs": 30188,
-          "endMs": 30500
+          "startMs": 20303,
+          "endMs": 20623
         },
         {
           "text": "are",
-          "startMs": 30513,
-          "endMs": 30600
+          "startMs": 20623,
+          "endMs": 20783
         },
         {
           "text": "fine.",
-          "startMs": 30613,
-          "endMs": 31125
+          "startMs": 20783,
+          "endMs": 21423
         },
         {
           "text": "There's",
-          "startMs": 31988,
-          "endMs": 32200
+          "startMs": 21423,
+          "endMs": 21703
         },
         {
           "text": "a",
-          "startMs": 32213,
-          "endMs": 32275
+          "startMs": 21703,
+          "endMs": 21743
         },
         {
           "text": "one-time",
-          "startMs": 32288,
-          "endMs": 32775
+          "startMs": 21743,
+          "endMs": 22263
         },
         {
           "text": "pet",
-          "startMs": 32788,
-          "endMs": 33038
+          "startMs": 22263,
+          "endMs": 22543
         },
         {
           "text": "fee",
-          "startMs": 33050,
-          "endMs": 33225
+          "startMs": 22543,
+          "endMs": 22742
         },
         {
           "text": "of",
-          "startMs": 33238,
-          "endMs": 33325
+          "startMs": 22742,
+          "endMs": 22943
         },
         {
           "text": "two",
-          "startMs": 33338,
-          "endMs": 33538
+          "startMs": 22943,
+          "endMs": 23142
         },
         {
           "text": "hundred",
-          "startMs": 33550,
-          "endMs": 33825
+          "startMs": 23142,
+          "endMs": 23383
         },
         {
           "text": "dollars.",
-          "startMs": 33838,
-          "endMs": 34463
+          "startMs": 23383,
+          "endMs": 24062
         }
       ]
     },
@@ -414,38 +414,38 @@
       "id": "l8",
       "speakerId": "renter",
       "text": "Is there laundry in the building?",
-      "startMs": 35975,
-      "endMs": 37488,
+      "startMs": 24587,
+      "endMs": 25947,
       "words": [
         {
           "text": "Is",
-          "startMs": 35975,
-          "endMs": 36188
+          "startMs": 24587,
+          "endMs": 24747
         },
         {
           "text": "there",
-          "startMs": 36213,
-          "endMs": 36388
+          "startMs": 24747,
+          "endMs": 24947
         },
         {
           "text": "laundry",
-          "startMs": 36413,
-          "endMs": 36825
+          "startMs": 24947,
+          "endMs": 25267
         },
         {
           "text": "in",
-          "startMs": 36838,
-          "endMs": 36925
+          "startMs": 25267,
+          "endMs": 25347
         },
         {
           "text": "the",
-          "startMs": 36950,
-          "endMs": 37050
+          "startMs": 25347,
+          "endMs": 25467
         },
         {
           "text": "building?",
-          "startMs": 37063,
-          "endMs": 37488
+          "startMs": 25467,
+          "endMs": 25947
         }
       ]
     },
@@ -453,63 +453,63 @@
       "id": "l9",
       "speakerId": "agent",
       "text": "Yes, in the basement. When are you hoping to move in?",
-      "startMs": 39013,
-      "endMs": 42713,
+      "startMs": 26957,
+      "endMs": 29916,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 39013,
-          "endMs": 39488
+          "startMs": 26957,
+          "endMs": 27317
         },
         {
           "text": "in",
-          "startMs": 39575,
-          "endMs": 39700
+          "startMs": 27317,
+          "endMs": 27477
         },
         {
           "text": "the",
-          "startMs": 39713,
-          "endMs": 39800
+          "startMs": 27477,
+          "endMs": 27597
         },
         {
           "text": "basement.",
-          "startMs": 39813,
-          "endMs": 40463
+          "startMs": 27597,
+          "endMs": 28237
         },
         {
           "text": "When",
-          "startMs": 41325,
-          "endMs": 41525
+          "startMs": 28517,
+          "endMs": 28717
         },
         {
           "text": "are",
-          "startMs": 41538,
-          "endMs": 41638
+          "startMs": 28717,
+          "endMs": 28837
         },
         {
           "text": "you",
-          "startMs": 41650,
-          "endMs": 41763
+          "startMs": 28837,
+          "endMs": 28956
         },
         {
           "text": "hoping",
-          "startMs": 41775,
-          "endMs": 42075
+          "startMs": 28956,
+          "endMs": 29236
         },
         {
           "text": "to",
-          "startMs": 42088,
-          "endMs": 42188
+          "startMs": 29236,
+          "endMs": 29316
         },
         {
           "text": "move",
-          "startMs": 42200,
-          "endMs": 42413
+          "startMs": 29316,
+          "endMs": 29597
         },
         {
           "text": "in?",
-          "startMs": 42425,
-          "endMs": 42713
+          "startMs": 29597,
+          "endMs": 29916
         }
       ]
     },
@@ -518,43 +518,43 @@
       "speakerId": "renter",
       "text": "The first of next month, if possible.",
       "key": true,
-      "startMs": 44225,
-      "endMs": 46300,
+      "startMs": 30440,
+      "endMs": 32640,
       "words": [
         {
           "text": "The",
-          "startMs": 44225,
-          "endMs": 44363
+          "startMs": 30440,
+          "endMs": 30600
         },
         {
           "text": "first",
-          "startMs": 44388,
-          "endMs": 44700
+          "startMs": 30600,
+          "endMs": 30880
         },
         {
           "text": "of",
-          "startMs": 44725,
-          "endMs": 44800
+          "startMs": 30880,
+          "endMs": 31000
         },
         {
           "text": "next",
-          "startMs": 44825,
-          "endMs": 45100
+          "startMs": 31000,
+          "endMs": 31280
         },
         {
           "text": "month,",
-          "startMs": 45113,
-          "endMs": 45388
+          "startMs": 31280,
+          "endMs": 31760
         },
         {
           "text": "if",
-          "startMs": 45550,
-          "endMs": 45688
+          "startMs": 31800,
+          "endMs": 32000
         },
         {
           "text": "possible.",
-          "startMs": 45700,
-          "endMs": 46300
+          "startMs": 32000,
+          "endMs": 32640
         }
       ]
     },
@@ -562,68 +562,68 @@
       "id": "l11",
       "speakerId": "agent",
       "text": "That works. Here's an application. Take your time and think it over.",
-      "startMs": 47825,
-      "endMs": 53150,
+      "startMs": 33123,
+      "endMs": 36962,
       "words": [
         {
           "text": "That",
-          "startMs": 47825,
-          "endMs": 48075
+          "startMs": 33123,
+          "endMs": 33323
         },
         {
           "text": "works.",
-          "startMs": 48088,
-          "endMs": 48613
+          "startMs": 33323,
+          "endMs": 33803
         },
         {
           "text": "Here's",
-          "startMs": 49475,
-          "endMs": 49775
+          "startMs": 34003,
+          "endMs": 34283
         },
         {
           "text": "an",
-          "startMs": 49788,
-          "endMs": 49875
+          "startMs": 34283,
+          "endMs": 34363
         },
         {
           "text": "application.",
-          "startMs": 49888,
-          "endMs": 50725
+          "startMs": 34363,
+          "endMs": 35163
         },
         {
           "text": "Take",
-          "startMs": 51588,
-          "endMs": 51813
+          "startMs": 35203,
+          "endMs": 35442
         },
         {
           "text": "your",
-          "startMs": 51825,
-          "endMs": 51950
+          "startMs": 35442,
+          "endMs": 35603
         },
         {
           "text": "time",
-          "startMs": 51963,
-          "endMs": 52313
+          "startMs": 35603,
+          "endMs": 35962
         },
         {
           "text": "and",
-          "startMs": 52325,
-          "endMs": 52425
+          "startMs": 35962,
+          "endMs": 36243
         },
         {
           "text": "think",
-          "startMs": 52438,
-          "endMs": 52638
+          "startMs": 36243,
+          "endMs": 36442
         },
         {
           "text": "it",
-          "startMs": 52650,
-          "endMs": 52738
+          "startMs": 36442,
+          "endMs": 36562
         },
         {
           "text": "over.",
-          "startMs": 52750,
-          "endMs": 53150
+          "startMs": 36562,
+          "endMs": 36962
         }
       ]
     }
@@ -760,5 +760,5 @@
     "moving-day"
   ],
   "nextChallenge": "signing-a-lease",
-  "durationMs": 53963
+  "durationMs": 36960
 }

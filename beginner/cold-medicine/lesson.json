@@ -8,7 +8,7 @@
   "scene": {
     "description": "A drugstore pharmacy counter."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "customer",
@@ -28,43 +28,43 @@
       "id": "l1",
       "speakerId": "pharmacist",
       "text": "Hi there. How can I help you?",
-      "startMs": 50,
-      "endMs": 2550,
+      "startMs": 230,
+      "endMs": 2469,
       "words": [
         {
           "text": "Hi",
-          "startMs": 50,
-          "endMs": 288
+          "startMs": 230,
+          "endMs": 510
         },
         {
           "text": "there.",
-          "startMs": 300,
-          "endMs": 675
+          "startMs": 510,
+          "endMs": 950
         },
         {
           "text": "How",
-          "startMs": 1538,
-          "endMs": 1750
+          "startMs": 1070,
+          "endMs": 1390
         },
         {
           "text": "can",
-          "startMs": 1763,
-          "endMs": 1900
+          "startMs": 1390,
+          "endMs": 1550
         },
         {
           "text": "I",
-          "startMs": 1913,
-          "endMs": 2000
+          "startMs": 1550,
+          "endMs": 1670
         },
         {
           "text": "help",
-          "startMs": 2013,
-          "endMs": 2238
+          "startMs": 1670,
+          "endMs": 1910
         },
         {
           "text": "you?",
-          "startMs": 2250,
-          "endMs": 2550
+          "startMs": 1910,
+          "endMs": 2469
         }
       ]
     },
@@ -73,73 +73,73 @@
       "speakerId": "customer",
       "text": "Hi. I have a bad cold, and I'm not sure what to take.",
       "key": true,
-      "startMs": 4075,
-      "endMs": 7975,
+      "startMs": 2900,
+      "endMs": 6060,
       "words": [
         {
           "text": "Hi.",
-          "startMs": 4075,
-          "endMs": 4613
+          "startMs": 2900,
+          "endMs": 2980
         },
         {
           "text": "I",
-          "startMs": 5475,
-          "endMs": 5663
+          "startMs": 2980,
+          "endMs": 3180
         },
         {
           "text": "have",
-          "startMs": 5688,
-          "endMs": 5838
+          "startMs": 3620,
+          "endMs": 3860
         },
         {
           "text": "a",
-          "startMs": 5850,
-          "endMs": 5913
+          "startMs": 3860,
+          "endMs": 3940
         },
         {
           "text": "bad",
-          "startMs": 5938,
-          "endMs": 6188
+          "startMs": 3940,
+          "endMs": 4180
         },
         {
           "text": "cold,",
-          "startMs": 6213,
-          "endMs": 6550
+          "startMs": 4180,
+          "endMs": 4780
         },
         {
           "text": "and",
-          "startMs": 6725,
-          "endMs": 6838
+          "startMs": 4820,
+          "endMs": 4940
         },
         {
           "text": "I'm",
-          "startMs": 6863,
-          "endMs": 6938
+          "startMs": 4940,
+          "endMs": 5060
         },
         {
           "text": "not",
-          "startMs": 6950,
-          "endMs": 7100
+          "startMs": 5060,
+          "endMs": 5259
         },
         {
           "text": "sure",
-          "startMs": 7113,
-          "endMs": 7313
+          "startMs": 5259,
+          "endMs": 5460
         },
         {
           "text": "what",
-          "startMs": 7338,
-          "endMs": 7475
+          "startMs": 5460,
+          "endMs": 5620
         },
         {
           "text": "to",
-          "startMs": 7488,
-          "endMs": 7563
+          "startMs": 5620,
+          "endMs": 5699
         },
         {
           "text": "take.",
-          "startMs": 7575,
-          "endMs": 7975
+          "startMs": 5699,
+          "endMs": 6060
         }
       ]
     },
@@ -147,53 +147,53 @@
       "id": "l3",
       "speakerId": "pharmacist",
       "text": "I'm sorry to hear that. What are your symptoms?",
-      "startMs": 9513,
-      "endMs": 12888,
+      "startMs": 6730,
+      "endMs": 9529,
       "words": [
         {
           "text": "I'm",
-          "startMs": 9513,
-          "endMs": 9725
+          "startMs": 6730,
+          "endMs": 6970
         },
         {
           "text": "sorry",
-          "startMs": 9738,
-          "endMs": 10088
+          "startMs": 6970,
+          "endMs": 7250
         },
         {
           "text": "to",
-          "startMs": 10100,
-          "endMs": 10150
+          "startMs": 7250,
+          "endMs": 7330
         },
         {
           "text": "hear",
-          "startMs": 10163,
-          "endMs": 10425
+          "startMs": 7330,
+          "endMs": 7530
         },
         {
           "text": "that.",
-          "startMs": 10438,
-          "endMs": 10850
+          "startMs": 7530,
+          "endMs": 8170
         },
         {
           "text": "What",
-          "startMs": 11713,
-          "endMs": 11963
+          "startMs": 8170,
+          "endMs": 8490
         },
         {
           "text": "are",
-          "startMs": 11975,
-          "endMs": 12038
+          "startMs": 8490,
+          "endMs": 8610
         },
         {
           "text": "your",
-          "startMs": 12050,
-          "endMs": 12188
+          "startMs": 8610,
+          "endMs": 8770
         },
         {
           "text": "symptoms?",
-          "startMs": 12200,
-          "endMs": 12888
+          "startMs": 8770,
+          "endMs": 9529
         }
       ]
     },
@@ -202,68 +202,68 @@
       "speakerId": "customer",
       "text": "I have a sore throat, a runny nose, and a little cough.",
       "key": true,
-      "startMs": 14400,
-      "endMs": 17475,
+      "startMs": 10160,
+      "endMs": 13320,
       "words": [
         {
           "text": "I",
-          "startMs": 14400,
-          "endMs": 14588
+          "startMs": 10160,
+          "endMs": 10280
         },
         {
           "text": "have",
-          "startMs": 14613,
-          "endMs": 14750
+          "startMs": 10280,
+          "endMs": 10440
         },
         {
           "text": "a",
-          "startMs": 14763,
-          "endMs": 14825
+          "startMs": 10440,
+          "endMs": 10480
         },
         {
           "text": "sore",
-          "startMs": 14850,
-          "endMs": 15100
+          "startMs": 10480,
+          "endMs": 10720
         },
         {
           "text": "throat,",
-          "startMs": 15125,
-          "endMs": 15463
+          "startMs": 10720,
+          "endMs": 11240
         },
         {
           "text": "a",
-          "startMs": 15750,
-          "endMs": 15800
+          "startMs": 11400,
+          "endMs": 11520
         },
         {
           "text": "runny",
-          "startMs": 15813,
-          "endMs": 16088
+          "startMs": 11520,
+          "endMs": 11800
         },
         {
           "text": "nose,",
-          "startMs": 16113,
-          "endMs": 16450
+          "startMs": 11800,
+          "endMs": 12360
         },
         {
           "text": "and",
-          "startMs": 16613,
-          "endMs": 16725
+          "startMs": 12439,
+          "endMs": 12599
         },
         {
           "text": "a",
-          "startMs": 16750,
-          "endMs": 16800
+          "startMs": 12599,
+          "endMs": 12680
         },
         {
           "text": "little",
-          "startMs": 16825,
-          "endMs": 17038
+          "startMs": 12680,
+          "endMs": 12919
         },
         {
           "text": "cough.",
-          "startMs": 17063,
-          "endMs": 17475
+          "startMs": 12919,
+          "endMs": 13320
         }
       ]
     },
@@ -271,33 +271,33 @@
       "id": "l5",
       "speakerId": "pharmacist",
       "text": "Do you have a fever?",
-      "startMs": 19013,
-      "endMs": 20038,
+      "startMs": 13990,
+      "endMs": 15390,
       "words": [
         {
           "text": "Do",
-          "startMs": 19013,
-          "endMs": 19163
+          "startMs": 13990,
+          "endMs": 14190
         },
         {
           "text": "you",
-          "startMs": 19175,
-          "endMs": 19275
+          "startMs": 14190,
+          "endMs": 14310
         },
         {
           "text": "have",
-          "startMs": 19288,
-          "endMs": 19475
+          "startMs": 14310,
+          "endMs": 14510
         },
         {
           "text": "a",
-          "startMs": 19488,
-          "endMs": 19550
+          "startMs": 14510,
+          "endMs": 14550
         },
         {
           "text": "fever?",
-          "startMs": 19563,
-          "endMs": 20038
+          "startMs": 14550,
+          "endMs": 15390
         }
       ]
     },
@@ -305,33 +305,33 @@
       "id": "l6",
       "speakerId": "customer",
       "text": "No, I don't think so.",
-      "startMs": 21550,
-      "endMs": 22963,
+      "startMs": 16280,
+      "endMs": 17640,
       "words": [
         {
           "text": "No,",
-          "startMs": 21550,
-          "endMs": 21913
+          "startMs": 16280,
+          "endMs": 16680
         },
         {
           "text": "I",
-          "startMs": 22100,
-          "endMs": 22200
+          "startMs": 16680,
+          "endMs": 16800
         },
         {
           "text": "don't",
-          "startMs": 22225,
-          "endMs": 22425
+          "startMs": 16800,
+          "endMs": 17000
         },
         {
           "text": "think",
-          "startMs": 22438,
-          "endMs": 22625
+          "startMs": 17000,
+          "endMs": 17200
         },
         {
           "text": "so.",
-          "startMs": 22638,
-          "endMs": 22963
+          "startMs": 17200,
+          "endMs": 17640
         }
       ]
     },
@@ -339,118 +339,118 @@
       "id": "l7",
       "speakerId": "pharmacist",
       "text": "Okay. This one is good for a sore throat and a runny nose. It's for daytime, so it won't make you sleepy.",
-      "startMs": 24488,
-      "endMs": 32150,
+      "startMs": 18690,
+      "endMs": 26170,
       "words": [
         {
           "text": "Okay.",
-          "startMs": 24488,
-          "endMs": 25125
+          "startMs": 18690,
+          "endMs": 19450
         },
         {
           "text": "This",
-          "startMs": 25988,
-          "endMs": 26288
+          "startMs": 19490,
+          "endMs": 19810
         },
         {
           "text": "one",
-          "startMs": 26300,
-          "endMs": 26500
+          "startMs": 19810,
+          "endMs": 19970
         },
         {
           "text": "is",
-          "startMs": 26513,
-          "endMs": 26625
+          "startMs": 19970,
+          "endMs": 20130
         },
         {
           "text": "good",
-          "startMs": 26638,
-          "endMs": 26913
+          "startMs": 20130,
+          "endMs": 20410
         },
         {
           "text": "for",
-          "startMs": 26925,
-          "endMs": 27075
+          "startMs": 20410,
+          "endMs": 20570
         },
         {
           "text": "a",
-          "startMs": 27088,
-          "endMs": 27150
+          "startMs": 20570,
+          "endMs": 20610
         },
         {
           "text": "sore",
-          "startMs": 27163,
-          "endMs": 27425
+          "startMs": 20610,
+          "endMs": 20929
         },
         {
           "text": "throat",
-          "startMs": 27438,
-          "endMs": 27800
+          "startMs": 20929,
+          "endMs": 21449
         },
         {
           "text": "and",
-          "startMs": 27813,
-          "endMs": 27900
+          "startMs": 21489,
+          "endMs": 21969
         },
         {
           "text": "a",
-          "startMs": 27913,
-          "endMs": 27963
+          "startMs": 21969,
+          "endMs": 22089
         },
         {
           "text": "runny",
-          "startMs": 27975,
-          "endMs": 28225
+          "startMs": 22089,
+          "endMs": 22449
         },
         {
           "text": "nose.",
-          "startMs": 28238,
-          "endMs": 28775
+          "startMs": 22449,
+          "endMs": 22810
         },
         {
           "text": "It's",
-          "startMs": 29638,
-          "endMs": 29875
+          "startMs": 22810,
+          "endMs": 23130
         },
         {
           "text": "for",
-          "startMs": 29888,
-          "endMs": 30025
+          "startMs": 23610,
+          "endMs": 23770
         },
         {
           "text": "daytime,",
-          "startMs": 30038,
-          "endMs": 30638
+          "startMs": 23770,
+          "endMs": 24610
         },
         {
           "text": "so",
-          "startMs": 30763,
-          "endMs": 30913
+          "startMs": 24650,
+          "endMs": 24850
         },
         {
           "text": "it",
-          "startMs": 30925,
-          "endMs": 31038
+          "startMs": 24850,
+          "endMs": 24970
         },
         {
           "text": "won't",
-          "startMs": 31050,
-          "endMs": 31263
+          "startMs": 24970,
+          "endMs": 25250
         },
         {
           "text": "make",
-          "startMs": 31275,
-          "endMs": 31463
+          "startMs": 25250,
+          "endMs": 25450
         },
         {
           "text": "you",
-          "startMs": 31475,
-          "endMs": 31575
+          "startMs": 25450,
+          "endMs": 25570
         },
         {
           "text": "sleepy.",
-          "startMs": 31588,
-          "endMs": 32150
+          "startMs": 25570,
+          "endMs": 26170
         }
       ]
     },
@@ -459,38 +459,38 @@
       "speakerId": "customer",
       "text": "How often should I take it?",
       "key": true,
-      "startMs": 33675,
-      "endMs": 35038,
+      "startMs": 26720,
+      "endMs": 27960,
       "words": [
         {
           "text": "How",
-          "startMs": 33675,
-          "endMs": 33900
+          "startMs": 26720,
+          "endMs": 26960
         },
         {
           "text": "often",
-          "startMs": 33925,
-          "endMs": 34238
+          "startMs": 26960,
+          "endMs": 27200
         },
         {
           "text": "should",
-          "startMs": 34263,
-          "endMs": 34425
+          "startMs": 27200,
+          "endMs": 27440
         },
         {
           "text": "I",
-          "startMs": 34450,
-          "endMs": 34513
+          "startMs": 27440,
+          "endMs": 27480
         },
         {
           "text": "take",
-          "startMs": 34538,
-          "endMs": 34813
+          "startMs": 27480,
+          "endMs": 27760
         },
         {
           "text": "it?",
-          "startMs": 34825,
-          "endMs": 35038
+          "startMs": 27760,
+          "endMs": 27960
         }
       ]
     },
@@ -498,78 +498,78 @@
       "id": "l9",
       "speakerId": "pharmacist",
       "text": "Two pills every six hours. And drink lots of water and get some rest.",
-      "startMs": 36550,
-      "endMs": 41525,
+      "startMs": 29370,
+      "endMs": 34450,
       "words": [
         {
           "text": "Two",
-          "startMs": 36550,
-          "endMs": 36788
+          "startMs": 29370,
+          "endMs": 29610
         },
         {
           "text": "pills",
-          "startMs": 36800,
-          "endMs": 37213
+          "startMs": 29610,
+          "endMs": 30050
         },
         {
           "text": "every",
-          "startMs": 37225,
-          "endMs": 37475
+          "startMs": 30050,
+          "endMs": 30450
         },
         {
           "text": "six",
-          "startMs": 37488,
-          "endMs": 37763
+          "startMs": 30450,
+          "endMs": 30770
         },
         {
           "text": "hours.",
-          "startMs": 37775,
-          "endMs": 38325
+          "startMs": 30770,
+          "endMs": 31489
         },
         {
           "text": "And",
-          "startMs": 39188,
-          "endMs": 39388
+          "startMs": 31529,
+          "endMs": 31849
         },
         {
           "text": "drink",
-          "startMs": 39400,
-          "endMs": 39663
+          "startMs": 31849,
+          "endMs": 32130
         },
         {
           "text": "lots",
-          "startMs": 39675,
-          "endMs": 40000
+          "startMs": 32130,
+          "endMs": 32610
         },
         {
           "text": "of",
-          "startMs": 40013,
-          "endMs": 40113
+          "startMs": 32610,
+          "endMs": 32730
         },
         {
           "text": "water",
-          "startMs": 40125,
-          "endMs": 40500
+          "startMs": 32730,
+          "endMs": 33250
         },
         {
           "text": "and",
-          "startMs": 40513,
-          "endMs": 40613
+          "startMs": 33290,
+          "endMs": 33490
         },
         {
           "text": "get",
-          "startMs": 40625,
-          "endMs": 40825
+          "startMs": 33490,
+          "endMs": 33690
         },
         {
           "text": "some",
-          "startMs": 40838,
-          "endMs": 41025
+          "startMs": 33690,
+          "endMs": 33890
         },
         {
           "text": "rest.",
-          "startMs": 41038,
-          "endMs": 41525
+          "startMs": 33890,
+          "endMs": 34450
         }
       ]
     },
@@ -578,33 +578,33 @@
       "speakerId": "customer",
       "text": "Thank you. I'll take it.",
       "key": true,
-      "startMs": 43038,
-      "endMs": 45350,
+      "startMs": 35080,
+      "endMs": 36480,
       "words": [
         {
           "text": "Thank",
-          "startMs": 43038,
-          "endMs": 43375
+          "startMs": 35080,
+          "endMs": 35320
         },
         {
           "text": "you.",
-          "startMs": 43388,
-          "endMs": 43663
+          "startMs": 35320,
+          "endMs": 35560
         },
         {
           "text": "I'll",
-          "startMs": 44538,
-          "endMs": 44800
+          "startMs": 35920,
+          "endMs": 36080
         },
         {
           "text": "take",
-          "startMs": 44813,
-          "endMs": 45063
+          "startMs": 36080,
+          "endMs": 36320
         },
         {
           "text": "it.",
-          "startMs": 45075,
-          "endMs": 45350
+          "startMs": 36320,
+          "endMs": 36480
         }
       ]
     },
@@ -612,73 +612,73 @@
       "id": "l11",
       "speakerId": "pharmacist",
       "text": "Feel better soon. If you're not better in a week, see a doctor.",
-      "startMs": 46875,
-      "endMs": 51250,
+      "startMs": 37530,
+      "endMs": 41810,
       "words": [
         {
           "text": "Feel",
-          "startMs": 46875,
-          "endMs": 47225
+          "startMs": 37530,
+          "endMs": 37850
         },
         {
           "text": "better",
-          "startMs": 47238,
-          "endMs": 47513
+          "startMs": 37850,
+          "endMs": 38130
         },
         {
           "text": "soon.",
-          "startMs": 47525,
-          "endMs": 48013
+          "startMs": 38130,
+          "endMs": 38730
         },
         {
           "text": "If",
-          "startMs": 48875,
-          "endMs": 49050
+          "startMs": 38850,
+          "endMs": 39130
         },
         {
           "text": "you're",
-          "startMs": 49063,
-          "endMs": 49188
+          "startMs": 39130,
+          "endMs": 39330
         },
         {
           "text": "not",
-          "startMs": 49200,
-          "endMs": 49450
+          "startMs": 39330,
+          "endMs": 39570
         },
         {
           "text": "better",
-          "startMs": 49463,
-          "endMs": 49725
+          "startMs": 39570,
+          "endMs": 39889
         },
         {
           "text": "in",
-          "startMs": 49738,
-          "endMs": 49800
+          "startMs": 39889,
+          "endMs": 39970
         },
         {
           "text": "a",
-          "startMs": 49813,
-          "endMs": 49875
+          "startMs": 39970,
+          "endMs": 40050
         },
         {
           "text": "week,",
-          "startMs": 49888,
-          "endMs": 50213
+          "startMs": 40050,
+          "endMs": 40610
         },
         {
           "text": "see",
-          "startMs": 50413,
-          "endMs": 50625
+          "startMs": 40610,
+          "endMs": 40889
         },
         {
           "text": "a",
-          "startMs": 50638,
-          "endMs": 50700
+          "startMs": 40889,
+          "endMs": 40970
         },
         {
           "text": "doctor.",
-          "startMs": 50713,
-          "endMs": 51250
+          "startMs": 40970,
+          "endMs": 41810
         }
       ]
     }
@@ -815,5 +815,5 @@
     "doctor-appointment-call"
   ],
   "nextChallenge": "pharmacy-pickup",
-  "durationMs": 52075
+  "durationMs": 41660
 }

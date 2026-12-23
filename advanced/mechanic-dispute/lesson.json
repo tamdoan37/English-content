@@ -1,0 +1,1973 @@
+{
+  "id": "mechanic-dispute",
+  "title": "Twice the Estimate",
+  "level": "advanced",
+  "topicId": "getting-around",
+  "summary": "A repair bill is double what was agreed, and the customer pushes back with facts.",
+  "sceneKey": "auto_garage",
+  "scene": {
+    "description": "The front counter of a repair shop, a few minutes before closing."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "manager",
+      "name": "Mr. Doyle",
+      "voice": "en-US-GuyNeural",
+      "role": "Shop Manager"
+    },
+    {
+      "id": "customer",
+      "name": "Farah",
+      "voice": "en-US-JennyNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "manager",
+      "text": "Here are your keys. She's running like new. Your total comes to eleven hundred and forty.",
+      "startMs": 30,
+      "endMs": 4790,
+      "words": [
+        {
+          "text": "Here",
+          "startMs": 30,
+          "endMs": 270
+        },
+        {
+          "text": "are",
+          "startMs": 270,
+          "endMs": 390
+        },
+        {
+          "text": "your",
+          "startMs": 390,
+          "endMs": 550
+        },
+        {
+          "text": "keys.",
+          "startMs": 550,
+          "endMs": 950
+        },
+        {
+          "text": "She's",
+          "startMs": 1150,
+          "endMs": 1470
+        },
+        {
+          "text": "running",
+          "startMs": 1470,
+          "endMs": 1750
+        },
+        {
+          "text": "like",
+          "startMs": 1750,
+          "endMs": 1990
+        },
+        {
+          "text": "new.",
+          "startMs": 1990,
+          "endMs": 2590
+        },
+        {
+          "text": "Your",
+          "startMs": 2670,
+          "endMs": 2909
+        },
+        {
+          "text": "total",
+          "startMs": 2909,
+          "endMs": 3230
+        },
+        {
+          "text": "comes",
+          "startMs": 3230,
+          "endMs": 3469
+        },
+        {
+          "text": "to",
+          "startMs": 3469,
+          "endMs": 3550
+        },
+        {
+          "text": "eleven",
+          "startMs": 3550,
+          "endMs": 3949
+        },
+        {
+          "text": "hundred",
+          "startMs": 3949,
+          "endMs": 4230
+        },
+        {
+          "text": "and",
+          "startMs": 4230,
+          "endMs": 4350
+        },
+        {
+          "text": "forty.",
+          "startMs": 4350,
+          "endMs": 4790
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "I'm sorry, there must be some mistake. The estimate I signed on Monday was for five hundred and fifty.",
+      "key": true,
+      "startMs": 4870,
+      "endMs": 10870,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 4870,
+          "endMs": 4990
+        },
+        {
+          "text": "sorry,",
+          "startMs": 4990,
+          "endMs": 5750
+        },
+        {
+          "text": "there",
+          "startMs": 5750,
+          "endMs": 5990
+        },
+        {
+          "text": "must",
+          "startMs": 5990,
+          "endMs": 6190
+        },
+        {
+          "text": "be",
+          "startMs": 6190,
+          "endMs": 6350
+        },
+        {
+          "text": "some",
+          "startMs": 6350,
+          "endMs": 6550
+        },
+        {
+          "text": "mistake.",
+          "startMs": 6550,
+          "endMs": 7510
+        },
+        {
+          "text": "The",
+          "startMs": 7589,
+          "endMs": 7789
+        },
+        {
+          "text": "estimate",
+          "startMs": 7789,
+          "endMs": 8189
+        },
+        {
+          "text": "I",
+          "startMs": 8189,
+          "endMs": 8310
+        },
+        {
+          "text": "signed",
+          "startMs": 8310,
+          "endMs": 8589
+        },
+        {
+          "text": "on",
+          "startMs": 8589,
+          "endMs": 8709
+        },
+        {
+          "text": "Monday",
+          "startMs": 8709,
+          "endMs": 9110
+        },
+        {
+          "text": "was",
+          "startMs": 9110,
+          "endMs": 9310
+        },
+        {
+          "text": "for",
+          "startMs": 9310,
+          "endMs": 9550
+        },
+        {
+          "text": "five",
+          "startMs": 9550,
+          "endMs": 9830
+        },
+        {
+          "text": "hundred",
+          "startMs": 9830,
+          "endMs": 10110
+        },
+        {
+          "text": "and",
+          "startMs": 10110,
+          "endMs": 10230
+        },
+        {
+          "text": "fifty.",
+          "startMs": 10230,
+          "endMs": 10870
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "manager",
+      "text": "Right, but once we opened it up, we found that the water pump was going, too. So we replaced it.",
+      "startMs": 10697,
+      "endMs": 15777,
+      "words": [
+        {
+          "text": "Right,",
+          "startMs": 10697,
+          "endMs": 11137
+        },
+        {
+          "text": "but",
+          "startMs": 11137,
+          "endMs": 11337
+        },
+        {
+          "text": "once",
+          "startMs": 11337,
+          "endMs": 11577
+        },
+        {
+          "text": "we",
+          "startMs": 11577,
+          "endMs": 11737
+        },
+        {
+          "text": "opened",
+          "startMs": 11737,
+          "endMs": 12137
+        },
+        {
+          "text": "it",
+          "startMs": 12137,
+          "endMs": 12217
+        },
+        {
+          "text": "up,",
+          "startMs": 12217,
+          "endMs": 12497
+        },
+        {
+          "text": "we",
+          "startMs": 12497,
+          "endMs": 12696
+        },
+        {
+          "text": "found",
+          "startMs": 12696,
+          "endMs": 12897
+        },
+        {
+          "text": "that",
+          "startMs": 12897,
+          "endMs": 13056
+        },
+        {
+          "text": "the",
+          "startMs": 13056,
+          "endMs": 13177
+        },
+        {
+          "text": "water",
+          "startMs": 13177,
+          "endMs": 13456
+        },
+        {
+          "text": "pump",
+          "startMs": 13456,
+          "endMs": 13656
+        },
+        {
+          "text": "was",
+          "startMs": 13656,
+          "endMs": 13817
+        },
+        {
+          "text": "going,",
+          "startMs": 13817,
+          "endMs": 14136
+        },
+        {
+          "text": "too.",
+          "startMs": 14136,
+          "endMs": 14697
+        },
+        {
+          "text": "So",
+          "startMs": 14737,
+          "endMs": 14977
+        },
+        {
+          "text": "we",
+          "startMs": 14977,
+          "endMs": 15097
+        },
+        {
+          "text": "replaced",
+          "startMs": 15097,
+          "endMs": 15737
+        },
+        {
+          "text": "it.",
+          "startMs": 15777,
+          "endMs": 15777
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "I understand that things come up. What I don't understand is why nobody called me before doing the work.",
+      "startMs": 15763,
+      "endMs": 21803,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 15763,
+          "endMs": 15923
+        },
+        {
+          "text": "understand",
+          "startMs": 15923,
+          "endMs": 16483
+        },
+        {
+          "text": "that",
+          "startMs": 16483,
+          "endMs": 16643
+        },
+        {
+          "text": "things",
+          "startMs": 16643,
+          "endMs": 16923
+        },
+        {
+          "text": "come",
+          "startMs": 16923,
+          "endMs": 17123
+        },
+        {
+          "text": "up.",
+          "startMs": 17123,
+          "endMs": 17683
+        },
+        {
+          "text": "What",
+          "startMs": 17803,
+          "endMs": 17963
+        },
+        {
+          "text": "I",
+          "startMs": 17963,
+          "endMs": 18122
+        },
+        {
+          "text": "don't",
+          "startMs": 18122,
+          "endMs": 18363
+        },
+        {
+          "text": "understand",
+          "startMs": 18363,
+          "endMs": 19042
+        },
+        {
+          "text": "is",
+          "startMs": 19042,
+          "endMs": 19202
+        },
+        {
+          "text": "why",
+          "startMs": 19202,
+          "endMs": 19403
+        },
+        {
+          "text": "nobody",
+          "startMs": 19403,
+          "endMs": 19923
+        },
+        {
+          "text": "called",
+          "startMs": 19923,
+          "endMs": 20283
+        },
+        {
+          "text": "me",
+          "startMs": 20283,
+          "endMs": 20523
+        },
+        {
+          "text": "before",
+          "startMs": 20523,
+          "endMs": 20883
+        },
+        {
+          "text": "doing",
+          "startMs": 20883,
+          "endMs": 21163
+        },
+        {
+          "text": "the",
+          "startMs": 21163,
+          "endMs": 21283
+        },
+        {
+          "text": "work.",
+          "startMs": 21283,
+          "endMs": 21803
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "manager",
+      "text": "We tried. My guy says he left you a voicemail on Tuesday.",
+      "startMs": 21763,
+      "endMs": 24923,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 21763,
+          "endMs": 21923
+        },
+        {
+          "text": "tried.",
+          "startMs": 21923,
+          "endMs": 22403
+        },
+        {
+          "text": "My",
+          "startMs": 22563,
+          "endMs": 22803
+        },
+        {
+          "text": "guy",
+          "startMs": 22803,
+          "endMs": 23003
+        },
+        {
+          "text": "says",
+          "startMs": 23003,
+          "endMs": 23203
+        },
+        {
+          "text": "he",
+          "startMs": 23203,
+          "endMs": 23283
+        },
+        {
+          "text": "left",
+          "startMs": 23283,
+          "endMs": 23483
+        },
+        {
+          "text": "you",
+          "startMs": 23483,
+          "endMs": 23603
+        },
+        {
+          "text": "a",
+          "startMs": 23603,
+          "endMs": 23683
+        },
+        {
+          "text": "voicemail",
+          "startMs": 23683,
+          "endMs": 24202
+        },
+        {
+          "text": "on",
+          "startMs": 24202,
+          "endMs": 24283
+        },
+        {
+          "text": "Tuesday.",
+          "startMs": 24283,
+          "endMs": 24923
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "I've checked, and I have no missed calls from this number. Could you tell me which number he dialed?",
+      "key": true,
+      "startMs": 24963,
+      "endMs": 30363,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 24963,
+          "endMs": 25203
+        },
+        {
+          "text": "checked,",
+          "startMs": 25203,
+          "endMs": 25603
+        },
+        {
+          "text": "and",
+          "startMs": 25683,
+          "endMs": 26003
+        },
+        {
+          "text": "I",
+          "startMs": 26003,
+          "endMs": 26083
+        },
+        {
+          "text": "have",
+          "startMs": 26083,
+          "endMs": 26283
+        },
+        {
+          "text": "no",
+          "startMs": 26283,
+          "endMs": 26523
+        },
+        {
+          "text": "missed",
+          "startMs": 26523,
+          "endMs": 26763
+        },
+        {
+          "text": "calls",
+          "startMs": 26763,
+          "endMs": 27123
+        },
+        {
+          "text": "from",
+          "startMs": 27123,
+          "endMs": 27282
+        },
+        {
+          "text": "this",
+          "startMs": 27282,
+          "endMs": 27483
+        },
+        {
+          "text": "number.",
+          "startMs": 27483,
+          "endMs": 28282
+        },
+        {
+          "text": "Could",
+          "startMs": 28402,
+          "endMs": 28603
+        },
+        {
+          "text": "you",
+          "startMs": 28603,
+          "endMs": 28722
+        },
+        {
+          "text": "tell",
+          "startMs": 28722,
+          "endMs": 28922
+        },
+        {
+          "text": "me",
+          "startMs": 28922,
+          "endMs": 29003
+        },
+        {
+          "text": "which",
+          "startMs": 29003,
+          "endMs": 29243
+        },
+        {
+          "text": "number",
+          "startMs": 29243,
+          "endMs": 29523
+        },
+        {
+          "text": "he",
+          "startMs": 29523,
+          "endMs": 29683
+        },
+        {
+          "text": "dialed?",
+          "startMs": 29683,
+          "endMs": 30363
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "manager",
+      "text": "Let me look. It ends in four, seven, two, zero.",
+      "direction": "hesitating",
+      "startMs": 30997,
+      "endMs": 36397,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 30997,
+          "endMs": 31117
+        },
+        {
+          "text": "me",
+          "startMs": 31117,
+          "endMs": 31237
+        },
+        {
+          "text": "look.",
+          "startMs": 31237,
+          "endMs": 31677
+        },
+        {
+          "text": "It",
+          "startMs": 31997,
+          "endMs": 32197
+        },
+        {
+          "text": "ends",
+          "startMs": 32197,
+          "endMs": 32397
+        },
+        {
+          "text": "in",
+          "startMs": 32397,
+          "endMs": 32557
+        },
+        {
+          "text": "four,",
+          "startMs": 32557,
+          "endMs": 33197
+        },
+        {
+          "text": "seven,",
+          "startMs": 33436,
+          "endMs": 34157
+        },
+        {
+          "text": "two,",
+          "startMs": 34557,
+          "endMs": 35237
+        },
+        {
+          "text": "zero.",
+          "startMs": 35597,
+          "endMs": 36397
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Mine ends in four, two, seven, zero. It's written correctly on the estimate, right there at the top.",
+      "startMs": 36330,
+      "endMs": 44290,
+      "words": [
+        {
+          "text": "Mine",
+          "startMs": 36330,
+          "endMs": 36850
+        },
+        {
+          "text": "ends",
+          "startMs": 36850,
+          "endMs": 37290
+        },
+        {
+          "text": "in",
+          "startMs": 37290,
+          "endMs": 37570
+        },
+        {
+          "text": "four,",
+          "startMs": 37570,
+          "endMs": 38530
+        },
+        {
+          "text": "two,",
+          "startMs": 38890,
+          "endMs": 39810
+        },
+        {
+          "text": "seven,",
+          "startMs": 39850,
+          "endMs": 40730
+        },
+        {
+          "text": "zero.",
+          "startMs": 40770,
+          "endMs": 41570
+        },
+        {
+          "text": "It's",
+          "startMs": 41610,
+          "endMs": 41890
+        },
+        {
+          "text": "written",
+          "startMs": 41890,
+          "endMs": 42170
+        },
+        {
+          "text": "correctly",
+          "startMs": 42170,
+          "endMs": 42570
+        },
+        {
+          "text": "on",
+          "startMs": 42570,
+          "endMs": 42650
+        },
+        {
+          "text": "the",
+          "startMs": 42650,
+          "endMs": 42770
+        },
+        {
+          "text": "estimate,",
+          "startMs": 42770,
+          "endMs": 43290
+        },
+        {
+          "text": "right",
+          "startMs": 43290,
+          "endMs": 43490
+        },
+        {
+          "text": "there",
+          "startMs": 43490,
+          "endMs": 43690
+        },
+        {
+          "text": "at",
+          "startMs": 43690,
+          "endMs": 43770
+        },
+        {
+          "text": "the",
+          "startMs": 43770,
+          "endMs": 43890
+        },
+        {
+          "text": "top.",
+          "startMs": 43890,
+          "endMs": 44290
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "manager",
+      "text": "Huh. So it is. Well, that's embarrassing. Still, the part's in the car, and it did need to be done.",
+      "direction": "sighing",
+      "startMs": 44357,
+      "endMs": 50557,
+      "words": [
+        {
+          "text": "Huh.",
+          "startMs": 44357,
+          "endMs": 44477
+        },
+        {
+          "text": "So",
+          "startMs": 44877,
+          "endMs": 45237
+        },
+        {
+          "text": "it",
+          "startMs": 45237,
+          "endMs": 45317
+        },
+        {
+          "text": "is.",
+          "startMs": 45317,
+          "endMs": 45877
+        },
+        {
+          "text": "Well,",
+          "startMs": 45997,
+          "endMs": 46397
+        },
+        {
+          "text": "that's",
+          "startMs": 46476,
+          "endMs": 46757
+        },
+        {
+          "text": "embarrassing.",
+          "startMs": 46757,
+          "endMs": 47556
+        },
+        {
+          "text": "Still,",
+          "startMs": 47677,
+          "endMs": 48317
+        },
+        {
+          "text": "the",
+          "startMs": 48317,
+          "endMs": 48477
+        },
+        {
+          "text": "part's",
+          "startMs": 48477,
+          "endMs": 48717
+        },
+        {
+          "text": "in",
+          "startMs": 48717,
+          "endMs": 48797
+        },
+        {
+          "text": "the",
+          "startMs": 48797,
+          "endMs": 48917
+        },
+        {
+          "text": "car,",
+          "startMs": 48917,
+          "endMs": 49357
+        },
+        {
+          "text": "and",
+          "startMs": 49397,
+          "endMs": 49597
+        },
+        {
+          "text": "it",
+          "startMs": 49597,
+          "endMs": 49677
+        },
+        {
+          "text": "did",
+          "startMs": 49677,
+          "endMs": 49877
+        },
+        {
+          "text": "need",
+          "startMs": 49877,
+          "endMs": 50077
+        },
+        {
+          "text": "to",
+          "startMs": 50077,
+          "endMs": 50157
+        },
+        {
+          "text": "be",
+          "startMs": 50157,
+          "endMs": 50277
+        },
+        {
+          "text": "done.",
+          "startMs": 50277,
+          "endMs": 50557
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "That may be true, and I'm willing to talk about it. But the form says that you won't go more than ten percent over without my approval.",
+      "key": true,
+      "startMs": 50597,
+      "endMs": 58517,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 50597,
+          "endMs": 50877
+        },
+        {
+          "text": "may",
+          "startMs": 50877,
+          "endMs": 51157
+        },
+        {
+          "text": "be",
+          "startMs": 51157,
+          "endMs": 51317
+        },
+        {
+          "text": "true,",
+          "startMs": 51317,
+          "endMs": 51757
+        },
+        {
+          "text": "and",
+          "startMs": 51757,
+          "endMs": 52157
+        },
+        {
+          "text": "I'm",
+          "startMs": 52157,
+          "endMs": 52277
+        },
+        {
+          "text": "willing",
+          "startMs": 52277,
+          "endMs": 52557
+        },
+        {
+          "text": "to",
+          "startMs": 52557,
+          "endMs": 52637
+        },
+        {
+          "text": "talk",
+          "startMs": 52637,
+          "endMs": 52876
+        },
+        {
+          "text": "about",
+          "startMs": 52876,
+          "endMs": 53157
+        },
+        {
+          "text": "it.",
+          "startMs": 53157,
+          "endMs": 53757
+        },
+        {
+          "text": "But",
+          "startMs": 53757,
+          "endMs": 54077
+        },
+        {
+          "text": "the",
+          "startMs": 54077,
+          "endMs": 54277
+        },
+        {
+          "text": "form",
+          "startMs": 54277,
+          "endMs": 54677
+        },
+        {
+          "text": "says",
+          "startMs": 54677,
+          "endMs": 54957
+        },
+        {
+          "text": "that",
+          "startMs": 54957,
+          "endMs": 55117
+        },
+        {
+          "text": "you",
+          "startMs": 55117,
+          "endMs": 55277
+        },
+        {
+          "text": "won't",
+          "startMs": 55277,
+          "endMs": 55517
+        },
+        {
+          "text": "go",
+          "startMs": 55517,
+          "endMs": 55757
+        },
+        {
+          "text": "more",
+          "startMs": 55757,
+          "endMs": 55957
+        },
+        {
+          "text": "than",
+          "startMs": 55957,
+          "endMs": 56117
+        },
+        {
+          "text": "ten",
+          "startMs": 56117,
+          "endMs": 56437
+        },
+        {
+          "text": "percent",
+          "startMs": 56437,
+          "endMs": 56917
+        },
+        {
+          "text": "over",
+          "startMs": 56917,
+          "endMs": 57317
+        },
+        {
+          "text": "without",
+          "startMs": 57317,
+          "endMs": 57637
+        },
+        {
+          "text": "my",
+          "startMs": 57637,
+          "endMs": 57757
+        },
+        {
+          "text": "approval.",
+          "startMs": 57757,
+          "endMs": 58517
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "manager",
+      "text": "It does say that. I wrote it. Look, I can't give the pump away. It cost me two hundred and ten.",
+      "startMs": 58463,
+      "endMs": 63903,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 58463,
+          "endMs": 58623
+        },
+        {
+          "text": "does",
+          "startMs": 58623,
+          "endMs": 58783
+        },
+        {
+          "text": "say",
+          "startMs": 58783,
+          "endMs": 59023
+        },
+        {
+          "text": "that.",
+          "startMs": 59023,
+          "endMs": 59503
+        },
+        {
+          "text": "I",
+          "startMs": 59583,
+          "endMs": 59663
+        },
+        {
+          "text": "wrote",
+          "startMs": 59663,
+          "endMs": 59983
+        },
+        {
+          "text": "it.",
+          "startMs": 59983,
+          "endMs": 60223
+        },
+        {
+          "text": "Look,",
+          "startMs": 60423,
+          "endMs": 60902
+        },
+        {
+          "text": "I",
+          "startMs": 60943,
+          "endMs": 61063
+        },
+        {
+          "text": "can't",
+          "startMs": 61063,
+          "endMs": 61302
+        },
+        {
+          "text": "give",
+          "startMs": 61302,
+          "endMs": 61463
+        },
+        {
+          "text": "the",
+          "startMs": 61463,
+          "endMs": 61583
+        },
+        {
+          "text": "pump",
+          "startMs": 61583,
+          "endMs": 61822
+        },
+        {
+          "text": "away.",
+          "startMs": 61822,
+          "endMs": 62302
+        },
+        {
+          "text": "It",
+          "startMs": 62342,
+          "endMs": 62503
+        },
+        {
+          "text": "cost",
+          "startMs": 62503,
+          "endMs": 62783
+        },
+        {
+          "text": "me",
+          "startMs": 62783,
+          "endMs": 62903
+        },
+        {
+          "text": "two",
+          "startMs": 62903,
+          "endMs": 63103
+        },
+        {
+          "text": "hundred",
+          "startMs": 63103,
+          "endMs": 63383
+        },
+        {
+          "text": "and",
+          "startMs": 63383,
+          "endMs": 63503
+        },
+        {
+          "text": "ten.",
+          "startMs": 63503,
+          "endMs": 63903
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "I'm not asking for a free pump. I'm asking for what we agreed on. If you'd called, I might have said yes, or I might have gotten a second price.",
+      "startMs": 63930,
+      "endMs": 73490,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 63930,
+          "endMs": 64090
+        },
+        {
+          "text": "not",
+          "startMs": 64090,
+          "endMs": 64250
+        },
+        {
+          "text": "asking",
+          "startMs": 64250,
+          "endMs": 64730
+        },
+        {
+          "text": "for",
+          "startMs": 64730,
+          "endMs": 64930
+        },
+        {
+          "text": "a",
+          "startMs": 64930,
+          "endMs": 64970
+        },
+        {
+          "text": "free",
+          "startMs": 64970,
+          "endMs": 65370
+        },
+        {
+          "text": "pump.",
+          "startMs": 65370,
+          "endMs": 66249
+        },
+        {
+          "text": "I'm",
+          "startMs": 66329,
+          "endMs": 66610
+        },
+        {
+          "text": "asking",
+          "startMs": 66610,
+          "endMs": 66970
+        },
+        {
+          "text": "for",
+          "startMs": 66970,
+          "endMs": 67130
+        },
+        {
+          "text": "what",
+          "startMs": 67130,
+          "endMs": 67329
+        },
+        {
+          "text": "we",
+          "startMs": 67329,
+          "endMs": 67450
+        },
+        {
+          "text": "agreed",
+          "startMs": 67450,
+          "endMs": 67849
+        },
+        {
+          "text": "on.",
+          "startMs": 67849,
+          "endMs": 68330
+        },
+        {
+          "text": "If",
+          "startMs": 68690,
+          "endMs": 68850
+        },
+        {
+          "text": "you'd",
+          "startMs": 68850,
+          "endMs": 69050
+        },
+        {
+          "text": "called,",
+          "startMs": 69050,
+          "endMs": 69810
+        },
+        {
+          "text": "I",
+          "startMs": 69850,
+          "endMs": 70010
+        },
+        {
+          "text": "might",
+          "startMs": 70010,
+          "endMs": 70290
+        },
+        {
+          "text": "have",
+          "startMs": 70290,
+          "endMs": 70450
+        },
+        {
+          "text": "said",
+          "startMs": 70450,
+          "endMs": 70690
+        },
+        {
+          "text": "yes,",
+          "startMs": 70690,
+          "endMs": 71330
+        },
+        {
+          "text": "or",
+          "startMs": 71450,
+          "endMs": 71850
+        },
+        {
+          "text": "I",
+          "startMs": 71850,
+          "endMs": 71890
+        },
+        {
+          "text": "might",
+          "startMs": 71890,
+          "endMs": 72089
+        },
+        {
+          "text": "have",
+          "startMs": 72089,
+          "endMs": 72250
+        },
+        {
+          "text": "gotten",
+          "startMs": 72250,
+          "endMs": 72490
+        },
+        {
+          "text": "a",
+          "startMs": 72490,
+          "endMs": 72529
+        },
+        {
+          "text": "second",
+          "startMs": 72529,
+          "endMs": 72810
+        },
+        {
+          "text": "price.",
+          "startMs": 72810,
+          "endMs": 73490
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "manager",
+      "text": "Fair enough. How about this? You pay the original estimate, plus the pump at what it cost me. No labor.",
+      "startMs": 73437,
+      "endMs": 79437,
+      "words": [
+        {
+          "text": "Fair",
+          "startMs": 73437,
+          "endMs": 73597
+        },
+        {
+          "text": "enough.",
+          "startMs": 73597,
+          "endMs": 73877
+        },
+        {
+          "text": "How",
+          "startMs": 73877,
+          "endMs": 74357
+        },
+        {
+          "text": "about",
+          "startMs": 74357,
+          "endMs": 74557
+        },
+        {
+          "text": "this?",
+          "startMs": 74557,
+          "endMs": 75117
+        },
+        {
+          "text": "You",
+          "startMs": 75117,
+          "endMs": 75357
+        },
+        {
+          "text": "pay",
+          "startMs": 75357,
+          "endMs": 75517
+        },
+        {
+          "text": "the",
+          "startMs": 75517,
+          "endMs": 75676
+        },
+        {
+          "text": "original",
+          "startMs": 75676,
+          "endMs": 76117
+        },
+        {
+          "text": "estimate,",
+          "startMs": 76117,
+          "endMs": 76517
+        },
+        {
+          "text": "plus",
+          "startMs": 76676,
+          "endMs": 76917
+        },
+        {
+          "text": "the",
+          "startMs": 76917,
+          "endMs": 77117
+        },
+        {
+          "text": "pump",
+          "startMs": 77117,
+          "endMs": 77437
+        },
+        {
+          "text": "at",
+          "startMs": 77437,
+          "endMs": 77557
+        },
+        {
+          "text": "what",
+          "startMs": 77557,
+          "endMs": 77717
+        },
+        {
+          "text": "it",
+          "startMs": 77717,
+          "endMs": 77797
+        },
+        {
+          "text": "cost",
+          "startMs": 77797,
+          "endMs": 78157
+        },
+        {
+          "text": "me.",
+          "startMs": 78157,
+          "endMs": 78517
+        },
+        {
+          "text": "No",
+          "startMs": 78557,
+          "endMs": 78797
+        },
+        {
+          "text": "labor.",
+          "startMs": 78797,
+          "endMs": 79437
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "So that would be seven hundred and sixty in total. And I'd want the old pump back, so I can see that it was really worn out.",
+      "key": true,
+      "startMs": 79263,
+      "endMs": 85583,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 79263,
+          "endMs": 79503
+        },
+        {
+          "text": "that",
+          "startMs": 79503,
+          "endMs": 79663
+        },
+        {
+          "text": "would",
+          "startMs": 79663,
+          "endMs": 79863
+        },
+        {
+          "text": "be",
+          "startMs": 79863,
+          "endMs": 79983
+        },
+        {
+          "text": "seven",
+          "startMs": 79983,
+          "endMs": 80263
+        },
+        {
+          "text": "hundred",
+          "startMs": 80263,
+          "endMs": 80543
+        },
+        {
+          "text": "and",
+          "startMs": 80543,
+          "endMs": 80663
+        },
+        {
+          "text": "sixty",
+          "startMs": 80663,
+          "endMs": 81063
+        },
+        {
+          "text": "in",
+          "startMs": 81063,
+          "endMs": 81143
+        },
+        {
+          "text": "total.",
+          "startMs": 81143,
+          "endMs": 81743
+        },
+        {
+          "text": "And",
+          "startMs": 81823,
+          "endMs": 82423
+        },
+        {
+          "text": "I'd",
+          "startMs": 82423,
+          "endMs": 82582
+        },
+        {
+          "text": "want",
+          "startMs": 82582,
+          "endMs": 82743
+        },
+        {
+          "text": "the",
+          "startMs": 82743,
+          "endMs": 82863
+        },
+        {
+          "text": "old",
+          "startMs": 82863,
+          "endMs": 83022
+        },
+        {
+          "text": "pump",
+          "startMs": 83022,
+          "endMs": 83263
+        },
+        {
+          "text": "back,",
+          "startMs": 83263,
+          "endMs": 83543
+        },
+        {
+          "text": "so",
+          "startMs": 83543,
+          "endMs": 83783
+        },
+        {
+          "text": "I",
+          "startMs": 83783,
+          "endMs": 83903
+        },
+        {
+          "text": "can",
+          "startMs": 83903,
+          "endMs": 84063
+        },
+        {
+          "text": "see",
+          "startMs": 84063,
+          "endMs": 84223
+        },
+        {
+          "text": "that",
+          "startMs": 84223,
+          "endMs": 84383
+        },
+        {
+          "text": "it",
+          "startMs": 84383,
+          "endMs": 84463
+        },
+        {
+          "text": "was",
+          "startMs": 84463,
+          "endMs": 84663
+        },
+        {
+          "text": "really",
+          "startMs": 84663,
+          "endMs": 84983
+        },
+        {
+          "text": "worn",
+          "startMs": 84983,
+          "endMs": 85223
+        },
+        {
+          "text": "out.",
+          "startMs": 85223,
+          "endMs": 85583
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "manager",
+      "text": "You can have it. It's in the back, and it's not pretty. I'll print a new invoice that shows the change.",
+      "startMs": 85530,
+      "endMs": 90970,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 85530,
+          "endMs": 85690
+        },
+        {
+          "text": "can",
+          "startMs": 85690,
+          "endMs": 85810
+        },
+        {
+          "text": "have",
+          "startMs": 85810,
+          "endMs": 86010
+        },
+        {
+          "text": "it.",
+          "startMs": 86010,
+          "endMs": 86290
+        },
+        {
+          "text": "It's",
+          "startMs": 86490,
+          "endMs": 86690
+        },
+        {
+          "text": "in",
+          "startMs": 86690,
+          "endMs": 86770
+        },
+        {
+          "text": "the",
+          "startMs": 86770,
+          "endMs": 86890
+        },
+        {
+          "text": "back,",
+          "startMs": 86890,
+          "endMs": 87410
+        },
+        {
+          "text": "and",
+          "startMs": 87410,
+          "endMs": 87690
+        },
+        {
+          "text": "it's",
+          "startMs": 87690,
+          "endMs": 87849
+        },
+        {
+          "text": "not",
+          "startMs": 87849,
+          "endMs": 88050
+        },
+        {
+          "text": "pretty.",
+          "startMs": 88050,
+          "endMs": 88570
+        },
+        {
+          "text": "I'll",
+          "startMs": 88770,
+          "endMs": 88969
+        },
+        {
+          "text": "print",
+          "startMs": 88969,
+          "endMs": 89210
+        },
+        {
+          "text": "a",
+          "startMs": 89210,
+          "endMs": 89250
+        },
+        {
+          "text": "new",
+          "startMs": 89250,
+          "endMs": 89449
+        },
+        {
+          "text": "invoice",
+          "startMs": 89449,
+          "endMs": 89850
+        },
+        {
+          "text": "that",
+          "startMs": 89850,
+          "endMs": 90010
+        },
+        {
+          "text": "shows",
+          "startMs": 90010,
+          "endMs": 90250
+        },
+        {
+          "text": "the",
+          "startMs": 90250,
+          "endMs": 90410
+        },
+        {
+          "text": "change.",
+          "startMs": 90410,
+          "endMs": 90970
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "customer",
+      "text": "Thank you. That feels fair to me. And please tell your guy that he left a stranger a very confusing message.",
+      "startMs": 90997,
+      "endMs": 98517,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 90997,
+          "endMs": 91237
+        },
+        {
+          "text": "you.",
+          "startMs": 91237,
+          "endMs": 91957
+        },
+        {
+          "text": "That",
+          "startMs": 92037,
+          "endMs": 92277
+        },
+        {
+          "text": "feels",
+          "startMs": 92277,
+          "endMs": 92597
+        },
+        {
+          "text": "fair",
+          "startMs": 92597,
+          "endMs": 92797
+        },
+        {
+          "text": "to",
+          "startMs": 92797,
+          "endMs": 92877
+        },
+        {
+          "text": "me.",
+          "startMs": 92877,
+          "endMs": 93436
+        },
+        {
+          "text": "And",
+          "startMs": 93677,
+          "endMs": 94316
+        },
+        {
+          "text": "please",
+          "startMs": 94316,
+          "endMs": 94756
+        },
+        {
+          "text": "tell",
+          "startMs": 94756,
+          "endMs": 94956
+        },
+        {
+          "text": "your",
+          "startMs": 94956,
+          "endMs": 95117
+        },
+        {
+          "text": "guy",
+          "startMs": 95117,
+          "endMs": 95357
+        },
+        {
+          "text": "that",
+          "startMs": 95357,
+          "endMs": 95517
+        },
+        {
+          "text": "he",
+          "startMs": 95517,
+          "endMs": 95637
+        },
+        {
+          "text": "left",
+          "startMs": 95637,
+          "endMs": 95837
+        },
+        {
+          "text": "a",
+          "startMs": 95837,
+          "endMs": 95877
+        },
+        {
+          "text": "stranger",
+          "startMs": 95877,
+          "endMs": 96677
+        },
+        {
+          "text": "a",
+          "startMs": 96757,
+          "endMs": 96917
+        },
+        {
+          "text": "very",
+          "startMs": 96917,
+          "endMs": 97277
+        },
+        {
+          "text": "confusing",
+          "startMs": 97277,
+          "endMs": 97757
+        },
+        {
+          "text": "message.",
+          "startMs": 97757,
+          "endMs": 98517
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Challenge a bill calmly",
+    "Point to a written agreement",
+    "Work out a fair compromise"
+  ],
+  "preListening": [
+    "Have you ever been charged more than you expected?",
+    "What papers do you keep after you buy a service?"
+  ],
+  "opinions": [
+    "The shop should have paid for everything.",
+    "It's rude to argue about money.",
+    "A signed paper is stronger than a good memory."
+  ],
+  "vocabulary": [
+    {
+      "term": "total",
+      "meaning": "The full amount.",
+      "example": "Your total comes to eleven hundred and forty.",
+      "kind": "word"
+    },
+    {
+      "term": "estimate",
+      "meaning": "A careful guess of what a job will cost.",
+      "example": "The estimate I signed on Monday was for five hundred and fifty.",
+      "kind": "word"
+    },
+    {
+      "term": "replaced",
+      "meaning": "Took out an old part and put in a new one.",
+      "example": "So we replaced it.",
+      "kind": "word"
+    },
+    {
+      "term": "voicemail",
+      "meaning": "A spoken message left on a phone.",
+      "example": "My guy says he left you a voicemail on Tuesday.",
+      "kind": "word"
+    },
+    {
+      "term": "dialed",
+      "meaning": "Entered a phone number.",
+      "example": "Could you tell me which number he dialed?",
+      "kind": "word"
+    },
+    {
+      "term": "embarrassing",
+      "meaning": "Making you feel uncomfortable about a mistake.",
+      "example": "Well, that's embarrassing.",
+      "kind": "word"
+    },
+    {
+      "term": "approval",
+      "meaning": "Permission.",
+      "example": "But the form says that you won't go more than ten percent over without my approval.",
+      "kind": "word"
+    },
+    {
+      "term": "original",
+      "meaning": "First; before any changes.",
+      "example": "You pay the original estimate, plus the pump at what it cost me.",
+      "kind": "word"
+    },
+    {
+      "term": "labor",
+      "meaning": "The work people do, or its cost.",
+      "example": "No labor.",
+      "kind": "word"
+    },
+    {
+      "term": "worn out",
+      "meaning": "Too old or used to work well.",
+      "example": "And I'd want the old pump back, so I can see that it was really worn out.",
+      "kind": "phrase"
+    },
+    {
+      "term": "invoice",
+      "meaning": "A bill that lists work and prices.",
+      "example": "I'll print a new invoice that shows the change.",
+      "kind": "word"
+    },
+    {
+      "term": "things come up",
+      "meaning": "Unexpected problems happen.",
+      "example": "I understand that things come up.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Fair enough",
+      "meaning": "I accept that what you say is reasonable.",
+      "example": "Fair enough.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much was the estimate Farah signed?",
+      "choices": [
+        "$1,140",
+        "$760",
+        "$210",
+        "$550"
+      ],
+      "answer": 3,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Why didn't she get the shop's message?",
+      "choices": [
+        "They called the wrong number",
+        "Her phone was off",
+        "She ignored it",
+        "They sent a letter"
+      ],
+      "answer": 0,
+      "lineId": "l8"
+    },
+    {
+      "id": "q3",
+      "question": "What does the form say about extra costs?",
+      "choices": [
+        "They are always free",
+        "They need her approval above ten percent",
+        "She must pay all of them",
+        "They are decided by the manager"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What agreement do they reach?",
+      "choices": [
+        "The full bill",
+        "A free pump",
+        "The estimate plus the shop's cost for the pump",
+        "Half of the bill"
+      ],
+      "answer": 2,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "A bill is much higher than you agreed to. How do you begin?",
+      "choices": [
+        "You're all thieves!",
+        "I'm sorry, there must be some mistake. The estimate was for five fifty.",
+        "Fine. I'll just pay it."
+      ],
+      "answer": 1,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Start softly, then give the number",
+      "body": "\"There must be some mistake\" lets the other person fix the problem without losing face. The exact number comes right after it.",
+      "lineId": "l2"
+    },
+    {
+      "title": "\"That may be true, but…\"",
+      "body": "Farah doesn't argue about whether the pump was needed. She returns to the real question: did she approve it?",
+      "lineId": "l10"
+    },
+    {
+      "title": "Know your papers",
+      "body": "Many places have rules about repair estimates, but they differ from state to state. A signed estimate is your best support anywhere.",
+      "lineId": "l14"
+    }
+  ],
+  "postListening": [
+    "Practice: \"That may be true, but the form says…\"",
+    "Repeat two phone numbers and correct one digit politely."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you handled the repair bill.",
+    "keyPoints": [
+      "double the estimate",
+      "they called the wrong number",
+      "ten percent rule on the form",
+      "paid seven hundred and sixty"
+    ]
+  },
+  "investigation": [
+    "Look up the rules for repair estimates in your area.",
+    "Read a sample repair invoice and find parts and labor."
+  ],
+  "related": [
+    "billing-dispute",
+    "contractor-estimate"
+  ],
+  "durationMs": 98433
+}

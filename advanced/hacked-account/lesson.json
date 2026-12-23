@@ -1,0 +1,1889 @@
+{
+  "id": "hacked-account",
+  "title": "Getting Back a Hacked Account",
+  "level": "advanced",
+  "topicId": "phone-online",
+  "summary": "Proving who you are, telling the story in order and locking a stranger out.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "A support call from a small bakery whose online page has been taken over."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "agent",
+      "name": "Simone",
+      "voice": "en-US-JennyNeural",
+      "role": "Account Specialist"
+    },
+    {
+      "id": "owner",
+      "name": "Viktor",
+      "voice": "en-US-DavisNeural",
+      "role": "Bakery Owner"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Account recovery, this is Simone. I understand you're having trouble getting into your business page?",
+      "startMs": 30,
+      "endMs": 5470,
+      "words": [
+        {
+          "text": "Account",
+          "startMs": 30,
+          "endMs": 430
+        },
+        {
+          "text": "recovery,",
+          "startMs": 430,
+          "endMs": 1270
+        },
+        {
+          "text": "this",
+          "startMs": 1270,
+          "endMs": 1550
+        },
+        {
+          "text": "is",
+          "startMs": 1550,
+          "endMs": 1630
+        },
+        {
+          "text": "Simone.",
+          "startMs": 1630,
+          "endMs": 2270
+        },
+        {
+          "text": "I",
+          "startMs": 2590,
+          "endMs": 2750
+        },
+        {
+          "text": "understand",
+          "startMs": 2750,
+          "endMs": 3190
+        },
+        {
+          "text": "you're",
+          "startMs": 3190,
+          "endMs": 3429
+        },
+        {
+          "text": "having",
+          "startMs": 3429,
+          "endMs": 3670
+        },
+        {
+          "text": "trouble",
+          "startMs": 3670,
+          "endMs": 3989
+        },
+        {
+          "text": "getting",
+          "startMs": 3989,
+          "endMs": 4270
+        },
+        {
+          "text": "into",
+          "startMs": 4270,
+          "endMs": 4430
+        },
+        {
+          "text": "your",
+          "startMs": 4430,
+          "endMs": 4590
+        },
+        {
+          "text": "business",
+          "startMs": 4590,
+          "endMs": 4950
+        },
+        {
+          "text": "page?",
+          "startMs": 4950,
+          "endMs": 5470
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "owner",
+      "text": "That's putting it mildly. Somebody's taken over my bakery's page, and they're posting ads for sunglasses to eleven thousand people.",
+      "key": true,
+      "direction": "frustrated",
+      "startMs": 5537,
+      "endMs": 13457,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 5537,
+          "endMs": 5977
+        },
+        {
+          "text": "putting",
+          "startMs": 5977,
+          "endMs": 6257
+        },
+        {
+          "text": "it",
+          "startMs": 6257,
+          "endMs": 6377
+        },
+        {
+          "text": "mildly.",
+          "startMs": 6377,
+          "endMs": 7417
+        },
+        {
+          "text": "Somebody's",
+          "startMs": 7457,
+          "endMs": 8017
+        },
+        {
+          "text": "taken",
+          "startMs": 8017,
+          "endMs": 8296
+        },
+        {
+          "text": "over",
+          "startMs": 8296,
+          "endMs": 8577
+        },
+        {
+          "text": "my",
+          "startMs": 8577,
+          "endMs": 8776
+        },
+        {
+          "text": "bakery's",
+          "startMs": 8776,
+          "endMs": 9217
+        },
+        {
+          "text": "page,",
+          "startMs": 9217,
+          "endMs": 9737
+        },
+        {
+          "text": "and",
+          "startMs": 9737,
+          "endMs": 9977
+        },
+        {
+          "text": "they're",
+          "startMs": 9977,
+          "endMs": 10257
+        },
+        {
+          "text": "posting",
+          "startMs": 10257,
+          "endMs": 10657
+        },
+        {
+          "text": "ads",
+          "startMs": 10657,
+          "endMs": 11017
+        },
+        {
+          "text": "for",
+          "startMs": 11017,
+          "endMs": 11177
+        },
+        {
+          "text": "sunglasses",
+          "startMs": 11177,
+          "endMs": 11937
+        },
+        {
+          "text": "to",
+          "startMs": 11937,
+          "endMs": 12097
+        },
+        {
+          "text": "eleven",
+          "startMs": 12097,
+          "endMs": 12577
+        },
+        {
+          "text": "thousand",
+          "startMs": 12577,
+          "endMs": 13097
+        },
+        {
+          "text": "people.",
+          "startMs": 13097,
+          "endMs": 13457
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Oh, that's awful. Let's lock it down before anything else. When did you last have access?",
+      "startMs": 13497,
+      "endMs": 19657,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 13497,
+          "endMs": 13577
+        },
+        {
+          "text": "that's",
+          "startMs": 13577,
+          "endMs": 14577
+        },
+        {
+          "text": "awful.",
+          "startMs": 14577,
+          "endMs": 15457
+        },
+        {
+          "text": "Let's",
+          "startMs": 15697,
+          "endMs": 16017
+        },
+        {
+          "text": "lock",
+          "startMs": 16017,
+          "endMs": 16217
+        },
+        {
+          "text": "it",
+          "startMs": 16217,
+          "endMs": 16296
+        },
+        {
+          "text": "down",
+          "startMs": 16296,
+          "endMs": 16497
+        },
+        {
+          "text": "before",
+          "startMs": 16497,
+          "endMs": 16776
+        },
+        {
+          "text": "anything",
+          "startMs": 16776,
+          "endMs": 17137
+        },
+        {
+          "text": "else.",
+          "startMs": 17137,
+          "endMs": 17697
+        },
+        {
+          "text": "When",
+          "startMs": 18057,
+          "endMs": 18297
+        },
+        {
+          "text": "did",
+          "startMs": 18297,
+          "endMs": 18417
+        },
+        {
+          "text": "you",
+          "startMs": 18417,
+          "endMs": 18537
+        },
+        {
+          "text": "last",
+          "startMs": 18537,
+          "endMs": 18777
+        },
+        {
+          "text": "have",
+          "startMs": 18777,
+          "endMs": 18937
+        },
+        {
+          "text": "access?",
+          "startMs": 18937,
+          "endMs": 19657
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "owner",
+      "text": "Tuesday night, around ten. On Wednesday morning my password didn't work, and by noon the email address on the account had been changed.",
+      "key": true,
+      "startMs": 19670,
+      "endMs": 28510,
+      "words": [
+        {
+          "text": "Tuesday",
+          "startMs": 19670,
+          "endMs": 20150
+        },
+        {
+          "text": "night,",
+          "startMs": 20150,
+          "endMs": 20550
+        },
+        {
+          "text": "around",
+          "startMs": 20550,
+          "endMs": 20910
+        },
+        {
+          "text": "ten.",
+          "startMs": 20910,
+          "endMs": 21590
+        },
+        {
+          "text": "On",
+          "startMs": 21710,
+          "endMs": 21989
+        },
+        {
+          "text": "Wednesday",
+          "startMs": 21989,
+          "endMs": 22509
+        },
+        {
+          "text": "morning",
+          "startMs": 22509,
+          "endMs": 22989
+        },
+        {
+          "text": "my",
+          "startMs": 22989,
+          "endMs": 23190
+        },
+        {
+          "text": "password",
+          "startMs": 23190,
+          "endMs": 23750
+        },
+        {
+          "text": "didn't",
+          "startMs": 23750,
+          "endMs": 24070
+        },
+        {
+          "text": "work,",
+          "startMs": 24070,
+          "endMs": 24750
+        },
+        {
+          "text": "and",
+          "startMs": 24750,
+          "endMs": 25030
+        },
+        {
+          "text": "by",
+          "startMs": 25030,
+          "endMs": 25190
+        },
+        {
+          "text": "noon",
+          "startMs": 25190,
+          "endMs": 25670
+        },
+        {
+          "text": "the",
+          "startMs": 25670,
+          "endMs": 25790
+        },
+        {
+          "text": "email",
+          "startMs": 25790,
+          "endMs": 26310
+        },
+        {
+          "text": "address",
+          "startMs": 26310,
+          "endMs": 26670
+        },
+        {
+          "text": "on",
+          "startMs": 26670,
+          "endMs": 26750
+        },
+        {
+          "text": "the",
+          "startMs": 26750,
+          "endMs": 26910
+        },
+        {
+          "text": "account",
+          "startMs": 26910,
+          "endMs": 27350
+        },
+        {
+          "text": "had",
+          "startMs": 27350,
+          "endMs": 27510
+        },
+        {
+          "text": "been",
+          "startMs": 27510,
+          "endMs": 27669
+        },
+        {
+          "text": "changed.",
+          "startMs": 27669,
+          "endMs": 28510
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "That's a clear timeline, thank you. Did you click on any unusual links before that?",
+      "startMs": 28430,
+      "endMs": 33510,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 28430,
+          "endMs": 28670
+        },
+        {
+          "text": "a",
+          "startMs": 28670,
+          "endMs": 28710
+        },
+        {
+          "text": "clear",
+          "startMs": 28710,
+          "endMs": 28950
+        },
+        {
+          "text": "timeline,",
+          "startMs": 28950,
+          "endMs": 29430
+        },
+        {
+          "text": "thank",
+          "startMs": 29430,
+          "endMs": 29670
+        },
+        {
+          "text": "you.",
+          "startMs": 29670,
+          "endMs": 30429
+        },
+        {
+          "text": "Did",
+          "startMs": 30829,
+          "endMs": 31030
+        },
+        {
+          "text": "you",
+          "startMs": 31030,
+          "endMs": 31150
+        },
+        {
+          "text": "click",
+          "startMs": 31150,
+          "endMs": 31389
+        },
+        {
+          "text": "on",
+          "startMs": 31389,
+          "endMs": 31510
+        },
+        {
+          "text": "any",
+          "startMs": 31510,
+          "endMs": 31910
+        },
+        {
+          "text": "unusual",
+          "startMs": 31910,
+          "endMs": 32389
+        },
+        {
+          "text": "links",
+          "startMs": 32389,
+          "endMs": 32750
+        },
+        {
+          "text": "before",
+          "startMs": 32750,
+          "endMs": 33030
+        },
+        {
+          "text": "that?",
+          "startMs": 33030,
+          "endMs": 33510
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "owner",
+      "text": "I did, and I'm kicking myself. I got a message saying my page would be deleted unless I confirmed my password within an hour.",
+      "direction": "sighing",
+      "startMs": 33537,
+      "endMs": 41776,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 33537,
+          "endMs": 33817
+        },
+        {
+          "text": "did,",
+          "startMs": 33817,
+          "endMs": 34297
+        },
+        {
+          "text": "and",
+          "startMs": 34297,
+          "endMs": 34497
+        },
+        {
+          "text": "I'm",
+          "startMs": 34497,
+          "endMs": 34737
+        },
+        {
+          "text": "kicking",
+          "startMs": 34737,
+          "endMs": 35097
+        },
+        {
+          "text": "myself.",
+          "startMs": 35097,
+          "endMs": 36137
+        },
+        {
+          "text": "I",
+          "startMs": 36137,
+          "endMs": 36376
+        },
+        {
+          "text": "got",
+          "startMs": 36376,
+          "endMs": 36537
+        },
+        {
+          "text": "a",
+          "startMs": 36537,
+          "endMs": 36617
+        },
+        {
+          "text": "message",
+          "startMs": 36617,
+          "endMs": 37057
+        },
+        {
+          "text": "saying",
+          "startMs": 37057,
+          "endMs": 37376
+        },
+        {
+          "text": "my",
+          "startMs": 37376,
+          "endMs": 37617
+        },
+        {
+          "text": "page",
+          "startMs": 37617,
+          "endMs": 37937
+        },
+        {
+          "text": "would",
+          "startMs": 37937,
+          "endMs": 38137
+        },
+        {
+          "text": "be",
+          "startMs": 38137,
+          "endMs": 38257
+        },
+        {
+          "text": "deleted",
+          "startMs": 38257,
+          "endMs": 38857
+        },
+        {
+          "text": "unless",
+          "startMs": 38857,
+          "endMs": 39177
+        },
+        {
+          "text": "I",
+          "startMs": 39177,
+          "endMs": 39297
+        },
+        {
+          "text": "confirmed",
+          "startMs": 39297,
+          "endMs": 39937
+        },
+        {
+          "text": "my",
+          "startMs": 39937,
+          "endMs": 40137
+        },
+        {
+          "text": "password",
+          "startMs": 40137,
+          "endMs": 40697
+        },
+        {
+          "text": "within",
+          "startMs": 40697,
+          "endMs": 40977
+        },
+        {
+          "text": "an",
+          "startMs": 40977,
+          "endMs": 41177
+        },
+        {
+          "text": "hour.",
+          "startMs": 41177,
+          "endMs": 41776
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "Please don't beat yourself up. Those messages look very real, and they fool people every day. It's called phishing.",
+      "startMs": 41737,
+      "endMs": 49377,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 41737,
+          "endMs": 42057
+        },
+        {
+          "text": "don't",
+          "startMs": 42057,
+          "endMs": 42297
+        },
+        {
+          "text": "beat",
+          "startMs": 42297,
+          "endMs": 42457
+        },
+        {
+          "text": "yourself",
+          "startMs": 42457,
+          "endMs": 42977
+        },
+        {
+          "text": "up.",
+          "startMs": 42977,
+          "endMs": 43537
+        },
+        {
+          "text": "Those",
+          "startMs": 43617,
+          "endMs": 43937
+        },
+        {
+          "text": "messages",
+          "startMs": 43937,
+          "endMs": 44457
+        },
+        {
+          "text": "look",
+          "startMs": 44457,
+          "endMs": 44696
+        },
+        {
+          "text": "very",
+          "startMs": 44696,
+          "endMs": 45176
+        },
+        {
+          "text": "real,",
+          "startMs": 45176,
+          "endMs": 45656
+        },
+        {
+          "text": "and",
+          "startMs": 45696,
+          "endMs": 45857
+        },
+        {
+          "text": "they",
+          "startMs": 45857,
+          "endMs": 46017
+        },
+        {
+          "text": "fool",
+          "startMs": 46017,
+          "endMs": 46257
+        },
+        {
+          "text": "people",
+          "startMs": 46257,
+          "endMs": 46697
+        },
+        {
+          "text": "every",
+          "startMs": 46697,
+          "endMs": 47257
+        },
+        {
+          "text": "day.",
+          "startMs": 47257,
+          "endMs": 47817
+        },
+        {
+          "text": "It's",
+          "startMs": 47857,
+          "endMs": 48097
+        },
+        {
+          "text": "called",
+          "startMs": 48097,
+          "endMs": 48617
+        },
+        {
+          "text": "phishing.",
+          "startMs": 48737,
+          "endMs": 49377
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "owner",
+      "text": "So how do I prove that the page is mine? They've changed the phone number, too.",
+      "startMs": 49617,
+      "endMs": 54617,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 49617,
+          "endMs": 49897
+        },
+        {
+          "text": "how",
+          "startMs": 49897,
+          "endMs": 50057
+        },
+        {
+          "text": "do",
+          "startMs": 50057,
+          "endMs": 50217
+        },
+        {
+          "text": "I",
+          "startMs": 50217,
+          "endMs": 50377
+        },
+        {
+          "text": "prove",
+          "startMs": 50377,
+          "endMs": 50897
+        },
+        {
+          "text": "that",
+          "startMs": 50897,
+          "endMs": 51057
+        },
+        {
+          "text": "the",
+          "startMs": 51057,
+          "endMs": 51217
+        },
+        {
+          "text": "page",
+          "startMs": 51217,
+          "endMs": 51577
+        },
+        {
+          "text": "is",
+          "startMs": 51577,
+          "endMs": 51696
+        },
+        {
+          "text": "mine?",
+          "startMs": 51696,
+          "endMs": 52497
+        },
+        {
+          "text": "They've",
+          "startMs": 52577,
+          "endMs": 52937
+        },
+        {
+          "text": "changed",
+          "startMs": 52937,
+          "endMs": 53256
+        },
+        {
+          "text": "the",
+          "startMs": 53256,
+          "endMs": 53417
+        },
+        {
+          "text": "phone",
+          "startMs": 53417,
+          "endMs": 53657
+        },
+        {
+          "text": "number,",
+          "startMs": 53657,
+          "endMs": 53937
+        },
+        {
+          "text": "too.",
+          "startMs": 53937,
+          "endMs": 54617
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "There are a few ways. Do you remember roughly when you created it, and which city you were in?",
+      "key": true,
+      "startMs": 54537,
+      "endMs": 59217,
+      "words": [
+        {
+          "text": "There",
+          "startMs": 54537,
+          "endMs": 54777
+        },
+        {
+          "text": "are",
+          "startMs": 54777,
+          "endMs": 54897
+        },
+        {
+          "text": "a",
+          "startMs": 54897,
+          "endMs": 54937
+        },
+        {
+          "text": "few",
+          "startMs": 54937,
+          "endMs": 55057
+        },
+        {
+          "text": "ways.",
+          "startMs": 55057,
+          "endMs": 55497
+        },
+        {
+          "text": "Do",
+          "startMs": 55777,
+          "endMs": 55897
+        },
+        {
+          "text": "you",
+          "startMs": 55897,
+          "endMs": 56017
+        },
+        {
+          "text": "remember",
+          "startMs": 56017,
+          "endMs": 56337
+        },
+        {
+          "text": "roughly",
+          "startMs": 56337,
+          "endMs": 56777
+        },
+        {
+          "text": "when",
+          "startMs": 56777,
+          "endMs": 56936
+        },
+        {
+          "text": "you",
+          "startMs": 56936,
+          "endMs": 57057
+        },
+        {
+          "text": "created",
+          "startMs": 57057,
+          "endMs": 57496
+        },
+        {
+          "text": "it,",
+          "startMs": 57496,
+          "endMs": 57737
+        },
+        {
+          "text": "and",
+          "startMs": 57737,
+          "endMs": 58057
+        },
+        {
+          "text": "which",
+          "startMs": 58057,
+          "endMs": 58376
+        },
+        {
+          "text": "city",
+          "startMs": 58376,
+          "endMs": 58617
+        },
+        {
+          "text": "you",
+          "startMs": 58617,
+          "endMs": 58737
+        },
+        {
+          "text": "were",
+          "startMs": 58737,
+          "endMs": 58937
+        },
+        {
+          "text": "in?",
+          "startMs": 58937,
+          "endMs": 59217
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "owner",
+      "text": "June, six years ago, here in Portland. I can also send you my business license and a photo of me in front of the shop.",
+      "startMs": 59243,
+      "endMs": 67163,
+      "words": [
+        {
+          "text": "June,",
+          "startMs": 59243,
+          "endMs": 59883
+        },
+        {
+          "text": "six",
+          "startMs": 59883,
+          "endMs": 60283
+        },
+        {
+          "text": "years",
+          "startMs": 60283,
+          "endMs": 60523
+        },
+        {
+          "text": "ago,",
+          "startMs": 60523,
+          "endMs": 60923
+        },
+        {
+          "text": "here",
+          "startMs": 60923,
+          "endMs": 61163
+        },
+        {
+          "text": "in",
+          "startMs": 61163,
+          "endMs": 61283
+        },
+        {
+          "text": "Portland.",
+          "startMs": 61283,
+          "endMs": 62042
+        },
+        {
+          "text": "I",
+          "startMs": 62363,
+          "endMs": 62602
+        },
+        {
+          "text": "can",
+          "startMs": 62602,
+          "endMs": 62763
+        },
+        {
+          "text": "also",
+          "startMs": 62763,
+          "endMs": 63122
+        },
+        {
+          "text": "send",
+          "startMs": 63122,
+          "endMs": 63403
+        },
+        {
+          "text": "you",
+          "startMs": 63403,
+          "endMs": 63563
+        },
+        {
+          "text": "my",
+          "startMs": 63563,
+          "endMs": 63763
+        },
+        {
+          "text": "business",
+          "startMs": 63763,
+          "endMs": 64243
+        },
+        {
+          "text": "license",
+          "startMs": 64243,
+          "endMs": 64803
+        },
+        {
+          "text": "and",
+          "startMs": 64883,
+          "endMs": 65163
+        },
+        {
+          "text": "a",
+          "startMs": 65163,
+          "endMs": 65243
+        },
+        {
+          "text": "photo",
+          "startMs": 65243,
+          "endMs": 65563
+        },
+        {
+          "text": "of",
+          "startMs": 65563,
+          "endMs": 65803
+        },
+        {
+          "text": "me",
+          "startMs": 65803,
+          "endMs": 66083
+        },
+        {
+          "text": "in",
+          "startMs": 66083,
+          "endMs": 66203
+        },
+        {
+          "text": "front",
+          "startMs": 66203,
+          "endMs": 66403
+        },
+        {
+          "text": "of",
+          "startMs": 66403,
+          "endMs": 66483
+        },
+        {
+          "text": "the",
+          "startMs": 66483,
+          "endMs": 66603
+        },
+        {
+          "text": "shop.",
+          "startMs": 66603,
+          "endMs": 67163
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "That's more than enough. I'm sending a secure link to your personal email. Upload the documents there, and please don't send them to anyone who contacts you.",
+      "startMs": 67203,
+      "endMs": 76402,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 67203,
+          "endMs": 67523
+        },
+        {
+          "text": "more",
+          "startMs": 67523,
+          "endMs": 67883
+        },
+        {
+          "text": "than",
+          "startMs": 67883,
+          "endMs": 68043
+        },
+        {
+          "text": "enough.",
+          "startMs": 68043,
+          "endMs": 68643
+        },
+        {
+          "text": "I'm",
+          "startMs": 68923,
+          "endMs": 69163
+        },
+        {
+          "text": "sending",
+          "startMs": 69163,
+          "endMs": 69443
+        },
+        {
+          "text": "a",
+          "startMs": 69443,
+          "endMs": 69482
+        },
+        {
+          "text": "secure",
+          "startMs": 69482,
+          "endMs": 69923
+        },
+        {
+          "text": "link",
+          "startMs": 69923,
+          "endMs": 70082
+        },
+        {
+          "text": "to",
+          "startMs": 70082,
+          "endMs": 70203
+        },
+        {
+          "text": "your",
+          "startMs": 70203,
+          "endMs": 70403
+        },
+        {
+          "text": "personal",
+          "startMs": 70403,
+          "endMs": 70923
+        },
+        {
+          "text": "email.",
+          "startMs": 70923,
+          "endMs": 71563
+        },
+        {
+          "text": "Upload",
+          "startMs": 71843,
+          "endMs": 72203
+        },
+        {
+          "text": "the",
+          "startMs": 72203,
+          "endMs": 72323
+        },
+        {
+          "text": "documents",
+          "startMs": 72323,
+          "endMs": 72803
+        },
+        {
+          "text": "there,",
+          "startMs": 72803,
+          "endMs": 73243
+        },
+        {
+          "text": "and",
+          "startMs": 73243,
+          "endMs": 73683
+        },
+        {
+          "text": "please",
+          "startMs": 73683,
+          "endMs": 74203
+        },
+        {
+          "text": "don't",
+          "startMs": 74203,
+          "endMs": 74443
+        },
+        {
+          "text": "send",
+          "startMs": 74443,
+          "endMs": 74603
+        },
+        {
+          "text": "them",
+          "startMs": 74603,
+          "endMs": 74763
+        },
+        {
+          "text": "to",
+          "startMs": 74763,
+          "endMs": 74923
+        },
+        {
+          "text": "anyone",
+          "startMs": 74963,
+          "endMs": 75443
+        },
+        {
+          "text": "who",
+          "startMs": 75443,
+          "endMs": 75562
+        },
+        {
+          "text": "contacts",
+          "startMs": 75562,
+          "endMs": 76083
+        },
+        {
+          "text": "you.",
+          "startMs": 76083,
+          "endMs": 76402
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "owner",
+      "text": "How will I know that it's really you writing, and not another fake?",
+      "key": true,
+      "startMs": 76683,
+      "endMs": 81083,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 76683,
+          "endMs": 76963
+        },
+        {
+          "text": "will",
+          "startMs": 76963,
+          "endMs": 77203
+        },
+        {
+          "text": "I",
+          "startMs": 77203,
+          "endMs": 77323
+        },
+        {
+          "text": "know",
+          "startMs": 77323,
+          "endMs": 77603
+        },
+        {
+          "text": "that",
+          "startMs": 77603,
+          "endMs": 77763
+        },
+        {
+          "text": "it's",
+          "startMs": 77763,
+          "endMs": 77963
+        },
+        {
+          "text": "really",
+          "startMs": 77963,
+          "endMs": 78243
+        },
+        {
+          "text": "you",
+          "startMs": 78243,
+          "endMs": 78643
+        },
+        {
+          "text": "writing,",
+          "startMs": 78643,
+          "endMs": 79282
+        },
+        {
+          "text": "and",
+          "startMs": 79282,
+          "endMs": 79643
+        },
+        {
+          "text": "not",
+          "startMs": 79643,
+          "endMs": 79923
+        },
+        {
+          "text": "another",
+          "startMs": 79923,
+          "endMs": 80322
+        },
+        {
+          "text": "fake?",
+          "startMs": 80322,
+          "endMs": 81083
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "I'm glad you asked. It'll come while we're on the phone, and I'll read you the last four characters of the link.",
+      "startMs": 81043,
+      "endMs": 86763,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 81043,
+          "endMs": 81203
+        },
+        {
+          "text": "glad",
+          "startMs": 81203,
+          "endMs": 81403
+        },
+        {
+          "text": "you",
+          "startMs": 81403,
+          "endMs": 81563
+        },
+        {
+          "text": "asked.",
+          "startMs": 81563,
+          "endMs": 82203
+        },
+        {
+          "text": "It'll",
+          "startMs": 82363,
+          "endMs": 82683
+        },
+        {
+          "text": "come",
+          "startMs": 82683,
+          "endMs": 82963
+        },
+        {
+          "text": "while",
+          "startMs": 82963,
+          "endMs": 83163
+        },
+        {
+          "text": "we're",
+          "startMs": 83163,
+          "endMs": 83362
+        },
+        {
+          "text": "on",
+          "startMs": 83362,
+          "endMs": 83442
+        },
+        {
+          "text": "the",
+          "startMs": 83442,
+          "endMs": 83563
+        },
+        {
+          "text": "phone,",
+          "startMs": 83563,
+          "endMs": 83922
+        },
+        {
+          "text": "and",
+          "startMs": 83962,
+          "endMs": 84283
+        },
+        {
+          "text": "I'll",
+          "startMs": 84283,
+          "endMs": 84523
+        },
+        {
+          "text": "read",
+          "startMs": 84523,
+          "endMs": 84723
+        },
+        {
+          "text": "you",
+          "startMs": 84723,
+          "endMs": 84842
+        },
+        {
+          "text": "the",
+          "startMs": 84842,
+          "endMs": 85002
+        },
+        {
+          "text": "last",
+          "startMs": 85002,
+          "endMs": 85363
+        },
+        {
+          "text": "four",
+          "startMs": 85363,
+          "endMs": 85523
+        },
+        {
+          "text": "characters",
+          "startMs": 85523,
+          "endMs": 86083
+        },
+        {
+          "text": "of",
+          "startMs": 86083,
+          "endMs": 86243
+        },
+        {
+          "text": "the",
+          "startMs": 86243,
+          "endMs": 86363
+        },
+        {
+          "text": "link.",
+          "startMs": 86363,
+          "endMs": 86763
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "owner",
+      "text": "Okay, it's here. It ends in seven, B, two, M.",
+      "startMs": 86857,
+      "endMs": 92457,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 86857,
+          "endMs": 87457
+        },
+        {
+          "text": "it's",
+          "startMs": 87457,
+          "endMs": 87737
+        },
+        {
+          "text": "here.",
+          "startMs": 87737,
+          "endMs": 88497
+        },
+        {
+          "text": "It",
+          "startMs": 88537,
+          "endMs": 88857
+        },
+        {
+          "text": "ends",
+          "startMs": 88857,
+          "endMs": 89136
+        },
+        {
+          "text": "in",
+          "startMs": 89136,
+          "endMs": 89297
+        },
+        {
+          "text": "seven,",
+          "startMs": 89297,
+          "endMs": 90056
+        },
+        {
+          "text": "B,",
+          "startMs": 90176,
+          "endMs": 90857
+        },
+        {
+          "text": "two,",
+          "startMs": 90937,
+          "endMs": 91657
+        },
+        {
+          "text": "M.",
+          "startMs": 91857,
+          "endMs": 92457
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "agent",
+      "text": "That's us. Once you're back in, sign out of every device, choose a new password, and turn on two-step verification.",
+      "startMs": 92457,
+      "endMs": 99737,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 92457,
+          "endMs": 93017
+        },
+        {
+          "text": "us.",
+          "startMs": 93017,
+          "endMs": 93137
+        },
+        {
+          "text": "Once",
+          "startMs": 93417,
+          "endMs": 93697
+        },
+        {
+          "text": "you're",
+          "startMs": 93697,
+          "endMs": 94097
+        },
+        {
+          "text": "back",
+          "startMs": 94097,
+          "endMs": 94257
+        },
+        {
+          "text": "in,",
+          "startMs": 94257,
+          "endMs": 94417
+        },
+        {
+          "text": "sign",
+          "startMs": 94456,
+          "endMs": 94856
+        },
+        {
+          "text": "out",
+          "startMs": 94856,
+          "endMs": 95017
+        },
+        {
+          "text": "of",
+          "startMs": 95017,
+          "endMs": 95137
+        },
+        {
+          "text": "every",
+          "startMs": 95137,
+          "endMs": 95457
+        },
+        {
+          "text": "device,",
+          "startMs": 95457,
+          "endMs": 96017
+        },
+        {
+          "text": "choose",
+          "startMs": 96057,
+          "endMs": 96336
+        },
+        {
+          "text": "a",
+          "startMs": 96336,
+          "endMs": 96376
+        },
+        {
+          "text": "new",
+          "startMs": 96376,
+          "endMs": 96537
+        },
+        {
+          "text": "password,",
+          "startMs": 96537,
+          "endMs": 97217
+        },
+        {
+          "text": "and",
+          "startMs": 97217,
+          "endMs": 97617
+        },
+        {
+          "text": "turn",
+          "startMs": 97617,
+          "endMs": 97897
+        },
+        {
+          "text": "on",
+          "startMs": 97897,
+          "endMs": 98177
+        },
+        {
+          "text": "two-step",
+          "startMs": 98177,
+          "endMs": 98737
+        },
+        {
+          "text": "verification.",
+          "startMs": 98737,
+          "endMs": 99737
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "owner",
+      "text": "I will. And I owe my customers an explanation. No, we don't sell sunglasses, but we do have fresh bread.",
+      "key": true,
+      "startMs": 99870,
+      "endMs": 108069,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 99870,
+          "endMs": 100070
+        },
+        {
+          "text": "will.",
+          "startMs": 100070,
+          "endMs": 100710
+        },
+        {
+          "text": "And",
+          "startMs": 100750,
+          "endMs": 100950
+        },
+        {
+          "text": "I",
+          "startMs": 100950,
+          "endMs": 101150
+        },
+        {
+          "text": "owe",
+          "startMs": 101150,
+          "endMs": 101390
+        },
+        {
+          "text": "my",
+          "startMs": 101390,
+          "endMs": 101590
+        },
+        {
+          "text": "customers",
+          "startMs": 101590,
+          "endMs": 102189
+        },
+        {
+          "text": "an",
+          "startMs": 102189,
+          "endMs": 102310
+        },
+        {
+          "text": "explanation.",
+          "startMs": 102310,
+          "endMs": 103350
+        },
+        {
+          "text": "No,",
+          "startMs": 103589,
+          "endMs": 104390
+        },
+        {
+          "text": "we",
+          "startMs": 104390,
+          "endMs": 104670
+        },
+        {
+          "text": "don't",
+          "startMs": 104670,
+          "endMs": 104910
+        },
+        {
+          "text": "sell",
+          "startMs": 104910,
+          "endMs": 105150
+        },
+        {
+          "text": "sunglasses,",
+          "startMs": 105150,
+          "endMs": 106110
+        },
+        {
+          "text": "but",
+          "startMs": 106150,
+          "endMs": 106390
+        },
+        {
+          "text": "we",
+          "startMs": 106390,
+          "endMs": 106590
+        },
+        {
+          "text": "do",
+          "startMs": 106590,
+          "endMs": 106830
+        },
+        {
+          "text": "have",
+          "startMs": 106830,
+          "endMs": 107150
+        },
+        {
+          "text": "fresh",
+          "startMs": 107150,
+          "endMs": 107550
+        },
+        {
+          "text": "bread.",
+          "startMs": 107550,
+          "endMs": 108069
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Tell a story as a clear timeline",
+    "Prove who you are without sharing secrets",
+    "Check that help is real"
+  ],
+  "preListening": [
+    "Which of your accounts would be the worst to lose?",
+    "How can you tell a real message from a fake one?"
+  ],
+  "opinions": [
+    "People who click on fake links are careless.",
+    "Every account should need two steps to sign in.",
+    "Small businesses depend too much on social media."
+  ],
+  "vocabulary": [
+    {
+      "term": "taken over",
+      "meaning": "Got control of.",
+      "example": "Somebody's taken over my bakery's page, and they're posting ads for sunglasses to eleven thousand people.",
+      "kind": "phrase"
+    },
+    {
+      "term": "lock it down",
+      "meaning": "Make it secure so nobody can get in.",
+      "example": "Let's lock it down before anything else.",
+      "kind": "phrase"
+    },
+    {
+      "term": "access",
+      "meaning": "The ability to get into something.",
+      "example": "When did you last have access?",
+      "kind": "word"
+    },
+    {
+      "term": "timeline",
+      "meaning": "Events in order, with their times.",
+      "example": "That's a clear timeline, thank you.",
+      "kind": "word"
+    },
+    {
+      "term": "confirmed",
+      "meaning": "Proved or checked that something was correct.",
+      "example": "I got a message saying my page would be deleted unless I confirmed my password within an hour.",
+      "kind": "word"
+    },
+    {
+      "term": "phishing",
+      "meaning": "Fake messages that trick you into giving private information.",
+      "example": "It's called phishing.",
+      "kind": "word"
+    },
+    {
+      "term": "prove",
+      "meaning": "Show that something is true.",
+      "example": "So how do I prove that the page is mine?",
+      "kind": "word"
+    },
+    {
+      "term": "secure",
+      "meaning": "Protected and safe.",
+      "example": "I'm sending a secure link to your personal email.",
+      "kind": "word"
+    },
+    {
+      "term": "upload",
+      "meaning": "Send a file from your device to a website.",
+      "example": "Upload the documents there, and please don't send them to anyone who contacts you.",
+      "kind": "word"
+    },
+    {
+      "term": "device",
+      "meaning": "A phone, tablet or computer.",
+      "example": "Once you're back in, sign out of every device, choose a new password, and turn on two-step verification.",
+      "kind": "word"
+    },
+    {
+      "term": "two-step verification",
+      "meaning": "A second check, such as a code, after your password.",
+      "example": "Once you're back in, sign out of every device, choose a new password, and turn on two-step verification.",
+      "kind": "phrase"
+    },
+    {
+      "term": "That's putting it mildly",
+      "meaning": "It's much worse than that sounds.",
+      "example": "That's putting it mildly.",
+      "kind": "idiom"
+    },
+    {
+      "term": "kicking myself",
+      "meaning": "Annoyed with myself for a mistake.",
+      "example": "I did, and I'm kicking myself.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "When did Viktor last get into his page?",
+      "choices": [
+        "Wednesday at noon",
+        "Six years ago",
+        "An hour ago",
+        "Tuesday night"
+      ],
+      "answer": 3,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "How did the hacker probably get his password?",
+      "choices": [
+        "He typed it after clicking a fake message",
+        "He told a customer",
+        "He wrote it on the shop door",
+        "Someone stole his phone"
+      ],
+      "answer": 0,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What can he send to prove it's his page?",
+      "choices": [
+        "His old password",
+        "A business license and a photo",
+        "A loaf of bread",
+        "His credit card"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "How does Simone show that her link is real?",
+      "choices": [
+        "She sends it twice",
+        "She gives her home address",
+        "She reads him the last characters",
+        "She posts it on the page"
+      ],
+      "answer": 2,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "A support agent says she's sending you a link. You want to be sure it's safe. What do you ask?",
+      "choices": [
+        "How will I know that it's really you writing, and not another fake?",
+        "Can you click it for me?",
+        "I'll send you my password instead."
+      ],
+      "answer": 0,
+      "lineId": "l11",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Pressure and deadlines",
+      "body": "\"Confirm within an hour or lose your page\" is a common trick. Real companies rarely give you minutes to act. Go to the site yourself instead of clicking.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Tell it as a timeline",
+      "body": "Day, time, what happened. A clear order helps the person on the phone find the problem much faster.",
+      "lineId": "l4"
+    }
+  ],
+  "postListening": [
+    "Tell a true story as a timeline: \"On Tuesday night… By noon…\"",
+    "Ask a careful question: \"How will I know that it's really you?\""
+  ],
+  "retell": {
+    "prompt": "Explain to your customers what happened to your page.",
+    "keyPoints": [
+      "someone took over the page on Wednesday",
+      "clicked on a fake message",
+      "sent a business license and photo",
+      "two-step verification"
+    ]
+  },
+  "investigation": [
+    "Turn on two-step verification for one of your accounts.",
+    "Find an example of a phishing message and underline the words that create pressure."
+  ],
+  "related": [
+    "scam-call",
+    "client-pitch"
+  ],
+  "durationMs": 108080
+}

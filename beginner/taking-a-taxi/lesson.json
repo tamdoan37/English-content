@@ -8,7 +8,7 @@
   "scene": {
     "description": "A taxi outside a busy train station."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "driver",
@@ -28,23 +28,23 @@
       "id": "l1",
       "speakerId": "driver",
       "text": "Hi! Where to?",
-      "startMs": 50,
-      "endMs": 2163,
+      "startMs": 30,
+      "endMs": 1270,
       "words": [
         {
           "text": "Hi!",
-          "startMs": 50,
-          "endMs": 563
+          "startMs": 30,
+          "endMs": 350
         },
         {
           "text": "Where",
-          "startMs": 1425,
-          "endMs": 1763
+          "startMs": 630,
+          "endMs": 870
         },
         {
           "text": "to?",
-          "startMs": 1775,
-          "endMs": 2163
+          "startMs": 870,
+          "endMs": 1270
         }
       ]
     },
@@ -53,73 +53,73 @@
       "speakerId": "rider",
       "text": "Hi. Can you take me to the Green Hotel on Main Street, please?",
       "key": true,
-      "startMs": 3700,
-      "endMs": 8588,
+      "startMs": 2440,
+      "endMs": 7140,
       "words": [
         {
           "text": "Hi.",
-          "startMs": 3700,
-          "endMs": 4275
+          "startMs": 2440,
+          "endMs": 3200
         },
         {
           "text": "Can",
-          "startMs": 5138,
-          "endMs": 5363
+          "startMs": 3320,
+          "endMs": 3520
         },
         {
           "text": "you",
-          "startMs": 5375,
-          "endMs": 5488
+          "startMs": 3520,
+          "endMs": 3720
         },
         {
           "text": "take",
-          "startMs": 5500,
-          "endMs": 5738
+          "startMs": 3720,
+          "endMs": 4000
         },
         {
           "text": "me",
-          "startMs": 5750,
-          "endMs": 5850
+          "startMs": 4000,
+          "endMs": 4120
         },
         {
           "text": "to",
-          "startMs": 5863,
-          "endMs": 5938
+          "startMs": 4120,
+          "endMs": 4240
         },
         {
           "text": "the",
-          "startMs": 5950,
-          "endMs": 6063
+          "startMs": 4240,
+          "endMs": 4360
         },
         {
           "text": "Green",
-          "startMs": 6075,
-          "endMs": 6350
+          "startMs": 4360,
+          "endMs": 4759
         },
         {
           "text": "Hotel",
-          "startMs": 6363,
-          "endMs": 6813
+          "startMs": 4759,
+          "endMs": 5359
         },
         {
           "text": "on",
-          "startMs": 6825,
-          "endMs": 6975
+          "startMs": 5359,
+          "endMs": 5560
         },
         {
           "text": "Main",
-          "startMs": 6988,
-          "endMs": 7588
+          "startMs": 5560,
+          "endMs": 6120
         },
         {
           "text": "Street,",
-          "startMs": 7788,
-          "endMs": 8288
+          "startMs": 6120,
+          "endMs": 6840
         },
         {
           "text": "please?",
-          "startMs": 8288,
-          "endMs": 8588
+          "startMs": 6840,
+          "endMs": 7140
         }
       ]
     },
@@ -127,38 +127,38 @@
       "id": "l3",
       "speakerId": "driver",
       "text": "Sure. Do you have the address?",
-      "startMs": 9800,
-      "endMs": 12538,
+      "startMs": 7270,
+      "endMs": 9310,
       "words": [
         {
           "text": "Sure.",
-          "startMs": 9800,
-          "endMs": 10388
+          "startMs": 7270,
+          "endMs": 7950
         },
         {
           "text": "Do",
-          "startMs": 11238,
-          "endMs": 11375
+          "startMs": 8110,
+          "endMs": 8190
         },
         {
           "text": "you",
-          "startMs": 11388,
-          "endMs": 11525
+          "startMs": 8190,
+          "endMs": 8310
         },
         {
           "text": "have",
-          "startMs": 11538,
-          "endMs": 11788
+          "startMs": 8310,
+          "endMs": 8470
         },
         {
           "text": "the",
-          "startMs": 11813,
-          "endMs": 11913
+          "startMs": 8470,
+          "endMs": 8630
         },
         {
           "text": "address?",
-          "startMs": 11925,
-          "endMs": 12538
+          "startMs": 8630,
+          "endMs": 9310
         }
       ]
     },
@@ -167,38 +167,38 @@
       "speakerId": "rider",
       "text": "Yes, it's four twenty Main Street.",
       "key": true,
-      "startMs": 14075,
-      "endMs": 16475,
+      "startMs": 9940,
+      "endMs": 12640,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 14075,
-          "endMs": 14550
+          "startMs": 9940,
+          "endMs": 10540
         },
         {
           "text": "it's",
-          "startMs": 14650,
-          "endMs": 14838
+          "startMs": 10540,
+          "endMs": 10820
         },
         {
           "text": "four",
-          "startMs": 14850,
-          "endMs": 15075
+          "startMs": 10820,
+          "endMs": 11180
         },
         {
           "text": "twenty",
-          "startMs": 15088,
-          "endMs": 15413
+          "startMs": 11180,
+          "endMs": 11500
         },
         {
           "text": "Main",
-          "startMs": 15425,
-          "endMs": 16175
+          "startMs": 11500,
+          "endMs": 12340
         },
         {
           "text": "Street.",
-          "startMs": 16175,
-          "endMs": 16475
+          "startMs": 12340,
+          "endMs": 12640
         }
       ]
     },
@@ -206,78 +206,78 @@
       "id": "l5",
       "speakerId": "driver",
       "text": "Got it. Traffic is busy downtown right now. It might take about twenty minutes.",
-      "startMs": 17688,
-      "endMs": 23850,
+      "startMs": 12850,
+      "endMs": 17250,
       "words": [
         {
           "text": "Got",
-          "startMs": 17688,
-          "endMs": 18013
+          "startMs": 12850,
+          "endMs": 13130
         },
         {
           "text": "it.",
-          "startMs": 18025,
-          "endMs": 18300
+          "startMs": 13130,
+          "endMs": 13210
         },
         {
           "text": "Traffic",
-          "startMs": 19163,
-          "endMs": 19588
+          "startMs": 13450,
+          "endMs": 13930
         },
         {
           "text": "is",
-          "startMs": 19600,
-          "endMs": 19725
+          "startMs": 13930,
+          "endMs": 14050
         },
         {
           "text": "busy",
-          "startMs": 19750,
-          "endMs": 20025
+          "startMs": 14050,
+          "endMs": 14370
         },
         {
           "text": "downtown",
-          "startMs": 20050,
-          "endMs": 20550
+          "startMs": 14370,
+          "endMs": 14890
         },
         {
           "text": "right",
-          "startMs": 20563,
-          "endMs": 20750
+          "startMs": 14890,
+          "endMs": 15129
         },
         {
           "text": "now.",
-          "startMs": 20763,
-          "endMs": 21113
+          "startMs": 15129,
+          "endMs": 15609
         },
         {
           "text": "It",
-          "startMs": 21988,
-          "endMs": 22200
+          "startMs": 15609,
+          "endMs": 15769
         },
         {
           "text": "might",
-          "startMs": 22225,
-          "endMs": 22450
+          "startMs": 15769,
+          "endMs": 15970
         },
         {
           "text": "take",
-          "startMs": 22475,
-          "endMs": 22700
+          "startMs": 15970,
+          "endMs": 16129
         },
         {
           "text": "about",
-          "startMs": 22725,
-          "endMs": 23000
+          "startMs": 16129,
+          "endMs": 16370
         },
         {
           "text": "twenty",
-          "startMs": 23025,
-          "endMs": 23338
+          "startMs": 16370,
+          "endMs": 16649
         },
         {
           "text": "minutes.",
-          "startMs": 23363,
-          "endMs": 23850
+          "startMs": 16649,
+          "endMs": 17250
         }
       ]
     },
@@ -286,48 +286,48 @@
       "speakerId": "rider",
       "text": "That's okay. How much will it be, about?",
       "key": true,
-      "startMs": 25363,
-      "endMs": 28813,
+      "startMs": 17960,
+      "endMs": 20639,
       "words": [
         {
           "text": "That's",
-          "startMs": 25363,
-          "endMs": 25650
+          "startMs": 17960,
+          "endMs": 18240
         },
         {
           "text": "okay.",
-          "startMs": 25663,
-          "endMs": 26188
+          "startMs": 18240,
+          "endMs": 18840
         },
         {
           "text": "How",
-          "startMs": 27063,
-          "endMs": 27288
+          "startMs": 18920,
+          "endMs": 19240
         },
         {
           "text": "much",
-          "startMs": 27300,
-          "endMs": 27525
+          "startMs": 19240,
+          "endMs": 19480
         },
         {
           "text": "will",
-          "startMs": 27538,
-          "endMs": 27688
+          "startMs": 19480,
+          "endMs": 19640
         },
         {
           "text": "it",
-          "startMs": 27700,
-          "endMs": 27813
+          "startMs": 19640,
+          "endMs": 19760
         },
         {
           "text": "be,",
-          "startMs": 27825,
-          "endMs": 28125
+          "startMs": 19760,
+          "endMs": 20079
         },
         {
           "text": "about?",
-          "startMs": 28300,
-          "endMs": 28813
+          "startMs": 20079,
+          "endMs": 20639
         }
       ]
     },
@@ -335,63 +335,63 @@
       "id": "l7",
       "speakerId": "driver",
       "text": "Around twenty-five dollars. Is this your first time in the city?",
-      "startMs": 30338,
-      "endMs": 34625,
+      "startMs": 21230,
+      "endMs": 24189,
       "words": [
         {
           "text": "Around",
-          "startMs": 30338,
-          "endMs": 30750
+          "startMs": 21230,
+          "endMs": 21510
         },
         {
           "text": "twenty-five",
-          "startMs": 30763,
-          "endMs": 31363
+          "startMs": 21510,
+          "endMs": 21990
         },
         {
           "text": "dollars.",
-          "startMs": 31388,
-          "endMs": 31900
+          "startMs": 21990,
+          "endMs": 22590
         },
         {
           "text": "Is",
-          "startMs": 32775,
-          "endMs": 32988
+          "startMs": 22710,
+          "endMs": 22870
         },
         {
           "text": "this",
-          "startMs": 33013,
-          "endMs": 33213
+          "startMs": 22870,
+          "endMs": 23030
         },
         {
           "text": "your",
-          "startMs": 33238,
-          "endMs": 33388
+          "startMs": 23030,
+          "endMs": 23190
         },
         {
           "text": "first",
-          "startMs": 33400,
-          "endMs": 33713
+          "startMs": 23190,
+          "endMs": 23430
         },
         {
           "text": "time",
-          "startMs": 33738,
-          "endMs": 33988
+          "startMs": 23430,
+          "endMs": 23629
         },
         {
           "text": "in",
-          "startMs": 34013,
-          "endMs": 34075
+          "startMs": 23629,
+          "endMs": 23710
         },
         {
           "text": "the",
-          "startMs": 34100,
-          "endMs": 34200
+          "startMs": 23710,
+          "endMs": 23870
         },
         {
           "text": "city?",
-          "startMs": 34213,
-          "endMs": 34625
+          "startMs": 23870,
+          "endMs": 24189
         }
       ]
     },
@@ -399,48 +399,48 @@
       "id": "l8",
       "speakerId": "rider",
       "text": "Yes, I'm here for a conference. Any tips?",
-      "startMs": 36163,
-      "endMs": 39850,
+      "startMs": 24753,
+      "endMs": 28512,
       "words": [
         {
           "text": "Yes,",
-          "startMs": 36163,
-          "endMs": 36613
+          "startMs": 24753,
+          "endMs": 25553
         },
         {
           "text": "I'm",
-          "startMs": 36763,
-          "endMs": 36913
+          "startMs": 25633,
+          "endMs": 25913
         },
         {
           "text": "here",
-          "startMs": 36925,
-          "endMs": 37163
+          "startMs": 25913,
+          "endMs": 26233
         },
         {
           "text": "for",
-          "startMs": 37175,
-          "endMs": 37363
+          "startMs": 26233,
+          "endMs": 26353
         },
         {
           "text": "a",
-          "startMs": 37375,
-          "endMs": 37425
+          "startMs": 26353,
+          "endMs": 26433
         },
         {
           "text": "conference.",
-          "startMs": 37438,
-          "endMs": 38138
+          "startMs": 26433,
+          "endMs": 27353
         },
         {
           "text": "Any",
-          "startMs": 39013,
-          "endMs": 39300
+          "startMs": 27552,
+          "endMs": 27873
         },
         {
           "text": "tips?",
-          "startMs": 39313,
-          "endMs": 39850
+          "startMs": 27873,
+          "endMs": 28512
         }
       ]
     },
@@ -448,88 +448,88 @@
       "id": "l9",
       "speakerId": "driver",
       "text": "Try the food market near your hotel. It's great. Okay, here we are. That's twenty-four fifty.",
-      "startMs": 41363,
-      "endMs": 49563,
+      "startMs": 29103,
+      "endMs": 34183,
       "words": [
         {
           "text": "Try",
-          "startMs": 41363,
-          "endMs": 41575
+          "startMs": 29103,
+          "endMs": 29303
         },
         {
           "text": "the",
-          "startMs": 41588,
-          "endMs": 41713
+          "startMs": 29303,
+          "endMs": 29423
         },
         {
           "text": "food",
-          "startMs": 41725,
-          "endMs": 42000
+          "startMs": 29423,
+          "endMs": 29623
         },
         {
           "text": "market",
-          "startMs": 42025,
-          "endMs": 42400
+          "startMs": 29623,
+          "endMs": 29943
         },
         {
           "text": "near",
-          "startMs": 42425,
-          "endMs": 42638
+          "startMs": 29943,
+          "endMs": 30103
         },
         {
           "text": "your",
-          "startMs": 42663,
-          "endMs": 42825
+          "startMs": 30103,
+          "endMs": 30303
         },
         {
           "text": "hotel.",
-          "startMs": 42850,
-          "endMs": 43400
+          "startMs": 30303,
+          "endMs": 30983
         },
         {
           "text": "It's",
-          "startMs": 44288,
-          "endMs": 44513
+          "startMs": 30983,
+          "endMs": 31183
         },
         {
           "text": "great.",
-          "startMs": 44525,
-          "endMs": 45013
+          "startMs": 31183,
+          "endMs": 31623
         },
         {
           "text": "Okay,",
-          "startMs": 45875,
-          "endMs": 46313
+          "startMs": 31663,
+          "endMs": 32103
         },
         {
           "text": "here",
-          "startMs": 46513,
-          "endMs": 46688
+          "startMs": 32223,
+          "endMs": 32382
         },
         {
           "text": "we",
-          "startMs": 46713,
-          "endMs": 46863
+          "startMs": 32382,
+          "endMs": 32542
         },
         {
           "text": "are.",
-          "startMs": 46875,
-          "endMs": 47225
+          "startMs": 32542,
+          "endMs": 32942
         },
         {
           "text": "That's",
-          "startMs": 48113,
-          "endMs": 48413
+          "startMs": 32942,
+          "endMs": 33223
         },
         {
           "text": "twenty-four",
-          "startMs": 48425,
-          "endMs": 49025
+          "startMs": 33223,
+          "endMs": 33663
         },
         {
           "text": "fifty.",
-          "startMs": 49038,
-          "endMs": 49563
+          "startMs": 33663,
+          "endMs": 34183
         }
       ]
     },
@@ -538,53 +538,53 @@
       "speakerId": "rider",
       "text": "Here's thirty. Keep the change. Thanks for the tip!",
       "key": true,
-      "startMs": 51075,
-      "endMs": 55700,
+      "startMs": 34800,
+      "endMs": 38519,
       "words": [
         {
           "text": "Here's",
-          "startMs": 51075,
-          "endMs": 51438
+          "startMs": 34800,
+          "endMs": 35320
         },
         {
           "text": "thirty.",
-          "startMs": 51450,
-          "endMs": 51900
+          "startMs": 35320,
+          "endMs": 36040
         },
         {
           "text": "Keep",
-          "startMs": 52775,
-          "endMs": 53038
+          "startMs": 36080,
+          "endMs": 36440
         },
         {
           "text": "the",
-          "startMs": 53050,
-          "endMs": 53163
+          "startMs": 36440,
+          "endMs": 36560
         },
         {
           "text": "change.",
-          "startMs": 53175,
-          "endMs": 53763
+          "startMs": 36560,
+          "endMs": 37360
         },
         {
           "text": "Thanks",
-          "startMs": 54625,
-          "endMs": 54975
+          "startMs": 37400,
+          "endMs": 37720
         },
         {
           "text": "for",
-          "startMs": 54988,
-          "endMs": 55100
+          "startMs": 37720,
+          "endMs": 37840
         },
         {
           "text": "the",
-          "startMs": 55113,
-          "endMs": 55225
+          "startMs": 37840,
+          "endMs": 37960
         },
         {
           "text": "tip!",
-          "startMs": 55238,
-          "endMs": 55700
+          "startMs": 37960,
+          "endMs": 38519
         }
       ]
     },
@@ -592,33 +592,33 @@
       "id": "l11",
       "speakerId": "driver",
       "text": "Thank you! Enjoy your stay.",
-      "startMs": 57200,
-      "endMs": 59775,
+      "startMs": 39030,
+      "endMs": 40590,
       "words": [
         {
           "text": "Thank",
-          "startMs": 57200,
-          "endMs": 57538
+          "startMs": 39030,
+          "endMs": 39270
         },
         {
           "text": "you!",
-          "startMs": 57563,
-          "endMs": 57863
+          "startMs": 39270,
+          "endMs": 39590
         },
         {
           "text": "Enjoy",
-          "startMs": 58738,
-          "endMs": 59150
+          "startMs": 39630,
+          "endMs": 39990
         },
         {
           "text": "your",
-          "startMs": 59175,
-          "endMs": 59325
+          "startMs": 39990,
+          "endMs": 40150
         },
         {
           "text": "stay.",
-          "startMs": 59350,
-          "endMs": 59775
+          "startMs": 40150,
+          "endMs": 40590
         }
       ]
     }
@@ -755,5 +755,5 @@
     "tourist-info"
   ],
   "nextChallenge": "car-rental",
-  "durationMs": 60600
+  "durationMs": 40820
 }

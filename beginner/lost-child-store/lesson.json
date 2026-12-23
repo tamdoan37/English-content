@@ -1,0 +1,767 @@
+{
+  "id": "lost-child-store",
+  "title": "Have You Seen My Son?",
+  "level": "beginner",
+  "topicId": "emergencies-safety",
+  "summary": "A father asks store staff to help him find his little boy.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "The customer service desk of a big, busy department store."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "father",
+      "name": "Omar",
+      "voice": "en-US-GuyNeural",
+      "role": "Father"
+    },
+    {
+      "id": "clerk",
+      "name": "Tess",
+      "voice": "en-US-JennyNeural",
+      "role": "Store Employee"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "father",
+      "text": "Excuse me! I can't find my son. Can you help me?",
+      "key": true,
+      "startMs": 30,
+      "endMs": 4470,
+      "words": [
+        {
+          "text": "Excuse",
+          "startMs": 30,
+          "endMs": 430
+        },
+        {
+          "text": "me!",
+          "startMs": 430,
+          "endMs": 1070
+        },
+        {
+          "text": "I",
+          "startMs": 1510,
+          "endMs": 1630
+        },
+        {
+          "text": "can't",
+          "startMs": 1630,
+          "endMs": 1910
+        },
+        {
+          "text": "find",
+          "startMs": 1910,
+          "endMs": 2110
+        },
+        {
+          "text": "my",
+          "startMs": 2110,
+          "endMs": 2270
+        },
+        {
+          "text": "son.",
+          "startMs": 2270,
+          "endMs": 2829
+        },
+        {
+          "text": "Can",
+          "startMs": 3590,
+          "endMs": 3789
+        },
+        {
+          "text": "you",
+          "startMs": 3789,
+          "endMs": 3909
+        },
+        {
+          "text": "help",
+          "startMs": 3909,
+          "endMs": 4070
+        },
+        {
+          "text": "me?",
+          "startMs": 4070,
+          "endMs": 4470
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "clerk",
+      "text": "Of course. What's his name, and how old is he?",
+      "startMs": 4980,
+      "endMs": 8299,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 4980,
+          "endMs": 5140
+        },
+        {
+          "text": "course.",
+          "startMs": 5140,
+          "endMs": 5820
+        },
+        {
+          "text": "What's",
+          "startMs": 5980,
+          "endMs": 6300
+        },
+        {
+          "text": "his",
+          "startMs": 6300,
+          "endMs": 6420
+        },
+        {
+          "text": "name,",
+          "startMs": 6420,
+          "endMs": 6979
+        },
+        {
+          "text": "and",
+          "startMs": 7020,
+          "endMs": 7500
+        },
+        {
+          "text": "how",
+          "startMs": 7500,
+          "endMs": 7660
+        },
+        {
+          "text": "old",
+          "startMs": 7660,
+          "endMs": 7859
+        },
+        {
+          "text": "is",
+          "startMs": 7859,
+          "endMs": 7939
+        },
+        {
+          "text": "he?",
+          "startMs": 7939,
+          "endMs": 8299
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "father",
+      "text": "His name is Adam. He's five years old.",
+      "key": true,
+      "startMs": 8863,
+      "endMs": 11063,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 8863,
+          "endMs": 9023
+        },
+        {
+          "text": "name",
+          "startMs": 9023,
+          "endMs": 9223
+        },
+        {
+          "text": "is",
+          "startMs": 9223,
+          "endMs": 9303
+        },
+        {
+          "text": "Adam.",
+          "startMs": 9303,
+          "endMs": 9783
+        },
+        {
+          "text": "He's",
+          "startMs": 9863,
+          "endMs": 10183
+        },
+        {
+          "text": "five",
+          "startMs": 10183,
+          "endMs": 10423
+        },
+        {
+          "text": "years",
+          "startMs": 10423,
+          "endMs": 10663
+        },
+        {
+          "text": "old.",
+          "startMs": 10663,
+          "endMs": 11063
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "clerk",
+      "text": "What is he wearing today?",
+      "startMs": 11547,
+      "endMs": 12707,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 11547,
+          "endMs": 11707
+        },
+        {
+          "text": "is",
+          "startMs": 11707,
+          "endMs": 11827
+        },
+        {
+          "text": "he",
+          "startMs": 11827,
+          "endMs": 11907
+        },
+        {
+          "text": "wearing",
+          "startMs": 11907,
+          "endMs": 12187
+        },
+        {
+          "text": "today?",
+          "startMs": 12187,
+          "endMs": 12707
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "father",
+      "text": "A green T-shirt, jeans and red sneakers.",
+      "key": true,
+      "startMs": 13917,
+      "endMs": 16756,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 13917,
+          "endMs": 14077
+        },
+        {
+          "text": "green",
+          "startMs": 14077,
+          "endMs": 14557
+        },
+        {
+          "text": "T-shirt,",
+          "startMs": 14557,
+          "endMs": 14877
+        },
+        {
+          "text": "jeans",
+          "startMs": 14997,
+          "endMs": 15637
+        },
+        {
+          "text": "and",
+          "startMs": 15637,
+          "endMs": 15837
+        },
+        {
+          "text": "red",
+          "startMs": 15837,
+          "endMs": 16037
+        },
+        {
+          "text": "sneakers.",
+          "startMs": 16037,
+          "endMs": 16756
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "clerk",
+      "text": "Where did you last see him?",
+      "startMs": 17400,
+      "endMs": 18760,
+      "words": [
+        {
+          "text": "Where",
+          "startMs": 17400,
+          "endMs": 17640
+        },
+        {
+          "text": "did",
+          "startMs": 17640,
+          "endMs": 17760
+        },
+        {
+          "text": "you",
+          "startMs": 17760,
+          "endMs": 18040
+        },
+        {
+          "text": "last",
+          "startMs": 18040,
+          "endMs": 18200
+        },
+        {
+          "text": "see",
+          "startMs": 18200,
+          "endMs": 18320
+        },
+        {
+          "text": "him?",
+          "startMs": 18320,
+          "endMs": 18760
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "father",
+      "text": "Near the toys. I looked away for one second!",
+      "key": true,
+      "startMs": 19770,
+      "endMs": 22689,
+      "words": [
+        {
+          "text": "Near",
+          "startMs": 19770,
+          "endMs": 19970
+        },
+        {
+          "text": "the",
+          "startMs": 19970,
+          "endMs": 20090
+        },
+        {
+          "text": "toys.",
+          "startMs": 20090,
+          "endMs": 20610
+        },
+        {
+          "text": "I",
+          "startMs": 21090,
+          "endMs": 21130
+        },
+        {
+          "text": "looked",
+          "startMs": 21130,
+          "endMs": 21450
+        },
+        {
+          "text": "away",
+          "startMs": 21450,
+          "endMs": 21730
+        },
+        {
+          "text": "for",
+          "startMs": 21730,
+          "endMs": 21850
+        },
+        {
+          "text": "one",
+          "startMs": 21850,
+          "endMs": 22129
+        },
+        {
+          "text": "second!",
+          "startMs": 22129,
+          "endMs": 22689
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "clerk",
+      "text": "Don't worry. It happens all the time. I'll make an announcement, and we'll watch the doors.",
+      "startMs": 23253,
+      "endMs": 29013,
+      "words": [
+        {
+          "text": "Don't",
+          "startMs": 23253,
+          "endMs": 23453
+        },
+        {
+          "text": "worry.",
+          "startMs": 23453,
+          "endMs": 24173
+        },
+        {
+          "text": "It",
+          "startMs": 24173,
+          "endMs": 24333
+        },
+        {
+          "text": "happens",
+          "startMs": 24333,
+          "endMs": 24813
+        },
+        {
+          "text": "all",
+          "startMs": 24813,
+          "endMs": 25093
+        },
+        {
+          "text": "the",
+          "startMs": 25093,
+          "endMs": 25213
+        },
+        {
+          "text": "time.",
+          "startMs": 25213,
+          "endMs": 25973
+        },
+        {
+          "text": "I'll",
+          "startMs": 26293,
+          "endMs": 26453
+        },
+        {
+          "text": "make",
+          "startMs": 26453,
+          "endMs": 26612
+        },
+        {
+          "text": "an",
+          "startMs": 26612,
+          "endMs": 26692
+        },
+        {
+          "text": "announcement,",
+          "startMs": 26692,
+          "endMs": 27453
+        },
+        {
+          "text": "and",
+          "startMs": 27453,
+          "endMs": 27893
+        },
+        {
+          "text": "we'll",
+          "startMs": 27893,
+          "endMs": 28093
+        },
+        {
+          "text": "watch",
+          "startMs": 28093,
+          "endMs": 28333
+        },
+        {
+          "text": "the",
+          "startMs": 28333,
+          "endMs": 28453
+        },
+        {
+          "text": "doors.",
+          "startMs": 28453,
+          "endMs": 29013
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "father",
+      "text": "Thank you. He's a little shy with strangers.",
+      "startMs": 29670,
+      "endMs": 32190,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 29670,
+          "endMs": 29910
+        },
+        {
+          "text": "you.",
+          "startMs": 29910,
+          "endMs": 30190
+        },
+        {
+          "text": "He's",
+          "startMs": 30510,
+          "endMs": 30670
+        },
+        {
+          "text": "a",
+          "startMs": 30670,
+          "endMs": 30710
+        },
+        {
+          "text": "little",
+          "startMs": 30710,
+          "endMs": 30950
+        },
+        {
+          "text": "shy",
+          "startMs": 30950,
+          "endMs": 31310
+        },
+        {
+          "text": "with",
+          "startMs": 31310,
+          "endMs": 31470
+        },
+        {
+          "text": "strangers.",
+          "startMs": 31470,
+          "endMs": 32190
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "clerk",
+      "text": "Wait. Red sneakers? Look behind you, under that table.",
+      "direction": "smiling",
+      "startMs": 32753,
+      "endMs": 37313,
+      "words": [
+        {
+          "text": "Wait.",
+          "startMs": 32753,
+          "endMs": 33433
+        },
+        {
+          "text": "Red",
+          "startMs": 33833,
+          "endMs": 34193
+        },
+        {
+          "text": "sneakers?",
+          "startMs": 34193,
+          "endMs": 35152
+        },
+        {
+          "text": "Look",
+          "startMs": 35273,
+          "endMs": 35473
+        },
+        {
+          "text": "behind",
+          "startMs": 35473,
+          "endMs": 35913
+        },
+        {
+          "text": "you,",
+          "startMs": 35913,
+          "endMs": 36112
+        },
+        {
+          "text": "under",
+          "startMs": 36112,
+          "endMs": 36552
+        },
+        {
+          "text": "that",
+          "startMs": 36552,
+          "endMs": 36753
+        },
+        {
+          "text": "table.",
+          "startMs": 36753,
+          "endMs": 37313
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "father",
+      "text": "Adam! Were you playing hide-and-seek? Thank you so much!",
+      "direction": "laughing",
+      "startMs": 37837,
+      "endMs": 41317,
+      "words": [
+        {
+          "text": "Adam!",
+          "startMs": 37837,
+          "endMs": 38397
+        },
+        {
+          "text": "Were",
+          "startMs": 38597,
+          "endMs": 38757
+        },
+        {
+          "text": "you",
+          "startMs": 38757,
+          "endMs": 38877
+        },
+        {
+          "text": "playing",
+          "startMs": 38877,
+          "endMs": 39197
+        },
+        {
+          "text": "hide-and-seek?",
+          "startMs": 39197,
+          "endMs": 39877
+        },
+        {
+          "text": "Thank",
+          "startMs": 40116,
+          "endMs": 40397
+        },
+        {
+          "text": "you",
+          "startMs": 40397,
+          "endMs": 40517
+        },
+        {
+          "text": "so",
+          "startMs": 40517,
+          "endMs": 40756
+        },
+        {
+          "text": "much!",
+          "startMs": 40756,
+          "endMs": 41317
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for help quickly",
+    "Describe a person's clothes",
+    "Say where and when you last saw someone"
+  ],
+  "preListening": [
+    "What do you do when you can't find someone in a busy place?",
+    "What are you wearing today? Name three things."
+  ],
+  "opinions": [
+    "Children should learn their parents' phone number early.",
+    "Big stores are stressful with small children.",
+    "Bright clothes are a good idea for kids in crowds."
+  ],
+  "vocabulary": [
+    {
+      "term": "wearing",
+      "meaning": "Having clothes on your body.",
+      "example": "What is he wearing today?",
+      "kind": "word"
+    },
+    {
+      "term": "sneakers",
+      "meaning": "Comfortable shoes for sports or walking.",
+      "example": "A green T-shirt, jeans and red sneakers.",
+      "kind": "word"
+    },
+    {
+      "term": "looked away",
+      "meaning": "Turned your eyes to something else.",
+      "example": "I looked away for one second!",
+      "kind": "phrase"
+    },
+    {
+      "term": "announcement",
+      "meaning": "A message that everyone in the store can hear.",
+      "example": "I'll make an announcement, and we'll watch the doors.",
+      "kind": "word"
+    },
+    {
+      "term": "shy",
+      "meaning": "Nervous about talking to new people.",
+      "example": "He's a little shy with strangers.",
+      "kind": "word"
+    },
+    {
+      "term": "hide-and-seek",
+      "meaning": "A children's game: one child hides, another looks.",
+      "example": "Were you playing hide-and-seek?",
+      "kind": "word"
+    },
+    {
+      "term": "for one second",
+      "meaning": "For a very short time.",
+      "example": "I looked away for one second!",
+      "kind": "idiom"
+    },
+    {
+      "term": "It happens all the time",
+      "meaning": "This is very common.",
+      "example": "It happens all the time.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How old is Adam?",
+      "choices": [
+        "Four",
+        "Five",
+        "Nine",
+        "Fifteen"
+      ],
+      "answer": 1,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What color are his sneakers?",
+      "choices": [
+        "Green",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Where is Adam?",
+      "choices": [
+        "Near the toys",
+        "Outside the store",
+        "In the car",
+        "Under a table"
+      ],
+      "answer": 3,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "The clerk asks, \"What is he wearing today?\" What's a helpful answer?",
+      "choices": [
+        "A green T-shirt, jeans and red sneakers.",
+        "He is five years old.",
+        "He likes toys very much."
+      ],
+      "answer": 0,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Ask the staff right away",
+      "body": "Many stores have a plan for a missing child: they make an announcement and watch the exits. You don't need to search alone first.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Describe what a friend is wearing right now.",
+    "Practice asking for help: \"Excuse me! I can't find my… Can you help me?\""
+  ],
+  "retell": {
+    "prompt": "Tell your family what happened at the store.",
+    "keyPoints": [
+      "couldn't find his son",
+      "five years old",
+      "green T-shirt and red sneakers",
+      "under the table"
+    ]
+  },
+  "investigation": [
+    "Next time you're in a big store, find the customer service desk.",
+    "Listen to a store announcement and write down two words you hear."
+  ],
+  "related": [
+    "finding-a-product",
+    "talking-about-family"
+  ],
+  "nextChallenge": "reporting-a-break-in",
+  "durationMs": 41273
+}

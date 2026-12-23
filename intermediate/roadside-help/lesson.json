@@ -1,0 +1,1242 @@
+{
+  "id": "roadside-help",
+  "title": "Flat Tire on the Highway",
+  "level": "intermediate",
+  "topicId": "getting-around",
+  "summary": "A driver with a flat tire calls for help and explains exactly where she is.",
+  "sceneKey": "auto_garage",
+  "scene": {
+    "description": "The side of a highway in the late afternoon, with trucks passing."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "agent",
+      "name": "Terrence",
+      "voice": "en-US-GuyNeural",
+      "role": "Roadside Agent"
+    },
+    {
+      "id": "driver",
+      "name": "Beatriz",
+      "voice": "en-US-AriaNeural",
+      "role": "Driver"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Roadside assistance, this is Terrence. First, are you in a safe place?",
+      "startMs": 30,
+      "endMs": 5030,
+      "words": [
+        {
+          "text": "Roadside",
+          "startMs": 30,
+          "endMs": 510
+        },
+        {
+          "text": "assistance,",
+          "startMs": 510,
+          "endMs": 1310
+        },
+        {
+          "text": "this",
+          "startMs": 1350,
+          "endMs": 1550
+        },
+        {
+          "text": "is",
+          "startMs": 1550,
+          "endMs": 1670
+        },
+        {
+          "text": "Terrence.",
+          "startMs": 1670,
+          "endMs": 2389
+        },
+        {
+          "text": "First,",
+          "startMs": 2750,
+          "endMs": 3469
+        },
+        {
+          "text": "are",
+          "startMs": 3590,
+          "endMs": 3750
+        },
+        {
+          "text": "you",
+          "startMs": 3750,
+          "endMs": 3909
+        },
+        {
+          "text": "in",
+          "startMs": 3909,
+          "endMs": 3989
+        },
+        {
+          "text": "a",
+          "startMs": 3989,
+          "endMs": 4030
+        },
+        {
+          "text": "safe",
+          "startMs": 4030,
+          "endMs": 4350
+        },
+        {
+          "text": "place?",
+          "startMs": 4350,
+          "endMs": 5030
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "driver",
+      "text": "I think so. I'm on the right side of the highway, far from the traffic, and my hazard lights are on.",
+      "key": true,
+      "startMs": 5673,
+      "endMs": 12193,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 5673,
+          "endMs": 5793
+        },
+        {
+          "text": "think",
+          "startMs": 5793,
+          "endMs": 6153
+        },
+        {
+          "text": "so.",
+          "startMs": 6153,
+          "endMs": 6753
+        },
+        {
+          "text": "I'm",
+          "startMs": 6793,
+          "endMs": 7033
+        },
+        {
+          "text": "on",
+          "startMs": 7033,
+          "endMs": 7153
+        },
+        {
+          "text": "the",
+          "startMs": 7153,
+          "endMs": 7273
+        },
+        {
+          "text": "right",
+          "startMs": 7273,
+          "endMs": 7633
+        },
+        {
+          "text": "side",
+          "startMs": 7633,
+          "endMs": 8033
+        },
+        {
+          "text": "of",
+          "startMs": 8033,
+          "endMs": 8113
+        },
+        {
+          "text": "the",
+          "startMs": 8113,
+          "endMs": 8272
+        },
+        {
+          "text": "highway,",
+          "startMs": 8272,
+          "endMs": 8952
+        },
+        {
+          "text": "far",
+          "startMs": 8993,
+          "endMs": 9553
+        },
+        {
+          "text": "from",
+          "startMs": 9553,
+          "endMs": 9713
+        },
+        {
+          "text": "the",
+          "startMs": 9713,
+          "endMs": 9833
+        },
+        {
+          "text": "traffic,",
+          "startMs": 9833,
+          "endMs": 10553
+        },
+        {
+          "text": "and",
+          "startMs": 10553,
+          "endMs": 10793
+        },
+        {
+          "text": "my",
+          "startMs": 10793,
+          "endMs": 10953
+        },
+        {
+          "text": "hazard",
+          "startMs": 10953,
+          "endMs": 11393
+        },
+        {
+          "text": "lights",
+          "startMs": 11393,
+          "endMs": 11633
+        },
+        {
+          "text": "are",
+          "startMs": 11633,
+          "endMs": 11793
+        },
+        {
+          "text": "on.",
+          "startMs": 11793,
+          "endMs": 12193
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Good. Stay in the car with your seat belt on for now. What happened?",
+      "startMs": 12783,
+      "endMs": 16222,
+      "words": [
+        {
+          "text": "Good.",
+          "startMs": 12783,
+          "endMs": 13183
+        },
+        {
+          "text": "Stay",
+          "startMs": 13383,
+          "endMs": 13663
+        },
+        {
+          "text": "in",
+          "startMs": 13663,
+          "endMs": 13743
+        },
+        {
+          "text": "the",
+          "startMs": 13743,
+          "endMs": 13863
+        },
+        {
+          "text": "car",
+          "startMs": 13863,
+          "endMs": 14023
+        },
+        {
+          "text": "with",
+          "startMs": 14023,
+          "endMs": 14183
+        },
+        {
+          "text": "your",
+          "startMs": 14183,
+          "endMs": 14303
+        },
+        {
+          "text": "seat",
+          "startMs": 14303,
+          "endMs": 14503
+        },
+        {
+          "text": "belt",
+          "startMs": 14503,
+          "endMs": 14703
+        },
+        {
+          "text": "on",
+          "startMs": 14703,
+          "endMs": 14863
+        },
+        {
+          "text": "for",
+          "startMs": 14863,
+          "endMs": 15023
+        },
+        {
+          "text": "now.",
+          "startMs": 15023,
+          "endMs": 15263
+        },
+        {
+          "text": "What",
+          "startMs": 15263,
+          "endMs": 15742
+        },
+        {
+          "text": "happened?",
+          "startMs": 15742,
+          "endMs": 16222
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "driver",
+      "text": "I heard a loud bang, and the car started to shake. I think I have a flat tire.",
+      "key": true,
+      "startMs": 16880,
+      "endMs": 21880,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 16880,
+          "endMs": 17120
+        },
+        {
+          "text": "heard",
+          "startMs": 17120,
+          "endMs": 17360
+        },
+        {
+          "text": "a",
+          "startMs": 17360,
+          "endMs": 17400
+        },
+        {
+          "text": "loud",
+          "startMs": 17400,
+          "endMs": 17720
+        },
+        {
+          "text": "bang,",
+          "startMs": 17720,
+          "endMs": 18320
+        },
+        {
+          "text": "and",
+          "startMs": 18320,
+          "endMs": 18520
+        },
+        {
+          "text": "the",
+          "startMs": 18520,
+          "endMs": 18640
+        },
+        {
+          "text": "car",
+          "startMs": 18640,
+          "endMs": 18920
+        },
+        {
+          "text": "started",
+          "startMs": 18920,
+          "endMs": 19320
+        },
+        {
+          "text": "to",
+          "startMs": 19320,
+          "endMs": 19440
+        },
+        {
+          "text": "shake.",
+          "startMs": 19440,
+          "endMs": 20280
+        },
+        {
+          "text": "I",
+          "startMs": 20320,
+          "endMs": 20440
+        },
+        {
+          "text": "think",
+          "startMs": 20440,
+          "endMs": 20719
+        },
+        {
+          "text": "I",
+          "startMs": 20719,
+          "endMs": 20759
+        },
+        {
+          "text": "have",
+          "startMs": 20759,
+          "endMs": 20920
+        },
+        {
+          "text": "a",
+          "startMs": 20920,
+          "endMs": 21000
+        },
+        {
+          "text": "flat",
+          "startMs": 21000,
+          "endMs": 21280
+        },
+        {
+          "text": "tire.",
+          "startMs": 21280,
+          "endMs": 21880
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Okay. Can you tell me where you are?",
+      "startMs": 22470,
+      "endMs": 24350,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 22470,
+          "endMs": 22910
+        },
+        {
+          "text": "Can",
+          "startMs": 23150,
+          "endMs": 23310
+        },
+        {
+          "text": "you",
+          "startMs": 23310,
+          "endMs": 23430
+        },
+        {
+          "text": "tell",
+          "startMs": 23430,
+          "endMs": 23590
+        },
+        {
+          "text": "me",
+          "startMs": 23590,
+          "endMs": 23670
+        },
+        {
+          "text": "where",
+          "startMs": 23670,
+          "endMs": 23870
+        },
+        {
+          "text": "you",
+          "startMs": 23870,
+          "endMs": 24030
+        },
+        {
+          "text": "are?",
+          "startMs": 24030,
+          "endMs": 24350
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "driver",
+      "text": "I'm on Highway Nine, going north. I just passed the exit for Milton.",
+      "key": true,
+      "startMs": 25087,
+      "endMs": 29807,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 25087,
+          "endMs": 25327
+        },
+        {
+          "text": "on",
+          "startMs": 25327,
+          "endMs": 25487
+        },
+        {
+          "text": "Highway",
+          "startMs": 25487,
+          "endMs": 25887
+        },
+        {
+          "text": "Nine,",
+          "startMs": 25887,
+          "endMs": 26407
+        },
+        {
+          "text": "going",
+          "startMs": 26447,
+          "endMs": 26807
+        },
+        {
+          "text": "north.",
+          "startMs": 26807,
+          "endMs": 27447
+        },
+        {
+          "text": "I",
+          "startMs": 27487,
+          "endMs": 27726
+        },
+        {
+          "text": "just",
+          "startMs": 27726,
+          "endMs": 28127
+        },
+        {
+          "text": "passed",
+          "startMs": 28127,
+          "endMs": 28447
+        },
+        {
+          "text": "the",
+          "startMs": 28447,
+          "endMs": 28567
+        },
+        {
+          "text": "exit",
+          "startMs": 28567,
+          "endMs": 28887
+        },
+        {
+          "text": "for",
+          "startMs": 28887,
+          "endMs": 29047
+        },
+        {
+          "text": "Milton.",
+          "startMs": 29047,
+          "endMs": 29807
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "That helps a lot. Do you see any signs near you?",
+      "startMs": 30317,
+      "endMs": 32837,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 30317,
+          "endMs": 30477
+        },
+        {
+          "text": "helps",
+          "startMs": 30477,
+          "endMs": 30677
+        },
+        {
+          "text": "a",
+          "startMs": 30677,
+          "endMs": 30757
+        },
+        {
+          "text": "lot.",
+          "startMs": 30757,
+          "endMs": 31037
+        },
+        {
+          "text": "Do",
+          "startMs": 31317,
+          "endMs": 31477
+        },
+        {
+          "text": "you",
+          "startMs": 31477,
+          "endMs": 31597
+        },
+        {
+          "text": "see",
+          "startMs": 31597,
+          "endMs": 31757
+        },
+        {
+          "text": "any",
+          "startMs": 31757,
+          "endMs": 31957
+        },
+        {
+          "text": "signs",
+          "startMs": 31957,
+          "endMs": 32237
+        },
+        {
+          "text": "near",
+          "startMs": 32237,
+          "endMs": 32437
+        },
+        {
+          "text": "you?",
+          "startMs": 32437,
+          "endMs": 32837
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "driver",
+      "text": "There's a small green one. It says mile forty-one.",
+      "startMs": 33307,
+      "endMs": 37026,
+      "words": [
+        {
+          "text": "There's",
+          "startMs": 33307,
+          "endMs": 33627
+        },
+        {
+          "text": "a",
+          "startMs": 33627,
+          "endMs": 33667
+        },
+        {
+          "text": "small",
+          "startMs": 33667,
+          "endMs": 34107
+        },
+        {
+          "text": "green",
+          "startMs": 34107,
+          "endMs": 34427
+        },
+        {
+          "text": "one.",
+          "startMs": 34427,
+          "endMs": 35107
+        },
+        {
+          "text": "It",
+          "startMs": 35147,
+          "endMs": 35387
+        },
+        {
+          "text": "says",
+          "startMs": 35387,
+          "endMs": 35626
+        },
+        {
+          "text": "mile",
+          "startMs": 35626,
+          "endMs": 36226
+        },
+        {
+          "text": "forty-one.",
+          "startMs": 36226,
+          "endMs": 37026
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "Perfect. That's exactly what the driver needs. Do you have a spare tire?",
+      "startMs": 37657,
+      "endMs": 41496,
+      "words": [
+        {
+          "text": "Perfect.",
+          "startMs": 37657,
+          "endMs": 37977
+        },
+        {
+          "text": "That's",
+          "startMs": 37977,
+          "endMs": 38537
+        },
+        {
+          "text": "exactly",
+          "startMs": 38537,
+          "endMs": 39057
+        },
+        {
+          "text": "what",
+          "startMs": 39057,
+          "endMs": 39177
+        },
+        {
+          "text": "the",
+          "startMs": 39177,
+          "endMs": 39337
+        },
+        {
+          "text": "driver",
+          "startMs": 39337,
+          "endMs": 39656
+        },
+        {
+          "text": "needs.",
+          "startMs": 39656,
+          "endMs": 40096
+        },
+        {
+          "text": "Do",
+          "startMs": 40337,
+          "endMs": 40456
+        },
+        {
+          "text": "you",
+          "startMs": 40456,
+          "endMs": 40576
+        },
+        {
+          "text": "have",
+          "startMs": 40576,
+          "endMs": 40777
+        },
+        {
+          "text": "a",
+          "startMs": 40777,
+          "endMs": 40777
+        },
+        {
+          "text": "spare",
+          "startMs": 40777,
+          "endMs": 41056
+        },
+        {
+          "text": "tire?",
+          "startMs": 41056,
+          "endMs": 41496
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "driver",
+      "text": "I believe so, but I've never changed one in my life.",
+      "startMs": 42233,
+      "endMs": 45872,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 42233,
+          "endMs": 42393
+        },
+        {
+          "text": "believe",
+          "startMs": 42393,
+          "endMs": 42753
+        },
+        {
+          "text": "so,",
+          "startMs": 42753,
+          "endMs": 43313
+        },
+        {
+          "text": "but",
+          "startMs": 43353,
+          "endMs": 43553
+        },
+        {
+          "text": "I've",
+          "startMs": 43553,
+          "endMs": 43753
+        },
+        {
+          "text": "never",
+          "startMs": 43753,
+          "endMs": 44113
+        },
+        {
+          "text": "changed",
+          "startMs": 44113,
+          "endMs": 44553
+        },
+        {
+          "text": "one",
+          "startMs": 44553,
+          "endMs": 44832
+        },
+        {
+          "text": "in",
+          "startMs": 44832,
+          "endMs": 44952
+        },
+        {
+          "text": "my",
+          "startMs": 44952,
+          "endMs": 45113
+        },
+        {
+          "text": "life.",
+          "startMs": 45113,
+          "endMs": 45872
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "Please don't try it there. We'll send someone. It'll be about forty minutes.",
+      "startMs": 46383,
+      "endMs": 50222,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 46383,
+          "endMs": 46623
+        },
+        {
+          "text": "don't",
+          "startMs": 46623,
+          "endMs": 46823
+        },
+        {
+          "text": "try",
+          "startMs": 46823,
+          "endMs": 47023
+        },
+        {
+          "text": "it",
+          "startMs": 47023,
+          "endMs": 47103
+        },
+        {
+          "text": "there.",
+          "startMs": 47103,
+          "endMs": 47703
+        },
+        {
+          "text": "We'll",
+          "startMs": 47743,
+          "endMs": 47943
+        },
+        {
+          "text": "send",
+          "startMs": 47943,
+          "endMs": 48183
+        },
+        {
+          "text": "someone.",
+          "startMs": 48183,
+          "endMs": 48742
+        },
+        {
+          "text": "It'll",
+          "startMs": 48782,
+          "endMs": 49023
+        },
+        {
+          "text": "be",
+          "startMs": 49023,
+          "endMs": 49142
+        },
+        {
+          "text": "about",
+          "startMs": 49142,
+          "endMs": 49423
+        },
+        {
+          "text": "forty",
+          "startMs": 49423,
+          "endMs": 49702
+        },
+        {
+          "text": "minutes.",
+          "startMs": 49702,
+          "endMs": 50222
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "driver",
+      "text": "Forty minutes? It's getting dark. Is there any way to speed it up?",
+      "key": true,
+      "startMs": 51080,
+      "endMs": 55560,
+      "words": [
+        {
+          "text": "Forty",
+          "startMs": 51080,
+          "endMs": 51440
+        },
+        {
+          "text": "minutes?",
+          "startMs": 51440,
+          "endMs": 52080
+        },
+        {
+          "text": "It's",
+          "startMs": 52360,
+          "endMs": 52640
+        },
+        {
+          "text": "getting",
+          "startMs": 52640,
+          "endMs": 52960
+        },
+        {
+          "text": "dark.",
+          "startMs": 52960,
+          "endMs": 53719
+        },
+        {
+          "text": "Is",
+          "startMs": 53759,
+          "endMs": 53920
+        },
+        {
+          "text": "there",
+          "startMs": 53920,
+          "endMs": 54159
+        },
+        {
+          "text": "any",
+          "startMs": 54159,
+          "endMs": 54400
+        },
+        {
+          "text": "way",
+          "startMs": 54400,
+          "endMs": 54599
+        },
+        {
+          "text": "to",
+          "startMs": 54599,
+          "endMs": 54679
+        },
+        {
+          "text": "speed",
+          "startMs": 54679,
+          "endMs": 55000
+        },
+        {
+          "text": "it",
+          "startMs": 55000,
+          "endMs": 55080
+        },
+        {
+          "text": "up?",
+          "startMs": 55080,
+          "endMs": 55560
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "I'll ask. If anything makes you feel unsafe, hang up and call nine-one-one.",
+      "startMs": 56150,
+      "endMs": 60590,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 56150,
+          "endMs": 56430
+        },
+        {
+          "text": "ask.",
+          "startMs": 56430,
+          "endMs": 57070
+        },
+        {
+          "text": "If",
+          "startMs": 57070,
+          "endMs": 57270
+        },
+        {
+          "text": "anything",
+          "startMs": 57270,
+          "endMs": 57670
+        },
+        {
+          "text": "makes",
+          "startMs": 57670,
+          "endMs": 57870
+        },
+        {
+          "text": "you",
+          "startMs": 57870,
+          "endMs": 57990
+        },
+        {
+          "text": "feel",
+          "startMs": 57990,
+          "endMs": 58230
+        },
+        {
+          "text": "unsafe,",
+          "startMs": 58230,
+          "endMs": 59029
+        },
+        {
+          "text": "hang",
+          "startMs": 59069,
+          "endMs": 59350
+        },
+        {
+          "text": "up",
+          "startMs": 59350,
+          "endMs": 59509
+        },
+        {
+          "text": "and",
+          "startMs": 59509,
+          "endMs": 59630
+        },
+        {
+          "text": "call",
+          "startMs": 59630,
+          "endMs": 59870
+        },
+        {
+          "text": "nine-one-one.",
+          "startMs": 59870,
+          "endMs": 60590
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "driver",
+      "text": "Thank you. I'll keep my phone on and look out for the truck.",
+      "direction": "relieved",
+      "startMs": 61313,
+      "endMs": 65032,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 61313,
+          "endMs": 61633
+        },
+        {
+          "text": "you.",
+          "startMs": 61633,
+          "endMs": 62153
+        },
+        {
+          "text": "I'll",
+          "startMs": 62233,
+          "endMs": 62393
+        },
+        {
+          "text": "keep",
+          "startMs": 62393,
+          "endMs": 62633
+        },
+        {
+          "text": "my",
+          "startMs": 62633,
+          "endMs": 62833
+        },
+        {
+          "text": "phone",
+          "startMs": 62833,
+          "endMs": 63113
+        },
+        {
+          "text": "on",
+          "startMs": 63113,
+          "endMs": 63433
+        },
+        {
+          "text": "and",
+          "startMs": 63433,
+          "endMs": 63672
+        },
+        {
+          "text": "look",
+          "startMs": 63672,
+          "endMs": 63913
+        },
+        {
+          "text": "out",
+          "startMs": 63913,
+          "endMs": 64072
+        },
+        {
+          "text": "for",
+          "startMs": 64072,
+          "endMs": 64192
+        },
+        {
+          "text": "the",
+          "startMs": 64192,
+          "endMs": 64313
+        },
+        {
+          "text": "truck.",
+          "startMs": 64313,
+          "endMs": 65032
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe a car problem",
+    "Say exactly where you are",
+    "Ask about waiting time"
+  ],
+  "preListening": [
+    "What would you do if your car stopped on a highway?",
+    "What do you keep in a car for emergencies?"
+  ],
+  "opinions": [
+    "Every driver should know how to change a tire.",
+    "Waiting alone is the hardest part.",
+    "A phone is the most important thing in a car."
+  ],
+  "vocabulary": [
+    {
+      "term": "assistance",
+      "meaning": "Help.",
+      "example": "Roadside assistance, this is Terrence.",
+      "kind": "word"
+    },
+    {
+      "term": "hazard lights",
+      "meaning": "Car lights that flash to warn other drivers.",
+      "example": "I'm on the right side of the highway, far from the traffic, and my hazard lights are on.",
+      "kind": "phrase"
+    },
+    {
+      "term": "bang",
+      "meaning": "A sudden loud noise.",
+      "example": "I heard a loud bang, and the car started to shake.",
+      "kind": "word"
+    },
+    {
+      "term": "flat tire",
+      "meaning": "A tire with no air in it.",
+      "example": "I think I have a flat tire.",
+      "kind": "phrase"
+    },
+    {
+      "term": "exit",
+      "meaning": "A road for leaving the highway.",
+      "example": "I just passed the exit for Milton.",
+      "kind": "word"
+    },
+    {
+      "term": "spare tire",
+      "meaning": "An extra tire kept in a car.",
+      "example": "Do you have a spare tire?",
+      "kind": "phrase"
+    },
+    {
+      "term": "traffic",
+      "meaning": "All the cars moving on a road.",
+      "example": "I'm on the right side of the highway, far from the traffic, and my hazard lights are on.",
+      "kind": "word"
+    },
+    {
+      "term": "shake",
+      "meaning": "Move quickly from side to side.",
+      "example": "I heard a loud bang, and the car started to shake.",
+      "kind": "word"
+    },
+    {
+      "term": "speed it up",
+      "meaning": "Make something happen faster.",
+      "example": "Is there any way to speed it up?",
+      "kind": "idiom"
+    },
+    {
+      "term": "look out for",
+      "meaning": "Watch carefully so you notice something.",
+      "example": "I'll keep my phone on and look out for the truck.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Terrence ask first?",
+      "choices": [
+        "Her name",
+        "Whether she is safe",
+        "Her phone number",
+        "The color of her car"
+      ],
+      "answer": 1,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "Which direction was she driving?",
+      "choices": [
+        "South",
+        "East",
+        "North",
+        "West"
+      ],
+      "answer": 2,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "Which detail helps the most with her location?",
+      "choices": [
+        "The color of the sky",
+        "The loud bang",
+        "Her spare tire",
+        "The number on a green sign"
+      ],
+      "answer": 3,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "How long will she probably wait?",
+      "choices": [
+        "About forty minutes",
+        "Fourteen minutes",
+        "Nine minutes",
+        "Four hours"
+      ],
+      "answer": 0,
+      "lineId": "l11"
+    },
+    {
+      "id": "q5",
+      "question": "Someone on the phone asks, \"Can you tell me where you are?\" You're on a highway. What's the most useful answer?",
+      "choices": [
+        "I'm on Highway Nine, going north, just past the exit for Milton.",
+        "I'm in my car.",
+        "I'm a little nervous."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Road, direction, landmark",
+      "body": "Give the road, the direction and the last exit or sign you passed. Small signs with mile numbers are the best clue of all.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Staying safe",
+      "body": "Safety groups usually advise pulling far off the road, turning on hazard lights and staying buckled in. If the car isn't in a safe place, get well away from traffic and call 911.",
+      "lineId": "l3"
+    }
+  ],
+  "postListening": [
+    "Describe where you are right now with a street, a direction and a landmark.",
+    "Practice: \"Is there any way to speed it up?\""
+  ],
+  "retell": {
+    "prompt": "Tell your sister what happened on the drive home.",
+    "keyPoints": [
+      "a loud bang",
+      "Highway Nine, going north",
+      "mile forty-one",
+      "waited forty minutes in the car"
+    ]
+  },
+  "investigation": [
+    "Find the number for roadside help where you live.",
+    "Learn the English words for three things in an emergency kit."
+  ],
+  "related": [
+    "fender-bender",
+    "tech-support-call"
+  ],
+  "nextChallenge": "accessible-ride",
+  "durationMs": 64883
+}

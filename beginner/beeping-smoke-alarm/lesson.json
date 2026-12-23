@@ -1,0 +1,802 @@
+{
+  "id": "beeping-smoke-alarm",
+  "title": "What's That Beeping?",
+  "level": "beginner",
+  "topicId": "emergencies-safety",
+  "summary": "A smoke alarm won't stop chirping, and a neighbor knows why.",
+  "sceneKey": "apartment_window",
+  "scene": {
+    "description": "An apartment hallway, late in the evening."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "resident",
+      "name": "Mei",
+      "voice": "en-US-JennyNeural",
+      "role": "New Resident"
+    },
+    {
+      "id": "neighbor",
+      "name": "Curtis",
+      "voice": "en-US-DavisNeural",
+      "role": "Neighbor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "resident",
+      "text": "Hi, sorry to bother you so late. Do you hear that beeping?",
+      "key": true,
+      "startMs": 70,
+      "endMs": 3869,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 70,
+          "endMs": 510
+        },
+        {
+          "text": "sorry",
+          "startMs": 630,
+          "endMs": 1030
+        },
+        {
+          "text": "to",
+          "startMs": 1030,
+          "endMs": 1110
+        },
+        {
+          "text": "bother",
+          "startMs": 1110,
+          "endMs": 1430
+        },
+        {
+          "text": "you",
+          "startMs": 1430,
+          "endMs": 1590
+        },
+        {
+          "text": "so",
+          "startMs": 1590,
+          "endMs": 1750
+        },
+        {
+          "text": "late.",
+          "startMs": 1750,
+          "endMs": 2469
+        },
+        {
+          "text": "Do",
+          "startMs": 2550,
+          "endMs": 2670
+        },
+        {
+          "text": "you",
+          "startMs": 2670,
+          "endMs": 2829
+        },
+        {
+          "text": "hear",
+          "startMs": 2829,
+          "endMs": 2989
+        },
+        {
+          "text": "that",
+          "startMs": 2989,
+          "endMs": 3230
+        },
+        {
+          "text": "beeping?",
+          "startMs": 3230,
+          "endMs": 3869
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "neighbor",
+      "text": "Yes, I do. Is it coming from your place?",
+      "startMs": 4487,
+      "endMs": 8167,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 4487,
+          "endMs": 5087
+        },
+        {
+          "text": "I",
+          "startMs": 5087,
+          "endMs": 5367
+        },
+        {
+          "text": "do.",
+          "startMs": 5367,
+          "endMs": 6087
+        },
+        {
+          "text": "Is",
+          "startMs": 6327,
+          "endMs": 6567
+        },
+        {
+          "text": "it",
+          "startMs": 6567,
+          "endMs": 6687
+        },
+        {
+          "text": "coming",
+          "startMs": 6687,
+          "endMs": 7047
+        },
+        {
+          "text": "from",
+          "startMs": 7047,
+          "endMs": 7206
+        },
+        {
+          "text": "your",
+          "startMs": 7206,
+          "endMs": 7366
+        },
+        {
+          "text": "place?",
+          "startMs": 7366,
+          "endMs": 8167
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "resident",
+      "text": "Yes. It beeps every minute, and I don't know why.",
+      "key": true,
+      "startMs": 8597,
+      "endMs": 13077,
+      "words": [
+        {
+          "text": "Yes.",
+          "startMs": 8597,
+          "endMs": 9317
+        },
+        {
+          "text": "It",
+          "startMs": 9357,
+          "endMs": 9677
+        },
+        {
+          "text": "beeps",
+          "startMs": 9677,
+          "endMs": 10197
+        },
+        {
+          "text": "every",
+          "startMs": 10237,
+          "endMs": 10757
+        },
+        {
+          "text": "minute,",
+          "startMs": 10757,
+          "endMs": 11356
+        },
+        {
+          "text": "and",
+          "startMs": 11556,
+          "endMs": 11916
+        },
+        {
+          "text": "I",
+          "startMs": 11916,
+          "endMs": 12077
+        },
+        {
+          "text": "don't",
+          "startMs": 12077,
+          "endMs": 12277
+        },
+        {
+          "text": "know",
+          "startMs": 12277,
+          "endMs": 12436
+        },
+        {
+          "text": "why.",
+          "startMs": 12436,
+          "endMs": 13077
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "neighbor",
+      "text": "Is there any smoke? Do you smell anything?",
+      "startMs": 13840,
+      "endMs": 17079,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 13840,
+          "endMs": 14080
+        },
+        {
+          "text": "there",
+          "startMs": 14080,
+          "endMs": 14360
+        },
+        {
+          "text": "any",
+          "startMs": 14360,
+          "endMs": 14640
+        },
+        {
+          "text": "smoke?",
+          "startMs": 14640,
+          "endMs": 15400
+        },
+        {
+          "text": "Do",
+          "startMs": 15560,
+          "endMs": 15679
+        },
+        {
+          "text": "you",
+          "startMs": 15679,
+          "endMs": 15880
+        },
+        {
+          "text": "smell",
+          "startMs": 15880,
+          "endMs": 16280
+        },
+        {
+          "text": "anything?",
+          "startMs": 16280,
+          "endMs": 17079
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "resident",
+      "text": "No, nothing. No smoke and no smell.",
+      "key": true,
+      "startMs": 17510,
+      "endMs": 20670,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 17510,
+          "endMs": 18030
+        },
+        {
+          "text": "nothing.",
+          "startMs": 18030,
+          "endMs": 18790
+        },
+        {
+          "text": "No",
+          "startMs": 18790,
+          "endMs": 19030
+        },
+        {
+          "text": "smoke",
+          "startMs": 19030,
+          "endMs": 19590
+        },
+        {
+          "text": "and",
+          "startMs": 19630,
+          "endMs": 19789
+        },
+        {
+          "text": "no",
+          "startMs": 19789,
+          "endMs": 19949
+        },
+        {
+          "text": "smell.",
+          "startMs": 19949,
+          "endMs": 20670
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "neighbor",
+      "text": "Then it's your smoke alarm. I think the battery is low.",
+      "startMs": 21207,
+      "endMs": 25247,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 21207,
+          "endMs": 21687
+        },
+        {
+          "text": "it's",
+          "startMs": 21727,
+          "endMs": 21927
+        },
+        {
+          "text": "your",
+          "startMs": 21927,
+          "endMs": 22087
+        },
+        {
+          "text": "smoke",
+          "startMs": 22087,
+          "endMs": 22487
+        },
+        {
+          "text": "alarm.",
+          "startMs": 22487,
+          "endMs": 23287
+        },
+        {
+          "text": "I",
+          "startMs": 23446,
+          "endMs": 23647
+        },
+        {
+          "text": "think",
+          "startMs": 23647,
+          "endMs": 23886
+        },
+        {
+          "text": "the",
+          "startMs": 23886,
+          "endMs": 24046
+        },
+        {
+          "text": "battery",
+          "startMs": 24046,
+          "endMs": 24446
+        },
+        {
+          "text": "is",
+          "startMs": 24446,
+          "endMs": 24607
+        },
+        {
+          "text": "low.",
+          "startMs": 24607,
+          "endMs": 25247
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "resident",
+      "text": "Oh, good! I thought it was the oven.",
+      "direction": "relieved",
+      "startMs": 25677,
+      "endMs": 28116,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 25677,
+          "endMs": 25997
+        },
+        {
+          "text": "good!",
+          "startMs": 25997,
+          "endMs": 26717
+        },
+        {
+          "text": "I",
+          "startMs": 26797,
+          "endMs": 26957
+        },
+        {
+          "text": "thought",
+          "startMs": 26957,
+          "endMs": 27197
+        },
+        {
+          "text": "it",
+          "startMs": 27197,
+          "endMs": 27277
+        },
+        {
+          "text": "was",
+          "startMs": 27277,
+          "endMs": 27397
+        },
+        {
+          "text": "the",
+          "startMs": 27397,
+          "endMs": 27517
+        },
+        {
+          "text": "oven.",
+          "startMs": 27517,
+          "endMs": 28116
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "neighbor",
+      "text": "I have a new battery. Do you have a ladder?",
+      "startMs": 28627,
+      "endMs": 31466,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 28627,
+          "endMs": 28907
+        },
+        {
+          "text": "have",
+          "startMs": 28907,
+          "endMs": 29067
+        },
+        {
+          "text": "a",
+          "startMs": 29067,
+          "endMs": 29107
+        },
+        {
+          "text": "new",
+          "startMs": 29107,
+          "endMs": 29347
+        },
+        {
+          "text": "battery.",
+          "startMs": 29347,
+          "endMs": 30187
+        },
+        {
+          "text": "Do",
+          "startMs": 30187,
+          "endMs": 30387
+        },
+        {
+          "text": "you",
+          "startMs": 30387,
+          "endMs": 30547
+        },
+        {
+          "text": "have",
+          "startMs": 30547,
+          "endMs": 30707
+        },
+        {
+          "text": "a",
+          "startMs": 30707,
+          "endMs": 30787
+        },
+        {
+          "text": "ladder?",
+          "startMs": 30787,
+          "endMs": 31466
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "resident",
+      "text": "No, only a chair. Is that safe?",
+      "key": true,
+      "startMs": 31897,
+      "endMs": 34736,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 31897,
+          "endMs": 32057
+        },
+        {
+          "text": "only",
+          "startMs": 32057,
+          "endMs": 32937
+        },
+        {
+          "text": "a",
+          "startMs": 32937,
+          "endMs": 33017
+        },
+        {
+          "text": "chair.",
+          "startMs": 33017,
+          "endMs": 33697
+        },
+        {
+          "text": "Is",
+          "startMs": 33937,
+          "endMs": 34137
+        },
+        {
+          "text": "that",
+          "startMs": 34137,
+          "endMs": 34296
+        },
+        {
+          "text": "safe?",
+          "startMs": 34296,
+          "endMs": 34736
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "neighbor",
+      "text": "Not really. I'll bring my ladder. Then push the button to test it.",
+      "startMs": 35327,
+      "endMs": 39967,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 35327,
+          "endMs": 35687
+        },
+        {
+          "text": "really.",
+          "startMs": 35687,
+          "endMs": 36367
+        },
+        {
+          "text": "I'll",
+          "startMs": 36407,
+          "endMs": 36647
+        },
+        {
+          "text": "bring",
+          "startMs": 36647,
+          "endMs": 36847
+        },
+        {
+          "text": "my",
+          "startMs": 36847,
+          "endMs": 37007
+        },
+        {
+          "text": "ladder.",
+          "startMs": 37007,
+          "endMs": 37727
+        },
+        {
+          "text": "Then",
+          "startMs": 37927,
+          "endMs": 38447
+        },
+        {
+          "text": "push",
+          "startMs": 38487,
+          "endMs": 38767
+        },
+        {
+          "text": "the",
+          "startMs": 38767,
+          "endMs": 38887
+        },
+        {
+          "text": "button",
+          "startMs": 38887,
+          "endMs": 39166
+        },
+        {
+          "text": "to",
+          "startMs": 39166,
+          "endMs": 39287
+        },
+        {
+          "text": "test",
+          "startMs": 39287,
+          "endMs": 39647
+        },
+        {
+          "text": "it.",
+          "startMs": 39647,
+          "endMs": 39967
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "resident",
+      "text": "Thank you! Now we can both get some sleep.",
+      "direction": "laughing",
+      "startMs": 40597,
+      "endMs": 43436,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 40597,
+          "endMs": 40917
+        },
+        {
+          "text": "you!",
+          "startMs": 40917,
+          "endMs": 41517
+        },
+        {
+          "text": "Now",
+          "startMs": 41557,
+          "endMs": 41997
+        },
+        {
+          "text": "we",
+          "startMs": 41997,
+          "endMs": 42117
+        },
+        {
+          "text": "can",
+          "startMs": 42117,
+          "endMs": 42317
+        },
+        {
+          "text": "both",
+          "startMs": 42317,
+          "endMs": 42557
+        },
+        {
+          "text": "get",
+          "startMs": 42557,
+          "endMs": 42717
+        },
+        {
+          "text": "some",
+          "startMs": 42717,
+          "endMs": 42916
+        },
+        {
+          "text": "sleep.",
+          "startMs": 42916,
+          "endMs": 43436
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a problem in your home",
+    "Answer simple yes-or-no questions with details",
+    "Accept help politely"
+  ],
+  "preListening": [
+    "What sounds do you hear at home at night?",
+    "Who do you ask for help when something breaks?"
+  ],
+  "opinions": [
+    "It's okay to knock on a neighbor's door at night if you need help.",
+    "Everyone should own a ladder.",
+    "Small noises make it hard to sleep."
+  ],
+  "vocabulary": [
+    {
+      "term": "beeping",
+      "meaning": "Making a short, high sound again and again.",
+      "example": "Do you hear that beeping?",
+      "kind": "word"
+    },
+    {
+      "term": "smoke alarm",
+      "meaning": "A machine on the ceiling that makes a loud noise when there is smoke.",
+      "example": "Then it's your smoke alarm.",
+      "kind": "phrase"
+    },
+    {
+      "term": "battery",
+      "meaning": "A small object that gives power to a machine.",
+      "example": "I think the battery is low.",
+      "kind": "word"
+    },
+    {
+      "term": "low",
+      "meaning": "Almost empty.",
+      "example": "I think the battery is low.",
+      "kind": "word"
+    },
+    {
+      "term": "ladder",
+      "meaning": "Something with steps that you climb to reach high places.",
+      "example": "Do you have a ladder?",
+      "kind": "word"
+    },
+    {
+      "term": "test",
+      "meaning": "Try something to see if it works.",
+      "example": "Then push the button to test it.",
+      "kind": "word"
+    },
+    {
+      "term": "sorry to bother you",
+      "meaning": "A polite way to start when you interrupt someone.",
+      "example": "Hi, sorry to bother you so late.",
+      "kind": "idiom"
+    },
+    {
+      "term": "get some sleep",
+      "meaning": "Go to bed and rest.",
+      "example": "Now we can both get some sleep.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How often does the alarm beep?",
+      "choices": [
+        "Every minute",
+        "Every hour",
+        "Every ten minutes",
+        "Only at night"
+      ],
+      "answer": 0,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What is the problem?",
+      "choices": [
+        "There is a fire",
+        "The battery is low",
+        "The oven is on",
+        "The door is open"
+      ],
+      "answer": 1,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What will Curtis bring?",
+      "choices": [
+        "A chair",
+        "A new oven",
+        "A ladder",
+        "A phone"
+      ],
+      "answer": 2,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "Your neighbor asks, \"Do you smell anything?\" You don't. What do you say?",
+      "choices": [
+        "Yes, it beeps every minute.",
+        "No, nothing. No smoke and no smell.",
+        "I'm sorry, I don't have a ladder."
+      ],
+      "answer": 1,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "One short chirp",
+      "body": "A short chirp about once a minute usually means a low battery. A loud alarm that doesn't stop can mean fire: go outside and call 911.",
+      "lineId": "l6"
+    },
+    {
+      "title": "Test it",
+      "body": "Push the test button once a month. Smoke alarms get old, too, and need to be replaced every ten years.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Describe a sound in your home: \"It beeps…\" or \"It makes a noise when…\".",
+    "Practice a polite start: \"Hi, sorry to bother you. Do you…?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about your noisy evening.",
+    "keyPoints": [
+      "beeps every minute",
+      "no smoke",
+      "the battery is low",
+      "bring a ladder"
+    ]
+  },
+  "investigation": [
+    "Find the smoke alarm in your home and look for its test button.",
+    "Look at one machine at home and find the English words on it."
+  ],
+  "related": [
+    "borrowing-a-ladder",
+    "laundromat"
+  ],
+  "nextChallenge": "storm-prep",
+  "durationMs": 43367
+}

@@ -1,0 +1,1150 @@
+{
+  "id": "storm-prep",
+  "title": "Getting Ready for the Storm",
+  "level": "intermediate",
+  "topicId": "emergencies-safety",
+  "summary": "Three neighbors divide up the work before a big storm hits.",
+  "sceneKey": "apartment_window",
+  "scene": {
+    "description": "A front yard under a dark sky, a few hours before a storm."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "lena",
+      "name": "Lena",
+      "voice": "en-US-AriaNeural",
+      "role": "Neighbor"
+    },
+    {
+      "id": "ray",
+      "name": "Ray",
+      "voice": "en-US-GuyNeural",
+      "role": "Neighbor"
+    },
+    {
+      "id": "sofia",
+      "name": "Sofia",
+      "voice": "en-US-JennyNeural",
+      "role": "Neighbor"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "lena",
+      "text": "Have you two seen the forecast? They're saying the power could be out for days.",
+      "startMs": 190,
+      "endMs": 4310,
+      "words": [
+        {
+          "text": "Have",
+          "startMs": 190,
+          "endMs": 390
+        },
+        {
+          "text": "you",
+          "startMs": 390,
+          "endMs": 550
+        },
+        {
+          "text": "two",
+          "startMs": 550,
+          "endMs": 790
+        },
+        {
+          "text": "seen",
+          "startMs": 790,
+          "endMs": 1110
+        },
+        {
+          "text": "the",
+          "startMs": 1110,
+          "endMs": 1230
+        },
+        {
+          "text": "forecast?",
+          "startMs": 1230,
+          "endMs": 1790
+        },
+        {
+          "text": "They're",
+          "startMs": 1790,
+          "endMs": 2309
+        },
+        {
+          "text": "saying",
+          "startMs": 2309,
+          "endMs": 2550
+        },
+        {
+          "text": "the",
+          "startMs": 2550,
+          "endMs": 2670
+        },
+        {
+          "text": "power",
+          "startMs": 2670,
+          "endMs": 2989
+        },
+        {
+          "text": "could",
+          "startMs": 2989,
+          "endMs": 3190
+        },
+        {
+          "text": "be",
+          "startMs": 3190,
+          "endMs": 3309
+        },
+        {
+          "text": "out",
+          "startMs": 3309,
+          "endMs": 3550
+        },
+        {
+          "text": "for",
+          "startMs": 3550,
+          "endMs": 3710
+        },
+        {
+          "text": "days.",
+          "startMs": 3710,
+          "endMs": 4310
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "ray",
+      "text": "I know. I'm trying to charge everything I own before it hits.",
+      "startMs": 4900,
+      "endMs": 8060,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 4900,
+          "endMs": 5060
+        },
+        {
+          "text": "know.",
+          "startMs": 5060,
+          "endMs": 5620
+        },
+        {
+          "text": "I'm",
+          "startMs": 5700,
+          "endMs": 5860
+        },
+        {
+          "text": "trying",
+          "startMs": 5860,
+          "endMs": 6100
+        },
+        {
+          "text": "to",
+          "startMs": 6100,
+          "endMs": 6180
+        },
+        {
+          "text": "charge",
+          "startMs": 6180,
+          "endMs": 6420
+        },
+        {
+          "text": "everything",
+          "startMs": 6420,
+          "endMs": 7060
+        },
+        {
+          "text": "I",
+          "startMs": 7060,
+          "endMs": 7219
+        },
+        {
+          "text": "own",
+          "startMs": 7219,
+          "endMs": 7460
+        },
+        {
+          "text": "before",
+          "startMs": 7460,
+          "endMs": 7739
+        },
+        {
+          "text": "it",
+          "startMs": 7739,
+          "endMs": 7819
+        },
+        {
+          "text": "hits.",
+          "startMs": 7819,
+          "endMs": 8060
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "sofia",
+      "text": "We just moved here, so I've never been through one of these. What should I do first?",
+      "key": true,
+      "startMs": 8650,
+      "endMs": 13730,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 8650,
+          "endMs": 8850
+        },
+        {
+          "text": "just",
+          "startMs": 8850,
+          "endMs": 9050
+        },
+        {
+          "text": "moved",
+          "startMs": 9050,
+          "endMs": 9330
+        },
+        {
+          "text": "here,",
+          "startMs": 9330,
+          "endMs": 9650
+        },
+        {
+          "text": "so",
+          "startMs": 9690,
+          "endMs": 10170
+        },
+        {
+          "text": "I've",
+          "startMs": 10170,
+          "endMs": 10490
+        },
+        {
+          "text": "never",
+          "startMs": 10490,
+          "endMs": 10810
+        },
+        {
+          "text": "been",
+          "startMs": 10810,
+          "endMs": 10969
+        },
+        {
+          "text": "through",
+          "startMs": 10969,
+          "endMs": 11250
+        },
+        {
+          "text": "one",
+          "startMs": 11250,
+          "endMs": 11370
+        },
+        {
+          "text": "of",
+          "startMs": 11370,
+          "endMs": 11489
+        },
+        {
+          "text": "these.",
+          "startMs": 11489,
+          "endMs": 11969
+        },
+        {
+          "text": "What",
+          "startMs": 12489,
+          "endMs": 12650
+        },
+        {
+          "text": "should",
+          "startMs": 12650,
+          "endMs": 12890
+        },
+        {
+          "text": "I",
+          "startMs": 12890,
+          "endMs": 12970
+        },
+        {
+          "text": "do",
+          "startMs": 12970,
+          "endMs": 13130
+        },
+        {
+          "text": "first?",
+          "startMs": 13130,
+          "endMs": 13730
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "lena",
+      "text": "Fill some bottles with water, and find your flashlights. Don't count on candles.",
+      "key": true,
+      "startMs": 14347,
+      "endMs": 19427,
+      "words": [
+        {
+          "text": "Fill",
+          "startMs": 14347,
+          "endMs": 14667
+        },
+        {
+          "text": "some",
+          "startMs": 14667,
+          "endMs": 14867
+        },
+        {
+          "text": "bottles",
+          "startMs": 14867,
+          "endMs": 15267
+        },
+        {
+          "text": "with",
+          "startMs": 15267,
+          "endMs": 15427
+        },
+        {
+          "text": "water,",
+          "startMs": 15427,
+          "endMs": 16027
+        },
+        {
+          "text": "and",
+          "startMs": 16027,
+          "endMs": 16387
+        },
+        {
+          "text": "find",
+          "startMs": 16387,
+          "endMs": 16747
+        },
+        {
+          "text": "your",
+          "startMs": 16747,
+          "endMs": 16907
+        },
+        {
+          "text": "flashlights.",
+          "startMs": 16907,
+          "endMs": 17827
+        },
+        {
+          "text": "Don't",
+          "startMs": 18066,
+          "endMs": 18347
+        },
+        {
+          "text": "count",
+          "startMs": 18347,
+          "endMs": 18547
+        },
+        {
+          "text": "on",
+          "startMs": 18547,
+          "endMs": 18707
+        },
+        {
+          "text": "candles.",
+          "startMs": 18707,
+          "endMs": 19427
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "ray",
+      "text": "And bring in anything that could blow away, like those chairs.",
+      "startMs": 20177,
+      "endMs": 23857,
+      "words": [
+        {
+          "text": "And",
+          "startMs": 20177,
+          "endMs": 20337
+        },
+        {
+          "text": "bring",
+          "startMs": 20337,
+          "endMs": 20617
+        },
+        {
+          "text": "in",
+          "startMs": 20617,
+          "endMs": 20777
+        },
+        {
+          "text": "anything",
+          "startMs": 20777,
+          "endMs": 21337
+        },
+        {
+          "text": "that",
+          "startMs": 21337,
+          "endMs": 21497
+        },
+        {
+          "text": "could",
+          "startMs": 21497,
+          "endMs": 21697
+        },
+        {
+          "text": "blow",
+          "startMs": 21697,
+          "endMs": 22057
+        },
+        {
+          "text": "away,",
+          "startMs": 22057,
+          "endMs": 22576
+        },
+        {
+          "text": "like",
+          "startMs": 22616,
+          "endMs": 22817
+        },
+        {
+          "text": "those",
+          "startMs": 22817,
+          "endMs": 23056
+        },
+        {
+          "text": "chairs.",
+          "startMs": 23056,
+          "endMs": 23857
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "sofia",
+      "text": "Got it. What about the food in my fridge?",
+      "startMs": 24460,
+      "endMs": 26980,
+      "words": [
+        {
+          "text": "Got",
+          "startMs": 24460,
+          "endMs": 24740
+        },
+        {
+          "text": "it.",
+          "startMs": 24740,
+          "endMs": 25020
+        },
+        {
+          "text": "What",
+          "startMs": 25420,
+          "endMs": 25580
+        },
+        {
+          "text": "about",
+          "startMs": 25580,
+          "endMs": 25820
+        },
+        {
+          "text": "the",
+          "startMs": 25820,
+          "endMs": 25940
+        },
+        {
+          "text": "food",
+          "startMs": 25940,
+          "endMs": 26140
+        },
+        {
+          "text": "in",
+          "startMs": 26140,
+          "endMs": 26260
+        },
+        {
+          "text": "my",
+          "startMs": 26260,
+          "endMs": 26420
+        },
+        {
+          "text": "fridge?",
+          "startMs": 26420,
+          "endMs": 26980
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "lena",
+      "text": "Keep the door shut. It stays cold for about four hours if you don't open it.",
+      "key": true,
+      "startMs": 27743,
+      "endMs": 32743,
+      "words": [
+        {
+          "text": "Keep",
+          "startMs": 27743,
+          "endMs": 27983
+        },
+        {
+          "text": "the",
+          "startMs": 27983,
+          "endMs": 28143
+        },
+        {
+          "text": "door",
+          "startMs": 28143,
+          "endMs": 28383
+        },
+        {
+          "text": "shut.",
+          "startMs": 28383,
+          "endMs": 28983
+        },
+        {
+          "text": "It",
+          "startMs": 29023,
+          "endMs": 29223
+        },
+        {
+          "text": "stays",
+          "startMs": 29223,
+          "endMs": 29623
+        },
+        {
+          "text": "cold",
+          "startMs": 29623,
+          "endMs": 30023
+        },
+        {
+          "text": "for",
+          "startMs": 30023,
+          "endMs": 30183
+        },
+        {
+          "text": "about",
+          "startMs": 30183,
+          "endMs": 30462
+        },
+        {
+          "text": "four",
+          "startMs": 30462,
+          "endMs": 30822
+        },
+        {
+          "text": "hours",
+          "startMs": 30822,
+          "endMs": 31422
+        },
+        {
+          "text": "if",
+          "startMs": 31462,
+          "endMs": 31663
+        },
+        {
+          "text": "you",
+          "startMs": 31663,
+          "endMs": 31823
+        },
+        {
+          "text": "don't",
+          "startMs": 31823,
+          "endMs": 32023
+        },
+        {
+          "text": "open",
+          "startMs": 32023,
+          "endMs": 32303
+        },
+        {
+          "text": "it.",
+          "startMs": 32303,
+          "endMs": 32743
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "ray",
+      "text": "I've got a generator, so you're welcome to charge your phones at my place.",
+      "startMs": 33293,
+      "endMs": 36773,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 33293,
+          "endMs": 33453
+        },
+        {
+          "text": "got",
+          "startMs": 33453,
+          "endMs": 33573
+        },
+        {
+          "text": "a",
+          "startMs": 33573,
+          "endMs": 33653
+        },
+        {
+          "text": "generator,",
+          "startMs": 33653,
+          "endMs": 34333
+        },
+        {
+          "text": "so",
+          "startMs": 34373,
+          "endMs": 34733
+        },
+        {
+          "text": "you're",
+          "startMs": 34733,
+          "endMs": 34973
+        },
+        {
+          "text": "welcome",
+          "startMs": 34973,
+          "endMs": 35253
+        },
+        {
+          "text": "to",
+          "startMs": 35253,
+          "endMs": 35333
+        },
+        {
+          "text": "charge",
+          "startMs": 35333,
+          "endMs": 35572
+        },
+        {
+          "text": "your",
+          "startMs": 35572,
+          "endMs": 35732
+        },
+        {
+          "text": "phones",
+          "startMs": 35732,
+          "endMs": 35973
+        },
+        {
+          "text": "at",
+          "startMs": 35973,
+          "endMs": 36052
+        },
+        {
+          "text": "my",
+          "startMs": 36052,
+          "endMs": 36212
+        },
+        {
+          "text": "place.",
+          "startMs": 36212,
+          "endMs": 36773
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "sofia",
+      "text": "That's so kind. Will you run it in the garage?",
+      "startMs": 37310,
+      "endMs": 40109,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 37310,
+          "endMs": 37510
+        },
+        {
+          "text": "so",
+          "startMs": 37510,
+          "endMs": 37710
+        },
+        {
+          "text": "kind.",
+          "startMs": 37710,
+          "endMs": 38630
+        },
+        {
+          "text": "Will",
+          "startMs": 38670,
+          "endMs": 38910
+        },
+        {
+          "text": "you",
+          "startMs": 38910,
+          "endMs": 39030
+        },
+        {
+          "text": "run",
+          "startMs": 39030,
+          "endMs": 39230
+        },
+        {
+          "text": "it",
+          "startMs": 39230,
+          "endMs": 39309
+        },
+        {
+          "text": "in",
+          "startMs": 39309,
+          "endMs": 39390
+        },
+        {
+          "text": "the",
+          "startMs": 39390,
+          "endMs": 39510
+        },
+        {
+          "text": "garage?",
+          "startMs": 39510,
+          "endMs": 40109
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "ray",
+      "text": "No, never. It has to stay outside, far from the windows. The fumes can kill you.",
+      "key": true,
+      "startMs": 40660,
+      "endMs": 46700,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 40660,
+          "endMs": 41220
+        },
+        {
+          "text": "never.",
+          "startMs": 41300,
+          "endMs": 41940
+        },
+        {
+          "text": "It",
+          "startMs": 42220,
+          "endMs": 42340
+        },
+        {
+          "text": "has",
+          "startMs": 42340,
+          "endMs": 42540
+        },
+        {
+          "text": "to",
+          "startMs": 42540,
+          "endMs": 42659
+        },
+        {
+          "text": "stay",
+          "startMs": 42659,
+          "endMs": 42860
+        },
+        {
+          "text": "outside,",
+          "startMs": 42860,
+          "endMs": 43740
+        },
+        {
+          "text": "far",
+          "startMs": 43740,
+          "endMs": 44019
+        },
+        {
+          "text": "from",
+          "startMs": 44019,
+          "endMs": 44180
+        },
+        {
+          "text": "the",
+          "startMs": 44180,
+          "endMs": 44300
+        },
+        {
+          "text": "windows.",
+          "startMs": 44300,
+          "endMs": 44900
+        },
+        {
+          "text": "The",
+          "startMs": 45260,
+          "endMs": 45460
+        },
+        {
+          "text": "fumes",
+          "startMs": 45460,
+          "endMs": 45860
+        },
+        {
+          "text": "can",
+          "startMs": 45860,
+          "endMs": 46020
+        },
+        {
+          "text": "kill",
+          "startMs": 46020,
+          "endMs": 46300
+        },
+        {
+          "text": "you.",
+          "startMs": 46300,
+          "endMs": 46700
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "lena",
+      "text": "Let's also check on Mr. Ellis across the street. He lives alone.",
+      "startMs": 47250,
+      "endMs": 51890,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 47250,
+          "endMs": 47610
+        },
+        {
+          "text": "also",
+          "startMs": 47610,
+          "endMs": 48010
+        },
+        {
+          "text": "check",
+          "startMs": 48010,
+          "endMs": 48330
+        },
+        {
+          "text": "on",
+          "startMs": 48330,
+          "endMs": 48490
+        },
+        {
+          "text": "Mr.",
+          "startMs": 48490,
+          "endMs": 48850
+        },
+        {
+          "text": "Ellis",
+          "startMs": 48850,
+          "endMs": 49209
+        },
+        {
+          "text": "across",
+          "startMs": 49209,
+          "endMs": 49649
+        },
+        {
+          "text": "the",
+          "startMs": 49649,
+          "endMs": 49770
+        },
+        {
+          "text": "street.",
+          "startMs": 49770,
+          "endMs": 50450
+        },
+        {
+          "text": "He",
+          "startMs": 50690,
+          "endMs": 50969
+        },
+        {
+          "text": "lives",
+          "startMs": 50969,
+          "endMs": 51250
+        },
+        {
+          "text": "alone.",
+          "startMs": 51250,
+          "endMs": 51890
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "sofia",
+      "text": "I'll go now and see if he needs anything. Better safe than sorry, right?",
+      "key": true,
+      "startMs": 52480,
+      "endMs": 55960,
+      "words": [
+        {
+          "text": "I'll",
+          "startMs": 52480,
+          "endMs": 52640
+        },
+        {
+          "text": "go",
+          "startMs": 52640,
+          "endMs": 52800
+        },
+        {
+          "text": "now",
+          "startMs": 52800,
+          "endMs": 53000
+        },
+        {
+          "text": "and",
+          "startMs": 53000,
+          "endMs": 53120
+        },
+        {
+          "text": "see",
+          "startMs": 53120,
+          "endMs": 53240
+        },
+        {
+          "text": "if",
+          "startMs": 53240,
+          "endMs": 53360
+        },
+        {
+          "text": "he",
+          "startMs": 53360,
+          "endMs": 53440
+        },
+        {
+          "text": "needs",
+          "startMs": 53440,
+          "endMs": 53640
+        },
+        {
+          "text": "anything.",
+          "startMs": 53640,
+          "endMs": 54360
+        },
+        {
+          "text": "Better",
+          "startMs": 54600,
+          "endMs": 54879
+        },
+        {
+          "text": "safe",
+          "startMs": 54879,
+          "endMs": 55120
+        },
+        {
+          "text": "than",
+          "startMs": 55120,
+          "endMs": 55279
+        },
+        {
+          "text": "sorry,",
+          "startMs": 55279,
+          "endMs": 55600
+        },
+        {
+          "text": "right?",
+          "startMs": 55600,
+          "endMs": 55960
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "ray",
+      "text": "See? You're already a pro.",
+      "direction": "warm",
+      "startMs": 56537,
+      "endMs": 58057,
+      "words": [
+        {
+          "text": "See?",
+          "startMs": 56537,
+          "endMs": 56737
+        },
+        {
+          "text": "You're",
+          "startMs": 56737,
+          "endMs": 57257
+        },
+        {
+          "text": "already",
+          "startMs": 57257,
+          "endMs": 57537
+        },
+        {
+          "text": "a",
+          "startMs": 57537,
+          "endMs": 57617
+        },
+        {
+          "text": "pro.",
+          "startMs": 57617,
+          "endMs": 58057
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask for advice when something is new to you",
+    "Give clear suggestions",
+    "Offer to help"
+  ],
+  "preListening": [
+    "What kind of bad weather do you get where you live?",
+    "What would you need if the power went out for two days?"
+  ],
+  "opinions": [
+    "Everyone should keep extra water at home.",
+    "Neighbors matter more in bad weather.",
+    "People worry too much about storms."
+  ],
+  "vocabulary": [
+    {
+      "term": "forecast",
+      "meaning": "A report about what the weather will be.",
+      "example": "Have you two seen the forecast?",
+      "kind": "word"
+    },
+    {
+      "term": "power",
+      "meaning": "Electricity.",
+      "example": "They're saying the power could be out for days.",
+      "kind": "word"
+    },
+    {
+      "term": "charge",
+      "meaning": "Put electricity into a battery.",
+      "example": "I'm trying to charge everything I own before it hits.",
+      "kind": "word"
+    },
+    {
+      "term": "flashlights",
+      "meaning": "Small lights you hold in your hand.",
+      "example": "Fill some bottles with water, and find your flashlights.",
+      "kind": "word"
+    },
+    {
+      "term": "blow away",
+      "meaning": "Be carried off by the wind.",
+      "example": "And bring in anything that could blow away, like those chairs.",
+      "kind": "phrase"
+    },
+    {
+      "term": "generator",
+      "meaning": "A machine that makes electricity.",
+      "example": "I've got a generator, so you're welcome to charge your phones at my place.",
+      "kind": "word"
+    },
+    {
+      "term": "fumes",
+      "meaning": "Dangerous gas or smoke.",
+      "example": "The fumes can kill you.",
+      "kind": "word"
+    },
+    {
+      "term": "check on",
+      "meaning": "Visit or call to see if someone is okay.",
+      "example": "Let's also check on Mr.",
+      "kind": "phrase"
+    },
+    {
+      "term": "count on",
+      "meaning": "Depend on or trust.",
+      "example": "Don't count on candles.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Better safe than sorry",
+      "meaning": "It's wiser to be careful now than to have a problem later.",
+      "example": "Better safe than sorry, right?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Lena say about candles?",
+      "choices": [
+        "Buy a lot of them",
+        "Don't depend on them",
+        "Put them in the windows",
+        "Give them to Mr. Ellis"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "How long does a closed fridge stay cold?",
+      "choices": [
+        "About one hour",
+        "Two days",
+        "About four hours",
+        "Fourteen hours"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "Where should the generator be?",
+      "choices": [
+        "In the garage",
+        "In the kitchen",
+        "Next to the front door",
+        "Outside, far from windows"
+      ],
+      "answer": 3,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What does Sofia offer to do?",
+      "choices": [
+        "Check on an older neighbor",
+        "Buy a generator",
+        "Cook for everyone",
+        "Drive to the store"
+      ],
+      "answer": 0,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "A neighbor offers, \"You're welcome to charge your phones at my place.\" What's a natural reply?",
+      "choices": [
+        "You must do it now.",
+        "That's so kind. Thank you!",
+        "I never charge money."
+      ],
+      "answer": 1,
+      "lineId": "l8",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Generator safety",
+      "body": "Generator fumes contain carbon monoxide, a gas you can't see or smell. Official advice is to keep generators outdoors, at least 20 feet from windows and doors.",
+      "lineId": "l10"
+    },
+    {
+      "title": "Keep it closed",
+      "body": "Every time you open the fridge, cold air escapes. If the power is out for more than about four hours, food like meat and milk may not be safe.",
+      "lineId": "l7"
+    }
+  ],
+  "postListening": [
+    "Give a friend three pieces of advice for a storm: \"Don't count on…\", \"Bring in…\", \"Check on…\".",
+    "Offer help to someone: \"I'll go see if…\""
+  ],
+  "retell": {
+    "prompt": "Explain to a new neighbor how to get ready for a storm.",
+    "keyPoints": [
+      "fill bottles with water",
+      "find flashlights",
+      "keep the fridge door shut",
+      "generator stays outside"
+    ]
+  },
+  "investigation": [
+    "Look up the most common emergency in your area and one way to prepare.",
+    "Check whether your flashlight works today."
+  ],
+  "related": [
+    "neighbor-small-talk",
+    "weekend-plans"
+  ],
+  "nextChallenge": "after-the-flood",
+  "durationMs": 58287
+}

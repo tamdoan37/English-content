@@ -8,7 +8,7 @@
   "scene": {
     "description": "A tour booth near a busy harbor."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "tourist",
@@ -28,48 +28,48 @@
       "id": "l1",
       "speakerId": "agent",
       "text": "Hi! Are you interested in a tour today?",
-      "startMs": 50,
-      "endMs": 3225,
+      "startMs": 70,
+      "endMs": 2869,
       "words": [
         {
           "text": "Hi!",
-          "startMs": 50,
-          "endMs": 613
+          "startMs": 70,
+          "endMs": 750
         },
         {
           "text": "Are",
-          "startMs": 1475,
-          "endMs": 1625
+          "startMs": 950,
+          "endMs": 1150
         },
         {
           "text": "you",
-          "startMs": 1638,
-          "endMs": 1750
+          "startMs": 1150,
+          "endMs": 1310
         },
         {
           "text": "interested",
-          "startMs": 1763,
-          "endMs": 2313
+          "startMs": 1310,
+          "endMs": 1790
         },
         {
           "text": "in",
-          "startMs": 2325,
-          "endMs": 2413
+          "startMs": 1790,
+          "endMs": 1870
         },
         {
           "text": "a",
-          "startMs": 2425,
-          "endMs": 2488
+          "startMs": 1870,
+          "endMs": 1950
         },
         {
           "text": "tour",
-          "startMs": 2500,
-          "endMs": 2775
+          "startMs": 1950,
+          "endMs": 2230
         },
         {
           "text": "today?",
-          "startMs": 2788,
-          "endMs": 3225
+          "startMs": 2230,
+          "endMs": 2869
         }
       ]
     },
@@ -78,73 +78,73 @@
       "speakerId": "tourist",
       "text": "Yes. I've only got one day in the city. What would you recommend?",
       "key": true,
-      "startMs": 4738,
-      "endMs": 9875,
+      "startMs": 3460,
+      "endMs": 8020,
       "words": [
         {
           "text": "Yes.",
-          "startMs": 4738,
-          "endMs": 5300
+          "startMs": 3460,
+          "endMs": 4180
         },
         {
           "text": "I've",
-          "startMs": 6150,
-          "endMs": 6375
+          "startMs": 4260,
+          "endMs": 4540
         },
         {
           "text": "only",
-          "startMs": 6388,
-          "endMs": 6600
+          "startMs": 4540,
+          "endMs": 4860
         },
         {
           "text": "got",
-          "startMs": 6613,
-          "endMs": 6813
+          "startMs": 4860,
+          "endMs": 5060
         },
         {
           "text": "one",
-          "startMs": 6825,
-          "endMs": 7050
+          "startMs": 5060,
+          "endMs": 5500
         },
         {
           "text": "day",
-          "startMs": 7063,
-          "endMs": 7238
+          "startMs": 5500,
+          "endMs": 5779
         },
         {
           "text": "in",
-          "startMs": 7250,
-          "endMs": 7325
+          "startMs": 5779,
+          "endMs": 5900
         },
         {
           "text": "the",
-          "startMs": 7338,
-          "endMs": 7425
+          "startMs": 5900,
+          "endMs": 6060
         },
         {
           "text": "city.",
-          "startMs": 7438,
-          "endMs": 7838
+          "startMs": 6060,
+          "endMs": 6739
         },
         {
           "text": "What",
-          "startMs": 8700,
-          "endMs": 8900
+          "startMs": 6779,
+          "endMs": 6980
         },
         {
           "text": "would",
-          "startMs": 8913,
-          "endMs": 9063
+          "startMs": 6980,
+          "endMs": 7179
         },
         {
           "text": "you",
-          "startMs": 9075,
-          "endMs": 9200
+          "startMs": 7179,
+          "endMs": 7299
         },
         {
           "text": "recommend?",
-          "startMs": 9213,
-          "endMs": 9875
+          "startMs": 7299,
+          "endMs": 8020
         }
       ]
     },
@@ -152,83 +152,83 @@
       "id": "l3",
       "speakerId": "agent",
       "text": "Our two most popular are the bike tour and the boat tour around the harbor.",
-      "startMs": 11388,
-      "endMs": 15263,
+      "startMs": 8770,
+      "endMs": 13090,
       "words": [
         {
           "text": "Our",
-          "startMs": 11388,
-          "endMs": 11600
+          "startMs": 8770,
+          "endMs": 8930
         },
         {
           "text": "two",
-          "startMs": 11613,
-          "endMs": 11813
+          "startMs": 8930,
+          "endMs": 9210
         },
         {
           "text": "most",
-          "startMs": 11825,
-          "endMs": 12113
+          "startMs": 9210,
+          "endMs": 9450
         },
         {
           "text": "popular",
-          "startMs": 12125,
-          "endMs": 12688
+          "startMs": 9450,
+          "endMs": 10090
         },
         {
           "text": "are",
-          "startMs": 12700,
-          "endMs": 12813
+          "startMs": 10090,
+          "endMs": 10290
         },
         {
           "text": "the",
-          "startMs": 12825,
-          "endMs": 12938
+          "startMs": 10290,
+          "endMs": 10450
         },
         {
           "text": "bike",
-          "startMs": 12950,
-          "endMs": 13238
+          "startMs": 10450,
+          "endMs": 10730
         },
         {
           "text": "tour",
-          "startMs": 13250,
-          "endMs": 13625
+          "startMs": 10730,
+          "endMs": 11170
         },
         {
           "text": "and",
-          "startMs": 13638,
-          "endMs": 13725
+          "startMs": 11170,
+          "endMs": 11290
         },
         {
           "text": "the",
-          "startMs": 13738,
-          "endMs": 13838
+          "startMs": 11290,
+          "endMs": 11409
         },
         {
           "text": "boat",
-          "startMs": 13850,
-          "endMs": 14100
+          "startMs": 11409,
+          "endMs": 11650
         },
         {
           "text": "tour",
-          "startMs": 14113,
-          "endMs": 14363
+          "startMs": 11650,
+          "endMs": 12049
         },
         {
           "text": "around",
-          "startMs": 14375,
-          "endMs": 14688
+          "startMs": 12049,
+          "endMs": 12409
         },
         {
           "text": "the",
-          "startMs": 14700,
-          "endMs": 14750
+          "startMs": 12409,
+          "endMs": 12529
         },
         {
           "text": "harbor.",
-          "startMs": 14763,
-          "endMs": 15263
+          "startMs": 12529,
+          "endMs": 13090
         }
       ]
     },
@@ -237,23 +237,23 @@
       "speakerId": "tourist",
       "text": "What's the difference?",
       "key": true,
-      "startMs": 16775,
-      "endMs": 17775,
+      "startMs": 13720,
+      "endMs": 15080,
       "words": [
         {
           "text": "What's",
-          "startMs": 16775,
-          "endMs": 17050
+          "startMs": 13720,
+          "endMs": 14080
         },
         {
           "text": "the",
-          "startMs": 17063,
-          "endMs": 17175
+          "startMs": 14080,
+          "endMs": 14240
         },
         {
           "text": "difference?",
-          "startMs": 17188,
-          "endMs": 17775
+          "startMs": 14240,
+          "endMs": 15080
         }
       ]
     },
@@ -261,133 +261,133 @@
       "id": "l5",
       "speakerId": "agent",
       "text": "The bike tour is three hours and covers the old town and the market. It's forty-five dollars, and it includes the bike and a helmet.",
-      "startMs": 19300,
-      "endMs": 27425,
+      "startMs": 16090,
+      "endMs": 24610,
       "words": [
         {
           "text": "The",
-          "startMs": 19300,
-          "endMs": 19475
+          "startMs": 16090,
+          "endMs": 16330
         },
         {
           "text": "bike",
-          "startMs": 19488,
-          "endMs": 19750
+          "startMs": 16330,
+          "endMs": 16570
         },
         {
           "text": "tour",
-          "startMs": 19763,
-          "endMs": 20038
+          "startMs": 16570,
+          "endMs": 16850
         },
         {
           "text": "is",
-          "startMs": 20050,
-          "endMs": 20188
+          "startMs": 16850,
+          "endMs": 17090
         },
         {
           "text": "three",
-          "startMs": 20200,
-          "endMs": 20463
+          "startMs": 17090,
+          "endMs": 17410
         },
         {
           "text": "hours",
-          "startMs": 20475,
-          "endMs": 20900
+          "startMs": 17410,
+          "endMs": 17930
         },
         {
           "text": "and",
-          "startMs": 20913,
-          "endMs": 21163
+          "startMs": 17930,
+          "endMs": 18090
         },
         {
           "text": "covers",
-          "startMs": 21175,
-          "endMs": 21575
+          "startMs": 18090,
+          "endMs": 18530
         },
         {
           "text": "the",
-          "startMs": 21588,
-          "endMs": 21700
+          "startMs": 18530,
+          "endMs": 18730
         },
         {
           "text": "old",
-          "startMs": 21713,
-          "endMs": 21963
+          "startMs": 18770,
+          "endMs": 19090
         },
         {
           "text": "town",
-          "startMs": 21975,
-          "endMs": 22338
+          "startMs": 19090,
+          "endMs": 19570
         },
         {
           "text": "and",
-          "startMs": 22350,
-          "endMs": 22438
+          "startMs": 19570,
+          "endMs": 19730
         },
         {
           "text": "the",
-          "startMs": 22450,
-          "endMs": 22513
+          "startMs": 19730,
+          "endMs": 19849
         },
         {
           "text": "market.",
-          "startMs": 22525,
-          "endMs": 23088
+          "startMs": 19849,
+          "endMs": 20650
         },
         {
           "text": "It's",
-          "startMs": 23963,
-          "endMs": 24200
+          "startMs": 20730,
+          "endMs": 21050
         },
         {
           "text": "forty-five",
-          "startMs": 24213,
-          "endMs": 24813
+          "startMs": 21050,
+          "endMs": 21650
         },
         {
           "text": "dollars,",
-          "startMs": 24825,
-          "endMs": 25325
+          "startMs": 21650,
+          "endMs": 22250
         },
         {
           "text": "and",
-          "startMs": 25500,
-          "endMs": 25638
+          "startMs": 22250,
+          "endMs": 22570
         },
         {
           "text": "it",
-          "startMs": 25650,
-          "endMs": 25750
+          "startMs": 22570,
+          "endMs": 22650
         },
         {
           "text": "includes",
-          "startMs": 25763,
-          "endMs": 26263
+          "startMs": 22650,
+          "endMs": 23090
         },
         {
           "text": "the",
-          "startMs": 26275,
-          "endMs": 26375
+          "startMs": 23090,
+          "endMs": 23210
         },
         {
           "text": "bike",
-          "startMs": 26388,
-          "endMs": 26700
+          "startMs": 23210,
+          "endMs": 23690
         },
         {
           "text": "and",
-          "startMs": 26713,
-          "endMs": 26813
+          "startMs": 23730,
+          "endMs": 24010
         },
         {
           "text": "a",
-          "startMs": 26825,
-          "endMs": 26850
+          "startMs": 24010,
+          "endMs": 24049
         },
         {
           "text": "helmet.",
-          "startMs": 26863,
-          "endMs": 27425
+          "startMs": 24049,
+          "endMs": 24610
         }
       ]
     },
@@ -395,88 +395,88 @@
       "id": "l6",
       "speakerId": "agent",
       "text": "The boat tour is ninety minutes, sixty dollars, and you'll see the lighthouse and the islands.",
-      "startMs": 28950,
-      "endMs": 34038,
+      "startMs": 25320,
+      "endMs": 31480,
       "words": [
         {
           "text": "The",
-          "startMs": 28950,
-          "endMs": 29125
+          "startMs": 25320,
+          "endMs": 25520
         },
         {
           "text": "boat",
-          "startMs": 29138,
-          "endMs": 29375
+          "startMs": 25520,
+          "endMs": 25800
         },
         {
           "text": "tour",
-          "startMs": 29388,
-          "endMs": 29663
+          "startMs": 25800,
+          "endMs": 26200
         },
         {
           "text": "is",
-          "startMs": 29675,
-          "endMs": 29800
+          "startMs": 26200,
+          "endMs": 26400
         },
         {
           "text": "ninety",
-          "startMs": 29813,
-          "endMs": 30150
+          "startMs": 26400,
+          "endMs": 26960
         },
         {
           "text": "minutes,",
-          "startMs": 30163,
-          "endMs": 30625
+          "startMs": 26960,
+          "endMs": 27559
         },
         {
           "text": "sixty",
-          "startMs": 30825,
-          "endMs": 31200
+          "startMs": 27599,
+          "endMs": 28119
         },
         {
           "text": "dollars,",
-          "startMs": 31213,
-          "endMs": 31700
+          "startMs": 28119,
+          "endMs": 28720
         },
         {
           "text": "and",
-          "startMs": 31900,
-          "endMs": 32050
+          "startMs": 28720,
+          "endMs": 29039
         },
         {
           "text": "you'll",
-          "startMs": 32063,
-          "endMs": 32213
+          "startMs": 29039,
+          "endMs": 29280
         },
         {
           "text": "see",
-          "startMs": 32225,
-          "endMs": 32400
+          "startMs": 29280,
+          "endMs": 29400
         },
         {
           "text": "the",
-          "startMs": 32413,
-          "endMs": 32525
+          "startMs": 29400,
+          "endMs": 29560
         },
         {
           "text": "lighthouse",
-          "startMs": 32538,
-          "endMs": 33038
+          "startMs": 29560,
+          "endMs": 30320
         },
         {
           "text": "and",
-          "startMs": 33050,
-          "endMs": 33250
+          "startMs": 30320,
+          "endMs": 30480
         },
         {
           "text": "the",
-          "startMs": 33263,
-          "endMs": 33375
+          "startMs": 30480,
+          "endMs": 30640
         },
         {
           "text": "islands.",
-          "startMs": 33388,
-          "endMs": 34038
+          "startMs": 30640,
+          "endMs": 31480
         }
       ]
     },
@@ -485,63 +485,63 @@
       "speakerId": "tourist",
       "text": "Hmm. Is the bike tour hard? I'm not in great shape.",
       "direction": "laughing",
-      "startMs": 35563,
-      "endMs": 40063,
+      "startMs": 32390,
+      "endMs": 36230,
       "words": [
         {
           "text": "Hmm.",
-          "startMs": 35563,
-          "endMs": 35888
+          "startMs": 32390,
+          "endMs": 32510
         },
         {
           "text": "Is",
-          "startMs": 36738,
-          "endMs": 36913
+          "startMs": 33030,
+          "endMs": 33310
         },
         {
           "text": "the",
-          "startMs": 36925,
-          "endMs": 37038
+          "startMs": 33310,
+          "endMs": 33470
         },
         {
           "text": "bike",
-          "startMs": 37050,
-          "endMs": 37325
+          "startMs": 33470,
+          "endMs": 33750
         },
         {
           "text": "tour",
-          "startMs": 37338,
-          "endMs": 37550
+          "startMs": 33750,
+          "endMs": 34070
         },
         {
           "text": "hard?",
-          "startMs": 37563,
-          "endMs": 38000
+          "startMs": 34070,
+          "endMs": 34710
         },
         {
           "text": "I'm",
-          "startMs": 38875,
-          "endMs": 39088
+          "startMs": 34750,
+          "endMs": 34989
         },
         {
           "text": "not",
-          "startMs": 39100,
-          "endMs": 39263
+          "startMs": 34989,
+          "endMs": 35190
         },
         {
           "text": "in",
-          "startMs": 39275,
-          "endMs": 39375
+          "startMs": 35190,
+          "endMs": 35270
         },
         {
           "text": "great",
-          "startMs": 39388,
-          "endMs": 39663
+          "startMs": 35270,
+          "endMs": 35630
         },
         {
           "text": "shape.",
-          "startMs": 39675,
-          "endMs": 40063
+          "startMs": 35630,
+          "endMs": 36230
         }
       ]
     },
@@ -549,68 +549,68 @@
       "id": "l8",
       "speakerId": "agent",
       "text": "Not at all. It's mostly flat, and we stop every twenty minutes.",
-      "startMs": 41588,
-      "endMs": 46250,
+      "startMs": 36780,
+      "endMs": 41300,
       "words": [
         {
           "text": "Not",
-          "startMs": 41588,
-          "endMs": 41913
+          "startMs": 36780,
+          "endMs": 37140
         },
         {
           "text": "at",
-          "startMs": 41925,
-          "endMs": 42013
+          "startMs": 37140,
+          "endMs": 37260
         },
         {
           "text": "all.",
-          "startMs": 42025,
-          "endMs": 42400
+          "startMs": 37260,
+          "endMs": 37740
         },
         {
           "text": "It's",
-          "startMs": 43263,
-          "endMs": 43488
+          "startMs": 37780,
+          "endMs": 38060
         },
         {
           "text": "mostly",
-          "startMs": 43500,
-          "endMs": 43913
+          "startMs": 38060,
+          "endMs": 38580
         },
         {
           "text": "flat,",
-          "startMs": 43925,
-          "endMs": 44350
+          "startMs": 38580,
+          "endMs": 39220
         },
         {
           "text": "and",
-          "startMs": 44538,
-          "endMs": 44625
+          "startMs": 39260,
+          "endMs": 39499
         },
         {
           "text": "we",
-          "startMs": 44638,
-          "endMs": 44738
+          "startMs": 39499,
+          "endMs": 39659
         },
         {
           "text": "stop",
-          "startMs": 44750,
-          "endMs": 45088
+          "startMs": 39659,
+          "endMs": 39980
         },
         {
           "text": "every",
-          "startMs": 45100,
-          "endMs": 45325
+          "startMs": 39980,
+          "endMs": 40340
         },
         {
           "text": "twenty",
-          "startMs": 45338,
-          "endMs": 45688
+          "startMs": 40340,
+          "endMs": 40699
         },
         {
           "text": "minutes.",
-          "startMs": 45700,
-          "endMs": 46250
+          "startMs": 40699,
+          "endMs": 41300
         }
       ]
     },
@@ -619,43 +619,43 @@
       "speakerId": "tourist",
       "text": "And is food included in either one?",
       "key": true,
-      "startMs": 47775,
-      "endMs": 49488,
+      "startMs": 41890,
+      "endMs": 44330,
       "words": [
         {
           "text": "And",
-          "startMs": 47775,
-          "endMs": 47938
+          "startMs": 41890,
+          "endMs": 42210
         },
         {
           "text": "is",
-          "startMs": 47950,
-          "endMs": 48088
+          "startMs": 42210,
+          "endMs": 42370
         },
         {
           "text": "food",
-          "startMs": 48100,
-          "endMs": 48363
+          "startMs": 42370,
+          "endMs": 42690
         },
         {
           "text": "included",
-          "startMs": 48375,
-          "endMs": 48788
+          "startMs": 42690,
+          "endMs": 43250
         },
         {
           "text": "in",
-          "startMs": 48800,
-          "endMs": 48913
+          "startMs": 43250,
+          "endMs": 43410
         },
         {
           "text": "either",
-          "startMs": 48925,
-          "endMs": 49138
+          "startMs": 43410,
+          "endMs": 43730
         },
         {
           "text": "one?",
-          "startMs": 49150,
-          "endMs": 49488
+          "startMs": 43730,
+          "endMs": 44330
         }
       ]
     },
@@ -663,93 +663,93 @@
       "id": "l10",
       "speakerId": "agent",
       "text": "The bike tour stops at the market for a free tasting. The boat has drinks for sale.",
-      "startMs": 51013,
-      "endMs": 56313,
+      "startMs": 45000,
+      "endMs": 50480,
       "words": [
         {
           "text": "The",
-          "startMs": 51013,
-          "endMs": 51188
+          "startMs": 45000,
+          "endMs": 45200
         },
         {
           "text": "bike",
-          "startMs": 51200,
-          "endMs": 51475
+          "startMs": 45200,
+          "endMs": 45480
         },
         {
           "text": "tour",
-          "startMs": 51488,
-          "endMs": 51788
+          "startMs": 45480,
+          "endMs": 45760
         },
         {
           "text": "stops",
-          "startMs": 51800,
-          "endMs": 52213
+          "startMs": 45760,
+          "endMs": 46200
         },
         {
           "text": "at",
-          "startMs": 52225,
-          "endMs": 52300
+          "startMs": 46200,
+          "endMs": 46280
         },
         {
           "text": "the",
-          "startMs": 52313,
-          "endMs": 52388
+          "startMs": 46280,
+          "endMs": 46440
         },
         {
           "text": "market",
-          "startMs": 52400,
-          "endMs": 52813
+          "startMs": 46440,
+          "endMs": 46880
         },
         {
           "text": "for",
-          "startMs": 52825,
-          "endMs": 52988
+          "startMs": 46880,
+          "endMs": 47079
         },
         {
           "text": "a",
-          "startMs": 53000,
-          "endMs": 53050
+          "startMs": 47079,
+          "endMs": 47159
         },
         {
           "text": "free",
-          "startMs": 53063,
-          "endMs": 53288
+          "startMs": 47159,
+          "endMs": 47520
         },
         {
           "text": "tasting.",
-          "startMs": 53300,
-          "endMs": 53875
+          "startMs": 47520,
+          "endMs": 48480
         },
         {
           "text": "The",
-          "startMs": 54750,
-          "endMs": 54913
+          "startMs": 48480,
+          "endMs": 48679
         },
         {
           "text": "boat",
-          "startMs": 54925,
-          "endMs": 55163
+          "startMs": 48679,
+          "endMs": 48960
         },
         {
           "text": "has",
-          "startMs": 55175,
-          "endMs": 55363
+          "startMs": 48960,
+          "endMs": 49240
         },
         {
           "text": "drinks",
-          "startMs": 55375,
-          "endMs": 55700
+          "startMs": 49240,
+          "endMs": 49680
         },
         {
           "text": "for",
-          "startMs": 55713,
-          "endMs": 55850
+          "startMs": 49680,
+          "endMs": 49800
         },
         {
           "text": "sale.",
-          "startMs": 55863,
-          "endMs": 56313
+          "startMs": 49800,
+          "endMs": 50480
         }
       ]
     },
@@ -758,73 +758,73 @@
       "speakerId": "tourist",
       "text": "Then the bike tour sounds like a better deal. When's the next one?",
       "key": true,
-      "startMs": 57838,
-      "endMs": 62063,
+      "startMs": 51110,
+      "endMs": 55150,
       "words": [
         {
           "text": "Then",
-          "startMs": 57838,
-          "endMs": 58075
+          "startMs": 51110,
+          "endMs": 51510
         },
         {
           "text": "the",
-          "startMs": 58088,
-          "endMs": 58175
+          "startMs": 51510,
+          "endMs": 51670
         },
         {
           "text": "bike",
-          "startMs": 58188,
-          "endMs": 58463
+          "startMs": 51670,
+          "endMs": 52030
         },
         {
           "text": "tour",
-          "startMs": 58475,
-          "endMs": 58763
+          "startMs": 52030,
+          "endMs": 52390
         },
         {
           "text": "sounds",
-          "startMs": 58775,
-          "endMs": 59138
+          "startMs": 52390,
+          "endMs": 52750
         },
         {
           "text": "like",
-          "startMs": 59150,
-          "endMs": 59288
+          "startMs": 52750,
+          "endMs": 52910
         },
         {
           "text": "a",
-          "startMs": 59300,
-          "endMs": 59375
+          "startMs": 52910,
+          "endMs": 52990
         },
         {
           "text": "better",
-          "startMs": 59388,
-          "endMs": 59638
+          "startMs": 52990,
+          "endMs": 53230
         },
         {
           "text": "deal.",
-          "startMs": 59650,
-          "endMs": 60100
+          "startMs": 53230,
+          "endMs": 53829
         },
         {
           "text": "When's",
-          "startMs": 60963,
-          "endMs": 61288
+          "startMs": 53909,
+          "endMs": 54309
         },
         {
           "text": "the",
-          "startMs": 61300,
-          "endMs": 61388
+          "startMs": 54309,
+          "endMs": 54429
         },
         {
           "text": "next",
-          "startMs": 61400,
-          "endMs": 61700
+          "startMs": 54429,
+          "endMs": 54670
         },
         {
           "text": "one?",
-          "startMs": 61713,
-          "endMs": 62063
+          "startMs": 54670,
+          "endMs": 55150
         }
       ]
     },
@@ -832,68 +832,68 @@
       "id": "l12",
       "speakerId": "agent",
       "text": "There's one at one o'clock. It meets right here. Wear comfortable shoes.",
-      "startMs": 63588,
-      "endMs": 69263,
+      "startMs": 55780,
+      "endMs": 60740,
       "words": [
         {
           "text": "There's",
-          "startMs": 63588,
-          "endMs": 63875
+          "startMs": 55780,
+          "endMs": 56060
         },
         {
           "text": "one",
-          "startMs": 63888,
-          "endMs": 64113
+          "startMs": 56060,
+          "endMs": 56420
         },
         {
           "text": "at",
-          "startMs": 64125,
-          "endMs": 64225
+          "startMs": 56420,
+          "endMs": 56660
         },
         {
           "text": "one",
-          "startMs": 64238,
-          "endMs": 64425
+          "startMs": 56660,
+          "endMs": 56940
         },
         {
           "text": "o'clock.",
-          "startMs": 64438,
-          "endMs": 64988
+          "startMs": 56940,
+          "endMs": 57620
         },
         {
           "text": "It",
-          "startMs": 65850,
-          "endMs": 66038
+          "startMs": 57660,
+          "endMs": 57860
         },
         {
           "text": "meets",
-          "startMs": 66050,
-          "endMs": 66350
+          "startMs": 57860,
+          "endMs": 58139
         },
         {
           "text": "right",
-          "startMs": 66363,
-          "endMs": 66575
+          "startMs": 58139,
+          "endMs": 58460
         },
         {
           "text": "here.",
-          "startMs": 66588,
-          "endMs": 67013
+          "startMs": 58460,
+          "endMs": 59139
         },
         {
           "text": "Wear",
-          "startMs": 67875,
-          "endMs": 68125
+          "startMs": 59139,
+          "endMs": 59460
         },
         {
           "text": "comfortable",
-          "startMs": 68138,
-          "endMs": 68675
+          "startMs": 59460,
+          "endMs": 60060
         },
         {
           "text": "shoes.",
-          "startMs": 68688,
-          "endMs": 69263
+          "startMs": 60060,
+          "endMs": 60740
         }
       ]
     },
@@ -902,48 +902,48 @@
       "speakerId": "tourist",
       "text": "Perfect. One ticket for the one o'clock, please.",
       "key": true,
-      "startMs": 70775,
-      "endMs": 74450,
+      "startMs": 61370,
+      "endMs": 64370,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 70775,
-          "endMs": 71425
+          "startMs": 61370,
+          "endMs": 62290
         },
         {
           "text": "One",
-          "startMs": 72275,
-          "endMs": 72575
+          "startMs": 62330,
+          "endMs": 62650
         },
         {
           "text": "ticket",
-          "startMs": 72588,
-          "endMs": 72900
+          "startMs": 62650,
+          "endMs": 62930
         },
         {
           "text": "for",
-          "startMs": 72913,
-          "endMs": 73013
+          "startMs": 62930,
+          "endMs": 63050
         },
         {
           "text": "the",
-          "startMs": 73025,
-          "endMs": 73100
+          "startMs": 63050,
+          "endMs": 63170
         },
         {
           "text": "one",
-          "startMs": 73113,
-          "endMs": 73288
+          "startMs": 63170,
+          "endMs": 63370
         },
         {
           "text": "o'clock,",
-          "startMs": 73300,
-          "endMs": 73738
+          "startMs": 63370,
+          "endMs": 63769
         },
         {
           "text": "please.",
-          "startMs": 73925,
-          "endMs": 74450
+          "startMs": 63769,
+          "endMs": 64370
         }
       ]
     }
@@ -1090,5 +1090,5 @@
     "car-rental"
   ],
   "nextChallenge": "museum-tour",
-  "durationMs": 75275
+  "durationMs": 64420
 }

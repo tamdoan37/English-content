@@ -1,0 +1,809 @@
+{
+  "id": "at-the-gas-station",
+  "title": "The Pump Won't Take My Card",
+  "level": "beginner",
+  "topicId": "getting-around",
+  "summary": "A driver has trouble at the gas pump and goes inside to pay.",
+  "sceneKey": "service_desk",
+  "scene": {
+    "description": "A small gas station next to a highway."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "driver",
+      "name": "Leila",
+      "voice": "en-US-AriaNeural",
+      "role": "Driver"
+    },
+    {
+      "id": "clerk",
+      "name": "Hank",
+      "voice": "en-US-GuyNeural",
+      "role": "Cashier"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "driver",
+      "text": "Hi. The pump won't take my card.",
+      "key": true,
+      "startMs": 70,
+      "endMs": 2869,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 70,
+          "endMs": 950
+        },
+        {
+          "text": "The",
+          "startMs": 950,
+          "endMs": 1150
+        },
+        {
+          "text": "pump",
+          "startMs": 1150,
+          "endMs": 1510
+        },
+        {
+          "text": "won't",
+          "startMs": 1510,
+          "endMs": 1830
+        },
+        {
+          "text": "take",
+          "startMs": 1830,
+          "endMs": 2029
+        },
+        {
+          "text": "my",
+          "startMs": 2029,
+          "endMs": 2230
+        },
+        {
+          "text": "card.",
+          "startMs": 2230,
+          "endMs": 2869
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "clerk",
+      "text": "Sorry about that. Which pump are you on?",
+      "startMs": 3380,
+      "endMs": 5620,
+      "words": [
+        {
+          "text": "Sorry",
+          "startMs": 3380,
+          "endMs": 3620
+        },
+        {
+          "text": "about",
+          "startMs": 3620,
+          "endMs": 3820
+        },
+        {
+          "text": "that.",
+          "startMs": 3820,
+          "endMs": 4180
+        },
+        {
+          "text": "Which",
+          "startMs": 4700,
+          "endMs": 4980
+        },
+        {
+          "text": "pump",
+          "startMs": 4980,
+          "endMs": 5140
+        },
+        {
+          "text": "are",
+          "startMs": 5140,
+          "endMs": 5260
+        },
+        {
+          "text": "you",
+          "startMs": 5260,
+          "endMs": 5379
+        },
+        {
+          "text": "on?",
+          "startMs": 5379,
+          "endMs": 5620
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "driver",
+      "text": "Pump six. The blue car.",
+      "key": true,
+      "startMs": 6397,
+      "endMs": 9036,
+      "words": [
+        {
+          "text": "Pump",
+          "startMs": 6397,
+          "endMs": 6797
+        },
+        {
+          "text": "six.",
+          "startMs": 6917,
+          "endMs": 7757
+        },
+        {
+          "text": "The",
+          "startMs": 7957,
+          "endMs": 8157
+        },
+        {
+          "text": "blue",
+          "startMs": 8157,
+          "endMs": 8437
+        },
+        {
+          "text": "car.",
+          "startMs": 8437,
+          "endMs": 9036
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "clerk",
+      "text": "Okay. You can pay in here first. How much gas do you want?",
+      "startMs": 9547,
+      "endMs": 12667,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 9547,
+          "endMs": 9907
+        },
+        {
+          "text": "You",
+          "startMs": 10147,
+          "endMs": 10347
+        },
+        {
+          "text": "can",
+          "startMs": 10347,
+          "endMs": 10467
+        },
+        {
+          "text": "pay",
+          "startMs": 10467,
+          "endMs": 10667
+        },
+        {
+          "text": "in",
+          "startMs": 10667,
+          "endMs": 10747
+        },
+        {
+          "text": "here",
+          "startMs": 10747,
+          "endMs": 10947
+        },
+        {
+          "text": "first.",
+          "startMs": 10947,
+          "endMs": 11546
+        },
+        {
+          "text": "How",
+          "startMs": 11546,
+          "endMs": 11747
+        },
+        {
+          "text": "much",
+          "startMs": 11747,
+          "endMs": 11906
+        },
+        {
+          "text": "gas",
+          "startMs": 11906,
+          "endMs": 12187
+        },
+        {
+          "text": "do",
+          "startMs": 12187,
+          "endMs": 12267
+        },
+        {
+          "text": "you",
+          "startMs": 12267,
+          "endMs": 12386
+        },
+        {
+          "text": "want?",
+          "startMs": 12386,
+          "endMs": 12667
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "driver",
+      "text": "Can I fill it up?",
+      "key": true,
+      "startMs": 13243,
+      "endMs": 15703,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 13243,
+          "endMs": 13523
+        },
+        {
+          "text": "I",
+          "startMs": 13523,
+          "endMs": 14443
+        },
+        {
+          "text": "fill",
+          "startMs": 14603,
+          "endMs": 14923
+        },
+        {
+          "text": "it",
+          "startMs": 14963,
+          "endMs": 15403
+        },
+        {
+          "text": "up?",
+          "startMs": 15403,
+          "endMs": 15703
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "clerk",
+      "text": "Sure. I'll hold your card. Come back when you finish.",
+      "startMs": 16033,
+      "endMs": 18872,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 16033,
+          "endMs": 16673
+        },
+        {
+          "text": "I'll",
+          "startMs": 16713,
+          "endMs": 16873
+        },
+        {
+          "text": "hold",
+          "startMs": 16873,
+          "endMs": 17033
+        },
+        {
+          "text": "your",
+          "startMs": 17033,
+          "endMs": 17193
+        },
+        {
+          "text": "card.",
+          "startMs": 17193,
+          "endMs": 17673
+        },
+        {
+          "text": "Come",
+          "startMs": 17793,
+          "endMs": 17993
+        },
+        {
+          "text": "back",
+          "startMs": 17993,
+          "endMs": 18153
+        },
+        {
+          "text": "when",
+          "startMs": 18153,
+          "endMs": 18312
+        },
+        {
+          "text": "you",
+          "startMs": 18312,
+          "endMs": 18432
+        },
+        {
+          "text": "finish.",
+          "startMs": 18432,
+          "endMs": 18872
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "driver",
+      "text": "Hmm. I'd like to keep my card with me.",
+      "startMs": 19663,
+      "endMs": 22742,
+      "words": [
+        {
+          "text": "Hmm.",
+          "startMs": 19663,
+          "endMs": 20223
+        },
+        {
+          "text": "I'd",
+          "startMs": 20623,
+          "endMs": 20823
+        },
+        {
+          "text": "like",
+          "startMs": 20823,
+          "endMs": 21063
+        },
+        {
+          "text": "to",
+          "startMs": 21063,
+          "endMs": 21183
+        },
+        {
+          "text": "keep",
+          "startMs": 21183,
+          "endMs": 21382
+        },
+        {
+          "text": "my",
+          "startMs": 21382,
+          "endMs": 21583
+        },
+        {
+          "text": "card",
+          "startMs": 21583,
+          "endMs": 21903
+        },
+        {
+          "text": "with",
+          "startMs": 21903,
+          "endMs": 22103
+        },
+        {
+          "text": "me.",
+          "startMs": 22103,
+          "endMs": 22742
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "clerk",
+      "text": "No problem. Then just tell me an amount.",
+      "startMs": 23213,
+      "endMs": 25212,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 23213,
+          "endMs": 23413
+        },
+        {
+          "text": "problem.",
+          "startMs": 23413,
+          "endMs": 24013
+        },
+        {
+          "text": "Then",
+          "startMs": 24013,
+          "endMs": 24253
+        },
+        {
+          "text": "just",
+          "startMs": 24253,
+          "endMs": 24413
+        },
+        {
+          "text": "tell",
+          "startMs": 24413,
+          "endMs": 24613
+        },
+        {
+          "text": "me",
+          "startMs": 24613,
+          "endMs": 24693
+        },
+        {
+          "text": "an",
+          "startMs": 24693,
+          "endMs": 24773
+        },
+        {
+          "text": "amount.",
+          "startMs": 24773,
+          "endMs": 25212
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "driver",
+      "text": "Thirty dollars on pump six, please.",
+      "key": true,
+      "startMs": 25803,
+      "endMs": 28283,
+      "words": [
+        {
+          "text": "Thirty",
+          "startMs": 25803,
+          "endMs": 26203
+        },
+        {
+          "text": "dollars",
+          "startMs": 26203,
+          "endMs": 26563
+        },
+        {
+          "text": "on",
+          "startMs": 26563,
+          "endMs": 26763
+        },
+        {
+          "text": "pump",
+          "startMs": 26763,
+          "endMs": 27003
+        },
+        {
+          "text": "six,",
+          "startMs": 27003,
+          "endMs": 27603
+        },
+        {
+          "text": "please.",
+          "startMs": 27603,
+          "endMs": 28283
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "clerk",
+      "text": "All set. If you use less, I'll give you the change.",
+      "startMs": 28953,
+      "endMs": 32752,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 28953,
+          "endMs": 29153
+        },
+        {
+          "text": "set.",
+          "startMs": 29153,
+          "endMs": 29513
+        },
+        {
+          "text": "If",
+          "startMs": 30033,
+          "endMs": 30233
+        },
+        {
+          "text": "you",
+          "startMs": 30233,
+          "endMs": 30313
+        },
+        {
+          "text": "use",
+          "startMs": 30313,
+          "endMs": 30593
+        },
+        {
+          "text": "less,",
+          "startMs": 30593,
+          "endMs": 31193
+        },
+        {
+          "text": "I'll",
+          "startMs": 31593,
+          "endMs": 31752
+        },
+        {
+          "text": "give",
+          "startMs": 31752,
+          "endMs": 31872
+        },
+        {
+          "text": "you",
+          "startMs": 31872,
+          "endMs": 31993
+        },
+        {
+          "text": "the",
+          "startMs": 31993,
+          "endMs": 32113
+        },
+        {
+          "text": "change.",
+          "startMs": 32113,
+          "endMs": 32752
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "driver",
+      "text": "Thanks. Oh, and which gas should I use? It's a rental car.",
+      "startMs": 33517,
+      "endMs": 38557,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 33517,
+          "endMs": 34197
+        },
+        {
+          "text": "Oh,",
+          "startMs": 34477,
+          "endMs": 35077
+        },
+        {
+          "text": "and",
+          "startMs": 35077,
+          "endMs": 35277
+        },
+        {
+          "text": "which",
+          "startMs": 35277,
+          "endMs": 35596
+        },
+        {
+          "text": "gas",
+          "startMs": 35596,
+          "endMs": 35957
+        },
+        {
+          "text": "should",
+          "startMs": 35957,
+          "endMs": 36237
+        },
+        {
+          "text": "I",
+          "startMs": 36237,
+          "endMs": 36317
+        },
+        {
+          "text": "use?",
+          "startMs": 36317,
+          "endMs": 36996
+        },
+        {
+          "text": "It's",
+          "startMs": 37116,
+          "endMs": 37437
+        },
+        {
+          "text": "a",
+          "startMs": 37437,
+          "endMs": 37557
+        },
+        {
+          "text": "rental",
+          "startMs": 37557,
+          "endMs": 37877
+        },
+        {
+          "text": "car.",
+          "startMs": 37877,
+          "endMs": 38557
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "clerk",
+      "text": "Look inside the little gas door. It tells you there.",
+      "startMs": 38987,
+      "endMs": 41946,
+      "words": [
+        {
+          "text": "Look",
+          "startMs": 38987,
+          "endMs": 39147
+        },
+        {
+          "text": "inside",
+          "startMs": 39147,
+          "endMs": 39547
+        },
+        {
+          "text": "the",
+          "startMs": 39547,
+          "endMs": 39667
+        },
+        {
+          "text": "little",
+          "startMs": 39667,
+          "endMs": 39907
+        },
+        {
+          "text": "gas",
+          "startMs": 39907,
+          "endMs": 40187
+        },
+        {
+          "text": "door.",
+          "startMs": 40187,
+          "endMs": 40667
+        },
+        {
+          "text": "It",
+          "startMs": 40867,
+          "endMs": 40986
+        },
+        {
+          "text": "tells",
+          "startMs": 40986,
+          "endMs": 41306
+        },
+        {
+          "text": "you",
+          "startMs": 41306,
+          "endMs": 41426
+        },
+        {
+          "text": "there.",
+          "startMs": 41426,
+          "endMs": 41946
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a problem with a machine",
+    "Pay for gas inside",
+    "Ask to keep your card"
+  ],
+  "preListening": [
+    "Do you pump your own gas in your country?",
+    "What do you do when a machine doesn't work?"
+  ],
+  "opinions": [
+    "Machines are faster than people.",
+    "You should never give your card to a stranger.",
+    "Gas costs too much."
+  ],
+  "vocabulary": [
+    {
+      "term": "pump",
+      "meaning": "The machine that puts gas in a car.",
+      "example": "The pump won't take my card.",
+      "kind": "word"
+    },
+    {
+      "term": "gas",
+      "meaning": "What most cars use to run.",
+      "example": "How much gas do you want?",
+      "kind": "word"
+    },
+    {
+      "term": "amount",
+      "meaning": "How much of something.",
+      "example": "Then just tell me an amount.",
+      "kind": "word"
+    },
+    {
+      "term": "change",
+      "meaning": "Money you get back when you pay too much.",
+      "example": "If you use less, I'll give you the change.",
+      "kind": "word"
+    },
+    {
+      "term": "rental car",
+      "meaning": "A car you pay to use for a short time.",
+      "example": "It's a rental car.",
+      "kind": "phrase"
+    },
+    {
+      "term": "inside",
+      "meaning": "In the building, or in something.",
+      "example": "Look inside the little gas door.",
+      "kind": "word"
+    },
+    {
+      "term": "fill it up",
+      "meaning": "Put in gas until the car is full.",
+      "example": "Can I fill it up?",
+      "kind": "idiom"
+    },
+    {
+      "term": "All set",
+      "meaning": "Everything is ready.",
+      "example": "All set.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Leila's problem?",
+      "choices": [
+        "She has no gas door",
+        "Her car won't start",
+        "She lost her card",
+        "The pump won't take her card"
+      ],
+      "answer": 3,
+      "lineId": "l1"
+    },
+    {
+      "id": "q2",
+      "question": "Why doesn't Leila leave her card?",
+      "choices": [
+        "She wants to keep it with her",
+        "It's broken",
+        "It's her sister's",
+        "She has only cash"
+      ],
+      "answer": 0,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "How much does she pay for?",
+      "choices": [
+        "Six dollars",
+        "Thirty dollars",
+        "Thirteen dollars",
+        "Sixty dollars"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "The cashier asks, \"Which pump are you on?\" What do you say?",
+      "choices": [
+        "I'm on a trip.",
+        "Pump six. The blue car.",
+        "I like gas."
+      ],
+      "answer": 1,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Amount, then number",
+      "body": "In the US, you often pay before you pump. Say the amount and the pump number: \"Thirty dollars on pump six, please.\"",
+      "lineId": "l9"
+    },
+    {
+      "title": "Check before you pump",
+      "body": "The right kind of gas is usually written inside the gas door or in the car's book. When you rent a car, ask before you leave.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Practice: \"…dollars on pump…, please\" with three numbers.",
+    "Explain a problem: \"The machine won't…\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend about the gas station.",
+    "keyPoints": [
+      "the pump didn't take my card",
+      "pump six, blue car",
+      "thirty dollars",
+      "the gas door told me which gas"
+    ]
+  },
+  "investigation": [
+    "Look up the English names for five parts of a car.",
+    "Find out how much gas costs in one US city."
+  ],
+  "related": [
+    "drive-thru",
+    "printer-help"
+  ],
+  "nextChallenge": "oil-change-extras",
+  "durationMs": 41890
+}

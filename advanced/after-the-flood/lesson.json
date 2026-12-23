@@ -1,0 +1,1926 @@
+{
+  "id": "after-the-flood",
+  "title": "After the Flood",
+  "level": "advanced",
+  "topicId": "emergencies-safety",
+  "summary": "Volunteers arrive to clean a flooded home, and the owner learns to accept help.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A muddy living room three days after a river flooded the street."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "owner",
+      "name": "Marlene",
+      "voice": "en-US-AriaNeural",
+      "role": "Homeowner"
+    },
+    {
+      "id": "lead",
+      "name": "Isaac",
+      "voice": "en-US-DavisNeural",
+      "role": "Volunteer Leader"
+    },
+    {
+      "id": "helper",
+      "name": "Joy",
+      "voice": "en-US-JennyNeural",
+      "role": "Volunteer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "lead",
+      "text": "Good morning, ma'am. I'm Isaac, and this is Joy. We're with the volunteer cleanup crew. Is it safe for us to come in?",
+      "startMs": 110,
+      "endMs": 7990,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 110,
+          "endMs": 430
+        },
+        {
+          "text": "morning,",
+          "startMs": 430,
+          "endMs": 790
+        },
+        {
+          "text": "ma'am.",
+          "startMs": 790,
+          "endMs": 1430
+        },
+        {
+          "text": "I'm",
+          "startMs": 1510,
+          "endMs": 1870
+        },
+        {
+          "text": "Isaac,",
+          "startMs": 1870,
+          "endMs": 2389
+        },
+        {
+          "text": "and",
+          "startMs": 2389,
+          "endMs": 2710
+        },
+        {
+          "text": "this",
+          "startMs": 2710,
+          "endMs": 3070
+        },
+        {
+          "text": "is",
+          "startMs": 3070,
+          "endMs": 3309
+        },
+        {
+          "text": "Joy.",
+          "startMs": 3309,
+          "endMs": 4110
+        },
+        {
+          "text": "We're",
+          "startMs": 4150,
+          "endMs": 4470
+        },
+        {
+          "text": "with",
+          "startMs": 4470,
+          "endMs": 4670
+        },
+        {
+          "text": "the",
+          "startMs": 4670,
+          "endMs": 4790
+        },
+        {
+          "text": "volunteer",
+          "startMs": 4790,
+          "endMs": 5430
+        },
+        {
+          "text": "cleanup",
+          "startMs": 5430,
+          "endMs": 5830
+        },
+        {
+          "text": "crew.",
+          "startMs": 5830,
+          "endMs": 6350
+        },
+        {
+          "text": "Is",
+          "startMs": 6550,
+          "endMs": 6790
+        },
+        {
+          "text": "it",
+          "startMs": 6790,
+          "endMs": 6870
+        },
+        {
+          "text": "safe",
+          "startMs": 6870,
+          "endMs": 7150
+        },
+        {
+          "text": "for",
+          "startMs": 7150,
+          "endMs": 7270
+        },
+        {
+          "text": "us",
+          "startMs": 7270,
+          "endMs": 7390
+        },
+        {
+          "text": "to",
+          "startMs": 7390,
+          "endMs": 7510
+        },
+        {
+          "text": "come",
+          "startMs": 7510,
+          "endMs": 7750
+        },
+        {
+          "text": "in?",
+          "startMs": 7750,
+          "endMs": 7990
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "owner",
+      "text": "Yes, the electrician was here yesterday and shut everything off. I'm sorry about the smell. Honestly, I don't even know where to start.",
+      "direction": "sighing",
+      "startMs": 8070,
+      "endMs": 17469,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 8070,
+          "endMs": 8750
+        },
+        {
+          "text": "the",
+          "startMs": 8790,
+          "endMs": 8990
+        },
+        {
+          "text": "electrician",
+          "startMs": 8990,
+          "endMs": 9670
+        },
+        {
+          "text": "was",
+          "startMs": 9670,
+          "endMs": 9870
+        },
+        {
+          "text": "here",
+          "startMs": 9870,
+          "endMs": 10150
+        },
+        {
+          "text": "yesterday",
+          "startMs": 10150,
+          "endMs": 10750
+        },
+        {
+          "text": "and",
+          "startMs": 10750,
+          "endMs": 10989
+        },
+        {
+          "text": "shut",
+          "startMs": 10989,
+          "endMs": 11389
+        },
+        {
+          "text": "everything",
+          "startMs": 11429,
+          "endMs": 12030
+        },
+        {
+          "text": "off.",
+          "startMs": 12030,
+          "endMs": 12830
+        },
+        {
+          "text": "I'm",
+          "startMs": 12830,
+          "endMs": 13110
+        },
+        {
+          "text": "sorry",
+          "startMs": 13110,
+          "endMs": 13550
+        },
+        {
+          "text": "about",
+          "startMs": 13550,
+          "endMs": 13790
+        },
+        {
+          "text": "the",
+          "startMs": 13790,
+          "endMs": 13950
+        },
+        {
+          "text": "smell.",
+          "startMs": 13950,
+          "endMs": 14670
+        },
+        {
+          "text": "Honestly,",
+          "startMs": 14830,
+          "endMs": 15590
+        },
+        {
+          "text": "I",
+          "startMs": 15630,
+          "endMs": 15950
+        },
+        {
+          "text": "don't",
+          "startMs": 15950,
+          "endMs": 16229
+        },
+        {
+          "text": "even",
+          "startMs": 16229,
+          "endMs": 16430
+        },
+        {
+          "text": "know",
+          "startMs": 16430,
+          "endMs": 16590
+        },
+        {
+          "text": "where",
+          "startMs": 16590,
+          "endMs": 16790
+        },
+        {
+          "text": "to",
+          "startMs": 16790,
+          "endMs": 16870
+        },
+        {
+          "text": "start.",
+          "startMs": 16870,
+          "endMs": 17469
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "helper",
+      "text": "Please don't apologize. Nobody knows where to start. That's why we work from a list.",
+      "direction": "warm",
+      "startMs": 17470,
+      "endMs": 22870,
+      "words": [
+        {
+          "text": "Please",
+          "startMs": 17470,
+          "endMs": 17790
+        },
+        {
+          "text": "don't",
+          "startMs": 17790,
+          "endMs": 17990
+        },
+        {
+          "text": "apologize.",
+          "startMs": 17990,
+          "endMs": 18830
+        },
+        {
+          "text": "Nobody",
+          "startMs": 19190,
+          "endMs": 19630
+        },
+        {
+          "text": "knows",
+          "startMs": 19630,
+          "endMs": 19869
+        },
+        {
+          "text": "where",
+          "startMs": 19869,
+          "endMs": 20070
+        },
+        {
+          "text": "to",
+          "startMs": 20070,
+          "endMs": 20150
+        },
+        {
+          "text": "start.",
+          "startMs": 20150,
+          "endMs": 20869
+        },
+        {
+          "text": "That's",
+          "startMs": 21190,
+          "endMs": 21510
+        },
+        {
+          "text": "why",
+          "startMs": 21510,
+          "endMs": 21670
+        },
+        {
+          "text": "we",
+          "startMs": 21670,
+          "endMs": 21790
+        },
+        {
+          "text": "work",
+          "startMs": 21790,
+          "endMs": 22030
+        },
+        {
+          "text": "from",
+          "startMs": 22030,
+          "endMs": 22190
+        },
+        {
+          "text": "a",
+          "startMs": 22190,
+          "endMs": 22270
+        },
+        {
+          "text": "list.",
+          "startMs": 22270,
+          "endMs": 22870
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "owner",
+      "text": "You're very kind. But there must be people worse off than me. Shouldn't you go to them first?",
+      "key": true,
+      "startMs": 23043,
+      "endMs": 29043,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 23043,
+          "endMs": 23283
+        },
+        {
+          "text": "very",
+          "startMs": 23283,
+          "endMs": 23563
+        },
+        {
+          "text": "kind.",
+          "startMs": 23563,
+          "endMs": 24243
+        },
+        {
+          "text": "But",
+          "startMs": 24283,
+          "endMs": 24483
+        },
+        {
+          "text": "there",
+          "startMs": 24483,
+          "endMs": 24643
+        },
+        {
+          "text": "must",
+          "startMs": 24643,
+          "endMs": 25003
+        },
+        {
+          "text": "be",
+          "startMs": 25003,
+          "endMs": 25162
+        },
+        {
+          "text": "people",
+          "startMs": 25162,
+          "endMs": 25602
+        },
+        {
+          "text": "worse",
+          "startMs": 25602,
+          "endMs": 26003
+        },
+        {
+          "text": "off",
+          "startMs": 26003,
+          "endMs": 26323
+        },
+        {
+          "text": "than",
+          "startMs": 26323,
+          "endMs": 26523
+        },
+        {
+          "text": "me.",
+          "startMs": 26523,
+          "endMs": 27203
+        },
+        {
+          "text": "Shouldn't",
+          "startMs": 27283,
+          "endMs": 27723
+        },
+        {
+          "text": "you",
+          "startMs": 27723,
+          "endMs": 27843
+        },
+        {
+          "text": "go",
+          "startMs": 27843,
+          "endMs": 28003
+        },
+        {
+          "text": "to",
+          "startMs": 28003,
+          "endMs": 28083
+        },
+        {
+          "text": "them",
+          "startMs": 28083,
+          "endMs": 28283
+        },
+        {
+          "text": "first?",
+          "startMs": 28283,
+          "endMs": 29043
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "lead",
+      "text": "Every house on this street is getting a crew today. You're not taking anyone's place, I promise.",
+      "startMs": 29083,
+      "endMs": 35363,
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 29083,
+          "endMs": 29603
+        },
+        {
+          "text": "house",
+          "startMs": 29603,
+          "endMs": 29963
+        },
+        {
+          "text": "on",
+          "startMs": 29963,
+          "endMs": 30123
+        },
+        {
+          "text": "this",
+          "startMs": 30123,
+          "endMs": 30323
+        },
+        {
+          "text": "street",
+          "startMs": 30323,
+          "endMs": 30723
+        },
+        {
+          "text": "is",
+          "startMs": 30723,
+          "endMs": 30923
+        },
+        {
+          "text": "getting",
+          "startMs": 30923,
+          "endMs": 31243
+        },
+        {
+          "text": "a",
+          "startMs": 31243,
+          "endMs": 31362
+        },
+        {
+          "text": "crew",
+          "startMs": 31362,
+          "endMs": 31763
+        },
+        {
+          "text": "today.",
+          "startMs": 31763,
+          "endMs": 32123
+        },
+        {
+          "text": "You're",
+          "startMs": 32123,
+          "endMs": 32842
+        },
+        {
+          "text": "not",
+          "startMs": 32842,
+          "endMs": 33002
+        },
+        {
+          "text": "taking",
+          "startMs": 33002,
+          "endMs": 33403
+        },
+        {
+          "text": "anyone's",
+          "startMs": 33443,
+          "endMs": 33963
+        },
+        {
+          "text": "place,",
+          "startMs": 33963,
+          "endMs": 34443
+        },
+        {
+          "text": "I",
+          "startMs": 34483,
+          "endMs": 34683
+        },
+        {
+          "text": "promise.",
+          "startMs": 34683,
+          "endMs": 35363
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "owner",
+      "text": "All right, then. What do you need me to do?",
+      "startMs": 35523,
+      "endMs": 38523,
+      "words": [
+        {
+          "text": "All",
+          "startMs": 35523,
+          "endMs": 35803
+        },
+        {
+          "text": "right,",
+          "startMs": 35803,
+          "endMs": 35963
+        },
+        {
+          "text": "then.",
+          "startMs": 35963,
+          "endMs": 36523
+        },
+        {
+          "text": "What",
+          "startMs": 36763,
+          "endMs": 37203
+        },
+        {
+          "text": "do",
+          "startMs": 37203,
+          "endMs": 37283
+        },
+        {
+          "text": "you",
+          "startMs": 37283,
+          "endMs": 37403
+        },
+        {
+          "text": "need",
+          "startMs": 37403,
+          "endMs": 37603
+        },
+        {
+          "text": "me",
+          "startMs": 37603,
+          "endMs": 37722
+        },
+        {
+          "text": "to",
+          "startMs": 37722,
+          "endMs": 37842
+        },
+        {
+          "text": "do?",
+          "startMs": 37842,
+          "endMs": 38523
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "lead",
+      "text": "Three things. First, let's take pictures of everything before we move it, because your insurance company may ask for them. Second, tell us what matters most to you. Third, let us do the heavy lifting.",
+      "key": true,
+      "startMs": 38523,
+      "endMs": 52442,
+      "words": [
+        {
+          "text": "Three",
+          "startMs": 38523,
+          "endMs": 38963
+        },
+        {
+          "text": "things.",
+          "startMs": 38963,
+          "endMs": 39563
+        },
+        {
+          "text": "First,",
+          "startMs": 39603,
+          "endMs": 40283
+        },
+        {
+          "text": "let's",
+          "startMs": 40283,
+          "endMs": 40603
+        },
+        {
+          "text": "take",
+          "startMs": 40603,
+          "endMs": 40842
+        },
+        {
+          "text": "pictures",
+          "startMs": 40842,
+          "endMs": 41202
+        },
+        {
+          "text": "of",
+          "startMs": 41202,
+          "endMs": 41443
+        },
+        {
+          "text": "everything",
+          "startMs": 41443,
+          "endMs": 42043
+        },
+        {
+          "text": "before",
+          "startMs": 42043,
+          "endMs": 42362
+        },
+        {
+          "text": "we",
+          "startMs": 42362,
+          "endMs": 42483
+        },
+        {
+          "text": "move",
+          "startMs": 42483,
+          "endMs": 42763
+        },
+        {
+          "text": "it,",
+          "startMs": 42763,
+          "endMs": 43123
+        },
+        {
+          "text": "because",
+          "startMs": 43163,
+          "endMs": 43563
+        },
+        {
+          "text": "your",
+          "startMs": 43563,
+          "endMs": 43803
+        },
+        {
+          "text": "insurance",
+          "startMs": 43803,
+          "endMs": 44323
+        },
+        {
+          "text": "company",
+          "startMs": 44323,
+          "endMs": 44723
+        },
+        {
+          "text": "may",
+          "startMs": 44723,
+          "endMs": 45043
+        },
+        {
+          "text": "ask",
+          "startMs": 45043,
+          "endMs": 45363
+        },
+        {
+          "text": "for",
+          "startMs": 45363,
+          "endMs": 45563
+        },
+        {
+          "text": "them.",
+          "startMs": 45563,
+          "endMs": 46123
+        },
+        {
+          "text": "Second,",
+          "startMs": 46283,
+          "endMs": 46963
+        },
+        {
+          "text": "tell",
+          "startMs": 47323,
+          "endMs": 47723
+        },
+        {
+          "text": "us",
+          "startMs": 47723,
+          "endMs": 47883
+        },
+        {
+          "text": "what",
+          "startMs": 47883,
+          "endMs": 48123
+        },
+        {
+          "text": "matters",
+          "startMs": 48123,
+          "endMs": 48563
+        },
+        {
+          "text": "most",
+          "startMs": 48563,
+          "endMs": 48922
+        },
+        {
+          "text": "to",
+          "startMs": 48922,
+          "endMs": 49043
+        },
+        {
+          "text": "you.",
+          "startMs": 49043,
+          "endMs": 49762
+        },
+        {
+          "text": "Third,",
+          "startMs": 49803,
+          "endMs": 50563
+        },
+        {
+          "text": "let",
+          "startMs": 50682,
+          "endMs": 50963
+        },
+        {
+          "text": "us",
+          "startMs": 50963,
+          "endMs": 51123
+        },
+        {
+          "text": "do",
+          "startMs": 51123,
+          "endMs": 51323
+        },
+        {
+          "text": "the",
+          "startMs": 51323,
+          "endMs": 51483
+        },
+        {
+          "text": "heavy",
+          "startMs": 51483,
+          "endMs": 51842
+        },
+        {
+          "text": "lifting.",
+          "startMs": 51842,
+          "endMs": 52442
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "helper",
+      "text": "Anything soft that's been soaking for days, like the carpet and the couch, probably has to go. There's mold growing already.",
+      "startMs": 52483,
+      "endMs": 60243,
+      "words": [
+        {
+          "text": "Anything",
+          "startMs": 52483,
+          "endMs": 52923
+        },
+        {
+          "text": "soft",
+          "startMs": 52923,
+          "endMs": 53403
+        },
+        {
+          "text": "that's",
+          "startMs": 53403,
+          "endMs": 53643
+        },
+        {
+          "text": "been",
+          "startMs": 53643,
+          "endMs": 53843
+        },
+        {
+          "text": "soaking",
+          "startMs": 53843,
+          "endMs": 54323
+        },
+        {
+          "text": "for",
+          "startMs": 54323,
+          "endMs": 54482
+        },
+        {
+          "text": "days,",
+          "startMs": 54482,
+          "endMs": 55123
+        },
+        {
+          "text": "like",
+          "startMs": 55242,
+          "endMs": 55483
+        },
+        {
+          "text": "the",
+          "startMs": 55483,
+          "endMs": 55603
+        },
+        {
+          "text": "carpet",
+          "startMs": 55603,
+          "endMs": 56163
+        },
+        {
+          "text": "and",
+          "startMs": 56163,
+          "endMs": 56322
+        },
+        {
+          "text": "the",
+          "startMs": 56322,
+          "endMs": 56442
+        },
+        {
+          "text": "couch,",
+          "startMs": 56442,
+          "endMs": 57243
+        },
+        {
+          "text": "probably",
+          "startMs": 57283,
+          "endMs": 57683
+        },
+        {
+          "text": "has",
+          "startMs": 57683,
+          "endMs": 57883
+        },
+        {
+          "text": "to",
+          "startMs": 57883,
+          "endMs": 58003
+        },
+        {
+          "text": "go.",
+          "startMs": 58003,
+          "endMs": 58563
+        },
+        {
+          "text": "There's",
+          "startMs": 58643,
+          "endMs": 59003
+        },
+        {
+          "text": "mold",
+          "startMs": 59003,
+          "endMs": 59323
+        },
+        {
+          "text": "growing",
+          "startMs": 59323,
+          "endMs": 59683
+        },
+        {
+          "text": "already.",
+          "startMs": 59683,
+          "endMs": 60243
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "owner",
+      "text": "The couch I can live without. But that box in the corner has my wedding photos in it. Is there any hope for them?",
+      "direction": "sad",
+      "startMs": 60417,
+      "endMs": 67217,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 60417,
+          "endMs": 60577
+        },
+        {
+          "text": "couch",
+          "startMs": 60577,
+          "endMs": 60897
+        },
+        {
+          "text": "I",
+          "startMs": 60897,
+          "endMs": 61017
+        },
+        {
+          "text": "can",
+          "startMs": 61017,
+          "endMs": 61177
+        },
+        {
+          "text": "live",
+          "startMs": 61177,
+          "endMs": 61337
+        },
+        {
+          "text": "without.",
+          "startMs": 61337,
+          "endMs": 62177
+        },
+        {
+          "text": "But",
+          "startMs": 62417,
+          "endMs": 62616
+        },
+        {
+          "text": "that",
+          "startMs": 62616,
+          "endMs": 62897
+        },
+        {
+          "text": "box",
+          "startMs": 62897,
+          "endMs": 63217
+        },
+        {
+          "text": "in",
+          "startMs": 63217,
+          "endMs": 63337
+        },
+        {
+          "text": "the",
+          "startMs": 63337,
+          "endMs": 63457
+        },
+        {
+          "text": "corner",
+          "startMs": 63457,
+          "endMs": 63897
+        },
+        {
+          "text": "has",
+          "startMs": 63897,
+          "endMs": 64096
+        },
+        {
+          "text": "my",
+          "startMs": 64096,
+          "endMs": 64297
+        },
+        {
+          "text": "wedding",
+          "startMs": 64297,
+          "endMs": 64737
+        },
+        {
+          "text": "photos",
+          "startMs": 64737,
+          "endMs": 65137
+        },
+        {
+          "text": "in",
+          "startMs": 65137,
+          "endMs": 65257
+        },
+        {
+          "text": "it.",
+          "startMs": 65257,
+          "endMs": 65537
+        },
+        {
+          "text": "Is",
+          "startMs": 65777,
+          "endMs": 66017
+        },
+        {
+          "text": "there",
+          "startMs": 66017,
+          "endMs": 66257
+        },
+        {
+          "text": "any",
+          "startMs": 66257,
+          "endMs": 66457
+        },
+        {
+          "text": "hope",
+          "startMs": 66457,
+          "endMs": 66697
+        },
+        {
+          "text": "for",
+          "startMs": 66697,
+          "endMs": 66817
+        },
+        {
+          "text": "them?",
+          "startMs": 66817,
+          "endMs": 67217
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "helper",
+      "text": "There might be. Don't try to pull them apart while they're stuck together. My aunt saved hers by rinsing them gently and laying them flat to dry.",
+      "key": true,
+      "startMs": 67177,
+      "endMs": 75417,
+      "words": [
+        {
+          "text": "There",
+          "startMs": 67177,
+          "endMs": 67417
+        },
+        {
+          "text": "might",
+          "startMs": 67417,
+          "endMs": 67617
+        },
+        {
+          "text": "be.",
+          "startMs": 67617,
+          "endMs": 67977
+        },
+        {
+          "text": "Don't",
+          "startMs": 68417,
+          "endMs": 68657
+        },
+        {
+          "text": "try",
+          "startMs": 68657,
+          "endMs": 68777
+        },
+        {
+          "text": "to",
+          "startMs": 68777,
+          "endMs": 68857
+        },
+        {
+          "text": "pull",
+          "startMs": 68857,
+          "endMs": 69017
+        },
+        {
+          "text": "them",
+          "startMs": 69017,
+          "endMs": 69176
+        },
+        {
+          "text": "apart",
+          "startMs": 69176,
+          "endMs": 69456
+        },
+        {
+          "text": "while",
+          "startMs": 69456,
+          "endMs": 69817
+        },
+        {
+          "text": "they're",
+          "startMs": 69897,
+          "endMs": 70417
+        },
+        {
+          "text": "stuck",
+          "startMs": 70417,
+          "endMs": 70616
+        },
+        {
+          "text": "together.",
+          "startMs": 70616,
+          "endMs": 70936
+        },
+        {
+          "text": "My",
+          "startMs": 70976,
+          "endMs": 71297
+        },
+        {
+          "text": "aunt",
+          "startMs": 71297,
+          "endMs": 71457
+        },
+        {
+          "text": "saved",
+          "startMs": 71457,
+          "endMs": 71737
+        },
+        {
+          "text": "hers",
+          "startMs": 71737,
+          "endMs": 72217
+        },
+        {
+          "text": "by",
+          "startMs": 72217,
+          "endMs": 72457
+        },
+        {
+          "text": "rinsing",
+          "startMs": 72457,
+          "endMs": 72817
+        },
+        {
+          "text": "them",
+          "startMs": 72817,
+          "endMs": 73017
+        },
+        {
+          "text": "gently",
+          "startMs": 73017,
+          "endMs": 73577
+        },
+        {
+          "text": "and",
+          "startMs": 73577,
+          "endMs": 73897
+        },
+        {
+          "text": "laying",
+          "startMs": 73897,
+          "endMs": 74177
+        },
+        {
+          "text": "them",
+          "startMs": 74177,
+          "endMs": 74377
+        },
+        {
+          "text": "flat",
+          "startMs": 74377,
+          "endMs": 74657
+        },
+        {
+          "text": "to",
+          "startMs": 74657,
+          "endMs": 74817
+        },
+        {
+          "text": "dry.",
+          "startMs": 74817,
+          "endMs": 75417
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "owner",
+      "text": "I can't tell you how much that means to me. Could I work on those while you two do the rest?",
+      "key": true,
+      "startMs": 75510,
+      "endMs": 80590,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 75510,
+          "endMs": 75670
+        },
+        {
+          "text": "can't",
+          "startMs": 75670,
+          "endMs": 76030
+        },
+        {
+          "text": "tell",
+          "startMs": 76030,
+          "endMs": 76230
+        },
+        {
+          "text": "you",
+          "startMs": 76230,
+          "endMs": 76350
+        },
+        {
+          "text": "how",
+          "startMs": 76350,
+          "endMs": 76590
+        },
+        {
+          "text": "much",
+          "startMs": 76590,
+          "endMs": 76790
+        },
+        {
+          "text": "that",
+          "startMs": 76790,
+          "endMs": 76990
+        },
+        {
+          "text": "means",
+          "startMs": 76990,
+          "endMs": 77230
+        },
+        {
+          "text": "to",
+          "startMs": 77230,
+          "endMs": 77350
+        },
+        {
+          "text": "me.",
+          "startMs": 77350,
+          "endMs": 77910
+        },
+        {
+          "text": "Could",
+          "startMs": 77950,
+          "endMs": 78229
+        },
+        {
+          "text": "I",
+          "startMs": 78229,
+          "endMs": 78310
+        },
+        {
+          "text": "work",
+          "startMs": 78310,
+          "endMs": 78550
+        },
+        {
+          "text": "on",
+          "startMs": 78550,
+          "endMs": 78709
+        },
+        {
+          "text": "those",
+          "startMs": 78709,
+          "endMs": 79030
+        },
+        {
+          "text": "while",
+          "startMs": 79030,
+          "endMs": 79269
+        },
+        {
+          "text": "you",
+          "startMs": 79269,
+          "endMs": 79470
+        },
+        {
+          "text": "two",
+          "startMs": 79470,
+          "endMs": 79710
+        },
+        {
+          "text": "do",
+          "startMs": 79710,
+          "endMs": 79870
+        },
+        {
+          "text": "the",
+          "startMs": 79870,
+          "endMs": 79990
+        },
+        {
+          "text": "rest?",
+          "startMs": 79990,
+          "endMs": 80590
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "lead",
+      "text": "That's a perfect job for you. Here are some gloves and a mask. And please throw out any food the water touched, even if it's in a jar.",
+      "startMs": 80790,
+      "endMs": 90230,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 80790,
+          "endMs": 81190
+        },
+        {
+          "text": "a",
+          "startMs": 81190,
+          "endMs": 81310
+        },
+        {
+          "text": "perfect",
+          "startMs": 81310,
+          "endMs": 81790
+        },
+        {
+          "text": "job",
+          "startMs": 81790,
+          "endMs": 82110
+        },
+        {
+          "text": "for",
+          "startMs": 82110,
+          "endMs": 82310
+        },
+        {
+          "text": "you.",
+          "startMs": 82310,
+          "endMs": 82870
+        },
+        {
+          "text": "Here",
+          "startMs": 82910,
+          "endMs": 83310
+        },
+        {
+          "text": "are",
+          "startMs": 83310,
+          "endMs": 83469
+        },
+        {
+          "text": "some",
+          "startMs": 83469,
+          "endMs": 83670
+        },
+        {
+          "text": "gloves",
+          "startMs": 83670,
+          "endMs": 84230
+        },
+        {
+          "text": "and",
+          "startMs": 84230,
+          "endMs": 84469
+        },
+        {
+          "text": "a",
+          "startMs": 84469,
+          "endMs": 84549
+        },
+        {
+          "text": "mask.",
+          "startMs": 84549,
+          "endMs": 85430
+        },
+        {
+          "text": "And",
+          "startMs": 85430,
+          "endMs": 85710
+        },
+        {
+          "text": "please",
+          "startMs": 85710,
+          "endMs": 86150
+        },
+        {
+          "text": "throw",
+          "startMs": 86150,
+          "endMs": 86430
+        },
+        {
+          "text": "out",
+          "startMs": 86430,
+          "endMs": 86630
+        },
+        {
+          "text": "any",
+          "startMs": 86670,
+          "endMs": 86990
+        },
+        {
+          "text": "food",
+          "startMs": 86990,
+          "endMs": 87390
+        },
+        {
+          "text": "the",
+          "startMs": 87390,
+          "endMs": 87550
+        },
+        {
+          "text": "water",
+          "startMs": 87550,
+          "endMs": 87950
+        },
+        {
+          "text": "touched,",
+          "startMs": 87950,
+          "endMs": 88550
+        },
+        {
+          "text": "even",
+          "startMs": 88669,
+          "endMs": 89029
+        },
+        {
+          "text": "if",
+          "startMs": 89029,
+          "endMs": 89150
+        },
+        {
+          "text": "it's",
+          "startMs": 89150,
+          "endMs": 89349
+        },
+        {
+          "text": "in",
+          "startMs": 89349,
+          "endMs": 89430
+        },
+        {
+          "text": "a",
+          "startMs": 89430,
+          "endMs": 89550
+        },
+        {
+          "text": "jar.",
+          "startMs": 89550,
+          "endMs": 90230
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "owner",
+      "text": "Even my homemade peach jam? I made that with my granddaughter.",
+      "startMs": 90230,
+      "endMs": 94630,
+      "words": [
+        {
+          "text": "Even",
+          "startMs": 90230,
+          "endMs": 90630
+        },
+        {
+          "text": "my",
+          "startMs": 90630,
+          "endMs": 90830
+        },
+        {
+          "text": "homemade",
+          "startMs": 90830,
+          "endMs": 91350
+        },
+        {
+          "text": "peach",
+          "startMs": 91350,
+          "endMs": 91710
+        },
+        {
+          "text": "jam?",
+          "startMs": 91710,
+          "endMs": 92350
+        },
+        {
+          "text": "I",
+          "startMs": 92469,
+          "endMs": 92790
+        },
+        {
+          "text": "made",
+          "startMs": 92790,
+          "endMs": 92989
+        },
+        {
+          "text": "that",
+          "startMs": 92989,
+          "endMs": 93230
+        },
+        {
+          "text": "with",
+          "startMs": 93230,
+          "endMs": 93430
+        },
+        {
+          "text": "my",
+          "startMs": 93430,
+          "endMs": 93589
+        },
+        {
+          "text": "granddaughter.",
+          "startMs": 93589,
+          "endMs": 94630
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "helper",
+      "text": "I'm afraid so. But peaches come back every summer.",
+      "direction": "laughing",
+      "startMs": 94590,
+      "endMs": 98070,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 94590,
+          "endMs": 94830
+        },
+        {
+          "text": "afraid",
+          "startMs": 94830,
+          "endMs": 95190
+        },
+        {
+          "text": "so.",
+          "startMs": 95190,
+          "endMs": 95830
+        },
+        {
+          "text": "But",
+          "startMs": 95910,
+          "endMs": 96190
+        },
+        {
+          "text": "peaches",
+          "startMs": 96190,
+          "endMs": 96589
+        },
+        {
+          "text": "come",
+          "startMs": 96589,
+          "endMs": 96830
+        },
+        {
+          "text": "back",
+          "startMs": 96830,
+          "endMs": 97110
+        },
+        {
+          "text": "every",
+          "startMs": 97110,
+          "endMs": 97429
+        },
+        {
+          "text": "summer.",
+          "startMs": 97429,
+          "endMs": 98070
+        }
+      ]
+    },
+    {
+      "id": "l15",
+      "speakerId": "owner",
+      "text": "You're right. Tell you what, next August you're both coming over, and we'll make a new batch together.",
+      "key": true,
+      "startMs": 98137,
+      "endMs": 104977,
+      "words": [
+        {
+          "text": "You're",
+          "startMs": 98137,
+          "endMs": 98497
+        },
+        {
+          "text": "right.",
+          "startMs": 98497,
+          "endMs": 99177
+        },
+        {
+          "text": "Tell",
+          "startMs": 99377,
+          "endMs": 99657
+        },
+        {
+          "text": "you",
+          "startMs": 99657,
+          "endMs": 99857
+        },
+        {
+          "text": "what,",
+          "startMs": 99857,
+          "endMs": 100456
+        },
+        {
+          "text": "next",
+          "startMs": 100537,
+          "endMs": 101016
+        },
+        {
+          "text": "August",
+          "startMs": 101016,
+          "endMs": 101416
+        },
+        {
+          "text": "you're",
+          "startMs": 101416,
+          "endMs": 101657
+        },
+        {
+          "text": "both",
+          "startMs": 101657,
+          "endMs": 101936
+        },
+        {
+          "text": "coming",
+          "startMs": 101936,
+          "endMs": 102217
+        },
+        {
+          "text": "over,",
+          "startMs": 102217,
+          "endMs": 102737
+        },
+        {
+          "text": "and",
+          "startMs": 102737,
+          "endMs": 103057
+        },
+        {
+          "text": "we'll",
+          "startMs": 103057,
+          "endMs": 103297
+        },
+        {
+          "text": "make",
+          "startMs": 103297,
+          "endMs": 103497
+        },
+        {
+          "text": "a",
+          "startMs": 103497,
+          "endMs": 103577
+        },
+        {
+          "text": "new",
+          "startMs": 103577,
+          "endMs": 103857
+        },
+        {
+          "text": "batch",
+          "startMs": 103857,
+          "endMs": 104177
+        },
+        {
+          "text": "together.",
+          "startMs": 104177,
+          "endMs": 104977
+        }
+      ]
+    },
+    {
+      "id": "l16",
+      "speakerId": "lead",
+      "text": "Deal. Now, let's get this carpet out of here before lunch.",
+      "startMs": 104897,
+      "endMs": 108897,
+      "words": [
+        {
+          "text": "Deal.",
+          "startMs": 104897,
+          "endMs": 105537
+        },
+        {
+          "text": "Now,",
+          "startMs": 105777,
+          "endMs": 106137
+        },
+        {
+          "text": "let's",
+          "startMs": 106137,
+          "endMs": 106457
+        },
+        {
+          "text": "get",
+          "startMs": 106457,
+          "endMs": 106577
+        },
+        {
+          "text": "this",
+          "startMs": 106577,
+          "endMs": 106777
+        },
+        {
+          "text": "carpet",
+          "startMs": 106777,
+          "endMs": 107136
+        },
+        {
+          "text": "out",
+          "startMs": 107136,
+          "endMs": 107256
+        },
+        {
+          "text": "of",
+          "startMs": 107256,
+          "endMs": 107377
+        },
+        {
+          "text": "here",
+          "startMs": 107377,
+          "endMs": 107616
+        },
+        {
+          "text": "before",
+          "startMs": 107616,
+          "endMs": 108136
+        },
+        {
+          "text": "lunch.",
+          "startMs": 108136,
+          "endMs": 108897
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Accept help gracefully",
+    "Organize a job into clear steps",
+    "Talk about loss with kindness"
+  ],
+  "preListening": [
+    "Is it easy or hard for you to accept help? Why?",
+    "If your home were flooded, what would you save first?"
+  ],
+  "opinions": [
+    "It's harder to receive help than to give it.",
+    "Photos are more valuable than furniture.",
+    "Communities become closer after a disaster."
+  ],
+  "vocabulary": [
+    {
+      "term": "crew",
+      "meaning": "A group of people who work together.",
+      "example": "We're with the volunteer cleanup crew.",
+      "kind": "word"
+    },
+    {
+      "term": "electrician",
+      "meaning": "A person who repairs electrical systems.",
+      "example": "Yes, the electrician was here yesterday and shut everything off.",
+      "kind": "word"
+    },
+    {
+      "term": "soaking",
+      "meaning": "Sitting in water; very wet.",
+      "example": "Anything soft that's been soaking for days, like the carpet and the couch, probably has to go.",
+      "kind": "word"
+    },
+    {
+      "term": "carpet",
+      "meaning": "A thick, soft floor covering.",
+      "example": "Anything soft that's been soaking for days, like the carpet and the couch, probably has to go.",
+      "kind": "word"
+    },
+    {
+      "term": "mold",
+      "meaning": "Something gray or green that grows on wet things.",
+      "example": "There's mold growing already.",
+      "kind": "word"
+    },
+    {
+      "term": "rinsing",
+      "meaning": "Washing with clean water only.",
+      "example": "My aunt saved hers by rinsing them gently and laying them flat to dry.",
+      "kind": "word"
+    },
+    {
+      "term": "laying them flat",
+      "meaning": "Putting them down so they don't bend.",
+      "example": "My aunt saved hers by rinsing them gently and laying them flat to dry.",
+      "kind": "phrase"
+    },
+    {
+      "term": "gloves",
+      "meaning": "Clothes for your hands.",
+      "example": "Here are some gloves and a mask.",
+      "kind": "word"
+    },
+    {
+      "term": "throw out",
+      "meaning": "Put in the trash.",
+      "example": "And please throw out any food the water touched, even if it's in a jar.",
+      "kind": "phrase"
+    },
+    {
+      "term": "batch",
+      "meaning": "An amount of food made at one time.",
+      "example": "Tell you what, next August you're both coming over, and we'll make a new batch together.",
+      "kind": "word"
+    },
+    {
+      "term": "worse off",
+      "meaning": "In a more difficult situation.",
+      "example": "But there must be people worse off than me.",
+      "kind": "idiom"
+    },
+    {
+      "term": "the heavy lifting",
+      "meaning": "The hardest part of the work.",
+      "example": "Third, let us do the heavy lifting.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why does Marlene hesitate to accept help?",
+      "choices": [
+        "She doesn't trust volunteers",
+        "She thinks others need it more",
+        "She wants to work alone",
+        "She has already finished"
+      ],
+      "answer": 1,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "Why do they take pictures first?",
+      "choices": [
+        "For the newspaper",
+        "To sell the furniture",
+        "The insurance company may want them",
+        "To remember the house"
+      ],
+      "answer": 2,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What advice does Joy give about the wedding photos?",
+      "choices": [
+        "Put them in the oven",
+        "Throw them away",
+        "Leave them in the box",
+        "Don't pull them apart while they're stuck"
+      ],
+      "answer": 3,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "What does Marlene invite them to do?",
+      "choices": [
+        "Make jam next August",
+        "Stay for lunch",
+        "Buy her a couch",
+        "Meet her electrician"
+      ],
+      "answer": 0,
+      "lineId": "l15"
+    },
+    {
+      "id": "q5",
+      "question": "A volunteer says, \"You're not taking anyone's place, I promise.\" How can you accept warmly?",
+      "choices": [
+        "All right, then. What do you need me to do?",
+        "Then why did you come so late?",
+        "I promise to take your place."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "A small change of word order",
+      "body": "\"The couch I can live without\" puts the couch first for emphasis. It means she can live without the couch, but not without the photos.",
+      "lineId": "l9"
+    },
+    {
+      "title": "Food and floodwater",
+      "body": "Health officials say to throw away food that has touched floodwater. Wear gloves and a mask when you clean up mold.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Thank someone in a deeper way: \"I can't tell you how much that means to me.\"",
+    "Organize a task out loud: \"Three things. First… Second… Third…\""
+  ],
+  "retell": {
+    "prompt": "Tell your granddaughter about the volunteers who came.",
+    "keyPoints": [
+      "take pictures for the insurance company",
+      "the couch and carpet have to go",
+      "save the wedding photos",
+      "make a new batch of jam next August"
+    ]
+  },
+  "investigation": [
+    "Find a volunteer group near you that helps after disasters.",
+    "Look up how to protect family photos from water."
+  ],
+  "related": [
+    "caring-for-a-parent",
+    "home-insurance-claim"
+  ],
+  "durationMs": 108747
+}

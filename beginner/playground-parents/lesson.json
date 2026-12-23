@@ -1,0 +1,796 @@
+{
+  "id": "playground-parents",
+  "title": "Which One Is Yours?",
+  "level": "beginner",
+  "topicId": "family-kids",
+  "summary": "Two parents start a friendly chat while their children play.",
+  "sceneKey": "park_bench",
+  "scene": {
+    "description": "A bench next to the swings on a sunny afternoon."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "hana",
+      "name": "Hana",
+      "voice": "en-US-JennyNeural",
+      "role": "Mother"
+    },
+    {
+      "id": "luis",
+      "name": "Luis",
+      "voice": "en-US-GuyNeural",
+      "role": "Father"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "luis",
+      "text": "Hi there. Is anyone sitting here?",
+      "startMs": 30,
+      "endMs": 2150,
+      "words": [
+        {
+          "text": "Hi",
+          "startMs": 30,
+          "endMs": 190
+        },
+        {
+          "text": "there.",
+          "startMs": 190,
+          "endMs": 750
+        },
+        {
+          "text": "Is",
+          "startMs": 910,
+          "endMs": 1070
+        },
+        {
+          "text": "anyone",
+          "startMs": 1070,
+          "endMs": 1430
+        },
+        {
+          "text": "sitting",
+          "startMs": 1430,
+          "endMs": 1670
+        },
+        {
+          "text": "here?",
+          "startMs": 1670,
+          "endMs": 2150
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "hana",
+      "text": "No, go ahead. Which one is yours?",
+      "key": true,
+      "startMs": 2580,
+      "endMs": 5700,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 2580,
+          "endMs": 3420
+        },
+        {
+          "text": "go",
+          "startMs": 3500,
+          "endMs": 3740
+        },
+        {
+          "text": "ahead.",
+          "startMs": 3740,
+          "endMs": 4340
+        },
+        {
+          "text": "Which",
+          "startMs": 4540,
+          "endMs": 4859
+        },
+        {
+          "text": "one",
+          "startMs": 4859,
+          "endMs": 5019
+        },
+        {
+          "text": "is",
+          "startMs": 5019,
+          "endMs": 5100
+        },
+        {
+          "text": "yours?",
+          "startMs": 5100,
+          "endMs": 5700
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "luis",
+      "text": "The girl on the swing, in the yellow hat. And yours?",
+      "startMs": 6330,
+      "endMs": 9490,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 6330,
+          "endMs": 6490
+        },
+        {
+          "text": "girl",
+          "startMs": 6490,
+          "endMs": 6690
+        },
+        {
+          "text": "on",
+          "startMs": 6690,
+          "endMs": 6770
+        },
+        {
+          "text": "the",
+          "startMs": 6770,
+          "endMs": 6890
+        },
+        {
+          "text": "swing,",
+          "startMs": 6890,
+          "endMs": 7450
+        },
+        {
+          "text": "in",
+          "startMs": 7610,
+          "endMs": 7770
+        },
+        {
+          "text": "the",
+          "startMs": 7770,
+          "endMs": 7890
+        },
+        {
+          "text": "yellow",
+          "startMs": 7890,
+          "endMs": 8170
+        },
+        {
+          "text": "hat.",
+          "startMs": 8170,
+          "endMs": 8570
+        },
+        {
+          "text": "And",
+          "startMs": 8890,
+          "endMs": 9050
+        },
+        {
+          "text": "yours?",
+          "startMs": 9050,
+          "endMs": 9490
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "hana",
+      "text": "The boy in the sandbox. How old is she?",
+      "key": true,
+      "startMs": 10080,
+      "endMs": 12479,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 10080,
+          "endMs": 10240
+        },
+        {
+          "text": "boy",
+          "startMs": 10240,
+          "endMs": 10400
+        },
+        {
+          "text": "in",
+          "startMs": 10400,
+          "endMs": 10480
+        },
+        {
+          "text": "the",
+          "startMs": 10480,
+          "endMs": 10600
+        },
+        {
+          "text": "sandbox.",
+          "startMs": 10600,
+          "endMs": 11240
+        },
+        {
+          "text": "How",
+          "startMs": 11640,
+          "endMs": 11840
+        },
+        {
+          "text": "old",
+          "startMs": 11840,
+          "endMs": 12000
+        },
+        {
+          "text": "is",
+          "startMs": 12000,
+          "endMs": 12079
+        },
+        {
+          "text": "she?",
+          "startMs": 12079,
+          "endMs": 12479
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "luis",
+      "text": "She's four. Her name is Camila. How about your son?",
+      "startMs": 13030,
+      "endMs": 16309,
+      "words": [
+        {
+          "text": "She's",
+          "startMs": 13030,
+          "endMs": 13310
+        },
+        {
+          "text": "four.",
+          "startMs": 13310,
+          "endMs": 13910
+        },
+        {
+          "text": "Her",
+          "startMs": 13910,
+          "endMs": 14070
+        },
+        {
+          "text": "name",
+          "startMs": 14070,
+          "endMs": 14310
+        },
+        {
+          "text": "is",
+          "startMs": 14310,
+          "endMs": 14470
+        },
+        {
+          "text": "Camila.",
+          "startMs": 14470,
+          "endMs": 15230
+        },
+        {
+          "text": "How",
+          "startMs": 15309,
+          "endMs": 15510
+        },
+        {
+          "text": "about",
+          "startMs": 15510,
+          "endMs": 15710
+        },
+        {
+          "text": "your",
+          "startMs": 15710,
+          "endMs": 15869
+        },
+        {
+          "text": "son?",
+          "startMs": 15869,
+          "endMs": 16309
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "hana",
+      "text": "He's almost four. His name is Kenji. Do you live nearby?",
+      "startMs": 16913,
+      "endMs": 20993,
+      "words": [
+        {
+          "text": "He's",
+          "startMs": 16913,
+          "endMs": 17073
+        },
+        {
+          "text": "almost",
+          "startMs": 17073,
+          "endMs": 17473
+        },
+        {
+          "text": "four.",
+          "startMs": 17473,
+          "endMs": 18113
+        },
+        {
+          "text": "His",
+          "startMs": 18313,
+          "endMs": 18593
+        },
+        {
+          "text": "name",
+          "startMs": 18593,
+          "endMs": 18833
+        },
+        {
+          "text": "is",
+          "startMs": 18833,
+          "endMs": 18993
+        },
+        {
+          "text": "Kenji.",
+          "startMs": 18993,
+          "endMs": 19393
+        },
+        {
+          "text": "Do",
+          "startMs": 19872,
+          "endMs": 20033
+        },
+        {
+          "text": "you",
+          "startMs": 20033,
+          "endMs": 20153
+        },
+        {
+          "text": "live",
+          "startMs": 20153,
+          "endMs": 20352
+        },
+        {
+          "text": "nearby?",
+          "startMs": 20352,
+          "endMs": 20993
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "luis",
+      "text": "Yes, just around the corner. We come here every Sunday.",
+      "key": true,
+      "startMs": 21463,
+      "endMs": 24623,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 21463,
+          "endMs": 22063
+        },
+        {
+          "text": "just",
+          "startMs": 22063,
+          "endMs": 22303
+        },
+        {
+          "text": "around",
+          "startMs": 22303,
+          "endMs": 22543
+        },
+        {
+          "text": "the",
+          "startMs": 22543,
+          "endMs": 22663
+        },
+        {
+          "text": "corner.",
+          "startMs": 22663,
+          "endMs": 23103
+        },
+        {
+          "text": "We",
+          "startMs": 23183,
+          "endMs": 23423
+        },
+        {
+          "text": "come",
+          "startMs": 23423,
+          "endMs": 23663
+        },
+        {
+          "text": "here",
+          "startMs": 23663,
+          "endMs": 23862
+        },
+        {
+          "text": "every",
+          "startMs": 23862,
+          "endMs": 24183
+        },
+        {
+          "text": "Sunday.",
+          "startMs": 24183,
+          "endMs": 24623
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "hana",
+      "text": "So do we! It's nice to meet another family.",
+      "startMs": 25213,
+      "endMs": 27972,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 25213,
+          "endMs": 25453
+        },
+        {
+          "text": "do",
+          "startMs": 25453,
+          "endMs": 25573
+        },
+        {
+          "text": "we!",
+          "startMs": 25573,
+          "endMs": 25973
+        },
+        {
+          "text": "It's",
+          "startMs": 26133,
+          "endMs": 26413
+        },
+        {
+          "text": "nice",
+          "startMs": 26413,
+          "endMs": 26693
+        },
+        {
+          "text": "to",
+          "startMs": 26693,
+          "endMs": 26813
+        },
+        {
+          "text": "meet",
+          "startMs": 26813,
+          "endMs": 26973
+        },
+        {
+          "text": "another",
+          "startMs": 26973,
+          "endMs": 27293
+        },
+        {
+          "text": "family.",
+          "startMs": 27293,
+          "endMs": 27972
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "luis",
+      "text": "Look, they're already sharing a shovel.",
+      "startMs": 28430,
+      "endMs": 30550,
+      "words": [
+        {
+          "text": "Look,",
+          "startMs": 28430,
+          "endMs": 28870
+        },
+        {
+          "text": "they're",
+          "startMs": 28950,
+          "endMs": 29230
+        },
+        {
+          "text": "already",
+          "startMs": 29230,
+          "endMs": 29510
+        },
+        {
+          "text": "sharing",
+          "startMs": 29510,
+          "endMs": 29830
+        },
+        {
+          "text": "a",
+          "startMs": 29830,
+          "endMs": 29870
+        },
+        {
+          "text": "shovel.",
+          "startMs": 29870,
+          "endMs": 30550
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "hana",
+      "text": "Wow. He never shares with his sister!",
+      "direction": "laughing",
+      "startMs": 30980,
+      "endMs": 34140,
+      "words": [
+        {
+          "text": "Wow.",
+          "startMs": 30980,
+          "endMs": 31940
+        },
+        {
+          "text": "He",
+          "startMs": 32220,
+          "endMs": 32500
+        },
+        {
+          "text": "never",
+          "startMs": 32500,
+          "endMs": 32820
+        },
+        {
+          "text": "shares",
+          "startMs": 32820,
+          "endMs": 33140
+        },
+        {
+          "text": "with",
+          "startMs": 33140,
+          "endMs": 33299
+        },
+        {
+          "text": "his",
+          "startMs": 33299,
+          "endMs": 33419
+        },
+        {
+          "text": "sister!",
+          "startMs": 33419,
+          "endMs": 34140
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "luis",
+      "text": "Would you like to meet here again next Sunday?",
+      "key": true,
+      "startMs": 34597,
+      "endMs": 36317,
+      "words": [
+        {
+          "text": "Would",
+          "startMs": 34597,
+          "endMs": 34837
+        },
+        {
+          "text": "you",
+          "startMs": 34837,
+          "endMs": 34957
+        },
+        {
+          "text": "like",
+          "startMs": 34957,
+          "endMs": 35117
+        },
+        {
+          "text": "to",
+          "startMs": 35117,
+          "endMs": 35197
+        },
+        {
+          "text": "meet",
+          "startMs": 35197,
+          "endMs": 35357
+        },
+        {
+          "text": "here",
+          "startMs": 35357,
+          "endMs": 35517
+        },
+        {
+          "text": "again",
+          "startMs": 35517,
+          "endMs": 35717
+        },
+        {
+          "text": "next",
+          "startMs": 35717,
+          "endMs": 35877
+        },
+        {
+          "text": "Sunday?",
+          "startMs": 35877,
+          "endMs": 36317
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "hana",
+      "text": "We'd love to. I'll bring some snacks.",
+      "key": true,
+      "startMs": 36967,
+      "endMs": 39007,
+      "words": [
+        {
+          "text": "We'd",
+          "startMs": 36967,
+          "endMs": 37167
+        },
+        {
+          "text": "love",
+          "startMs": 37167,
+          "endMs": 37367
+        },
+        {
+          "text": "to.",
+          "startMs": 37367,
+          "endMs": 37887
+        },
+        {
+          "text": "I'll",
+          "startMs": 37927,
+          "endMs": 38087
+        },
+        {
+          "text": "bring",
+          "startMs": 38087,
+          "endMs": 38287
+        },
+        {
+          "text": "some",
+          "startMs": 38287,
+          "endMs": 38447
+        },
+        {
+          "text": "snacks.",
+          "startMs": 38447,
+          "endMs": 39007
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Start a chat with another parent",
+    "Point someone out by clothes or place",
+    "Make a simple plan to meet again"
+  ],
+  "preListening": [
+    "Where do you meet new people in your town?",
+    "What is a good first question to ask a stranger?"
+  ],
+  "opinions": [
+    "Parks are good places to make friends.",
+    "It's easier for children to make friends than for adults.",
+    "Parents talk too much about their children."
+  ],
+  "vocabulary": [
+    {
+      "term": "swing",
+      "meaning": "A seat on ropes or chains that moves back and forth.",
+      "example": "The girl on the swing, in the yellow hat.",
+      "kind": "word"
+    },
+    {
+      "term": "sandbox",
+      "meaning": "A box of sand where children play.",
+      "example": "The boy in the sandbox.",
+      "kind": "word"
+    },
+    {
+      "term": "nearby",
+      "meaning": "Not far away.",
+      "example": "Do you live nearby?",
+      "kind": "word"
+    },
+    {
+      "term": "sharing",
+      "meaning": "Using something together.",
+      "example": "Look, they're already sharing a shovel.",
+      "kind": "word"
+    },
+    {
+      "term": "shovel",
+      "meaning": "A tool for digging.",
+      "example": "Look, they're already sharing a shovel.",
+      "kind": "word"
+    },
+    {
+      "term": "snacks",
+      "meaning": "Small things to eat between meals.",
+      "example": "I'll bring some snacks.",
+      "kind": "word"
+    },
+    {
+      "term": "go ahead",
+      "meaning": "Please do it; it's okay.",
+      "example": "No, go ahead.",
+      "kind": "idiom"
+    },
+    {
+      "term": "around the corner",
+      "meaning": "Very close.",
+      "example": "Yes, just around the corner.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What is Camila wearing?",
+      "choices": [
+        "A blue coat",
+        "A red dress",
+        "A yellow hat",
+        "New shoes"
+      ],
+      "answer": 2,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "Where does Luis live?",
+      "choices": [
+        "In another city",
+        "Next to the school",
+        "Far away",
+        "Very near the park"
+      ],
+      "answer": 3,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "What will Hana bring next Sunday?",
+      "choices": [
+        "Snacks",
+        "A shovel",
+        "Her sister",
+        "A hat"
+      ],
+      "answer": 0,
+      "lineId": "l12"
+    },
+    {
+      "id": "q4",
+      "question": "Another parent asks, \"Which one is yours?\" What's a friendly answer?",
+      "choices": [
+        "Yes, I have one.",
+        "The girl on the swing. And yours?",
+        "This bench is mine."
+      ],
+      "answer": 1,
+      "lineId": "l2",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Easy ways to start",
+      "body": "At a playground, \"Which one is yours?\" and \"How old is she?\" are common first questions. You don't need to say your own name right away.",
+      "lineId": "l2"
+    }
+  ],
+  "postListening": [
+    "Point out two people near you: \"The man in the…\", \"The woman next to…\".",
+    "Invite someone: \"Would you like to… again next week?\""
+  ],
+  "retell": {
+    "prompt": "Tell your partner about the family you met.",
+    "keyPoints": [
+      "girl in the yellow hat",
+      "four years old",
+      "live around the corner",
+      "meet next Sunday"
+    ]
+  },
+  "investigation": [
+    "Go to a park and name five things you see in English.",
+    "Start one short conversation this week with \"Is anyone sitting here?\""
+  ],
+  "related": [
+    "dog-park",
+    "nice-to-meet-you"
+  ],
+  "nextChallenge": "parent-teacher-conference",
+  "durationMs": 38937
+}

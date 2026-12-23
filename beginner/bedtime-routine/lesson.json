@@ -1,0 +1,791 @@
+{
+  "id": "bedtime-routine",
+  "title": "Bath, Book, Bed",
+  "level": "beginner",
+  "topicId": "family-kids",
+  "summary": "A father explains the bedtime routine to a grandmother who is helping out.",
+  "sceneKey": "living_room",
+  "scene": {
+    "description": "A front hall with two parents about to leave for the evening."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "dad",
+      "name": "Andre",
+      "voice": "en-US-DavisNeural",
+      "role": "Father"
+    },
+    {
+      "id": "grandma",
+      "name": "Louise",
+      "voice": "en-US-AriaNeural",
+      "role": "Grandmother"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "dad",
+      "text": "Thanks for watching the kids tonight, Mom. Bedtime is at eight.",
+      "startMs": 230,
+      "endMs": 4110,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 230,
+          "endMs": 510
+        },
+        {
+          "text": "for",
+          "startMs": 510,
+          "endMs": 670
+        },
+        {
+          "text": "watching",
+          "startMs": 670,
+          "endMs": 1110
+        },
+        {
+          "text": "the",
+          "startMs": 1110,
+          "endMs": 1230
+        },
+        {
+          "text": "kids",
+          "startMs": 1230,
+          "endMs": 1630
+        },
+        {
+          "text": "tonight,",
+          "startMs": 1630,
+          "endMs": 2029
+        },
+        {
+          "text": "Mom.",
+          "startMs": 2029,
+          "endMs": 2630
+        },
+        {
+          "text": "Bedtime",
+          "startMs": 2630,
+          "endMs": 3309
+        },
+        {
+          "text": "is",
+          "startMs": 3309,
+          "endMs": 3429
+        },
+        {
+          "text": "at",
+          "startMs": 3429,
+          "endMs": 3550
+        },
+        {
+          "text": "eight.",
+          "startMs": 3590,
+          "endMs": 4110
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "grandma",
+      "text": "No problem. What do they do first?",
+      "startMs": 4780,
+      "endMs": 7260,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 4780,
+          "endMs": 5140
+        },
+        {
+          "text": "problem.",
+          "startMs": 5140,
+          "endMs": 5820
+        },
+        {
+          "text": "What",
+          "startMs": 5820,
+          "endMs": 6140
+        },
+        {
+          "text": "do",
+          "startMs": 6140,
+          "endMs": 6220
+        },
+        {
+          "text": "they",
+          "startMs": 6220,
+          "endMs": 6420
+        },
+        {
+          "text": "do",
+          "startMs": 6420,
+          "endMs": 6580
+        },
+        {
+          "text": "first?",
+          "startMs": 6580,
+          "endMs": 7260
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "dad",
+      "text": "First, they take a bath. Then they brush their teeth.",
+      "key": true,
+      "startMs": 7890,
+      "endMs": 11330,
+      "words": [
+        {
+          "text": "First,",
+          "startMs": 7890,
+          "endMs": 8410
+        },
+        {
+          "text": "they",
+          "startMs": 8410,
+          "endMs": 8730
+        },
+        {
+          "text": "take",
+          "startMs": 8730,
+          "endMs": 8970
+        },
+        {
+          "text": "a",
+          "startMs": 8970,
+          "endMs": 9050
+        },
+        {
+          "text": "bath.",
+          "startMs": 9050,
+          "endMs": 9810
+        },
+        {
+          "text": "Then",
+          "startMs": 9849,
+          "endMs": 10209
+        },
+        {
+          "text": "they",
+          "startMs": 10209,
+          "endMs": 10370
+        },
+        {
+          "text": "brush",
+          "startMs": 10370,
+          "endMs": 10609
+        },
+        {
+          "text": "their",
+          "startMs": 10609,
+          "endMs": 10809
+        },
+        {
+          "text": "teeth.",
+          "startMs": 10809,
+          "endMs": 11330
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "grandma",
+      "text": "Bath, then teeth. And after that?",
+      "startMs": 12000,
+      "endMs": 15520,
+      "words": [
+        {
+          "text": "Bath,",
+          "startMs": 12000,
+          "endMs": 12720
+        },
+        {
+          "text": "then",
+          "startMs": 12760,
+          "endMs": 13080
+        },
+        {
+          "text": "teeth.",
+          "startMs": 13080,
+          "endMs": 13919
+        },
+        {
+          "text": "And",
+          "startMs": 13960,
+          "endMs": 14520
+        },
+        {
+          "text": "after",
+          "startMs": 14520,
+          "endMs": 14839
+        },
+        {
+          "text": "that?",
+          "startMs": 14839,
+          "endMs": 15520
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "dad",
+      "text": "After that, you read them one book. Only one!",
+      "key": true,
+      "startMs": 16150,
+      "endMs": 19869,
+      "words": [
+        {
+          "text": "After",
+          "startMs": 16150,
+          "endMs": 16510
+        },
+        {
+          "text": "that,",
+          "startMs": 16510,
+          "endMs": 16950
+        },
+        {
+          "text": "you",
+          "startMs": 16990,
+          "endMs": 17350
+        },
+        {
+          "text": "read",
+          "startMs": 17350,
+          "endMs": 17590
+        },
+        {
+          "text": "them",
+          "startMs": 17590,
+          "endMs": 17870
+        },
+        {
+          "text": "one",
+          "startMs": 17870,
+          "endMs": 18230
+        },
+        {
+          "text": "book.",
+          "startMs": 18230,
+          "endMs": 18909
+        },
+        {
+          "text": "Only",
+          "startMs": 18989,
+          "endMs": 19349
+        },
+        {
+          "text": "one!",
+          "startMs": 19349,
+          "endMs": 19869
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "grandma",
+      "text": "Only one? They told me three.",
+      "direction": "laughing",
+      "startMs": 20540,
+      "endMs": 23299,
+      "words": [
+        {
+          "text": "Only",
+          "startMs": 20540,
+          "endMs": 20980
+        },
+        {
+          "text": "one?",
+          "startMs": 20980,
+          "endMs": 21620
+        },
+        {
+          "text": "They",
+          "startMs": 21740,
+          "endMs": 21980
+        },
+        {
+          "text": "told",
+          "startMs": 21980,
+          "endMs": 22260
+        },
+        {
+          "text": "me",
+          "startMs": 22260,
+          "endMs": 22500
+        },
+        {
+          "text": "three.",
+          "startMs": 22500,
+          "endMs": 23299
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "dad",
+      "text": "They always say that. Then turn off the big light.",
+      "startMs": 23810,
+      "endMs": 27810,
+      "words": [
+        {
+          "text": "They",
+          "startMs": 23810,
+          "endMs": 24090
+        },
+        {
+          "text": "always",
+          "startMs": 24090,
+          "endMs": 24530
+        },
+        {
+          "text": "say",
+          "startMs": 24530,
+          "endMs": 24810
+        },
+        {
+          "text": "that.",
+          "startMs": 24810,
+          "endMs": 25010
+        },
+        {
+          "text": "Then",
+          "startMs": 25010,
+          "endMs": 26089
+        },
+        {
+          "text": "turn",
+          "startMs": 26129,
+          "endMs": 26450
+        },
+        {
+          "text": "off",
+          "startMs": 26450,
+          "endMs": 26770
+        },
+        {
+          "text": "the",
+          "startMs": 26770,
+          "endMs": 26930
+        },
+        {
+          "text": "big",
+          "startMs": 26930,
+          "endMs": 27210
+        },
+        {
+          "text": "light.",
+          "startMs": 27210,
+          "endMs": 27810
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "grandma",
+      "text": "Is the small light okay?",
+      "startMs": 28520,
+      "endMs": 30200,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 28520,
+          "endMs": 28720
+        },
+        {
+          "text": "the",
+          "startMs": 28720,
+          "endMs": 28840
+        },
+        {
+          "text": "small",
+          "startMs": 28840,
+          "endMs": 29240
+        },
+        {
+          "text": "light",
+          "startMs": 29240,
+          "endMs": 29480
+        },
+        {
+          "text": "okay?",
+          "startMs": 29480,
+          "endMs": 30200
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "dad",
+      "text": "Yes, leave the small one on. And no candy, please.",
+      "key": true,
+      "startMs": 30830,
+      "endMs": 35070,
+      "words": [
+        {
+          "text": "Yes,",
+          "startMs": 30830,
+          "endMs": 31470
+        },
+        {
+          "text": "leave",
+          "startMs": 31510,
+          "endMs": 31990
+        },
+        {
+          "text": "the",
+          "startMs": 31990,
+          "endMs": 32110
+        },
+        {
+          "text": "small",
+          "startMs": 32110,
+          "endMs": 32510
+        },
+        {
+          "text": "one",
+          "startMs": 32510,
+          "endMs": 32749
+        },
+        {
+          "text": "on.",
+          "startMs": 32749,
+          "endMs": 33310
+        },
+        {
+          "text": "And",
+          "startMs": 33310,
+          "endMs": 33669
+        },
+        {
+          "text": "no",
+          "startMs": 33669,
+          "endMs": 33950
+        },
+        {
+          "text": "candy,",
+          "startMs": 33950,
+          "endMs": 34430
+        },
+        {
+          "text": "please.",
+          "startMs": 34430,
+          "endMs": 35070
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "grandma",
+      "text": "Of course not. What if they ask for water?",
+      "startMs": 35780,
+      "endMs": 38780,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 35780,
+          "endMs": 35980
+        },
+        {
+          "text": "course",
+          "startMs": 35980,
+          "endMs": 36340
+        },
+        {
+          "text": "not.",
+          "startMs": 36340,
+          "endMs": 36980
+        },
+        {
+          "text": "What",
+          "startMs": 36980,
+          "endMs": 37300
+        },
+        {
+          "text": "if",
+          "startMs": 37300,
+          "endMs": 37420
+        },
+        {
+          "text": "they",
+          "startMs": 37420,
+          "endMs": 37540
+        },
+        {
+          "text": "ask",
+          "startMs": 37540,
+          "endMs": 37820
+        },
+        {
+          "text": "for",
+          "startMs": 37820,
+          "endMs": 37979
+        },
+        {
+          "text": "water?",
+          "startMs": 37979,
+          "endMs": 38780
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "dad",
+      "text": "Give them a little. But they'll ask five times!",
+      "key": true,
+      "startMs": 39450,
+      "endMs": 42610,
+      "words": [
+        {
+          "text": "Give",
+          "startMs": 39450,
+          "endMs": 39690
+        },
+        {
+          "text": "them",
+          "startMs": 39690,
+          "endMs": 39850
+        },
+        {
+          "text": "a",
+          "startMs": 39850,
+          "endMs": 39930
+        },
+        {
+          "text": "little.",
+          "startMs": 39930,
+          "endMs": 40650
+        },
+        {
+          "text": "But",
+          "startMs": 40730,
+          "endMs": 40970
+        },
+        {
+          "text": "they'll",
+          "startMs": 40970,
+          "endMs": 41210
+        },
+        {
+          "text": "ask",
+          "startMs": 41210,
+          "endMs": 41490
+        },
+        {
+          "text": "five",
+          "startMs": 41490,
+          "endMs": 41809
+        },
+        {
+          "text": "times!",
+          "startMs": 41809,
+          "endMs": 42610
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "grandma",
+      "text": "I know this trick. You did the same thing.",
+      "direction": "whispering",
+      "startMs": 43400,
+      "endMs": 46360,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 43400,
+          "endMs": 43560
+        },
+        {
+          "text": "know",
+          "startMs": 43560,
+          "endMs": 43920
+        },
+        {
+          "text": "this",
+          "startMs": 43920,
+          "endMs": 44120
+        },
+        {
+          "text": "trick.",
+          "startMs": 44120,
+          "endMs": 44720
+        },
+        {
+          "text": "You",
+          "startMs": 44760,
+          "endMs": 45040
+        },
+        {
+          "text": "did",
+          "startMs": 45040,
+          "endMs": 45199
+        },
+        {
+          "text": "the",
+          "startMs": 45199,
+          "endMs": 45320
+        },
+        {
+          "text": "same",
+          "startMs": 45320,
+          "endMs": 45680
+        },
+        {
+          "text": "thing.",
+          "startMs": 45680,
+          "endMs": 46360
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a routine in order",
+    "Use first, then and after that",
+    "Check instructions by repeating them"
+  ],
+  "preListening": [
+    "What did you do every night before bed as a child?",
+    "Who puts the children to bed in your family?"
+  ],
+  "opinions": [
+    "Children need the same bedtime every night.",
+    "Grandparents say yes too often.",
+    "Reading is the best way to end the day."
+  ],
+  "vocabulary": [
+    {
+      "term": "bedtime",
+      "meaning": "The time when you go to bed.",
+      "example": "Bedtime is at eight.",
+      "kind": "word"
+    },
+    {
+      "term": "take a bath",
+      "meaning": "Wash your body in a tub of water.",
+      "example": "First, they take a bath.",
+      "kind": "phrase"
+    },
+    {
+      "term": "brush their teeth",
+      "meaning": "Clean their teeth with a small brush.",
+      "example": "Then they brush their teeth.",
+      "kind": "phrase"
+    },
+    {
+      "term": "turn off",
+      "meaning": "Stop a light or machine.",
+      "example": "Then turn off the big light.",
+      "kind": "phrase"
+    },
+    {
+      "term": "candy",
+      "meaning": "Sweet food made with sugar.",
+      "example": "And no candy, please.",
+      "kind": "word"
+    },
+    {
+      "term": "trick",
+      "meaning": "A clever way to get what you want.",
+      "example": "I know this trick.",
+      "kind": "word"
+    },
+    {
+      "term": "watching the kids",
+      "meaning": "Taking care of children for a short time.",
+      "example": "Thanks for watching the kids tonight, Mom.",
+      "kind": "idiom"
+    },
+    {
+      "term": "Of course not",
+      "meaning": "A strong, friendly way to say no.",
+      "example": "Of course not.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What do the children do first?",
+      "choices": [
+        "Take a bath",
+        "Read a book",
+        "Brush their teeth",
+        "Drink water"
+      ],
+      "answer": 0,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "How many books should Grandma read?",
+      "choices": [
+        "Three",
+        "One",
+        "Five",
+        "Eight"
+      ],
+      "answer": 1,
+      "lineId": "l5"
+    },
+    {
+      "id": "q3",
+      "question": "Which light stays on?",
+      "choices": [
+        "The big one",
+        "The kitchen light",
+        "The small one",
+        "No light"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "Someone gives you instructions and stops. You want the next step. What do you ask?",
+      "choices": [
+        "Why is it dark?",
+        "And after that?",
+        "Only three?"
+      ],
+      "answer": 1,
+      "lineId": "l4",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "A little joke",
+      "body": "Grandma means that her son used the same trick when he was a child. Families often tease each other this way.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Explain your own evening routine with \"first\", \"then\" and \"after that\".",
+    "Repeat instructions back to someone: \"Bath, then teeth. And after that?\""
+  ],
+  "retell": {
+    "prompt": "Explain the bedtime routine to a babysitter.",
+    "keyPoints": [
+      "first a bath",
+      "brush their teeth",
+      "read one book",
+      "leave the small light on"
+    ]
+  },
+  "investigation": [
+    "Find a short children's book in English and read one page aloud.",
+    "Ask a friend about their family's bedtime routine."
+  ],
+  "related": [
+    "morning-routine",
+    "roommate-chores"
+  ],
+  "nextChallenge": "screen-time-rules",
+  "durationMs": 46210
+}

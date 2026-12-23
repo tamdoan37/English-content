@@ -8,7 +8,7 @@
   "scene": {
     "description": "A phone call to a local moving company."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "customer",
@@ -28,53 +28,53 @@
       "id": "l1",
       "speakerId": "rep",
       "text": "Good afternoon, Swift Movers. How can I help you?",
-      "startMs": 50,
-      "endMs": 3750,
+      "startMs": 30,
+      "endMs": 2550,
       "words": [
         {
           "text": "Good",
-          "startMs": 50,
-          "endMs": 225
+          "startMs": 30,
+          "endMs": 230
         },
         {
           "text": "afternoon,",
-          "startMs": 238,
-          "endMs": 813
+          "startMs": 230,
+          "endMs": 670
         },
         {
           "text": "Swift",
-          "startMs": 975,
-          "endMs": 1288
+          "startMs": 670,
+          "endMs": 950
         },
         {
           "text": "Movers.",
-          "startMs": 1300,
-          "endMs": 1900
+          "startMs": 950,
+          "endMs": 1630
         },
         {
           "text": "How",
-          "startMs": 2763,
-          "endMs": 2963
+          "startMs": 1670,
+          "endMs": 1870
         },
         {
           "text": "can",
-          "startMs": 2975,
-          "endMs": 3125
+          "startMs": 1870,
+          "endMs": 1990
         },
         {
           "text": "I",
-          "startMs": 3138,
-          "endMs": 3200
+          "startMs": 1990,
+          "endMs": 2070
         },
         {
           "text": "help",
-          "startMs": 3213,
-          "endMs": 3425
+          "startMs": 2070,
+          "endMs": 2270
         },
         {
           "text": "you?",
-          "startMs": 3438,
-          "endMs": 3750
+          "startMs": 2270,
+          "endMs": 2550
         }
       ]
     },
@@ -83,93 +83,93 @@
       "speakerId": "customer",
       "text": "Hi. I'm moving from a two-bedroom apartment to a house across town, and I'd like a quote.",
       "key": true,
-      "startMs": 5263,
-      "endMs": 10763,
+      "startMs": 3153,
+      "endMs": 9753,
       "words": [
         {
           "text": "Hi.",
-          "startMs": 5263,
-          "endMs": 5713
+          "startMs": 3153,
+          "endMs": 3953
         },
         {
           "text": "I'm",
-          "startMs": 6563,
-          "endMs": 6738
+          "startMs": 4033,
+          "endMs": 4353
         },
         {
           "text": "moving",
-          "startMs": 6750,
-          "endMs": 7075
+          "startMs": 4353,
+          "endMs": 4753
         },
         {
           "text": "from",
-          "startMs": 7088,
-          "endMs": 7238
+          "startMs": 4753,
+          "endMs": 4913
         },
         {
           "text": "a",
-          "startMs": 7250,
-          "endMs": 7313
+          "startMs": 4913,
+          "endMs": 4953
         },
         {
           "text": "two-bedroom",
-          "startMs": 7325,
-          "endMs": 7875
+          "startMs": 4953,
+          "endMs": 5753
         },
         {
           "text": "apartment",
-          "startMs": 7888,
-          "endMs": 8288
+          "startMs": 5753,
+          "endMs": 6313
         },
         {
           "text": "to",
-          "startMs": 8300,
-          "endMs": 8425
+          "startMs": 6313,
+          "endMs": 6753
         },
         {
           "text": "a",
-          "startMs": 8438,
-          "endMs": 8500
+          "startMs": 6753,
+          "endMs": 6793
         },
         {
           "text": "house",
-          "startMs": 8513,
-          "endMs": 8813
+          "startMs": 6793,
+          "endMs": 7193
         },
         {
           "text": "across",
-          "startMs": 8825,
-          "endMs": 9175
+          "startMs": 7193,
+          "endMs": 7633
         },
         {
           "text": "town,",
-          "startMs": 9188,
-          "endMs": 9600
+          "startMs": 7633,
+          "endMs": 8153
         },
         {
           "text": "and",
-          "startMs": 9800,
-          "endMs": 9938
+          "startMs": 8273,
+          "endMs": 8633
         },
         {
           "text": "I'd",
-          "startMs": 9950,
-          "endMs": 10100
+          "startMs": 8633,
+          "endMs": 8793
         },
         {
           "text": "like",
-          "startMs": 10113,
-          "endMs": 10263
+          "startMs": 8793,
+          "endMs": 9073
         },
         {
           "text": "a",
-          "startMs": 10275,
-          "endMs": 10338
+          "startMs": 9073,
+          "endMs": 9153
         },
         {
           "text": "quote.",
-          "startMs": 10350,
-          "endMs": 10763
+          "startMs": 9153,
+          "endMs": 9753
         }
       ]
     },
@@ -177,43 +177,43 @@
       "id": "l3",
       "speakerId": "rep",
       "text": "Sure. What date are you thinking of?",
-      "startMs": 12288,
-      "endMs": 15113,
+      "startMs": 10543,
+      "endMs": 12743,
       "words": [
         {
           "text": "Sure.",
-          "startMs": 12288,
-          "endMs": 12850
+          "startMs": 10543,
+          "endMs": 11103
         },
         {
           "text": "What",
-          "startMs": 13713,
-          "endMs": 13938
+          "startMs": 11343,
+          "endMs": 11583
         },
         {
           "text": "date",
-          "startMs": 13950,
-          "endMs": 14163
+          "startMs": 11583,
+          "endMs": 11743
         },
         {
           "text": "are",
-          "startMs": 14175,
-          "endMs": 14275
+          "startMs": 11743,
+          "endMs": 11863
         },
         {
           "text": "you",
-          "startMs": 14288,
-          "endMs": 14388
+          "startMs": 11863,
+          "endMs": 11983
         },
         {
           "text": "thinking",
-          "startMs": 14400,
-          "endMs": 14825
+          "startMs": 11983,
+          "endMs": 12343
         },
         {
           "text": "of?",
-          "startMs": 14838,
-          "endMs": 15113
+          "startMs": 12343,
+          "endMs": 12743
         }
       ]
     },
@@ -222,38 +222,38 @@
       "speakerId": "customer",
       "text": "Saturday, the fifteenth. Is that available?",
       "key": true,
-      "startMs": 16625,
-      "endMs": 20225,
+      "startMs": 13267,
+      "endMs": 16707,
       "words": [
         {
           "text": "Saturday,",
-          "startMs": 16625,
-          "endMs": 17288
+          "startMs": 13267,
+          "endMs": 14227
         },
         {
           "text": "the",
-          "startMs": 17525,
-          "endMs": 17638
+          "startMs": 14267,
+          "endMs": 14467
         },
         {
           "text": "fifteenth.",
-          "startMs": 17650,
-          "endMs": 18288
+          "startMs": 14467,
+          "endMs": 15467
         },
         {
           "text": "Is",
-          "startMs": 19150,
-          "endMs": 19363
+          "startMs": 15467,
+          "endMs": 15707
         },
         {
           "text": "that",
-          "startMs": 19375,
-          "endMs": 19563
+          "startMs": 15707,
+          "endMs": 15947
         },
         {
           "text": "available?",
-          "startMs": 19575,
-          "endMs": 20225
+          "startMs": 15947,
+          "endMs": 16707
         }
       ]
     },
@@ -261,113 +261,113 @@
       "id": "l5",
       "speakerId": "rep",
       "text": "Saturdays fill up fast, but we still have a morning slot. For a two-bedroom, you'd need three movers and a truck.",
-      "startMs": 21750,
-      "endMs": 28900,
+      "startMs": 17297,
+      "endMs": 24297,
       "words": [
         {
           "text": "Saturdays",
-          "startMs": 21750,
-          "endMs": 22363
+          "startMs": 17297,
+          "endMs": 17977
         },
         {
           "text": "fill",
-          "startMs": 22375,
-          "endMs": 22563
+          "startMs": 17977,
+          "endMs": 18137
         },
         {
           "text": "up",
-          "startMs": 22575,
-          "endMs": 22713
+          "startMs": 18137,
+          "endMs": 18297
         },
         {
           "text": "fast,",
-          "startMs": 22725,
-          "endMs": 23313
+          "startMs": 18297,
+          "endMs": 19097
         },
         {
           "text": "but",
-          "startMs": 23425,
-          "endMs": 23563
+          "startMs": 19137,
+          "endMs": 19377
         },
         {
           "text": "we",
-          "startMs": 23575,
-          "endMs": 23688
+          "startMs": 19377,
+          "endMs": 19497
         },
         {
           "text": "still",
-          "startMs": 23700,
-          "endMs": 23950
+          "startMs": 19497,
+          "endMs": 19696
         },
         {
           "text": "have",
-          "startMs": 23963,
-          "endMs": 24088
+          "startMs": 19696,
+          "endMs": 19857
         },
         {
           "text": "a",
-          "startMs": 24100,
-          "endMs": 24150
+          "startMs": 19857,
+          "endMs": 19937
         },
         {
           "text": "morning",
-          "startMs": 24163,
-          "endMs": 24525
+          "startMs": 19937,
+          "endMs": 20297
         },
         {
           "text": "slot.",
-          "startMs": 24538,
-          "endMs": 25050
+          "startMs": 20297,
+          "endMs": 20857
         },
         {
           "text": "For",
-          "startMs": 25913,
-          "endMs": 26138
+          "startMs": 21096,
+          "endMs": 21337
         },
         {
           "text": "a",
-          "startMs": 26150,
-          "endMs": 26213
+          "startMs": 21337,
+          "endMs": 21377
         },
         {
           "text": "two-bedroom,",
-          "startMs": 26225,
-          "endMs": 26888
+          "startMs": 21377,
+          "endMs": 22097
         },
         {
           "text": "you'd",
-          "startMs": 27050,
-          "endMs": 27225
+          "startMs": 22217,
+          "endMs": 22537
         },
         {
           "text": "need",
-          "startMs": 27238,
-          "endMs": 27450
+          "startMs": 22537,
+          "endMs": 22697
         },
         {
           "text": "three",
-          "startMs": 27463,
-          "endMs": 27700
+          "startMs": 22697,
+          "endMs": 22977
         },
         {
           "text": "movers",
-          "startMs": 27713,
-          "endMs": 28150
+          "startMs": 22977,
+          "endMs": 23417
         },
         {
           "text": "and",
-          "startMs": 28163,
-          "endMs": 28313
+          "startMs": 23417,
+          "endMs": 23657
         },
         {
           "text": "a",
-          "startMs": 28325,
-          "endMs": 28375
+          "startMs": 23657,
+          "endMs": 23697
         },
         {
           "text": "truck.",
-          "startMs": 28388,
-          "endMs": 28900
+          "startMs": 23697,
+          "endMs": 24297
         }
       ]
     },
@@ -376,33 +376,33 @@
       "speakerId": "customer",
       "text": "How much would that cost?",
       "key": true,
-      "startMs": 30413,
-      "endMs": 31688,
+      "startMs": 25060,
+      "endMs": 26900,
       "words": [
         {
           "text": "How",
-          "startMs": 30413,
-          "endMs": 30613
+          "startMs": 25060,
+          "endMs": 25300
         },
         {
           "text": "much",
-          "startMs": 30625,
-          "endMs": 30825
+          "startMs": 25300,
+          "endMs": 25620
         },
         {
           "text": "would",
-          "startMs": 30838,
-          "endMs": 30963
+          "startMs": 25620,
+          "endMs": 25820
         },
         {
           "text": "that",
-          "startMs": 30975,
-          "endMs": 31163
+          "startMs": 25820,
+          "endMs": 26060
         },
         {
           "text": "cost?",
-          "startMs": 31175,
-          "endMs": 31688
+          "startMs": 26060,
+          "endMs": 26900
         }
       ]
     },
@@ -410,83 +410,83 @@
       "id": "l7",
       "speakerId": "rep",
       "text": "It's a hundred and sixty an hour. Most two-bedroom moves take four to five hours.",
-      "startMs": 33213,
-      "endMs": 38375,
+      "startMs": 27410,
+      "endMs": 32130,
       "words": [
         {
           "text": "It's",
-          "startMs": 33213,
-          "endMs": 33400
+          "startMs": 27410,
+          "endMs": 27650
         },
         {
           "text": "a",
-          "startMs": 33413,
-          "endMs": 33463
+          "startMs": 27650,
+          "endMs": 27730
         },
         {
           "text": "hundred",
-          "startMs": 33475,
-          "endMs": 33800
+          "startMs": 27730,
+          "endMs": 28050
         },
         {
           "text": "and",
-          "startMs": 33813,
-          "endMs": 33900
+          "startMs": 28050,
+          "endMs": 28170
         },
         {
           "text": "sixty",
-          "startMs": 33913,
-          "endMs": 34300
+          "startMs": 28170,
+          "endMs": 28570
         },
         {
           "text": "an",
-          "startMs": 34313,
-          "endMs": 34413
+          "startMs": 28570,
+          "endMs": 28690
         },
         {
           "text": "hour.",
-          "startMs": 34425,
-          "endMs": 34838
+          "startMs": 28690,
+          "endMs": 29290
         },
         {
           "text": "Most",
-          "startMs": 35700,
-          "endMs": 36038
+          "startMs": 29330,
+          "endMs": 29689
         },
         {
           "text": "two-bedroom",
-          "startMs": 36050,
-          "endMs": 36550
+          "startMs": 29689,
+          "endMs": 30169
         },
         {
           "text": "moves",
-          "startMs": 36563,
-          "endMs": 36900
+          "startMs": 30169,
+          "endMs": 30530
         },
         {
           "text": "take",
-          "startMs": 36913,
-          "endMs": 37138
+          "startMs": 30530,
+          "endMs": 30849
         },
         {
           "text": "four",
-          "startMs": 37150,
-          "endMs": 37413
+          "startMs": 30849,
+          "endMs": 31169
         },
         {
           "text": "to",
-          "startMs": 37425,
-          "endMs": 37525
+          "startMs": 31169,
+          "endMs": 31249
         },
         {
           "text": "five",
-          "startMs": 37538,
-          "endMs": 37800
+          "startMs": 31249,
+          "endMs": 31570
         },
         {
           "text": "hours.",
-          "startMs": 37813,
-          "endMs": 38375
+          "startMs": 31570,
+          "endMs": 32130
         }
       ]
     },
@@ -494,53 +494,53 @@
       "id": "l8",
       "speakerId": "customer",
       "text": "Okay. Is there a minimum, or any extra fees?",
-      "startMs": 39888,
-      "endMs": 43625,
+      "startMs": 32627,
+      "endMs": 36586,
       "words": [
         {
           "text": "Okay.",
-          "startMs": 39888,
-          "endMs": 40425
+          "startMs": 32627,
+          "endMs": 33387
         },
         {
           "text": "Is",
-          "startMs": 41275,
-          "endMs": 41463
+          "startMs": 33547,
+          "endMs": 33907
         },
         {
           "text": "there",
-          "startMs": 41475,
-          "endMs": 41675
+          "startMs": 33907,
+          "endMs": 34107
         },
         {
           "text": "a",
-          "startMs": 41688,
-          "endMs": 41725
+          "startMs": 34107,
+          "endMs": 34187
         },
         {
           "text": "minimum,",
-          "startMs": 41738,
-          "endMs": 42175
+          "startMs": 34187,
+          "endMs": 34827
         },
         {
           "text": "or",
-          "startMs": 42400,
-          "endMs": 42550
+          "startMs": 34827,
+          "endMs": 35107
         },
         {
           "text": "any",
-          "startMs": 42563,
-          "endMs": 42800
+          "startMs": 35107,
+          "endMs": 35466
         },
         {
           "text": "extra",
-          "startMs": 42813,
-          "endMs": 43100
+          "startMs": 35466,
+          "endMs": 35867
         },
         {
           "text": "fees?",
-          "startMs": 43113,
-          "endMs": 43625
+          "startMs": 35867,
+          "endMs": 36586
         }
       ]
     },
@@ -548,88 +548,88 @@
       "id": "l9",
       "speakerId": "rep",
       "text": "There's a three-hour minimum, and stairs cost a little extra. Are there stairs at either place?",
-      "startMs": 45150,
-      "endMs": 50688,
+      "startMs": 37177,
+      "endMs": 42617,
       "words": [
         {
           "text": "There's",
-          "startMs": 45150,
-          "endMs": 45388
+          "startMs": 37177,
+          "endMs": 37417
         },
         {
           "text": "a",
-          "startMs": 45400,
-          "endMs": 45450
+          "startMs": 37417,
+          "endMs": 37457
         },
         {
           "text": "three-hour",
-          "startMs": 45463,
-          "endMs": 45875
+          "startMs": 37457,
+          "endMs": 37897
         },
         {
           "text": "minimum,",
-          "startMs": 45888,
-          "endMs": 46363
+          "startMs": 37897,
+          "endMs": 38497
         },
         {
           "text": "and",
-          "startMs": 46563,
-          "endMs": 46663
+          "startMs": 38497,
+          "endMs": 38977
         },
         {
           "text": "stairs",
-          "startMs": 46675,
-          "endMs": 47025
+          "startMs": 38977,
+          "endMs": 39456
         },
         {
           "text": "cost",
-          "startMs": 47038,
-          "endMs": 47325
+          "startMs": 39456,
+          "endMs": 39857
         },
         {
           "text": "a",
-          "startMs": 47338,
-          "endMs": 47388
+          "startMs": 39857,
+          "endMs": 39897
         },
         {
           "text": "little",
-          "startMs": 47400,
-          "endMs": 47663
+          "startMs": 39897,
+          "endMs": 40177
         },
         {
           "text": "extra.",
-          "startMs": 47675,
-          "endMs": 48200
+          "startMs": 40177,
+          "endMs": 40737
         },
         {
           "text": "Are",
-          "startMs": 49063,
-          "endMs": 49200
+          "startMs": 41056,
+          "endMs": 41177
         },
         {
           "text": "there",
-          "startMs": 49213,
-          "endMs": 49375
+          "startMs": 41177,
+          "endMs": 41377
         },
         {
           "text": "stairs",
-          "startMs": 49388,
-          "endMs": 49750
+          "startMs": 41377,
+          "endMs": 41737
         },
         {
           "text": "at",
-          "startMs": 49763,
-          "endMs": 49863
+          "startMs": 41737,
+          "endMs": 41817
         },
         {
           "text": "either",
-          "startMs": 49875,
-          "endMs": 50100
+          "startMs": 41817,
+          "endMs": 42057
         },
         {
           "text": "place?",
-          "startMs": 50113,
-          "endMs": 50688
+          "startMs": 42057,
+          "endMs": 42617
         }
       ]
     },
@@ -638,63 +638,63 @@
       "speakerId": "customer",
       "text": "Just one floor at the apartment. What if something gets damaged?",
       "key": true,
-      "startMs": 52200,
-      "endMs": 56175,
+      "startMs": 43193,
+      "endMs": 47753,
       "words": [
         {
           "text": "Just",
-          "startMs": 52200,
-          "endMs": 52513
+          "startMs": 43193,
+          "endMs": 43633
         },
         {
           "text": "one",
-          "startMs": 52525,
-          "endMs": 52738
+          "startMs": 43633,
+          "endMs": 44113
         },
         {
           "text": "floor",
-          "startMs": 52750,
-          "endMs": 53125
+          "startMs": 44113,
+          "endMs": 44433
         },
         {
           "text": "at",
-          "startMs": 53138,
-          "endMs": 53225
+          "startMs": 44433,
+          "endMs": 44513
         },
         {
           "text": "the",
-          "startMs": 53238,
-          "endMs": 53313
+          "startMs": 44513,
+          "endMs": 44673
         },
         {
           "text": "apartment.",
-          "startMs": 53325,
-          "endMs": 53838
+          "startMs": 44673,
+          "endMs": 45592
         },
         {
           "text": "What",
-          "startMs": 54700,
-          "endMs": 54875
+          "startMs": 45673,
+          "endMs": 46072
         },
         {
           "text": "if",
-          "startMs": 54888,
-          "endMs": 54975
+          "startMs": 46072,
+          "endMs": 46193
         },
         {
           "text": "something",
-          "startMs": 54988,
-          "endMs": 55350
+          "startMs": 46193,
+          "endMs": 46592
         },
         {
           "text": "gets",
-          "startMs": 55363,
-          "endMs": 55563
+          "startMs": 46592,
+          "endMs": 46873
         },
         {
           "text": "damaged?",
-          "startMs": 55575,
-          "endMs": 56175
+          "startMs": 46873,
+          "endMs": 47753
         }
       ]
     },
@@ -702,78 +702,78 @@
       "id": "l11",
       "speakerId": "rep",
       "text": "Basic coverage is included, but for valuable items, I'd recommend our full protection plan.",
-      "startMs": 57700,
-      "endMs": 62813,
+      "startMs": 48383,
+      "endMs": 53503,
       "words": [
         {
           "text": "Basic",
-          "startMs": 57700,
-          "endMs": 58100
+          "startMs": 48383,
+          "endMs": 48663
         },
         {
           "text": "coverage",
-          "startMs": 58113,
-          "endMs": 58513
+          "startMs": 48663,
+          "endMs": 49063
         },
         {
           "text": "is",
-          "startMs": 58525,
-          "endMs": 58625
+          "startMs": 49063,
+          "endMs": 49143
         },
         {
           "text": "included,",
-          "startMs": 58638,
-          "endMs": 59200
+          "startMs": 49143,
+          "endMs": 49783
         },
         {
           "text": "but",
-          "startMs": 59350,
-          "endMs": 59500
+          "startMs": 49783,
+          "endMs": 50063
         },
         {
           "text": "for",
-          "startMs": 59513,
-          "endMs": 59663
+          "startMs": 50063,
+          "endMs": 50223
         },
         {
           "text": "valuable",
-          "startMs": 59675,
-          "endMs": 60175
+          "startMs": 50223,
+          "endMs": 50702
         },
         {
           "text": "items,",
-          "startMs": 60188,
-          "endMs": 60675
+          "startMs": 50702,
+          "endMs": 51303
         },
         {
           "text": "I'd",
-          "startMs": 60838,
-          "endMs": 60963
+          "startMs": 51463,
+          "endMs": 51622
         },
         {
           "text": "recommend",
-          "startMs": 60975,
-          "endMs": 61425
+          "startMs": 51622,
+          "endMs": 52062
         },
         {
           "text": "our",
-          "startMs": 61438,
-          "endMs": 61550
+          "startMs": 52062,
+          "endMs": 52222
         },
         {
           "text": "full",
-          "startMs": 61563,
-          "endMs": 61788
+          "startMs": 52222,
+          "endMs": 52463
         },
         {
           "text": "protection",
-          "startMs": 61800,
-          "endMs": 62338
+          "startMs": 52463,
+          "endMs": 52943
         },
         {
           "text": "plan.",
-          "startMs": 62350,
-          "endMs": 62813
+          "startMs": 52943,
+          "endMs": 53503
         }
       ]
     },
@@ -782,83 +782,83 @@
       "speakerId": "customer",
       "text": "Can you email me a written estimate? I'd like to compare a couple of companies.",
       "key": true,
-      "startMs": 64325,
-      "endMs": 69025,
+      "startMs": 54133,
+      "endMs": 58933,
       "words": [
         {
           "text": "Can",
-          "startMs": 64325,
-          "endMs": 64513
+          "startMs": 54133,
+          "endMs": 54373
         },
         {
           "text": "you",
-          "startMs": 64525,
-          "endMs": 64638
+          "startMs": 54373,
+          "endMs": 54613
         },
         {
           "text": "email",
-          "startMs": 64650,
-          "endMs": 65063
+          "startMs": 54613,
+          "endMs": 55053
         },
         {
           "text": "me",
-          "startMs": 65075,
-          "endMs": 65225
+          "startMs": 55053,
+          "endMs": 55253
         },
         {
           "text": "a",
-          "startMs": 65238,
-          "endMs": 65313
+          "startMs": 55253,
+          "endMs": 55333
         },
         {
           "text": "written",
-          "startMs": 65325,
-          "endMs": 65625
+          "startMs": 55333,
+          "endMs": 55693
         },
         {
           "text": "estimate?",
-          "startMs": 65638,
-          "endMs": 66150
+          "startMs": 55693,
+          "endMs": 56372
         },
         {
           "text": "I'd",
-          "startMs": 67025,
-          "endMs": 67225
+          "startMs": 56773,
+          "endMs": 56972
         },
         {
           "text": "like",
-          "startMs": 67238,
-          "endMs": 67388
+          "startMs": 56972,
+          "endMs": 57173
         },
         {
           "text": "to",
-          "startMs": 67400,
-          "endMs": 67500
+          "startMs": 57173,
+          "endMs": 57253
         },
         {
           "text": "compare",
-          "startMs": 67513,
-          "endMs": 67900
+          "startMs": 57253,
+          "endMs": 57773
         },
         {
           "text": "a",
-          "startMs": 67913,
-          "endMs": 67963
+          "startMs": 57773,
+          "endMs": 57812
         },
         {
           "text": "couple",
-          "startMs": 67975,
-          "endMs": 68250
+          "startMs": 57812,
+          "endMs": 58093
         },
         {
           "text": "of",
-          "startMs": 68263,
-          "endMs": 68350
+          "startMs": 58093,
+          "endMs": 58213
         },
         {
           "text": "companies.",
-          "startMs": 68363,
-          "endMs": 69025
+          "startMs": 58213,
+          "endMs": 58933
         }
       ]
     },
@@ -866,88 +866,88 @@
       "id": "l13",
       "speakerId": "rep",
       "text": "Of course. I'll send it within the hour. The slot isn't guaranteed until you book, though.",
-      "startMs": 70538,
-      "endMs": 76913,
+      "startMs": 59563,
+      "endMs": 63963,
       "words": [
         {
           "text": "Of",
-          "startMs": 70538,
-          "endMs": 70700
+          "startMs": 59563,
+          "endMs": 59723
         },
         {
           "text": "course.",
-          "startMs": 70713,
-          "endMs": 71300
+          "startMs": 59723,
+          "endMs": 60283
         },
         {
           "text": "I'll",
-          "startMs": 72163,
-          "endMs": 72338
+          "startMs": 60363,
+          "endMs": 60563
         },
         {
           "text": "send",
-          "startMs": 72350,
-          "endMs": 72600
+          "startMs": 60563,
+          "endMs": 60723
         },
         {
           "text": "it",
-          "startMs": 72613,
-          "endMs": 72688
+          "startMs": 60723,
+          "endMs": 60803
         },
         {
           "text": "within",
-          "startMs": 72700,
-          "endMs": 72938
+          "startMs": 60803,
+          "endMs": 61043
         },
         {
           "text": "the",
-          "startMs": 72950,
-          "endMs": 73038
+          "startMs": 61043,
+          "endMs": 61203
         },
         {
           "text": "hour.",
-          "startMs": 73050,
-          "endMs": 73488
+          "startMs": 61203,
+          "endMs": 61763
         },
         {
           "text": "The",
-          "startMs": 74350,
-          "endMs": 74500
+          "startMs": 61882,
+          "endMs": 62043
         },
         {
           "text": "slot",
-          "startMs": 74513,
-          "endMs": 74825
+          "startMs": 62043,
+          "endMs": 62322
         },
         {
           "text": "isn't",
-          "startMs": 74838,
-          "endMs": 75088
+          "startMs": 62322,
+          "endMs": 62522
         },
         {
           "text": "guaranteed",
-          "startMs": 75100,
-          "endMs": 75650
+          "startMs": 62522,
+          "endMs": 63002
         },
         {
           "text": "until",
-          "startMs": 75663,
-          "endMs": 75925
+          "startMs": 63002,
+          "endMs": 63203
         },
         {
           "text": "you",
-          "startMs": 75938,
-          "endMs": 76050
+          "startMs": 63203,
+          "endMs": 63362
         },
         {
           "text": "book,",
-          "startMs": 76063,
-          "endMs": 76438
+          "startMs": 63362,
+          "endMs": 63643
         },
         {
           "text": "though.",
-          "startMs": 76563,
-          "endMs": 76913
+          "startMs": 63643,
+          "endMs": 63963
         }
       ]
     },
@@ -956,48 +956,48 @@
       "speakerId": "customer",
       "text": "Understood. I'll get back to you by tomorrow.",
       "key": true,
-      "startMs": 78425,
-      "endMs": 81738,
+      "startMs": 64767,
+      "endMs": 67807,
       "words": [
         {
           "text": "Understood.",
-          "startMs": 78425,
-          "endMs": 79238
+          "startMs": 64767,
+          "endMs": 65807
         },
         {
           "text": "I'll",
-          "startMs": 80088,
-          "endMs": 80300
+          "startMs": 65847,
+          "endMs": 66087
         },
         {
           "text": "get",
-          "startMs": 80313,
-          "endMs": 80438
+          "startMs": 66087,
+          "endMs": 66287
         },
         {
           "text": "back",
-          "startMs": 80450,
-          "endMs": 80650
+          "startMs": 66287,
+          "endMs": 66527
         },
         {
           "text": "to",
-          "startMs": 80663,
-          "endMs": 80750
+          "startMs": 66527,
+          "endMs": 66646
         },
         {
           "text": "you",
-          "startMs": 80763,
-          "endMs": 80900
+          "startMs": 66646,
+          "endMs": 66807
         },
         {
           "text": "by",
-          "startMs": 80913,
-          "endMs": 81100
+          "startMs": 66807,
+          "endMs": 66966
         },
         {
           "text": "tomorrow.",
-          "startMs": 81113,
-          "endMs": 81738
+          "startMs": 66966,
+          "endMs": 67807
         }
       ]
     }
@@ -1144,5 +1144,5 @@
     "noisy-neighbor"
   ],
   "nextChallenge": "first-home",
-  "durationMs": 82550
+  "durationMs": 67817
 }

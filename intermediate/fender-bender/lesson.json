@@ -1,0 +1,1104 @@
+{
+  "id": "fender-bender",
+  "title": "A Small Car Accident",
+  "level": "intermediate",
+  "topicId": "emergencies-safety",
+  "summary": "Two drivers check that everyone's okay and exchange information after a small crash.",
+  "sceneKey": "auto_garage",
+  "scene": {
+    "description": "The side of a busy street, just after a gentle crash at a red light."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "driver",
+      "name": "Priya",
+      "voice": "en-US-AriaNeural",
+      "role": "Driver"
+    },
+    {
+      "id": "other",
+      "name": "Walt",
+      "voice": "en-US-GuyNeural",
+      "role": "Other Driver"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "driver",
+      "text": "Are you okay? Is anyone hurt?",
+      "key": true,
+      "startMs": 270,
+      "endMs": 2670,
+      "words": [
+        {
+          "text": "Are",
+          "startMs": 270,
+          "endMs": 470
+        },
+        {
+          "text": "you",
+          "startMs": 470,
+          "endMs": 630
+        },
+        {
+          "text": "okay?",
+          "startMs": 630,
+          "endMs": 1270
+        },
+        {
+          "text": "Is",
+          "startMs": 1350,
+          "endMs": 1590
+        },
+        {
+          "text": "anyone",
+          "startMs": 1590,
+          "endMs": 2070
+        },
+        {
+          "text": "hurt?",
+          "startMs": 2070,
+          "endMs": 2670
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "other",
+      "text": "I'm fine, just a little shaken up. How about you?",
+      "direction": "sighing",
+      "startMs": 3220,
+      "endMs": 6380,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 3220,
+          "endMs": 3380
+        },
+        {
+          "text": "fine,",
+          "startMs": 3380,
+          "endMs": 3940
+        },
+        {
+          "text": "just",
+          "startMs": 4020,
+          "endMs": 4260
+        },
+        {
+          "text": "a",
+          "startMs": 4260,
+          "endMs": 4300
+        },
+        {
+          "text": "little",
+          "startMs": 4300,
+          "endMs": 4540
+        },
+        {
+          "text": "shaken",
+          "startMs": 4540,
+          "endMs": 4900
+        },
+        {
+          "text": "up.",
+          "startMs": 4900,
+          "endMs": 5420
+        },
+        {
+          "text": "How",
+          "startMs": 5499,
+          "endMs": 5740
+        },
+        {
+          "text": "about",
+          "startMs": 5740,
+          "endMs": 5940
+        },
+        {
+          "text": "you?",
+          "startMs": 5940,
+          "endMs": 6380
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "driver",
+      "text": "I'm all right. Let's pull over to that parking lot so we're not blocking traffic.",
+      "startMs": 6917,
+      "endMs": 11837,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 6917,
+          "endMs": 7157
+        },
+        {
+          "text": "all",
+          "startMs": 7157,
+          "endMs": 7357
+        },
+        {
+          "text": "right.",
+          "startMs": 7357,
+          "endMs": 8077
+        },
+        {
+          "text": "Let's",
+          "startMs": 8197,
+          "endMs": 8517
+        },
+        {
+          "text": "pull",
+          "startMs": 8517,
+          "endMs": 8757
+        },
+        {
+          "text": "over",
+          "startMs": 8757,
+          "endMs": 8957
+        },
+        {
+          "text": "to",
+          "startMs": 8957,
+          "endMs": 9037
+        },
+        {
+          "text": "that",
+          "startMs": 9037,
+          "endMs": 9236
+        },
+        {
+          "text": "parking",
+          "startMs": 9236,
+          "endMs": 9636
+        },
+        {
+          "text": "lot",
+          "startMs": 9636,
+          "endMs": 10037
+        },
+        {
+          "text": "so",
+          "startMs": 10077,
+          "endMs": 10276
+        },
+        {
+          "text": "we're",
+          "startMs": 10276,
+          "endMs": 10477
+        },
+        {
+          "text": "not",
+          "startMs": 10477,
+          "endMs": 10756
+        },
+        {
+          "text": "blocking",
+          "startMs": 10756,
+          "endMs": 11117
+        },
+        {
+          "text": "traffic.",
+          "startMs": 11117,
+          "endMs": 11837
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "other",
+      "text": "Good idea. Wow, my bumper took a real hit.",
+      "startMs": 12427,
+      "endMs": 16107,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 12427,
+          "endMs": 12667
+        },
+        {
+          "text": "idea.",
+          "startMs": 12667,
+          "endMs": 13347
+        },
+        {
+          "text": "Wow,",
+          "startMs": 13667,
+          "endMs": 14426
+        },
+        {
+          "text": "my",
+          "startMs": 14467,
+          "endMs": 14746
+        },
+        {
+          "text": "bumper",
+          "startMs": 14746,
+          "endMs": 15067
+        },
+        {
+          "text": "took",
+          "startMs": 15067,
+          "endMs": 15226
+        },
+        {
+          "text": "a",
+          "startMs": 15226,
+          "endMs": 15346
+        },
+        {
+          "text": "real",
+          "startMs": 15346,
+          "endMs": 15667
+        },
+        {
+          "text": "hit.",
+          "startMs": 15667,
+          "endMs": 16107
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "driver",
+      "text": "I'm going to take a few pictures of both cars before we do anything else.",
+      "key": true,
+      "startMs": 16790,
+      "endMs": 21430,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 16790,
+          "endMs": 16990
+        },
+        {
+          "text": "going",
+          "startMs": 16990,
+          "endMs": 17230
+        },
+        {
+          "text": "to",
+          "startMs": 17230,
+          "endMs": 17310
+        },
+        {
+          "text": "take",
+          "startMs": 17310,
+          "endMs": 17550
+        },
+        {
+          "text": "a",
+          "startMs": 17550,
+          "endMs": 17590
+        },
+        {
+          "text": "few",
+          "startMs": 17590,
+          "endMs": 17990
+        },
+        {
+          "text": "pictures",
+          "startMs": 17990,
+          "endMs": 18430
+        },
+        {
+          "text": "of",
+          "startMs": 18430,
+          "endMs": 18670
+        },
+        {
+          "text": "both",
+          "startMs": 18670,
+          "endMs": 18989
+        },
+        {
+          "text": "cars",
+          "startMs": 18989,
+          "endMs": 19629
+        },
+        {
+          "text": "before",
+          "startMs": 19669,
+          "endMs": 20029
+        },
+        {
+          "text": "we",
+          "startMs": 20029,
+          "endMs": 20149
+        },
+        {
+          "text": "do",
+          "startMs": 20149,
+          "endMs": 20390
+        },
+        {
+          "text": "anything",
+          "startMs": 20390,
+          "endMs": 20870
+        },
+        {
+          "text": "else.",
+          "startMs": 20870,
+          "endMs": 21430
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "other",
+      "text": "Sure. Look, it's just a dent. Couldn't we settle this between ourselves? I'd rather not call my insurance.",
+      "startMs": 22060,
+      "endMs": 28140,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 22060,
+          "endMs": 22780
+        },
+        {
+          "text": "Look,",
+          "startMs": 22860,
+          "endMs": 23260
+        },
+        {
+          "text": "it's",
+          "startMs": 23300,
+          "endMs": 23620
+        },
+        {
+          "text": "just",
+          "startMs": 23620,
+          "endMs": 23820
+        },
+        {
+          "text": "a",
+          "startMs": 23820,
+          "endMs": 23900
+        },
+        {
+          "text": "dent.",
+          "startMs": 23900,
+          "endMs": 24419
+        },
+        {
+          "text": "Couldn't",
+          "startMs": 24419,
+          "endMs": 24740
+        },
+        {
+          "text": "we",
+          "startMs": 24740,
+          "endMs": 24859
+        },
+        {
+          "text": "settle",
+          "startMs": 24859,
+          "endMs": 25140
+        },
+        {
+          "text": "this",
+          "startMs": 25140,
+          "endMs": 25339
+        },
+        {
+          "text": "between",
+          "startMs": 25339,
+          "endMs": 25620
+        },
+        {
+          "text": "ourselves?",
+          "startMs": 25620,
+          "endMs": 26300
+        },
+        {
+          "text": "I'd",
+          "startMs": 26500,
+          "endMs": 26660
+        },
+        {
+          "text": "rather",
+          "startMs": 26660,
+          "endMs": 26900
+        },
+        {
+          "text": "not",
+          "startMs": 26900,
+          "endMs": 27100
+        },
+        {
+          "text": "call",
+          "startMs": 27100,
+          "endMs": 27300
+        },
+        {
+          "text": "my",
+          "startMs": 27300,
+          "endMs": 27420
+        },
+        {
+          "text": "insurance.",
+          "startMs": 27420,
+          "endMs": 28140
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "driver",
+      "text": "I understand, but I'd feel better doing it by the book. Can we exchange information?",
+      "key": true,
+      "startMs": 28743,
+      "endMs": 34143,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 28743,
+          "endMs": 28983
+        },
+        {
+          "text": "understand,",
+          "startMs": 28983,
+          "endMs": 29943
+        },
+        {
+          "text": "but",
+          "startMs": 29943,
+          "endMs": 30143
+        },
+        {
+          "text": "I'd",
+          "startMs": 30143,
+          "endMs": 30303
+        },
+        {
+          "text": "feel",
+          "startMs": 30303,
+          "endMs": 30583
+        },
+        {
+          "text": "better",
+          "startMs": 30583,
+          "endMs": 30903
+        },
+        {
+          "text": "doing",
+          "startMs": 30903,
+          "endMs": 31182
+        },
+        {
+          "text": "it",
+          "startMs": 31182,
+          "endMs": 31263
+        },
+        {
+          "text": "by",
+          "startMs": 31263,
+          "endMs": 31383
+        },
+        {
+          "text": "the",
+          "startMs": 31383,
+          "endMs": 31542
+        },
+        {
+          "text": "book.",
+          "startMs": 31542,
+          "endMs": 32142
+        },
+        {
+          "text": "Can",
+          "startMs": 32423,
+          "endMs": 32662
+        },
+        {
+          "text": "we",
+          "startMs": 32662,
+          "endMs": 32783
+        },
+        {
+          "text": "exchange",
+          "startMs": 32783,
+          "endMs": 33303
+        },
+        {
+          "text": "information?",
+          "startMs": 33303,
+          "endMs": 34143
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "other",
+      "text": "Okay, fair enough. Here's my license and my insurance card.",
+      "startMs": 34733,
+      "endMs": 38213,
+      "words": [
+        {
+          "text": "Okay,",
+          "startMs": 34733,
+          "endMs": 35173
+        },
+        {
+          "text": "fair",
+          "startMs": 35293,
+          "endMs": 35533
+        },
+        {
+          "text": "enough.",
+          "startMs": 35533,
+          "endMs": 35813
+        },
+        {
+          "text": "Here's",
+          "startMs": 35813,
+          "endMs": 36333
+        },
+        {
+          "text": "my",
+          "startMs": 36333,
+          "endMs": 36493
+        },
+        {
+          "text": "license",
+          "startMs": 36493,
+          "endMs": 37052
+        },
+        {
+          "text": "and",
+          "startMs": 37092,
+          "endMs": 37213
+        },
+        {
+          "text": "my",
+          "startMs": 37213,
+          "endMs": 37373
+        },
+        {
+          "text": "insurance",
+          "startMs": 37373,
+          "endMs": 37813
+        },
+        {
+          "text": "card.",
+          "startMs": 37813,
+          "endMs": 38213
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "driver",
+      "text": "Thanks. Is this phone number still current?",
+      "key": true,
+      "startMs": 38950,
+      "endMs": 41790,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 38950,
+          "endMs": 39590
+        },
+        {
+          "text": "Is",
+          "startMs": 39750,
+          "endMs": 40070
+        },
+        {
+          "text": "this",
+          "startMs": 40070,
+          "endMs": 40310
+        },
+        {
+          "text": "phone",
+          "startMs": 40310,
+          "endMs": 40510
+        },
+        {
+          "text": "number",
+          "startMs": 40510,
+          "endMs": 40790
+        },
+        {
+          "text": "still",
+          "startMs": 40790,
+          "endMs": 41189
+        },
+        {
+          "text": "current?",
+          "startMs": 41189,
+          "endMs": 41790
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "other",
+      "text": "No, the last four digits are different now. It's zero-one-six-two.",
+      "startMs": 42340,
+      "endMs": 46259,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 42340,
+          "endMs": 42860
+        },
+        {
+          "text": "the",
+          "startMs": 42900,
+          "endMs": 43020
+        },
+        {
+          "text": "last",
+          "startMs": 43020,
+          "endMs": 43300
+        },
+        {
+          "text": "four",
+          "startMs": 43300,
+          "endMs": 43540
+        },
+        {
+          "text": "digits",
+          "startMs": 43540,
+          "endMs": 43860
+        },
+        {
+          "text": "are",
+          "startMs": 43860,
+          "endMs": 43940
+        },
+        {
+          "text": "different",
+          "startMs": 43940,
+          "endMs": 44339
+        },
+        {
+          "text": "now.",
+          "startMs": 44339,
+          "endMs": 44779
+        },
+        {
+          "text": "It's",
+          "startMs": 44779,
+          "endMs": 45060
+        },
+        {
+          "text": "zero-one-six-two.",
+          "startMs": 45060,
+          "endMs": 46259
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "driver",
+      "text": "Zero-one-six-two. Got it. I'll text you right now so you have my number, too.",
+      "startMs": 47143,
+      "endMs": 53303,
+      "words": [
+        {
+          "text": "Zero-one-six-two.",
+          "startMs": 47143,
+          "endMs": 48983
+        },
+        {
+          "text": "Got",
+          "startMs": 49223,
+          "endMs": 49503
+        },
+        {
+          "text": "it.",
+          "startMs": 49503,
+          "endMs": 49862
+        },
+        {
+          "text": "I'll",
+          "startMs": 50063,
+          "endMs": 50302
+        },
+        {
+          "text": "text",
+          "startMs": 50302,
+          "endMs": 50663
+        },
+        {
+          "text": "you",
+          "startMs": 50663,
+          "endMs": 50822
+        },
+        {
+          "text": "right",
+          "startMs": 50822,
+          "endMs": 51143
+        },
+        {
+          "text": "now",
+          "startMs": 51143,
+          "endMs": 51583
+        },
+        {
+          "text": "so",
+          "startMs": 51583,
+          "endMs": 51783
+        },
+        {
+          "text": "you",
+          "startMs": 51783,
+          "endMs": 51983
+        },
+        {
+          "text": "have",
+          "startMs": 51983,
+          "endMs": 52183
+        },
+        {
+          "text": "my",
+          "startMs": 52183,
+          "endMs": 52383
+        },
+        {
+          "text": "number,",
+          "startMs": 52383,
+          "endMs": 52743
+        },
+        {
+          "text": "too.",
+          "startMs": 52743,
+          "endMs": 53303
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "other",
+      "text": "It just came through. Should we call the police?",
+      "startMs": 53733,
+      "endMs": 56253,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 53733,
+          "endMs": 53853
+        },
+        {
+          "text": "just",
+          "startMs": 53853,
+          "endMs": 54053
+        },
+        {
+          "text": "came",
+          "startMs": 54053,
+          "endMs": 54293
+        },
+        {
+          "text": "through.",
+          "startMs": 54293,
+          "endMs": 54853
+        },
+        {
+          "text": "Should",
+          "startMs": 55093,
+          "endMs": 55413
+        },
+        {
+          "text": "we",
+          "startMs": 55413,
+          "endMs": 55493
+        },
+        {
+          "text": "call",
+          "startMs": 55493,
+          "endMs": 55653
+        },
+        {
+          "text": "the",
+          "startMs": 55653,
+          "endMs": 55773
+        },
+        {
+          "text": "police?",
+          "startMs": 55773,
+          "endMs": 56253
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "driver",
+      "text": "I think we should ask. I'll call the non-emergency number and find out whether we need a report.",
+      "key": true,
+      "startMs": 56817,
+      "endMs": 62377,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 56817,
+          "endMs": 57097
+        },
+        {
+          "text": "think",
+          "startMs": 57097,
+          "endMs": 57337
+        },
+        {
+          "text": "we",
+          "startMs": 57337,
+          "endMs": 57457
+        },
+        {
+          "text": "should",
+          "startMs": 57457,
+          "endMs": 57697
+        },
+        {
+          "text": "ask.",
+          "startMs": 57697,
+          "endMs": 58137
+        },
+        {
+          "text": "I'll",
+          "startMs": 58177,
+          "endMs": 58377
+        },
+        {
+          "text": "call",
+          "startMs": 58377,
+          "endMs": 58657
+        },
+        {
+          "text": "the",
+          "startMs": 58657,
+          "endMs": 58816
+        },
+        {
+          "text": "non-emergency",
+          "startMs": 58816,
+          "endMs": 59736
+        },
+        {
+          "text": "number",
+          "startMs": 59736,
+          "endMs": 60216
+        },
+        {
+          "text": "and",
+          "startMs": 60216,
+          "endMs": 60417
+        },
+        {
+          "text": "find",
+          "startMs": 60417,
+          "endMs": 60776
+        },
+        {
+          "text": "out",
+          "startMs": 60776,
+          "endMs": 60977
+        },
+        {
+          "text": "whether",
+          "startMs": 60977,
+          "endMs": 61257
+        },
+        {
+          "text": "we",
+          "startMs": 61257,
+          "endMs": 61377
+        },
+        {
+          "text": "need",
+          "startMs": 61377,
+          "endMs": 61577
+        },
+        {
+          "text": "a",
+          "startMs": 61577,
+          "endMs": 61617
+        },
+        {
+          "text": "report.",
+          "startMs": 61617,
+          "endMs": 62377
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Check that everyone is safe",
+    "Exchange details and confirm a number",
+    "Turn down a suggestion politely"
+  ],
+  "preListening": [
+    "What should drivers do right after a small accident?",
+    "Why might someone not want to call their insurance?"
+  ],
+  "opinions": [
+    "You should always call the police after an accident, even a small one.",
+    "Most drivers are honest after an accident.",
+    "Taking pictures can feel rude, but it's necessary."
+  ],
+  "vocabulary": [
+    {
+      "term": "hurt",
+      "meaning": "Injured; feeling pain.",
+      "example": "Is anyone hurt?",
+      "kind": "word"
+    },
+    {
+      "term": "pull over",
+      "meaning": "Drive to the side of the road and stop.",
+      "example": "Let's pull over to that parking lot so we're not blocking traffic.",
+      "kind": "phrase"
+    },
+    {
+      "term": "blocking traffic",
+      "meaning": "Stopping other cars from moving.",
+      "example": "Let's pull over to that parking lot so we're not blocking traffic.",
+      "kind": "phrase"
+    },
+    {
+      "term": "bumper",
+      "meaning": "The long bar on the front or back of a car.",
+      "example": "Wow, my bumper took a real hit.",
+      "kind": "word"
+    },
+    {
+      "term": "dent",
+      "meaning": "A place where metal has been pushed in.",
+      "example": "Look, it's just a dent.",
+      "kind": "word"
+    },
+    {
+      "term": "exchange information",
+      "meaning": "Give each other names, phone numbers and insurance details.",
+      "example": "Can we exchange information?",
+      "kind": "phrase"
+    },
+    {
+      "term": "current",
+      "meaning": "Correct and used now.",
+      "example": "Is this phone number still current?",
+      "kind": "word"
+    },
+    {
+      "term": "non-emergency number",
+      "meaning": "A police phone number for problems that aren't dangerous.",
+      "example": "I'll call the non-emergency number and find out whether we need a report.",
+      "kind": "phrase"
+    },
+    {
+      "term": "shaken up",
+      "meaning": "Upset after something scary.",
+      "example": "I'm fine, just a little shaken up.",
+      "kind": "idiom"
+    },
+    {
+      "term": "by the book",
+      "meaning": "Following the rules exactly.",
+      "example": "I understand, but I'd feel better doing it by the book.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Priya do before anything else in the parking lot?",
+      "choices": [
+        "Calls her insurance",
+        "Fixes the bumper",
+        "Takes pictures of both cars",
+        "Writes a check"
+      ],
+      "answer": 2,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "What does Walt want at first?",
+      "choices": [
+        "To call an ambulance",
+        "To sue Priya",
+        "To buy a new car",
+        "To keep insurance out of it"
+      ],
+      "answer": 3,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What is wrong with the phone number?",
+      "choices": [
+        "The last four digits have changed",
+        "It belongs to his wife",
+        "It has too few digits",
+        "It's a work number"
+      ],
+      "answer": 0,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "Why will Priya call the non-emergency number?",
+      "choices": [
+        "To say someone is hurt",
+        "To ask if they need a report",
+        "To complain about traffic",
+        "To get a tow truck"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "The other driver says, \"Couldn't we settle this between ourselves?\" You'd rather follow the rules. What do you say?",
+      "choices": [
+        "Sure, let's forget our names.",
+        "You're a terrible driver.",
+        "I understand, but I'd feel better doing it by the book."
+      ],
+      "answer": 2,
+      "lineId": "l6",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "People first",
+      "body": "\"Are you okay? Is anyone hurt?\" comes before any talk about cars. If anyone is hurt, call 911.",
+      "lineId": "l1"
+    },
+    {
+      "title": "Polite but firm",
+      "body": "\"I understand, but I'd feel better…\" shows you heard the other person and still says no.",
+      "lineId": "l7"
+    }
+  ],
+  "postListening": [
+    "Practice saying a phone number and checking it: \"Zero-one-six-two. Got it.\"",
+    "Say no politely to one suggestion: \"I understand, but I'd feel better…\""
+  ],
+  "retell": {
+    "prompt": "Tell your partner about the accident and what you did.",
+    "keyPoints": [
+      "nobody was hurt",
+      "took pictures of both cars",
+      "exchanged insurance information",
+      "call the non-emergency number"
+    ]
+  },
+  "investigation": [
+    "Look up what drivers must do after an accident where you live.",
+    "Find the non-emergency police number for your town."
+  ],
+  "related": [
+    "car-rental",
+    "dmv-renewal"
+  ],
+  "nextChallenge": "traffic-stop",
+  "durationMs": 62307
+}

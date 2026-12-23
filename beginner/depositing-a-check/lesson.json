@@ -1,0 +1,750 @@
+{
+  "id": "depositing-a-check",
+  "title": "My First Paycheck",
+  "level": "beginner",
+  "topicId": "money-services",
+  "summary": "A new worker puts a first paycheck in the bank.",
+  "sceneKey": "bank_teller",
+  "scene": {
+    "description": "The counter of a quiet bank on a Friday afternoon."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "teller",
+      "name": "Mr. Osei",
+      "voice": "en-US-GuyNeural",
+      "role": "Bank Teller"
+    },
+    {
+      "id": "customer",
+      "name": "Lena",
+      "voice": "en-US-JennyNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "teller",
+      "text": "Good afternoon! How can I help?",
+      "startMs": 30,
+      "endMs": 2150,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 30,
+          "endMs": 190
+        },
+        {
+          "text": "afternoon!",
+          "startMs": 190,
+          "endMs": 950
+        },
+        {
+          "text": "How",
+          "startMs": 1270,
+          "endMs": 1430
+        },
+        {
+          "text": "can",
+          "startMs": 1430,
+          "endMs": 1590
+        },
+        {
+          "text": "I",
+          "startMs": 1590,
+          "endMs": 1630
+        },
+        {
+          "text": "help?",
+          "startMs": 1630,
+          "endMs": 2150
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Hi. I'd like to deposit this check, please.",
+      "key": true,
+      "startMs": 2580,
+      "endMs": 5100,
+      "words": [
+        {
+          "text": "Hi.",
+          "startMs": 2580,
+          "endMs": 3100
+        },
+        {
+          "text": "I'd",
+          "startMs": 3220,
+          "endMs": 3460
+        },
+        {
+          "text": "like",
+          "startMs": 3460,
+          "endMs": 3620
+        },
+        {
+          "text": "to",
+          "startMs": 3620,
+          "endMs": 3740
+        },
+        {
+          "text": "deposit",
+          "startMs": 3740,
+          "endMs": 4140
+        },
+        {
+          "text": "this",
+          "startMs": 4140,
+          "endMs": 4340
+        },
+        {
+          "text": "check,",
+          "startMs": 4340,
+          "endMs": 4620
+        },
+        {
+          "text": "please.",
+          "startMs": 4620,
+          "endMs": 5100
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "teller",
+      "text": "Sure. Is it your first time here?",
+      "startMs": 5663,
+      "endMs": 7543,
+      "words": [
+        {
+          "text": "Sure.",
+          "startMs": 5663,
+          "endMs": 6303
+        },
+        {
+          "text": "Is",
+          "startMs": 6303,
+          "endMs": 6503
+        },
+        {
+          "text": "it",
+          "startMs": 6503,
+          "endMs": 6583
+        },
+        {
+          "text": "your",
+          "startMs": 6583,
+          "endMs": 6743
+        },
+        {
+          "text": "first",
+          "startMs": 6743,
+          "endMs": 6943
+        },
+        {
+          "text": "time",
+          "startMs": 6943,
+          "endMs": 7183
+        },
+        {
+          "text": "here?",
+          "startMs": 7183,
+          "endMs": 7543
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "Yes! It's my first paycheck from my new job.",
+      "key": true,
+      "direction": "excited",
+      "startMs": 8120,
+      "endMs": 11560,
+      "words": [
+        {
+          "text": "Yes!",
+          "startMs": 8120,
+          "endMs": 8760
+        },
+        {
+          "text": "It's",
+          "startMs": 8840,
+          "endMs": 9120
+        },
+        {
+          "text": "my",
+          "startMs": 9120,
+          "endMs": 9360
+        },
+        {
+          "text": "first",
+          "startMs": 9360,
+          "endMs": 9720
+        },
+        {
+          "text": "paycheck",
+          "startMs": 9720,
+          "endMs": 10280
+        },
+        {
+          "text": "from",
+          "startMs": 10280,
+          "endMs": 10439
+        },
+        {
+          "text": "my",
+          "startMs": 10439,
+          "endMs": 10640
+        },
+        {
+          "text": "new",
+          "startMs": 10640,
+          "endMs": 10879
+        },
+        {
+          "text": "job.",
+          "startMs": 10879,
+          "endMs": 11560
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "teller",
+      "text": "Congratulations! Please sign your name on the back.",
+      "startMs": 11963,
+      "endMs": 14802,
+      "words": [
+        {
+          "text": "Congratulations!",
+          "startMs": 11963,
+          "endMs": 13003
+        },
+        {
+          "text": "Please",
+          "startMs": 13083,
+          "endMs": 13443
+        },
+        {
+          "text": "sign",
+          "startMs": 13443,
+          "endMs": 13723
+        },
+        {
+          "text": "your",
+          "startMs": 13723,
+          "endMs": 13883
+        },
+        {
+          "text": "name",
+          "startMs": 13883,
+          "endMs": 14083
+        },
+        {
+          "text": "on",
+          "startMs": 14083,
+          "endMs": 14163
+        },
+        {
+          "text": "the",
+          "startMs": 14163,
+          "endMs": 14282
+        },
+        {
+          "text": "back.",
+          "startMs": 14282,
+          "endMs": 14802
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "Here?",
+      "key": true,
+      "startMs": 15180,
+      "endMs": 15700,
+      "words": [
+        {
+          "text": "Here?",
+          "startMs": 15180,
+          "endMs": 15700
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "teller",
+      "text": "That's right. And may I see your ID?",
+      "startMs": 16130,
+      "endMs": 18210,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 16130,
+          "endMs": 16370
+        },
+        {
+          "text": "right.",
+          "startMs": 16370,
+          "endMs": 16770
+        },
+        {
+          "text": "And",
+          "startMs": 16930,
+          "endMs": 17130
+        },
+        {
+          "text": "may",
+          "startMs": 17130,
+          "endMs": 17290
+        },
+        {
+          "text": "I",
+          "startMs": 17290,
+          "endMs": 17410
+        },
+        {
+          "text": "see",
+          "startMs": 17410,
+          "endMs": 17610
+        },
+        {
+          "text": "your",
+          "startMs": 17610,
+          "endMs": 17770
+        },
+        {
+          "text": "ID?",
+          "startMs": 17770,
+          "endMs": 18210
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Here you go. Can I get some cash, too?",
+      "startMs": 18853,
+      "endMs": 21333,
+      "words": [
+        {
+          "text": "Here",
+          "startMs": 18853,
+          "endMs": 19053
+        },
+        {
+          "text": "you",
+          "startMs": 19053,
+          "endMs": 19173
+        },
+        {
+          "text": "go.",
+          "startMs": 19173,
+          "endMs": 19773
+        },
+        {
+          "text": "Can",
+          "startMs": 19813,
+          "endMs": 20093
+        },
+        {
+          "text": "I",
+          "startMs": 20093,
+          "endMs": 20173
+        },
+        {
+          "text": "get",
+          "startMs": 20173,
+          "endMs": 20333
+        },
+        {
+          "text": "some",
+          "startMs": 20333,
+          "endMs": 20493
+        },
+        {
+          "text": "cash,",
+          "startMs": 20493,
+          "endMs": 20812
+        },
+        {
+          "text": "too?",
+          "startMs": 20812,
+          "endMs": 21333
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "teller",
+      "text": "Of course. How much would you like?",
+      "startMs": 21897,
+      "endMs": 23777,
+      "words": [
+        {
+          "text": "Of",
+          "startMs": 21897,
+          "endMs": 22057
+        },
+        {
+          "text": "course.",
+          "startMs": 22057,
+          "endMs": 22817
+        },
+        {
+          "text": "How",
+          "startMs": 22817,
+          "endMs": 22937
+        },
+        {
+          "text": "much",
+          "startMs": 22937,
+          "endMs": 23097
+        },
+        {
+          "text": "would",
+          "startMs": 23097,
+          "endMs": 23297
+        },
+        {
+          "text": "you",
+          "startMs": 23297,
+          "endMs": 23417
+        },
+        {
+          "text": "like?",
+          "startMs": 23417,
+          "endMs": 23777
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Forty dollars, please. When can I use the rest?",
+      "key": true,
+      "startMs": 24313,
+      "endMs": 27152,
+      "words": [
+        {
+          "text": "Forty",
+          "startMs": 24313,
+          "endMs": 24593
+        },
+        {
+          "text": "dollars,",
+          "startMs": 24593,
+          "endMs": 24953
+        },
+        {
+          "text": "please.",
+          "startMs": 24953,
+          "endMs": 25713
+        },
+        {
+          "text": "When",
+          "startMs": 25993,
+          "endMs": 26193
+        },
+        {
+          "text": "can",
+          "startMs": 26193,
+          "endMs": 26353
+        },
+        {
+          "text": "I",
+          "startMs": 26353,
+          "endMs": 26433
+        },
+        {
+          "text": "use",
+          "startMs": 26433,
+          "endMs": 26592
+        },
+        {
+          "text": "the",
+          "startMs": 26592,
+          "endMs": 26712
+        },
+        {
+          "text": "rest?",
+          "startMs": 26712,
+          "endMs": 27152
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "teller",
+      "text": "Most of it on Monday. Here's your cash, and here's your receipt.",
+      "startMs": 27663,
+      "endMs": 30823,
+      "words": [
+        {
+          "text": "Most",
+          "startMs": 27663,
+          "endMs": 27943
+        },
+        {
+          "text": "of",
+          "startMs": 27943,
+          "endMs": 28023
+        },
+        {
+          "text": "it",
+          "startMs": 28023,
+          "endMs": 28103
+        },
+        {
+          "text": "on",
+          "startMs": 28103,
+          "endMs": 28263
+        },
+        {
+          "text": "Monday.",
+          "startMs": 28263,
+          "endMs": 28783
+        },
+        {
+          "text": "Here's",
+          "startMs": 28863,
+          "endMs": 29303
+        },
+        {
+          "text": "your",
+          "startMs": 29303,
+          "endMs": 29463
+        },
+        {
+          "text": "cash,",
+          "startMs": 29463,
+          "endMs": 29863
+        },
+        {
+          "text": "and",
+          "startMs": 29863,
+          "endMs": 30022
+        },
+        {
+          "text": "here's",
+          "startMs": 30022,
+          "endMs": 30783
+        },
+        {
+          "text": "your",
+          "startMs": 30823,
+          "endMs": 30823
+        },
+        {
+          "text": "receipt.",
+          "startMs": 30823,
+          "endMs": 30823
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Thank you! I'm taking my mom to dinner.",
+      "startMs": 31413,
+      "endMs": 34252,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 31413,
+          "endMs": 31693
+        },
+        {
+          "text": "you!",
+          "startMs": 31693,
+          "endMs": 32413
+        },
+        {
+          "text": "I'm",
+          "startMs": 32493,
+          "endMs": 32733
+        },
+        {
+          "text": "taking",
+          "startMs": 32733,
+          "endMs": 33013
+        },
+        {
+          "text": "my",
+          "startMs": 33013,
+          "endMs": 33173
+        },
+        {
+          "text": "mom",
+          "startMs": 33173,
+          "endMs": 33373
+        },
+        {
+          "text": "to",
+          "startMs": 33373,
+          "endMs": 33493
+        },
+        {
+          "text": "dinner.",
+          "startMs": 33493,
+          "endMs": 34252
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Deposit a check at a bank",
+    "Ask for cash back",
+    "Ask when money is ready"
+  ],
+  "preListening": [
+    "What did you buy with the first money you earned?",
+    "Do you go to a bank or use an app?"
+  ],
+  "opinions": [
+    "Cash is better than a card.",
+    "You should save part of every paycheck.",
+    "Banks are easy places to practice English."
+  ],
+  "vocabulary": [
+    {
+      "term": "deposit",
+      "meaning": "Put money into a bank account.",
+      "example": "I'd like to deposit this check, please.",
+      "kind": "word"
+    },
+    {
+      "term": "check",
+      "meaning": "A paper that tells a bank to pay someone.",
+      "example": "I'd like to deposit this check, please.",
+      "kind": "word"
+    },
+    {
+      "term": "paycheck",
+      "meaning": "A check for the work you did.",
+      "example": "It's my first paycheck from my new job.",
+      "kind": "word"
+    },
+    {
+      "term": "sign",
+      "meaning": "Write your name on something.",
+      "example": "Please sign your name on the back.",
+      "kind": "word"
+    },
+    {
+      "term": "cash",
+      "meaning": "Money in bills and coins.",
+      "example": "Can I get some cash, too?",
+      "kind": "word"
+    },
+    {
+      "term": "receipt",
+      "meaning": "A paper that shows what you paid or deposited.",
+      "example": "Here's your cash, and here's your receipt.",
+      "kind": "word"
+    },
+    {
+      "term": "Here you go",
+      "meaning": "Said when you give something to someone.",
+      "example": "Here you go.",
+      "kind": "idiom"
+    },
+    {
+      "term": "the rest",
+      "meaning": "The part that is left.",
+      "example": "When can I use the rest?",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "What does Lena write on the check?",
+      "choices": [
+        "Her address",
+        "The date",
+        "Her mother's name",
+        "Her name"
+      ],
+      "answer": 3,
+      "lineId": "l5"
+    },
+    {
+      "id": "q2",
+      "question": "How much cash does she want?",
+      "choices": [
+        "Forty dollars",
+        "Fourteen dollars",
+        "Four dollars",
+        "Four hundred dollars"
+      ],
+      "answer": 0,
+      "lineId": "l10"
+    },
+    {
+      "id": "q3",
+      "question": "When can she use most of the money?",
+      "choices": [
+        "On Friday",
+        "On Monday",
+        "Today",
+        "Next month"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "A bank teller says, \"How can I help?\" You have a check. What do you say?",
+      "choices": [
+        "I'd like a table for two.",
+        "It's in the back.",
+        "I'd like to deposit this check, please."
+      ],
+      "answer": 2,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Sign it at the bank",
+      "body": "Many people wait to sign the back of a check until they are at the counter. It's safer if the check gets lost.",
+      "lineId": "l5"
+    },
+    {
+      "title": "Ask when you can use it",
+      "body": "Banks often need some time before all the money from a check is ready.",
+      "lineId": "l11"
+    }
+  ],
+  "postListening": [
+    "Practice: \"I'd like to deposit this check, please.\"",
+    "Say these amounts out loud: fourteen, forty, four hundred."
+  ],
+  "retell": {
+    "prompt": "Tell your mother about your visit to the bank.",
+    "keyPoints": [
+      "first paycheck",
+      "signed the back",
+      "forty dollars in cash",
+      "the rest on Monday"
+    ]
+  },
+  "investigation": [
+    "Look at a sample check online and find where to sign.",
+    "Find out the opening hours of a bank near you."
+  ],
+  "related": [
+    "post-office",
+    "paying-a-bill"
+  ],
+  "nextChallenge": "first-credit-card",
+  "durationMs": 34050
+}

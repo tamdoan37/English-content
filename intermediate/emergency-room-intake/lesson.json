@@ -1,0 +1,1166 @@
+{
+  "id": "emergency-room-intake",
+  "title": "In the Emergency Room",
+  "level": "intermediate",
+  "topicId": "emergencies-safety",
+  "summary": "A nurse asks a patient about pain, medicine and allergies.",
+  "sceneKey": "clinic_desk",
+  "scene": {
+    "description": "A small room near the entrance of a hospital emergency department."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "nurse",
+      "name": "Colleen",
+      "voice": "en-US-JennyNeural",
+      "role": "Nurse"
+    },
+    {
+      "id": "patient",
+      "name": "Hassan",
+      "voice": "en-US-GuyNeural",
+      "role": "Patient"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "nurse",
+      "text": "Hi, I'm Colleen, one of the nurses. What brings you in tonight?",
+      "startMs": 30,
+      "endMs": 3869,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 30,
+          "endMs": 110
+        },
+        {
+          "text": "I'm",
+          "startMs": 110,
+          "endMs": 750
+        },
+        {
+          "text": "Colleen,",
+          "startMs": 750,
+          "endMs": 1310
+        },
+        {
+          "text": "one",
+          "startMs": 1350,
+          "endMs": 1550
+        },
+        {
+          "text": "of",
+          "startMs": 1550,
+          "endMs": 1630
+        },
+        {
+          "text": "the",
+          "startMs": 1630,
+          "endMs": 1750
+        },
+        {
+          "text": "nurses.",
+          "startMs": 1750,
+          "endMs": 2429
+        },
+        {
+          "text": "What",
+          "startMs": 2630,
+          "endMs": 2869
+        },
+        {
+          "text": "brings",
+          "startMs": 2869,
+          "endMs": 3110
+        },
+        {
+          "text": "you",
+          "startMs": 3110,
+          "endMs": 3230
+        },
+        {
+          "text": "in",
+          "startMs": 3230,
+          "endMs": 3309
+        },
+        {
+          "text": "tonight?",
+          "startMs": 3309,
+          "endMs": 3869
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "patient",
+      "text": "I've got a sharp pain in my stomach. It started this morning, and it's getting worse.",
+      "key": true,
+      "startMs": 4447,
+      "endMs": 8567,
+      "words": [
+        {
+          "text": "I've",
+          "startMs": 4447,
+          "endMs": 4607
+        },
+        {
+          "text": "got",
+          "startMs": 4607,
+          "endMs": 4727
+        },
+        {
+          "text": "a",
+          "startMs": 4727,
+          "endMs": 4767
+        },
+        {
+          "text": "sharp",
+          "startMs": 4767,
+          "endMs": 5167
+        },
+        {
+          "text": "pain",
+          "startMs": 5167,
+          "endMs": 5367
+        },
+        {
+          "text": "in",
+          "startMs": 5367,
+          "endMs": 5447
+        },
+        {
+          "text": "my",
+          "startMs": 5447,
+          "endMs": 5567
+        },
+        {
+          "text": "stomach.",
+          "startMs": 5567,
+          "endMs": 6087
+        },
+        {
+          "text": "It",
+          "startMs": 6327,
+          "endMs": 6487
+        },
+        {
+          "text": "started",
+          "startMs": 6487,
+          "endMs": 6806
+        },
+        {
+          "text": "this",
+          "startMs": 6806,
+          "endMs": 6967
+        },
+        {
+          "text": "morning,",
+          "startMs": 6967,
+          "endMs": 7447
+        },
+        {
+          "text": "and",
+          "startMs": 7487,
+          "endMs": 7607
+        },
+        {
+          "text": "it's",
+          "startMs": 7607,
+          "endMs": 7766
+        },
+        {
+          "text": "getting",
+          "startMs": 7766,
+          "endMs": 8047
+        },
+        {
+          "text": "worse.",
+          "startMs": 8047,
+          "endMs": 8567
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "nurse",
+      "text": "Can you point to where it hurts?",
+      "startMs": 9130,
+      "endMs": 11129,
+      "words": [
+        {
+          "text": "Can",
+          "startMs": 9130,
+          "endMs": 9370
+        },
+        {
+          "text": "you",
+          "startMs": 9370,
+          "endMs": 9530
+        },
+        {
+          "text": "point",
+          "startMs": 9530,
+          "endMs": 9930
+        },
+        {
+          "text": "to",
+          "startMs": 9930,
+          "endMs": 10170
+        },
+        {
+          "text": "where",
+          "startMs": 10170,
+          "endMs": 10410
+        },
+        {
+          "text": "it",
+          "startMs": 10410,
+          "endMs": 10490
+        },
+        {
+          "text": "hurts?",
+          "startMs": 10490,
+          "endMs": 11129
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "patient",
+      "text": "It was in the middle at first, but now it's down here on the right side.",
+      "key": true,
+      "startMs": 11680,
+      "endMs": 15479,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 11680,
+          "endMs": 11760
+        },
+        {
+          "text": "was",
+          "startMs": 11760,
+          "endMs": 11920
+        },
+        {
+          "text": "in",
+          "startMs": 11920,
+          "endMs": 12000
+        },
+        {
+          "text": "the",
+          "startMs": 12000,
+          "endMs": 12120
+        },
+        {
+          "text": "middle",
+          "startMs": 12120,
+          "endMs": 12440
+        },
+        {
+          "text": "at",
+          "startMs": 12440,
+          "endMs": 12520
+        },
+        {
+          "text": "first,",
+          "startMs": 12520,
+          "endMs": 13280
+        },
+        {
+          "text": "but",
+          "startMs": 13400,
+          "endMs": 13560
+        },
+        {
+          "text": "now",
+          "startMs": 13560,
+          "endMs": 13800
+        },
+        {
+          "text": "it's",
+          "startMs": 13800,
+          "endMs": 13959
+        },
+        {
+          "text": "down",
+          "startMs": 13959,
+          "endMs": 14240
+        },
+        {
+          "text": "here",
+          "startMs": 14240,
+          "endMs": 14479
+        },
+        {
+          "text": "on",
+          "startMs": 14479,
+          "endMs": 14559
+        },
+        {
+          "text": "the",
+          "startMs": 14559,
+          "endMs": 14680
+        },
+        {
+          "text": "right",
+          "startMs": 14680,
+          "endMs": 14880
+        },
+        {
+          "text": "side.",
+          "startMs": 14880,
+          "endMs": 15479
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "nurse",
+      "text": "Okay. On a scale of one to ten, how bad is it?",
+      "startMs": 15963,
+      "endMs": 19123,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 15963,
+          "endMs": 16363
+        },
+        {
+          "text": "On",
+          "startMs": 16643,
+          "endMs": 16803
+        },
+        {
+          "text": "a",
+          "startMs": 16803,
+          "endMs": 16843
+        },
+        {
+          "text": "scale",
+          "startMs": 16843,
+          "endMs": 17243
+        },
+        {
+          "text": "of",
+          "startMs": 17243,
+          "endMs": 17323
+        },
+        {
+          "text": "one",
+          "startMs": 17323,
+          "endMs": 17563
+        },
+        {
+          "text": "to",
+          "startMs": 17563,
+          "endMs": 17643
+        },
+        {
+          "text": "ten,",
+          "startMs": 17643,
+          "endMs": 18242
+        },
+        {
+          "text": "how",
+          "startMs": 18282,
+          "endMs": 18523
+        },
+        {
+          "text": "bad",
+          "startMs": 18523,
+          "endMs": 18722
+        },
+        {
+          "text": "is",
+          "startMs": 18722,
+          "endMs": 18882
+        },
+        {
+          "text": "it?",
+          "startMs": 18882,
+          "endMs": 19123
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "patient",
+      "text": "About a seven. It's an eight when I cough.",
+      "startMs": 19713,
+      "endMs": 22193,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 19713,
+          "endMs": 19993
+        },
+        {
+          "text": "a",
+          "startMs": 19993,
+          "endMs": 20033
+        },
+        {
+          "text": "seven.",
+          "startMs": 20033,
+          "endMs": 20513
+        },
+        {
+          "text": "It's",
+          "startMs": 20793,
+          "endMs": 21033
+        },
+        {
+          "text": "an",
+          "startMs": 21033,
+          "endMs": 21153
+        },
+        {
+          "text": "eight",
+          "startMs": 21153,
+          "endMs": 21433
+        },
+        {
+          "text": "when",
+          "startMs": 21433,
+          "endMs": 21593
+        },
+        {
+          "text": "I",
+          "startMs": 21593,
+          "endMs": 21712
+        },
+        {
+          "text": "cough.",
+          "startMs": 21712,
+          "endMs": 22193
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "nurse",
+      "text": "Any fever, vomiting or trouble eating?",
+      "startMs": 22797,
+      "endMs": 25636,
+      "words": [
+        {
+          "text": "Any",
+          "startMs": 22797,
+          "endMs": 23037
+        },
+        {
+          "text": "fever,",
+          "startMs": 23037,
+          "endMs": 23677
+        },
+        {
+          "text": "vomiting",
+          "startMs": 23677,
+          "endMs": 24317
+        },
+        {
+          "text": "or",
+          "startMs": 24317,
+          "endMs": 24677
+        },
+        {
+          "text": "trouble",
+          "startMs": 24677,
+          "endMs": 25037
+        },
+        {
+          "text": "eating?",
+          "startMs": 25037,
+          "endMs": 25636
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "patient",
+      "text": "I threw up twice, and I haven't been able to keep anything down since lunch.",
+      "key": true,
+      "startMs": 26147,
+      "endMs": 30267,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 26147,
+          "endMs": 26267
+        },
+        {
+          "text": "threw",
+          "startMs": 26267,
+          "endMs": 26547
+        },
+        {
+          "text": "up",
+          "startMs": 26547,
+          "endMs": 26707
+        },
+        {
+          "text": "twice,",
+          "startMs": 26707,
+          "endMs": 27307
+        },
+        {
+          "text": "and",
+          "startMs": 27347,
+          "endMs": 27507
+        },
+        {
+          "text": "I",
+          "startMs": 27507,
+          "endMs": 27547
+        },
+        {
+          "text": "haven't",
+          "startMs": 27547,
+          "endMs": 27907
+        },
+        {
+          "text": "been",
+          "startMs": 27907,
+          "endMs": 28067
+        },
+        {
+          "text": "able",
+          "startMs": 28067,
+          "endMs": 28227
+        },
+        {
+          "text": "to",
+          "startMs": 28227,
+          "endMs": 28307
+        },
+        {
+          "text": "keep",
+          "startMs": 28307,
+          "endMs": 28546
+        },
+        {
+          "text": "anything",
+          "startMs": 28546,
+          "endMs": 29026
+        },
+        {
+          "text": "down",
+          "startMs": 29026,
+          "endMs": 29307
+        },
+        {
+          "text": "since",
+          "startMs": 29307,
+          "endMs": 29586
+        },
+        {
+          "text": "lunch.",
+          "startMs": 29586,
+          "endMs": 30267
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "nurse",
+      "text": "Are you taking any medicine, or are you allergic to anything?",
+      "startMs": 30697,
+      "endMs": 34177,
+      "words": [
+        {
+          "text": "Are",
+          "startMs": 30697,
+          "endMs": 30857
+        },
+        {
+          "text": "you",
+          "startMs": 30857,
+          "endMs": 31057
+        },
+        {
+          "text": "taking",
+          "startMs": 31057,
+          "endMs": 31417
+        },
+        {
+          "text": "any",
+          "startMs": 31417,
+          "endMs": 31657
+        },
+        {
+          "text": "medicine,",
+          "startMs": 31657,
+          "endMs": 32297
+        },
+        {
+          "text": "or",
+          "startMs": 32337,
+          "endMs": 32696
+        },
+        {
+          "text": "are",
+          "startMs": 32696,
+          "endMs": 32857
+        },
+        {
+          "text": "you",
+          "startMs": 32857,
+          "endMs": 32976
+        },
+        {
+          "text": "allergic",
+          "startMs": 32976,
+          "endMs": 33417
+        },
+        {
+          "text": "to",
+          "startMs": 33417,
+          "endMs": 33536
+        },
+        {
+          "text": "anything?",
+          "startMs": 33536,
+          "endMs": 34177
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "patient",
+      "text": "I take a pill for blood pressure. And I'm allergic to penicillin.",
+      "key": true,
+      "startMs": 34753,
+      "endMs": 37753,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 34753,
+          "endMs": 34793
+        },
+        {
+          "text": "take",
+          "startMs": 34793,
+          "endMs": 34993
+        },
+        {
+          "text": "a",
+          "startMs": 34993,
+          "endMs": 35073
+        },
+        {
+          "text": "pill",
+          "startMs": 35073,
+          "endMs": 35273
+        },
+        {
+          "text": "for",
+          "startMs": 35273,
+          "endMs": 35433
+        },
+        {
+          "text": "blood",
+          "startMs": 35433,
+          "endMs": 35673
+        },
+        {
+          "text": "pressure.",
+          "startMs": 35673,
+          "endMs": 36273
+        },
+        {
+          "text": "And",
+          "startMs": 36313,
+          "endMs": 36433
+        },
+        {
+          "text": "I'm",
+          "startMs": 36433,
+          "endMs": 36553
+        },
+        {
+          "text": "allergic",
+          "startMs": 36553,
+          "endMs": 36953
+        },
+        {
+          "text": "to",
+          "startMs": 36953,
+          "endMs": 37072
+        },
+        {
+          "text": "penicillin.",
+          "startMs": 37072,
+          "endMs": 37753
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "nurse",
+      "text": "Did you say penicillin? Thank you. That's really important, so I'm putting it on your wristband.",
+      "startMs": 38330,
+      "endMs": 44050,
+      "words": [
+        {
+          "text": "Did",
+          "startMs": 38330,
+          "endMs": 38450
+        },
+        {
+          "text": "you",
+          "startMs": 38450,
+          "endMs": 38570
+        },
+        {
+          "text": "say",
+          "startMs": 38570,
+          "endMs": 38770
+        },
+        {
+          "text": "penicillin?",
+          "startMs": 38770,
+          "endMs": 39650
+        },
+        {
+          "text": "Thank",
+          "startMs": 40050,
+          "endMs": 40370
+        },
+        {
+          "text": "you.",
+          "startMs": 40370,
+          "endMs": 40890
+        },
+        {
+          "text": "That's",
+          "startMs": 41050,
+          "endMs": 41410
+        },
+        {
+          "text": "really",
+          "startMs": 41410,
+          "endMs": 41729
+        },
+        {
+          "text": "important,",
+          "startMs": 41729,
+          "endMs": 42289
+        },
+        {
+          "text": "so",
+          "startMs": 42289,
+          "endMs": 42650
+        },
+        {
+          "text": "I'm",
+          "startMs": 42650,
+          "endMs": 42850
+        },
+        {
+          "text": "putting",
+          "startMs": 42850,
+          "endMs": 43130
+        },
+        {
+          "text": "it",
+          "startMs": 43130,
+          "endMs": 43210
+        },
+        {
+          "text": "on",
+          "startMs": 43210,
+          "endMs": 43290
+        },
+        {
+          "text": "your",
+          "startMs": 43290,
+          "endMs": 43490
+        },
+        {
+          "text": "wristband.",
+          "startMs": 43490,
+          "endMs": 44050
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "patient",
+      "text": "Will I have to wait long?",
+      "startMs": 44613,
+      "endMs": 45853,
+      "words": [
+        {
+          "text": "Will",
+          "startMs": 44613,
+          "endMs": 44813
+        },
+        {
+          "text": "I",
+          "startMs": 44813,
+          "endMs": 44853
+        },
+        {
+          "text": "have",
+          "startMs": 44853,
+          "endMs": 45053
+        },
+        {
+          "text": "to",
+          "startMs": 45053,
+          "endMs": 45173
+        },
+        {
+          "text": "wait",
+          "startMs": 45173,
+          "endMs": 45373
+        },
+        {
+          "text": "long?",
+          "startMs": 45373,
+          "endMs": 45853
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "nurse",
+      "text": "We see the most serious cases first, and I don't want to sit on this. A doctor will be in shortly.",
+      "startMs": 46983,
+      "endMs": 53543,
+      "words": [
+        {
+          "text": "We",
+          "startMs": 46983,
+          "endMs": 47223
+        },
+        {
+          "text": "see",
+          "startMs": 47223,
+          "endMs": 47463
+        },
+        {
+          "text": "the",
+          "startMs": 47463,
+          "endMs": 47583
+        },
+        {
+          "text": "most",
+          "startMs": 47583,
+          "endMs": 47983
+        },
+        {
+          "text": "serious",
+          "startMs": 47983,
+          "endMs": 48543
+        },
+        {
+          "text": "cases",
+          "startMs": 48543,
+          "endMs": 48943
+        },
+        {
+          "text": "first,",
+          "startMs": 48943,
+          "endMs": 49543
+        },
+        {
+          "text": "and",
+          "startMs": 49703,
+          "endMs": 50223
+        },
+        {
+          "text": "I",
+          "startMs": 50223,
+          "endMs": 50342
+        },
+        {
+          "text": "don't",
+          "startMs": 50342,
+          "endMs": 50543
+        },
+        {
+          "text": "want",
+          "startMs": 50543,
+          "endMs": 50703
+        },
+        {
+          "text": "to",
+          "startMs": 50703,
+          "endMs": 50782
+        },
+        {
+          "text": "sit",
+          "startMs": 50782,
+          "endMs": 51023
+        },
+        {
+          "text": "on",
+          "startMs": 51023,
+          "endMs": 51183
+        },
+        {
+          "text": "this.",
+          "startMs": 51183,
+          "endMs": 51663
+        },
+        {
+          "text": "A",
+          "startMs": 51903,
+          "endMs": 52063
+        },
+        {
+          "text": "doctor",
+          "startMs": 52063,
+          "endMs": 52423
+        },
+        {
+          "text": "will",
+          "startMs": 52423,
+          "endMs": 52583
+        },
+        {
+          "text": "be",
+          "startMs": 52583,
+          "endMs": 52743
+        },
+        {
+          "text": "in",
+          "startMs": 52743,
+          "endMs": 52823
+        },
+        {
+          "text": "shortly.",
+          "startMs": 52823,
+          "endMs": 53543
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "patient",
+      "text": "Okay. Could I call my wife before then?",
+      "startMs": 54067,
+      "endMs": 56227,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 54067,
+          "endMs": 54587
+        },
+        {
+          "text": "Could",
+          "startMs": 54747,
+          "endMs": 54987
+        },
+        {
+          "text": "I",
+          "startMs": 54987,
+          "endMs": 55067
+        },
+        {
+          "text": "call",
+          "startMs": 55067,
+          "endMs": 55267
+        },
+        {
+          "text": "my",
+          "startMs": 55267,
+          "endMs": 55387
+        },
+        {
+          "text": "wife",
+          "startMs": 55387,
+          "endMs": 55667
+        },
+        {
+          "text": "before",
+          "startMs": 55667,
+          "endMs": 55947
+        },
+        {
+          "text": "then?",
+          "startMs": 55947,
+          "endMs": 56227
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe pain: where, when and how strong",
+    "Share medicines and allergies",
+    "Ask about the wait"
+  ],
+  "preListening": [
+    "What questions do nurses usually ask?",
+    "What health information should you always carry with you?"
+  ],
+  "opinions": [
+    "It's hard to describe pain in a second language.",
+    "Hospitals should have interpreters at all hours.",
+    "People often wait too long before getting help."
+  ],
+  "vocabulary": [
+    {
+      "term": "sharp pain",
+      "meaning": "A strong, sudden pain, like a knife.",
+      "example": "I've got a sharp pain in my stomach.",
+      "kind": "phrase"
+    },
+    {
+      "term": "getting worse",
+      "meaning": "Becoming more serious.",
+      "example": "It started this morning, and it's getting worse.",
+      "kind": "phrase"
+    },
+    {
+      "term": "scale",
+      "meaning": "A set of numbers used to measure something.",
+      "example": "On a scale of one to ten, how bad is it?",
+      "kind": "word"
+    },
+    {
+      "term": "fever",
+      "meaning": "A body temperature that's too high.",
+      "example": "Any fever, vomiting or trouble eating?",
+      "kind": "word"
+    },
+    {
+      "term": "threw up",
+      "meaning": "Vomited; food came back up from the stomach.",
+      "example": "I threw up twice, and I haven't been able to keep anything down since lunch.",
+      "kind": "phrase"
+    },
+    {
+      "term": "blood pressure",
+      "meaning": "How hard your blood pushes through your body.",
+      "example": "I take a pill for blood pressure.",
+      "kind": "phrase"
+    },
+    {
+      "term": "allergic to",
+      "meaning": "Getting sick from a certain food or medicine.",
+      "example": "Are you taking any medicine, or are you allergic to anything?",
+      "kind": "phrase"
+    },
+    {
+      "term": "wristband",
+      "meaning": "A band around your arm with your name on it.",
+      "example": "That's really important, so I'm putting it on your wristband.",
+      "kind": "word"
+    },
+    {
+      "term": "keep anything down",
+      "meaning": "Eat or drink without vomiting.",
+      "example": "I threw up twice, and I haven't been able to keep anything down since lunch.",
+      "kind": "idiom"
+    },
+    {
+      "term": "sit on (something)",
+      "meaning": "Wait too long before doing something about it.",
+      "example": "I don't want to sit on this.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where is the pain now?",
+      "choices": [
+        "In the middle",
+        "In his back",
+        "On the right side",
+        "On the left side"
+      ],
+      "answer": 2,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "When is the pain worse?",
+      "choices": [
+        "When he sits",
+        "When he sleeps",
+        "When he talks",
+        "When he coughs"
+      ],
+      "answer": 3,
+      "lineId": "l6"
+    },
+    {
+      "id": "q3",
+      "question": "What is Hassan allergic to?",
+      "choices": [
+        "Penicillin",
+        "Blood pressure pills",
+        "Nuts",
+        "Cough medicine"
+      ],
+      "answer": 0,
+      "lineId": "l10"
+    },
+    {
+      "id": "q4",
+      "question": "Why won't he wait long?",
+      "choices": [
+        "The hospital is empty",
+        "The nurse thinks it may be serious",
+        "He has an appointment",
+        "His wife is a doctor there"
+      ],
+      "answer": 1,
+      "lineId": "l13"
+    },
+    {
+      "id": "q5",
+      "question": "The nurse asks, \"On a scale of one to ten, how bad is it?\" What's a clear answer?",
+      "choices": [
+        "It started this morning.",
+        "About a seven. It's an eight when I cough.",
+        "I'm allergic to penicillin."
+      ],
+      "answer": 1,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Not first come, first served",
+      "body": "Emergency rooms see the most serious patients first. If your pain gets worse while you wait, tell the staff.",
+      "lineId": "l13"
+    },
+    {
+      "title": "Say it even if they don't ask",
+      "body": "Always mention allergies and every medicine you take, including vitamins. Keep a list on your phone.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Describe an old injury: where it hurt, when it started and how bad it was.",
+    "Practice this sentence with your own details: \"I'm allergic to…\" or \"I'm not allergic to anything.\""
+  ],
+  "retell": {
+    "prompt": "Call your wife and explain why you're at the hospital.",
+    "keyPoints": [
+      "sharp pain in my stomach",
+      "started this morning",
+      "threw up twice",
+      "doctor will be in shortly"
+    ]
+  },
+  "investigation": [
+    "Make a list in English of the medicines you take.",
+    "Find out whether hospitals near you offer free interpreters."
+  ],
+  "related": [
+    "urgent-care",
+    "pharmacy-pickup"
+  ],
+  "nextChallenge": "witness-statement",
+  "durationMs": 56303
+}

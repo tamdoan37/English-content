@@ -8,7 +8,7 @@
   "scene": {
     "description": "A small team gathered around a screen for a quick morning check-in."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "lead",
@@ -35,78 +35,78 @@
       "speakerId": "lead",
       "text": "Morning, everyone. Let's keep this quick. Davis, do you want to kick us off?",
       "key": true,
-      "startMs": 50,
-      "endMs": 6363,
+      "startMs": 190,
+      "endMs": 5110,
       "words": [
         {
           "text": "Morning,",
-          "startMs": 50,
-          "endMs": 550
+          "startMs": 190,
+          "endMs": 630
         },
         {
           "text": "everyone.",
-          "startMs": 725,
-          "endMs": 1363
+          "startMs": 630,
+          "endMs": 1390
         },
         {
           "text": "Let's",
-          "startMs": 2225,
-          "endMs": 2550
+          "startMs": 1430,
+          "endMs": 1750
         },
         {
           "text": "keep",
-          "startMs": 2563,
-          "endMs": 2800
+          "startMs": 1750,
+          "endMs": 1950
         },
         {
           "text": "this",
-          "startMs": 2813,
-          "endMs": 3000
+          "startMs": 1950,
+          "endMs": 2150
         },
         {
           "text": "quick.",
-          "startMs": 3013,
-          "endMs": 3500
+          "startMs": 2150,
+          "endMs": 2829
         },
         {
           "text": "Davis,",
-          "startMs": 4363,
-          "endMs": 4925
+          "startMs": 2869,
+          "endMs": 3590
         },
         {
           "text": "do",
-          "startMs": 5088,
-          "endMs": 5163
+          "startMs": 3710,
+          "endMs": 3829
         },
         {
           "text": "you",
-          "startMs": 5175,
-          "endMs": 5263
+          "startMs": 3829,
+          "endMs": 3949
         },
         {
           "text": "want",
-          "startMs": 5275,
-          "endMs": 5475
+          "startMs": 3949,
+          "endMs": 4110
         },
         {
           "text": "to",
-          "startMs": 5488,
-          "endMs": 5563
+          "startMs": 4110,
+          "endMs": 4190
         },
         {
           "text": "kick",
-          "startMs": 5575,
-          "endMs": 5800
+          "startMs": 4190,
+          "endMs": 4350
         },
         {
           "text": "us",
-          "startMs": 5813,
-          "endMs": 5975
+          "startMs": 4350,
+          "endMs": 4510
         },
         {
           "text": "off?",
-          "startMs": 5988,
-          "endMs": 6363
+          "startMs": 4510,
+          "endMs": 5110
         }
       ]
     },
@@ -115,88 +115,88 @@
       "speakerId": "dev",
       "text": "Sure. Yesterday I wrapped up the login screen. Today I'm moving on to the settings page.",
       "key": true,
-      "startMs": 7888,
-      "endMs": 14338,
+      "startMs": 5660,
+      "endMs": 12740,
       "words": [
         {
           "text": "Sure.",
-          "startMs": 7888,
-          "endMs": 8363
+          "startMs": 5660,
+          "endMs": 6620
         },
         {
           "text": "Yesterday",
-          "startMs": 9213,
-          "endMs": 9775
+          "startMs": 6660,
+          "endMs": 7660
         },
         {
           "text": "I",
-          "startMs": 9788,
-          "endMs": 9863
+          "startMs": 7700,
+          "endMs": 7939
         },
         {
           "text": "wrapped",
-          "startMs": 9875,
-          "endMs": 10175
+          "startMs": 7939,
+          "endMs": 8340
         },
         {
           "text": "up",
-          "startMs": 10188,
-          "endMs": 10300
+          "startMs": 8340,
+          "endMs": 8459
         },
         {
           "text": "the",
-          "startMs": 10313,
-          "endMs": 10400
+          "startMs": 8459,
+          "endMs": 8620
         },
         {
           "text": "login",
-          "startMs": 10413,
-          "endMs": 10750
+          "startMs": 8620,
+          "endMs": 9019
         },
         {
           "text": "screen.",
-          "startMs": 10763,
-          "endMs": 11263
+          "startMs": 9019,
+          "endMs": 9700
         },
         {
           "text": "Today",
-          "startMs": 12125,
-          "endMs": 12513
+          "startMs": 9980,
+          "endMs": 10540
         },
         {
           "text": "I'm",
-          "startMs": 12525,
-          "endMs": 12663
+          "startMs": 10540,
+          "endMs": 10780
         },
         {
           "text": "moving",
-          "startMs": 12675,
-          "endMs": 13013
+          "startMs": 10780,
+          "endMs": 11140
         },
         {
           "text": "on",
-          "startMs": 13025,
-          "endMs": 13150
+          "startMs": 11140,
+          "endMs": 11340
         },
         {
           "text": "to",
-          "startMs": 13163,
-          "endMs": 13250
+          "startMs": 11340,
+          "endMs": 11460
         },
         {
           "text": "the",
-          "startMs": 13263,
-          "endMs": 13375
+          "startMs": 11460,
+          "endMs": 11580
         },
         {
           "text": "settings",
-          "startMs": 13388,
-          "endMs": 13775
+          "startMs": 11580,
+          "endMs": 12020
         },
         {
           "text": "page.",
-          "startMs": 13788,
-          "endMs": 14338
+          "startMs": 12020,
+          "endMs": 12740
         }
       ]
     },
@@ -204,28 +204,28 @@
       "id": "l3",
       "speakerId": "lead",
       "text": "Great. Anything blocking you?",
-      "startMs": 15863,
-      "endMs": 18400,
+      "startMs": 13290,
+      "endMs": 15810,
       "words": [
         {
           "text": "Great.",
-          "startMs": 15863,
-          "endMs": 16450
+          "startMs": 13290,
+          "endMs": 14130
         },
         {
           "text": "Anything",
-          "startMs": 17300,
-          "endMs": 17750
+          "startMs": 14370,
+          "endMs": 14890
         },
         {
           "text": "blocking",
-          "startMs": 17763,
-          "endMs": 18138
+          "startMs": 14890,
+          "endMs": 15330
         },
         {
           "text": "you?",
-          "startMs": 18150,
-          "endMs": 18400
+          "startMs": 15330,
+          "endMs": 15810
         }
       ]
     },
@@ -234,78 +234,78 @@
       "speakerId": "dev",
       "text": "Kind of. I'm still waiting on the final icons before I can ship it.",
       "key": true,
-      "startMs": 19913,
-      "endMs": 24325,
+      "startMs": 16280,
+      "endMs": 20800,
       "words": [
         {
           "text": "Kind",
-          "startMs": 19913,
-          "endMs": 20250
+          "startMs": 16280,
+          "endMs": 16640
         },
         {
           "text": "of.",
-          "startMs": 20263,
-          "endMs": 20513
+          "startMs": 16640,
+          "endMs": 16960
         },
         {
           "text": "I'm",
-          "startMs": 21375,
-          "endMs": 21575
+          "startMs": 17240,
+          "endMs": 17560
         },
         {
           "text": "still",
-          "startMs": 21588,
-          "endMs": 21900
+          "startMs": 17560,
+          "endMs": 17840
         },
         {
           "text": "waiting",
-          "startMs": 21913,
-          "endMs": 22213
+          "startMs": 17840,
+          "endMs": 18160
         },
         {
           "text": "on",
-          "startMs": 22225,
-          "endMs": 22313
+          "startMs": 18160,
+          "endMs": 18239
         },
         {
           "text": "the",
-          "startMs": 22325,
-          "endMs": 22388
+          "startMs": 18239,
+          "endMs": 18400
         },
         {
           "text": "final",
-          "startMs": 22400,
-          "endMs": 22750
+          "startMs": 18400,
+          "endMs": 18840
         },
         {
           "text": "icons",
-          "startMs": 22763,
-          "endMs": 23275
+          "startMs": 18840,
+          "endMs": 19480
         },
         {
           "text": "before",
-          "startMs": 23288,
-          "endMs": 23650
+          "startMs": 19480,
+          "endMs": 19880
         },
         {
           "text": "I",
-          "startMs": 23663,
-          "endMs": 23750
+          "startMs": 19880,
+          "endMs": 19999
         },
         {
           "text": "can",
-          "startMs": 23763,
-          "endMs": 23888
+          "startMs": 19999,
+          "endMs": 20119
         },
         {
           "text": "ship",
-          "startMs": 23900,
-          "endMs": 24163
+          "startMs": 20119,
+          "endMs": 20440
         },
         {
           "text": "it.",
-          "startMs": 24175,
-          "endMs": 24325
+          "startMs": 20440,
+          "endMs": 20800
         }
       ]
     },
@@ -313,68 +313,68 @@
       "id": "l5",
       "speakerId": "design",
       "text": "That's on me, sorry. I'll have them over to you by lunch.",
-      "startMs": 25838,
-      "endMs": 29838,
+      "startMs": 21350,
+      "endMs": 24189,
       "words": [
         {
           "text": "That's",
-          "startMs": 25838,
-          "endMs": 26138
+          "startMs": 21350,
+          "endMs": 21590
         },
         {
           "text": "on",
-          "startMs": 26150,
-          "endMs": 26288
+          "startMs": 21590,
+          "endMs": 21710
         },
         {
           "text": "me,",
-          "startMs": 26300,
-          "endMs": 26588
+          "startMs": 21710,
+          "endMs": 21910
         },
         {
           "text": "sorry.",
-          "startMs": 26725,
-          "endMs": 27275
+          "startMs": 21910,
+          "endMs": 22590
         },
         {
           "text": "I'll",
-          "startMs": 28138,
-          "endMs": 28288
+          "startMs": 22630,
+          "endMs": 22790
         },
         {
           "text": "have",
-          "startMs": 28300,
-          "endMs": 28450
+          "startMs": 22790,
+          "endMs": 22950
         },
         {
           "text": "them",
-          "startMs": 28463,
-          "endMs": 28613
+          "startMs": 22950,
+          "endMs": 23110
         },
         {
           "text": "over",
-          "startMs": 28625,
-          "endMs": 28850
+          "startMs": 23110,
+          "endMs": 23310
         },
         {
           "text": "to",
-          "startMs": 28863,
-          "endMs": 28975
+          "startMs": 23310,
+          "endMs": 23390
         },
         {
           "text": "you",
-          "startMs": 28988,
-          "endMs": 29100
+          "startMs": 23390,
+          "endMs": 23510
         },
         {
           "text": "by",
-          "startMs": 29113,
-          "endMs": 29275
+          "startMs": 23510,
+          "endMs": 23629
         },
         {
           "text": "lunch.",
-          "startMs": 29288,
-          "endMs": 29838
+          "startMs": 23629,
+          "endMs": 24189
         }
       ]
     },
@@ -382,48 +382,48 @@
       "id": "l6",
       "speakerId": "lead",
       "text": "Perfect. Jenny, how's the onboarding flow coming along?",
-      "startMs": 31350,
-      "endMs": 35425,
+      "startMs": 24980,
+      "endMs": 29140,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 31350,
-          "endMs": 32050
+          "startMs": 24980,
+          "endMs": 25940
         },
         {
           "text": "Jenny,",
-          "startMs": 32900,
-          "endMs": 33338
+          "startMs": 25980,
+          "endMs": 26660
         },
         {
           "text": "how's",
-          "startMs": 33538,
-          "endMs": 33750
+          "startMs": 26699,
+          "endMs": 27099
         },
         {
           "text": "the",
-          "startMs": 33763,
-          "endMs": 33863
+          "startMs": 27099,
+          "endMs": 27300
         },
         {
           "text": "onboarding",
-          "startMs": 33875,
-          "endMs": 34375
+          "startMs": 27300,
+          "endMs": 27860
         },
         {
           "text": "flow",
-          "startMs": 34388,
-          "endMs": 34625
+          "startMs": 27860,
+          "endMs": 28220
         },
         {
           "text": "coming",
-          "startMs": 34638,
-          "endMs": 34950
+          "startMs": 28220,
+          "endMs": 28499
         },
         {
           "text": "along?",
-          "startMs": 34963,
-          "endMs": 35425
+          "startMs": 28499,
+          "endMs": 29140
         }
       ]
     },
@@ -432,78 +432,78 @@
       "speakerId": "design",
       "text": "It's almost there. I'd love a second pair of eyes on it this afternoon.",
       "key": true,
-      "startMs": 36938,
-      "endMs": 41413,
+      "startMs": 29730,
+      "endMs": 34050,
       "words": [
         {
           "text": "It's",
-          "startMs": 36938,
-          "endMs": 37138
+          "startMs": 29730,
+          "endMs": 29970
         },
         {
           "text": "almost",
-          "startMs": 37150,
-          "endMs": 37575
+          "startMs": 29970,
+          "endMs": 30290
         },
         {
           "text": "there.",
-          "startMs": 37588,
-          "endMs": 37975
+          "startMs": 30290,
+          "endMs": 30890
         },
         {
           "text": "I'd",
-          "startMs": 38838,
-          "endMs": 39063
+          "startMs": 31170,
+          "endMs": 31450
         },
         {
           "text": "love",
-          "startMs": 39075,
-          "endMs": 39225
+          "startMs": 31450,
+          "endMs": 31890
         },
         {
           "text": "a",
-          "startMs": 39238,
-          "endMs": 39313
+          "startMs": 31890,
+          "endMs": 31970
         },
         {
           "text": "second",
-          "startMs": 39325,
-          "endMs": 39700
+          "startMs": 31970,
+          "endMs": 32370
         },
         {
           "text": "pair",
-          "startMs": 39713,
-          "endMs": 39925
+          "startMs": 32370,
+          "endMs": 32569
         },
         {
           "text": "of",
-          "startMs": 39938,
-          "endMs": 40038
+          "startMs": 32569,
+          "endMs": 32689
         },
         {
           "text": "eyes",
-          "startMs": 40050,
-          "endMs": 40325
+          "startMs": 32689,
+          "endMs": 32930
         },
         {
           "text": "on",
-          "startMs": 40338,
-          "endMs": 40463
+          "startMs": 32930,
+          "endMs": 33089
         },
         {
           "text": "it",
-          "startMs": 40475,
-          "endMs": 40563
+          "startMs": 33089,
+          "endMs": 33169
         },
         {
           "text": "this",
-          "startMs": 40575,
-          "endMs": 40738
+          "startMs": 33169,
+          "endMs": 33330
         },
         {
           "text": "afternoon.",
-          "startMs": 40750,
-          "endMs": 41413
+          "startMs": 33330,
+          "endMs": 34050
         }
       ]
     },
@@ -512,78 +512,78 @@
       "speakerId": "lead",
       "text": "Let's set up fifteen minutes at two. Does that work for both of you?",
       "key": true,
-      "startMs": 42925,
-      "endMs": 47313,
+      "startMs": 34840,
+      "endMs": 38800,
       "words": [
         {
           "text": "Let's",
-          "startMs": 42925,
-          "endMs": 43275
+          "startMs": 34840,
+          "endMs": 35160
         },
         {
           "text": "set",
-          "startMs": 43288,
-          "endMs": 43463
+          "startMs": 35160,
+          "endMs": 35360
         },
         {
           "text": "up",
-          "startMs": 43475,
-          "endMs": 43625
+          "startMs": 35360,
+          "endMs": 35520
         },
         {
           "text": "fifteen",
-          "startMs": 43638,
-          "endMs": 44088
+          "startMs": 35520,
+          "endMs": 36000
         },
         {
           "text": "minutes",
-          "startMs": 44100,
-          "endMs": 44400
+          "startMs": 36000,
+          "endMs": 36320
         },
         {
           "text": "at",
-          "startMs": 44413,
-          "endMs": 44538
+          "startMs": 36320,
+          "endMs": 36440
         },
         {
           "text": "two.",
-          "startMs": 44550,
-          "endMs": 44963
+          "startMs": 36440,
+          "endMs": 37079
         },
         {
           "text": "Does",
-          "startMs": 45838,
-          "endMs": 46063
+          "startMs": 37119,
+          "endMs": 37320
         },
         {
           "text": "that",
-          "startMs": 46075,
-          "endMs": 46263
+          "startMs": 37320,
+          "endMs": 37519
         },
         {
           "text": "work",
-          "startMs": 46275,
-          "endMs": 46525
+          "startMs": 37519,
+          "endMs": 37760
         },
         {
           "text": "for",
-          "startMs": 46538,
-          "endMs": 46688
+          "startMs": 37760,
+          "endMs": 37920
         },
         {
           "text": "both",
-          "startMs": 46700,
-          "endMs": 46938
+          "startMs": 37920,
+          "endMs": 38160
         },
         {
           "text": "of",
-          "startMs": 46950,
-          "endMs": 47025
+          "startMs": 38160,
+          "endMs": 38240
         },
         {
           "text": "you?",
-          "startMs": 47038,
-          "endMs": 47313
+          "startMs": 38240,
+          "endMs": 38800
         }
       ]
     },
@@ -591,23 +591,23 @@
       "id": "l9",
       "speakerId": "dev",
       "text": "Works for me.",
-      "startMs": 48825,
-      "endMs": 49738,
+      "startMs": 39310,
+      "endMs": 40710,
       "words": [
         {
           "text": "Works",
-          "startMs": 48825,
-          "endMs": 49175
+          "startMs": 39310,
+          "endMs": 39870
         },
         {
           "text": "for",
-          "startMs": 49188,
-          "endMs": 49338
+          "startMs": 39870,
+          "endMs": 40070
         },
         {
           "text": "me.",
-          "startMs": 49350,
-          "endMs": 49738
+          "startMs": 40070,
+          "endMs": 40710
         }
       ]
     },
@@ -615,38 +615,38 @@
       "id": "l10",
       "speakerId": "design",
       "text": "Same. I'll send out an invite.",
-      "startMs": 51263,
-      "endMs": 53900,
+      "startMs": 41600,
+      "endMs": 43440,
       "words": [
         {
           "text": "Same.",
-          "startMs": 51263,
-          "endMs": 51788
+          "startMs": 41600,
+          "endMs": 42160
         },
         {
           "text": "I'll",
-          "startMs": 52650,
-          "endMs": 52800
+          "startMs": 42360,
+          "endMs": 42560
         },
         {
           "text": "send",
-          "startMs": 52813,
-          "endMs": 53063
+          "startMs": 42560,
+          "endMs": 42720
         },
         {
           "text": "out",
-          "startMs": 53075,
-          "endMs": 53213
+          "startMs": 42720,
+          "endMs": 42840
         },
         {
           "text": "an",
-          "startMs": 53225,
-          "endMs": 53325
+          "startMs": 42840,
+          "endMs": 42920
         },
         {
           "text": "invite.",
-          "startMs": 53338,
-          "endMs": 53900
+          "startMs": 42920,
+          "endMs": 43440
         }
       ]
     },
@@ -655,48 +655,48 @@
       "speakerId": "lead",
       "text": "Awesome. Thanks, team. Let's have a good one.",
       "direction": "cheerfully",
-      "startMs": 55413,
-      "endMs": 60063,
+      "startMs": 44090,
+      "endMs": 46809,
       "words": [
         {
           "text": "Awesome.",
-          "startMs": 55413,
-          "endMs": 56063
+          "startMs": 44090,
+          "endMs": 44730
         },
         {
           "text": "Thanks,",
-          "startMs": 56913,
-          "endMs": 57300
+          "startMs": 44890,
+          "endMs": 45330
         },
         {
           "text": "team.",
-          "startMs": 57425,
-          "endMs": 57950
+          "startMs": 45330,
+          "endMs": 45730
         },
         {
           "text": "Let's",
-          "startMs": 58813,
-          "endMs": 59163
+          "startMs": 45730,
+          "endMs": 46010
         },
         {
           "text": "have",
-          "startMs": 59175,
-          "endMs": 59338
+          "startMs": 46010,
+          "endMs": 46170
         },
         {
           "text": "a",
-          "startMs": 59350,
-          "endMs": 59438
+          "startMs": 46170,
+          "endMs": 46210
         },
         {
           "text": "good",
-          "startMs": 59450,
-          "endMs": 59675
+          "startMs": 46210,
+          "endMs": 46369
         },
         {
           "text": "one.",
-          "startMs": 59688,
-          "endMs": 60063
+          "startMs": 46369,
+          "endMs": 46809
         }
       ]
     }
@@ -838,5 +838,5 @@
     "salary-negotiation"
   ],
   "nextChallenge": "client-pitch",
-  "durationMs": 60875
+  "durationMs": 46820
 }

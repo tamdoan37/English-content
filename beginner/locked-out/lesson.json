@@ -1,0 +1,835 @@
+{
+  "id": "locked-out",
+  "title": "Locked Out",
+  "level": "beginner",
+  "topicId": "emergencies-safety",
+  "summary": "The keys are inside and the door is closed; calling the building manager.",
+  "sceneKey": "front_door",
+  "scene": {
+    "description": "Outside an apartment door on a cold Saturday morning."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "tenant",
+      "name": "Diego",
+      "voice": "en-US-GuyNeural",
+      "role": "Tenant"
+    },
+    {
+      "id": "manager",
+      "name": "Ruth",
+      "voice": "en-US-AriaNeural",
+      "role": "Building Manager"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "manager",
+      "text": "Good morning, Parkview Apartments. This is Ruth.",
+      "startMs": 110,
+      "endMs": 3429,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 110,
+          "endMs": 430
+        },
+        {
+          "text": "morning,",
+          "startMs": 430,
+          "endMs": 1070
+        },
+        {
+          "text": "Parkview",
+          "startMs": 1070,
+          "endMs": 1470
+        },
+        {
+          "text": "Apartments.",
+          "startMs": 1470,
+          "endMs": 2349
+        },
+        {
+          "text": "This",
+          "startMs": 2429,
+          "endMs": 2670
+        },
+        {
+          "text": "is",
+          "startMs": 2670,
+          "endMs": 2789
+        },
+        {
+          "text": "Ruth.",
+          "startMs": 2789,
+          "endMs": 3429
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "tenant",
+      "text": "Hi, this is Diego in apartment two B. I'm locked out.",
+      "key": true,
+      "startMs": 3980,
+      "endMs": 7219,
+      "words": [
+        {
+          "text": "Hi,",
+          "startMs": 3980,
+          "endMs": 4260
+        },
+        {
+          "text": "this",
+          "startMs": 4300,
+          "endMs": 4540
+        },
+        {
+          "text": "is",
+          "startMs": 4540,
+          "endMs": 4660
+        },
+        {
+          "text": "Diego",
+          "startMs": 4660,
+          "endMs": 5220
+        },
+        {
+          "text": "in",
+          "startMs": 5260,
+          "endMs": 5380
+        },
+        {
+          "text": "apartment",
+          "startMs": 5380,
+          "endMs": 5820
+        },
+        {
+          "text": "two",
+          "startMs": 5820,
+          "endMs": 6020
+        },
+        {
+          "text": "B.",
+          "startMs": 6020,
+          "endMs": 6460
+        },
+        {
+          "text": "I'm",
+          "startMs": 6580,
+          "endMs": 6739
+        },
+        {
+          "text": "locked",
+          "startMs": 6739,
+          "endMs": 7020
+        },
+        {
+          "text": "out.",
+          "startMs": 7020,
+          "endMs": 7219
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "manager",
+      "text": "Oh no. Where are your keys?",
+      "startMs": 7903,
+      "endMs": 9783,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 7903,
+          "endMs": 8103
+        },
+        {
+          "text": "no.",
+          "startMs": 8103,
+          "endMs": 8303
+        },
+        {
+          "text": "Where",
+          "startMs": 8303,
+          "endMs": 8823
+        },
+        {
+          "text": "are",
+          "startMs": 8823,
+          "endMs": 8943
+        },
+        {
+          "text": "your",
+          "startMs": 8943,
+          "endMs": 9143
+        },
+        {
+          "text": "keys?",
+          "startMs": 9143,
+          "endMs": 9783
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "tenant",
+      "text": "On my kitchen table. The door closed behind me.",
+      "key": true,
+      "startMs": 10373,
+      "endMs": 13212,
+      "words": [
+        {
+          "text": "On",
+          "startMs": 10373,
+          "endMs": 10493
+        },
+        {
+          "text": "my",
+          "startMs": 10493,
+          "endMs": 10613
+        },
+        {
+          "text": "kitchen",
+          "startMs": 10613,
+          "endMs": 10893
+        },
+        {
+          "text": "table.",
+          "startMs": 10893,
+          "endMs": 11613
+        },
+        {
+          "text": "The",
+          "startMs": 11773,
+          "endMs": 11933
+        },
+        {
+          "text": "door",
+          "startMs": 11933,
+          "endMs": 12133
+        },
+        {
+          "text": "closed",
+          "startMs": 12133,
+          "endMs": 12453
+        },
+        {
+          "text": "behind",
+          "startMs": 12453,
+          "endMs": 12772
+        },
+        {
+          "text": "me.",
+          "startMs": 12772,
+          "endMs": 13212
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "manager",
+      "text": "Okay. Did you say two B or two D?",
+      "startMs": 13590,
+      "endMs": 16949,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 13590,
+          "endMs": 14350
+        },
+        {
+          "text": "Did",
+          "startMs": 14390,
+          "endMs": 14670
+        },
+        {
+          "text": "you",
+          "startMs": 14670,
+          "endMs": 14790
+        },
+        {
+          "text": "say",
+          "startMs": 14790,
+          "endMs": 15030
+        },
+        {
+          "text": "two",
+          "startMs": 15030,
+          "endMs": 15390
+        },
+        {
+          "text": "B",
+          "startMs": 15390,
+          "endMs": 15790
+        },
+        {
+          "text": "or",
+          "startMs": 15830,
+          "endMs": 16070
+        },
+        {
+          "text": "two",
+          "startMs": 16070,
+          "endMs": 16469
+        },
+        {
+          "text": "D?",
+          "startMs": 16469,
+          "endMs": 16949
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "tenant",
+      "text": "Two B. B as in \"boy\".",
+      "key": true,
+      "startMs": 17500,
+      "endMs": 19700,
+      "words": [
+        {
+          "text": "Two",
+          "startMs": 17500,
+          "endMs": 17740
+        },
+        {
+          "text": "B.",
+          "startMs": 17740,
+          "endMs": 18180
+        },
+        {
+          "text": "B",
+          "startMs": 18500,
+          "endMs": 18820
+        },
+        {
+          "text": "as",
+          "startMs": 18820,
+          "endMs": 18940
+        },
+        {
+          "text": "in",
+          "startMs": 18940,
+          "endMs": 19100
+        },
+        {
+          "text": "\"boy\".",
+          "startMs": 19100,
+          "endMs": 19700
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "manager",
+      "text": "Thanks. I can be there in twenty minutes. Can you show me some ID?",
+      "startMs": 20223,
+      "endMs": 24583,
+      "words": [
+        {
+          "text": "Thanks.",
+          "startMs": 20223,
+          "endMs": 20903
+        },
+        {
+          "text": "I",
+          "startMs": 21103,
+          "endMs": 21343
+        },
+        {
+          "text": "can",
+          "startMs": 21343,
+          "endMs": 21503
+        },
+        {
+          "text": "be",
+          "startMs": 21503,
+          "endMs": 21623
+        },
+        {
+          "text": "there",
+          "startMs": 21623,
+          "endMs": 21863
+        },
+        {
+          "text": "in",
+          "startMs": 21863,
+          "endMs": 21983
+        },
+        {
+          "text": "twenty",
+          "startMs": 21983,
+          "endMs": 22343
+        },
+        {
+          "text": "minutes.",
+          "startMs": 22343,
+          "endMs": 23022
+        },
+        {
+          "text": "Can",
+          "startMs": 23062,
+          "endMs": 23303
+        },
+        {
+          "text": "you",
+          "startMs": 23303,
+          "endMs": 23423
+        },
+        {
+          "text": "show",
+          "startMs": 23423,
+          "endMs": 23663
+        },
+        {
+          "text": "me",
+          "startMs": 23663,
+          "endMs": 23823
+        },
+        {
+          "text": "some",
+          "startMs": 23823,
+          "endMs": 24022
+        },
+        {
+          "text": "ID?",
+          "startMs": 24022,
+          "endMs": 24583
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "tenant",
+      "text": "My wallet is inside, too. I only have my phone.",
+      "startMs": 25133,
+      "endMs": 28173,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 25133,
+          "endMs": 25333
+        },
+        {
+          "text": "wallet",
+          "startMs": 25333,
+          "endMs": 25653
+        },
+        {
+          "text": "is",
+          "startMs": 25653,
+          "endMs": 25813
+        },
+        {
+          "text": "inside,",
+          "startMs": 25813,
+          "endMs": 26253
+        },
+        {
+          "text": "too.",
+          "startMs": 26253,
+          "endMs": 26853
+        },
+        {
+          "text": "I",
+          "startMs": 27013,
+          "endMs": 27132
+        },
+        {
+          "text": "only",
+          "startMs": 27132,
+          "endMs": 27373
+        },
+        {
+          "text": "have",
+          "startMs": 27373,
+          "endMs": 27532
+        },
+        {
+          "text": "my",
+          "startMs": 27532,
+          "endMs": 27733
+        },
+        {
+          "text": "phone.",
+          "startMs": 27733,
+          "endMs": 28173
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "manager",
+      "text": "That's fine. I can check your ID when we open the door.",
+      "startMs": 28950,
+      "endMs": 32470,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 28950,
+          "endMs": 29230
+        },
+        {
+          "text": "fine.",
+          "startMs": 29230,
+          "endMs": 29830
+        },
+        {
+          "text": "I",
+          "startMs": 29910,
+          "endMs": 30070
+        },
+        {
+          "text": "can",
+          "startMs": 30070,
+          "endMs": 30230
+        },
+        {
+          "text": "check",
+          "startMs": 30230,
+          "endMs": 30510
+        },
+        {
+          "text": "your",
+          "startMs": 30510,
+          "endMs": 30670
+        },
+        {
+          "text": "ID",
+          "startMs": 30670,
+          "endMs": 31109
+        },
+        {
+          "text": "when",
+          "startMs": 31109,
+          "endMs": 31310
+        },
+        {
+          "text": "we",
+          "startMs": 31310,
+          "endMs": 31470
+        },
+        {
+          "text": "open",
+          "startMs": 31470,
+          "endMs": 31750
+        },
+        {
+          "text": "the",
+          "startMs": 31750,
+          "endMs": 31870
+        },
+        {
+          "text": "door.",
+          "startMs": 31870,
+          "endMs": 32470
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "tenant",
+      "text": "Great. Is there a fee for this?",
+      "key": true,
+      "startMs": 32900,
+      "endMs": 34740,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 32900,
+          "endMs": 33300
+        },
+        {
+          "text": "Is",
+          "startMs": 33460,
+          "endMs": 33620
+        },
+        {
+          "text": "there",
+          "startMs": 33620,
+          "endMs": 33820
+        },
+        {
+          "text": "a",
+          "startMs": 33820,
+          "endMs": 33860
+        },
+        {
+          "text": "fee",
+          "startMs": 33860,
+          "endMs": 34060
+        },
+        {
+          "text": "for",
+          "startMs": 34060,
+          "endMs": 34180
+        },
+        {
+          "text": "this?",
+          "startMs": 34180,
+          "endMs": 34740
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "manager",
+      "text": "Not the first time. But are you outside? It's freezing!",
+      "startMs": 35310,
+      "endMs": 39390,
+      "words": [
+        {
+          "text": "Not",
+          "startMs": 35310,
+          "endMs": 35590
+        },
+        {
+          "text": "the",
+          "startMs": 35590,
+          "endMs": 35710
+        },
+        {
+          "text": "first",
+          "startMs": 35710,
+          "endMs": 36070
+        },
+        {
+          "text": "time.",
+          "startMs": 36070,
+          "endMs": 36790
+        },
+        {
+          "text": "But",
+          "startMs": 36830,
+          "endMs": 37030
+        },
+        {
+          "text": "are",
+          "startMs": 37030,
+          "endMs": 37150
+        },
+        {
+          "text": "you",
+          "startMs": 37150,
+          "endMs": 37350
+        },
+        {
+          "text": "outside?",
+          "startMs": 37350,
+          "endMs": 38189
+        },
+        {
+          "text": "It's",
+          "startMs": 38229,
+          "endMs": 38510
+        },
+        {
+          "text": "freezing!",
+          "startMs": 38510,
+          "endMs": 39390
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "tenant",
+      "text": "I am, and I'm wearing my slippers. Please hurry!",
+      "direction": "laughing",
+      "startMs": 39900,
+      "endMs": 43380,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 39900,
+          "endMs": 40180
+        },
+        {
+          "text": "am,",
+          "startMs": 40180,
+          "endMs": 40580
+        },
+        {
+          "text": "and",
+          "startMs": 40700,
+          "endMs": 40860
+        },
+        {
+          "text": "I'm",
+          "startMs": 40860,
+          "endMs": 40980
+        },
+        {
+          "text": "wearing",
+          "startMs": 40980,
+          "endMs": 41260
+        },
+        {
+          "text": "my",
+          "startMs": 41260,
+          "endMs": 41380
+        },
+        {
+          "text": "slippers.",
+          "startMs": 41380,
+          "endMs": 42020
+        },
+        {
+          "text": "Please",
+          "startMs": 42580,
+          "endMs": 42900
+        },
+        {
+          "text": "hurry!",
+          "startMs": 42900,
+          "endMs": 43380
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Explain a problem on the phone",
+    "Make a letter or number clear",
+    "Ask about a fee"
+  ],
+  "preListening": [
+    "Have you ever forgotten your keys? What did you do?",
+    "Who can open your door if you lose your key?"
+  ],
+  "opinions": [
+    "It's smart to give a spare key to a friend.",
+    "Phones should replace door keys.",
+    "Building managers have a hard job."
+  ],
+  "vocabulary": [
+    {
+      "term": "locked out",
+      "meaning": "Not able to get in because the door is locked.",
+      "example": "I'm locked out.",
+      "kind": "phrase"
+    },
+    {
+      "term": "hurry",
+      "meaning": "Move or do something quickly.",
+      "example": "Please hurry!",
+      "kind": "word"
+    },
+    {
+      "term": "wallet",
+      "meaning": "A small case for money and cards.",
+      "example": "My wallet is inside, too.",
+      "kind": "word"
+    },
+    {
+      "term": "ID",
+      "meaning": "A card that shows who you are.",
+      "example": "Can you show me some ID?",
+      "kind": "word"
+    },
+    {
+      "term": "fee",
+      "meaning": "Money you pay for a service.",
+      "example": "Is there a fee for this?",
+      "kind": "word"
+    },
+    {
+      "term": "slippers",
+      "meaning": "Soft shoes you wear at home.",
+      "example": "I am, and I'm wearing my slippers.",
+      "kind": "word"
+    },
+    {
+      "term": "B as in \"boy\"",
+      "meaning": "A way to make a letter clear on the phone.",
+      "example": "B as in \"boy\".",
+      "kind": "idiom"
+    },
+    {
+      "term": "It's freezing",
+      "meaning": "It's very, very cold.",
+      "example": "It's freezing!",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Where are Diego's keys?",
+      "choices": [
+        "In his wallet",
+        "In his car",
+        "At the office",
+        "On the kitchen table"
+      ],
+      "answer": 3,
+      "lineId": "l4"
+    },
+    {
+      "id": "q2",
+      "question": "When can Ruth come?",
+      "choices": [
+        "In twenty minutes",
+        "In two hours",
+        "Tomorrow morning",
+        "In twelve minutes"
+      ],
+      "answer": 0,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "How much will Diego pay this time?",
+      "choices": [
+        "Two dollars",
+        "Nothing",
+        "Twenty dollars",
+        "A month's rent"
+      ],
+      "answer": 1,
+      "lineId": "l11"
+    },
+    {
+      "id": "q4",
+      "question": "Someone asks, \"Did you say two B or two D?\" How do you make it clear?",
+      "choices": [
+        "Yes, that's right.",
+        "I live on the second floor.",
+        "Two B. B as in \"boy\"."
+      ],
+      "answer": 2,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Letters on the phone",
+      "body": "B, D, P, T and E sound almost the same on the phone. Say the letter, then an easy word: \"D as in dog.\"",
+      "lineId": "l6"
+    }
+  ],
+  "postListening": [
+    "Spell your last name on the phone using \"as in\": \"N as in Nancy…\".",
+    "Practice asking \"Is there a fee for this?\""
+  ],
+  "retell": {
+    "prompt": "Tell a coworker why your morning was so cold.",
+    "keyPoints": [
+      "keys on the kitchen table",
+      "the door closed",
+      "twenty minutes",
+      "wearing slippers"
+    ]
+  },
+  "investigation": [
+    "Ask a neighbor what they do when they're locked out.",
+    "Look up the word \"locksmith\" and find one near you."
+  ],
+  "related": [
+    "calling-in-sick",
+    "moving-day"
+  ],
+  "nextChallenge": "fender-bender",
+  "durationMs": 43337
+}

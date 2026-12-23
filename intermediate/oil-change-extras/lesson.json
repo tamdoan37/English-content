@@ -1,0 +1,1122 @@
+{
+  "id": "oil-change-extras",
+  "title": "Just the Oil Change, Please",
+  "level": "intermediate",
+  "topicId": "getting-around",
+  "summary": "A customer politely says no to repairs she isn't sure she needs.",
+  "sceneKey": "auto_garage",
+  "scene": {
+    "description": "The waiting room of a repair shop, with old magazines and a loud clock."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "mechanic",
+      "name": "Vince",
+      "voice": "en-US-GuyNeural",
+      "role": "Mechanic"
+    },
+    {
+      "id": "customer",
+      "name": "Adaeze",
+      "voice": "en-US-AriaNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "mechanic",
+      "text": "Ms. Obi? Your oil change is almost done, but we found a few other things.",
+      "startMs": 30,
+      "endMs": 4230,
+      "words": [
+        {
+          "text": "Ms.",
+          "startMs": 30,
+          "endMs": 270
+        },
+        {
+          "text": "Obi?",
+          "startMs": 270,
+          "endMs": 550
+        },
+        {
+          "text": "Your",
+          "startMs": 950,
+          "endMs": 1230
+        },
+        {
+          "text": "oil",
+          "startMs": 1230,
+          "endMs": 1430
+        },
+        {
+          "text": "change",
+          "startMs": 1430,
+          "endMs": 1750
+        },
+        {
+          "text": "is",
+          "startMs": 1750,
+          "endMs": 1830
+        },
+        {
+          "text": "almost",
+          "startMs": 1830,
+          "endMs": 2190
+        },
+        {
+          "text": "done,",
+          "startMs": 2190,
+          "endMs": 2670
+        },
+        {
+          "text": "but",
+          "startMs": 2710,
+          "endMs": 2869
+        },
+        {
+          "text": "we",
+          "startMs": 2869,
+          "endMs": 3030
+        },
+        {
+          "text": "found",
+          "startMs": 3030,
+          "endMs": 3230
+        },
+        {
+          "text": "a",
+          "startMs": 3230,
+          "endMs": 3270
+        },
+        {
+          "text": "few",
+          "startMs": 3270,
+          "endMs": 3469
+        },
+        {
+          "text": "other",
+          "startMs": 3469,
+          "endMs": 3710
+        },
+        {
+          "text": "things.",
+          "startMs": 3710,
+          "endMs": 4230
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "Oh? What kind of things?",
+      "startMs": 5007,
+      "endMs": 7327,
+      "words": [
+        {
+          "text": "Oh?",
+          "startMs": 5007,
+          "endMs": 5807
+        },
+        {
+          "text": "What",
+          "startMs": 5887,
+          "endMs": 6247
+        },
+        {
+          "text": "kind",
+          "startMs": 6247,
+          "endMs": 6527
+        },
+        {
+          "text": "of",
+          "startMs": 6527,
+          "endMs": 6647
+        },
+        {
+          "text": "things?",
+          "startMs": 6647,
+          "endMs": 7327
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "mechanic",
+      "text": "Your air filter is dirty, your wipers are old, and I'd recommend new brakes. All together, it's about four hundred and eighty.",
+      "startMs": 7957,
+      "endMs": 14877,
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 7957,
+          "endMs": 8157
+        },
+        {
+          "text": "air",
+          "startMs": 8157,
+          "endMs": 8357
+        },
+        {
+          "text": "filter",
+          "startMs": 8357,
+          "endMs": 8677
+        },
+        {
+          "text": "is",
+          "startMs": 8677,
+          "endMs": 8797
+        },
+        {
+          "text": "dirty,",
+          "startMs": 8797,
+          "endMs": 9117
+        },
+        {
+          "text": "your",
+          "startMs": 9117,
+          "endMs": 9557
+        },
+        {
+          "text": "wipers",
+          "startMs": 9557,
+          "endMs": 9956
+        },
+        {
+          "text": "are",
+          "startMs": 9956,
+          "endMs": 10157
+        },
+        {
+          "text": "old,",
+          "startMs": 10157,
+          "endMs": 10557
+        },
+        {
+          "text": "and",
+          "startMs": 10597,
+          "endMs": 10836
+        },
+        {
+          "text": "I'd",
+          "startMs": 10836,
+          "endMs": 10997
+        },
+        {
+          "text": "recommend",
+          "startMs": 10997,
+          "endMs": 11396
+        },
+        {
+          "text": "new",
+          "startMs": 11396,
+          "endMs": 11637
+        },
+        {
+          "text": "brakes.",
+          "startMs": 11637,
+          "endMs": 12277
+        },
+        {
+          "text": "All",
+          "startMs": 12517,
+          "endMs": 12717
+        },
+        {
+          "text": "together,",
+          "startMs": 12717,
+          "endMs": 13277
+        },
+        {
+          "text": "it's",
+          "startMs": 13277,
+          "endMs": 13477
+        },
+        {
+          "text": "about",
+          "startMs": 13477,
+          "endMs": 13757
+        },
+        {
+          "text": "four",
+          "startMs": 13757,
+          "endMs": 13997
+        },
+        {
+          "text": "hundred",
+          "startMs": 13997,
+          "endMs": 14317
+        },
+        {
+          "text": "and",
+          "startMs": 14317,
+          "endMs": 14437
+        },
+        {
+          "text": "eighty.",
+          "startMs": 14437,
+          "endMs": 14877
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "That's a lot more than I planned for. Is any of it urgent?",
+      "key": true,
+      "startMs": 15467,
+      "endMs": 18746,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 15467,
+          "endMs": 15707
+        },
+        {
+          "text": "a",
+          "startMs": 15707,
+          "endMs": 15787
+        },
+        {
+          "text": "lot",
+          "startMs": 15787,
+          "endMs": 16067
+        },
+        {
+          "text": "more",
+          "startMs": 16067,
+          "endMs": 16267
+        },
+        {
+          "text": "than",
+          "startMs": 16267,
+          "endMs": 16427
+        },
+        {
+          "text": "I",
+          "startMs": 16427,
+          "endMs": 16547
+        },
+        {
+          "text": "planned",
+          "startMs": 16547,
+          "endMs": 16907
+        },
+        {
+          "text": "for.",
+          "startMs": 16907,
+          "endMs": 17347
+        },
+        {
+          "text": "Is",
+          "startMs": 17387,
+          "endMs": 17586
+        },
+        {
+          "text": "any",
+          "startMs": 17586,
+          "endMs": 17867
+        },
+        {
+          "text": "of",
+          "startMs": 17867,
+          "endMs": 17987
+        },
+        {
+          "text": "it",
+          "startMs": 17987,
+          "endMs": 18106
+        },
+        {
+          "text": "urgent?",
+          "startMs": 18106,
+          "endMs": 18746
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "mechanic",
+      "text": "Well, I wouldn't wait too long.",
+      "startMs": 19297,
+      "endMs": 21097,
+      "words": [
+        {
+          "text": "Well,",
+          "startMs": 19297,
+          "endMs": 19857
+        },
+        {
+          "text": "I",
+          "startMs": 19897,
+          "endMs": 20057
+        },
+        {
+          "text": "wouldn't",
+          "startMs": 20057,
+          "endMs": 20377
+        },
+        {
+          "text": "wait",
+          "startMs": 20377,
+          "endMs": 20537
+        },
+        {
+          "text": "too",
+          "startMs": 20537,
+          "endMs": 20817
+        },
+        {
+          "text": "long.",
+          "startMs": 20817,
+          "endMs": 21097
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "Could you show me what you mean? I'd like to see the brakes for myself.",
+      "key": true,
+      "startMs": 21833,
+      "endMs": 25833,
+      "words": [
+        {
+          "text": "Could",
+          "startMs": 21833,
+          "endMs": 22073
+        },
+        {
+          "text": "you",
+          "startMs": 22073,
+          "endMs": 22193
+        },
+        {
+          "text": "show",
+          "startMs": 22193,
+          "endMs": 22473
+        },
+        {
+          "text": "me",
+          "startMs": 22473,
+          "endMs": 22633
+        },
+        {
+          "text": "what",
+          "startMs": 22633,
+          "endMs": 22793
+        },
+        {
+          "text": "you",
+          "startMs": 22793,
+          "endMs": 22953
+        },
+        {
+          "text": "mean?",
+          "startMs": 22953,
+          "endMs": 23473
+        },
+        {
+          "text": "I'd",
+          "startMs": 23633,
+          "endMs": 23833
+        },
+        {
+          "text": "like",
+          "startMs": 23833,
+          "endMs": 24032
+        },
+        {
+          "text": "to",
+          "startMs": 24032,
+          "endMs": 24112
+        },
+        {
+          "text": "see",
+          "startMs": 24112,
+          "endMs": 24313
+        },
+        {
+          "text": "the",
+          "startMs": 24313,
+          "endMs": 24472
+        },
+        {
+          "text": "brakes",
+          "startMs": 24472,
+          "endMs": 24873
+        },
+        {
+          "text": "for",
+          "startMs": 24873,
+          "endMs": 24992
+        },
+        {
+          "text": "myself.",
+          "startMs": 24992,
+          "endMs": 25833
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "mechanic",
+      "text": "Sure, come with me. See this part here? It's about half gone.",
+      "startMs": 26343,
+      "endMs": 29782,
+      "words": [
+        {
+          "text": "Sure,",
+          "startMs": 26343,
+          "endMs": 26863
+        },
+        {
+          "text": "come",
+          "startMs": 26903,
+          "endMs": 27063
+        },
+        {
+          "text": "with",
+          "startMs": 27063,
+          "endMs": 27223
+        },
+        {
+          "text": "me.",
+          "startMs": 27223,
+          "endMs": 27703
+        },
+        {
+          "text": "See",
+          "startMs": 27703,
+          "endMs": 27943
+        },
+        {
+          "text": "this",
+          "startMs": 27943,
+          "endMs": 28103
+        },
+        {
+          "text": "part",
+          "startMs": 28103,
+          "endMs": 28303
+        },
+        {
+          "text": "here?",
+          "startMs": 28303,
+          "endMs": 28742
+        },
+        {
+          "text": "It's",
+          "startMs": 28742,
+          "endMs": 28903
+        },
+        {
+          "text": "about",
+          "startMs": 28903,
+          "endMs": 29142
+        },
+        {
+          "text": "half",
+          "startMs": 29142,
+          "endMs": 29383
+        },
+        {
+          "text": "gone.",
+          "startMs": 29383,
+          "endMs": 29782
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "So half is left. Is it safe to drive on that?",
+      "key": true,
+      "startMs": 30400,
+      "endMs": 33639,
+      "words": [
+        {
+          "text": "So",
+          "startMs": 30400,
+          "endMs": 30720
+        },
+        {
+          "text": "half",
+          "startMs": 30720,
+          "endMs": 31000
+        },
+        {
+          "text": "is",
+          "startMs": 31000,
+          "endMs": 31160
+        },
+        {
+          "text": "left.",
+          "startMs": 31160,
+          "endMs": 31840
+        },
+        {
+          "text": "Is",
+          "startMs": 31880,
+          "endMs": 32160
+        },
+        {
+          "text": "it",
+          "startMs": 32160,
+          "endMs": 32280
+        },
+        {
+          "text": "safe",
+          "startMs": 32280,
+          "endMs": 32560
+        },
+        {
+          "text": "to",
+          "startMs": 32560,
+          "endMs": 32679
+        },
+        {
+          "text": "drive",
+          "startMs": 32679,
+          "endMs": 33000
+        },
+        {
+          "text": "on",
+          "startMs": 33000,
+          "endMs": 33119
+        },
+        {
+          "text": "that?",
+          "startMs": 33119,
+          "endMs": 33639
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "mechanic",
+      "text": "For now, yes. You probably have another six months.",
+      "direction": "hesitating",
+      "startMs": 34890,
+      "endMs": 37849,
+      "words": [
+        {
+          "text": "For",
+          "startMs": 34890,
+          "endMs": 35010
+        },
+        {
+          "text": "now,",
+          "startMs": 35010,
+          "endMs": 35250
+        },
+        {
+          "text": "yes.",
+          "startMs": 35250,
+          "endMs": 35810
+        },
+        {
+          "text": "You",
+          "startMs": 36050,
+          "endMs": 36250
+        },
+        {
+          "text": "probably",
+          "startMs": 36250,
+          "endMs": 36650
+        },
+        {
+          "text": "have",
+          "startMs": 36650,
+          "endMs": 36810
+        },
+        {
+          "text": "another",
+          "startMs": 36810,
+          "endMs": 37130
+        },
+        {
+          "text": "six",
+          "startMs": 37130,
+          "endMs": 37370
+        },
+        {
+          "text": "months.",
+          "startMs": 37370,
+          "endMs": 37849
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Okay. I appreciate you being honest. And the wipers?",
+      "startMs": 38653,
+      "endMs": 43013,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 38653,
+          "endMs": 39533
+        },
+        {
+          "text": "I",
+          "startMs": 39613,
+          "endMs": 39853
+        },
+        {
+          "text": "appreciate",
+          "startMs": 39853,
+          "endMs": 40573
+        },
+        {
+          "text": "you",
+          "startMs": 40573,
+          "endMs": 40732
+        },
+        {
+          "text": "being",
+          "startMs": 40732,
+          "endMs": 41013
+        },
+        {
+          "text": "honest.",
+          "startMs": 41053,
+          "endMs": 41853
+        },
+        {
+          "text": "And",
+          "startMs": 41853,
+          "endMs": 42132
+        },
+        {
+          "text": "the",
+          "startMs": 42132,
+          "endMs": 42252
+        },
+        {
+          "text": "wipers?",
+          "startMs": 42252,
+          "endMs": 43013
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "mechanic",
+      "text": "You can buy those at any auto store and put them on yourself.",
+      "startMs": 43643,
+      "endMs": 46482,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 43643,
+          "endMs": 43803
+        },
+        {
+          "text": "can",
+          "startMs": 43803,
+          "endMs": 43923
+        },
+        {
+          "text": "buy",
+          "startMs": 43923,
+          "endMs": 44083
+        },
+        {
+          "text": "those",
+          "startMs": 44083,
+          "endMs": 44283
+        },
+        {
+          "text": "at",
+          "startMs": 44283,
+          "endMs": 44443
+        },
+        {
+          "text": "any",
+          "startMs": 44483,
+          "endMs": 44723
+        },
+        {
+          "text": "auto",
+          "startMs": 44723,
+          "endMs": 45003
+        },
+        {
+          "text": "store",
+          "startMs": 45003,
+          "endMs": 45323
+        },
+        {
+          "text": "and",
+          "startMs": 45323,
+          "endMs": 45483
+        },
+        {
+          "text": "put",
+          "startMs": 45483,
+          "endMs": 45603
+        },
+        {
+          "text": "them",
+          "startMs": 45603,
+          "endMs": 45763
+        },
+        {
+          "text": "on",
+          "startMs": 45763,
+          "endMs": 45843
+        },
+        {
+          "text": "yourself.",
+          "startMs": 45843,
+          "endMs": 46482
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "Then, for today, I'll stick with just the oil change. Could you write down the rest, with prices?",
+      "key": true,
+      "startMs": 47073,
+      "endMs": 53313,
+      "words": [
+        {
+          "text": "Then,",
+          "startMs": 47073,
+          "endMs": 47553
+        },
+        {
+          "text": "for",
+          "startMs": 47553,
+          "endMs": 47753
+        },
+        {
+          "text": "today,",
+          "startMs": 47753,
+          "endMs": 48433
+        },
+        {
+          "text": "I'll",
+          "startMs": 48473,
+          "endMs": 48753
+        },
+        {
+          "text": "stick",
+          "startMs": 48753,
+          "endMs": 49033
+        },
+        {
+          "text": "with",
+          "startMs": 49033,
+          "endMs": 49233
+        },
+        {
+          "text": "just",
+          "startMs": 49233,
+          "endMs": 49473
+        },
+        {
+          "text": "the",
+          "startMs": 49473,
+          "endMs": 49633
+        },
+        {
+          "text": "oil",
+          "startMs": 49633,
+          "endMs": 49952
+        },
+        {
+          "text": "change.",
+          "startMs": 49952,
+          "endMs": 50792
+        },
+        {
+          "text": "Could",
+          "startMs": 50792,
+          "endMs": 51073
+        },
+        {
+          "text": "you",
+          "startMs": 51073,
+          "endMs": 51193
+        },
+        {
+          "text": "write",
+          "startMs": 51193,
+          "endMs": 51433
+        },
+        {
+          "text": "down",
+          "startMs": 51433,
+          "endMs": 51673
+        },
+        {
+          "text": "the",
+          "startMs": 51673,
+          "endMs": 51793
+        },
+        {
+          "text": "rest,",
+          "startMs": 51793,
+          "endMs": 52313
+        },
+        {
+          "text": "with",
+          "startMs": 52353,
+          "endMs": 52593
+        },
+        {
+          "text": "prices?",
+          "startMs": 52593,
+          "endMs": 53313
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "mechanic",
+      "text": "No problem. I'll put it all on your receipt, so you can compare.",
+      "startMs": 53943,
+      "endMs": 57423,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 53943,
+          "endMs": 54143
+        },
+        {
+          "text": "problem.",
+          "startMs": 54143,
+          "endMs": 54743
+        },
+        {
+          "text": "I'll",
+          "startMs": 54783,
+          "endMs": 54943
+        },
+        {
+          "text": "put",
+          "startMs": 54943,
+          "endMs": 55143
+        },
+        {
+          "text": "it",
+          "startMs": 55143,
+          "endMs": 55223
+        },
+        {
+          "text": "all",
+          "startMs": 55223,
+          "endMs": 55423
+        },
+        {
+          "text": "on",
+          "startMs": 55423,
+          "endMs": 55543
+        },
+        {
+          "text": "your",
+          "startMs": 55543,
+          "endMs": 55703
+        },
+        {
+          "text": "receipt,",
+          "startMs": 55703,
+          "endMs": 56302
+        },
+        {
+          "text": "so",
+          "startMs": 56302,
+          "endMs": 56503
+        },
+        {
+          "text": "you",
+          "startMs": 56503,
+          "endMs": 56623
+        },
+        {
+          "text": "can",
+          "startMs": 56623,
+          "endMs": 56782
+        },
+        {
+          "text": "compare.",
+          "startMs": 56782,
+          "endMs": 57423
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask if a repair is urgent",
+    "Ask to see the problem",
+    "Say no to extras politely"
+  ],
+  "preListening": [
+    "Do you trust repair shops? Why or why not?",
+    "How do you say no to a salesperson?"
+  ],
+  "opinions": [
+    "Mechanics always find extra problems.",
+    "It's better to fix things before they break.",
+    "You should ask two shops for a price."
+  ],
+  "vocabulary": [
+    {
+      "term": "filter",
+      "meaning": "A part that keeps dirt out.",
+      "example": "Your air filter is dirty, your wipers are old, and I'd recommend new brakes.",
+      "kind": "word"
+    },
+    {
+      "term": "wipers",
+      "meaning": "The parts that clean rain off a car window.",
+      "example": "Your air filter is dirty, your wipers are old, and I'd recommend new brakes.",
+      "kind": "word"
+    },
+    {
+      "term": "recommend",
+      "meaning": "Say that something is a good idea.",
+      "example": "Your air filter is dirty, your wipers are old, and I'd recommend new brakes.",
+      "kind": "word"
+    },
+    {
+      "term": "urgent",
+      "meaning": "Needing to be done right away.",
+      "example": "Is any of it urgent?",
+      "kind": "word"
+    },
+    {
+      "term": "safe",
+      "meaning": "Not dangerous.",
+      "example": "Is it safe to drive on that?",
+      "kind": "word"
+    },
+    {
+      "term": "appreciate",
+      "meaning": "Feel thankful for.",
+      "example": "I appreciate you being honest.",
+      "kind": "word"
+    },
+    {
+      "term": "compare",
+      "meaning": "Look at how things are different.",
+      "example": "I'll put it all on your receipt, so you can compare.",
+      "kind": "word"
+    },
+    {
+      "term": "stick with",
+      "meaning": "Keep to a choice and not change it.",
+      "example": "I'll stick with just the oil change.",
+      "kind": "idiom"
+    },
+    {
+      "term": "for myself",
+      "meaning": "With my own eyes.",
+      "example": "I'd like to see the brakes for myself.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "How much would all the extra work cost?",
+      "choices": [
+        "About $840",
+        "About $48",
+        "About $600",
+        "About $480"
+      ],
+      "answer": 3,
+      "lineId": "l3"
+    },
+    {
+      "id": "q2",
+      "question": "What do they look at together?",
+      "choices": [
+        "The brakes",
+        "The wipers",
+        "The air filter",
+        "The oil"
+      ],
+      "answer": 0,
+      "lineId": "l7"
+    },
+    {
+      "id": "q3",
+      "question": "How long can she probably drive on her brakes?",
+      "choices": [
+        "Six more days",
+        "Six more months",
+        "A year",
+        "Not at all"
+      ],
+      "answer": 1,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "What does she decide?",
+      "choices": [
+        "To buy everything",
+        "To buy new brakes today",
+        "To get only the oil change",
+        "To leave without paying"
+      ],
+      "answer": 2,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "A shop suggests extra repairs that you didn't plan for. What do you say?",
+      "choices": [
+        "Could you show me what you mean?",
+        "You're lying to me.",
+        "Okay, whatever you want."
+      ],
+      "answer": 0,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "\"Is any of it urgent?\"",
+      "body": "This question separates what you need now from what can wait. It works at a repair shop, at the dentist and at home.",
+      "lineId": "l4"
+    },
+    {
+      "title": "Get it in writing",
+      "body": "A list with prices lets you ask a second shop. If a problem is about safety, like brakes, do have it checked soon.",
+      "lineId": "l12"
+    }
+  ],
+  "postListening": [
+    "Practice: \"For today, I'll stick with just the…\" in three places.",
+    "Ask someone to explain a problem: \"Could you show me what you mean?\""
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you saved money.",
+    "keyPoints": [
+      "came for an oil change",
+      "four hundred and eighty in extras",
+      "saw the brakes myself",
+      "got a list with prices"
+    ]
+  },
+  "investigation": [
+    "Learn the names of six car parts.",
+    "Read reviews of a repair shop and find words for \"honest\"."
+  ],
+  "related": [
+    "phone-plan-upgrade",
+    "apartment-maintenance"
+  ],
+  "nextChallenge": "mechanic-dispute",
+  "durationMs": 57247
+}

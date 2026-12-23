@@ -1,0 +1,1218 @@
+{
+  "id": "tech-support-call",
+  "title": "Calling Tech Support",
+  "level": "intermediate",
+  "topicId": "phone-online",
+  "summary": "The internet is down, and an agent goes through it step by step.",
+  "sceneKey": "office_desk",
+  "scene": {
+    "description": "A home office with a blinking router, one hour before a deadline."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "agent",
+      "name": "Desmond",
+      "voice": "en-US-DavisNeural",
+      "role": "Support Agent"
+    },
+    {
+      "id": "customer",
+      "name": "Yuki",
+      "voice": "en-US-AriaNeural",
+      "role": "Customer"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "agent",
+      "text": "Thanks for calling. This is Desmond. What seems to be the trouble?",
+      "startMs": 150,
+      "endMs": 4430,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 150,
+          "endMs": 470
+        },
+        {
+          "text": "for",
+          "startMs": 470,
+          "endMs": 630
+        },
+        {
+          "text": "calling.",
+          "startMs": 630,
+          "endMs": 1270
+        },
+        {
+          "text": "This",
+          "startMs": 1430,
+          "endMs": 1750
+        },
+        {
+          "text": "is",
+          "startMs": 1750,
+          "endMs": 1870
+        },
+        {
+          "text": "Desmond.",
+          "startMs": 1870,
+          "endMs": 2590
+        },
+        {
+          "text": "What",
+          "startMs": 2750,
+          "endMs": 3030
+        },
+        {
+          "text": "seems",
+          "startMs": 3030,
+          "endMs": 3389
+        },
+        {
+          "text": "to",
+          "startMs": 3389,
+          "endMs": 3469
+        },
+        {
+          "text": "be",
+          "startMs": 3469,
+          "endMs": 3590
+        },
+        {
+          "text": "the",
+          "startMs": 3590,
+          "endMs": 3710
+        },
+        {
+          "text": "trouble?",
+          "startMs": 3710,
+          "endMs": 4430
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "customer",
+      "text": "My internet's been down since this morning, and I've got a deadline in an hour.",
+      "key": true,
+      "direction": "frustrated",
+      "startMs": 5020,
+      "endMs": 10300,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 5020,
+          "endMs": 5260
+        },
+        {
+          "text": "internet's",
+          "startMs": 5260,
+          "endMs": 5780
+        },
+        {
+          "text": "been",
+          "startMs": 5780,
+          "endMs": 5980
+        },
+        {
+          "text": "down",
+          "startMs": 5980,
+          "endMs": 6340
+        },
+        {
+          "text": "since",
+          "startMs": 6340,
+          "endMs": 6660
+        },
+        {
+          "text": "this",
+          "startMs": 6660,
+          "endMs": 6860
+        },
+        {
+          "text": "morning,",
+          "startMs": 6860,
+          "endMs": 7659
+        },
+        {
+          "text": "and",
+          "startMs": 7739,
+          "endMs": 8179
+        },
+        {
+          "text": "I've",
+          "startMs": 8179,
+          "endMs": 8380
+        },
+        {
+          "text": "got",
+          "startMs": 8380,
+          "endMs": 8580
+        },
+        {
+          "text": "a",
+          "startMs": 8580,
+          "endMs": 8659
+        },
+        {
+          "text": "deadline",
+          "startMs": 8659,
+          "endMs": 9260
+        },
+        {
+          "text": "in",
+          "startMs": 9260,
+          "endMs": 9420
+        },
+        {
+          "text": "an",
+          "startMs": 9420,
+          "endMs": 9700
+        },
+        {
+          "text": "hour.",
+          "startMs": 9700,
+          "endMs": 10300
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "agent",
+      "text": "Let's get you back up and running. What lights do you see on the router?",
+      "startMs": 10930,
+      "endMs": 15250,
+      "words": [
+        {
+          "text": "Let's",
+          "startMs": 10930,
+          "endMs": 11250
+        },
+        {
+          "text": "get",
+          "startMs": 11250,
+          "endMs": 11410
+        },
+        {
+          "text": "you",
+          "startMs": 11410,
+          "endMs": 11530
+        },
+        {
+          "text": "back",
+          "startMs": 11530,
+          "endMs": 11810
+        },
+        {
+          "text": "up",
+          "startMs": 11810,
+          "endMs": 11970
+        },
+        {
+          "text": "and",
+          "startMs": 11970,
+          "endMs": 12090
+        },
+        {
+          "text": "running.",
+          "startMs": 12090,
+          "endMs": 12850
+        },
+        {
+          "text": "What",
+          "startMs": 12890,
+          "endMs": 13290
+        },
+        {
+          "text": "lights",
+          "startMs": 13290,
+          "endMs": 13689
+        },
+        {
+          "text": "do",
+          "startMs": 13689,
+          "endMs": 13769
+        },
+        {
+          "text": "you",
+          "startMs": 13769,
+          "endMs": 13970
+        },
+        {
+          "text": "see",
+          "startMs": 13970,
+          "endMs": 14290
+        },
+        {
+          "text": "on",
+          "startMs": 14290,
+          "endMs": 14410
+        },
+        {
+          "text": "the",
+          "startMs": 14410,
+          "endMs": 14530
+        },
+        {
+          "text": "router?",
+          "startMs": 14530,
+          "endMs": 15250
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "customer",
+      "text": "The top one's green, but the one below it keeps blinking orange.",
+      "key": true,
+      "startMs": 15720,
+      "endMs": 20000,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 15720,
+          "endMs": 15960
+        },
+        {
+          "text": "top",
+          "startMs": 15960,
+          "endMs": 16280
+        },
+        {
+          "text": "one's",
+          "startMs": 16280,
+          "endMs": 16560
+        },
+        {
+          "text": "green,",
+          "startMs": 16560,
+          "endMs": 17200
+        },
+        {
+          "text": "but",
+          "startMs": 17240,
+          "endMs": 17440
+        },
+        {
+          "text": "the",
+          "startMs": 17440,
+          "endMs": 17560
+        },
+        {
+          "text": "one",
+          "startMs": 17560,
+          "endMs": 17880
+        },
+        {
+          "text": "below",
+          "startMs": 17880,
+          "endMs": 18200
+        },
+        {
+          "text": "it",
+          "startMs": 18200,
+          "endMs": 18400
+        },
+        {
+          "text": "keeps",
+          "startMs": 18400,
+          "endMs": 18800
+        },
+        {
+          "text": "blinking",
+          "startMs": 18800,
+          "endMs": 19200
+        },
+        {
+          "text": "orange.",
+          "startMs": 19200,
+          "endMs": 20000
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "agent",
+      "text": "Okay. I'd like you to unplug it, wait thirty seconds, and plug it back in.",
+      "startMs": 20590,
+      "endMs": 26550,
+      "words": [
+        {
+          "text": "Okay.",
+          "startMs": 20590,
+          "endMs": 21270
+        },
+        {
+          "text": "I'd",
+          "startMs": 21470,
+          "endMs": 21790
+        },
+        {
+          "text": "like",
+          "startMs": 21790,
+          "endMs": 22150
+        },
+        {
+          "text": "you",
+          "startMs": 22150,
+          "endMs": 22270
+        },
+        {
+          "text": "to",
+          "startMs": 22270,
+          "endMs": 22549
+        },
+        {
+          "text": "unplug",
+          "startMs": 22549,
+          "endMs": 23110
+        },
+        {
+          "text": "it,",
+          "startMs": 23110,
+          "endMs": 23469
+        },
+        {
+          "text": "wait",
+          "startMs": 23509,
+          "endMs": 23909
+        },
+        {
+          "text": "thirty",
+          "startMs": 23909,
+          "endMs": 24309
+        },
+        {
+          "text": "seconds,",
+          "startMs": 24309,
+          "endMs": 24990
+        },
+        {
+          "text": "and",
+          "startMs": 24990,
+          "endMs": 25310
+        },
+        {
+          "text": "plug",
+          "startMs": 25310,
+          "endMs": 25670
+        },
+        {
+          "text": "it",
+          "startMs": 25670,
+          "endMs": 25790
+        },
+        {
+          "text": "back",
+          "startMs": 25790,
+          "endMs": 26110
+        },
+        {
+          "text": "in.",
+          "startMs": 26110,
+          "endMs": 26550
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "customer",
+      "text": "I already tried that. Twice, actually.",
+      "startMs": 27420,
+      "endMs": 30260,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 27420,
+          "endMs": 27540
+        },
+        {
+          "text": "already",
+          "startMs": 27540,
+          "endMs": 27940
+        },
+        {
+          "text": "tried",
+          "startMs": 27940,
+          "endMs": 28260
+        },
+        {
+          "text": "that.",
+          "startMs": 28260,
+          "endMs": 28660
+        },
+        {
+          "text": "Twice,",
+          "startMs": 28780,
+          "endMs": 29380
+        },
+        {
+          "text": "actually.",
+          "startMs": 29380,
+          "endMs": 30260
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "agent",
+      "text": "Thanks for telling me. Did you unplug the router or the modem?",
+      "startMs": 30770,
+      "endMs": 35050,
+      "words": [
+        {
+          "text": "Thanks",
+          "startMs": 30770,
+          "endMs": 31210
+        },
+        {
+          "text": "for",
+          "startMs": 31210,
+          "endMs": 31330
+        },
+        {
+          "text": "telling",
+          "startMs": 31330,
+          "endMs": 31730
+        },
+        {
+          "text": "me.",
+          "startMs": 31730,
+          "endMs": 32210
+        },
+        {
+          "text": "Did",
+          "startMs": 32290,
+          "endMs": 32490
+        },
+        {
+          "text": "you",
+          "startMs": 32490,
+          "endMs": 32689
+        },
+        {
+          "text": "unplug",
+          "startMs": 32689,
+          "endMs": 33250
+        },
+        {
+          "text": "the",
+          "startMs": 33250,
+          "endMs": 33410
+        },
+        {
+          "text": "router",
+          "startMs": 33410,
+          "endMs": 33930
+        },
+        {
+          "text": "or",
+          "startMs": 33930,
+          "endMs": 34129
+        },
+        {
+          "text": "the",
+          "startMs": 34129,
+          "endMs": 34250
+        },
+        {
+          "text": "modem?",
+          "startMs": 34250,
+          "endMs": 35050
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "customer",
+      "text": "Hold on. There are two boxes? What's the difference?",
+      "key": true,
+      "startMs": 35800,
+      "endMs": 39680,
+      "words": [
+        {
+          "text": "Hold",
+          "startMs": 35800,
+          "endMs": 36120
+        },
+        {
+          "text": "on.",
+          "startMs": 36120,
+          "endMs": 36480
+        },
+        {
+          "text": "There",
+          "startMs": 36800,
+          "endMs": 37080
+        },
+        {
+          "text": "are",
+          "startMs": 37080,
+          "endMs": 37240
+        },
+        {
+          "text": "two",
+          "startMs": 37240,
+          "endMs": 37600
+        },
+        {
+          "text": "boxes?",
+          "startMs": 37600,
+          "endMs": 38359
+        },
+        {
+          "text": "What's",
+          "startMs": 38479,
+          "endMs": 38879
+        },
+        {
+          "text": "the",
+          "startMs": 38879,
+          "endMs": 38999
+        },
+        {
+          "text": "difference?",
+          "startMs": 38999,
+          "endMs": 39680
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "agent",
+      "text": "The modem brings the internet into your home, and the router shares it. The modem's usually the smaller one.",
+      "startMs": 40350,
+      "endMs": 47190,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 40350,
+          "endMs": 40590
+        },
+        {
+          "text": "modem",
+          "startMs": 40590,
+          "endMs": 41030
+        },
+        {
+          "text": "brings",
+          "startMs": 41030,
+          "endMs": 41350
+        },
+        {
+          "text": "the",
+          "startMs": 41350,
+          "endMs": 41550
+        },
+        {
+          "text": "internet",
+          "startMs": 41550,
+          "endMs": 42030
+        },
+        {
+          "text": "into",
+          "startMs": 42030,
+          "endMs": 42269
+        },
+        {
+          "text": "your",
+          "startMs": 42269,
+          "endMs": 42470
+        },
+        {
+          "text": "home,",
+          "startMs": 42470,
+          "endMs": 43109
+        },
+        {
+          "text": "and",
+          "startMs": 43109,
+          "endMs": 43310
+        },
+        {
+          "text": "the",
+          "startMs": 43310,
+          "endMs": 43430
+        },
+        {
+          "text": "router",
+          "startMs": 43430,
+          "endMs": 43830
+        },
+        {
+          "text": "shares",
+          "startMs": 43830,
+          "endMs": 44229
+        },
+        {
+          "text": "it.",
+          "startMs": 44229,
+          "endMs": 44630
+        },
+        {
+          "text": "The",
+          "startMs": 44870,
+          "endMs": 45070
+        },
+        {
+          "text": "modem's",
+          "startMs": 45070,
+          "endMs": 45590
+        },
+        {
+          "text": "usually",
+          "startMs": 45590,
+          "endMs": 46030
+        },
+        {
+          "text": "the",
+          "startMs": 46030,
+          "endMs": 46190
+        },
+        {
+          "text": "smaller",
+          "startMs": 46190,
+          "endMs": 46630
+        },
+        {
+          "text": "one.",
+          "startMs": 46630,
+          "endMs": 47190
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "customer",
+      "text": "Oh! I've been restarting the wrong box all morning. All right, the modem's off.",
+      "startMs": 47700,
+      "endMs": 53660,
+      "words": [
+        {
+          "text": "Oh!",
+          "startMs": 47700,
+          "endMs": 48420
+        },
+        {
+          "text": "I've",
+          "startMs": 48620,
+          "endMs": 48900
+        },
+        {
+          "text": "been",
+          "startMs": 48900,
+          "endMs": 49100
+        },
+        {
+          "text": "restarting",
+          "startMs": 49100,
+          "endMs": 49660
+        },
+        {
+          "text": "the",
+          "startMs": 49660,
+          "endMs": 49780
+        },
+        {
+          "text": "wrong",
+          "startMs": 49780,
+          "endMs": 50140
+        },
+        {
+          "text": "box",
+          "startMs": 50140,
+          "endMs": 50539
+        },
+        {
+          "text": "all",
+          "startMs": 50539,
+          "endMs": 50820
+        },
+        {
+          "text": "morning.",
+          "startMs": 50820,
+          "endMs": 51740
+        },
+        {
+          "text": "All",
+          "startMs": 51780,
+          "endMs": 51980
+        },
+        {
+          "text": "right,",
+          "startMs": 51980,
+          "endMs": 52380
+        },
+        {
+          "text": "the",
+          "startMs": 52420,
+          "endMs": 52620
+        },
+        {
+          "text": "modem's",
+          "startMs": 52620,
+          "endMs": 53020
+        },
+        {
+          "text": "off.",
+          "startMs": 53020,
+          "endMs": 53660
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "agent",
+      "text": "Great. Count to thirty, then plug it in and tell me what you see.",
+      "startMs": 54170,
+      "endMs": 58930,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 54170,
+          "endMs": 55010
+        },
+        {
+          "text": "Count",
+          "startMs": 55090,
+          "endMs": 55410
+        },
+        {
+          "text": "to",
+          "startMs": 55410,
+          "endMs": 55530
+        },
+        {
+          "text": "thirty,",
+          "startMs": 55530,
+          "endMs": 56250
+        },
+        {
+          "text": "then",
+          "startMs": 56250,
+          "endMs": 56650
+        },
+        {
+          "text": "plug",
+          "startMs": 56650,
+          "endMs": 56969
+        },
+        {
+          "text": "it",
+          "startMs": 56969,
+          "endMs": 57049
+        },
+        {
+          "text": "in",
+          "startMs": 57049,
+          "endMs": 57330
+        },
+        {
+          "text": "and",
+          "startMs": 57330,
+          "endMs": 57609
+        },
+        {
+          "text": "tell",
+          "startMs": 57609,
+          "endMs": 57929
+        },
+        {
+          "text": "me",
+          "startMs": 57929,
+          "endMs": 58089
+        },
+        {
+          "text": "what",
+          "startMs": 58089,
+          "endMs": 58330
+        },
+        {
+          "text": "you",
+          "startMs": 58330,
+          "endMs": 58530
+        },
+        {
+          "text": "see.",
+          "startMs": 58530,
+          "endMs": 58930
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "customer",
+      "text": "It's blinking, and now it's solid green. I'm back online!",
+      "key": true,
+      "direction": "excited",
+      "startMs": 59560,
+      "endMs": 64280,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 59560,
+          "endMs": 59880
+        },
+        {
+          "text": "blinking,",
+          "startMs": 59880,
+          "endMs": 60760
+        },
+        {
+          "text": "and",
+          "startMs": 60760,
+          "endMs": 61040
+        },
+        {
+          "text": "now",
+          "startMs": 61040,
+          "endMs": 61360
+        },
+        {
+          "text": "it's",
+          "startMs": 61360,
+          "endMs": 61519
+        },
+        {
+          "text": "solid",
+          "startMs": 61519,
+          "endMs": 61959
+        },
+        {
+          "text": "green.",
+          "startMs": 61959,
+          "endMs": 62640
+        },
+        {
+          "text": "I'm",
+          "startMs": 62799,
+          "endMs": 63120
+        },
+        {
+          "text": "back",
+          "startMs": 63120,
+          "endMs": 63399
+        },
+        {
+          "text": "online!",
+          "startMs": 63399,
+          "endMs": 64280
+        }
+      ]
+    },
+    {
+      "id": "l13",
+      "speakerId": "agent",
+      "text": "Glad to hear it. Is there anything else I can help you with?",
+      "startMs": 64910,
+      "endMs": 68589,
+      "words": [
+        {
+          "text": "Glad",
+          "startMs": 64910,
+          "endMs": 65310
+        },
+        {
+          "text": "to",
+          "startMs": 65310,
+          "endMs": 65470
+        },
+        {
+          "text": "hear",
+          "startMs": 65470,
+          "endMs": 65710
+        },
+        {
+          "text": "it.",
+          "startMs": 65710,
+          "endMs": 66230
+        },
+        {
+          "text": "Is",
+          "startMs": 66350,
+          "endMs": 66630
+        },
+        {
+          "text": "there",
+          "startMs": 66630,
+          "endMs": 66870
+        },
+        {
+          "text": "anything",
+          "startMs": 66870,
+          "endMs": 67310
+        },
+        {
+          "text": "else",
+          "startMs": 67310,
+          "endMs": 67589
+        },
+        {
+          "text": "I",
+          "startMs": 67589,
+          "endMs": 67669
+        },
+        {
+          "text": "can",
+          "startMs": 67669,
+          "endMs": 67790
+        },
+        {
+          "text": "help",
+          "startMs": 67790,
+          "endMs": 68030
+        },
+        {
+          "text": "you",
+          "startMs": 68030,
+          "endMs": 68149
+        },
+        {
+          "text": "with?",
+          "startMs": 68149,
+          "endMs": 68589
+        }
+      ]
+    },
+    {
+      "id": "l14",
+      "speakerId": "customer",
+      "text": "No, you're a lifesaver. Now I just have to finish my report.",
+      "startMs": 69220,
+      "endMs": 73260,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 69220,
+          "endMs": 69900
+        },
+        {
+          "text": "you're",
+          "startMs": 69900,
+          "endMs": 70260
+        },
+        {
+          "text": "a",
+          "startMs": 70260,
+          "endMs": 70300
+        },
+        {
+          "text": "lifesaver.",
+          "startMs": 70300,
+          "endMs": 71260
+        },
+        {
+          "text": "Now",
+          "startMs": 71300,
+          "endMs": 71619
+        },
+        {
+          "text": "I",
+          "startMs": 71619,
+          "endMs": 71700
+        },
+        {
+          "text": "just",
+          "startMs": 71700,
+          "endMs": 71900
+        },
+        {
+          "text": "have",
+          "startMs": 71900,
+          "endMs": 72059
+        },
+        {
+          "text": "to",
+          "startMs": 72059,
+          "endMs": 72139
+        },
+        {
+          "text": "finish",
+          "startMs": 72139,
+          "endMs": 72499
+        },
+        {
+          "text": "my",
+          "startMs": 72499,
+          "endMs": 72660
+        },
+        {
+          "text": "report.",
+          "startMs": 72660,
+          "endMs": 73260
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Describe a technical problem",
+    "Follow and check instructions",
+    "Ask what a technical word means"
+  ],
+  "preListening": [
+    "What do you do first when your internet stops working?",
+    "Have you ever called tech support? How did it go?"
+  ],
+  "opinions": [
+    "Restarting fixes most problems.",
+    "It's better to chat online with support than to call.",
+    "Everyone depends too much on the internet."
+  ],
+  "vocabulary": [
+    {
+      "term": "down",
+      "meaning": "Not working.",
+      "example": "My internet's been down since this morning.",
+      "kind": "word"
+    },
+    {
+      "term": "deadline",
+      "meaning": "The latest time you can finish something.",
+      "example": "My internet's been down since this morning, and I've got a deadline in an hour.",
+      "kind": "word"
+    },
+    {
+      "term": "router",
+      "meaning": "The box that shares Wi-Fi around your home.",
+      "example": "What lights do you see on the router?",
+      "kind": "word"
+    },
+    {
+      "term": "blinking",
+      "meaning": "Turning on and off quickly.",
+      "example": "The top one's green, but the one below it keeps blinking orange.",
+      "kind": "word"
+    },
+    {
+      "term": "unplug",
+      "meaning": "Take the electric cord out of the wall.",
+      "example": "I'd like you to unplug it, wait thirty seconds, and plug it back in.",
+      "kind": "word"
+    },
+    {
+      "term": "modem",
+      "meaning": "The box that connects your home to the internet.",
+      "example": "Did you unplug the router or the modem?",
+      "kind": "word"
+    },
+    {
+      "term": "restarting",
+      "meaning": "Turning off and on again.",
+      "example": "I've been restarting the wrong box all morning.",
+      "kind": "word"
+    },
+    {
+      "term": "solid",
+      "meaning": "Not blinking; staying on.",
+      "example": "It's blinking, and now it's solid green.",
+      "kind": "word"
+    },
+    {
+      "term": "up and running",
+      "meaning": "Working again.",
+      "example": "Let's get you back up and running.",
+      "kind": "idiom"
+    },
+    {
+      "term": "a lifesaver",
+      "meaning": "Someone who helps you a lot at the right moment.",
+      "example": "No, you're a lifesaver.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Why is Yuki in a hurry?",
+      "choices": [
+        "She has a deadline in an hour",
+        "She has to catch a flight",
+        "Her phone is dying",
+        "The office is closing"
+      ],
+      "answer": 0,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "What had she been doing wrong?",
+      "choices": [
+        "Waiting too long",
+        "Restarting the wrong box",
+        "Using the wrong password",
+        "Calling the wrong company"
+      ],
+      "answer": 1,
+      "lineId": "l10"
+    },
+    {
+      "id": "q3",
+      "question": "What does the modem do?",
+      "choices": [
+        "Shares the Wi-Fi",
+        "Saves reports",
+        "Brings the internet into the home",
+        "Makes phone calls"
+      ],
+      "answer": 2,
+      "lineId": "l9"
+    },
+    {
+      "id": "q4",
+      "question": "How does she know it works?",
+      "choices": [
+        "The agent tells her",
+        "Her boss calls",
+        "The orange light blinks",
+        "The light is solid green"
+      ],
+      "answer": 3,
+      "lineId": "l12"
+    },
+    {
+      "id": "q5",
+      "question": "The agent asks you to unplug the router, but you've already tried it. What do you say?",
+      "choices": [
+        "I don't like your idea.",
+        "I already tried that. Twice, actually.",
+        "What's a deadline?"
+      ],
+      "answer": 1,
+      "lineId": "l5",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "It's fine to ask \"What's the difference?\"",
+      "body": "Support agents use technical words all day. Stopping them to ask saves time for both of you.",
+      "lineId": "l8"
+    }
+  ],
+  "postListening": [
+    "Describe a problem with one of your devices using \"keeps\" and \"since\".",
+    "Give someone instructions with a wait: \"Unplug it, wait thirty seconds, and…\""
+  ],
+  "retell": {
+    "prompt": "Tell a coworker why you were offline this morning.",
+    "keyPoints": [
+      "internet was down",
+      "the light was blinking orange",
+      "restarting the wrong box",
+      "unplug the modem"
+    ]
+  },
+  "investigation": [
+    "Look at your own router and describe its lights in English.",
+    "Find a help page for a device you own and read the first three steps."
+  ],
+  "related": [
+    "apartment-maintenance",
+    "phone-plan-upgrade"
+  ],
+  "nextChallenge": "hacked-account",
+  "durationMs": 73310
+}

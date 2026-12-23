@@ -8,7 +8,7 @@
   "scene": {
     "description": "The front desk of a small medical clinic."
   },
-  "audio": "audio.mp3",
+  "audio": "audio.m4a",
   "speakers": [
     {
       "id": "desk",
@@ -28,38 +28,38 @@
       "id": "l1",
       "speakerId": "desk",
       "text": "Hi there. Are you checking in?",
-      "startMs": 50,
-      "endMs": 2513,
+      "startMs": 30,
+      "endMs": 1870,
       "words": [
         {
           "text": "Hi",
-          "startMs": 50,
-          "endMs": 288
+          "startMs": 30,
+          "endMs": 190
         },
         {
           "text": "there.",
-          "startMs": 300,
-          "endMs": 688
+          "startMs": 190,
+          "endMs": 750
         },
         {
           "text": "Are",
-          "startMs": 1550,
-          "endMs": 1700
+          "startMs": 750,
+          "endMs": 990
         },
         {
           "text": "you",
-          "startMs": 1713,
-          "endMs": 1825
+          "startMs": 990,
+          "endMs": 1150
         },
         {
           "text": "checking",
-          "startMs": 1838,
-          "endMs": 2238
+          "startMs": 1150,
+          "endMs": 1510
         },
         {
           "text": "in?",
-          "startMs": 2250,
-          "endMs": 2513
+          "startMs": 1510,
+          "endMs": 1870
         }
       ]
     },
@@ -68,58 +68,58 @@
       "speakerId": "patient",
       "text": "Yes. I have an appointment at two with Dr. Lee.",
       "key": true,
-      "startMs": 4025,
-      "endMs": 7700,
+      "startMs": 2447,
+      "endMs": 5087,
       "words": [
         {
           "text": "Yes.",
-          "startMs": 4025,
-          "endMs": 4613
+          "startMs": 2447,
+          "endMs": 3047
         },
         {
           "text": "I",
-          "startMs": 5475,
-          "endMs": 5650
+          "startMs": 3127,
+          "endMs": 3247
         },
         {
           "text": "have",
-          "startMs": 5663,
-          "endMs": 5813
+          "startMs": 3247,
+          "endMs": 3447
         },
         {
           "text": "an",
-          "startMs": 5825,
-          "endMs": 5913
+          "startMs": 3447,
+          "endMs": 3527
         },
         {
           "text": "appointment",
-          "startMs": 5938,
-          "endMs": 6413
+          "startMs": 3527,
+          "endMs": 4047
         },
         {
           "text": "at",
-          "startMs": 6438,
-          "endMs": 6538
+          "startMs": 4047,
+          "endMs": 4127
         },
         {
           "text": "two",
-          "startMs": 6563,
-          "endMs": 6800
+          "startMs": 4127,
+          "endMs": 4287
         },
         {
           "text": "with",
-          "startMs": 6813,
-          "endMs": 6988
+          "startMs": 4287,
+          "endMs": 4446
         },
         {
           "text": "Dr.",
-          "startMs": 7013,
-          "endMs": 7375
+          "startMs": 4446,
+          "endMs": 4567
         },
         {
           "text": "Lee.",
-          "startMs": 7388,
-          "endMs": 7700
+          "startMs": 4567,
+          "endMs": 5087
         }
       ]
     },
@@ -127,58 +127,58 @@
       "id": "l3",
       "speakerId": "desk",
       "text": "Great. Can I have your name and date of birth?",
-      "startMs": 9238,
-      "endMs": 12313,
+      "startMs": 5663,
+      "endMs": 8502,
       "words": [
         {
           "text": "Great.",
-          "startMs": 9238,
-          "endMs": 9800
+          "startMs": 5663,
+          "endMs": 6183
         },
         {
           "text": "Can",
-          "startMs": 10663,
-          "endMs": 10825
+          "startMs": 6583,
+          "endMs": 6783
         },
         {
           "text": "I",
-          "startMs": 10838,
-          "endMs": 10900
+          "startMs": 6783,
+          "endMs": 6903
         },
         {
           "text": "have",
-          "startMs": 10913,
-          "endMs": 11063
+          "startMs": 6903,
+          "endMs": 7063
         },
         {
           "text": "your",
-          "startMs": 11075,
-          "endMs": 11200
+          "startMs": 7063,
+          "endMs": 7223
         },
         {
           "text": "name",
-          "startMs": 11213,
-          "endMs": 11438
+          "startMs": 7223,
+          "endMs": 7583
         },
         {
           "text": "and",
-          "startMs": 11450,
-          "endMs": 11538
+          "startMs": 7583,
+          "endMs": 7703
         },
         {
           "text": "date",
-          "startMs": 11550,
-          "endMs": 11738
+          "startMs": 7703,
+          "endMs": 7903
         },
         {
           "text": "of",
-          "startMs": 11750,
-          "endMs": 11838
+          "startMs": 7903,
+          "endMs": 8022
         },
         {
           "text": "birth?",
-          "startMs": 11850,
-          "endMs": 12313
+          "startMs": 8022,
+          "endMs": 8502
         }
       ]
     },
@@ -187,38 +187,38 @@
       "speakerId": "patient",
       "text": "Guy Martin. June twelfth, nineteen ninety-two.",
       "key": true,
-      "startMs": 13825,
-      "endMs": 17600,
+      "startMs": 9013,
+      "endMs": 12213,
       "words": [
         {
           "text": "Guy",
-          "startMs": 13825,
-          "endMs": 14100
+          "startMs": 9013,
+          "endMs": 9253
         },
         {
           "text": "Martin.",
-          "startMs": 14113,
-          "endMs": 14675
+          "startMs": 9253,
+          "endMs": 9773
         },
         {
           "text": "June",
-          "startMs": 15550,
-          "endMs": 15850
+          "startMs": 10253,
+          "endMs": 10533
         },
         {
           "text": "twelfth,",
-          "startMs": 15863,
-          "endMs": 16300
+          "startMs": 10533,
+          "endMs": 11093
         },
         {
           "text": "nineteen",
-          "startMs": 16413,
-          "endMs": 16863
+          "startMs": 11253,
+          "endMs": 11653
         },
         {
           "text": "ninety-two.",
-          "startMs": 16888,
-          "endMs": 17600
+          "startMs": 11653,
+          "endMs": 12213
         }
       ]
     },
@@ -226,63 +226,63 @@
       "id": "l5",
       "speakerId": "desk",
       "text": "Thank you. Can I see your photo ID and insurance card?",
-      "startMs": 19125,
-      "endMs": 22838,
+      "startMs": 12897,
+      "endMs": 16057,
       "words": [
         {
           "text": "Thank",
-          "startMs": 19125,
-          "endMs": 19413
+          "startMs": 12897,
+          "endMs": 13137
         },
         {
           "text": "you.",
-          "startMs": 19425,
-          "endMs": 19763
+          "startMs": 13137,
+          "endMs": 13817
         },
         {
           "text": "Can",
-          "startMs": 20625,
-          "endMs": 20788
+          "startMs": 13897,
+          "endMs": 14137
         },
         {
           "text": "I",
-          "startMs": 20800,
-          "endMs": 20875
+          "startMs": 14137,
+          "endMs": 14177
         },
         {
           "text": "see",
-          "startMs": 20888,
-          "endMs": 21050
+          "startMs": 14177,
+          "endMs": 14297
         },
         {
           "text": "your",
-          "startMs": 21063,
-          "endMs": 21188
+          "startMs": 14297,
+          "endMs": 14537
         },
         {
           "text": "photo",
-          "startMs": 21200,
-          "endMs": 21500
+          "startMs": 14537,
+          "endMs": 14857
         },
         {
           "text": "ID",
-          "startMs": 21513,
-          "endMs": 21838
+          "startMs": 14857,
+          "endMs": 15137
         },
         {
           "text": "and",
-          "startMs": 21850,
-          "endMs": 22000
+          "startMs": 15137,
+          "endMs": 15256
         },
         {
           "text": "insurance",
-          "startMs": 22013,
-          "endMs": 22475
+          "startMs": 15256,
+          "endMs": 15656
         },
         {
           "text": "card?",
-          "startMs": 22488,
-          "endMs": 22838
+          "startMs": 15656,
+          "endMs": 16057
         }
       ]
     },
@@ -291,28 +291,28 @@
       "speakerId": "patient",
       "text": "Sure, here you go.",
       "key": true,
-      "startMs": 24350,
-      "endMs": 25600,
+      "startMs": 16647,
+      "endMs": 18007,
       "words": [
         {
           "text": "Sure,",
-          "startMs": 24350,
-          "endMs": 24775
+          "startMs": 16647,
+          "endMs": 17247
         },
         {
           "text": "here",
-          "startMs": 24963,
-          "endMs": 25125
+          "startMs": 17247,
+          "endMs": 17527
         },
         {
           "text": "you",
-          "startMs": 25150,
-          "endMs": 25263
+          "startMs": 17527,
+          "endMs": 17647
         },
         {
           "text": "go.",
-          "startMs": 25288,
-          "endMs": 25600
+          "startMs": 17647,
+          "endMs": 18007
         }
       ]
     },
@@ -320,78 +320,78 @@
       "id": "l7",
       "speakerId": "desk",
       "text": "Perfect. Has anything changed since your last visit, like your address or phone number?",
-      "startMs": 27125,
-      "endMs": 32650,
+      "startMs": 19017,
+      "endMs": 24057,
       "words": [
         {
           "text": "Perfect.",
-          "startMs": 27125,
-          "endMs": 27788
+          "startMs": 19017,
+          "endMs": 19697
         },
         {
           "text": "Has",
-          "startMs": 28650,
-          "endMs": 28913
+          "startMs": 19697,
+          "endMs": 20057
         },
         {
           "text": "anything",
-          "startMs": 28925,
-          "endMs": 29350
+          "startMs": 20057,
+          "endMs": 20537
         },
         {
           "text": "changed",
-          "startMs": 29363,
-          "endMs": 29825
+          "startMs": 20537,
+          "endMs": 21057
         },
         {
           "text": "since",
-          "startMs": 29838,
-          "endMs": 30063
+          "startMs": 21057,
+          "endMs": 21296
         },
         {
           "text": "your",
-          "startMs": 30075,
-          "endMs": 30200
+          "startMs": 21296,
+          "endMs": 21456
         },
         {
           "text": "last",
-          "startMs": 30213,
-          "endMs": 30538
+          "startMs": 21456,
+          "endMs": 21697
         },
         {
           "text": "visit,",
-          "startMs": 30550,
-          "endMs": 30975
+          "startMs": 21697,
+          "endMs": 22057
         },
         {
           "text": "like",
-          "startMs": 31125,
-          "endMs": 31300
+          "startMs": 22057,
+          "endMs": 22296
         },
         {
           "text": "your",
-          "startMs": 31313,
-          "endMs": 31450
+          "startMs": 22296,
+          "endMs": 22456
         },
         {
           "text": "address",
-          "startMs": 31463,
-          "endMs": 31850
+          "startMs": 22456,
+          "endMs": 22936
         },
         {
           "text": "or",
-          "startMs": 31863,
-          "endMs": 31975
+          "startMs": 22936,
+          "endMs": 23177
         },
         {
           "text": "phone",
-          "startMs": 31988,
-          "endMs": 32200
+          "startMs": 23177,
+          "endMs": 23417
         },
         {
           "text": "number?",
-          "startMs": 32213,
-          "endMs": 32650
+          "startMs": 23417,
+          "endMs": 24057
         }
       ]
     },
@@ -400,38 +400,38 @@
       "speakerId": "patient",
       "text": "Actually, yes. I moved last month.",
       "key": true,
-      "startMs": 34163,
-      "endMs": 37538,
+      "startMs": 24500,
+      "endMs": 26740,
       "words": [
         {
           "text": "Actually,",
-          "startMs": 34163,
-          "endMs": 34763
+          "startMs": 24500,
+          "endMs": 24940
         },
         {
           "text": "yes.",
-          "startMs": 34938,
-          "endMs": 35413
+          "startMs": 24940,
+          "endMs": 25540
         },
         {
           "text": "I",
-          "startMs": 36275,
-          "endMs": 36413
+          "startMs": 25660,
+          "endMs": 25780
         },
         {
           "text": "moved",
-          "startMs": 36425,
-          "endMs": 36775
+          "startMs": 25780,
+          "endMs": 26100
         },
         {
           "text": "last",
-          "startMs": 36800,
-          "endMs": 37100
+          "startMs": 26100,
+          "endMs": 26420
         },
         {
           "text": "month.",
-          "startMs": 37125,
-          "endMs": 37538
+          "startMs": 26420,
+          "endMs": 26740
         }
       ]
     },
@@ -439,88 +439,88 @@
       "id": "l9",
       "speakerId": "desk",
       "text": "No problem. Please write your new address on this form. Your copay today is twenty dollars.",
-      "startMs": 39063,
-      "endMs": 45575,
+      "startMs": 27317,
+      "endMs": 33557,
       "words": [
         {
           "text": "No",
-          "startMs": 39063,
-          "endMs": 39263
+          "startMs": 27317,
+          "endMs": 27597
         },
         {
           "text": "problem.",
-          "startMs": 39275,
-          "endMs": 39875
+          "startMs": 27597,
+          "endMs": 28477
         },
         {
           "text": "Please",
-          "startMs": 40738,
-          "endMs": 41038
+          "startMs": 28597,
+          "endMs": 28997
         },
         {
           "text": "write",
-          "startMs": 41050,
-          "endMs": 41250
+          "startMs": 28997,
+          "endMs": 29197
         },
         {
           "text": "your",
-          "startMs": 41263,
-          "endMs": 41375
+          "startMs": 29197,
+          "endMs": 29397
         },
         {
           "text": "new",
-          "startMs": 41388,
-          "endMs": 41550
+          "startMs": 29397,
+          "endMs": 29557
         },
         {
           "text": "address",
-          "startMs": 41563,
-          "endMs": 41925
+          "startMs": 29557,
+          "endMs": 29997
         },
         {
           "text": "on",
-          "startMs": 41938,
-          "endMs": 42038
+          "startMs": 29997,
+          "endMs": 30116
         },
         {
           "text": "this",
-          "startMs": 42050,
-          "endMs": 42238
+          "startMs": 30116,
+          "endMs": 30317
         },
         {
           "text": "form.",
-          "startMs": 42250,
-          "endMs": 42700
+          "startMs": 30317,
+          "endMs": 31116
         },
         {
           "text": "Your",
-          "startMs": 43563,
-          "endMs": 43775
+          "startMs": 31116,
+          "endMs": 31357
         },
         {
           "text": "copay",
-          "startMs": 43788,
-          "endMs": 44125
+          "startMs": 31357,
+          "endMs": 31757
         },
         {
           "text": "today",
-          "startMs": 44138,
-          "endMs": 44475
+          "startMs": 31757,
+          "endMs": 32197
         },
         {
           "text": "is",
-          "startMs": 44488,
-          "endMs": 44625
+          "startMs": 32197,
+          "endMs": 32517
         },
         {
           "text": "twenty",
-          "startMs": 44638,
-          "endMs": 44938
+          "startMs": 32517,
+          "endMs": 32837
         },
         {
           "text": "dollars.",
-          "startMs": 44950,
-          "endMs": 45575
+          "startMs": 32837,
+          "endMs": 33557
         }
       ]
     },
@@ -528,43 +528,43 @@
       "id": "l10",
       "speakerId": "patient",
       "text": "Okay. Can I pay with a card?",
-      "startMs": 47088,
-      "endMs": 49900,
+      "startMs": 34133,
+      "endMs": 36013,
       "words": [
         {
           "text": "Okay.",
-          "startMs": 47088,
-          "endMs": 47775
+          "startMs": 34133,
+          "endMs": 34573
         },
         {
           "text": "Can",
-          "startMs": 48638,
-          "endMs": 48813
+          "startMs": 34853,
+          "endMs": 35013
         },
         {
           "text": "I",
-          "startMs": 48838,
-          "endMs": 48938
+          "startMs": 35013,
+          "endMs": 35133
         },
         {
           "text": "pay",
-          "startMs": 48950,
-          "endMs": 49200
+          "startMs": 35133,
+          "endMs": 35293
         },
         {
           "text": "with",
-          "startMs": 49225,
-          "endMs": 49375
+          "startMs": 35293,
+          "endMs": 35453
         },
         {
           "text": "a",
-          "startMs": 49400,
-          "endMs": 49463
+          "startMs": 35453,
+          "endMs": 35493
         },
         {
           "text": "card?",
-          "startMs": 49475,
-          "endMs": 49900
+          "startMs": 35493,
+          "endMs": 36013
         }
       ]
     },
@@ -572,93 +572,93 @@
       "id": "l11",
       "speakerId": "desk",
       "text": "Of course. Then have a seat, and the nurse will call your name in a few minutes.",
-      "startMs": 51438,
-      "endMs": 56325,
+      "startMs": 36543,
+      "endMs": 40583,
       "words": [
         {
           "text": "Of",
-          "startMs": 51438,
-          "endMs": 51600
+          "startMs": 36543,
+          "endMs": 36663
         },
         {
           "text": "course.",
-          "startMs": 51613,
-          "endMs": 52200
+          "startMs": 36663,
+          "endMs": 37303
         },
         {
           "text": "Then",
-          "startMs": 53063,
-          "endMs": 53275
+          "startMs": 37423,
+          "endMs": 37863
         },
         {
           "text": "have",
-          "startMs": 53288,
-          "endMs": 53438
+          "startMs": 37863,
+          "endMs": 38103
         },
         {
           "text": "a",
-          "startMs": 53450,
-          "endMs": 53513
+          "startMs": 38103,
+          "endMs": 38143
         },
         {
           "text": "seat,",
-          "startMs": 53525,
-          "endMs": 53963
+          "startMs": 38143,
+          "endMs": 38502
         },
         {
           "text": "and",
-          "startMs": 54163,
-          "endMs": 54263
+          "startMs": 38502,
+          "endMs": 38703
         },
         {
           "text": "the",
-          "startMs": 54275,
-          "endMs": 54350
+          "startMs": 38703,
+          "endMs": 38822
         },
         {
           "text": "nurse",
-          "startMs": 54363,
-          "endMs": 54613
+          "startMs": 38822,
+          "endMs": 39023
         },
         {
           "text": "will",
-          "startMs": 54625,
-          "endMs": 54750
+          "startMs": 39023,
+          "endMs": 39183
         },
         {
           "text": "call",
-          "startMs": 54763,
-          "endMs": 54988
+          "startMs": 39183,
+          "endMs": 39342
         },
         {
           "text": "your",
-          "startMs": 55000,
-          "endMs": 55138
+          "startMs": 39342,
+          "endMs": 39503
         },
         {
           "text": "name",
-          "startMs": 55150,
-          "endMs": 55388
+          "startMs": 39503,
+          "endMs": 39703
         },
         {
           "text": "in",
-          "startMs": 55400,
-          "endMs": 55488
+          "startMs": 39703,
+          "endMs": 39782
         },
         {
           "text": "a",
-          "startMs": 55500,
-          "endMs": 55550
+          "startMs": 39782,
+          "endMs": 39822
         },
         {
           "text": "few",
-          "startMs": 55563,
-          "endMs": 55738
+          "startMs": 39822,
+          "endMs": 40023
         },
         {
           "text": "minutes.",
-          "startMs": 55750,
-          "endMs": 56325
+          "startMs": 40023,
+          "endMs": 40583
         }
       ]
     },
@@ -667,63 +667,63 @@
       "speakerId": "patient",
       "text": "Thanks. Is it okay if I fill this out over there?",
       "key": true,
-      "startMs": 57838,
-      "endMs": 61475,
+      "startMs": 41187,
+      "endMs": 44026,
       "words": [
         {
           "text": "Thanks.",
-          "startMs": 57838,
-          "endMs": 58450
+          "startMs": 41187,
+          "endMs": 41707
         },
         {
           "text": "Is",
-          "startMs": 59300,
-          "endMs": 59475
+          "startMs": 41987,
+          "endMs": 42187
         },
         {
           "text": "it",
-          "startMs": 59500,
-          "endMs": 59600
+          "startMs": 42187,
+          "endMs": 42267
         },
         {
           "text": "okay",
-          "startMs": 59625,
-          "endMs": 59913
+          "startMs": 42267,
+          "endMs": 42547
         },
         {
           "text": "if",
-          "startMs": 59938,
-          "endMs": 60063
+          "startMs": 42547,
+          "endMs": 42667
         },
         {
           "text": "I",
-          "startMs": 60088,
-          "endMs": 60163
+          "startMs": 42667,
+          "endMs": 42747
         },
         {
           "text": "fill",
-          "startMs": 60188,
-          "endMs": 60463
+          "startMs": 42747,
+          "endMs": 42987
         },
         {
           "text": "this",
-          "startMs": 60488,
-          "endMs": 60688
+          "startMs": 42987,
+          "endMs": 43186
         },
         {
           "text": "out",
-          "startMs": 60713,
-          "endMs": 60900
+          "startMs": 43186,
+          "endMs": 43307
         },
         {
           "text": "over",
-          "startMs": 60925,
-          "endMs": 61150
+          "startMs": 43307,
+          "endMs": 43506
         },
         {
           "text": "there?",
-          "startMs": 61163,
-          "endMs": 61475
+          "startMs": 43506,
+          "endMs": 44026
         }
       ]
     }
@@ -860,5 +860,5 @@
     "grocery-checkout"
   ],
   "nextChallenge": "urgent-care",
-  "durationMs": 62313
+  "durationMs": 43957
 }

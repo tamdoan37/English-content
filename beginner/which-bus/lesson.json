@@ -1,0 +1,824 @@
+{
+  "id": "which-bus",
+  "title": "Does This Bus Go Downtown?",
+  "level": "beginner",
+  "topicId": "getting-around",
+  "summary": "A new rider asks a stranger which bus to take.",
+  "sceneKey": "train_platform",
+  "scene": {
+    "description": "A busy bus stop on a cool morning."
+  },
+  "audio": "audio.m4a",
+  "speakers": [
+    {
+      "id": "rider",
+      "name": "Hana",
+      "voice": "en-US-AriaNeural",
+      "role": "New Rider"
+    },
+    {
+      "id": "man",
+      "name": "Curtis",
+      "voice": "en-US-GuyNeural",
+      "role": "Man at the Stop"
+    }
+  ],
+  "lines": [
+    {
+      "id": "l1",
+      "speakerId": "rider",
+      "text": "Excuse me. Does this bus go downtown?",
+      "key": true,
+      "startMs": 110,
+      "endMs": 2989,
+      "words": [
+        {
+          "text": "Excuse",
+          "startMs": 110,
+          "endMs": 590
+        },
+        {
+          "text": "me.",
+          "startMs": 590,
+          "endMs": 1150
+        },
+        {
+          "text": "Does",
+          "startMs": 1310,
+          "endMs": 1550
+        },
+        {
+          "text": "this",
+          "startMs": 1550,
+          "endMs": 1830
+        },
+        {
+          "text": "bus",
+          "startMs": 1830,
+          "endMs": 2070
+        },
+        {
+          "text": "go",
+          "startMs": 2070,
+          "endMs": 2230
+        },
+        {
+          "text": "downtown?",
+          "startMs": 2230,
+          "endMs": 2989
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "speakerId": "man",
+      "text": "No, this one goes to the airport. You want the number twelve.",
+      "startMs": 3540,
+      "endMs": 6459,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 3540,
+          "endMs": 4020
+        },
+        {
+          "text": "this",
+          "startMs": 4100,
+          "endMs": 4260
+        },
+        {
+          "text": "one",
+          "startMs": 4260,
+          "endMs": 4420
+        },
+        {
+          "text": "goes",
+          "startMs": 4420,
+          "endMs": 4580
+        },
+        {
+          "text": "to",
+          "startMs": 4580,
+          "endMs": 4660
+        },
+        {
+          "text": "the",
+          "startMs": 4660,
+          "endMs": 4780
+        },
+        {
+          "text": "airport.",
+          "startMs": 4780,
+          "endMs": 5420
+        },
+        {
+          "text": "You",
+          "startMs": 5420,
+          "endMs": 5580
+        },
+        {
+          "text": "want",
+          "startMs": 5580,
+          "endMs": 5740
+        },
+        {
+          "text": "the",
+          "startMs": 5740,
+          "endMs": 5859
+        },
+        {
+          "text": "number",
+          "startMs": 5859,
+          "endMs": 6100
+        },
+        {
+          "text": "twelve.",
+          "startMs": 6100,
+          "endMs": 6459
+        }
+      ]
+    },
+    {
+      "id": "l3",
+      "speakerId": "rider",
+      "text": "The number twelve. Does it stop here?",
+      "key": true,
+      "startMs": 7277,
+      "endMs": 9996,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 7277,
+          "endMs": 7517
+        },
+        {
+          "text": "number",
+          "startMs": 7517,
+          "endMs": 7877
+        },
+        {
+          "text": "twelve.",
+          "startMs": 7877,
+          "endMs": 8637
+        },
+        {
+          "text": "Does",
+          "startMs": 8717,
+          "endMs": 8917
+        },
+        {
+          "text": "it",
+          "startMs": 8917,
+          "endMs": 9037
+        },
+        {
+          "text": "stop",
+          "startMs": 9037,
+          "endMs": 9397
+        },
+        {
+          "text": "here?",
+          "startMs": 9397,
+          "endMs": 9996
+        }
+      ]
+    },
+    {
+      "id": "l4",
+      "speakerId": "man",
+      "text": "No, it stops across the street, in front of the bakery.",
+      "startMs": 10427,
+      "endMs": 14186,
+      "words": [
+        {
+          "text": "No,",
+          "startMs": 10427,
+          "endMs": 11107
+        },
+        {
+          "text": "it",
+          "startMs": 11307,
+          "endMs": 11467
+        },
+        {
+          "text": "stops",
+          "startMs": 11467,
+          "endMs": 11787
+        },
+        {
+          "text": "across",
+          "startMs": 11787,
+          "endMs": 12107
+        },
+        {
+          "text": "the",
+          "startMs": 12107,
+          "endMs": 12227
+        },
+        {
+          "text": "street,",
+          "startMs": 12227,
+          "endMs": 12746
+        },
+        {
+          "text": "in",
+          "startMs": 13027,
+          "endMs": 13226
+        },
+        {
+          "text": "front",
+          "startMs": 13226,
+          "endMs": 13427
+        },
+        {
+          "text": "of",
+          "startMs": 13427,
+          "endMs": 13507
+        },
+        {
+          "text": "the",
+          "startMs": 13507,
+          "endMs": 13627
+        },
+        {
+          "text": "bakery.",
+          "startMs": 13627,
+          "endMs": 14186
+        }
+      ]
+    },
+    {
+      "id": "l5",
+      "speakerId": "rider",
+      "text": "Oh, I see it. How often does it come?",
+      "startMs": 14910,
+      "endMs": 18190,
+      "words": [
+        {
+          "text": "Oh,",
+          "startMs": 14910,
+          "endMs": 15350
+        },
+        {
+          "text": "I",
+          "startMs": 15350,
+          "endMs": 15430
+        },
+        {
+          "text": "see",
+          "startMs": 15430,
+          "endMs": 15950
+        },
+        {
+          "text": "it.",
+          "startMs": 15950,
+          "endMs": 16390
+        },
+        {
+          "text": "How",
+          "startMs": 16390,
+          "endMs": 16910
+        },
+        {
+          "text": "often",
+          "startMs": 16910,
+          "endMs": 17310
+        },
+        {
+          "text": "does",
+          "startMs": 17310,
+          "endMs": 17469
+        },
+        {
+          "text": "it",
+          "startMs": 17469,
+          "endMs": 17549
+        },
+        {
+          "text": "come?",
+          "startMs": 17549,
+          "endMs": 18190
+        }
+      ]
+    },
+    {
+      "id": "l6",
+      "speakerId": "man",
+      "text": "Every fifteen minutes. The next one is at nine ten.",
+      "startMs": 18780,
+      "endMs": 21940,
+      "words": [
+        {
+          "text": "Every",
+          "startMs": 18780,
+          "endMs": 19060
+        },
+        {
+          "text": "fifteen",
+          "startMs": 19060,
+          "endMs": 19420
+        },
+        {
+          "text": "minutes.",
+          "startMs": 19420,
+          "endMs": 19940
+        },
+        {
+          "text": "The",
+          "startMs": 20260,
+          "endMs": 20420
+        },
+        {
+          "text": "next",
+          "startMs": 20420,
+          "endMs": 20660
+        },
+        {
+          "text": "one",
+          "startMs": 20660,
+          "endMs": 20980
+        },
+        {
+          "text": "is",
+          "startMs": 21020,
+          "endMs": 21179
+        },
+        {
+          "text": "at",
+          "startMs": 21179,
+          "endMs": 21260
+        },
+        {
+          "text": "nine",
+          "startMs": 21260,
+          "endMs": 21539
+        },
+        {
+          "text": "ten.",
+          "startMs": 21539,
+          "endMs": 21940
+        }
+      ]
+    },
+    {
+      "id": "l7",
+      "speakerId": "rider",
+      "text": "Great. How long does it take to get downtown?",
+      "key": true,
+      "startMs": 22690,
+      "endMs": 26010,
+      "words": [
+        {
+          "text": "Great.",
+          "startMs": 22690,
+          "endMs": 23610
+        },
+        {
+          "text": "How",
+          "startMs": 23650,
+          "endMs": 23970
+        },
+        {
+          "text": "long",
+          "startMs": 23970,
+          "endMs": 24290
+        },
+        {
+          "text": "does",
+          "startMs": 24290,
+          "endMs": 24410
+        },
+        {
+          "text": "it",
+          "startMs": 24410,
+          "endMs": 24529
+        },
+        {
+          "text": "take",
+          "startMs": 24529,
+          "endMs": 24809
+        },
+        {
+          "text": "to",
+          "startMs": 24809,
+          "endMs": 24889
+        },
+        {
+          "text": "get",
+          "startMs": 24889,
+          "endMs": 25090
+        },
+        {
+          "text": "downtown?",
+          "startMs": 25090,
+          "endMs": 26010
+        }
+      ]
+    },
+    {
+      "id": "l8",
+      "speakerId": "man",
+      "text": "About twenty minutes. Where are you going?",
+      "startMs": 26520,
+      "endMs": 28760,
+      "words": [
+        {
+          "text": "About",
+          "startMs": 26520,
+          "endMs": 26760
+        },
+        {
+          "text": "twenty",
+          "startMs": 26760,
+          "endMs": 27080
+        },
+        {
+          "text": "minutes.",
+          "startMs": 27080,
+          "endMs": 27680
+        },
+        {
+          "text": "Where",
+          "startMs": 27880,
+          "endMs": 28080
+        },
+        {
+          "text": "are",
+          "startMs": 28080,
+          "endMs": 28200
+        },
+        {
+          "text": "you",
+          "startMs": 28200,
+          "endMs": 28320
+        },
+        {
+          "text": "going?",
+          "startMs": 28320,
+          "endMs": 28760
+        }
+      ]
+    },
+    {
+      "id": "l9",
+      "speakerId": "rider",
+      "text": "To the art museum. It's my day off.",
+      "startMs": 29377,
+      "endMs": 32497,
+      "words": [
+        {
+          "text": "To",
+          "startMs": 29377,
+          "endMs": 29577
+        },
+        {
+          "text": "the",
+          "startMs": 29577,
+          "endMs": 29737
+        },
+        {
+          "text": "art",
+          "startMs": 29737,
+          "endMs": 29977
+        },
+        {
+          "text": "museum.",
+          "startMs": 29977,
+          "endMs": 30857
+        },
+        {
+          "text": "It's",
+          "startMs": 30977,
+          "endMs": 31297
+        },
+        {
+          "text": "my",
+          "startMs": 31297,
+          "endMs": 31577
+        },
+        {
+          "text": "day",
+          "startMs": 31577,
+          "endMs": 31817
+        },
+        {
+          "text": "off.",
+          "startMs": 31817,
+          "endMs": 32497
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "speakerId": "man",
+      "text": "Nice! Then get off at Fourth Street. The museum is right there.",
+      "startMs": 32927,
+      "endMs": 37667,
+      "words": [
+        {
+          "text": "Nice!",
+          "startMs": 32927,
+          "endMs": 33567
+        },
+        {
+          "text": "Then",
+          "startMs": 33807,
+          "endMs": 34007
+        },
+        {
+          "text": "get",
+          "startMs": 34007,
+          "endMs": 34167
+        },
+        {
+          "text": "off",
+          "startMs": 34167,
+          "endMs": 34447
+        },
+        {
+          "text": "at",
+          "startMs": 34447,
+          "endMs": 34527
+        },
+        {
+          "text": "Fourth",
+          "startMs": 34527,
+          "endMs": 35286
+        },
+        {
+          "text": "Street.",
+          "startMs": 35447,
+          "endMs": 35607
+        },
+        {
+          "text": "The",
+          "startMs": 35607,
+          "endMs": 36246
+        },
+        {
+          "text": "museum",
+          "startMs": 36286,
+          "endMs": 36487
+        },
+        {
+          "text": "is",
+          "startMs": 36487,
+          "endMs": 36726
+        },
+        {
+          "text": "right",
+          "startMs": 36726,
+          "endMs": 37367
+        },
+        {
+          "text": "there.",
+          "startMs": 37367,
+          "endMs": 37667
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "speakerId": "rider",
+      "text": "Fourth Street. Thank you so much!",
+      "key": true,
+      "startMs": 37783,
+      "endMs": 40563,
+      "words": [
+        {
+          "text": "Fourth",
+          "startMs": 37783,
+          "endMs": 38783
+        },
+        {
+          "text": "Street.",
+          "startMs": 38823,
+          "endMs": 39103
+        },
+        {
+          "text": "Thank",
+          "startMs": 39103,
+          "endMs": 39263
+        },
+        {
+          "text": "you",
+          "startMs": 39263,
+          "endMs": 39463
+        },
+        {
+          "text": "so",
+          "startMs": 39463,
+          "endMs": 40263
+        },
+        {
+          "text": "much!",
+          "startMs": 40263,
+          "endMs": 40563
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "speakerId": "man",
+      "text": "Anytime. Go now, and you'll have time for a donut!",
+      "direction": "friendly",
+      "startMs": 40693,
+      "endMs": 43853,
+      "words": [
+        {
+          "text": "Anytime.",
+          "startMs": 40693,
+          "endMs": 41613
+        },
+        {
+          "text": "Go",
+          "startMs": 41613,
+          "endMs": 41893
+        },
+        {
+          "text": "now,",
+          "startMs": 41893,
+          "endMs": 42333
+        },
+        {
+          "text": "and",
+          "startMs": 42333,
+          "endMs": 42453
+        },
+        {
+          "text": "you'll",
+          "startMs": 42453,
+          "endMs": 42692
+        },
+        {
+          "text": "have",
+          "startMs": 42692,
+          "endMs": 42893
+        },
+        {
+          "text": "time",
+          "startMs": 42893,
+          "endMs": 43173
+        },
+        {
+          "text": "for",
+          "startMs": 43173,
+          "endMs": 43333
+        },
+        {
+          "text": "a",
+          "startMs": 43333,
+          "endMs": 43373
+        },
+        {
+          "text": "donut!",
+          "startMs": 43373,
+          "endMs": 43853
+        }
+      ]
+    }
+  ],
+  "goals": [
+    "Ask where a bus goes",
+    "Ask how often and how long",
+    "Repeat a stop name to check it"
+  ],
+  "preListening": [
+    "Do you take the bus where you live?",
+    "How do you find the right bus in a new city?"
+  ],
+  "opinions": [
+    "Buses are better than cars.",
+    "People at bus stops like to help.",
+    "It's easier to use a phone map than to ask."
+  ],
+  "vocabulary": [
+    {
+      "term": "downtown",
+      "meaning": "The center of a city.",
+      "example": "Does this bus go downtown?",
+      "kind": "word"
+    },
+    {
+      "term": "across the street",
+      "meaning": "On the other side of the street.",
+      "example": "No, it stops across the street, in front of the bakery.",
+      "kind": "phrase"
+    },
+    {
+      "term": "every fifteen minutes",
+      "meaning": "Four times each hour.",
+      "example": "Every fifteen minutes.",
+      "kind": "phrase"
+    },
+    {
+      "term": "get off",
+      "meaning": "Leave a bus or a train.",
+      "example": "Then get off at Fourth Street.",
+      "kind": "phrase"
+    },
+    {
+      "term": "museum",
+      "meaning": "A building where people look at art or old things.",
+      "example": "To the art museum.",
+      "kind": "word"
+    },
+    {
+      "term": "day off",
+      "meaning": "A day when you don't work.",
+      "example": "It's my day off.",
+      "kind": "idiom"
+    },
+    {
+      "term": "right there",
+      "meaning": "Very close to that place.",
+      "example": "The museum is right there.",
+      "kind": "idiom"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "Which bus should Hana take?",
+      "choices": [
+        "The number four",
+        "The airport bus",
+        "The number twenty",
+        "The number twelve"
+      ],
+      "answer": 3,
+      "lineId": "l2"
+    },
+    {
+      "id": "q2",
+      "question": "Where does her bus stop?",
+      "choices": [
+        "Across the street",
+        "At the airport",
+        "At the museum",
+        "Behind the bakery"
+      ],
+      "answer": 0,
+      "lineId": "l4"
+    },
+    {
+      "id": "q3",
+      "question": "How long is the ride?",
+      "choices": [
+        "Ten minutes",
+        "About twenty minutes",
+        "Fifteen minutes",
+        "An hour"
+      ],
+      "answer": 1,
+      "lineId": "l8"
+    },
+    {
+      "id": "q4",
+      "question": "You see a bus, but you don't know where it goes. What do you ask the person next to you?",
+      "choices": [
+        "Are you a bus driver?",
+        "Excuse me. Does this bus go downtown?",
+        "I have a day off today."
+      ],
+      "answer": 1,
+      "lineId": "l1",
+      "kind": "response"
+    }
+  ],
+  "notes": [
+    {
+      "title": "Start with \"Excuse me\"",
+      "body": "\"Excuse me\" is the friendly way to start talking to a stranger. Then ask one short question.",
+      "lineId": "l1"
+    },
+    {
+      "title": "\"Get off\" and \"get on\"",
+      "body": "You get on and get off a bus, train or plane. But you get in and get out of a car.",
+      "lineId": "l10"
+    }
+  ],
+  "postListening": [
+    "Practice: \"Excuse me. Does this bus go to…?\" with three places.",
+    "Say how long it takes you to get to work or school."
+  ],
+  "retell": {
+    "prompt": "Tell a friend how you got to the museum.",
+    "keyPoints": [
+      "the wrong bus went to the airport",
+      "number twelve across the street",
+      "about twenty minutes",
+      "get off at Fourth Street"
+    ]
+  },
+  "investigation": [
+    "Look at a bus map online and find a museum stop.",
+    "Ask someone for directions in English this week."
+  ],
+  "related": [
+    "asking-for-directions",
+    "train-ticket"
+  ],
+  "nextChallenge": "driving-lesson",
+  "durationMs": 43863
+}
